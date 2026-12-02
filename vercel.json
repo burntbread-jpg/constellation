@@ -4,6 +4,9 @@
   "buildCommand": "pnpm run build",
   "outputDirectory": "dist/client",
   "functions": {
+    "api/ai-editorial-ab.js": {
+      "maxDuration": 60
+    },
     "api/**/*.js": {
       "maxDuration": 30
     }

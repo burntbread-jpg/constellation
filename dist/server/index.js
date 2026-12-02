@@ -179,7 +179,20 @@ const boundedAiLimit=(value,fallback,max)=>Math.max(1,Math.min(max,Number.parseI
 function localAiUsagePolicy(env={}){return{daily:boundedAiLimit(env.LOCAL_AI_DAILY_LIMIT,20,200),hourly:boundedAiLimit(env.LOCAL_AI_HOURLY_PER_USER_LIMIT,5,40)}}
 function localAiActor(request){return request?.headers?.get('oai-authenticated-user-id')||request?.headers?.get('oai-authenticated-user-email')||request?.headers?.get('cf-connecting-ip')||'anonymous'}
 function consumeLocalAiMemoryBucket(key,limit,windowSeconds){const now=Date.now(),windowMs=windowSeconds*1000;let bucket=LOCAL_AI_USAGE_BUCKETS.get(key);if(!bucket||now-bucket.startedAt>=windowMs)bucket={startedAt:now,count:0};bucket.count++;LOCAL_AI_USAGE_BUCKETS.set(key,bucket);if(LOCAL_AI_USAGE_BUCKETS.size>1000)for(const[item,value]of LOCAL_AI_USAGE_BUCKETS)if(now-value.startedAt>=86400000)LOCAL_AI_USAGE_BUCKETS.delete(item);return{allowed:bucket.count<=limit,remaining:Math.max(0,limit-bucket.count),resetAt:new Date(bucket.startedAt+windowMs).toISOString(),policy:'local-fallback'}}
-async function consumeLocalAiBucket(env,scope,identity,limit,windowSeconds){const digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(`taste-ai-v1:${scope}:${identity}`)),key=`ai:${scope}:`+[...new Uint8Array(digest)].map(value=>value.toString(16).padStart(2,'0')).join('');if(dbReady(env))try{const rows=await supabase(env,'rpc/consume_api_rate_limit',{method:'POST',body:{p_bucket_key:key,p_limit:limit,p_window_seconds:windowSeconds}}),row=Array.isArray(rows)?rows[0]:rows;if(!row||typeof row.allowed!=='boolean')throw new Error('Invalid AI usage-limit response');return{allowed:row.allowed,remaining:Math.max(0,Number(row.remaining)||0),resetAt:row.reset_at||null,policy:'distributed'}}catch(error){console.error('Distributed AI usage limit unavailable; using isolate fallback',{message:error instanceof Error?error.message:String(error)})}return consumeLocalAiMemoryBucket(key,limit,windowSeconds)}
+async function consumeLocalAiBucket(env,scope,identity,limit,windowSeconds){
+  const digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(`taste-ai-v1:${scope}:${identity}`));
+  const key=[...new Uint8Array(digest)].map(value=>value.toString(16).padStart(2,'0')).join('');
+  if(!dbReady(env))return consumeLocalAiMemoryBucket(key,limit,windowSeconds);
+  try{
+    const rows=await supabase(env,'rpc/consume_api_rate_limit',{method:'POST',body:{p_bucket_key:key,p_limit:limit,p_window_seconds:windowSeconds}});
+    const row=Array.isArray(rows)?rows[0]:rows;
+    if(!row||typeof row.allowed!=='boolean')throw new Error('Invalid AI usage-limit response');
+    return{allowed:row.allowed,remaining:Math.max(0,Number(row.remaining)||0),resetAt:row.reset_at||null,policy:'distributed'};
+  }catch(error){
+    console.error('Distributed AI usage limit unavailable; generation paused',{message:error instanceof Error?error.message:String(error)});
+    return{allowed:false,remaining:0,resetAt:null,policy:'unavailable'};
+  }
+}
 async function consumeLocalAiUsage(env,actor='shared'){const limits=localAiUsagePolicy(env),hourly=await consumeLocalAiBucket(env,'actor-hour',actor,limits.hourly,3600);if(!hourly.allowed)return{allowed:false,reason:'hourly_user_limit',limits,hourly};const daily=await consumeLocalAiBucket(env,'service-day','all',limits.daily,86400);return{allowed:daily.allowed,reason:daily.allowed?'allowed':'daily_service_limit',limits,hourly,daily}}
 function localAiConfig(env={}){const enabled=String(env.LOCAL_AI_ENABLED||'').toLowerCase()==='true',zeroCostAcknowledged=String(env.LOCAL_AI_ZERO_COST_ACK||'').toLowerCase()==='true',model=String(env.LOCAL_AI_MODEL||'').trim().slice(0,120),rawEndpoint=String(env.LOCAL_AI_CHAT_ENDPOINT||'').trim();let endpoint=null,reason='disabled';try{const url=new URL(rawEndpoint),local=['localhost','127.0.0.1','::1'].includes(url.hostname);if(!enabled)reason='disabled';else if(!zeroCostAcknowledged)reason='zero_cost_not_confirmed';else if(!model)reason='model_missing';else if(LOCAL_AI_BLOCKED_HOSTS.has(url.hostname.toLowerCase()))reason='metered_provider_blocked';else if(url.protocol!=='https:'&&!(local&&url.protocol==='http:'))reason='secure_endpoint_required';else if(!/\/chat\/completions\/?$/.test(url.pathname))reason='chat_endpoint_required';else{endpoint=url.toString();reason='ready'}}catch{if(enabled)reason='endpoint_invalid'}return{enabled:reason==='ready',configured:enabled,zeroCostAcknowledged,model:model||null,endpoint,reason,noPersonalData:true,fallbackEngine:'metadata-lexicon-v1',qualityGate:EDITORIAL_PROMPT_VERSION}}
 function localAiPublicWork(work){return{title:String(work.title||'').slice(0,180),originalTitle:String(work.original_title||'').slice(0,180),creator:String(work.creator||'').slice(0,180),mediaType:String(work.media_type||'OTHER').slice(0,20),year:work.release_year||null,description:String(work.description||'').slice(0,1200),tags:(work.tags||[]).map(String).slice(0,12)}}
@@ -191,7 +204,7 @@ function localAiIntroOptions(parsed){const values=[...(Array.isArray(parsed?.can
 function groundedLocalAiEvidence(value,work){const evidence=String(value||'').replace(/\s+/g,' ').trim(),source=[work.title,work.original_title,work.creator,work.description,...(work.tags||[])].filter(Boolean).join(' '),key=searchKey(evidence);return evidence.length>=2&&evidence.length<=24&&key.length>=2&&searchKey(source).includes(key)}
 function selectLocalAiIntro(parsed,work,controlText=''){const options=localAiIntroOptions(parsed),abstractPattern=/정체성|존재|의미|운명|감정|본질|세계|여정/gu,rows=options.map(option=>{const text=option.text,similarity=editorialTextSimilarity(text,controlText),grounded=groundedLocalAiEvidence(option.anchorEvidence,work),unsafe=similarity>=.78||EDITORIAL_SPOILER_PATTERN.test(text)||!grounded,intro=unsafe?null:validateLocalAiIntro(text,work,controlText),abstractCount=(text.match(abstractPattern)||[]).length,commaCount=(text.match(/,/g)||[]).length,lengthFit=text.length>=28&&text.length<=72;return{text,intro,unsafe,grounded,similarity,score:(intro?100:0)+(lengthFit?8:0)+(EDITORIAL_DEVICE_PATTERN.test(text)?8:0)-abstractCount*5-commaCount*3-Math.round(similarity*20)}}).filter(row=>!row.unsafe).sort((a,b)=>b.score-a.score||a.text.length-b.text.length),accepted=rows.find(row=>row.intro);return{intro:accepted?.intro||null,reviewIntro:accepted?.intro||null,allRejected:options.length>0&&!accepted}}
 function validateLocalAiTags(value){const allowed=new Map(LEXICON.map(([tag,category])=>[tag,category])),items=Array.isArray(value)?value:[],seen=new Set,result=[];for(const item of items){const tag=String(typeof item==='string'?item:item?.tag||'').trim(),category=allowed.get(tag);if(!category||seen.has(tag))continue;seen.add(tag);result.push({tag,category,score:Number(Math.max(.5,Math.min(.92,Number(item?.score)||.72)).toFixed(2)),evidence:'공개 작품 메타데이터'});if(result.length===8)break}return result.length>=3?result:[]}
-async function localAiCandidate(work,env,actor='shared',controlText=''){
+async function localAiCandidate(work,env,actor='shared',controlText='',reviewTimeoutMs=null){
   const config=localAiConfig(env);
   if(!config.enabled)return{intro:null,tags:[],model:config.model,outcome:`config_${config.reason}`};
   const publicWork=localAiPublicWork(work),cacheKey=`${EDITORIAL_PROMPT_VERSION}:${config.model}:${stableHash(JSON.stringify(publicWork))}:${stableHash(controlText)}`;
@@ -209,14 +222,15 @@ async function localAiCandidate(work,env,actor='shared',controlText=''){
           {role:'user',content:`/no_think\n${JSON.stringify({work:publicWork,approvedExamples:approvedEditorialExamples(work),allowedTags:LEXICON.map(([tag])=>tag),output:{candidates:[{intro:'string',anchorEvidence:'work에 실제로 있는 2~12자 구절',angle:'concrete-anchor|intuitive-reversal|plain-hook'}],tags:[{tag:'string',score:.5}]}})}`}
         ]
       };
-      let response=await fetch(config.endpoint,{method:'POST',headers:{'content-type':'application/json',...(env.LOCAL_AI_BEARER_TOKEN?{authorization:`Bearer ${env.LOCAL_AI_BEARER_TOKEN}`}:{})},body:JSON.stringify(requestBody),signal:AbortSignal.timeout(8000)});
+      const signal=reviewTimeoutMs?AbortSignal.timeout(reviewTimeoutMs):AbortSignal.timeout(8000);
+      let response=await fetch(config.endpoint,{method:'POST',headers:{'content-type':'application/json',...(env.LOCAL_AI_BEARER_TOKEN?{authorization:`Bearer ${env.LOCAL_AI_BEARER_TOKEN}`}:{})},body:JSON.stringify(requestBody),signal});
       if(!response.ok)return{intro:null,tags:[],model:config.model,outcome:`provider_${response.status}`};
       let data=await response.json(),parsed=parseLocalAiJson(data?.choices?.[0]?.message?.content);
       if(!parsed)return{intro:null,reviewIntro:null,tags:[],model:config.model,outcome:'invalid_json'};
       let selection=selectLocalAiIntro(parsed,work,controlText);
       if(selection.allRejected){
         const retryBody={...requestBody,temperature:.35,messages:[...requestBody.messages,{role:'assistant',content:JSON.stringify(parsed)},{role:'user',content:'방금 후보는 근거·단문 형식·스포일러·기준 문구 독창성 검사에서 모두 탈락했다. work에 실제로 적힌 서로 다른 anchorEvidence를 정확히 복사하고, 중간 마침표 없이 정확히 "작품."으로 끝나는 새 후보 3개를 작성하라. 메타데이터에 없는 세부는 만들지 말고 JSON만 반환하라.'}]};
-        response=await fetch(config.endpoint,{method:'POST',headers:{'content-type':'application/json',...(env.LOCAL_AI_BEARER_TOKEN?{authorization:`Bearer ${env.LOCAL_AI_BEARER_TOKEN}`}:{})},body:JSON.stringify(retryBody),signal:AbortSignal.timeout(8000)});
+        response=await fetch(config.endpoint,{method:'POST',headers:{'content-type':'application/json',...(env.LOCAL_AI_BEARER_TOKEN?{authorization:`Bearer ${env.LOCAL_AI_BEARER_TOKEN}`}:{})},body:JSON.stringify(retryBody),signal:reviewTimeoutMs?signal:AbortSignal.timeout(8000)});
         if(!response.ok)return{intro:null,reviewIntro:null,tags:[],model:config.model,outcome:`provider_${response.status}`};
         data=await response.json();parsed=parseLocalAiJson(data?.choices?.[0]?.message?.content);
         if(!parsed)return{intro:null,reviewIntro:null,tags:[],model:config.model,outcome:'invalid_json'};
@@ -307,12 +321,12 @@ async function aiEditorialAbGuarded(request,env){
   if(!config.enabled)return json({error:'무료 AI 모델이 연결되지 않았습니다. 운영 설정을 먼저 확인해 주세요.',reason:config.reason},409);
   let candidates=await supabase(env,`ai_editorial_ab_items?run_id=eq.${run.id}&select=*&order=id.asc`);const retryable=new Set(['pending','unavailable','provider_error','timeout','usage_limited','invalid_json','duplicate_control','quality_gate_rejected']),isRetryable=item=>!item.candidate_text&&(retryable.has(item.candidate_outcome)||String(item.candidate_outcome||'').startsWith('config_')||String(item.candidate_outcome||'').startsWith('provider_'));let pending=(candidates||[]).filter(isRetryable).slice(0,5),appended=[];
   if(pending.length<5){appended=await appendAiEditorialAbItems(env,run,candidates||[],5-pending.length);candidates=[...(candidates||[]),...appended];pending=(candidates||[]).filter(isRetryable).slice(0,5)}
-  const results=[];
-  for(const item of pending){
-    const candidate=await localAiCandidate(normalizeWork(item.work_json),env,reviewer.id,item.control_text),reviewText=candidate?.intro||null,accepted=Boolean(candidate?.intro);
-    results.push(accepted);
-    await supabase(env,`ai_editorial_ab_items?id=eq.${item.id}`,{method:'PATCH',prefer:'return=minimal',body:{candidate_text:reviewText,candidate_outcome:candidate?.outcome||'unavailable',machine_pass:Boolean(candidate?.intro),generated_at:new Date().toISOString()}});
-  }
+  const results=await Promise.all(pending.map(async item=>{
+    const candidate=await localAiCandidate(normalizeWork(item.work_json),env,reviewer.id,item.control_text,25000);
+    const reviewText=candidate?.intro||null;
+    await supabase(env,`ai_editorial_ab_items?id=eq.${item.id}&candidate_text=is.null`,{method:'PATCH',prefer:'return=minimal',body:{candidate_text:reviewText,candidate_outcome:candidate?.outcome||'unavailable',machine_pass:Boolean(candidate?.intro),generated_at:new Date().toISOString()}});
+    return Boolean(reviewText);
+  }));
   if(pending.length)await supabase(env,`ai_editorial_ab_runs?id=eq.${run.id}`,{method:'PATCH',prefer:'return=minimal',body:{...(run.status==='promoted'?{}:{status:'reviewing'}),model:config.model,updated_at:new Date().toISOString()}});
   const snapshot=await aiEditorialAbSnapshot(env,reviewer);
   return json({...snapshot,lastGeneration:{attempted:pending.length,appended:appended.length,accepted:results.filter(Boolean).length,failed:results.filter(value=>!value).length,exhausted:pending.length===0}});

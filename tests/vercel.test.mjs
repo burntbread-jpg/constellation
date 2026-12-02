@@ -7,6 +7,7 @@ test('Vercel serves the built client and deploys the Worker API adapter', async 
   assert.equal(config.framework, null);
   assert.equal(config.buildCommand, 'pnpm run build');
   assert.equal(config.outputDirectory, 'dist/client');
+  assert.equal(config.functions['api/ai-editorial-ab.js'].maxDuration, 60);
 
   const api = await import(new URL('../api/[...path].js', import.meta.url));
   const response = await api.GET(new Request('https://example.vercel.app/api/health'));
@@ -25,6 +26,7 @@ test('Vercel exposes archive item mutations through an explicit nested route', a
 
 test('Vercel explicitly routes every nested operational API', async () => {
   const routes = [
+    ['../api/ai-editorial-ab.js', ['GET', 'POST']],
     ['../api/ai-assist/status.js', ['GET']],
     ['../api/health/deep.js', ['GET']],
     ['../api/health/alerts/[id].js', ['PATCH']],

@@ -90,6 +90,7 @@ function mockSupabase(url, init = {}) {
   }
 
   if(method==='POST'&&table==='consume_api_rate_limit'){
+    if(!/^[a-f0-9]{64}$/.test(body.p_bucket_key||''))return response({message:'invalid rate-limit bucket key'},400);
     const key=body.p_bucket_key,limit=Number(body.p_limit),previous=state.rateBuckets.get(key)||0,count=previous+1;
     state.rateBuckets.set(key,count);
     return response([{allowed:count<=limit,request_count:count,limit_value:limit,remaining:Math.max(0,limit-count),retry_after:count<=limit?0:60,reset_at:new Date(Date.now()+60000).toISOString()}]);
