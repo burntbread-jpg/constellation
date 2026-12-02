@@ -28,7 +28,38 @@ $('#identityExceptionList').onclick=e=>{const button=e.target.closest('[data-ide
 $('#duplicatePreviewBody').onchange=e=>{if(e.target.matches('[data-duplicate-confirm]'))$('#duplicatePreviewBody [data-duplicate-merge]').disabled=!e.target.checked};$('#duplicatePreviewBody').onclick=e=>{const button=e.target.closest('[data-duplicate-merge]');if(button)submitDuplicateMerge(button)};
 $('#metadataQualitySearch').oninput=renderMetadataQuality;$('#metadataQualityMedia').onchange=renderMetadataQuality;$('#metadataQualityField').onchange=renderMetadataQuality;$('#metadataQualitySort').onchange=renderMetadataQuality;
 $('#authButton').onclick=openAuthDialog;
-$('#authForm').onsubmit=async event=>{event.preventDefault();const email=$('#authEmail').value.trim(),button=$('#authForm button[type="submit"]');button.disabled=true;$('#authMessage').textContent='로그인 링크를 보내고 있어요…';try{await requestMagicLink(email);$('#authMessage').textContent='메일함에서 로그인 링크를 눌러 주세요. 이 창은 닫아도 됩니다.';toast('로그인 링크를 보냈습니다.')}catch(error){$('#authMessage').textContent=error.message}finally{button.disabled=false}};
+const authForm=$('#authForm'), authEmail=$('#authEmail'), authCode=$('#authCode');
+const authMessage=$('#authMessage'), authSubmit=$('#authSubmit'), authSendCode=$('#authSendCode');
+let authBusy=false;
+function setAuthBusy(busy){
+  authBusy=busy;
+  authEmail.readOnly=busy;
+  authSubmit.disabled=busy;
+  authSendCode.disabled=busy;
+}
+authSendCode.onclick=async()=>{
+  if(authBusy||!authEmail.reportValidity())return;
+  setAuthBusy(true);
+  authMessage.textContent='인증 코드를 보내고 있어요…';
+  try{
+    await requestEmailCode(authEmail.value.trim());
+    authCode.value='';
+    authMessage.textContent='가장 최근 메일의 인증 코드를 입력해 주세요.';
+    authCode.focus();
+  }catch(error){authMessage.textContent=error.message}
+  finally{setAuthBusy(false)}
+};
+authForm.onsubmit=async event=>{
+  event.preventDefault();
+  if(authBusy)return;
+  setAuthBusy(true);
+  authMessage.textContent='인증 코드를 확인하고 있어요…';
+  try{
+    await verifyEmailCode(authEmail.value.trim(),authCode.value.trim());
+    location.reload();
+  }catch(error){authMessage.textContent=error.message}
+  finally{setAuthBusy(false)}
+};
 $('#archiveCount').textContent='…';renderWork();initializeAuth().finally(loadArchive);
 loadMetadataReviewQueue();
 enableAppShell();

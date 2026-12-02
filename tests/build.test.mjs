@@ -76,7 +76,7 @@ test('PWA shell and HTML request the same current client bundle', async () => {
   assert.ok(version);
   assert.match(worker, new RegExp(`app\\.js\\?v=${version}`));
   assert.match(worker, new RegExp(`taste-constellation-shell-v${version}`));
-  assert.match(html,/app\.js\?v=90/);assert.match(worker,/ai-ab\.js\?v=4/);
+  assert.match(worker,/ai-ab\.js\?v=4/);
 });
 
 test('work details diagnose incomplete metadata and link each gap to a correction report', async () => {

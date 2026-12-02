@@ -14,6 +14,25 @@ window.fetch=authenticatedFetch;
 function renderAuthState(){const button=document.querySelector('#authButton'),label=document.querySelector('#authLabel');if(!button)return;button.hidden=false;button.dataset.signedIn=authUser?'true':'false';label.textContent=authUser?.email||'로그인';button.title=authUser?`${authUser.email} · 로그아웃`:'이메일로 로그인'}
 async function loadAuthUser(){const token=await validAccessToken();if(!token){authUser=null;renderAuthState();return null}const response=await authenticatedFetch('/api/auth-session');if(!response.ok){if(response.status===401)writeStoredAuth(null);authUser=null}else authUser=(await response.json()).user;renderAuthState();return authUser}
 async function initializeAuth(){if(authReadyPromise)return authReadyPromise;authReadyPromise=(async()=>{authSession=readStoredAuth();sessionFromLocation();await loadAuthConfig();await loadAuthUser();return authUser})().catch(error=>{console.error('Auth initialization failed',error);renderAuthState();return null});return authReadyPromise}
-async function requestMagicLink(email){const config=await loadAuthConfig(),response=await nativeFetch(`${config.supabaseUrl}/auth/v1/otp`,{method:'POST',headers:{apikey:config.publishableKey,'content-type':'application/json'},body:JSON.stringify({email,create_user:true,email_redirect_to:`${location.origin}/`})});if(!response.ok){const data=await response.json().catch(()=>({}));throw new Error(data.msg||data.error_description||'로그인 링크를 보내지 못했습니다.')}return true}
+async function requestEmailCode(email){
+  const config=await loadAuthConfig();
+  const url=new URL(`${config.supabaseUrl}/auth/v1/otp`);
+  url.searchParams.set('redirect_to',`${location.origin}/`);
+  const response=await nativeFetch(url,{method:'POST',headers:{apikey:config.publishableKey,'content-type':'application/json'},body:JSON.stringify({email,create_user:true})});
+  if(response.status===429)throw new Error('메일 발송 한도에 도달했어요. 잠시 기다렸다가 다시 요청해 주세요.');
+  if(!response.ok)throw new Error('인증 코드를 보내지 못했어요. 이메일 주소를 확인하고 다시 시도해 주세요.');
+}
+async function verifyEmailCode(email,code){
+  const config=await loadAuthConfig();
+  const response=await nativeFetch(`${config.supabaseUrl}/auth/v1/verify`,{method:'POST',headers:{apikey:config.publishableKey,'content-type':'application/json'},body:JSON.stringify({email,token:code,type:'email'})});
+  const session=await response.json().catch(()=>null);
+  if(response.status===429)throw new Error('확인 요청이 너무 많아요. 잠시 후 다시 시도해 주세요.');
+  if(!response.ok||!session?.access_token)throw new Error('코드가 맞지 않거나 만료됐어요. 가장 최근 코드로 다시 시도해 주세요.');
+  writeStoredAuth({...session,expires_at:session.expires_at||Math.floor(Date.now()/1000)+(Number(session.expires_in)||3600)});
+}
 async function signOut(){const config=await loadAuthConfig(),token=authSession?.access_token;writeStoredAuth(null);authUser=null;renderAuthState();if(token)await nativeFetch(`${config.supabaseUrl}/auth/v1/logout`,{method:'POST',headers:{apikey:config.publishableKey,authorization:`Bearer ${token}`}}).catch(()=>{});archive=[];archiveReady=false;archiveError='로그인이 필요합니다.';document.querySelector('#archiveCount').textContent='0';renderWork();}
-function openAuthDialog(){if(authUser){if(confirm(`${authUser.email} 계정에서 로그아웃할까요?`))signOut().then(()=>toast('로그아웃했습니다.'));return}document.querySelector('#authEmail').value='';document.querySelector('#authMessage').textContent='이메일로 일회용 로그인 링크를 보내드립니다.';document.querySelector('#authDialog').showModal();document.querySelector('#authEmail').focus()}
+function openAuthDialog(){
+  if(authUser){if(confirm(`${authUser.email} 계정에서 로그아웃할까요?`))signOut().then(()=>toast('로그아웃했습니다.'));return}
+  document.querySelector('#authDialog').showModal();
+  document.querySelector('#authEmail').focus();
+}

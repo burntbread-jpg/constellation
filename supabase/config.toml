@@ -1,0 +1,9 @@
+project_id = "taste-constellation-archive"
+
+[auth.email.template.magic_link]
+subject = "취향 성좌 로그인 인증 코드"
+content_path = "./supabase/templates/email-code.html"
+
+[auth.email.template.confirmation]
+subject = "취향 성좌 이메일 인증 코드"
+content_path = "./supabase/templates/email-code.html"
