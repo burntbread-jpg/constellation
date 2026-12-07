@@ -49,8 +49,17 @@ async function installApiMocks(page) {
     const method = request.method();
     const json = body => route.fulfill({status: 200, contentType: 'application/json', body: JSON.stringify(body)});
 
-    if (path === '/api/search') return json({items: [persona], sources: {tmdb: 'ok', openLibrary: 'ok', aniList: 'ok'}});
-    if (path === '/api/recommendations') return json({items: recommendations, engine: 'e2e-fixture'});
+    if (path === '/api/search') {
+      if (url.searchParams.get('q') === '지') return json({
+        items: [{id:'tmdb:tv:204635',title:'지. -지구의 운동에 대하여-',creator:'시미즈 켄이치',year:2024,mediaType:'ANIME'}],
+        sources: {'검수 카탈로그':'ok'}
+      });
+      return json({items: [persona], sources: {tmdb: 'ok', openLibrary: 'ok', aniList: 'ok'}});
+    }
+    if (path === '/api/recommendations') {
+      const discovery = request.postDataJSON()?.scope === 'discovery';
+      return json({items: discovery ? [recommendations[1]] : recommendations, engine: 'e2e-fixture'});
+    }
     if (path === '/api/archive' && method === 'GET') return json({items: state.items});
     if (path === '/api/archive' && method === 'POST') {
       const payload = request.postDataJSON();
@@ -106,6 +115,54 @@ test.beforeEach(async ({page}) => {
   await page.goto('/');
   await expect(page.locator('#archiveCount')).toHaveText('0');
 });
+test('poster orbit changes the featured work in place and keeps all curated awards visible', async ({page}) => {
+  await page.goto('/');
+  const orbit = page.getByRole('group', {name: '포스터 성운'});
+  const awards = page.locator('#awardContext');
+  await expect(orbit.getByRole('link', {name: '신세기 에반게리온 작품 정보'})).toBeVisible();
+  await expect(awards.getByText('Seiun Award')).toBeVisible();
+  await expect(awards.getByText('Animation Kobe Award')).toBeVisible();
+  await expect(awards.getByText('Nihon SF Taisho')).toBeVisible();
+  await expect(awards.getByText('Japan Media Arts Festival Excellence Award')).toBeVisible();
+
+  await orbit.getByRole('button', {name: '기생충'}).click();
+  await expect(orbit.getByRole('link', {name: '기생충 작품 정보'})).toBeInViewport();
+  await expect(page.locator('#workTitle')).toHaveText('기생충');
+  await expect(awards.getByText('Cannes Palme d’Or')).toBeVisible();
+  await expect(orbit.getByRole('button', {name: '신세기 에반게리온'})).toBeVisible();
+
+  await orbit.getByRole('link', {name: '기생충 작품 정보'}).click();
+  await expect(page).toHaveURL(/#workSection$/);
+  await expect(page.getByRole('heading', {name: '이 작품에서 어디로 갈까요?'})).toBeVisible();
+});
+
+test('Connection Mode opens a complete reviewed game and offers a discovery tab', async ({page}) => {
+  await page.route('https://cdn.cloudflare.steamstatic.com/**', route => route.fulfill({
+    contentType: 'image/svg+xml', body: '<svg xmlns="http://www.w3.org/2000/svg" width="64" height="94"></svg>'
+  }));
+  await page.goto('/');
+  await page.getByRole('tab', {name: 'MOOD'}).click();
+  await page.getByRole('button', {name: /SIGNALIS/}).click();
+  await expect(page.locator('#workTitle')).toHaveText('SIGNALIS');
+  await expect(page.locator('#workYear')).toHaveText('2022');
+  await expect(page.locator('#detailPoster')).toBeVisible();
+  await expect(page.getByRole('link', {name: /독일 게임상 · 신인 데뷔상/})).toBeVisible();
+  await expect(page.getByRole('link', {name: /독일 게임상 · 오디오 디자인상/})).toBeVisible();
+  await expect(page.locator('#workQuote')).toContainText('약속 하나');
+  await page.getByRole('tab', {name:'DISCOVERY'}).click();
+  await expect(page.getByRole('tab', {name:'DISCOVERY'})).toHaveAttribute('aria-selected','true');
+  await expect(page.getByRole('tabpanel', {name:'DISCOVERY'}).getByRole('heading',{name:'클라라와 태양'})).toBeVisible();
+});
+
+test('a one-character anime title can be searched and opened', async ({page}) => {
+  await page.goto('/');
+  await page.getByRole('combobox', {name:'작품 검색'}).fill('지');
+  await page.getByRole('option', {name:/지구의 운동에 대하여/}).click();
+  await expect(page.locator('#workTitle')).toContainText('지구의 운동에 대하여');
+  await expect(page.locator('#workYear')).toHaveText('2024');
+  await expect(page.locator('#workType')).toHaveText('ANIME');
+});
+
 test('search opens a work and Connection Mode navigates to a recommendation', async ({page}) => {
   await page.locator('#searchInput').fill('퍼소나');
   await expect(page.getByRole('option', {name: /퍼소나/})).toBeVisible();

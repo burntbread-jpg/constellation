@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
-import {bundles, compose} from '../scripts/build.mjs';
+import {bundles, compose, composeServer} from '../scripts/build.mjs';
 
 const normalize = value => value.replace(/\r\n/g, '\n');
 
@@ -18,7 +18,7 @@ test('AI editorial review artifact matches its lazy-loaded source', async () => 
 });
 
 test('server deployment artifact matches the modular source', async () => {
-  const generated = await compose(bundles.server);
+  const generated = await composeServer();
   const deployed = await readFile(new URL('../dist/server/index.js', import.meta.url), 'utf8');
   assert.equal(normalize(deployed), normalize(generated));
 });
@@ -236,7 +236,7 @@ test('scheduled operations are private, durable, and owned by authenticated Verc
 
 test('reviewer operations dashboard renders durable health alert history', async () => {
   const core=await readFile(new URL('../src/client/01-core.js',import.meta.url),'utf8');
-  const css=await readFile(new URL('../dist/metadata.css',import.meta.url),'utf8');
+  const css=await readFile(new URL('../dist/metadata-operations.css',import.meta.url),'utf8');
   assert.match(core,/healthAlertLabels/);
   assert.match(core,/data\.alerts/);
   assert.match(core,/전송 실패/);
@@ -247,7 +247,7 @@ test('operational alerts support private reviewer acknowledgement and resolution
   const server=await readFile(new URL('../src/server/06-router.js',import.meta.url),'utf8');
   const core=await readFile(new URL('../src/client/01-core.js',import.meta.url),'utf8');
   const events=await readFile(new URL('../src/client/04-events.js',import.meta.url),'utf8');
-  const css=await readFile(new URL('../dist/client/metadata.css',import.meta.url),'utf8');
+  const css=await readFile(new URL('../dist/client/metadata-operations.css',import.meta.url),'utf8');
   const migration=await readFile(new URL('../supabase/migrations/20261019_stage61_alert_acknowledgement.sql',import.meta.url),'utf8');
   assert.match(server,/updateHealthAlertLifecycle/);
   assert.match(server,/ACKNOWLEDGE_ALERT/);

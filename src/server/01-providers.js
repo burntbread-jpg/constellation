@@ -61,7 +61,49 @@ const sameIdentity=(left,right)=>{if(identityFamily(left)!==identityFamily(right
 function canonicalIdentity(item){const aliases=identityAliases(item).sort((a,b)=>a.length-b.length||a.localeCompare(b)),family=identityFamily(item),yearPart=family==='PRINT'?'series':Number(item.year)||'unknown';return`${family.toLowerCase()}:${aliases[0]||searchKey(item.id)}:${yearPart}`}
 function dedupe(items,query=''){const groups=[],qKey=searchKey(seriesBaseTitle(query));for(const item of items){const baseTitle=seriesBaseTitle(item.title),baseKey=searchKey(baseTitle),print=identityFamily(item)==='PRINT',derivative=/리버시|외전|스핀\s*오프|후속편|속편|side\s*story|reversi|4컷\s*만화|팬북|가이드북|캐릭터북|화보집|일러스트집|설정집|소설판/iu.test(baseTitle);if(print&&qKey&&baseKey!==qKey&&baseKey.includes(qKey)&&derivative)continue;const prepared={...item,_baseTitle:baseTitle},group=groups.find(candidate=>candidate.some(existing=>sameIdentity(existing,prepared)));if(group)group.push(prepared);else groups.push([prepared])}return groups.map(group=>{const ranked=[...group].sort((a,b)=>{const score=x=>(x.posterUrl?8:0)+(x.title===x._baseTitle?6:0)-(hasVolumeMarker(x.title)?2:0)+(x.originalTitle?2:0)+(x.source==='AniList'?2:x.source==='TMDB'?1:0);return score(b)-score(a)}),best=ranked[0],print=identityFamily(best)==='PRINT',aliases=[...new Set(group.flatMap(identityAliases))];if(!print)return{...best,canonicalKey:canonicalIdentity(best),identityAliases:aliases};const mangaEvidence=group.some(x=>x.mediaType==='MANGA'||/manga|만화|comic|graphic novel/iu.test([...(x.tags||[]),x.description].join(' ')))||(group.length>=2&&group.some(x=>hasVolumeMarker(x.title))),editionItems=group.filter(x=>x.source!=='Wikipedia'),merged={...best,title:best._baseTitle,mediaType:mangaEvidence?'MANGA':'BOOK',editionCount:Math.max(1,editionItems.length),source:[...new Set(group.map(x=>x.source))].join(' · '),identityAliases:aliases};return{...merged,canonicalKey:canonicalIdentity(merged)}}).map(({_baseTitle,...item})=>item).slice(0,18)}
 async function enrichSeriesCovers(items){return Promise.all(items.map(async item=>{if(item.mediaType!=='MANGA')return item;try{const cover=await wikipediaSeriesCover(item.title);return cover?{...item,posterUrl:cover.posterUrl,artworkSource:cover.source,wikipediaUrl:cover.pageUrl,artworkSelection:'Wikipedia 시리즈 문서의 대표 이미지(1권 표지 우선)'}:item}catch(error){console.error('Wikipedia series cover unavailable',error);return item}}))}
-async function search(request,env){const u=new URL(request.url),q=(u.searchParams.get('q')||'').trim();if(q.length<2)return json({items:[],sources:{},message:'두 글자 이상 입력해 주세요.'});const providers=[['TMDB',tmdb(q,env)],['Google Books',googleBooks(q,env)],['Open Library',openLibrary(q)],['AniList',aniList(q)],['Wikipedia',wikipediaSearch(q)],['Wikidata',wikidataSearchIdentity(q)]],settled=await Promise.allSettled(providers.map(x=>x[1]));let items=[];const sources={};settled.forEach((r,i)=>{const name=providers[i][0],configured=!(name==='TMDB'&&!env.TMDB_READ_TOKEN)&&!(name==='Google Books'&&!env.GOOGLE_BOOKS_API_KEY);sources[name]=!configured?'needs_key':r.status==='fulfilled'?'ok':'error';if(r.status==='fulfilled')items.push(...r.value)});items=sortSearchResults((await enrichSeriesCovers(dedupe(rankSearchResults(items,q),q))).filter(isPublishedBook),q);await persistCatalogWorks(env,items);return json({items,sources,query:q,identityPolicy:'exact-title-media-v4',bookPolicy:'published-general-reading-only'})}
+function reviewedSearchMatches(key, shortQuery) {
+  return WORK_REFERENCES.filter(item =>
+    (shortQuery || item.searchable) &&
+    [item.title, ...(item.aliases || [])].some(title => referenceKey(title) === key)
+  ).map(item => ({
+    ...item,
+    id: item.id || `catalog:${canonicalIdentity(item)}`,
+    canonicalKey: item.canonicalKey || canonicalIdentity(item),
+    identityAliases: [item.title,item.originalTitle,...(item.aliases || [])].map(referenceKey).filter(Boolean),
+    source: item.source || '검수 카탈로그'
+  }));
+}
+async function search(request,env){
+  const url = new URL(request.url);
+  const q = (url.searchParams.get('q') || '').trim();
+  const key = referenceKey(q);
+  const shortQuery = Array.from(key).length < 2;
+  const reviewed = key ? reviewedSearchMatches(key, shortQuery) : [];
+  const sources = reviewed.length ? {'검수 카탈로그':'ok'} : {};
+  const policy = {query:q, identityPolicy:'exact-title-media-v4', bookPolicy:'published-general-reading-only'};
+  if (shortQuery) return json({items:reviewed, sources, ...policy});
+  const providers = [
+    ['TMDB',tmdb(q,env)],['Google Books',googleBooks(q,env)],['Open Library',openLibrary(q)],
+    ['AniList',aniList(q)],['Wikipedia',wikipediaSearch(q)],['Wikidata',wikidataSearchIdentity(q)]
+  ];
+  const settled = await Promise.allSettled(providers.map(([,result]) => result));
+  const candidates = settled.flatMap((result,index) => {
+    const [name] = providers[index];
+    const configured = !(name==='TMDB'&&!env.TMDB_READ_TOKEN) && !(name==='Google Books'&&!env.GOOGLE_BOOKS_API_KEY);
+    sources[name] = !configured ? 'needs_key' : result.status==='fulfilled' ? 'ok' : 'error';
+    return result.status==='fulfilled' ? result.value : [];
+  });
+  const external = candidates.filter(item => !reviewed.some(match =>
+    match.id === item.id ||
+    (match.mediaType === item.mediaType &&
+      (!item.year || +match.year === +item.year) &&
+      [item.title,item.originalTitle].some(title => match.identityAliases.includes(referenceKey(title))))
+  ));
+  const ranked = sortSearchResults((await enrichSeriesCovers(dedupe(rankSearchResults(external,q),q))).filter(isPublishedBook),q);
+  const items = [...reviewed,...ranked].slice(0,18);
+  await persistCatalogWorks(env,items);
+  return json({items,sources,...policy});
+}
 const WIKIDATA_API='https://www.wikidata.org/w/api.php';
 const AWARD_CATALOG={
  BOOK:[

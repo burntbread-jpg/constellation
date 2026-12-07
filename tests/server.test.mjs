@@ -1784,6 +1784,37 @@ test('recommendations remain available for an unsaved work without sign-in', asy
   assert.ok(data.items.every(item => item.persisted === false));
 });
 
+test('short native titles match the reviewed anime without calling providers', async () => {
+  for (const query of ['지', '지.', 'チ。']) {
+    const response = await worker.fetch(new Request(`https://site.test/api/search?q=${encodeURIComponent(query)}`), env);
+    assert.equal(response.status, 200);
+    const data = await response.json();
+    assert.deepEqual(data.sources, {'검수 카탈로그':'ok'});
+    assert.deepEqual(data.items.map(({id,mediaType,year}) => [id,mediaType,year]), [['tmdb:tv:204635','ANIME',2024]]);
+    assert.ok(data.items[0].posterUrl);
+  }
+  const unknown = await worker.fetch(new Request('https://site.test/api/search?q=뷁'),env);
+  assert.deepEqual((await unknown.json()).items, []);
+  const full = await worker.fetch(new Request(`https://site.test/api/search?q=${encodeURIComponent('Orb: On the Movements of the Earth')}`),env);
+  assert.equal((await full.json()).items[0].id,'tmdb:tv:204635');
+});
+
+test('recognition affects featured rankings and discovery excludes recognized works', async () => {
+  const work = {id:'recognition:test', title:'기억과 기술', year:2022, creator:'작가', mediaType:'BOOK', description:'기억과 상실, 고독과 기술의 관계를 다룬 이야기.'};
+  const recommend = async scope => {
+    const response = await worker.fetch(new Request('https://site.test/api/recommendations', {
+      method:'POST', headers:{'content-type':'application/json'}, body:JSON.stringify({work, mode:'deep', scope})
+    }), env);
+    assert.equal(response.status,200);
+    return (await response.json()).items;
+  };
+  const featured = await recommend('featured');
+  assert.ok(featured.some(item => item.recognition?.length));
+  const discovery = await recommend('discovery');
+  assert.ok(discovery.length);
+  assert.ok(discovery.every(item => !item.recognition?.length && item.year && item.posterUrl && item.editorialIntro));
+});
+
 test('recommendations use the built-in catalog when every external provider fails', async () => {
   state.failProviders = true;
   const result = await worker.fetch(new Request('https://site.test/api/recommendations', {

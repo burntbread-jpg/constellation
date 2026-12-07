@@ -7,6 +7,7 @@ const root = dirname(dirname(fileURLToPath(import.meta.url)));
 export const bundles = {
   client: [
     'src/client/00-auth.js',
+    'src/work-reference.js',
     'src/client/01-core.js',
     'src/client/02-recommendations.js',
     'src/client/03-archive.js',
@@ -20,6 +21,7 @@ export const bundles = {
     'src/server/02-storage.js',
     'src/server/03-taste-engine.js',
     'src/server/04-archive.js',
+    'src/work-reference.js',
     'src/server/05-recommendations.js',
     'src/server/06-router.js'
   ]
@@ -31,12 +33,33 @@ export async function compose(parts) {
     .join('\n')}\n`;
 }
 
+export async function workReferences() {
+  const audit = JSON.parse(await readFile(join(root, 'quality/reports/catalog-review-100.json'), 'utf8'));
+  const evidence = JSON.parse(await readFile(join(root, 'src/server/work-evidence.json'), 'utf8'));
+  const references = new Map();
+  const key = ({title, mediaType, year}) => JSON.stringify([title, mediaType, year]);
+  for (const {title, mediaType, year, creator, intro, description, posterUrl, posterReachable, canonicalKey} of audit.items) {
+    if (posterReachable) references.set(key({title, mediaType, year}), {
+      title, mediaType, year, creator, editorialIntro: intro, description, posterUrl, canonicalKey
+    });
+  }
+  for (const item of evidence) references.set(key(item), {...references.get(key(item)), ...item});
+  return [...references.values()];
+}
+
+export async function composeServer(references = null) {
+  const data = references || await workReferences();
+  return `const WORK_REFERENCES = ${JSON.stringify(data)};\n${await compose(bundles.server)}`;
+}
+
 async function build() {
   await mkdir(join(root, 'dist/client'), {recursive: true});
   await mkdir(join(root, 'dist/server'), {recursive: true});
   await writeFile(join(root, 'dist/client/app.js'), await compose(bundles.client));
   await writeFile(join(root, 'dist/client/ai-ab.js'), await compose(bundles.review));
-  await writeFile(join(root, 'dist/server/index.js'), await compose(bundles.server));
+  const references = await workReferences();
+  await writeFile(join(root, 'dist/server/index.js'), await composeServer(references));
+  await writeFile(join(root, 'dist/client/work-reference.json'), JSON.stringify(references));
 
   // Sites serves root assets while local previews use dist/client. Keep both views in sync.
   for (const entry of await readdir(join(root, 'dist/client'), {withFileTypes: true})) {
