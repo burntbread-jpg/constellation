@@ -1,5 +1,6 @@
 import {expect, test} from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
+import {createHash} from 'node:crypto';
 
 const persona = {
   id: 'tmdb:movie:10404',
@@ -115,6 +116,46 @@ test.beforeEach(async ({page}) => {
   await page.goto('/');
   await expect(page.locator('#archiveCount')).toHaveText('0');
 });
+test('Google OAuth exchanges a PKCE code and keeps the existing API session contract', async ({page}) => {
+  const origin = new URL(page.url()).origin;
+  const provider = origin + '/mock-supabase';
+  let challenge;
+  await page.route('**/api/auth-config', route => route.fulfill({
+    json:{supabaseUrl:provider,publishableKey:'test-publishable'}
+  }));
+  await page.route('**/api/auth-session', route => {
+    expect(route.request().headers().authorization).toBe('Bearer valid-test-session');
+    return route.fulfill({json:{user:{email:'reader@example.test'}}});
+  });
+  await page.route('**/mock-supabase/auth/v1/settings', route => route.fulfill({json:{external:{google:true}}}));
+  await page.route('**/mock-supabase/auth/v1/authorize?*', route => {
+    const params = new URL(route.request().url()).searchParams;
+    expect(params.get('provider')).toBe('google');
+    expect(params.get('redirect_to')).toBe(origin+'/?auth=google');
+    expect(params.get('code_challenge_method')).toBe('s256');
+    challenge = params.get('code_challenge');
+    expect(challenge).toMatch(/^[a-zA-Z0-9_-]{43}$/);
+    return route.fulfill({status:302,headers:{location:origin+'/?auth=google&code=test-authorization-code'}});
+  });
+  await page.route('**/mock-supabase/auth/v1/token?grant_type=pkce', route => {
+    const {auth_code,code_verifier} = route.request().postDataJSON();
+    expect(auth_code).toBe('test-authorization-code');
+    expect(createHash('sha256').update(code_verifier).digest('base64url')).toBe(challenge);
+    return route.fulfill({json:{access_token:'valid-test-session',refresh_token:'test-refresh',provider_token:'discard-me',expires_in:3600}});
+  });
+  await page.reload();
+  await page.locator('#authButton').click();
+  await expect(page.getByRole('button',{name:'Google로 로그인'})).toBeVisible();
+  await expect(page.locator('#authEmail')).toBeHidden();
+  await page.getByRole('button',{name:'Google로 로그인'}).click();
+  await expect(page.locator('#authButton')).toHaveText('reader@example.test');
+  await expect(page).toHaveURL(origin+'/');
+  const session = await page.evaluate(()=>localStorage.getItem('taste-constellation.supabase-session.v1'));
+  expect(session).not.toContain('discard-me');
+  await page.reload();
+  await expect(page.locator('#authButton')).toHaveText('reader@example.test');
+});
+
 test('poster orbit changes the featured work in place and keeps all curated awards visible', async ({page}) => {
   await page.goto('/');
   const orbit = page.getByRole('group', {name: '포스터 성운'});

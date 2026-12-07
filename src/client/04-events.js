@@ -30,6 +30,14 @@ $('#authButton').onclick=openAuthDialog;
 const authForm=$('#authForm'), authEmail=$('#authEmail'), authCode=$('#authCode');
 const authMessage=$('#authMessage'), authSubmit=$('#authSubmit'), authSendCode=$('#authSendCode');
 let authBusy=false;
+const authGoogle=$('#authGoogle');
+authGoogle.onclick=async()=>{
+  authGoogle.disabled=true;
+  try{await startGoogleSignIn()}
+  catch{authMessage.textContent='Google 로그인을 시작하지 못했어요. 다시 시도해 주세요.';authGoogle.disabled=false}
+};
+window.addEventListener('pageshow',()=>{authGoogle.disabled=false});
+
 function setAuthBusy(busy){
   authBusy=busy;
   authEmail.readOnly=busy;

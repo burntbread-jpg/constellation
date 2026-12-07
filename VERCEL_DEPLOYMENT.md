@@ -21,7 +21,7 @@ The metadata-review dashboard additionally uses `METADATA_REVIEWER_IDS` or `META
 
 ## Supabase Auth on Vercel
 
-The browser uses Supabase email Magic Links and stores only the user's short-lived session. API requests send the access token as a Bearer token. The server verifies that token with Supabase Auth before mapping the verified user ID to archive or reviewer operations.
+The browser uses Google OAuth with PKCE when the Google provider is enabled in Supabase. It offers an email code while the provider is disabled. The browser retains only the Supabase session credentials. API requests send the access token as a Bearer token. The server verifies that token with Supabase Auth before mapping the verified user ID to archive or reviewer operations.
 
 The former Sites `oai-authenticated-user-*` headers are stripped by default because callers can forge them on Vercel. They are accepted only when the explicit server-only compatibility flag `TRUST_SITES_IDENTITY_HEADERS=true` is set; do not set that flag in Vercel production.
 
@@ -29,6 +29,7 @@ Supabase Auth URL Configuration must contain:
 
 - Site URL: `https://constellation-swart.vercel.app`
 - Redirect URL: `https://constellation-swart.vercel.app/**`
+- OAuth return URL: `https://constellation-swart.vercel.app/?auth=google`. Google Cloud's authorized redirect URI points to the Supabase project's `/auth/v1/callback`. Store the Google client secret in the Supabase Google provider settings.
 
 Never expose `SUPABASE_SERVICE_ROLE_KEY` in HTML, browser JavaScript, or `/api/auth-config`.
 
@@ -39,7 +40,7 @@ After a production deployment:
 1. Open `/api/health` and confirm HTTP 200.
 2. Search for at least one film, book, and anime.
 3. Confirm the browser shell and service worker load from the same bundle version.
-4. Request a Magic Link, return to the production domain, confirm `/api/auth-session` returns the signed-in user, then sign out.
+4. Sign in with Google, return to the production domain, confirm `/api/auth-session` returns the signed-in user, then sign out.
 5. Confirm a forged `oai-authenticated-user-id` header cannot access `/api/archive`.
 6. Check Vercel Function logs for `/api/search` and `/api/artwork` failures.
 7. Confirm the three Vercel Cron routes reject requests without `CRON_SECRET`, then inspect their structured `vercel_cron_complete` Function logs.

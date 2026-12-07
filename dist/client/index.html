@@ -281,12 +281,15 @@
       <button class="dialog-close" type="button" aria-label="닫기" onclick="this.closest('dialog').close()">×</button>
       <h2 id="authTitle">내 성좌에 로그인</h2>
       <p id="authMessage" class="dialog-lead" role="status">이메일로 일회용 인증 코드를 받아 입력해 주세요.</p>
+      <button id="authGoogle" class="auth-submit" type="button" hidden>Google로 로그인</button>
+      <div id="authEmailFields" style="display:contents">
       <label for="authEmail"><span>이메일</span><input id="authEmail" type="email" autocomplete="email" required placeholder="you@example.com" /></label>
       <button id="authSendCode" class="auth-submit" type="button">인증 코드 받기</button>
       <label for="authCode"><span>인증 코드</span><input id="authCode" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6,10}" maxlength="10" required /></label>
       <button id="authSubmit" class="auth-submit" type="submit">코드로 로그인</button>
+      </div>
     </form>
   </dialog>
-  <script src="app.js?v=94"></script>
+  <script src="app.js?v=95"></script>
 </body>
 </html>
