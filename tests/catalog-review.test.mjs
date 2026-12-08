@@ -5,6 +5,80 @@ import test from 'node:test';
 const manifest = JSON.parse(fs.readFileSync('quality/catalog-review-100.json', 'utf8'));
 const report = JSON.parse(fs.readFileSync('quality/reports/catalog-review-100.json', 'utf8'));
 
+test('public search resolves the reviewed 100 and Korean season, alias and medium queries during provider outages', async t => {
+  const {default: worker} = await import('../dist/server/index.js');
+  t.mock.method(globalThis, 'fetch', async () => new Response(null, {status:503}));
+  const search = async query => {
+    const url = new URL('https://catalog.test/api/search');
+    url.searchParams.set('q', query);
+    const response = await worker.fetch(new Request(url), {});
+    assert.equal(response.status, 200, query);
+    return (await response.json()).items;
+  };
+  const labels = {FILM:'영화', ANIME:'애니', MANGA:'만화', BOOK:'책'};
+  const samples = manifest.map(work => ({query:work.title + ' (' + labels[work.mediaType] + ')', work}));
+  const season = {title:'장송의 프리렌 2기', year:2026, creator:'기타가와 도모야', mediaType:'ANIME'};
+  const manga = {title:'장송의 프리렌', year:2020, creator:'야마다 카네히토 · 아베 츠카사', mediaType:'MANGA'};
+  const orb = {title:'지. -지구의 운동에 대하여-', year:2024, creator:'시미즈 켄이치', mediaType:'ANIME'};
+  for (const [query,work] of [
+    ['장송의 프리렌 시즌 2',season], ['프리렌 2기',season], ['장송의 프리렌 2기 (애니)',season],
+    ['장송의 프리렌 만화',manga], ['장송의 프리렌 시즌1',manifest.find(item => item.title === '장송의 프리렌')],
+    ['지',orb], ['チ。',orb]
+  ]) samples.push({query,work});
+
+  const identities = new Map();
+  let complete = 0;
+  for (const {query,work} of samples) {
+    const [item] = await search(query);
+    assert.ok(item, query);
+    for (const key of ['title','mediaType','year','creator']) assert.equal(item[key], work[key], query);
+    const identity = [item.mediaType,item.title,item.year].join('|');
+    assert.ok(item.id && (!identities.has(item.id) || identities.get(item.id) === identity), query);
+    identities.set(item.id, identity);
+    if (item.editorialIntro?.trim() && /^https:\/\//u.test(item.posterUrl)) complete++;
+  }
+  assert.ok(complete / samples.length >= 0.98);
+  assert.deepEqual(await search('뷁'), []);
+  assert.deepEqual(await search('장송의 프리렌 2기 (영화)'), []);
+  const frieren = await search('장송의 프리렌');
+  assert.deepEqual(frieren.map(item => [item.mediaType,item.year]), [['ANIME',2023],['MANGA',2020]]);
+  t.diagnostic(`Correct first results: ${samples.length}/${samples.length}; six populated fields: ${complete}/${samples.length}; distinct works: ${identities.size}`);
+});
+
+test('unqualified core titles retain all reviewed identities when external catalogs are unavailable', async t => {
+  const {default: worker} = await import('../dist/server/index.js');
+  t.mock.method(globalThis, 'fetch', async () => new Response(null, {status:503}));
+  for (const title of new Set(manifest.map(item => item.title))) {
+    const url = new URL('https://catalog.test/api/search');
+    url.searchParams.set('q', title);
+    const response = await worker.fetch(new Request(url, {headers:{'cf-connecting-ip':'192.0.2.3'}}), {});
+    assert.equal(response.status, 200, title);
+    const {items} = await response.json();
+    for (const work of manifest.filter(row => row.title === title)) {
+      assert.ok(items.some(item => item.title === title && item.year === work.year &&
+        item.mediaType === work.mediaType && item.creator === work.creator), title);
+    }
+  }
+});
+
+test('a provider returning other seasons first cannot attach their metadata to the requested season', async t => {
+  const {default: worker} = await import('../dist/server/index.js');
+  t.mock.method(globalThis, 'fetch', async url => {
+    if (new URL(url).hostname !== 'api.themoviedb.org') return new Response(null, {status:503});
+    return Response.json({results:[
+      {id:1, name:'장송의 프리렌', first_air_date:'2023-09-29'},
+      {id:3, name:'장송의 프리렌 시즌 3', first_air_date:'2027-10-01'},
+      {id:2, name:'장송의 프리렌 시즌 2', first_air_date:'2026-01-16'}
+    ].map(row => ({...row,media_type:'tv',genre_ids:[16],original_language:'ja'}))});
+  });
+  const url = new URL('https://catalog.test/api/search');
+  url.searchParams.set('q', '장송의 프리렌 시즌 2');
+  const response = await worker.fetch(new Request(url), {TMDB_READ_TOKEN:'fixture'});
+  const {items,sources} = await response.json();
+  assert.equal(sources.TMDB,'ok');
+  assert.deepEqual(items.map(row => [row.title,row.year]), [['장송의 프리렌 2기',2026]]);
+});
+
 test('stage 5 fixes exactly 100 unique reviewed works', () => {
   assert.equal(manifest.length, 100);
   const identities = new Set(manifest.map(item => `${item.mediaType}:${item.title.normalize('NFKC').toLowerCase()}`));

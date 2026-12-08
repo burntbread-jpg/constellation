@@ -61,10 +61,15 @@ const sameIdentity=(left,right)=>{if(identityFamily(left)!==identityFamily(right
 function canonicalIdentity(item){const aliases=identityAliases(item).sort((a,b)=>a.length-b.length||a.localeCompare(b)),family=identityFamily(item),yearPart=family==='PRINT'?'series':Number(item.year)||'unknown';return`${family.toLowerCase()}:${aliases[0]||searchKey(item.id)}:${yearPart}`}
 function dedupe(items,query=''){const groups=[],qKey=searchKey(seriesBaseTitle(query));for(const item of items){const baseTitle=seriesBaseTitle(item.title),baseKey=searchKey(baseTitle),print=identityFamily(item)==='PRINT',derivative=/리버시|외전|스핀\s*오프|후속편|속편|side\s*story|reversi|4컷\s*만화|팬북|가이드북|캐릭터북|화보집|일러스트집|설정집|소설판/iu.test(baseTitle);if(print&&qKey&&baseKey!==qKey&&baseKey.includes(qKey)&&derivative)continue;const prepared={...item,_baseTitle:baseTitle},group=groups.find(candidate=>candidate.some(existing=>sameIdentity(existing,prepared)));if(group)group.push(prepared);else groups.push([prepared])}return groups.map(group=>{const ranked=[...group].sort((a,b)=>{const score=x=>(x.posterUrl?8:0)+(x.title===x._baseTitle?6:0)-(hasVolumeMarker(x.title)?2:0)+(x.originalTitle?2:0)+(x.source==='AniList'?2:x.source==='TMDB'?1:0);return score(b)-score(a)}),best=ranked[0],print=identityFamily(best)==='PRINT',aliases=[...new Set(group.flatMap(identityAliases))];if(!print)return{...best,canonicalKey:canonicalIdentity(best),identityAliases:aliases};const mangaEvidence=group.some(x=>x.mediaType==='MANGA'||/manga|만화|comic|graphic novel/iu.test([...(x.tags||[]),x.description].join(' ')))||(group.length>=2&&group.some(x=>hasVolumeMarker(x.title))),editionItems=group.filter(x=>x.source!=='Wikipedia'),merged={...best,title:best._baseTitle,mediaType:mangaEvidence?'MANGA':'BOOK',editionCount:Math.max(1,editionItems.length),source:[...new Set(group.map(x=>x.source))].join(' · '),identityAliases:aliases};return{...merged,canonicalKey:canonicalIdentity(merged)}}).map(({_baseTitle,...item})=>item).slice(0,18)}
 async function enrichSeriesCovers(items){return Promise.all(items.map(async item=>{if(item.mediaType!=='MANGA')return item;try{const cover=await wikipediaSeriesCover(item.title);return cover?{...item,posterUrl:cover.posterUrl,artworkSource:cover.source,wikipediaUrl:cover.pageUrl,artworkSelection:'Wikipedia 시리즈 문서의 대표 이미지(1권 표지 우선)'}:item}catch(error){console.error('Wikipedia series cover unavailable',error);return item}}))}
-function reviewedSearchMatches(key, shortQuery) {
+const searchMediaLabels = {영화:'FILM', 소설:'BOOK', 책:'BOOK', 애니:'ANIME', 애니메이션:'ANIME', 만화:'MANGA'};
+const seasonSuffix = /(?:시즌\s*(\d+)|(\d+)\s*기|season\s*(\d+)|第\s*(\d+)\s*期)$/iu;
+function reviewedTitleKey(title) {
+  return referenceKey(String(title || '').trim().replace(seasonSuffix, (_, ko, term, en, ja) => '시즌' + (ko || term || en || ja)));
+}
+function reviewedSearchMatches(key, mediaType, searchableOnly = false) {
   return WORK_REFERENCES.filter(item =>
-    (shortQuery || item.searchable) &&
-    [item.title, ...(item.aliases || [])].some(title => referenceKey(title) === key)
+    (!searchableOnly || item.searchable) && (!mediaType || item.mediaType === mediaType) &&
+    [item.title, item.originalTitle, ...(item.aliases || [])].some(title => reviewedTitleKey(title) === key)
   ).map(item => ({
     ...item,
     id: item.id || `catalog:${canonicalIdentity(item)}`,
@@ -75,12 +80,16 @@ function reviewedSearchMatches(key, shortQuery) {
 }
 async function search(request,env){
   const url = new URL(request.url);
-  const q = (url.searchParams.get('q') || '').trim();
-  const key = referenceKey(q);
+  const query = (url.searchParams.get('q') || '').trim();
+  const qualifier = !WORK_REFERENCES.some(item => referenceKey(item.title) === referenceKey(query)) &&
+    query.match(/(?:\s+|\s*\()(영화|소설|책|애니메이션|애니|만화)\)?$/u);
+  const q = qualifier ? query.slice(0, qualifier.index).trim() : query;
+  const mediaType = qualifier ? searchMediaLabels[qualifier[1]] : null;
+  const key = reviewedTitleKey(q);
   const shortQuery = Array.from(key).length < 2;
-  const reviewed = key ? reviewedSearchMatches(key, shortQuery) : [];
+  const reviewed = key ? reviewedSearchMatches(key, mediaType, !shortQuery && !mediaType) : [];
   const sources = reviewed.length ? {'검수 카탈로그':'ok'} : {};
-  const policy = {query:q, identityPolicy:'exact-title-media-v4', bookPolicy:'published-general-reading-only'};
+  const policy = {query, identityPolicy:'exact-title-media-v4', bookPolicy:'published-general-reading-only'};
   if (shortQuery) return json({items:reviewed, sources, ...policy});
   const providers = [
     ['TMDB',tmdb(q,env)],['Google Books',googleBooks(q,env)],['Open Library',openLibrary(q)],
@@ -93,14 +102,21 @@ async function search(request,env){
     sources[name] = !configured ? 'needs_key' : result.status==='fulfilled' ? 'ok' : 'error';
     return result.status==='fulfilled' ? result.value : [];
   });
-  const external = candidates.filter(item => !reviewed.some(match =>
+  const season = q.match(seasonSuffix)?.slice(1).find(Boolean);
+  const external = candidates.filter(item => (!season || [item.title,item.originalTitle].some(title =>
+    title?.trim().match(seasonSuffix)?.slice(1).includes(season))) && !reviewed.some(match =>
     match.id === item.id ||
     (match.mediaType === item.mediaType &&
       (!item.year || +match.year === +item.year) &&
-      [item.title,item.originalTitle].some(title => match.identityAliases.includes(referenceKey(title))))
+      [item.title,item.originalTitle].some(title => title &&
+        [match.title,match.originalTitle,...(match.aliases || [])].some(alias => alias && reviewedTitleKey(alias) === reviewedTitleKey(title))))
   ));
   const ranked = sortSearchResults((await enrichSeriesCovers(dedupe(rankSearchResults(external,q),q))).filter(isPublishedBook),q);
-  const items = [...reviewed,...ranked].slice(0,18);
+  const items = [...reviewed,...ranked.filter(item => !mediaType || item.mediaType === mediaType)].slice(0,18);
+  if (!items.length && key) {
+    items.push(...reviewedSearchMatches(key, mediaType).slice(0,18));
+    if (items.length) sources['검수 카탈로그'] = 'ok';
+  }
   await persistCatalogWorks(env,items);
   return json({items,sources,...policy});
 }
