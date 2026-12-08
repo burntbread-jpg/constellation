@@ -276,6 +276,10 @@ async function localAiCandidate(work,env,actor='shared',controlText='',reviewTim
         model:config.model,
         temperature:.55,
         max_tokens:720,
+        ...(config.model === '@cf/google/gemma-4-26b-a4b-it' ? {
+          response_format:{type:'json_object'},
+          chat_template_kwargs:{enable_thinking:false}
+        } : {}),
         messages:[
           {role:'system',content:'너는 한 사람의 취향에 맞춘 한국어 작품 추천 카피 편집자다. 공개 작품 정보만 사용하고 사고 과정 없이 유효한 JSON 객체 하나만 반환한다. 오염된 21건을 제외한 누적 120건의 블라인드 평가에서 확인된 취향 규칙을 따른다. (1) 줄거리 요약 대신 작품을 단번에 알아보게 하는 구체적인 사물·공간·행동 하나를 닻으로 고른다. (2) 닻과 핵심 갈등을 직관적인 역설·대조 하나로만 연결한다. (3) 처음 보는 사람의 호기심을 자극하되 도입부와 핵심 설정만 쓰고 후반 사건·죽음·반전·최종 동맹은 밝히지 않는다. (4) 제공된 work 메타데이터 밖의 인물·사물·색·장소·관계를 절대 만들지 않는다. 각 후보의 anchorEvidence에는 work의 title, description, tags 중 실제로 연속해 등장하는 2~12자의 근거 구절을 그대로 복사한다. 근거가 없으면 그 후보를 만들지 않는다. (5) 쉬운 말과 강한 동사를 쓰고 현학적 용어와 추상어 나열을 버린다. (6) "마주한다", "과정을 보여준다", "여정을 그린다", "찾아간다", "탐구한다", "정체성을 찾는다", "경계를 묻는다"를 쓰지 않는다. (7) 예문의 명사와 동사를 복제하지 말고 구조만 참고한다. 서로 다른 닻과 문장 구조를 가진 후보 3개를 만든다. 각 intro는 마침표가 중간에 없는 22~90자의 한국어 단문이며 정확히 "작품."으로 끝난다. "작품. 작품."처럼 중복 종결하지 않는다. 비유와 주제는 각각 하나만 쓴다. tags는 허용 목록에서 3~8개 선택한다.'},
           {role:'user',content:`/no_think\n${JSON.stringify({work:publicWork,approvedExamples:approvedEditorialExamples(work),allowedTags:LEXICON.map(([tag])=>tag),output:{candidates:[{intro:'string',anchorEvidence:'work에 실제로 있는 2~12자 구절',angle:'concrete-anchor|intuitive-reversal|plain-hook'}],tags:[{tag:'string',score:.5}]}})}`}
@@ -379,8 +383,8 @@ async function aiEditorialAbGuarded(request,env){
   if(run.created_by!==reviewer.id)return json({error:'이 개인 검수는 시작한 사람만 계속할 수 있습니다.'},403);
   const config=localAiConfig(env);
   if(!config.enabled)return json({error:'무료 AI 모델이 연결되지 않았습니다. 운영 설정을 먼저 확인해 주세요.',reason:config.reason},409);
-  let candidates=await supabase(env,`ai_editorial_ab_items?run_id=eq.${run.id}&select=*&order=id.asc`);const retryable=new Set(['pending','unavailable','provider_error','timeout','usage_limited','invalid_json','duplicate_control','quality_gate_rejected']),isRetryable=item=>!item.candidate_text&&(retryable.has(item.candidate_outcome)||String(item.candidate_outcome||'').startsWith('config_')||String(item.candidate_outcome||'').startsWith('provider_'));let pending=(candidates||[]).filter(isRetryable).slice(0,5),appended=[];
-  if(pending.length<5 && !fixedEditorialCohort(run)){appended=await appendAiEditorialAbItems(env,run,candidates||[],5-pending.length);candidates=[...(candidates||[]),...appended];pending=(candidates||[]).filter(isRetryable).slice(0,5)}
+  let candidates=await supabase(env,`ai_editorial_ab_items?run_id=eq.${run.id}&select=*&order=id.asc`);const retryable=new Set(['pending','unavailable','provider_error','timeout','usage_limited','invalid_json','duplicate_control','quality_gate_rejected']),isRetryable=item=>!item.candidate_text&&(retryable.has(item.candidate_outcome)||String(item.candidate_outcome||'').startsWith('config_')||String(item.candidate_outcome||'').startsWith('provider_'));const nextBatch = rows => rows.filter(isRetryable).sort((a,b)=>String(a.generated_at||'').localeCompare(String(b.generated_at||''))).slice(0,5);let pending=nextBatch(candidates||[]),appended=[];
+  if(pending.length<5 && !fixedEditorialCohort(run)){appended=await appendAiEditorialAbItems(env,run,candidates||[],5-pending.length);candidates=[...(candidates||[]),...appended];pending=nextBatch(candidates||[])}
   const results=await Promise.all(pending.map(async item=>{
     const candidate=await localAiCandidate(normalizeWork(item.work_json),env,reviewer.id,item.control_text,25000);
     const reviewText=candidate?.intro||null;
