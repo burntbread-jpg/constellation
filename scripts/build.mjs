@@ -29,7 +29,7 @@ export const bundles = {
 
 export async function compose(parts) {
   return `${(await Promise.all(parts.map(file => readFile(join(root, file), 'utf8'))))
-    .map(source => source.trimEnd())
+    .map(source => source.replace(/\r\n/g, '\n').trimEnd())
     .join('\n')}\n`;
 }
 

@@ -114,7 +114,7 @@ function loadOperationalStyles() {
 async function openMetadataReview(){const dialog=$('#metadataReviewDialog');dialog.showModal();loadOperationalStyles();await loadAiEditorialAbModule();await loadAiEditorialAb();void Promise.allSettled([loadOperationalHealth(),loadRecommendationMetrics(),loadAiAssistStatus(),loadMetadataReviewQueue(),loadMetadataChangeHistory(),loadMetadataQuality(),loadDuplicateCandidates(),loadIdentityExceptions(),loadDuplicateMergeHistory()]);scheduleOperationalHealth()}
 async function searchMetadata(w){const queries=[w.originalTitle,w.title].filter((value,index,list)=>value&&list.indexOf(value)===index),responses=await Promise.allSettled(queries.map(query=>fetch(`/api/search?q=${encodeURIComponent(query)}`).then(async response=>{const data=await response.json();if(!response.ok)throw new Error('metadata');return data.items||[]}))),items=responses.flatMap(result=>result.status==='fulfilled'?result.value:[]);return bestMetadataMatch(items,w)}
 async function resolveWorkMetadata(id,w){if(w.year||w._metadataResolving||w._metadataResolved)return;w._metadataResolving=true;try{const matched=await searchMetadata(w);works[id]=matched?{...w,...matched,id,title:w.title||matched.title,creator:w.creator&&w.creator!=='작자 미상'?w.creator:matched.creator,_metadataResolved:true,_metadataResolving:false}:{...w,_metadataResolved:true,_metadataResolving:false};if(current===id)renderWork()}catch{works[id]={...w,_metadataResolved:true,_metadataResolving:false};if(current===id)$('#workYear').textContent='연도 정보 확인 불가'}}
-async function loadArtwork(id,w){if(w._artworkLoaded||w.mediaType==='GAME'&&w.posterUrl)return;if(artworkCache.has(id)){await artworkCache.get(id);return}const params=new URLSearchParams({title:w.title||'',originalTitle:w.originalTitle||'',creator:w.creator||'',mediaType:w.type||w.mediaType||'OTHER',externalId:w.externalId||''}),job=fetch(`/api/artwork?${params}`).then(async r=>{const data=await r.json();if(!r.ok)throw new Error(data.error||'artwork');works[id]._artworkLoaded=true;if(data.posterUrl){works[id].posterUrl=data.posterUrl;works[id].artwork={source:data.source,kind:data.kind,selection:data.selection,publisher:data.publisher||null,isbn:data.isbn||null,alternatives:data.alternatives||[]};if(current===id)paintPoster(works[id])}return data}).catch(()=>{works[id]._artworkLoaded=true;return null});artworkCache.set(id,job);await job}
+async function loadArtwork(id,w){if(w.reviewedPosterUrl && w.posterUrl === w.reviewedPosterUrl || w._artworkLoaded || w.mediaType==='GAME'&&w.posterUrl)return;if(artworkCache.has(id)){await artworkCache.get(id);return}const params=new URLSearchParams({title:w.title||'',originalTitle:w.originalTitle||'',creator:w.creator||'',mediaType:w.type||w.mediaType||'OTHER',externalId:w.externalId||''}),job=fetch(`/api/artwork?${params}`).then(async r=>{const data=await r.json();if(!r.ok)throw new Error(data.error||'artwork');works[id]._artworkLoaded=true;if(data.posterUrl && !works[id].reviewedPosterUrl){works[id].posterUrl=data.posterUrl;works[id].artwork={source:data.source,kind:data.kind,selection:data.selection,publisher:data.publisher||null,isbn:data.isbn||null,alternatives:data.alternatives||[]};if(current===id)paintPoster(works[id])}return data}).catch(()=>{works[id]._artworkLoaded=true;return null});artworkCache.set(id,job);await job}
 function paintPosterOrbit(work) {
   const picks = $$('.quick-picks [data-work]').map(button => button.dataset.work).filter(id => id !== current);
   $('.nebula-featured').setAttribute('aria-label', `${work.title} 작품 정보`);
@@ -140,7 +140,13 @@ function paintDetailPoster(w, poster) {
   image.alt = `${w.title} 대표 이미지`;
   if (image.getAttribute('src') === (poster || null)) return;
   image.hidden = !poster;
-  image.onerror = () => { image.hidden = true; };
+  image.onerror = () => {
+    image.hidden = true;
+    if (w.reviewedPosterUrl && w.posterUrl === w.reviewedPosterUrl && works[current] === w) {
+      w.reviewedPosterUrl = null;
+      loadArtwork(current, w);
+    }
+  };
   if (poster) image.src = poster;
   else image.removeAttribute('src');
 }
