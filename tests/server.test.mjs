@@ -1031,6 +1031,11 @@ test('A/B generation never exposes a quality-gate rejected draft', async () => {
   await worker.fetch(new Request('https://site.test/api/ai-editorial-ab',{method:'POST',headers:reviewerHeaders,body:JSON.stringify({action:'start'})}),reviewerEnv);
   const generated=await worker.fetch(new Request('https://site.test/api/ai-editorial-ab',{method:'POST',headers:reviewerHeaders,body:JSON.stringify({action:'generate'})}),reviewerEnv),data=await generated.json();
   assert.equal(generated.status,200);assert.equal(data.lastGeneration.accepted,0);assert.equal(state.aiAbItems.filter(item=>item.candidate_text).length,0);assert.equal(data.items.length,0);
+  assert.equal(data.lastGeneration.outcomes.quality_gate_rejected,5);
+  const request=state.localAiCalls[0].messages.find(message=>message.role==='user');
+  const metadata=JSON.parse(request.content.replace(/^\/no_think\s*/,'' )).work;
+  assert.equal(metadata.mediaType,'ANIME');
+  assert.equal(metadata.year,1995);
 });
 
 test('40-work personal blinded review uses one creator and a three-point scale', async () => {

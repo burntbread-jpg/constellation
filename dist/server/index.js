@@ -286,7 +286,7 @@ function validateLocalAiTags(value){const allowed=new Map(LEXICON.map(([tag,cate
 async function localAiCandidate(work,env,actor='shared',controlText='',reviewTimeoutMs=null){
   const config=localAiConfig(env);
   if(!config.enabled)return{intro:null,tags:[],model:config.model,outcome:`config_${config.reason}`};
-  const publicWork=localAiPublicWork(work),cacheKey=`${EDITORIAL_PROMPT_VERSION}:${config.model}:${stableHash(JSON.stringify(publicWork))}:${stableHash(controlText)}`;
+  const publicWork=localAiPublicWork(work),cacheKey=`${EDITORIAL_PROMPT_VERSION}:${reviewTimeoutMs?'review':'site'}:${config.model}:${stableHash(JSON.stringify(publicWork))}:${stableHash(controlText)}`;
   if(LOCAL_AI_CACHE.has(cacheKey))return LOCAL_AI_CACHE.get(cacheKey);
   const task=(async()=>{
     try{
@@ -305,13 +305,26 @@ async function localAiCandidate(work,env,actor='shared',controlText='',reviewTim
           {role:'user',content:`/no_think\n${JSON.stringify({work:publicWork,approvedExamples:approvedEditorialExamples(work),allowedTags:LEXICON.map(([tag])=>tag),output:{candidates:[{intro:'string',anchorEvidence:'description에 실제로 있고 문구에 드러나는 구체적인 2~12자 구절',angle:'concrete-anchor|intuitive-reversal|plain-hook'}],tags:[{tag:'string',score:.5}]}})}`}
         ]
       };
+      if(reviewTimeoutMs){
+        requestBody.messages[0].content=[
+          '공개 작품 소개로 한국어 추천 문구를 쓴다. JSON 객체 하나에 candidates 배열을 반환한다.',
+          '후보 세 개마다 description에서 구체적인 명사 한 단어를 그대로 골라 anchorEvidence에 넣고, 그 단어를 intro에도 그대로 쓴다.',
+          '도입부의 사물이나 행동 하나로 작품의 대조나 대가를 보여준다. 줄거리 요약, 추상어, 지어낸 사실, 결말과 반전을 피한다.',
+          '예문의 표현은 베끼지 않는다. 쉬운 말과 강한 동사로 22~90자 한 문장을 쓰고 정확히 “작품.”으로 끝낸다.',
+          '대조가 흐리면 ‘A 대신 B’, ‘A일수록 B’, ‘A조차 B’ 중 맞는 구조를 사용한다.'
+        ].join(' ');
+        const payload=JSON.parse(requestBody.messages[1].content.slice('/no_think\n'.length));
+        delete payload.allowedTags;
+        delete payload.output.tags;
+        delete payload.output.candidates[0].angle;
+        requestBody.messages[1].content='/no_think\n'+JSON.stringify(payload);
+      }
       const signal=reviewTimeoutMs?AbortSignal.timeout(reviewTimeoutMs):AbortSignal.timeout(8000);
       let response=await fetch(config.endpoint,{method:'POST',headers:{'content-type':'application/json',...(env.LOCAL_AI_BEARER_TOKEN?{authorization:`Bearer ${env.LOCAL_AI_BEARER_TOKEN}`}:{})},body:JSON.stringify(requestBody),signal});
       if(!response.ok)return{intro:null,tags:[],model:config.model,outcome:`provider_${response.status}`};
       let data=await response.json(),parsed=parseLocalAiJson(data?.choices?.[0]?.message?.content);
-      if(!parsed)return{intro:null,reviewIntro:null,tags:[],model:config.model,outcome:'invalid_json'};
-      let selection=selectLocalAiIntro(parsed,work,controlText);
-      if(selection.allRejected){
+      let selection=parsed?selectLocalAiIntro(parsed,work,controlText):null;
+      if(selection?.allRejected || (reviewTimeoutMs && !selection?.intro)){
         const retryBody={...requestBody,temperature:.35,messages:[...requestBody.messages,{role:'assistant',content:JSON.stringify(parsed)},{role:'user',content:'방금 후보는 근거·단문 형식·스포일러·기준 문구 독창성 검사에서 모두 탈락했다. work에 실제로 적힌 서로 다른 anchorEvidence를 정확히 복사하고, 중간 마침표 없이 정확히 "작품."으로 끝나는 새 후보 3개를 작성하라. 장면 줄거리나 마주하는·충돌하는 대신 구체적인 장면에서 하나의 의외의 대가가 드러나게 쓰고 JSON만 반환하라.'}]};
         response=await fetch(config.endpoint,{method:'POST',headers:{'content-type':'application/json',...(env.LOCAL_AI_BEARER_TOKEN?{authorization:`Bearer ${env.LOCAL_AI_BEARER_TOKEN}`}:{})},body:JSON.stringify(retryBody),signal:reviewTimeoutMs?signal:AbortSignal.timeout(8000)});
         if(!response.ok)return{intro:null,reviewIntro:null,tags:[],model:config.model,outcome:`provider_${response.status}`};
@@ -319,6 +332,7 @@ async function localAiCandidate(work,env,actor='shared',controlText='',reviewTim
         if(!parsed)return{intro:null,reviewIntro:null,tags:[],model:config.model,outcome:'invalid_json'};
         selection=selectLocalAiIntro(parsed,work,controlText);
       }
+      if(!parsed)return{intro:null,reviewIntro:null,tags:[],model:config.model,outcome:'invalid_json'};
       const{intro,reviewIntro}=selection,tags=validateLocalAiTags(parsed.tags);
       if(selection.allRejected)return{intro:null,reviewIntro:null,tags,model:config.model,outcome:'quality_gate_rejected'};
       if(!intro&&tags.length<3)return{intro:null,reviewIntro,tags:[],model:config.model,outcome:'quality_gate_rejected'};
@@ -408,14 +422,24 @@ async function aiEditorialAbGuarded(request,env){
   let candidates=await supabase(env,`ai_editorial_ab_items?run_id=eq.${run.id}&select=*&order=id.asc`);const retryable=new Set(['pending','unavailable','provider_error','timeout','usage_limited','invalid_json','duplicate_control','quality_gate_rejected']),isRetryable=item=>!item.candidate_text&&(retryable.has(item.candidate_outcome)||String(item.candidate_outcome||'').startsWith('config_')||String(item.candidate_outcome||'').startsWith('provider_'));const nextBatch = rows => rows.filter(isRetryable).sort((a,b)=>String(a.generated_at||'').localeCompare(String(b.generated_at||''))).slice(0,5);let pending=nextBatch(candidates||[]),appended=[];
   if(pending.length<5 && !fixedEditorialCohort(run)){appended=await appendAiEditorialAbItems(env,run,candidates||[],5-pending.length);candidates=[...(candidates||[]),...appended];pending=nextBatch(candidates||[])}
   const results=await Promise.all(pending.map(async item=>{
-    const candidate=await localAiCandidate(normalizeWork(item.work_json),env,reviewer.id,item.control_text,25000);
+    const source=item.work_json||{};
+    const work=normalizeWork({...source,mediaType:source.mediaType||source.media_type||item.media_type,
+      year:source.year??source.release_year,originalTitle:source.originalTitle||source.original_title});
+    const candidate=await localAiCandidate(work,env,reviewer.id,item.control_text,16000);
     const reviewText=candidate?.intro||null;
-    await supabase(env,`ai_editorial_ab_items?id=eq.${item.id}&candidate_text=is.null`,{method:'PATCH',prefer:'return=minimal',body:{candidate_text:reviewText,candidate_outcome:candidate?.outcome||'unavailable',machine_pass:Boolean(candidate?.intro),generated_at:new Date().toISOString()}});
-    return Boolean(reviewText);
+    const outcome=reviewText?'accepted':candidate?.outcome==='tags_only'?'quality_gate_rejected':candidate?.outcome||'unavailable';
+    await supabase(env,`ai_editorial_ab_items?id=eq.${item.id}&candidate_text=is.null`,{method:'PATCH',prefer:'return=minimal',body:{candidate_text:reviewText,candidate_outcome:outcome,machine_pass:Boolean(reviewText),generated_at:new Date().toISOString()}});
+    const quota=candidate?.usage;
+    return {outcome,retryAt:outcome==='usage_limited'?(quota.daily||quota.hourly)?.resetAt:null};
   }));
   if(pending.length)await supabase(env,`ai_editorial_ab_runs?id=eq.${run.id}`,{method:'PATCH',prefer:'return=minimal',body:{...(run.status==='promoted'?{}:{status:'reviewing'}),model:config.model,updated_at:new Date().toISOString()}});
   const snapshot=await aiEditorialAbSnapshot(env,reviewer);
-  return json({...snapshot,lastGeneration:{attempted:pending.length,appended:appended.length,accepted:results.filter(Boolean).length,failed:results.filter(value=>!value).length,exhausted:pending.length===0}});
+  const outcomes=Object.create(null);
+  for(const {outcome} of results)outcomes[outcome]=(outcomes[outcome]||0)+1;
+  const accepted=outcomes.accepted||0;
+  const retryAt=results.map(result=>result.retryAt).filter(Boolean).sort().at(-1)||null;
+  return json({...snapshot,lastGeneration:{attempted:pending.length,appended:appended.length,accepted,
+    failed:results.length-accepted,outcomes,retryAt,exhausted:pending.length===0}});
 }
 async function localAiStatus(request,env){if(!await currentUser(request))return json({error:'로그인이 필요합니다.'},401);if(!metadataReviewer(request,env))return json({error:'검수 권한이 없습니다.'},403);const config=localAiConfig(env),usageLimits=localAiUsagePolicy(env),defaultEnabled=await aiEditorialDefaultEnabled(env);return json({enabled:config.enabled,defaultEnabled,configured:config.configured,model:config.model,reason:config.reason,promptVersion:EDITORIAL_PROMPT_VERSION,personalCalibration:{baselineReviews:120,excludedContaminatedReviews:21,approvedThreeStarLines:48,preferenceOwner:'single-reviewer',rules:['verified-creative-works-only','canonical-work-deduplication','metadata-grounded-anchor','work-specific-anchor','single-intuitive-reversal','three-candidate-rerank','essence-not-synopsis','plain-language','factual-only','spoiler-free','control-novelty']},guardrails:{zeroCostOnly:true,meteredProvidersBlocked:true,personalDataSent:false,publicMetadataOnly:true,deterministicFallback:true,timeoutMs:8000,qualityGate:config.qualityGate,promotionGate:{sampleSize:40,minReviewsPerWork:1,minReviewers:1,personalCalibration:true,minPassRate:.8,maxSpoilers:0,minPreferenceUplift:.05},usageLimits:{dailyService:usageLimits.daily,hourlyPerUser:usageLimits.hourly}},fallbackEngine:config.fallbackEngine})}
 async function persistCatalogWorks(env,items){if(!dbReady(env)||!items?.length)return 0;const unique=new Map;for(const candidate of items.slice(0,80)){if(!isPublishedBook(candidate))continue;const work=normalizeWork(candidate);if(!work.id||!work.title||unique.has(work.id))continue;const analysis=analyzeTaste(work,'',5),editorialIntro=work.editorial_intro||editorialLine(work,analysis),catalogStatus=work.source==='Taste Constellation'?'curated':'candidate';unique.set(work.id,{...work,editorial_intro:editorialIntro,catalog_status:catalogStatus,taste_analysis:analysis,taste_vector:tasteVector(analysis.tags)})}const payload=[...unique.values()];if(!payload.length)return 0;try{return Number(await supabase(env,'rpc/upsert_work_catalog',{method:'POST',body:{p_works:payload}}))||payload.length}catch(error){console.error('Work catalog indexing unavailable',error);return 0}}
