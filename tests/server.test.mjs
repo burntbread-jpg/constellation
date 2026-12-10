@@ -576,7 +576,12 @@ test('health reports free providers and configured persistence', async () => {
   const verified=await worker.fetch(new Request('https://site.test/api/archive',{headers:{authorization:'Bearer valid-test-token'}}),secureEnv);
   assert.equal(verified.status,200);assert.deepEqual((await verified.json()).items,[]);
   const session=await worker.fetch(new Request('https://site.test/api/auth-session',{headers:{authorization:'Bearer valid-test-token'}}),secureEnv);
-  assert.equal(session.status,200);assert.deepEqual((await session.json()).user,{id:userId,email:'reader@example.com'});
+  assert.equal(session.status,200);assert.deepEqual(await session.json(),{user:{id:userId,email:'reader@example.com'},canReview:false});
+  const reviewerEnv={...secureEnv,METADATA_REVIEWER_IDS:userId};
+  const reviewerSession=await worker.fetch(new Request('https://site.test/api/auth-session',{headers:{authorization:'Bearer valid-test-token'}}),reviewerEnv);
+  assert.equal((await reviewerSession.json()).canReview,true);
+  const forgedSession=await worker.fetch(new Request('https://site.test/api/auth-session',{headers}),reviewerEnv);
+  assert.equal(forgedSession.status,401);
 });
 
 test('deep health verifies Supabase and pgvector without exposing it publicly', async () => {

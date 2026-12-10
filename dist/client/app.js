@@ -1,6 +1,7 @@
 const AUTH_STORAGE_KEY='taste-constellation.supabase-session.v1';
 const nativeFetch=window.fetch.bind(window);
 let authConfig=null,authSession=null,authUser=null,authReadyPromise=null;
+let canReviewMetadata=false;
 
 function readStoredAuth(){try{return JSON.parse(localStorage.getItem(AUTH_STORAGE_KEY)||'null')}catch{return null}}
 function writeStoredAuth(session){authSession=session?.access_token?session:null;if(authSession)localStorage.setItem(AUTH_STORAGE_KEY,JSON.stringify(authSession));else localStorage.removeItem(AUTH_STORAGE_KEY)}
@@ -20,7 +21,20 @@ async function authenticatedFetch(input,init={}){const url=typeof input==='strin
 window.fetch=authenticatedFetch;
 
 function renderAuthState(){const button=document.querySelector('#authButton'),label=document.querySelector('#authLabel');if(!button)return;button.hidden=false;button.dataset.signedIn=authUser?'true':'false';label.textContent=authUser?.email||'로그인';button.title=authUser?`${authUser.email} · 로그아웃`:'로그인'}
-async function loadAuthUser(){const token=await validAccessToken();if(!token){authUser=null;renderAuthState();return null}const response=await authenticatedFetch('/api/auth-session');if(!response.ok){if(response.status===401)writeStoredAuth(null);authUser=null}else authUser=(await response.json()).user;renderAuthState();return authUser}
+function renderMetadataAccess(){
+  document.querySelector('#metadataReviewBtn').hidden = !authUser || !canReviewMetadata;
+}
+async function loadAuthUser(){
+  const token=await validAccessToken();
+  const response=token?await authenticatedFetch('/api/auth-session'):null;
+  if(response?.status===401)writeStoredAuth(null);
+  const session=response?.ok?await response.json():null;
+  authUser=session?.user||null;
+  canReviewMetadata=session?.canReview===true;
+  renderAuthState();
+  renderMetadataAccess();
+  return authUser;
+}
 async function initializeAuth(){if(authReadyPromise)return authReadyPromise;authReadyPromise=(async()=>{authSession=readStoredAuth();await exchangeGoogleCallback().catch(error=>toast(error.message));await loadAuthConfig();await loadAuthUser();return authUser})().catch(error=>{console.error('Auth initialization failed',error);renderAuthState();return null});return authReadyPromise}
 async function requestEmailCode(email){
   const config=await loadAuthConfig();
@@ -38,7 +52,7 @@ async function verifyEmailCode(email,code){
   if(!response.ok||!session?.access_token)throw new Error('코드가 맞지 않거나 만료됐어요. 가장 최근 코드로 다시 시도해 주세요.');
   writeStoredAuth({...session,expires_at:session.expires_at||Math.floor(Date.now()/1000)+(Number(session.expires_in)||3600)});
 }
-async function signOut(){const config=await loadAuthConfig(),token=authSession?.access_token;writeStoredAuth(null);authUser=null;renderAuthState();if(token)await nativeFetch(`${config.supabaseUrl}/auth/v1/logout`,{method:'POST',headers:{apikey:config.publishableKey,authorization:`Bearer ${token}`}}).catch(()=>{});archive=[];archiveReady=false;archiveError='로그인이 필요합니다.';document.querySelector('#archiveCount').textContent='0';renderWork();}
+async function signOut(){const config=await loadAuthConfig(),token=authSession?.access_token;writeStoredAuth(null);authUser=null;canReviewMetadata=false;renderAuthState();renderMetadataAccess();if(token)await nativeFetch(`${config.supabaseUrl}/auth/v1/logout`,{method:'POST',headers:{apikey:config.publishableKey,authorization:`Bearer ${token}`}}).catch(()=>{});archive=[];archiveReady=false;archiveError='로그인이 필요합니다.';document.querySelector('#archiveCount').textContent='0';renderWork();}
 function openAuthDialog(){
   if(authUser){if(confirm(`${authUser.email} 계정에서 로그아웃할까요?`))signOut().then(()=>toast('로그아웃했습니다.'));return}
   document.querySelector('#authDialog').showModal();
@@ -146,7 +160,7 @@ const metadataStatusLabels={pending:'검토 대기',accepted:'승인·반영',re
 const metadataEvidenceLabels={official:'제작사·작가 공식 자료',publisher:'출판사',award_body:'시상 기관',authority_database:'공공·전문 데이터베이스',reference:'언론·참고 자료',other:'기타'};
 const metadataSourceLink=item=>safeUrl(item.source_url)?`<a class="metadata-source-link" href="${esc(safeUrl(item.source_url))}" target="_blank" rel="noopener noreferrer nofollow">${esc(metadataEvidenceLabels[item.evidence_type]||'근거 출처')} ↗</a>`:'';
 async function loadMyMetadataReports(){const list=$('#myMetadataReports');list.innerHTML='<p class="review-empty">처리 내역을 불러오고 있어요.</p>';try{const r=await fetch('/api/my-metadata-reports'),data=await r.json();if(r.status===401){list.innerHTML='<p class="review-empty">로그인하면 내가 보낸 수정 제안과 처리 결과를 확인할 수 있어요.</p>';return}if(!r.ok)throw new Error(data.error||'처리 내역을 불러오지 못했습니다.');list.innerHTML=data.items.length?data.items.map(item=>`<article class="my-metadata-report"><header><strong>${esc(item.work_title)}</strong><span class="report-status ${esc(item.status)}">${esc(metadataStatusLabels[item.status]||item.status)}</span></header><p>${esc(metadataIssueLabels[item.issue_type]||item.issue_type)} · ${new Date(item.created_at).toLocaleDateString('ko-KR')}</p><dl><dt>제안</dt><dd>${esc(item.suggested_value||item.note||'직접 확인 요청')}</dd>${item.source_url?`<dt>근거</dt><dd>${metadataSourceLink(item)}</dd>`:''}${item.resolution_note?`<dt>검수 답변</dt><dd>${esc(item.resolution_note)}</dd>`:''}</dl></article>`).join(''):'<p class="review-empty">아직 보낸 수정 제안이 없습니다.</p>'}catch(error){list.innerHTML=`<p class="review-empty">${esc(error.message)}</p>`}}
-async function loadMetadataReviewQueue(open=false){try{const r=await fetch('/api/metadata-reports'),data=await r.json();if(r.status===403||r.status===401)return;if(!r.ok)throw new Error(data.error||'검수 목록을 불러오지 못했습니다.');$('#metadataReviewBtn').hidden=false;$('#metadataReviewCount').textContent=data.count||0;$('#metadataReviewList').innerHTML=data.items.length?data.items.map(item=>`<article class="metadata-review-item" data-report-id="${item.id}"><header><strong>${esc(item.work_title)}</strong><span>${esc(metadataIssueLabels[item.issue_type]||item.issue_type)}</span></header>${item.related_count>1?`<p class="metadata-review-group ${item.alternative_count>1?'has-conflict':''}">같은 작품·항목 ${item.related_count}건 · ${item.alternative_count>1?`서로 다른 제안 ${item.alternative_count}종`:'동일 제안'}</p>`:''}<dl><dt>현재</dt><dd>${esc(item.current_value||'정보 없음')}</dd><dt>제안</dt><dd>${esc(item.suggested_value||'직접 확인 필요')}</dd>${item.source_url?`<dt>근거</dt><dd>${metadataSourceLink(item)}</dd>`:''}</dl>${item.note?`<p>${esc(item.note)}</p>`:''}<label>검수 메모<input data-resolution-note maxlength="2000" placeholder="승인·반려 근거(선택)" /></label><div><button type="button" data-review-decision="rejected">반려</button><button type="button" data-review-decision="accepted">승인·반영</button></div></article>`).join(''):'<p class="review-empty">대기 중인 수정 제안이 없습니다.</p>';if(open)$('#metadataReviewDialog').showModal()}catch(error){if(open)toast(error.message)}}
+async function loadMetadataReviewQueue(open=false){try{const r=await fetch('/api/metadata-reports'),data=await r.json();if(r.status===403||r.status===401)return;if(!r.ok)throw new Error(data.error||'검수 목록을 불러오지 못했습니다.');$('#metadataReviewCount').textContent=data.count||0;$('#metadataReviewList').innerHTML=data.items.length?data.items.map(item=>`<article class="metadata-review-item" data-report-id="${item.id}"><header><strong>${esc(item.work_title)}</strong><span>${esc(metadataIssueLabels[item.issue_type]||item.issue_type)}</span></header>${item.related_count>1?`<p class="metadata-review-group ${item.alternative_count>1?'has-conflict':''}">같은 작품·항목 ${item.related_count}건 · ${item.alternative_count>1?`서로 다른 제안 ${item.alternative_count}종`:'동일 제안'}</p>`:''}<dl><dt>현재</dt><dd>${esc(item.current_value||'정보 없음')}</dd><dt>제안</dt><dd>${esc(item.suggested_value||'직접 확인 필요')}</dd>${item.source_url?`<dt>근거</dt><dd>${metadataSourceLink(item)}</dd>`:''}</dl>${item.note?`<p>${esc(item.note)}</p>`:''}<label>검수 메모<input data-resolution-note maxlength="2000" placeholder="승인·반려 근거(선택)" /></label><div><button type="button" data-review-decision="rejected">반려</button><button type="button" data-review-decision="accepted">승인·반영</button></div></article>`).join(''):'<p class="review-empty">대기 중인 수정 제안이 없습니다.</p>';if(open)$('#metadataReviewDialog').showModal()}catch(error){if(open)toast(error.message)}}
 let operationsHealthTimer=null;
 const providerHealthLabels={openLibrary:'OPEN LIBRARY',aniList:'ANILIST',tmdb:'TMDB',googleBooks:'GOOGLE BOOKS'};
 const healthAlertLabels={service_degraded:'서비스 장애',sustained_warning:'지속 경고',recovered:'정상 복구'};
@@ -414,6 +428,9 @@ $$('[data-orbit-pick]').forEach(button => {
     $('#orbitStatus').textContent = `${works[id].title} 선택됨`;
   });
 });
-$('#archiveCount').textContent='…';renderWork();initializeAuth().finally(loadArchive);
-loadMetadataReviewQueue();
+$('#archiveCount').textContent='…';renderWork();
+initializeAuth().then(()=>{
+  void loadArchive();
+  if(canReviewMetadata)void loadMetadataReviewQueue();
+});
 enableAppShell();

@@ -125,7 +125,7 @@ test('Google OAuth exchanges a PKCE code and keeps the existing API session cont
   }));
   await page.route('**/api/auth-session', route => {
     expect(route.request().headers().authorization).toBe('Bearer valid-test-session');
-    return route.fulfill({json:{user:{email:'reader@example.test'}}});
+    return route.fulfill({json:{user:{email:'reader@example.test'},canReview:true}});
   });
   await page.route('**/mock-supabase/auth/v1/settings', route => route.fulfill({json:{external:{google:true}}}));
   await page.route('**/mock-supabase/auth/v1/authorize?*', route => {
@@ -149,6 +149,7 @@ test('Google OAuth exchanges a PKCE code and keeps the existing API session cont
   await expect(page.locator('#authEmail')).toBeHidden();
   await page.getByRole('button',{name:'Google로 로그인'}).click();
   await expect(page.locator('#authButton')).toHaveText('reader@example.test');
+  await expect(page.getByRole('button',{name:/관리 설정/})).toBeVisible();
   await expect(page).toHaveURL(origin+'/');
   const session = await page.evaluate(()=>localStorage.getItem('taste-constellation.supabase-session.v1'));
   expect(session).not.toContain('discard-me');

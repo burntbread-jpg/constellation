@@ -74,6 +74,9 @@ $$('[data-orbit-pick]').forEach(button => {
     $('#orbitStatus').textContent = `${works[id].title} 선택됨`;
   });
 });
-$('#archiveCount').textContent='…';renderWork();initializeAuth().finally(loadArchive);
-loadMetadataReviewQueue();
+$('#archiveCount').textContent='…';renderWork();
+initializeAuth().then(()=>{
+  void loadArchive();
+  if(canReviewMetadata)void loadMetadataReviewQueue();
+});
 enableAppShell();
