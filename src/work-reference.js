@@ -9,10 +9,12 @@ function withWorkReference(work, references) {
   const creator = referenceKey(work.creator);
   const matched = references.filter(item =>
     (item.mediaType === media || (media === 'OTHER' && item.mediaType === 'GAME')) &&
-    (year ? year === item.year : creator && creator === referenceKey(item.creator)) &&
+    (year === item.year || ((!year || media==='BOOK' || media==='MANGA') && creator && creator === referenceKey(item.creator))) &&
     [item.title, ...(item.aliases || [])].some(title => titles.includes(referenceKey(title))));
   if (matched.length !== 1) return work;
   const item = matched[0];
+  if(item.edited)work={...work,editorialIntro:item.editorialIntro,quote:null};
+  if(!item.posterUrl)return work;
   return {
     ...work,
     mediaType: item.mediaType,

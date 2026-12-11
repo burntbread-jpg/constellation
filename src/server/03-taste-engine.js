@@ -34,17 +34,16 @@ const vectorLiteral=values=>`[${values.map(value=>(Number(value)||0).toFixed(4))
 function cosineSimilarity(a,b){let dot=0,aa=0,bb=0;for(let i=0;i<a.length;i++){dot+=a[i]*b[i];aa+=a[i]*a[i];bb+=b[i]*b[i]}return aa&&bb?dot/Math.sqrt(aa*bb):0}
 function analyzeTaste(work,myComment,rating){const source=[work.title,work.original_title,work.creator,work.description,...(work.tags||[]),myComment].filter(Boolean).join(' ').toLowerCase();const found=[];for(const [tag,category,words] of LEXICON){let hits=0;for(const word of words)if(source.includes(word.toLowerCase()))hits++;if(hits)found.push({tag,category,score:Math.min(.96,.62+hits*.08+(myComment.toLowerCase().includes(tag.toLowerCase())?.06:0)),evidence:words.find(w=>source.includes(w.toLowerCase()))||tag})}const preferred=FALLBACK[work.media_type]||FALLBACK.OTHER;let cursor=stableHash(`${work.id}:${myComment}`)%preferred.length;while(found.length<6){const tag=preferred[cursor%preferred.length],entry=LEXICON.find(x=>x[0]===tag);if(entry&&!found.some(x=>x.tag===tag))found.push({tag,category:entry[1],score:.58+((stableHash(work.id+tag)%23)/100),evidence:(work.tags||[])[0]||work.media_type});cursor++}found.sort((a,b)=>b.score-a.score);const tags=found.slice(0,8).map((x,i)=>({...x,score:Number(Math.max(.5,x.score-i*.015).toFixed(2))}));const [a,b]=tags;const reflection=myComment?`“${myComment.slice(0,72)}${myComment.length>72?'…':''}”라는 감상에서 ${a.tag}과 ${b.tag}의 결을 읽었습니다.`:`${work.title}에서 ${a.tag}과 ${b.tag}의 결이 가장 선명하게 드러납니다.`;return{engine:'metadata-lexicon-v1',generatedAt:new Date().toISOString(),rating,tags,aiComment:reflection,summary:`${a.tag}을 중심으로 ${b.tag}과 맞닿는 작품`,cost:'free'}}
 const LOCAL_AI_BLOCKED_HOSTS=new Set(['api.openai.com','api.anthropic.com','generativelanguage.googleapis.com','api.mistral.ai','api.cohere.com']);
-const EDITORIAL_PROMPT_VERSION='personal-editorial-v6-anchor-reversal';
-const EDITORIAL_WEAK_ENDING = /(?:마주하|충돌하|담긴|그려지는|보여주는|꿈꾸는|(?:남자|소녀|소년|자매|주인공)의\s+작품\.|(?:다|요)\s+작품\.)/u;
-const EDITORIAL_TURN_PATTERN = /(?:수록|는데도|는데|지만|조차|마저|대신|아니라|에서 .{1,24}(?:으로|로) 바꾸|(?:을|를) .{1,20}(?:으로|로) 바꾸|되돌릴수록|죽이기|건네|뒤집|뒤바|되갚|빼앗|갚는|삼키|살리|훔치|되돌려|가르는|거꾸로|쓰게 하|쥐여|재어|번역하|비추|\S+처럼|\S+(?:이|가)\s+.{2,14}(?:이|가)\s+되는)/u;
+const EDITORIAL_PROMPT_VERSION='personal-editorial-v7-scene';
+const EDITORIAL_WEAK_ENDING = /마주(?:하|한|할|해|했|치|친|칠|쳐|쳤)|충돌하|담긴|그려지는|보여주는|꿈꾸는|(?:남자|소녀|소년|자매|주인공)의\s+작품\.|(?:다|요)\s+작품\.|성장의 밑거름|거대한 파도|의 의미를 새로 묻/u;
 const EDITORIAL_GENERIC_ANCHOR = /^(?:작품|기억|상실|가족|사랑|정체성|세계|성장|고독|여정|운명|소년|소녀|남자|여자|사람|일상|하루)$/u;
-const EDITORIAL_V6_GUIDE = [
-  '한 줄의 핵심은 장면을 설명하는 데서 끝나지 않고, 그 장면이 작품의 핵심 질문이나 대가를 드러내는 것이다.',
-  '먼저 공개 시놉시스에서 이 작품에만 어울리는 사물·장소·행동 하나를 고른다. 제목이나 추상 태그만으로 근거를 삼지 않는다. anchorEvidence는 description에서 그대로 복사하고, 그 구체적인 뜻이 intro 표면에 보여야 한다.',
-  '일상↔비일상, 도구↔대가, 익숙한 규칙↔뒤집힌 결과 중 작품에 맞는 한 가지를 고른다. 독자가 한 번에 이해할 수 있는 대조나 대구로 연결한다. 장면과 주제가 직접 연결되지 않으면 후보를 버린다.',
-  '마주하는·충돌하는·움직임이 담긴 같은 말로 장면을 마무리하지 않는다. 주어와 핵심 동사가 분명해야 한다. 문장을 끝낸 뒤 작품을 덧붙이거나 주인공의 작품처럼 쓰지 않는다.',
-  '근거에 없는 사실, 인물의 심리나 사건을 단정하지 않는다. 도입부 안에서 긴장을 만들고 해결·반전은 감춘다.',
-  '다른 작품 제목으로 바꿔도 자연스러운 문장, 줄거리만 짧게 줄인 문장, 추상 주제를 덧붙인 문장은 제출하지 않는다.'
+const EDITORIAL_V7_GUIDE = [
+  '공개 정보로 처음 보는 사람을 끌어당기는 한국어 한 줄 평 세 개를 JSON candidates 배열로 쓴다.',
+  'description 속 사물·장소·행동을 짧게 그대로 복사해 anchorEvidence에 넣고 intro에도 그 단어를 쓴다.',
+  '누가 무엇을 왜 하는지 먼저 확인한다. 원인과 결과, 장소와 사건, 인물의 직업과 선택을 뒤바꾸지 않는다.',
+  '장면에 이미 들어 있는 의미를 정확한 동사 하나로 살린다. 역설을 만들 필요는 없다. 세 문장의 리듬과 시점을 달리한다.',
+  '예시는 문체만 참고한다. 작품 밖 사실, 결말, 반전, 줄거리 나열, 막연한 감상과 마주하다·마주치다의 모든 활용을 피한다.',
+  'intro는 공백 포함 22~55자 한 문장으로 자연스럽게 작품. 으로 끝낸다. 중간 마침표 없이 쓴다.'
 ].join(' ');
 const EDITORIAL_SYNOPSIS_PATTERN=/여정을 그린|과정을 (?:그린|보여주는)|이야기를 그린|마주한다|찾아간다|나아간다|헤매(?:는|며)|되돌아보며|탐구한다|느낀다|깨닫는다|시작한다|고군분투|의미를 찾|정체성을 (?:찾|잃)|운명이 .*흔들|서로의 .*알아가|경계를 (?:묻|넘나든)|그린다\.?$/u;
 const EDITORIAL_GENERIC_PATTERN=/생각하게 하는|질문을 던지는|여운을 남기는|선명하게 드러|의미를 되새|본질을 탐구|복잡한 감정|다양한 모습|성장해 가는|감동을 주는|메시지를 전하는|고독한 여정/u;
@@ -75,7 +74,18 @@ function localAiPublicWork(work){return{title:String(work.title||'').slice(0,180
 function parseLocalAiJson(value){const text=String(value||'').trim().replace(/<think>[\s\S]*?<\/think>/gi,'').replace(/^```(?:json)?\s*/i,'').replace(/\s*```$/,'').trim();try{return JSON.parse(text)}catch{const start=text.indexOf('{'),end=text.lastIndexOf('}');if(start<0||end<=start)return null;try{return JSON.parse(text.slice(start,end+1))}catch{return null}}}
 function reviewableLocalAiIntro(value){const text=String(value||'').replace(/[\r\n]+/g,' ').replace(/\s+/g,' ').trim().replace(/^[“"]|[”"]$/g,'');return text.length>=10&&text.length<=240?text:null}
 function editorialTextSimilarity(left,right){const grams=value=>{const normalized=String(value||'').replace(/작품\.?$/u,'').replace(/[^가-힣a-z0-9]/giu,'').toLowerCase(),set=new Set;for(let index=0;index<normalized.length-2;index++)set.add(normalized.slice(index,index+3));return set},a=grams(left),b=grams(right);if(!a.size||!b.size)return 0;let common=0;for(const gram of a)if(b.has(gram))common++;return common/Math.min(a.size,b.size)}
-function validateLocalAiIntro(value,work,controlText=''){const text=String(value||'').replace(/[\r\n]+/g,' ').replace(/\s+/g,' ').trim().replace(/^[“\"]|[”\"]$/g,'');if(text.length<22||text.length>90||!text.endsWith('작품.')||/[.!?。]\s+/.test(text.slice(0,-3))||(text.match(/,/g)||[]).length>1)return null;const banned=/존재론|인식론|변증법|기표|기의|해체주의|실존주의|내러티브|메타포|정체는|죽는다는|모든 것을 잃|시신을 수습|근친상간|결국/;if(banned.test(text)||EDITORIAL_GENERIC_PATTERN.test(text)||EDITORIAL_SYNOPSIS_PATTERN.test(text)||EDITORIAL_SPOILER_PATTERN.test(text)||text.includes(`${work.title}에서`)||(text.match(/수록/g)||[]).length>1||editorialTextSimilarity(text,controlText)>=.78)return null;if(EDITORIAL_WEAK_ENDING.test(text)||!EDITORIAL_TURN_PATTERN.test(text))return null;return text}
+function validateLocalAiIntro(value,work,controlText=''){
+  const text=reviewableLocalAiIntro(value);
+  if(!text || text.length<22 || text.length>55 || !text.endsWith(' 작품.') ||
+     /[.!?。！？]/u.test(text.slice(0,-1)) || (text.match(/,/g)||[]).length>1)return null;
+  const banned=/존재론|인식론|변증법|기표|해체주의|실존주의|내러티브|메타포|정체는|죽는다는|모든 것을 잃|시신을 수습|근친상간|결국/;
+  if(banned.test(text)||EDITORIAL_GENERIC_PATTERN.test(text)||EDITORIAL_SYNOPSIS_PATTERN.test(text)||
+     EDITORIAL_SPOILER_PATTERN.test(text)||EDITORIAL_WEAK_ENDING.test(text)||
+     text.includes(`${work.title}에서`)||editorialTextSimilarity(text,controlText)>=.78)return null;
+  if(/일수록|일\s+수록/u.test(text))return null;
+  if(text.includes('대신') && !work.description?.includes('대신'))return null;
+  return text;
+}
 function localAiIntroOptions(parsed){const values=[...(Array.isArray(parsed?.candidates)?parsed.candidates:[]),...(parsed?.intro?[{intro:parsed.intro,anchorEvidence:parsed.anchorEvidence}]:[])].map(item=>typeof item==='string'?{intro:item,anchorEvidence:''}:{intro:item?.intro,anchorEvidence:item?.anchorEvidence}).map(item=>({...item,text:reviewableLocalAiIntro(item.intro)})).filter(item=>item.text),seen=new Set;return values.filter(item=>{if(seen.has(item.text))return false;seen.add(item.text);return true})}
 function groundedLocalAiEvidence(value,work,text) {
   const evidence = String(value || '').replace(/\s+/g,' ').trim();
@@ -88,7 +98,22 @@ function groundedLocalAiEvidence(value,work,text) {
     return token.length >= 3 && !EDITORIAL_GENERIC_ANCHOR.test(token) && intro.includes(token);
   });
 }
-function selectLocalAiIntro(parsed,work,controlText=''){const options=localAiIntroOptions(parsed),abstractPattern=/정체성|존재|의미|운명|감정|본질|세계|여정/gu,rows=options.map(option=>{const text=option.text,similarity=editorialTextSimilarity(text,controlText),grounded=groundedLocalAiEvidence(option.anchorEvidence,work,text),unsafe=similarity>=.78||EDITORIAL_SPOILER_PATTERN.test(text)||!grounded,intro=unsafe?null:validateLocalAiIntro(text,work,controlText),abstractCount=(text.match(abstractPattern)||[]).length,commaCount=(text.match(/,/g)||[]).length,lengthFit=text.length>=28&&text.length<=72;return{text,intro,unsafe,grounded,similarity,score:(intro?100:0)+(lengthFit?8:0)+(EDITORIAL_TURN_PATTERN.test(text)?8:0)-abstractCount*5-commaCount*3-Math.round(similarity*20)}}).filter(row=>!row.unsafe).sort((a,b)=>b.score-a.score||a.text.length-b.text.length),accepted=rows.find(row=>row.intro);return{intro:accepted?.intro||null,reviewIntro:accepted?.intro||null,allRejected:options.length>0&&!accepted}}
+function selectLocalAiIntro(parsed,work,controlText=''){
+  const options=localAiIntroOptions(parsed);
+  const ranked=[];
+  for(const {text,anchorEvidence} of options){
+    if(!groundedLocalAiEvidence(anchorEvidence,work,text))continue;
+    const intro=validateLocalAiIntro(text,work,controlText);
+    if(!intro)continue;
+    const abstract=(intro.match(/정체성|존재|의미|운명|감정|본질|세계|여정|갈망|과정/gu)||[]).length;
+    const formula=(intro.match(/조차|대신|수록/gu)||[]).length;
+    const score=20-abstract*4-formula*3-Math.abs(intro.length-36)/5-
+      editorialTextSimilarity(intro,controlText)*12;
+    ranked.push({intro,score});
+  }
+  const intro=ranked.sort((a,b)=>b.score-a.score)[0]?.intro||null;
+  return {intro,reviewIntro:intro,allRejected:options.length>0&&!intro};
+}
 function validateLocalAiTags(value){const allowed=new Map(LEXICON.map(([tag,category])=>[tag,category])),items=Array.isArray(value)?value:[],seen=new Set,result=[];for(const item of items){const tag=String(typeof item==='string'?item:item?.tag||'').trim(),category=allowed.get(tag);if(!category||seen.has(tag))continue;seen.add(tag);result.push({tag,category,score:Number(Math.max(.5,Math.min(.92,Number(item?.score)||.72)).toFixed(2)),evidence:'공개 작품 메타데이터'});if(result.length===8)break}return result.length>=3?result:[]}
 async function localAiCandidate(work,env,actor='shared',controlText='',reviewTimeoutMs=null){
   const config=localAiConfig(env);
@@ -99,40 +124,32 @@ async function localAiCandidate(work,env,actor='shared',controlText='',reviewTim
     try{
       const usage=await consumeLocalAiUsage(env,actor);
       if(!usage.allowed)return{intro:null,tags:[],model:config.model,outcome:'usage_limited',usage};
+      const output={candidates:[{intro:'한 문장',anchorEvidence:'description에서 복사한 단어'}]};
+      const payload={work:publicWork,approvedExamples:approvedEditorialExamples(work),output};
+      if(!reviewTimeoutMs){
+        payload.allowedTags=LEXICON.map(([tag])=>tag);
+        output.tags=[{tag:'string',score:.5}];
+      }
       const requestBody={
-        model:config.model,
-        temperature:.55,
-        max_tokens:720,
-        ...(config.model === '@cf/google/gemma-4-26b-a4b-it' ? {
-          response_format:{type:'json_object'},
-          chat_template_kwargs:{enable_thinking:false}
-        } : {}),
+        model:config.model,temperature:.55,max_tokens:720,
+        ...(config.model==='@cf/google/gemma-4-26b-a4b-it'?{
+          response_format:{type:'json_object'},chat_template_kwargs:{enable_thinking:false}
+        }:{}),
         messages:[
-          {role:'system',content:'너는 한 사람의 취향에 맞춘 한국어 작품 추천 카피 편집자다. 공개 작품 정보만 사용하고 사고 과정 없이 유효한 JSON 객체 하나만 반환한다. 오염된 21건을 제외한 누적 120건의 블라인드 평가에서 확인된 취향 규칙을 따른다. (1) 줄거리 요약 대신 작품을 단번에 알아보게 하는 구체적인 사물·공간·행동 하나를 닻으로 고른다. (2) 닻과 핵심 갈등을 직관적인 역설·대조 하나로만 연결한다. (3) 처음 보는 사람의 호기심을 자극하되 도입부와 핵심 설정만 쓰고 후반 사건·죽음·반전·최종 동맹은 밝히지 않는다. (4) 제공된 work 메타데이터 밖의 인물·사물·색·장소·관계를 절대 만들지 않는다. 각 후보의 anchorEvidence에는 work의 description에 실제로 연속해 등장하는 2~12자의 근거 구절을 그대로 복사한다. 근거가 없으면 그 후보를 만들지 않는다. (5) 쉬운 말과 강한 동사를 쓰고 현학적 용어와 추상어 나열을 버린다. (6) "마주한다", "과정을 보여준다", "여정을 그린다", "찾아간다", "탐구한다", "정체성을 찾는다", "경계를 묻는다"를 쓰지 않는다. (7) 예문의 명사와 동사를 복제하지 말고 구조만 참고한다. 서로 다른 닻과 문장 구조를 가진 후보 3개를 만든다. 각 intro는 마침표가 중간에 없는 22~90자의 한국어 단문이며 정확히 "작품."으로 끝난다. "작품. 작품."처럼 중복 종결하지 않는다. 비유와 주제는 각각 하나만 쓴다. tags는 허용 목록에서 3~8개 선택한다. ' + EDITORIAL_V6_GUIDE},
-          {role:'user',content:`/no_think\n${JSON.stringify({work:publicWork,approvedExamples:approvedEditorialExamples(work),allowedTags:LEXICON.map(([tag])=>tag),output:{candidates:[{intro:'string',anchorEvidence:'description에 실제로 있고 문구에 드러나는 구체적인 2~12자 구절',angle:'concrete-anchor|intuitive-reversal|plain-hook'}],tags:[{tag:'string',score:.5}]}})}`}
+          {role:'system',content:EDITORIAL_V7_GUIDE+(reviewTimeoutMs?'':' 허용 목록에서 tags를 3~8개 고른다.')},
+          {role:'user',content:`/no_think\n${JSON.stringify(payload)}`}
         ]
       };
-      if(reviewTimeoutMs){
-        requestBody.messages[0].content=[
-          '공개 작품 소개로 한국어 추천 문구를 쓴다. JSON 객체 하나에 candidates 배열을 반환한다.',
-          '후보 세 개마다 description에서 구체적인 명사 한 단어를 그대로 골라 anchorEvidence에 넣고, 그 단어를 intro에도 그대로 쓴다.',
-          '도입부의 사물이나 행동 하나로 작품의 대조나 대가를 보여준다. 줄거리 요약, 추상어, 지어낸 사실, 결말과 반전을 피한다.',
-          '예문의 표현은 베끼지 않는다. 쉬운 말과 강한 동사로 22~90자 한 문장을 쓰고 정확히 “작품.”으로 끝낸다.',
-          '대조가 흐리면 ‘A 대신 B’, ‘A일수록 B’, ‘A조차 B’ 중 맞는 구조를 사용한다.'
-        ].join(' ');
-        const payload=JSON.parse(requestBody.messages[1].content.slice('/no_think\n'.length));
-        delete payload.allowedTags;
-        delete payload.output.tags;
-        delete payload.output.candidates[0].angle;
-        requestBody.messages[1].content='/no_think\n'+JSON.stringify(payload);
-      }
       const signal=reviewTimeoutMs?AbortSignal.timeout(reviewTimeoutMs):AbortSignal.timeout(8000);
       let response=await fetch(config.endpoint,{method:'POST',headers:{'content-type':'application/json',...(env.LOCAL_AI_BEARER_TOKEN?{authorization:`Bearer ${env.LOCAL_AI_BEARER_TOKEN}`}:{})},body:JSON.stringify(requestBody),signal});
       if(!response.ok)return{intro:null,tags:[],model:config.model,outcome:`provider_${response.status}`};
       let data=await response.json(),parsed=parseLocalAiJson(data?.choices?.[0]?.message?.content);
       let selection=parsed?selectLocalAiIntro(parsed,work,controlText):null;
       if(selection?.allRejected || (reviewTimeoutMs && !selection?.intro)){
-        const retryBody={...requestBody,temperature:.35,messages:[...requestBody.messages,{role:'assistant',content:JSON.stringify(parsed)},{role:'user',content:'방금 후보는 근거·단문 형식·스포일러·기준 문구 독창성 검사에서 모두 탈락했다. work에 실제로 적힌 서로 다른 anchorEvidence를 정확히 복사하고, 중간 마침표 없이 정확히 "작품."으로 끝나는 새 후보 3개를 작성하라. 장면 줄거리나 마주하는·충돌하는 대신 구체적인 장면에서 하나의 의외의 대가가 드러나게 쓰고 JSON만 반환하라.'}]};
+        const retryBody={...requestBody,temperature:.35,messages:[
+          ...requestBody.messages,
+          {role:'user',content:'새 장면을 골라 세 문장을 다시 써라. 주체와 인과를 지키고, description에서 복사한 명사를 intro와 anchorEvidence 양쪽에 넣는다. 각 intro는 22~55자이고 끝이 정확히 “작품.”인 한 문장이다. JSON만 반환하라.'}
+        ]};
         response=await fetch(config.endpoint,{method:'POST',headers:{'content-type':'application/json',...(env.LOCAL_AI_BEARER_TOKEN?{authorization:`Bearer ${env.LOCAL_AI_BEARER_TOKEN}`}:{})},body:JSON.stringify(retryBody),signal:reviewTimeoutMs?signal:AbortSignal.timeout(8000)});
         if(!response.ok)return{intro:null,reviewIntro:null,tags:[],model:config.model,outcome:`provider_${response.status}`};
         data=await response.json();parsed=parseLocalAiJson(data?.choices?.[0]?.message?.content);
@@ -166,7 +183,7 @@ const AI_EDITORIAL_PROMOTION_CACHE=new Map;
 async function aiEditorialDefaultEnabled(env){if(!dbReady(env))return false;const key=env.SUPABASE_URL,hit=AI_EDITORIAL_PROMOTION_CACHE.get(key);if(hit&&Date.now()-hit.at<60000)return hit.enabled;try{const rows=await supabase(env,'ai_editorial_ab_runs?status=eq.promoted&select=id&order=promoted_at.desc&limit=1'),enabled=Boolean(rows?.length);AI_EDITORIAL_PROMOTION_CACHE.set(key,{enabled,at:Date.now()});return enabled}catch{return false}}
 function aiEditorialAbMetrics(run,items,reviews){const minReviews=Math.max(1,Number(run.min_reviews_per_work||1)),target=Number(run.target_work_count)||AI_EDITORIAL_AB_SAMPLE.length,candidateQuality=review=>review.candidate_quality_pass??review.quality_pass,candidateSpoiler=review=>review.candidate_spoiler??review.spoiler,controlQuality=review=>Boolean(review.control_quality_pass),controlSpoiler=review=>Boolean(review.control_spoiler),groups=new Map,reviewers=new Set;for(const review of reviews||[]){const key=String(review.item_id);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(review);reviewers.add(String(review.reviewer_id))}const eligible=[...groups.values()].filter(group=>new Set(group.map(review=>String(review.reviewer_id))).size>=minReviews),generated=items.filter(item=>Boolean(item.candidate_text)).length,approved=eligible.filter(group=>group.every(review=>candidateQuality(review)&&!candidateSpoiler(review))).length,personalApproved=eligible.filter(group=>group.every(review=>(candidateQuality(review)&&!candidateSpoiler(review))||(controlQuality(review)&&!controlSpoiler(review)))).length,spoilers=(reviews||[]).filter(candidateSpoiler).length;let candidateWins=0,controlWins=0;for(const group of eligible){const candidate=group.filter(review=>review.preference==='candidate').length,control=group.filter(review=>review.preference==='control').length;if(candidate>control)candidateWins++;else if(control>candidate)controlWins++}const aiPassRate=eligible.length?approved/eligible.length:0,passRate=eligible.length?personalApproved/eligible.length:0,preferenceUplift=eligible.length?(candidateWins-controlWins)/eligible.length:0,gates={sample:generated>=target,humanReview:eligible.length>=target,passRate:aiPassRate>=Number(run.min_pass_rate||.8),spoilers:spoilers<=Number(run.max_spoilers||0),preference:preferenceUplift>=Number(run.min_preference_uplift||.05)};return{target,generated,reviewed:eligible.length,reviewCount:(reviews||[]).length,uniqueReviewers:reviewers.size,approved,personalApproved,spoilers,candidateWins,controlWins,ties:eligible.length-candidateWins-controlWins,passRate:Number(passRate.toFixed(4)),aiPassRate:Number(aiPassRate.toFixed(4)),preferenceUplift:Number(preferenceUplift.toFixed(4)),thresholds:{minReviewsPerWork:minReviews,minPassRate:Number(run.min_pass_rate),maxSpoilers:Number(run.max_spoilers),minPreferenceUplift:Number(run.min_preference_uplift)},gates,promotable:Object.values(gates).every(Boolean)}}
 const legacyEditorialCohort = run => run.name === '출시 4단계 · 독립 40작품';
-const fixedEditorialCohort = run => legacyEditorialCohort(run) || run.name.startsWith('출시 4단계 · v6');
+const fixedEditorialCohort = run => legacyEditorialCohort(run) || /^출시 4단계 · v[67]/u.test(run.name);
 const AI_EDITORIAL_AB_CURATED_CONTROLS=new Map([
  ['카우보이 비밥','끝난 과거를 우주선 화물칸에 싣고 다니는 어른들이, 놓아주는 법을 배우지 못해 떠도는 작품.'],
  ['천공의 성 라퓨타','하늘에 떠 있는 낙원을 찾아 올라갈수록, 문명이 왜 땅으로 돌아와야 하는지 묻는 작품.'],
@@ -248,7 +265,7 @@ async function aiEditorialAbGuarded(request,env){
   return json({...snapshot,lastGeneration:{attempted:pending.length,appended:appended.length,accepted,
     failed:results.length-accepted,outcomes,retryAt,exhausted:pending.length===0}});
 }
-async function localAiStatus(request,env){if(!await currentUser(request))return json({error:'로그인이 필요합니다.'},401);if(!metadataReviewer(request,env))return json({error:'검수 권한이 없습니다.'},403);const config=localAiConfig(env),usageLimits=localAiUsagePolicy(env),defaultEnabled=await aiEditorialDefaultEnabled(env);return json({enabled:config.enabled,defaultEnabled,configured:config.configured,model:config.model,reason:config.reason,promptVersion:EDITORIAL_PROMPT_VERSION,personalCalibration:{baselineReviews:120,excludedContaminatedReviews:21,approvedThreeStarLines:48,preferenceOwner:'single-reviewer',rules:['verified-creative-works-only','canonical-work-deduplication','metadata-grounded-anchor','work-specific-anchor','single-intuitive-reversal','three-candidate-rerank','essence-not-synopsis','plain-language','factual-only','spoiler-free','control-novelty']},guardrails:{zeroCostOnly:true,meteredProvidersBlocked:true,personalDataSent:false,publicMetadataOnly:true,deterministicFallback:true,timeoutMs:8000,qualityGate:config.qualityGate,promotionGate:{sampleSize:40,minReviewsPerWork:1,minReviewers:1,personalCalibration:true,minPassRate:.8,maxSpoilers:0,minPreferenceUplift:.05},usageLimits:{dailyService:usageLimits.daily,hourlyPerUser:usageLimits.hourly}},fallbackEngine:config.fallbackEngine})}
+async function localAiStatus(request,env){if(!await currentUser(request))return json({error:'로그인이 필요합니다.'},401);if(!metadataReviewer(request,env))return json({error:'검수 권한이 없습니다.'},403);const config=localAiConfig(env),usageLimits=localAiUsagePolicy(env),defaultEnabled=await aiEditorialDefaultEnabled(env);return json({enabled:config.enabled,defaultEnabled,configured:config.configured,model:config.model,reason:config.reason,promptVersion:EDITORIAL_PROMPT_VERSION,personalCalibration:{baselineReviews:120,v6Reviews:40,excludedContaminatedReviews:21,approvedThreeStarLines:48,preferenceOwner:'single-reviewer',rules:['verified-creative-works-only','canonical-work-deduplication','metadata-grounded-anchor','work-specific-anchor','natural-scene-and-causality','three-candidate-rerank','essence-not-synopsis','plain-language','factual-only','spoiler-free','control-novelty']},guardrails:{zeroCostOnly:true,meteredProvidersBlocked:true,personalDataSent:false,publicMetadataOnly:true,deterministicFallback:true,timeoutMs:8000,qualityGate:config.qualityGate,promotionGate:{sampleSize:40,minReviewsPerWork:1,minReviewers:1,personalCalibration:true,minPassRate:.8,maxSpoilers:0,minPreferenceUplift:.05},usageLimits:{dailyService:usageLimits.daily,hourlyPerUser:usageLimits.hourly}},fallbackEngine:config.fallbackEngine})}
 async function persistCatalogWorks(env,items){if(!dbReady(env)||!items?.length)return 0;const unique=new Map;for(const candidate of items.slice(0,80)){if(!isPublishedBook(candidate))continue;const work=normalizeWork(candidate);if(!work.id||!work.title||unique.has(work.id))continue;const analysis=analyzeTaste(work,'',5),editorialIntro=work.editorial_intro||editorialLine(work,analysis),catalogStatus=work.source==='Taste Constellation'?'curated':'candidate';unique.set(work.id,{...work,editorial_intro:editorialIntro,catalog_status:catalogStatus,taste_analysis:analysis,taste_vector:tasteVector(analysis.tags)})}const payload=[...unique.values()];if(!payload.length)return 0;try{return Number(await supabase(env,'rpc/upsert_work_catalog',{method:'POST',body:{p_works:payload}}))||payload.length}catch(error){console.error('Work catalog indexing unavailable',error);return 0}}
 async function catalogMatches(env,analysis,excluded,mode){if(!dbReady(env)||!validTasteAnalysis(analysis))return[];try{const rows=await supabase(env,'rpc/match_work_catalog',{method:'POST',body:{p_query:vectorLiteral(weightedVectorValues(analysis.tags,mode)),p_excluded:[...excluded].slice(0,1000),p_limit:48}});return(rows||[]).map(row=>({...toClientWork(row),_catalogAnalysis:row.taste_analysis||null,_catalogSimilarity:Number(row.similarity)||0}))}catch(error){console.error('pgvector catalog matching unavailable',error);return[]}}
 function stripCatalogMeta(work){const{_catalogSimilarity,_catalogAnalysis,analysis,...client}=work;return client}
@@ -337,8 +354,38 @@ const APPROVED_THREE_STAR_KEYS=new Set([
  'BOOK:1984','BOOK:나를보내지마','BOOK:노인과바다','BOOK:눈먼자들의도시','BOOK:로드','BOOK:멋진신세계','BOOK:변신','BOOK:사랑의기술','BOOK:솔라리스','BOOK:시녀이야기','BOOK:인간실격','BOOK:참을수없는존재의가벼움'
  ,'MANGA:잘자푼푼','ANIME:장송의프리렌','ANIME:천사의알','FILM:트리오브라이프','BOOK:파리대왕','ANIME:파프리카','FILM:패스트라이브즈','BOOK:프랑켄슈타인','MANGA:플루토','ANIME:하이바네연맹','FILM:현기증','MANGA:nana'
 ]);
-function approvedEditorialExamples(work){const mediaType=String(work.media_type||work.mediaType||work.type||'').toUpperCase(),ownKey=`${mediaType}:${searchKey(work.title)}`,values=[...new Set([...CURATED_EDITORIAL.entries()].filter(([key])=>APPROVED_THREE_STAR_KEYS.has(key)&&key.startsWith(`${mediaType}:`)&&key!==ownKey).map(([,value])=>value))];if(mediaType==='MANGA' && !['블루자이언트','도라에몽'].includes(searchKey(work.title)))values.unshift('비 내리는 강둑에서 홀로 색소폰을 불며 소음을 음악으로 바꾸는 작품.','도구를 꺼내며 소년의 평범한 하루를 비일상으로 바꾸는 작품.');if(!values.length)return[];const start=stableHash(`${work.id}:${work.title}:approved`)%values.length;return Array.from({length:Math.min(3,values.length)},(_,index)=>values[(start+index)%values.length])}
-function curatedEditorial(work){const mediaType=String(work.media_type||work.mediaType||work.type||'').toUpperCase();for(const value of [work.title,work.original_title,work.originalTitle]){const found=CURATED_EDITORIAL.get(`${mediaType}:${searchKey(value)}`);if(found)return found}return null}
+function editedWork(work){
+  const mediaType=work.media_type||work.mediaType||work.type;
+  const year=Number(work.release_year||work.year);
+  const names=[work.title,work.original_title,work.originalTitle].filter(Boolean).map(referenceKey);
+  return WORK_REFERENCES.find(item=>item.edited && item.mediaType===mediaType &&
+    [item.title,...item.aliases].some(name=>names.includes(referenceKey(name))) &&
+    (item.year===year || ((!year || mediaType==='BOOK' || mediaType==='MANGA') &&
+      referenceKey(item.creator)===referenceKey(work.creator))));
+}
+function approvedEditorialExamples(work){
+  const own=editedWork(work);
+  const examples=WORK_REFERENCES.filter(item=>item.edited && item.mediaType===work.media_type &&
+    item!==own && referenceKey(work.title)!==referenceKey(item.title));
+  if(!examples.length)return [];
+  const start=stableHash(work.id+work.title)%examples.length;
+  const selected=Array.from({length:Math.min(2,examples.length)},(_,i)=>examples[(start+i)%examples.length].editorialIntro);
+  const previous=[...CURATED_EDITORIAL].filter(([key,line])=>APPROVED_THREE_STAR_KEYS.has(key) &&
+    key.startsWith(work.media_type+':') && key!==work.media_type+':'+searchKey(work.title) &&
+    line.length<=55 && !EDITORIAL_WEAK_ENDING.test(line));
+  if(previous.length)selected.push(previous[start%previous.length][1]);
+  return selected;
+}
+function curatedEditorial(work){
+  const edited=editedWork(work);
+  if(edited)return edited.editorialIntro;
+  const mediaType=String(work.media_type||work.mediaType||work.type||'').toUpperCase();
+  for(const title of [work.title,work.original_title,work.originalTitle]){
+    const found=CURATED_EDITORIAL.get(`${mediaType}:${searchKey(title)}`);
+    if(found)return found;
+  }
+  return null;
+}
 function koreanParticle(value,withBatchim,withoutBatchim){const last=[...String(value||'').trim()].at(-1),code=last?.charCodeAt(0)||0;return code>=0xAC00&&code<=0xD7A3?(code-0xAC00)%28?withBatchim:withoutBatchim:withoutBatchim}
 function editorialLine(work,analysis){const curated=curatedEditorial(work);if(curated)return curated;const tags=(analysis?.tags||[]).map(item=>item.tag),set=new Set(tags);for(const[pair,line]of EDITORIAL_PAIRS)if(pair.every(tag=>set.has(tag)))return line;const a=EDITORIAL_PHRASES[tags[0]]||'마음속에 숨겨 둔 질문',b=EDITORIAL_PHRASES[tags[1]]||'무너지는 세계',aObject=`${a}${koreanParticle(a,'을','를')}`,aAnd=`${a}${koreanParticle(a,'과','와')}`,bObject=`${b}${koreanParticle(b,'을','를')}`,templates=[`${aObject} ${b}가 모습을 드러내는 순간까지 따라가는 작품.`,`${aAnd} ${bObject} 한 장면 안에서 충돌시키는 작품.`,`${aObject} 손에 쥔 채 ${b} 앞에서 마지막 선택을 기다리는 작품.`];return templates[stableHash(`${work.id}:${work.title}`)%templates.length]}
-async function editorialIntro(request,env){let payload;try{payload=await request.json()}catch{return json({error:'JSON 요청 본문이 올바르지 않습니다.'},400)}const work=normalizeWork(payload?.work||payload||{});if(!work.id||!work.title)return json({error:'소개할 작품 정보가 올바르지 않습니다.'},400);const analysis=analyzeTaste(work,'',5),curated=curatedEditorial(work),controlText=curated||editorialLine(work,analysis);if(curated)return json({text:curated,controlText,tags:analysis.tags.slice(0,3).map(item=>item.tag),engine:'curated-editorial-v2',cost:'free'});const promoted=await aiEditorialDefaultEnabled(env);if(!promoted)return json({text:controlText,controlText,tags:analysis.tags.slice(0,3).map(item=>item.tag),engine:'metadata-editorial-v2',cost:'free',guardrails:{personalDataSent:false,qualityChecked:true,fallback:true,aiOutcome:'ab_gate_pending'}});const candidate=await localAiCandidate(work,env,localAiActor(request),controlText);return json({text:candidate?.intro||controlText,controlText,tags:(candidate?.tags?.length?candidate.tags:analysis.tags).slice(0,3).map(item=>item.tag),engine:candidate?.intro?'local-ai-editorial-v6':'metadata-editorial-v2',cost:candidate?.intro?'free-local':'free',guardrails:{personalDataSent:false,qualityChecked:true,fallback:!candidate?.intro,aiOutcome:candidate?.outcome||'not_attempted',promptVersion:EDITORIAL_PROMPT_VERSION,usageLimit:candidate?.usage||null}})}
+async function editorialIntro(request,env){let payload;try{payload=await request.json()}catch{return json({error:'JSON 요청 본문이 올바르지 않습니다.'},400)}const work=normalizeWork(payload?.work||payload||{});if(!work.id||!work.title)return json({error:'소개할 작품 정보가 올바르지 않습니다.'},400);const analysis=analyzeTaste(work,'',5),curated=curatedEditorial(work),controlText=curated||editorialLine(work,analysis);if(curated)return json({text:curated,controlText,tags:analysis.tags.slice(0,3).map(item=>item.tag),engine:'curated-editorial-v2',cost:'free'});const promoted=await aiEditorialDefaultEnabled(env);if(!promoted)return json({text:controlText,controlText,tags:analysis.tags.slice(0,3).map(item=>item.tag),engine:'metadata-editorial-v2',cost:'free',guardrails:{personalDataSent:false,qualityChecked:true,fallback:true,aiOutcome:'ab_gate_pending'}});const candidate=await localAiCandidate(work,env,localAiActor(request),controlText);return json({text:candidate?.intro||controlText,controlText,tags:(candidate?.tags?.length?candidate.tags:analysis.tags).slice(0,3).map(item=>item.tag),engine:candidate?.intro?'local-ai-editorial-v7':'metadata-editorial-v2',cost:candidate?.intro?'free-local':'free',guardrails:{personalDataSent:false,qualityChecked:true,fallback:!candidate?.intro,aiOutcome:candidate?.outcome||'not_attempted',promptVersion:EDITORIAL_PROMPT_VERSION,usageLimit:candidate?.usage||null}})}

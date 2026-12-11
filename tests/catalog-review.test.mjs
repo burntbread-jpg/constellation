@@ -5,6 +5,27 @@ import test from 'node:test';
 const manifest = JSON.parse(fs.readFileSync('quality/catalog-review-100.json', 'utf8'));
 const report = JSON.parse(fs.readFileSync('quality/reports/catalog-review-100.json', 'utf8'));
 
+test('v7 edited lines replace stale copy only on the matching work', async () => {
+  const {default:worker}=await import('../dist/server/index.js');
+  const edits=JSON.parse(fs.readFileSync('src/server/editorial-v7.json','utf8'));
+  const refs=JSON.parse(fs.readFileSync('dist/client/work-reference.json','utf8'));
+  const {withWorkReference}=await import('data:text/javascript;base64,'+
+    Buffer.from(fs.readFileSync('src/work-reference.js','utf8')+'\nexport {withWorkReference}').toString('base64'));
+  assert.equal(new Set(edits.map(row=>row.editorialIntro)).size,40);
+  for(const {title,mediaType,year,creator,editorialIntro} of edits){
+    const work={id:'check:'+title,title,mediaType,year,creator};
+    assert.match(editorialIntro,/^[^.!?。！？]{19,52}작품\.$/u,title);
+    const response=await worker.fetch(new Request('https://site.test/api/editorial-intro',{
+      method:'POST',headers:{'cf-connecting-ip':'192.0.2.'+(1+edits.findIndex(item=>item.title===title))},body:JSON.stringify({work})
+    }),{});
+    assert.equal((await response.json()).text,editorialIntro,title);
+    const updated=withWorkReference({...work,editorialIntro:'stale',quote:'stale'},refs);
+    assert.equal(updated.quote||updated.editorialIntro,editorialIntro,title);
+  }
+  const other={mediaType:'FILM',year:2023,title:'괴물',creator:'고레에다 히로카즈'};
+  assert.equal(withWorkReference(other,refs).editorialIntro,undefined);
+});
+
 test('public search resolves the reviewed 100 and Korean season, alias and medium queries during provider outages', async t => {
   const {default: worker} = await import('../dist/server/index.js');
   t.mock.method(globalThis, 'fetch', async () => new Response(null, {status:503}));

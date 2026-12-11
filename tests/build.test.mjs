@@ -99,8 +99,8 @@ test('stage 73 keeps AI optional, zero-cost, private, and quality-gated', async 
   assert.match(engine,/AbortSignal\.timeout\(8000\)/);
   assert.match(engine,/\/no_think/);
   assert.match(engine,/max_tokens:720/);
-  assert.match(engine,/personal-editorial-v6-anchor-reversal/);
-  assert.match(engine,/누적 120건의 블라인드 평가/);
+  assert.match(engine,/personal-editorial-v7-scene/);
+  assert.match(engine,/baselineReviews:120,v6Reviews:40/);
   assert.match(engine,/EDITORIAL_SYNOPSIS_PATTERN/);
   assert.match(engine,/EDITORIAL_SPOILER_PATTERN/);
   assert.match(engine,/editorialTextSimilarity/);
@@ -110,7 +110,7 @@ test('stage 73 keeps AI optional, zero-cost, private, and quality-gated', async 
   assert.match(engine,/verified-creative-works-only/);
   assert.match(engine,/AI_EDITORIAL_NON_WORK_PATTERN/);
   assert.match(engine,/duplicate_control/);
-  assert.match(engine,/anchorEvidence를 정확히 복사/);
+  assert.match(engine,/복사한 명사를 intro와 anchorEvidence/);
   assert.match(engine,/replace\(\/<think>/);
   assert.match(engine,/validateLocalAiIntro/);
   assert.match(engine,/validateLocalAiTags/);

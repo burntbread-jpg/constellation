@@ -68,6 +68,7 @@ function reviewedTitleKey(title) {
 }
 function reviewedSearchMatches(key, mediaType, searchableOnly = false) {
   return WORK_REFERENCES.filter(item =>
+    (!item.edited || item.posterUrl) &&
     (!searchableOnly || item.searchable) && (!mediaType || item.mediaType === mediaType) &&
     [item.title, item.originalTitle, ...(item.aliases || [])].some(title => reviewedTitleKey(title) === key)
   ).map(item => ({
