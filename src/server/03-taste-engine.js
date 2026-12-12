@@ -43,6 +43,7 @@ const EDITORIAL_V8_GUIDE = [
   '먼저 근거 속 인물·행동·목적을 확인한다. 출발 목적과 나중에 생긴 바람, 인물별 나이·관계·역할을 섞지 않는다. 근거에서 확인할 수 없는 수식어나 동기는 빼라.',
   '장면을 압축해서 다시 말하면 줄거리다. 장면 속 물건이 뜻밖의 일을 하게 쓰거나, 같은 행동이 두 인물에게 다르게 보이는 지점을 잡거나, 구체적인 대가 하나를 보여준다.',
   '원문이 추상적이면 공개 설명에서 장면 하나만 빌린다. 좋은 문장은 억지로 뒤집지 않는다.',
+  '인물의 가장 뛰어난 능력과 스스로 맡고자 하는 역할처럼 실제로 함께 성립하는 두 사실이 긴장할 때만 역설을 쓴다. 인물의 행동이나 선언을 살려 독자가 그 간격을 느끼게 한다.',
   '예시는 문체만 참고한다. 제목 되풀이, 여정, 분투, 삶의 궤도, 세계가 확장된다는 말, 온기나 소중함으로 문장을 마무리하지 않는다. 인물이 깨닫게 되는 교훈·결말·반전도 말하지 않는다.',
   'intro는 공백 포함 25~55자이며 정확히 작품. 으로 끝나는 한 문장이다. 자연스러운 관형절로 작품을 수식한다.'
 ].join(' ');
@@ -380,6 +381,11 @@ function approvedEditorialExamples(work){
   return selected;
 }
 function curatedEditorial(work){
+  const edition=EDITORIAL_EDITIONS.get(work.id);
+  if(edition&&edition.mediaType===(work.media_type||work.mediaType)&&
+    (edition.year||0)===Number(work.release_year||work.year||0)&&referenceKey(edition.title)===referenceKey(work.title)){
+    return edition.text;
+  }
   const edited=editedWork(work);
   if(edited)return edited.editorialIntro;
   const reviewed=editedWork(work,true);

@@ -6,6 +6,29 @@ import {composeServer} from '../scripts/build.mjs';
 const manifest = JSON.parse(fs.readFileSync('quality/catalog-review-100.json', 'utf8'));
 const report = JSON.parse(fs.readFileSync('quality/reports/catalog-review-100.json', 'utf8'));
 
+test('new editorial lines preserve work identity and editions reuse their original line', async () => {
+  const code=await composeServer();
+  const {curatedEditorial}=await import('data:text/javascript;base64,'+
+    Buffer.from(code+'\nexport {curatedEditorial}').toString('base64'));
+  const edits=JSON.parse(fs.readFileSync('src/server/editorial-continuation.json','utf8'));
+  const editions=JSON.parse(fs.readFileSync('src/server/editorial-edition-links.json','utf8'));
+  assert.equal(new Set([...edits,...editions].map(work=>work.id)).size,edits.length+editions.length);
+  for(const work of edits){
+    assert.ok(work.editorialIntro.length>=25 && work.editorialIntro.length<=55,work.title);
+    assert.match(work.editorialIntro,/^[^.!?。！？]+ 작품\.$/u,work.title);
+    assert.equal(curatedEditorial(work),work.editorialIntro,work.id);
+  }
+  for(const edition of editions){
+    const expected=curatedEditorial(edition.target);
+    assert.ok(expected,edition.id);
+    assert.equal(curatedEditorial(edition),expected,edition.id);
+  }
+  const film={id:'tmdb:movie:279',title:'아마데우스',year:1984,mediaType:'FILM'};
+  const series={id:'tmdb:tv:246864',title:'아마데우스',year:2025,mediaType:'TV'};
+  assert.match(curatedEditorial(film),/수호성인을 자처/u);
+  assert.notEqual(curatedEditorial(film),curatedEditorial(series));
+});
+
 test('recommendations keep different same-name works separate and exclude unreliable cards', async () => {
   const code=await composeServer();
   const {recommendationDedupe}=await import('data:text/javascript;base64,'+

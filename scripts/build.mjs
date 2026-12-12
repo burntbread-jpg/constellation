@@ -54,7 +54,8 @@ export async function workReferences() {
   }
   const edits = JSON.parse(await readFile(join(root, 'src/server/editorial-v7.json'), 'utf8'));
   const personal = JSON.parse(await readFile(join(root, 'src/server/editorial-personal.json'), 'utf8'));
-  for (const edit of [...edits, ...personal]) {
+  const continuation = JSON.parse(await readFile(join(root, 'src/server/editorial-continuation.json'), 'utf8'));
+  for (const edit of [...continuation, ...edits, ...personal]) {
     const previous = references.get(key(edit));
     const aliases = [...new Set([...(previous?.aliases || []), ...edit.aliases])];
     references.set(key(edit), {...previous, ...edit, aliases, edited:true});
@@ -64,7 +65,14 @@ export async function workReferences() {
 
 export async function composeServer(references = null) {
   const data = references || await workReferences();
-  return `const WORK_REFERENCES = ${JSON.stringify(data)};\n${await compose(bundles.server)}`;
+  const links = JSON.parse(await readFile(join(root, 'src/server/editorial-edition-links.json'), 'utf8'));
+  const referencesByKey=new Map(data.map(item=>[JSON.stringify([item.title,item.mediaType,item.year]),item]));
+  const editions=links.map(({target,...edition})=>{
+    const reference=referencesByKey.get(JSON.stringify([target.title,target.mediaType,target.year]));
+    if(!reference?.editorialIntro)throw new Error(`Editorial edition target missing: ${edition.id}`);
+    return [edition.id,{...edition,text:reference.editorialIntro}];
+  });
+  return `const WORK_REFERENCES = ${JSON.stringify(data)};\nconst EDITORIAL_EDITIONS = new Map(${JSON.stringify(editions)});\n${await compose(bundles.server)}`;
 }
 
 async function build() {
