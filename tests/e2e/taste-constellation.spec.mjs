@@ -217,7 +217,7 @@ test('search opens a work and Connection Mode navigates to a recommendation', as
   await expect(page.locator('#recommendations')).toContainText('컨택트');
   await page.locator('[data-recommendation="tmdb:movie:329865"]').click();
   await expect(page.locator('#workTitle')).toHaveText('컨택트');
-  await expect(page.locator('#workQuote')).toContainText('상실까지 포함한 사랑');
+  await expect(page.locator('#workQuote')).toHaveText('“말이 통하지 않는 외계인 앞에서 인류의 첫 무기가 질문이 되는 작품.”');
 });
 
 test('save, archive, delete, and undo keep the constellation in sync', async ({page}) => {
