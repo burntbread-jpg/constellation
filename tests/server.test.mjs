@@ -896,7 +896,7 @@ test('optional local AI accepts only zero-cost quality-gated public metadata', a
   const aiEnv={...env,LOCAL_AI_ENABLED:'true',LOCAL_AI_ZERO_COST_ACK:'true',LOCAL_AI_MODEL:'local-test',LOCAL_AI_CHAT_ENDPOINT:'https://local-ai.test/v1/chat/completions'};
   const result=await worker.fetch(new Request('https://site.test/api/editorial-intro',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({work:{id:'book:ai-quality',title:'기억의 방',creator:'작가',mediaType:'BOOK',description:'닫힌 방의 창문에서 잃어버린 가족의 기억을 복원하는 소설',tags:['기억','상실']}})}),aiEnv),data=await result.json();
   assert.equal(result.status,200);
-  assert.equal(data.engine,'local-ai-editorial-v7');
+  assert.equal(data.engine,'local-ai-editorial-v8');
   assert.equal(data.cost,'free-local');
   assert.equal(data.guardrails.personalDataSent,false);
   assert.equal(data.guardrails.aiOutcome,'accepted');
@@ -928,17 +928,17 @@ test('personal editorial gate rejects synopsis copy learned from 80 reviews', as
   assert.equal(data.guardrails.fallback,true);
 });
 
-test('personal editorial v7 accepts a grounded concrete single-reversal pattern', async () => {
+test('personal editorial v8 accepts a grounded concrete single-reversal pattern', async () => {
   state.localAiMode='preferred';
   const aiEnv={...env,LOCAL_AI_ENABLED:'true',LOCAL_AI_ZERO_COST_ACK:'true',LOCAL_AI_MODEL:'local-preferred-v3',LOCAL_AI_CHAT_ENDPOINT:'https://local-ai.test/v1/chat/completions'};
   const result=await worker.fetch(new Request('https://site.test/api/editorial-intro',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({work:{id:'book:preferred-v3',title:'심판의 공책',creator:'작가',mediaType:'BOOK',description:'이름을 적으면 사람이 죽는 공책을 얻은 학생이 정의를 실행하려 한다',tags:['정의와 죄책감','권력과 통제']}})}),aiEnv),data=await result.json();
   assert.equal(result.status,200);
-  assert.equal(data.engine,'local-ai-editorial-v7');
+  assert.equal(data.engine,'local-ai-editorial-v8');
   assert.equal(data.text,'이름을 적는 순간 죽는 공책이 정의감을 죽이기 시작하는 작품.');
-  assert.equal(data.guardrails.promptVersion,'personal-editorial-v7-scene');
+  assert.equal(data.guardrails.promptVersion,'personal-editorial-v8-copyedit');
 });
 
-test('personal editorial v7 retries rejected text once and keeps only a grounded replacement', async () => {
+test('personal editorial v8 retries rejected text once and keeps only a grounded replacement', async () => {
   const work={id:'book:dedup-retry-v3',title:'심판의 공책',creator:'작가',mediaType:'BOOK',description:'이름을 적으면 사람이 죽는 공책을 얻은 학생이 정의를 실행하려 한다',tags:['정의와 죄책감','권력과 통제']};
   const baseline=await worker.fetch(new Request('https://site.test/api/editorial-intro',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({work})}),env),baselineData=await baseline.json();
   state.localAiMode='duplicateThenPreferred';state.localAiDuplicateText=baselineData.controlText;
@@ -947,24 +947,25 @@ test('personal editorial v7 retries rejected text once and keeps only a grounded
   const result=await worker.fetch(new Request('https://site.test/api/editorial-intro',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({work})}),aiEnv),data=await result.json();
   assert.equal(result.status,200);
   assert.equal(state.localAiCalls.length-callsBefore,2);
-  assert.equal(data.engine,'local-ai-editorial-v7');
+  assert.equal(data.engine,'local-ai-editorial-v8');
   assert.equal(data.text,'이름을 적는 순간 죽는 공책이 정의감을 죽이기 시작하는 작품.');
   assert.notEqual(data.text,data.controlText);
 });
 
-test('personal editorial v7 reranks three grounded candidates and ignores synopsis and spoiler options', async () => {
+test('personal editorial v8 reranks three grounded candidates and ignores synopsis and spoiler options', async () => {
   state.localAiMode='multiRank';
   const aiEnv={...env,LOCAL_AI_ENABLED:'true',LOCAL_AI_ZERO_COST_ACK:'true',LOCAL_AI_MODEL:'local-rerank-v4',LOCAL_AI_CHAT_ENDPOINT:'https://local-ai.test/v1/chat/completions'};
   const result=await worker.fetch(new Request('https://site.test/api/editorial-intro',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({work:{id:'book:rerank-v4',title:'심판의 공책',creator:'작가',mediaType:'BOOK',description:'이름을 적으면 사람이 죽는 공책을 얻은 학생이 정의를 실행하려 한다',tags:['정의와 죄책감','권력과 통제']}})}),aiEnv),data=await result.json();
   assert.equal(result.status,200);
   assert.equal(data.text,'이름을 적는 순간 죽는 공책이 정의감을 죽이기 시작하는 작품.');
-  assert.equal(data.guardrails.promptVersion,'personal-editorial-v7-scene');
+  assert.equal(data.guardrails.promptVersion,'personal-editorial-v8-copyedit');
   const sent=state.localAiCalls.at(-1).messages.at(-1).content;
   assert.match(sent,/approvedExamples/);
+  assert.match(sent,/draft/);
   assert.doesNotMatch(sent,/controlText/);
 });
 
-test('personal editorial v7 rejects late-plot spoilers and near-duplicate control copy', async () => {
+test('personal editorial v8 rejects late-plot spoilers and near-duplicate control copy', async () => {
   const work={id:'film:guard-v3',title:'오래된 캠코더',creator:'감독',mediaType:'FILM',description:'딸이 캠코더에 담긴 아버지와의 휴가를 되돌아본다',tags:['기억','상실','가족']};
   const baseline=await worker.fetch(new Request('https://site.test/api/editorial-intro',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({work})}),env),baselineData=await baseline.json();
   state.localAiDuplicateText=baselineData.controlText;

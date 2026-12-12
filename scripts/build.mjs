@@ -45,7 +45,8 @@ export async function workReferences() {
   }
   for (const item of evidence) references.set(key(item), {...references.get(key(item)), ...item});
   const edits = JSON.parse(await readFile(join(root, 'src/server/editorial-v7.json'), 'utf8'));
-  for (const edit of edits) {
+  const personal = JSON.parse(await readFile(join(root, 'src/server/editorial-personal.json'), 'utf8'));
+  for (const edit of [...edits, ...personal]) {
     const previous = references.get(key(edit));
     const aliases = [...new Set([...(previous?.aliases || []), ...edit.aliases])];
     references.set(key(edit), {...previous, ...edit, aliases, edited:true});

@@ -5,6 +5,27 @@ import test from 'node:test';
 const manifest = JSON.parse(fs.readFileSync('quality/catalog-review-100.json', 'utf8'));
 const report = JSON.parse(fs.readFileSync('quality/reports/catalog-review-100.json', 'utf8'));
 
+test('personal editorial references publish the 39 approved originals and the approved Minari edit', async () => {
+  const records=JSON.parse(fs.readFileSync('src/server/editorial-personal.json','utf8'));
+  const {default:worker}=await import('../dist/server/index.js');
+  assert.equal(records.filter(record=>record.reviewStatus==='approved-3').length,39);
+  const approvedEdits=records.filter(record=>record.reviewStatus==='approved-edit');
+  assert.deepEqual(approvedEdits.map(record=>record.title),['미나리']);
+  assert.equal(approvedEdits[0].editorialIntro,
+    '아버지가 농장에 심을 작물을 고르는 동안 할머니는 개울가에 미나리를 심는 작품.');
+  const references=JSON.parse(fs.readFileSync('dist/client/work-reference.json','utf8'));
+  for(const [index,record] of records.entries()){
+    const {title,year,mediaType,creator,editorialIntro}=record;
+    const match=references.find(item=>item.title===title && item.year===year && item.mediaType===mediaType);
+    assert.equal(match?.editorialIntro,editorialIntro,title);
+    const response=await worker.fetch(new Request('https://site.test/api/editorial-intro',{
+      method:'POST',headers:{'cf-connecting-ip':'198.51.100.'+(index+1)},
+      body:JSON.stringify({work:{id:'review:'+index,title,year,mediaType,creator}})
+    }),{});
+    assert.equal((await response.json()).text,editorialIntro,title);
+  }
+});
+
 test('v7 edited lines replace stale copy only on the matching work', async () => {
   const {default:worker}=await import('../dist/server/index.js');
   const edits=JSON.parse(fs.readFileSync('src/server/editorial-v7.json','utf8'));
