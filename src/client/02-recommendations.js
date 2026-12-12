@@ -1,6 +1,6 @@
 let workReferencesJob;
 function loadWorkReferences() {
-  return workReferencesJob ||= fetch('/work-reference.json?v=9')
+  return workReferencesJob ||= fetch('/work-reference.json?v=10')
     .then(response => response.ok ? response.json() : Promise.reject())
     .then(items => Array.isArray(items) ? items : [])
     .catch(() => { workReferencesJob = null; return []; });

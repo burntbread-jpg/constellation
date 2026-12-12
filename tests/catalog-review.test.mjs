@@ -1,10 +1,13 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
-import {composeServer} from '../scripts/build.mjs';
+import {composeServer,workReferences} from '../scripts/build.mjs';
 
 const manifest = JSON.parse(fs.readFileSync('quality/catalog-review-100.json', 'utf8'));
 const report = JSON.parse(fs.readFileSync('quality/reports/catalog-review-100.json', 'utf8'));
+const revisions = JSON.parse(fs.readFileSync('quality/reports/editorial-style-revisions.json', 'utf8'));
+const currentLine = ({id,title,mediaType,year,editorialIntro}) => revisions.find(row =>
+  row.id === (id || null) && row.title === title && row.mediaType === mediaType && row.year === year)?.after || editorialIntro;
 
 test('new editorial lines preserve work identity and editions reuse their original line', async () => {
   const code=await composeServer();
@@ -16,10 +19,12 @@ test('new editorial lines preserve work identity and editions reuse their origin
   for(const work of edits){
     assert.ok(work.editorialIntro.length>=25 && work.editorialIntro.length<=55,work.title);
     assert.match(work.editorialIntro,/^[^.!?。！？]+ 작품\.$/u,work.title);
-    assert.equal(curatedEditorial(work),work.editorialIntro,work.id);
+    assert.equal(curatedEditorial(work),currentLine(work),work.id);
   }
+  const references=await workReferences();
   for(const edition of editions){
-    const expected=curatedEditorial(edition.target);
+    const target=edition.target;
+    const expected=references.find(ref=>ref.title===target.title && ref.mediaType===target.mediaType && ref.year===target.year)?.editorialIntro;
     assert.ok(expected,edition.id);
     assert.equal(curatedEditorial(edition),expected,edition.id);
   }
@@ -103,12 +108,13 @@ test('the complete local catalog has distinct lines and the audited edits overri
     assert.ok(line.length>=25 && line.length<=55,identity);
     assert.match(line,/^[^.!?。！？]+ 작품\.$/u,identity);
     const work={id:'audit:'+index,title,mediaType,year:Number(year)};
+    const expected=currentLine({...work,id:null,editorialIntro:line});
     const displayed=withWorkReference({...work,quote:'stale',editorialIntro:'stale'},refs);
-    assert.equal(displayed.quote||displayed.editorialIntro,line,identity);
+    assert.equal(displayed.quote||displayed.editorialIntro,expected,identity);
     const response=await worker.fetch(new Request('https://audit.test/api/editorial-intro',{
       method:'POST',headers:{'cf-connecting-ip':'203.0.113.'+(index+1)},body:JSON.stringify({work})
     }),{});
-    assert.equal((await response.json()).text,line,identity);
+    assert.equal((await response.json()).text,expected,identity);
   }
 });
 
@@ -126,7 +132,8 @@ test('editorial audit accounts for all 162 original works and serves reviewed co
     assert.ok(row.sources.length && row.sources.every(url=>url.startsWith('https://')),row.id);
     if(row.status==='held'){
       assert.ok(row.reason,row.id);
-      assert.equal(refs.some(ref=>ref.id===row.id),false,row.id);
+      const revision=revisions.find(item=>item.id===row.id && item.newReference);
+      assert.equal(refs.some(ref=>ref.id===row.id),Boolean(revision?.source),row.id);
       continue;
     }
     if(row.status==='excluded'){
@@ -137,7 +144,7 @@ test('editorial audit accounts for all 162 original works and serves reviewed co
     const reference=row.status==='published'
       ? refs.find(ref=>ref.id===row.id)
       : refs.find(ref=>ref.title===link.target.title && ref.mediaType===link.target.mediaType && ref.year===link.target.year);
-    const line=row.editorialIntro??reference?.editorialIntro;
+    const line=row.editorialIntro?currentLine({...reference,editorialIntro:row.editorialIntro}):reference?.editorialIntro;
     assert.equal(reference?.editorialIntro,line,row.id);
     assert.ok(line.length>=25 && line.length<=55,row.id);
     const {id,title,mediaType,year}=row;
@@ -147,6 +154,35 @@ test('editorial audit accounts for all 162 original works and serves reviewed co
     }),{});
     assert.equal((await response.json()).text,line,row.id);
   }
+});
+
+test('editorial revisions reach details and recommendations without leaking between homonyms', async () => {
+  const code=await composeServer();
+  const {curatedEditorial,recommendationEditorial,applyEditorialMedium}=await import('data:text/javascript;base64,'+
+    Buffer.from(code+'\nexport {curatedEditorial,recommendationEditorial,applyEditorialMedium}').toString('base64'));
+  const refs=await workReferences();
+  const inventory=JSON.parse(fs.readFileSync('quality/reports/editorial-style-inventory.json','utf8'));
+  assert.equal(inventory.length,536);
+  assert.equal(inventory.filter(item=>item.status==='revised').length,revisions.filter(item=>!item.newReference).length);
+  for(const row of revisions){
+    const ref=refs.find(ref=>ref.title===row.title && ref.year===row.year && ref.mediaType===row.mediaType &&
+      (ref.id||null)===row.id);
+    assert.match(row.after,/^[^.!?。！？]{19,52}작품\.$/u,row.title);
+    assert.ok(row.detail && (row.source || row.basis),row.title);
+    assert.notEqual(row.before,row.after,row.title);
+    assert.equal(ref?.editorialIntro,row.after,row.title);
+    assert.equal(curatedEditorial(ref),row.after,row.title);
+    assert.equal(recommendationEditorial({...ref,id:ref.id||'catalog:editorial-test',editorialIntro:row.before}),row.after,row.title);
+  }
+  const stoker={id:'tmdb:movie:86825',title:'스토커',mediaType:'FILM',year:2013};
+  assert.match(curatedEditorial(stoker),/처음 보는 삼촌/u);
+  assert.match(curatedEditorial({...stoker,id:'film:stalker',year:1979}),/소원을 이룬다는 방/u);
+  assert.equal(curatedEditorial({...stoker,id:'unknown',year:2022}),null);
+  assert.equal(curatedEditorial({...stoker,id:'unknown',year:null}),null);
+  const nana={id:'openlibrary:/works/OL118984W',title:'Nana',mediaType:'MANGA',year:1880};
+  assert.equal(applyEditorialMedium(nana).mediaType,'BOOK');
+  assert.match(curatedEditorial(nana),/극장/u);
+  assert.match(curatedEditorial({title:'NANA',mediaType:'MANGA',year:2000}),/두 여자/u);
 });
 
 test('personal editorial references publish the 39 approved originals and the approved Minari edit', async () => {
@@ -170,7 +206,7 @@ test('personal editorial references publish the 39 approved originals and the ap
   }
 });
 
-test('v7 edited lines replace stale copy only on the matching work', async () => {
+test('v7 edited lines and subsequent revisions replace stale copy only on the matching work', async () => {
   const {default:worker}=await import('../dist/server/index.js');
   const edits=JSON.parse(fs.readFileSync('src/server/editorial-v7.json','utf8'));
   const refs=JSON.parse(fs.readFileSync('dist/client/work-reference.json','utf8'));
@@ -179,13 +215,14 @@ test('v7 edited lines replace stale copy only on the matching work', async () =>
   assert.equal(new Set(edits.map(row=>row.editorialIntro)).size,40);
   for(const {title,mediaType,year,creator,editorialIntro} of edits){
     const work={id:'check:'+title,title,mediaType,year,creator};
+    const expected=currentLine({...work,id:null,editorialIntro});
     assert.match(editorialIntro,/^[^.!?。！？]{19,52}작품\.$/u,title);
     const response=await worker.fetch(new Request('https://site.test/api/editorial-intro',{
       method:'POST',headers:{'cf-connecting-ip':'192.0.2.'+(1+edits.findIndex(item=>item.title===title))},body:JSON.stringify({work})
     }),{});
-    assert.equal((await response.json()).text,editorialIntro,title);
+    assert.equal((await response.json()).text,expected,title);
     const updated=withWorkReference({...work,editorialIntro:'stale',quote:'stale'},refs);
-    assert.equal(updated.quote||updated.editorialIntro,editorialIntro,title);
+    assert.equal(updated.quote||updated.editorialIntro,expected,title);
   }
   const other={mediaType:'FILM',year:2023,title:'괴물',creator:'고레에다 히로카즈'};
   assert.equal(withWorkReference(other,refs).editorialIntro,undefined);

@@ -63,6 +63,23 @@ export async function workReferences() {
     const aliases = [...new Set([...(previous?.aliases || []), ...edit.aliases])];
     references.set(slot, {...previous, ...edit, aliases, edited:true});
   }
+  const revisions = JSON.parse(await readFile(join(root, 'quality/reports/editorial-style-revisions.json'), 'utf8'));
+  for (const {id, title, mediaType, year, creator, before, after, source, newReference, providerMediaType} of revisions) {
+    const identity = key({title, mediaType, year});
+    const slot = Array.from(references.entries()).find(([, item]) =>
+      key(item) === identity && (item.id || null) === id)?.[0];
+    const previous = references.get(slot);
+    if (newReference) {
+      if (slot || !id || !creator) throw new Error(`Invalid new editorial reference: ${id || title}`);
+      references.set(`${identity}:${id}`, {id,title,mediaType,year,creator,editorialIntro:after,evidenceUrl:source,edited:true,
+        ...(providerMediaType ? {providerMediaType} : {})});
+      continue;
+    }
+    if (!previous || previous.reviewStatus || previous.editorialIntro !== before) {
+      throw new Error(`Editorial revision baseline changed: ${id || title}`);
+    }
+    references.set(slot, {...previous, editorialIntro:after, edited:true});
+  }
   return [...references.values()];
 }
 

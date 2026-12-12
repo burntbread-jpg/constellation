@@ -409,8 +409,7 @@ function curatedEditorial(work){
   for(const title of [work.title,work.original_title,work.originalTitle]){
     const found=CURATED_EDITORIAL.get(`${mediaType}:${searchKey(title)}`);
     if(!found)continue;
-    const year=Number(work.release_year||work.year);
-    if(!year||reviewed||!WORK_REFERENCES.some(item=>item.mediaType===mediaType&&
+    if(reviewed||!WORK_REFERENCES.some(item=>item.mediaType===mediaType&&
       [item.title,...(item.aliases||[])].some(name=>referenceKey(name)===referenceKey(title))))return found;
   }
   return reviewed?.editorialIntro||null;
