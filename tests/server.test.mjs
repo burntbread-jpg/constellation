@@ -834,7 +834,7 @@ test('book publishers returns deduplicated Korean edition publishers', async () 
   assert.equal(data.language, 'ko');
 });
 
-test('editorial intro compresses a work into conflict, motif, and escalation', async () => {
+test('editorial intro does not publish a generic draft as a work-specific review', async () => {
   const result = await worker.fetch(new Request('https://site.test/api/editorial-intro', {
     method: 'POST',
     headers: {'content-type': 'application/json'},
@@ -845,9 +845,25 @@ test('editorial intro compresses a work into conflict, motif, and escalation', a
   }), env);
   assert.equal(result.status, 200);
   const data = await result.json();
-  assert.equal(data.text, '잃어버린 것을 붙잡으려는 마음을 기억이 스스로를 배반하는 순간까지 밀어붙인 작품.');
+  assert.equal(data.text, null);
+  assert.equal(data.controlText, '잃어버린 것을 붙잡으려는 마음을 기억이 스스로를 배반하는 순간까지 밀어붙인 작품.');
   assert.equal(data.engine, 'metadata-editorial-v2');
   assert.equal(data.cost, 'free');
+});
+
+test('editorial intro loads the saved line only for the matching reviewed identity', async () => {
+  const id='film:stored-editorial';
+  const line='닫힌 문을 사이에 두고 같은 소리를 완전히 다르게 듣는 작품.';
+  state.works.set(id,{id,title:'문 앞의 소리',media_type:'FILM',release_year:2005,
+    catalog_status:'verified',editorial_intro:line});
+  const request=work=>worker.fetch(new Request('https://site.test/api/editorial-intro',{
+    method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({work})
+  }),env).then(response=>response.json());
+  const work={id,title:'문 앞의 소리',mediaType:'FILM',year:2005};
+  assert.equal((await request(work)).text,line);
+  assert.equal((await request({...work,year:2025})).text,null);
+  assert.equal((await request({...work,mediaType:'TV'})).text,null);
+  assert.equal((await request({...work,title:'다른 작품'})).text,null);
 });
 
 test('editorial intro preserves the curated Evangelion hook', async () => {

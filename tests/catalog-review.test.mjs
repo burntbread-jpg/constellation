@@ -34,6 +34,7 @@ test('search leads with the identified work and its cover when providers are una
     ['기생수','기생수','MANGA',1988],
     ['강철의 연금술사','강철의 연금술사','MANGA',2001],
     ['공각기동대','공각기동대','ANIME',1995],
+    ['아마데우스 영화','아마데우스','FILM',1984],
     ['백년의 고독 소설','백년의 고독','BOOK',1967],
     ['작은 아씨들 소설','작은 아씨들','BOOK',1868],
     ['제인 에어 소설','제인 에어','BOOK',1847],

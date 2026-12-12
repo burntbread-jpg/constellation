@@ -269,7 +269,7 @@ async function aiEditorialAbGuarded(request,env){
     failed:results.length-accepted,outcomes,retryAt,exhausted:pending.length===0}});
 }
 async function localAiStatus(request,env){if(!await currentUser(request))return json({error:'로그인이 필요합니다.'},401);if(!metadataReviewer(request,env))return json({error:'검수 권한이 없습니다.'},403);const config=localAiConfig(env),usageLimits=localAiUsagePolicy(env),defaultEnabled=await aiEditorialDefaultEnabled(env);return json({enabled:config.enabled,defaultEnabled,configured:config.configured,model:config.model,reason:config.reason,promptVersion:EDITORIAL_PROMPT_VERSION,personalCalibration:{baselineReviews:120,v6Reviews:40,v7Reviews:40,excludedContaminatedReviews:21,approvedThreeStarLines:APPROVED_THREE_STAR_KEYS.size+WORK_REFERENCES.filter(item=>item.reviewStatus==='approved-3').length,preferenceOwner:'single-reviewer',rules:['verified-creative-works-only','canonical-work-deduplication','metadata-grounded-anchor','work-specific-anchor','natural-scene-and-causality','three-candidate-rerank','essence-not-synopsis','plain-language','factual-only','spoiler-free','minimal-copyedit']},guardrails:{zeroCostOnly:true,meteredProvidersBlocked:true,personalDataSent:false,publicMetadataOnly:true,deterministicFallback:true,timeoutMs:8000,qualityGate:config.qualityGate,promotionGate:{sampleSize:40,minReviewsPerWork:1,minReviewers:1,personalCalibration:true,minPassRate:.8,maxSpoilers:0,minPreferenceUplift:.05},usageLimits:{dailyService:usageLimits.daily,hourlyPerUser:usageLimits.hourly}},fallbackEngine:config.fallbackEngine})}
-async function persistCatalogWorks(env,items){if(!dbReady(env)||!items?.length)return 0;const unique=new Map;for(const candidate of items.slice(0,80)){if(!isPublishedBook(candidate))continue;const work=normalizeWork(candidate);if(!work.id||!work.title||unique.has(work.id))continue;const analysis=analyzeTaste(work,'',5),editorialIntro=work.editorial_intro||editorialLine(work,analysis),catalogStatus=work.source==='Taste Constellation'?'curated':'candidate';unique.set(work.id,{...work,editorial_intro:editorialIntro,catalog_status:catalogStatus,taste_analysis:analysis,taste_vector:tasteVector(analysis.tags)})}const payload=[...unique.values()];if(!payload.length)return 0;try{return Number(await supabase(env,'rpc/upsert_work_catalog',{method:'POST',body:{p_works:payload}}))||payload.length}catch(error){console.error('Work catalog indexing unavailable',error);return 0}}
+async function persistCatalogWorks(env,items){if(!dbReady(env)||!items?.length)return 0;const unique=new Map;for(const candidate of items.slice(0,80)){if(!isPublishedBook(candidate))continue;const work=normalizeWork(candidate);if(!work.id||!work.title||unique.has(work.id))continue;const analysis=analyzeTaste(work,'',5),editorialIntro=curatedEditorial(work),catalogStatus=work.source==='Taste Constellation'?'curated':'candidate';unique.set(work.id,{...work,editorial_intro:editorialIntro,catalog_status:catalogStatus,taste_analysis:analysis,taste_vector:tasteVector(analysis.tags)})}const payload=[...unique.values()];if(!payload.length)return 0;try{return Number(await supabase(env,'rpc/upsert_work_catalog',{method:'POST',body:{p_works:payload}}))||payload.length}catch(error){console.error('Work catalog indexing unavailable',error);return 0}}
 async function catalogMatches(env,analysis,excluded,mode){if(!dbReady(env)||!validTasteAnalysis(analysis))return[];try{const rows=await supabase(env,'rpc/match_work_catalog',{method:'POST',body:{p_query:vectorLiteral(weightedVectorValues(analysis.tags,mode)),p_excluded:[...excluded].slice(0,1000),p_limit:48}});return(rows||[]).map(row=>({...toClientWork(row),_catalogAnalysis:row.taste_analysis||null,_catalogSimilarity:Number(row.similarity)||0}))}catch(error){console.error('pgvector catalog matching unavailable',error);return[]}}
 function stripCatalogMeta(work){const{_catalogSimilarity,_catalogAnalysis,analysis,...client}=work;return client}
 const EDITORIAL_PAIRS=[
@@ -357,14 +357,15 @@ const APPROVED_THREE_STAR_KEYS=new Set([
  'BOOK:1984','BOOK:나를보내지마','BOOK:노인과바다','BOOK:눈먼자들의도시','BOOK:로드','BOOK:멋진신세계','BOOK:변신','BOOK:사랑의기술','BOOK:솔라리스','BOOK:시녀이야기','BOOK:인간실격','BOOK:참을수없는존재의가벼움'
  ,'MANGA:잘자푼푼','ANIME:장송의프리렌','ANIME:천사의알','FILM:트리오브라이프','BOOK:파리대왕','ANIME:파프리카','FILM:패스트라이브즈','BOOK:프랑켄슈타인','MANGA:플루토','ANIME:하이바네연맹','FILM:현기증','MANGA:nana'
 ]);
-function editedWork(work){
+function editedWork(work,includeCatalog=false){
   const mediaType=work.media_type||work.mediaType||work.type;
   const year=Number(work.release_year||work.year);
   const names=[work.title,work.original_title,work.originalTitle].filter(Boolean).map(referenceKey);
-  return WORK_REFERENCES.find(item=>item.edited && item.mediaType===mediaType &&
+  const matches=WORK_REFERENCES.filter(item=>(item.edited||includeCatalog) && item.editorialIntro && item.mediaType===mediaType &&
     [item.title,...(item.aliases||[])].some(name=>names.includes(referenceKey(name))) &&
     (item.year===year || ((!year || mediaType==='BOOK' || mediaType==='MANGA') &&
       referenceKey(item.creator)===referenceKey(work.creator))));
+  return matches.length===1?matches[0]:null;
 }
 function approvedEditorialExamples(work){
   const own=editedWork(work);
@@ -381,13 +382,31 @@ function approvedEditorialExamples(work){
 function curatedEditorial(work){
   const edited=editedWork(work);
   if(edited)return edited.editorialIntro;
+  const reviewed=editedWork(work,true);
   const mediaType=String(work.media_type||work.mediaType||work.type||'').toUpperCase();
   for(const title of [work.title,work.original_title,work.originalTitle]){
     const found=CURATED_EDITORIAL.get(`${mediaType}:${searchKey(title)}`);
-    if(found)return found;
+    if(!found)continue;
+    const year=Number(work.release_year||work.year);
+    if(!year||reviewed||!WORK_REFERENCES.some(item=>item.mediaType===mediaType&&
+      [item.title,...(item.aliases||[])].some(name=>referenceKey(name)===referenceKey(title))))return found;
   }
-  return null;
+  return reviewed?.editorialIntro||null;
+}
+async function storedEditorial(work,env){
+  if(!dbReady(env))return null;
+  const params=new URLSearchParams({id:`eq.${work.id}`,select:'title,original_title,media_type,release_year,editorial_intro,catalog_status',
+    catalog_status:'in.(verified,curated)',limit:'1'});
+  try{
+    const [row]=await supabase(env,`works?${params}`)||[];
+    if(!row||!['verified','curated'].includes(row.catalog_status)||row.media_type!==work.media_type||
+      row.release_year!==work.release_year)return null;
+    const titles=[work.title,work.original_title].filter(Boolean).map(referenceKey);
+    if(![row.title,row.original_title].filter(Boolean).some(title=>titles.includes(referenceKey(title))))return null;
+    const text=row.editorial_intro?.trim();
+    return text&&!isGenericEditorial(text)?text:null;
+  }catch{return null;}
 }
 function koreanParticle(value,withBatchim,withoutBatchim){const last=[...String(value||'').trim()].at(-1),code=last?.charCodeAt(0)||0;return code>=0xAC00&&code<=0xD7A3?(code-0xAC00)%28?withBatchim:withoutBatchim:withoutBatchim}
 function editorialLine(work,analysis){const curated=curatedEditorial(work);if(curated)return curated;const tags=(analysis?.tags||[]).map(item=>item.tag),set=new Set(tags);for(const[pair,line]of EDITORIAL_PAIRS)if(pair.every(tag=>set.has(tag)))return line;const a=EDITORIAL_PHRASES[tags[0]]||'마음속에 숨겨 둔 질문',b=EDITORIAL_PHRASES[tags[1]]||'무너지는 세계',aObject=`${a}${koreanParticle(a,'을','를')}`,aAnd=`${a}${koreanParticle(a,'과','와')}`,bObject=`${b}${koreanParticle(b,'을','를')}`,templates=[`${aObject} ${b}가 모습을 드러내는 순간까지 따라가는 작품.`,`${aAnd} ${bObject} 한 장면 안에서 충돌시키는 작품.`,`${aObject} 손에 쥔 채 ${b} 앞에서 마지막 선택을 기다리는 작품.`];return templates[stableHash(`${work.id}:${work.title}`)%templates.length]}
-async function editorialIntro(request,env){let payload;try{payload=await request.json()}catch{return json({error:'JSON 요청 본문이 올바르지 않습니다.'},400)}const work=normalizeWork(payload?.work||payload||{});if(!work.id||!work.title)return json({error:'소개할 작품 정보가 올바르지 않습니다.'},400);const analysis=analyzeTaste(work,'',5),curated=curatedEditorial(work),controlText=curated||editorialLine(work,analysis);if(curated)return json({text:curated,controlText,tags:analysis.tags.slice(0,3).map(item=>item.tag),engine:'curated-editorial-v2',cost:'free'});const promoted=await aiEditorialDefaultEnabled(env);if(!promoted)return json({text:controlText,controlText,tags:analysis.tags.slice(0,3).map(item=>item.tag),engine:'metadata-editorial-v2',cost:'free',guardrails:{personalDataSent:false,qualityChecked:true,fallback:true,aiOutcome:'ab_gate_pending'}});const candidate=await localAiCandidate(work,env,localAiActor(request),controlText);return json({text:candidate?.intro||controlText,controlText,tags:(candidate?.tags?.length?candidate.tags:analysis.tags).slice(0,3).map(item=>item.tag),engine:candidate?.intro?'local-ai-editorial-v8':'metadata-editorial-v2',cost:candidate?.intro?'free-local':'free',guardrails:{personalDataSent:false,qualityChecked:true,fallback:!candidate?.intro,aiOutcome:candidate?.outcome||'not_attempted',promptVersion:EDITORIAL_PROMPT_VERSION,usageLimit:candidate?.usage||null}})}
+async function editorialIntro(request,env){let payload;try{payload=await request.json()}catch{return json({error:'JSON 요청 본문이 올바르지 않습니다.'},400)}const work=normalizeWork(payload?.work||payload||{});if(!work.id||!work.title)return json({error:'소개할 작품 정보가 올바르지 않습니다.'},400);const analysis=analyzeTaste(work,'',5),curated=curatedEditorial(work)||await storedEditorial(work,env),controlText=curated||editorialLine(work,analysis);if(curated)return json({text:curated,controlText,tags:analysis.tags.slice(0,3).map(item=>item.tag),engine:'curated-editorial-v2',cost:'free'});const promoted=await aiEditorialDefaultEnabled(env);if(!promoted)return json({text:null,controlText,tags:analysis.tags.slice(0,3).map(item=>item.tag),engine:'metadata-editorial-v2',cost:'free',guardrails:{personalDataSent:false,qualityChecked:true,fallback:true,aiOutcome:'ab_gate_pending'}});const candidate=await localAiCandidate(work,env,localAiActor(request),controlText);return json({text:candidate?.intro||null,controlText,tags:(candidate?.tags?.length?candidate.tags:analysis.tags).slice(0,3).map(item=>item.tag),engine:candidate?.intro?'local-ai-editorial-v8':'metadata-editorial-v2',cost:candidate?.intro?'free-local':'free',guardrails:{personalDataSent:false,qualityChecked:true,fallback:!candidate?.intro,aiOutcome:candidate?.outcome||'not_attempted',promptVersion:EDITORIAL_PROMPT_VERSION,usageLimit:candidate?.usage||null}})}
