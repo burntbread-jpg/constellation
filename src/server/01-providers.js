@@ -2,24 +2,52 @@ const json=(data,status=200)=>new Response(JSON.stringify(data),{status,headers:
 const clean=s=>(s||'').replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim();
 const year=v=>String(v||'').match(/\d{4}/)?.[0]||null;
 const timedFetch=(input,init={},timeout=7000)=>fetch(input,{...init,signal:init.signal||AbortSignal.timeout(timeout)});
-const WEB_NOVEL_PATTERN=/웹\s*소설|web\s*novel|카카오페이지|문피아|노벨피아|조아라/iu;
-const isWebNovelMetadata=value=>WEB_NOVEL_PATTERN.test([value?.title,value?.description,...(value?.tags||[]),...(value?.categories||[])].filter(Boolean).join(' '));
+const WEB_NOVEL_PATTERN=/웹\s*소설|인터넷\s*소설|\b(?:web\s*novels?|online serial novels?)\b|ネット小説|ウェブ小説|카카오\s*페이지|문피아|노벨피아|조아라|소설가가\s*되자/iu;
+const DIGITAL_FICTION_PACKAGE=/\[(?:(?:BL|로맨스|판타지|무협)\s*(?:세트|합본)|(?:e\s*book|전자책)\s*(?:세트|합본)?|(?:세트|합본)\s*(?:BL|로맨스|판타지|무협))\]|\[(?:세트|합본)\]\s*\[(?:BL|로맨스|판타지|무협)\]/iu;
+const LITERARY_AWARD_SOURCES={
+  Seiun:/^https:\/\/(?:www\.)?sf-fan\.gr\.jp\/awards\//u,
+  Hugo:/^https:\/\/(?:www\.)?thehugoawards\.org\//u,
+  Nebula:/^https:\/\/nebulas\.sfwa\.org\//u,
+  Booker:/^https:\/\/(?:www\.)?thebookerprizes\.com\//u
+};
+function literaryAwardException(work) {
+  if((work.mediaType||work.media_type)!=='BOOK')return false;
+  const author=referenceKey(String(work.creator||'').split(/[,;（(]/u)[0]);
+  const titles=[work.title,work.originalTitle].filter(Boolean).map(referenceKey);
+  // 2015 Seiun, translated long fiction. Add exceptions only with a published winner record.
+  // https://www.sf-fan.gr.jp/awards/list.html
+  if(['andyweir','앤디위어','アンディウィアー'].includes(author) &&
+    titles.some(title=>['themartian','themartiananovel','마션','火星の人'].includes(title)))return true;
+  return Boolean(author)&&WORK_REFERENCES.some(ref=>ref.mediaType==='BOOK' && referenceKey(ref.creator)===author &&
+    [ref.title,...(ref.aliases||[])].some(title=>titles.includes(referenceKey(title))) &&
+    ref.recognition?.some(award=>award.kind==='award'&&LITERARY_AWARD_SOURCES[award.label]?.test(award.url||'')));
+}
+function isExcludedDigitalFiction(work) {
+  if(!['BOOK','MANGA'].includes(work.mediaType||work.media_type))return false;
+  const title=String(work.title||'').normalize('NFKC');
+  const loveSick=/^(?:pipin|피핀)$/iu.test(String(work.creator||'').trim()) &&
+    /러브\s*시크|\blove\s*sick\b/iu.test(title);
+  const genreEbook=work.digitalEdition===true&&/^\[(?:BL|로맨스|판타지|무협)\]/iu.test(title);
+  const metadata=[title,work.subtitle,work.description,...(work.tags||[]),...(work.categories||[])].filter(Boolean).join(' ');
+  return (loveSick||genreEbook||DIGITAL_FICTION_PACKAGE.test(title)||WEB_NOVEL_PATTERN.test(metadata)) &&
+    !literaryAwardException(work);
+}
 const STUDY_BOOK_PATTERN=/\b(?:study aids?|textbooks?|test preparation|juvenile nonfiction|education(?:al)? workbooks?)\b|교양\s*수업|학습(?:서|지|교재)|문제집|워크북|수험서|입시|내신|기출\s*문제|모의\s*고사|자습서|평가\s*문제집|교과서|강의\s*교재|청소년\s*교양/iu;
 const isStudyBookMetadata=value=>STUDY_BOOK_PATTERN.test([value?.title,value?.subtitle,value?.description,...(value?.tags||[]),...(value?.categories||[])].filter(Boolean).join(' '));
 const isPublishedBook=work=>{
   const media=work?.mediaType||work?.media_type;
   if(media!=='BOOK'&&media!=='MANGA')return true;
-  if(isWebNovelMetadata(work)||isStudyBookMetadata(work))return false;
+  if(isExcludedDigitalFiction(work)||isStudyBookMetadata(work))return false;
   return media==='MANGA'||Boolean(work?.editionVerified??work?.edition_verified)||
     String(work?.source||'').includes('Taste Constellation')||normalizePublishers(work?.publishers).length>0;
 };
 const isCatalogWork=work=>Boolean(work?.title)&&work.catalogStatus!=='quarantined'&&
   !CATALOG_NON_WORK_IDS.has(work.id)&&
   !/기생충\s*challenge\b|^릿터\s*\d+\s*호/iu.test(work.title)&&isPublishedBook(work);
-async function openLibrary(q){const u=new URL('https://openlibrary.org/search.json');u.searchParams.set('q',q);u.searchParams.set('limit','6');u.searchParams.set('fields','key,title,author_name,first_publish_year,cover_i,subject,publisher,language');const r=await timedFetch(u,{headers:{'user-agent':'TasteConstellation/1.0'}});if(!r.ok)throw new Error(`Open Library ${r.status}`);const d=await r.json();return(d.docs||[]).filter(x=>(x.publisher||[]).length&&!isWebNovelMetadata({title:x.title,tags:x.subject||[]})&&!isStudyBookMetadata({title:x.title,tags:x.subject||[]})).map((x,providerRank)=>({id:`openlibrary:${x.key}`,externalId:x.key,title:x.title,originalTitle:null,creator:x.author_name?.slice(0,2).join(', ')||'작자 미상',year:x.first_publish_year||null,mediaType:'BOOK',posterUrl:x.cover_i?`https://covers.openlibrary.org/b/id/${x.cover_i}-M.jpg`:null,description:'Open Library 도서 정보',tags:(x.subject||[]).slice(0,8),publishers:(x.publisher||[]).slice(0,8),editionVerified:true,source:'Open Library',providerRank}))}
+async function openLibrary(q){const u=new URL('https://openlibrary.org/search.json');u.searchParams.set('q',q);u.searchParams.set('limit','6');u.searchParams.set('fields','key,title,author_name,first_publish_year,cover_i,subject,publisher,language');const r=await timedFetch(u,{headers:{'user-agent':'TasteConstellation/1.0'}});if(!r.ok)throw new Error(`Open Library ${r.status}`);const d=await r.json();return(d.docs||[]).filter(x=>(x.publisher||[]).length&&!isExcludedDigitalFiction({title:x.title,creator:x.author_name?.join(', '),mediaType:'BOOK',tags:x.subject||[]})&&!isStudyBookMetadata({title:x.title,tags:x.subject||[]})).map((x,providerRank)=>({id:`openlibrary:${x.key}`,externalId:x.key,title:x.title,originalTitle:null,creator:x.author_name?.slice(0,2).join(', ')||'작자 미상',year:x.first_publish_year||null,mediaType:'BOOK',posterUrl:x.cover_i?`https://covers.openlibrary.org/b/id/${x.cover_i}-M.jpg`:null,description:'Open Library 도서 정보',tags:(x.subject||[]).slice(0,8),publishers:(x.publisher||[]).slice(0,8),editionVerified:true,source:'Open Library',providerRank}))}
 async function aniList(q){const query=`query($search:String){Page(page:1,perPage:6){media(search:$search,type:ANIME,sort:SEARCH_MATCH){id title{userPreferred native} description(asHtml:false) startDate{year} coverImage{extraLarge large} genres tags{rank name} staff(perPage:1,sort:RELEVANCE){nodes{name{full}}}}}}`;const r=await timedFetch('https://graphql.anilist.co',{method:'POST',headers:{'content-type':'application/json','accept':'application/json'},body:JSON.stringify({query,variables:{search:q}})});if(!r.ok)throw new Error(`AniList ${r.status}`);const d=await r.json();return(d.data?.Page?.media||[]).map((x,providerRank)=>({id:`anilist:${x.id}`,externalId:String(x.id),title:x.title.userPreferred,originalTitle:x.title.native,creator:x.staff?.nodes?.[0]?.name?.full||'제작진 정보 없음',year:x.startDate?.year||null,mediaType:'ANIME',posterUrl:x.coverImage?.extraLarge||x.coverImage?.large||null,description:clean(x.description)||'AniList 애니메이션 정보',tags:[...(x.genres||[]),...(x.tags||[]).sort((a,b)=>b.rank-a.rank).slice(0,6).map(t=>t.name)].slice(0,10),source:'AniList',providerRank}))}
 async function tmdb(q,env){if(!env.TMDB_READ_TOKEN)return[];const u=new URL('https://api.themoviedb.org/3/search/multi');u.searchParams.set('query',q);u.searchParams.set('language','ko-KR');u.searchParams.set('include_adult','false');const r=await timedFetch(u,{headers:{authorization:`Bearer ${env.TMDB_READ_TOKEN}`,accept:'application/json'}});if(!r.ok)throw new Error(`TMDB ${r.status}`);const d=await r.json();return(d.results||[]).filter(x=>x.media_type==='movie'||x.media_type==='tv').slice(0,6).map((x,providerRank)=>{const anime=Array.isArray(x.genre_ids)&&x.genre_ids.includes(16)&&x.original_language==='ja';return{id:`tmdb:${x.media_type}:${x.id}`,externalId:String(x.id),title:x.title||x.name,originalTitle:x.original_title||x.original_name,creator:anime?'일본 애니메이션':x.media_type==='movie'?'영화':'TV 시리즈',year:year(x.release_date||x.first_air_date),mediaType:anime?'ANIME':x.media_type==='movie'?'FILM':'TV',posterUrl:x.poster_path?`https://image.tmdb.org/t/p/w780${x.poster_path}`:null,description:x.overview||'TMDB 작품 정보',tags:anime?['Animation']:[],source:'TMDB',providerRank}})}
-async function googleBooks(q,env){if(!env.GOOGLE_BOOKS_API_KEY)return[];const u=new URL('https://www.googleapis.com/books/v1/volumes');u.searchParams.set('q',q);u.searchParams.set('maxResults','6');u.searchParams.set('key',env.GOOGLE_BOOKS_API_KEY);const r=await timedFetch(u);if(!r.ok)throw new Error(`Google Books ${r.status}`);const d=await r.json();return(d.items||[]).filter(x=>{const v=x.volumeInfo||{},metadata={title:v.title,subtitle:v.subtitle,description:clean(v.description),categories:v.categories||[]};return Boolean(v.publisher||v.publishedDate||(v.industryIdentifiers||[]).length)&&!isWebNovelMetadata(metadata)&&!isStudyBookMetadata(metadata)}).map((x,providerRank)=>{const v=x.volumeInfo||{};return{id:`googlebooks:${x.id}`,externalId:x.id,title:v.title,originalTitle:null,creator:(v.authors||[]).join(', ')||'작자 미상',year:year(v.publishedDate),mediaType:'BOOK',posterUrl:bookImage(v.imageLinks),description:clean(v.description)||'Google Books 도서 정보',tags:(v.categories||[]).slice(0,8),publishers:v.publisher?[v.publisher]:[],editionVerified:true,source:'Google Books',providerRank}})}
+async function googleBooks(q,env){if(!env.GOOGLE_BOOKS_API_KEY)return[];const u=new URL('https://www.googleapis.com/books/v1/volumes');u.searchParams.set('q',q);u.searchParams.set('maxResults','6');u.searchParams.set('key',env.GOOGLE_BOOKS_API_KEY);const r=await timedFetch(u);if(!r.ok)throw new Error(`Google Books ${r.status}`);const d=await r.json();return(d.items||[]).filter(x=>{const v=x.volumeInfo||{},metadata={title:v.title,subtitle:v.subtitle,creator:v.authors?.join(', '),mediaType:'BOOK',digitalEdition:x.saleInfo?.isEbook===true,description:clean(v.description),categories:v.categories||[]};return Boolean(v.publisher||v.publishedDate||(v.industryIdentifiers||[]).length)&&!isExcludedDigitalFiction(metadata)&&!isStudyBookMetadata(metadata)}).map((x,providerRank)=>{const v=x.volumeInfo||{};return{id:`googlebooks:${x.id}`,externalId:x.id,title:v.title,originalTitle:null,creator:(v.authors||[]).join(', ')||'작자 미상',year:year(v.publishedDate),mediaType:'BOOK',posterUrl:bookImage(v.imageLinks),description:clean(v.description)||'Google Books 도서 정보',tags:(v.categories||[]).slice(0,8),publishers:v.publisher?[v.publisher]:[],editionVerified:true,source:'Google Books',providerRank}})}
 const bookImage=links=>{const value=links?.extraLarge||links?.large||links?.medium||links?.small||links?.thumbnail||links?.smallThumbnail;return value?String(value).replace('http:','https:'):null};
 const KOREAN_LITERARY_PUBLISHERS=['민음사','문학동네','창비','열린책들','을유문화사','현대문학','문예출판사','펭귄클래식코리아','책세상'];
 const publisherPriority=name=>{const key=entityText(name);const index=KOREAN_LITERARY_PUBLISHERS.findIndex(item=>key.includes(entityText(item)));return index<0?0:KOREAN_LITERARY_PUBLISHERS.length-index};
@@ -97,7 +125,7 @@ function reviewedTitleKey(title) {
 }
 function reviewedSearchMatches(key, mediaType, searchableOnly = false) {
   return WORK_REFERENCES.filter(item =>
-    (!item.edited || item.posterUrl) &&
+    (!item.edited || item.posterUrl) && !isExcludedDigitalFiction(item) &&
     (!searchableOnly || item.searchable) && (!mediaType || item.mediaType === mediaType) &&
     [item.title, item.originalTitle, ...(item.aliases || [])].some(title => reviewedTitleKey(title) === key)
   ).map(item => ({

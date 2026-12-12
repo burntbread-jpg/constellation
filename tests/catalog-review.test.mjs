@@ -73,6 +73,39 @@ test('recommendations keep different same-name works separate and exclude unreli
   ]);
 });
 
+test('catalog search and recommendations filter web fiction with a verified literary award exception', async t => {
+  const {default:worker}=await import('../dist/server/index.js');
+  const code=await composeServer();
+  const {recommendationDedupe}=await import('data:text/javascript;base64,'+
+    Buffer.from(code+'\nexport {recommendationDedupe}').toString('base64'));
+  const paperback={mediaType:'BOOK',year:2017,editionVerified:true,posterUrl:'https://example.org/poster.jpg',
+    description:'표지와 출판사가 있는 도서입니다. 등장인물과 배경을 소개합니다.'};
+  const pack={...paperback,id:'googlebooks:pack',title:'[BL세트]러브 시크(Love Sick)(전2권/완결)',creator:'Pipin'};
+  const plainPack={...pack,id:'googlebooks:plain-pack',title:'러브 시크 1'};
+  const serial={...paperback,id:'googlebooks:serial',title:'미확인 연재 작품',creator:'다른 작가',
+    tags:['인터넷 소설'],recognition:[{kind:'award',label:'Seiun'}]};
+  const martian={...paperback,id:'googlebooks:martian',title:'마션',creator:'앤디 위어',tags:['웹소설']};
+  const sameTitle={...martian,id:'googlebooks:other-martian',creator:'다른 작가'};
+  const print={...paperback,id:'googlebooks:printed-bl',title:'[BL] 인쇄 소설',creator:'박 작가'};
+  const ebook={...print,id:'googlebooks:digital-bl',title:'[BL] 디지털 소설',digitalEdition:true};
+  assert.deepEqual(recommendationDedupe([pack,plainPack,serial,martian,sameTitle,print,ebook]).map(work=>work.id),
+    [martian.id,print.id]);
+  t.mock.method(globalThis,'fetch',async input=>{
+    const url=new URL(input);
+    if(url.hostname!=='www.googleapis.com')return new Response(null,{status:503});
+    return Response.json({items:[pack,plainPack,martian,sameTitle,print,ebook].map(work=>({
+      id:work.id.split(':')[1],saleInfo:{isEbook:work.digitalEdition},volumeInfo:{title:work.title,authors:[work.creator],publishedDate:'2017',
+        publisher:'출판사',categories:work.tags,description:work.description,imageLinks:{thumbnail:work.posterUrl}}
+    }))});
+  });
+  const search=async q=>(await (await worker.fetch(new Request('https://quality.test/api/search?q='+encodeURIComponent(q)),
+    {GOOGLE_BOOKS_API_KEY:'test-only'})).json()).items;
+  assert.deepEqual(await search('러브 시크'),[]);
+  assert.deepEqual(await search('디지털 소설'),[]);
+  assert.ok((await search('마션')).some(item=>item.id===martian.id));
+  assert.ok(!(await search('마션')).some(item=>item.id===sameTitle.id));
+});
+
 test('search leads with the identified work and its cover when providers are unavailable', async t => {
   const {default:worker}=await import('../dist/server/index.js');
   t.mock.method(globalThis,'fetch',async()=>new Response(null,{status:503}));
