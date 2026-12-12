@@ -56,9 +56,12 @@ export async function workReferences() {
   const personal = JSON.parse(await readFile(join(root, 'src/server/editorial-personal.json'), 'utf8'));
   const continuation = JSON.parse(await readFile(join(root, 'src/server/editorial-continuation.json'), 'utf8'));
   for (const edit of [...continuation, ...edits, ...personal]) {
-    const previous = references.get(key(edit));
+    const identity=key(edit);
+    const existing=references.get(identity);
+    const slot=existing?.id&&edit.id&&existing.id!==edit.id?`${identity}:${edit.id}`:identity;
+    const previous = references.get(slot);
     const aliases = [...new Set([...(previous?.aliases || []), ...edit.aliases])];
-    references.set(key(edit), {...previous, ...edit, aliases, edited:true});
+    references.set(slot, {...previous, ...edit, aliases, edited:true});
   }
   return [...references.values()];
 }

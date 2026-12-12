@@ -34,6 +34,17 @@ test('new editorial lines preserve work identity and editions reuse their origin
     year:edits.find(work=>work.id==='googlebooks:uEslEQAAQBAJ').year,mediaType:'BOOK'}).mediaType,'MANGA');
   assert.equal(isCatalogWork({id:'googlebooks:0DrPDwAAQBAJ',title:'작은 아씨들 무비 아트북',mediaType:'MANGA'}),false);
   assert.equal(isCatalogWork({id:'catalog:book:little-women',title:'작은 아씨들',mediaType:'BOOK',editionVerified:true}),true);
+  const earthContact=edits.find(work=>work.id==='tmdb:movie:656353');
+  assert.match(curatedEditorial(earthContact),/우주에 음악을 틀던/);
+  assert.notEqual(curatedEditorial({title:'컨택트',year:2016,mediaType:'FILM'}),earthContact.editorialIntro);
+  assert.equal(applyEditorialMedium({id:'googlebooks:wEdTDwAAQBAJ',title:'강철의 기사들',
+    year:2016,mediaType:'MANGA'}).mediaType,'BOOK');
+  assert.equal(isCatalogWork({id:'anilist:206425',title:'Sousou no Frieren: ●● no Mahou Part 3',
+    mediaType:'ANIME'}),false);
+  const panelBooks=edits.filter(work=>work.title==='구조의 변신을 추구하는 폴리매스');
+  assert.equal(panelBooks.length,2);
+  assert.notEqual(curatedEditorial(panelBooks[0]),curatedEditorial(panelBooks[1]));
+  assert.equal(curatedEditorial({...panelBooks[0],id:'unverified-same-title'}),null);
 });
 
 test('recommendations keep different same-name works separate and exclude unreliable cards', async () => {

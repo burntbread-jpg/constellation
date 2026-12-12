@@ -366,7 +366,7 @@ function editedWork(work,includeCatalog=false){
     [item.title,...(item.aliases||[])].some(name=>names.includes(referenceKey(name))) &&
     (item.year===year || (!year&&item.id===work.id) || ((!year || mediaType==='BOOK' || mediaType==='MANGA') &&
       referenceKey(item.creator)===referenceKey(work.creator))));
-  return matches.length===1?matches[0]:null;
+  return matches.find(item=>item.id===work.id)||(matches.length===1?matches[0]:null);
 }
 function approvedEditorialExamples(work){
   const own=editedWork(work);
