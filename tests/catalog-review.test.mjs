@@ -112,6 +112,43 @@ test('the complete local catalog has distinct lines and the audited edits overri
   }
 });
 
+test('editorial audit accounts for all 162 original works and serves reviewed copy', async () => {
+  const original=JSON.parse(fs.readFileSync('quality/reports/editorial-continuation-pending.json','utf8'));
+  const audit=JSON.parse(fs.readFileSync('quality/reports/editorial-162-audit.json','utf8'));
+  const refs=JSON.parse(fs.readFileSync('dist/client/work-reference.json','utf8'));
+  const links=JSON.parse(fs.readFileSync('src/server/editorial-edition-links.json','utf8'));
+  const exclusions=JSON.parse(fs.readFileSync('src/server/catalog-exclusions.json','utf8'));
+  const {default:worker}=await import('../dist/server/index.js');
+  assert.equal(audit.length,162);
+  assert.equal(new Set(audit.map(row=>row.id)).size,162);
+  assert.deepEqual(audit.map(row=>row.id),original.map(row=>row.id));
+  for(const [index,row] of audit.entries()){
+    assert.ok(row.sources.length && row.sources.every(url=>url.startsWith('https://')),row.id);
+    if(row.status==='held'){
+      assert.ok(row.reason,row.id);
+      assert.equal(refs.some(ref=>ref.id===row.id),false,row.id);
+      continue;
+    }
+    if(row.status==='excluded'){
+      assert.ok(exclusions.some(ref=>ref.id===row.id),row.id);
+      continue;
+    }
+    const link=links.find(ref=>ref.id===row.id);
+    const reference=row.status==='published'
+      ? refs.find(ref=>ref.id===row.id)
+      : refs.find(ref=>ref.title===link.target.title && ref.mediaType===link.target.mediaType && ref.year===link.target.year);
+    const line=row.editorialIntro??reference?.editorialIntro;
+    assert.equal(reference?.editorialIntro,line,row.id);
+    assert.ok(line.length>=25 && line.length<=55,row.id);
+    const {id,title,mediaType,year}=row;
+    const response=await worker.fetch(new Request('https://audit.test/api/editorial-intro',{
+      method:'POST',headers:{'cf-connecting-ip':`203.0.114.${index+1}`},
+      body:JSON.stringify({work:{id,title,mediaType,year,creator:reference.creator}})
+    }),{});
+    assert.equal((await response.json()).text,line,row.id);
+  }
+});
+
 test('personal editorial references publish the 39 approved originals and the approved Minari edit', async () => {
   const records=JSON.parse(fs.readFileSync('src/server/editorial-personal.json','utf8'));
   const {default:worker}=await import('../dist/server/index.js');
