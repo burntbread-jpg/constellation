@@ -3,7 +3,7 @@ function recommendationDedupe(items){
   const unique=[];
   const confidence=work=>Number(Boolean(work.reviewedPosterUrl||['verified','curated'].includes(work.catalogStatus)));
   for(const candidate of items){
-    const item=withWorkReference(candidate,WORK_REFERENCES);
+    const item=withWorkReference(applyEditorialMedium(candidate),WORK_REFERENCES);
     if(!recommendationReady(item))continue;
     const index=unique.findIndex(work=>work.id===item.id||sameIdentity(work,item));
     if(index<0){unique.push(item);continue;}

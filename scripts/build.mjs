@@ -66,13 +66,15 @@ export async function workReferences() {
 export async function composeServer(references = null) {
   const data = references || await workReferences();
   const links = JSON.parse(await readFile(join(root, 'src/server/editorial-edition-links.json'), 'utf8'));
+  const exclusions = JSON.parse(await readFile(join(root, 'src/server/catalog-exclusions.json'), 'utf8'));
   const referencesByKey=new Map(data.map(item=>[JSON.stringify([item.title,item.mediaType,item.year]),item]));
   const editions=links.map(({target,...edition})=>{
     const reference=referencesByKey.get(JSON.stringify([target.title,target.mediaType,target.year]));
     if(!reference?.editorialIntro)throw new Error(`Editorial edition target missing: ${edition.id}`);
-    return [edition.id,{...edition,text:reference.editorialIntro}];
+    return [edition.id,{...edition,targetMediaType:reference.mediaType,text:reference.editorialIntro}];
   });
-  return `const WORK_REFERENCES = ${JSON.stringify(data)};\nconst EDITORIAL_EDITIONS = new Map(${JSON.stringify(editions)});\n${await compose(bundles.server)}`;
+  const excludedIds=exclusions.map(item=>item.id);
+  return `const WORK_REFERENCES = ${JSON.stringify(data)};\nconst EDITORIAL_EDITIONS = new Map(${JSON.stringify(editions)});\nconst CATALOG_NON_WORK_IDS = new Set(${JSON.stringify(excludedIds)});\n${await compose(bundles.server)}`;
 }
 
 async function build() {

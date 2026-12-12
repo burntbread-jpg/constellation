@@ -8,8 +8,8 @@ const report = JSON.parse(fs.readFileSync('quality/reports/catalog-review-100.js
 
 test('new editorial lines preserve work identity and editions reuse their original line', async () => {
   const code=await composeServer();
-  const {curatedEditorial}=await import('data:text/javascript;base64,'+
-    Buffer.from(code+'\nexport {curatedEditorial}').toString('base64'));
+  const {curatedEditorial,applyEditorialMedium,isCatalogWork}=await import('data:text/javascript;base64,'+
+    Buffer.from(code+'\nexport {curatedEditorial,applyEditorialMedium,isCatalogWork}').toString('base64'));
   const edits=JSON.parse(fs.readFileSync('src/server/editorial-continuation.json','utf8'));
   const editions=JSON.parse(fs.readFileSync('src/server/editorial-edition-links.json','utf8'));
   assert.equal(new Set([...edits,...editions].map(work=>work.id)).size,edits.length+editions.length);
@@ -27,6 +27,13 @@ test('new editorial lines preserve work identity and editions reuse their origin
   const series={id:'tmdb:tv:246864',title:'아마데우스',year:2025,mediaType:'TV'};
   assert.match(curatedEditorial(film),/수호성인을 자처/u);
   assert.notEqual(curatedEditorial(film),curatedEditorial(series));
+  const original={id:'wikipedia:71936',title:'공각기동대 (영화)',year:1995,mediaType:'FILM'};
+  assert.equal(applyEditorialMedium(original).mediaType,'ANIME');
+  assert.equal(applyEditorialMedium({...original,year:2017}).mediaType,'FILM');
+  assert.equal(applyEditorialMedium({id:'googlebooks:uEslEQAAQBAJ',title:'파리대왕: 그래픽 노블',
+    year:edits.find(work=>work.id==='googlebooks:uEslEQAAQBAJ').year,mediaType:'BOOK'}).mediaType,'MANGA');
+  assert.equal(isCatalogWork({id:'googlebooks:0DrPDwAAQBAJ',title:'작은 아씨들 무비 아트북',mediaType:'MANGA'}),false);
+  assert.equal(isCatalogWork({id:'catalog:book:little-women',title:'작은 아씨들',mediaType:'BOOK',editionVerified:true}),true);
 });
 
 test('recommendations keep different same-name works separate and exclude unreliable cards', async () => {

@@ -270,7 +270,7 @@ async function aiEditorialAbGuarded(request,env){
     failed:results.length-accepted,outcomes,retryAt,exhausted:pending.length===0}});
 }
 async function localAiStatus(request,env){if(!await currentUser(request))return json({error:'로그인이 필요합니다.'},401);if(!metadataReviewer(request,env))return json({error:'검수 권한이 없습니다.'},403);const config=localAiConfig(env),usageLimits=localAiUsagePolicy(env),defaultEnabled=await aiEditorialDefaultEnabled(env);return json({enabled:config.enabled,defaultEnabled,configured:config.configured,model:config.model,reason:config.reason,promptVersion:EDITORIAL_PROMPT_VERSION,personalCalibration:{baselineReviews:120,v6Reviews:40,v7Reviews:40,excludedContaminatedReviews:21,approvedThreeStarLines:APPROVED_THREE_STAR_KEYS.size+WORK_REFERENCES.filter(item=>item.reviewStatus==='approved-3').length,preferenceOwner:'single-reviewer',rules:['verified-creative-works-only','canonical-work-deduplication','metadata-grounded-anchor','work-specific-anchor','natural-scene-and-causality','three-candidate-rerank','essence-not-synopsis','plain-language','factual-only','spoiler-free','minimal-copyedit']},guardrails:{zeroCostOnly:true,meteredProvidersBlocked:true,personalDataSent:false,publicMetadataOnly:true,deterministicFallback:true,timeoutMs:8000,qualityGate:config.qualityGate,promotionGate:{sampleSize:40,minReviewsPerWork:1,minReviewers:1,personalCalibration:true,minPassRate:.8,maxSpoilers:0,minPreferenceUplift:.05},usageLimits:{dailyService:usageLimits.daily,hourlyPerUser:usageLimits.hourly}},fallbackEngine:config.fallbackEngine})}
-async function persistCatalogWorks(env,items){if(!dbReady(env)||!items?.length)return 0;const unique=new Map;for(const candidate of items.slice(0,80)){if(!isPublishedBook(candidate))continue;const work=normalizeWork(candidate);if(!work.id||!work.title||unique.has(work.id))continue;const analysis=analyzeTaste(work,'',5),editorialIntro=curatedEditorial(work),catalogStatus=work.source==='Taste Constellation'?'curated':'candidate';unique.set(work.id,{...work,editorial_intro:editorialIntro,catalog_status:catalogStatus,taste_analysis:analysis,taste_vector:tasteVector(analysis.tags)})}const payload=[...unique.values()];if(!payload.length)return 0;try{return Number(await supabase(env,'rpc/upsert_work_catalog',{method:'POST',body:{p_works:payload}}))||payload.length}catch(error){console.error('Work catalog indexing unavailable',error);return 0}}
+async function persistCatalogWorks(env,items){if(!dbReady(env)||!items?.length)return 0;const unique=new Map;for(const candidate of items.slice(0,80)){if(!isCatalogWork(candidate))continue;const work=normalizeWork(candidate);if(!work.id||!work.title||unique.has(work.id))continue;const analysis=analyzeTaste(work,'',5),editorialIntro=curatedEditorial(work),catalogStatus=work.source==='Taste Constellation'?'curated':'candidate';unique.set(work.id,{...work,editorial_intro:editorialIntro,catalog_status:catalogStatus,taste_analysis:analysis,taste_vector:tasteVector(analysis.tags)})}const payload=[...unique.values()];if(!payload.length)return 0;try{return Number(await supabase(env,'rpc/upsert_work_catalog',{method:'POST',body:{p_works:payload}}))||payload.length}catch(error){console.error('Work catalog indexing unavailable',error);return 0}}
 async function catalogMatches(env,analysis,excluded,mode){if(!dbReady(env)||!validTasteAnalysis(analysis))return[];try{const rows=await supabase(env,'rpc/match_work_catalog',{method:'POST',body:{p_query:vectorLiteral(weightedVectorValues(analysis.tags,mode)),p_excluded:[...excluded].slice(0,1000),p_limit:48}});return(rows||[]).map(row=>({...toClientWork(row),_catalogAnalysis:row.taste_analysis||null,_catalogSimilarity:Number(row.similarity)||0}))}catch(error){console.error('pgvector catalog matching unavailable',error);return[]}}
 function stripCatalogMeta(work){const{_catalogSimilarity,_catalogAnalysis,analysis,...client}=work;return client}
 const EDITORIAL_PAIRS=[
@@ -359,12 +359,12 @@ const APPROVED_THREE_STAR_KEYS=new Set([
  ,'MANGA:잘자푼푼','ANIME:장송의프리렌','ANIME:천사의알','FILM:트리오브라이프','BOOK:파리대왕','ANIME:파프리카','FILM:패스트라이브즈','BOOK:프랑켄슈타인','MANGA:플루토','ANIME:하이바네연맹','FILM:현기증','MANGA:nana'
 ]);
 function editedWork(work,includeCatalog=false){
-  const mediaType=work.media_type||work.mediaType||work.type;
+  const mediaType=correctedEditorialMedium(work)||work.media_type||work.mediaType||work.type;
   const year=Number(work.release_year||work.year);
   const names=[work.title,work.original_title,work.originalTitle].filter(Boolean).map(referenceKey);
   const matches=WORK_REFERENCES.filter(item=>(item.edited||includeCatalog) && item.editorialIntro && item.mediaType===mediaType &&
     [item.title,...(item.aliases||[])].some(name=>names.includes(referenceKey(name))) &&
-    (item.year===year || ((!year || mediaType==='BOOK' || mediaType==='MANGA') &&
+    (item.year===year || (!year&&item.id===work.id) || ((!year || mediaType==='BOOK' || mediaType==='MANGA') &&
       referenceKey(item.creator)===referenceKey(work.creator))));
   return matches.length===1?matches[0]:null;
 }
@@ -380,10 +380,26 @@ function approvedEditorialExamples(work){
   if(previous.length)selected.push(previous[start%previous.length][1]);
   return selected;
 }
-function curatedEditorial(work){
+function editorialEdition(work){
   const edition=EDITORIAL_EDITIONS.get(work.id);
-  if(edition&&edition.mediaType===(work.media_type||work.mediaType)&&
-    (edition.year||0)===Number(work.release_year||work.year||0)&&referenceKey(edition.title)===referenceKey(work.title)){
+  return edition&&(edition.year||0)===Number(work.release_year||work.year||0)&&
+    referenceKey(edition.title)===referenceKey(work.title)?edition:null;
+}
+function correctedEditorialMedium(work){
+  const edition=editorialEdition(work);
+  if(edition&&edition.mediaType!==edition.targetMediaType)return edition.targetMediaType;
+  const year=Number(work.release_year||work.year);
+  const key=referenceKey(work.title);
+  return WORK_REFERENCES.find(item=>item.providerMediaType&&item.id===work.id&&
+    item.year===year&&referenceKey(item.title)===key)?.mediaType||null;
+}
+function applyEditorialMedium(work){
+  const mediaType=correctedEditorialMedium(work);
+  return mediaType?{...work,mediaType}:work;
+}
+function curatedEditorial(work){
+  const edition=editorialEdition(work);
+  if(edition&&[edition.mediaType,edition.targetMediaType].includes(work.media_type||work.mediaType)){
     return edition.text;
   }
   const edited=editedWork(work);
