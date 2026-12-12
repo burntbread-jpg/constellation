@@ -1,0 +1,16 @@
+.orbit-dialog{width:min(404px,calc(100% - 24px));max-height:calc(100dvh - 24px);border-color:#404c64;background:radial-gradient(ellipse at 80% 8%,#28354d,#151927 65%)}
+.orbit-dialog h2{margin:5px 36px 20px 0;font:750 clamp(22px,5.5vw,29px)/1.25 'Noto Sans KR',sans-serif;overflow-wrap:anywhere;letter-spacing:-.045em}
+.orbit-dialog .eyebrow{color:#b7c0db;margin:0}
+.orbit-dialog .dialog-close{width:44px;height:44px;top:9px;right:9px;color:#bac3db}
+.rating-field{min-width:0;border:0;padding:0;margin:0 0 17px}
+.rating-orbit{position:relative;display:flex;justify-content:space-between;margin-top:8px}
+.rating-orbit::before{content:"";position:absolute;inset:50% 22px auto;border-top:1px solid #7b8dad}
+.rating-orbit label{position:relative;display:grid;place-items:center;width:44px;height:44px}
+.rating-orbit input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.rating-orbit span{display:grid;place-items:center;width:42px;height:42px;border:1px solid #7183ac;border-radius:50%;background:#1c273a;color:#d4ddf5;font:700 15px 'Space Mono',monospace}
+.rating-orbit input:checked+span{border-color:#d6ef9f;background:#303f37;color:#d6ef9f;box-shadow:0 0 15px #d6ef9f48}
+.rating-orbit input:focus-visible+span{outline:2px solid #f0f5df;outline-offset:2px}
+.orbit-dialog small{font-weight:400;color:#b7c0db;margin-left:5px}
+.orbit-dialog textarea{min-height:84px;border-color:#465370;background:#161d2d;color:#f0f2fa;font-size:16px}
+.orbit-dialog textarea:focus{border-color:#d6ef9f;box-shadow:none}
+.orbit-dialog .analyze-save{margin-top:13px;border:1px solid #789769;border-radius:9px;background:#263833;color:#d6ef9f}

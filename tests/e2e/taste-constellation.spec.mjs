@@ -224,8 +224,15 @@ test('save, archive, delete, and undo keep the constellation in sync', async ({p
   await page.getByRole('button', {name: '에반게리온', exact: true}).click();
   await page.locator('#saveBtn').click();
   await expect(page.locator('#saveDialog')).toBeVisible();
+  const rating=page.getByRole('radio',{name:'5점'});
+  await expect(rating).toBeChecked();
+  await rating.press('ArrowLeft');
+  await expect(page.getByRole('radio',{name:'4점'})).toBeChecked();
+  await page.getByRole('radio',{name:'3점'}).check();
   await page.locator('#commentInput').fill('타인에게 다가가려는 두려움까지 기억하게 한다.');
+  const saved=page.waitForRequest(request=>request.method()==='POST'&&new URL(request.url()).pathname==='/api/archive');
   await page.locator('#analyzeSaveBtn').click();
+  expect((await saved).postDataJSON()).toMatchObject({rating:3,myComment:'타인에게 다가가려는 두려움까지 기억하게 한다.'});
   await expect(page.locator('#archiveCount')).toHaveText('1');
   await expect(page.locator('#saveBtn')).toContainText('내 성좌에서 빼기');
 
