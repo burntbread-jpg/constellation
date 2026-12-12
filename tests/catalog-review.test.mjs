@@ -5,6 +5,30 @@ import test from 'node:test';
 const manifest = JSON.parse(fs.readFileSync('quality/catalog-review-100.json', 'utf8'));
 const report = JSON.parse(fs.readFileSync('quality/reports/catalog-review-100.json', 'utf8'));
 
+test('the complete local catalog has distinct lines and the audited edits override stale display copy', async () => {
+  const refs=JSON.parse(fs.readFileSync('dist/client/work-reference.json','utf8'));
+  const edits=JSON.parse(fs.readFileSync('src/server/editorial-audit.json','utf8'));
+  const {withWorkReference,isGenericEditorial}=await import('data:text/javascript;base64,'+
+    Buffer.from(fs.readFileSync('src/work-reference.js','utf8')+'\nexport {withWorkReference,isGenericEditorial}').toString('base64'));
+  const lines=refs.map(ref=>ref.editorialIntro);
+  assert.ok(lines.every(line=>line?.trim() && !isGenericEditorial(line)));
+  assert.equal(new Set(lines).size,refs.length);
+  assert.equal(isGenericEditorial('끝을 피할 수 없는 존재에게도 선택은 남는지 묻는 작품.'),true);
+  const {default:worker}=await import('../dist/server/index.js');
+  for(const [index,[identity,line]] of Object.entries(edits).entries()){
+    const [mediaType,title,year]=identity.split('|');
+    assert.ok(line.length>=25 && line.length<=55,identity);
+    assert.match(line,/^[^.!?。！？]+ 작품\.$/u,identity);
+    const work={id:'audit:'+index,title,mediaType,year:Number(year)};
+    const displayed=withWorkReference({...work,quote:'stale',editorialIntro:'stale'},refs);
+    assert.equal(displayed.quote||displayed.editorialIntro,line,identity);
+    const response=await worker.fetch(new Request('https://audit.test/api/editorial-intro',{
+      method:'POST',headers:{'cf-connecting-ip':'203.0.113.'+(index+1)},body:JSON.stringify({work})
+    }),{});
+    assert.equal((await response.json()).text,line,identity);
+  }
+});
+
 test('personal editorial references publish the 39 approved originals and the approved Minari edit', async () => {
   const records=JSON.parse(fs.readFileSync('src/server/editorial-personal.json','utf8'));
   const {default:worker}=await import('../dist/server/index.js');

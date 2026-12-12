@@ -362,7 +362,7 @@ function editedWork(work){
   const year=Number(work.release_year||work.year);
   const names=[work.title,work.original_title,work.originalTitle].filter(Boolean).map(referenceKey);
   return WORK_REFERENCES.find(item=>item.edited && item.mediaType===mediaType &&
-    [item.title,...item.aliases].some(name=>names.includes(referenceKey(name))) &&
+    [item.title,...(item.aliases||[])].some(name=>names.includes(referenceKey(name))) &&
     (item.year===year || ((!year || mediaType==='BOOK' || mediaType==='MANGA') &&
       referenceKey(item.creator)===referenceKey(work.creator))));
 }

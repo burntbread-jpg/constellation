@@ -1,3 +1,7 @@
+function isGenericEditorial(text) {
+  return /^(사람에게 다가갈수록 가시|위로 올라가고 싶은 욕망을|몸이 없는 관계 앞에서|잃어버린 것을 붙잡으려는|어른이 된다는 일을 가족|몸과 이름을 모두 바꿀|한 사람의 고독을 세계가|정의를 지키려는 선택이|기억이 만든 현실을|사랑이 끝난 뒤에도 관계|끝을 피할 수 없는 존재|진보라는 이름이 자연과)|(?:모습을 드러내는 순간까지 따라가는|한 장면 안에서 충돌시키는|앞에서 마지막 선택을 기다리는) 작품\.$/u.test(text);
+}
+
 function referenceKey(value) {
   return String(value || '').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
 }

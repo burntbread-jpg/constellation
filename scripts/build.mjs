@@ -44,6 +44,14 @@ export async function workReferences() {
     });
   }
   for (const item of evidence) references.set(key(item), {...references.get(key(item)), ...item});
+  const auditEdits = JSON.parse(await readFile(join(root, 'src/server/editorial-audit.json'), 'utf8'));
+  for (const [identity, editorialIntro] of Object.entries(auditEdits)) {
+    const [mediaType, title, year] = identity.split('|');
+    const referenceKey = key({title, mediaType, year:Number(year)});
+    const previous = references.get(referenceKey);
+    if (!previous) throw new Error(`Editorial audit work missing from catalog: ${identity}`);
+    references.set(referenceKey, {...previous, editorialIntro, edited:true});
+  }
   const edits = JSON.parse(await readFile(join(root, 'src/server/editorial-v7.json'), 'utf8'));
   const personal = JSON.parse(await readFile(join(root, 'src/server/editorial-personal.json'), 'utf8'));
   for (const edit of [...edits, ...personal]) {
