@@ -1,9 +1,50 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
+import {composeServer} from '../scripts/build.mjs';
 
 const manifest = JSON.parse(fs.readFileSync('quality/catalog-review-100.json', 'utf8'));
 const report = JSON.parse(fs.readFileSync('quality/reports/catalog-review-100.json', 'utf8'));
+
+test('recommendations keep different same-name works separate and exclude unreliable cards', async () => {
+  const code=await composeServer();
+  const {recommendationDedupe}=await import('data:text/javascript;base64,'+
+    Buffer.from(code+'\nexport {recommendationDedupe}').toString('base64'));
+  const film={id:'a',title:'경계의 방',year:1995,mediaType:'FILM',creator:'김감독',
+    description:'닫힌 방을 둘러싸고 모여든 사람들이 방 안의 진실을 찾아가는 이야기입니다.',
+    posterUrl:'https://images.test/film.jpg'};
+  const items=recommendationDedupe([film,{...film,id:'duplicate'},{
+    ...film,id:'remake',year:2015,creator:'이감독',posterUrl:'https://images.test/remake.jpg'
+  },{
+    ...film,id:'book',mediaType:'BOOK',editionVerified:true,creator:'박작가',posterUrl:'https://images.test/book.jpg'
+  },{...film,id:'no-poster',title:'표지 없음',posterUrl:null},
+  {...film,id:'placeholder',title:'제작자 미확인',creator:'영화'},
+  {...film,id:'skit',title:'기생충 Challenge 더블업 우주소녀'}]);
+  assert.deepEqual(items.map(work=>[work.id,work.mediaType,work.year,work.posterUrl]),[
+    ['a','FILM',1995,'https://images.test/film.jpg'],
+    ['remake','FILM',2015,'https://images.test/remake.jpg'],
+    ['book','BOOK',1995,'https://images.test/book.jpg']
+  ]);
+});
+
+test('search leads with the identified work and its cover when providers are unavailable', async t => {
+  const {default:worker}=await import('../dist/server/index.js');
+  t.mock.method(globalThis,'fetch',async()=>new Response(null,{status:503}));
+  for(const [query,title,mediaType,year] of [
+    ['기생수','기생수','MANGA',1988],
+    ['강철의 연금술사','강철의 연금술사','MANGA',2001],
+    ['공각기동대','공각기동대','ANIME',1995],
+    ['백년의 고독 소설','백년의 고독','BOOK',1967],
+    ['작은 아씨들 소설','작은 아씨들','BOOK',1868],
+    ['제인 에어 소설','제인 에어','BOOK',1847],
+    ['시간을 달리는 소녀 소설','시간을 달리는 소녀','BOOK',1967]
+  ]){
+    const response=await worker.fetch(new Request('https://audit.test/api/search?q='+encodeURIComponent(query)),{});
+    const [first]=(await response.json()).items;
+    assert.deepEqual([first?.title,first?.mediaType,Number(first?.year)],[title,mediaType,year],query);
+    assert.match(first.posterUrl,/^https:\/\//,query);
+  }
+});
 
 test('the complete local catalog has distinct lines and the audited edits override stale display copy', async () => {
   const refs=JSON.parse(fs.readFileSync('dist/client/work-reference.json','utf8'));
