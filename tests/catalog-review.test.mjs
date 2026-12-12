@@ -82,18 +82,19 @@ test('catalog search and recommendations filter web fiction with a verified lite
     description:'표지와 출판사가 있는 도서입니다. 등장인물과 배경을 소개합니다.'};
   const pack={...paperback,id:'googlebooks:pack',title:'[BL세트]러브 시크(Love Sick)(전2권/완결)',creator:'Pipin'};
   const plainPack={...pack,id:'googlebooks:plain-pack',title:'러브 시크 1'};
+  const otherPack={...pack,id:'googlebooks:other-pack',title:'[BL] 러브, 시크(Love, Sick)',creator:'ooze'};
   const serial={...paperback,id:'googlebooks:serial',title:'미확인 연재 작품',creator:'다른 작가',
     tags:['인터넷 소설'],recognition:[{kind:'award',label:'Seiun'}]};
   const martian={...paperback,id:'googlebooks:martian',title:'마션',creator:'앤디 위어',tags:['웹소설']};
   const sameTitle={...martian,id:'googlebooks:other-martian',creator:'다른 작가'};
   const print={...paperback,id:'googlebooks:printed-bl',title:'[BL] 인쇄 소설',creator:'박 작가'};
   const ebook={...print,id:'googlebooks:digital-bl',title:'[BL] 디지털 소설',digitalEdition:true};
-  assert.deepEqual(recommendationDedupe([pack,plainPack,serial,martian,sameTitle,print,ebook]).map(work=>work.id),
+  assert.deepEqual(recommendationDedupe([pack,plainPack,otherPack,serial,martian,sameTitle,print,ebook]).map(work=>work.id),
     [martian.id,print.id]);
   t.mock.method(globalThis,'fetch',async input=>{
     const url=new URL(input);
     if(url.hostname!=='www.googleapis.com')return new Response(null,{status:503});
-    return Response.json({items:[pack,plainPack,martian,sameTitle,print,ebook].map(work=>({
+    return Response.json({items:[pack,plainPack,otherPack,martian,sameTitle,print,ebook].map(work=>({
       id:work.id.split(':')[1],saleInfo:{isEbook:work.digitalEdition},volumeInfo:{title:work.title,authors:[work.creator],publishedDate:'2017',
         publisher:'출판사',categories:work.tags,description:work.description,imageLinks:{thumbnail:work.posterUrl}}
     }))});

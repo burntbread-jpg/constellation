@@ -28,8 +28,10 @@ function literaryAwardException(work) {
 function isExcludedDigitalFiction(work) {
   if(!['BOOK','MANGA'].includes(work.mediaType||work.media_type))return false;
   const title=String(work.title||'').normalize('NFKC');
-  const loveSick=/^(?:pipin|피핀)$/iu.test(String(work.creator||'').trim()) &&
-    /러브\s*시크|\blove\s*sick\b/iu.test(title);
+  // Two separate series with confirmed ebook editions, even when providers omit the format.
+  // https://www.yes24.com/product/search?auth_no=228868 and https://www.yes24.com/product/category/series/001?SeriesNumber=310691
+  const loveSick=/^(?:pipin|피핀|ooze)$/iu.test(String(work.creator||'').trim()) &&
+    /러브[,\s]*시크|\blove[,\s]*sick\b/iu.test(title);
   const genreEbook=work.digitalEdition===true&&/^\[(?:BL|로맨스|판타지|무협)\]/iu.test(title);
   const metadata=[title,work.subtitle,work.description,...(work.tags||[]),...(work.categories||[])].filter(Boolean).join(' ');
   return (loveSick||genreEbook||DIGITAL_FICTION_PACKAGE.test(title)||WEB_NOVEL_PATTERN.test(metadata)) &&
