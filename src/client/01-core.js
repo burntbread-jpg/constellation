@@ -115,24 +115,34 @@ async function openMetadataReview(){const dialog=$('#metadataReviewDialog');dial
 async function searchMetadata(w){const queries=[w.originalTitle,w.title].filter((value,index,list)=>value&&list.indexOf(value)===index),responses=await Promise.allSettled(queries.map(query=>fetch(`/api/search?q=${encodeURIComponent(query)}`).then(async response=>{const data=await response.json();if(!response.ok)throw new Error('metadata');return data.items||[]}))),items=responses.flatMap(result=>result.status==='fulfilled'?result.value:[]);return bestMetadataMatch(items,w)}
 async function resolveWorkMetadata(id,w){if(w.year||w._metadataResolving||w._metadataResolved)return;w._metadataResolving=true;try{const matched=await searchMetadata(w);works[id]=matched?{...w,...matched,id,title:w.title||matched.title,creator:w.creator&&w.creator!=='작자 미상'?w.creator:matched.creator,_metadataResolved:true,_metadataResolving:false}:{...w,_metadataResolved:true,_metadataResolving:false};if(current===id)renderWork()}catch{works[id]={...w,_metadataResolved:true,_metadataResolving:false};if(current===id)$('#workYear').textContent='연도 정보 확인 불가'}}
 async function loadArtwork(id,w){if(w.reviewedPosterUrl && w.posterUrl === w.reviewedPosterUrl || w._artworkLoaded || w.mediaType==='GAME'&&w.posterUrl)return;if(artworkCache.has(id)){await artworkCache.get(id);return}const params=new URLSearchParams({title:w.title||'',originalTitle:w.originalTitle||'',creator:w.creator||'',mediaType:w.type||w.mediaType||'OTHER',externalId:w.externalId||''}),job=fetch(`/api/artwork?${params}`).then(async r=>{const data=await r.json();if(!r.ok)throw new Error(data.error||'artwork');works[id]._artworkLoaded=true;if(data.posterUrl && !works[id].reviewedPosterUrl){works[id].posterUrl=data.posterUrl;works[id].artwork={source:data.source,kind:data.kind,selection:data.selection,publisher:data.publisher||null,isbn:data.isbn||null,alternatives:data.alternatives||[]};if(current===id)paintPoster(works[id])}return data}).catch(()=>{works[id]._artworkLoaded=true;return null});artworkCache.set(id,job);await job}
-function paintPosterOrbit(work) {
-  const picks = $$('.quick-picks [data-work]').map(button => button.dataset.work).filter(id => id !== current);
+function paintPosterOrbit(work, items = []) {
+  const seen = new Set([referenceKey(work.title)]);
+  const picks = items.filter(pick => {
+    const key = referenceKey(pick.title);
+    if (pick.id === current || seen.has(key) || !safeUrl(pick.posterUrl)) return false;
+    seen.add(key);
+    return true;
+  });
   $('.nebula-featured').setAttribute('aria-label', `${work.title} 작품 정보`);
   $$('[data-orbit-pick]').forEach((button, index) => {
-    const id = picks[index];
-    const pick = works[id];
+    const pick = picks[index];
+    button.hidden = !pick;
+    button.dataset.orbitPick = pick?.id || '';
     if (!pick) return;
     const image = button.querySelector('img');
     const poster = safeUrl(pick.posterUrl);
-    button.dataset.orbitPick = id;
     button.querySelector('.orbit-title').textContent = pick.title;
+    image.onerror = () => {
+      image.hidden = true;
+      if (works[current] === work && button.dataset.orbitPick === pick.id) {
+        paintPosterOrbit(work, picks.filter(candidate => candidate.posterUrl !== pick.posterUrl));
+      }
+    };
     if (image.getAttribute('src') !== poster) {
-      image.hidden = !poster;
-      image.onerror = () => { image.hidden = true; };
-      if (poster) image.src = poster;
-      else image.removeAttribute('src');
+      image.hidden = false;
+      image.src = poster;
     }
-    button.hidden = false;
+    button.hidden = image.hidden;
   });
 }
 function paintDetailPoster(w, poster) {

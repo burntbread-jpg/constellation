@@ -2,7 +2,7 @@ const json=(data,status=200)=>new Response(JSON.stringify(data),{status,headers:
 const clean=s=>(s||'').replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim();
 const year=v=>String(v||'').match(/\d{4}/)?.[0]||null;
 const timedFetch=(input,init={},timeout=7000)=>fetch(input,{...init,signal:init.signal||AbortSignal.timeout(timeout)});
-const WEB_NOVEL_PATTERN=/웹\s*소설|인터넷\s*소설|\b(?:web\s*novels?|online serial novels?)\b|ネット小説|ウェブ小説|카카오\s*페이지|문피아|노벨피아|조아라|소설가가\s*되자/iu;
+const WEB_NOVEL_PATTERN=/웹\s*소설|인터넷\s*소설|\b(?:web\s*novels?|online serial novels?|royal road|wattpad)\b|ネット小説|ウェブ小説|小説家になろう|카카오\s*페이지|네이버\s*시리즈|문피아|노벨피아|조아라|소설가가\s*되자/iu;
 const DIGITAL_FICTION_PACKAGE=/\[(?:(?:BL|로맨스|판타지|무협)\s*(?:세트|합본)|(?:e\s*book|전자책)\s*(?:세트|합본)?|(?:세트|합본)\s*(?:BL|로맨스|판타지|무협))\]|\[(?:세트|합본)\]\s*\[(?:BL|로맨스|판타지|무협)\]/iu;
 const LITERARY_AWARD_SOURCES={
   Seiun:/^https:\/\/(?:www\.)?sf-fan\.gr\.jp\/awards\//u,

@@ -158,6 +158,9 @@ test('Google OAuth exchanges a PKCE code and keeps the existing API session cont
 });
 
 test('poster orbit changes the featured work in place and keeps all curated awards visible', async ({page}) => {
+  await page.route('**/*', route => route.request().resourceType()==='image' ?
+    route.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="64" height="94"/>'}) :
+    route.fallback());
   await page.goto('/');
   const orbit = page.getByRole('group', {name: '포스터 성운'});
   const awards = page.locator('#awardContext');
@@ -167,13 +170,19 @@ test('poster orbit changes the featured work in place and keeps all curated awar
   await expect(awards.getByText('Nihon SF Taisho')).toBeVisible();
   await expect(awards.getByText('Japan Media Arts Festival Excellence Award')).toBeVisible();
 
-  await orbit.getByRole('button', {name: '기생충'}).click();
-  await expect(orbit.getByRole('link', {name: '기생충 작품 정보'})).toBeInViewport();
+  const related=orbit.locator('[data-orbit-pick]:visible');
+  await expect(related).toHaveCount(2);
+  const initial=await related.allTextContents();
+  await page.locator('.quick-picks [data-work="parasite"]').click();
+  await expect(orbit.getByRole('link', {name: '기생충 작품 정보'})).toBeVisible();
   await expect(page.locator('#workTitle')).toHaveText('기생충');
   await expect(awards.getByText('Cannes Palme d’Or')).toBeVisible();
-  await expect(orbit.getByRole('button', {name: '신세기 에반게리온'})).toBeVisible();
+  await expect(related).toHaveCount(2);
+  expect((await related.allTextContents()).every(title=>!initial.includes(title))).toBe(true);
 
-  await orbit.getByRole('link', {name: '기생충 작품 정보'}).click();
+  await orbit.getByRole('button', {name: '위대한 개츠비'}).click();
+  await expect(page.locator('#workTitle')).toHaveText('위대한 개츠비');
+  await orbit.getByRole('link', {name: '위대한 개츠비 작품 정보'}).click();
   await expect(page).toHaveURL(/#workSection$/);
   await expect(page.getByRole('heading', {name: '이 작품에서 어디로 갈까요?'})).toBeVisible();
 });
@@ -184,7 +193,7 @@ test('Connection Mode opens a complete reviewed game and offers a discovery tab'
   }));
   await page.goto('/');
   await page.getByRole('tab', {name: 'MOOD'}).click();
-  await page.getByRole('button', {name: /SIGNALIS/}).click();
+  await page.locator('#recommendations').getByRole('button', {name: /SIGNALIS/}).click();
   await expect(page.locator('#workTitle')).toHaveText('SIGNALIS');
   await expect(page.locator('#workYear')).toHaveText('2022');
   await expect(page.locator('#detailPoster')).toBeVisible();

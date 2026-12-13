@@ -220,24 +220,34 @@ async function openMetadataReview(){const dialog=$('#metadataReviewDialog');dial
 async function searchMetadata(w){const queries=[w.originalTitle,w.title].filter((value,index,list)=>value&&list.indexOf(value)===index),responses=await Promise.allSettled(queries.map(query=>fetch(`/api/search?q=${encodeURIComponent(query)}`).then(async response=>{const data=await response.json();if(!response.ok)throw new Error('metadata');return data.items||[]}))),items=responses.flatMap(result=>result.status==='fulfilled'?result.value:[]);return bestMetadataMatch(items,w)}
 async function resolveWorkMetadata(id,w){if(w.year||w._metadataResolving||w._metadataResolved)return;w._metadataResolving=true;try{const matched=await searchMetadata(w);works[id]=matched?{...w,...matched,id,title:w.title||matched.title,creator:w.creator&&w.creator!=='작자 미상'?w.creator:matched.creator,_metadataResolved:true,_metadataResolving:false}:{...w,_metadataResolved:true,_metadataResolving:false};if(current===id)renderWork()}catch{works[id]={...w,_metadataResolved:true,_metadataResolving:false};if(current===id)$('#workYear').textContent='연도 정보 확인 불가'}}
 async function loadArtwork(id,w){if(w.reviewedPosterUrl && w.posterUrl === w.reviewedPosterUrl || w._artworkLoaded || w.mediaType==='GAME'&&w.posterUrl)return;if(artworkCache.has(id)){await artworkCache.get(id);return}const params=new URLSearchParams({title:w.title||'',originalTitle:w.originalTitle||'',creator:w.creator||'',mediaType:w.type||w.mediaType||'OTHER',externalId:w.externalId||''}),job=fetch(`/api/artwork?${params}`).then(async r=>{const data=await r.json();if(!r.ok)throw new Error(data.error||'artwork');works[id]._artworkLoaded=true;if(data.posterUrl && !works[id].reviewedPosterUrl){works[id].posterUrl=data.posterUrl;works[id].artwork={source:data.source,kind:data.kind,selection:data.selection,publisher:data.publisher||null,isbn:data.isbn||null,alternatives:data.alternatives||[]};if(current===id)paintPoster(works[id])}return data}).catch(()=>{works[id]._artworkLoaded=true;return null});artworkCache.set(id,job);await job}
-function paintPosterOrbit(work) {
-  const picks = $$('.quick-picks [data-work]').map(button => button.dataset.work).filter(id => id !== current);
+function paintPosterOrbit(work, items = []) {
+  const seen = new Set([referenceKey(work.title)]);
+  const picks = items.filter(pick => {
+    const key = referenceKey(pick.title);
+    if (pick.id === current || seen.has(key) || !safeUrl(pick.posterUrl)) return false;
+    seen.add(key);
+    return true;
+  });
   $('.nebula-featured').setAttribute('aria-label', `${work.title} 작품 정보`);
   $$('[data-orbit-pick]').forEach((button, index) => {
-    const id = picks[index];
-    const pick = works[id];
+    const pick = picks[index];
+    button.hidden = !pick;
+    button.dataset.orbitPick = pick?.id || '';
     if (!pick) return;
     const image = button.querySelector('img');
     const poster = safeUrl(pick.posterUrl);
-    button.dataset.orbitPick = id;
     button.querySelector('.orbit-title').textContent = pick.title;
+    image.onerror = () => {
+      image.hidden = true;
+      if (works[current] === work && button.dataset.orbitPick === pick.id) {
+        paintPosterOrbit(work, picks.filter(candidate => candidate.posterUrl !== pick.posterUrl));
+      }
+    };
     if (image.getAttribute('src') !== poster) {
-      image.hidden = !poster;
-      image.onerror = () => { image.hidden = true; };
-      if (poster) image.src = poster;
-      else image.removeAttribute('src');
+      image.hidden = false;
+      image.src = poster;
     }
-    button.hidden = false;
+    button.hidden = image.hidden;
   });
 }
 function paintDetailPoster(w, poster) {
@@ -260,7 +270,7 @@ function renderWork(){const w=works[current];paintPoster(w);$('#workType').textC
 async function batchMetadataRepair(){const button=$('#metadataQualityBatch'),selected=metadataQualityItems.filter(item=>metadataQualitySelected.has(item.work.id)).slice(0,10);if(!selected.length)return;if(!confirm(`선택한 ${selected.length}개 작품의 누락 정보를 조사해 검수 대기에 등록할까요? 작품 정보는 자동 변경되지 않습니다.`))return;button.disabled=true;button.textContent='무료 데이터 조사 중…';let submitted=0,skipped=0;try{for(const entry of selected){const w=entry.work,r=await fetch(`/api/search?q=${encodeURIComponent(w.originalTitle||w.title||'')}`),data=await r.json();if(!r.ok){skipped++;continue}const best=(data.items||[]).map(item=>({item,assessment:scoreMetadataCandidate(item,w)})).sort((a,b)=>b.assessment.score-a.assessment.score)[0];if(!best||best.assessment.score<55){skipped++;continue}let usedOther=false;for(const field of entry.missing){if(submitted>=20)break;const issue={year:'year',creator:'creator',poster:'poster',media_type:'media_type',intro:'other',source:'other'}[field]||'other';if(issue==='other'&&usedOther)continue;const value=metadataCandidateValue(best.item,field);if(value===null||value===undefined||String(value).trim()==='')continue;if(issue==='other')usedOther=true;const response=await fetch('/api/metadata-reports',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({work:{...w,id:w.id},issueType:issue,suggestedValue:String(value),evidenceType:'authority_database',sourceUrl:metadataCandidateUrl(best.item),note:`${best.item.source||'무료 메타데이터'} 일괄 보강 후보 · 작품 일치 참고 점수 ${best.assessment.score}점. 원문 확인 후 승인해 주세요.`})});if(response.ok)submitted++;else skipped++}}metadataQualitySelected.clear();renderMetadataQuality();await loadMetadataReviewQueue();toast(`${submitted}건을 검수 대기에 등록했어요.${skipped?` ${skipped}건은 근거 부족으로 건너뛰었습니다.`:''}`)}catch{toast('일괄 보강 중 일부 데이터를 불러오지 못했습니다.')}finally{button.textContent='선택 작품 일괄 보강';paintMetadataQualitySelection()}}
 let workReferencesJob;
 function loadWorkReferences() {
-  return workReferencesJob ||= fetch('/work-reference.json?v=10')
+  return workReferencesJob ||= fetch('/work-reference.json?v=11')
     .then(response => response.ok ? response.json() : Promise.reject())
     .then(items => Array.isArray(items) ? items : [])
     .catch(() => { workReferencesJob = null; return []; });
@@ -286,12 +296,13 @@ async function renderRecs(){
   const controller=recommendationController=new AbortController();
   const cached=recommendationCache.get(key);
   if(cached?.length){paintRecommendations(cached);box.setAttribute('aria-busy','false');return;}
+  paintPosterOrbit(works[selected]);
   box.setAttribute('aria-busy','true');
   box.innerHTML='<div class="recommendation-loading">Taste DNA로 다른 매체를 탐색하고 있어요…</div>';
   try {
     const curated=scope==='featured'&&recs[selected]?reviewedConnections(selected,selectedMode,await loadWorkReferences()):[];
     if(controller.signal.aborted || selected!==current || selectedMode!==mode)return;
-    if(curated.length>=3){paintRecommendations(curated);return;}
+    if(curated.length>=3){recommendationCache.set(key,curated);paintRecommendations(curated);return;}
     const response=await fetch('/api/recommendations',{
       method:'POST',headers:{'content-type':'application/json'},signal:controller.signal,
       body:JSON.stringify({work:{...works[selected],id:selected},mode:scope==='discovery'?'deep':selectedMode,scope})
@@ -313,10 +324,10 @@ async function renderRecs(){
     if(!controller.signal.aborted)box.setAttribute('aria-busy','false');
   }
 }
-function paintRecommendations(items){items.forEach(w=>works[w.id]={...works[w.id],...w});$('#recommendations').innerHTML=items.length?items.map(w=>{
+function paintRecommendations(items){items.forEach(w=>works[w.id]={...works[w.id],...w});paintPosterOrbit(works[current],items);$('#recommendations').innerHTML=items.length?items.map(w=>{
   if(w.curatedReason)return`<article class="rec-card rec-action"><button class="rec-open" data-recommendation="${esc(w.id)}"><span class="type">${esc(w.mediaType)}</span><h4>${esc(w.title)}</h4><span class="creator">${esc(w.creator)}</span><p class="reason">“${esc(w.editorialIntro||w.curatedReason)}”</p><small>${esc(w.recognition?.[0]?.label||'')}</small></button></article>`;
   const fallback=String(w.description||'').split(/[.!?。]\s*/)[0].slice(0,120),intro=isGenericEditorial(w.editorialIntro)?'':w.editorialIntro,sourceMedia=w.fromMediaType||works[w.fromWorkId||current]?.mediaType||works[w.fromWorkId||current]?.type||'OTHER',metric=`data-source-media="${esc(sourceMedia)}" data-target-media="${esc(w.mediaType||w.type||'OTHER')}"`;return`<article class="rec-card rec-action" data-card-id="${esc(w.id)}"><button class="rec-open" data-recommendation="${esc(w.id)}"><span class="type">${esc(w.mediaType)}</span><span class="match-score">${Math.round((w.similarity||0)*100)}% DNA</span><h4>${esc(w.title)}</h4><span class="creator">${esc(w.creator)}</span><p class="reason">${intro?`“${esc(intro)}”`:esc(fallback)}</p><small>${w.recognition?.[0]?esc(w.recognition[0].label)+' · ':''}${(w.sharedTags||[]).map(t=>`#${esc(t)}`).join(' ')}${w.persisted?' · 성좌에 기록됨':' · 무료 메타데이터 연결'}</small></button><div class="rec-feedback" aria-label="이 추천이 마음에 드나요?"><span>이 연결은 어때요?</span><button data-feedback="1" data-from="${esc(w.fromWorkId||current)}" data-to="${esc(w.id)}" data-mode="${esc(w.mode||mode)}" ${metric} data-shared="${esc(JSON.stringify(w.sharedTags||[]))}" class="${w.feedback===1?'selected':''}" aria-label="좋은 추천">♥</button><button data-feedback="-1" data-from="${esc(w.fromWorkId||current)}" data-to="${esc(w.id)}" data-mode="${esc(w.mode||mode)}" ${metric} data-shared="${esc(JSON.stringify(w.sharedTags||[]))}" aria-label="관심 없는 추천">숨기기</button></div></article>`}).join(''):'<div class="recommendation-loading">이 모드에서 충분히 닮은 작품을 찾지 못했습니다.</div>'}
-async function sendRecommendationFeedback(button){const value=Number(button.dataset.feedback),card=button.closest('.rec-card');let sharedTags=[];try{sharedTags=JSON.parse(button.dataset.shared||'[]')}catch{}button.disabled=true;try{const r=await fetch('/api/recommendation-feedback',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({fromWorkId:button.dataset.from,toWorkId:button.dataset.to,mode:button.dataset.mode,value,sharedTags,sourceMediaType:button.dataset.sourceMedia,targetMediaType:button.dataset.targetMedia})}),data=await r.json();if(!r.ok)throw new Error(data.error||'feedback');if(value===-1){card.remove();for(const [key,items] of recommendationCache){const next=items.filter(item=>item.id!==button.dataset.to);if(next.length)recommendationCache.set(key,next);else recommendationCache.delete(key)}if(!$('#recommendations').children.length)$('#recommendations').innerHTML='<div class="recommendation-loading">이 추천은 숨겼어요. 탭을 다시 누르면 새로운 연결을 찾습니다.</div>';toast('이 작품은 다음 추천에서 제외할게요.')}else{button.classList.add('selected');toast(data.learnedTags?'이 취향의 결을 다음 추천에 반영할게요.':'좋은 연결로 기억했어요.')}}catch(error){button.disabled=false;toast(error.message||'반응을 저장하지 못했습니다.')}}
+async function sendRecommendationFeedback(button){const value=Number(button.dataset.feedback),card=button.closest('.rec-card');let sharedTags=[];try{sharedTags=JSON.parse(button.dataset.shared||'[]')}catch{}button.disabled=true;try{const r=await fetch('/api/recommendation-feedback',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({fromWorkId:button.dataset.from,toWorkId:button.dataset.to,mode:button.dataset.mode,value,sharedTags,sourceMediaType:button.dataset.sourceMedia,targetMediaType:button.dataset.targetMedia})}),data=await r.json();if(!r.ok)throw new Error(data.error||'feedback');if(value===-1){card.remove();for(const [key,items] of recommendationCache){const next=items.filter(item=>item.id!==button.dataset.to);if(next.length)recommendationCache.set(key,next);else recommendationCache.delete(key)}paintPosterOrbit(works[current],recommendationCache.get(`${current}:${mode}`));if(!$('#recommendations').children.length)$('#recommendations').innerHTML='<div class="recommendation-loading">이 추천은 숨겼어요. 탭을 다시 누르면 새로운 연결을 찾습니다.</div>';toast('이 작품은 다음 추천에서 제외할게요.')}else{button.classList.add('selected');toast(data.learnedTags?'이 취향의 결을 다음 추천에 반영할게요.':'좋은 연결로 기억했어요.')}}catch(error){button.disabled=false;toast(error.message||'반응을 저장하지 못했습니다.')}}
 async function selectWork(id,{scrollToDetails=true}={}){current=id;mode='deep';$$('#modeTabs button').forEach(b=>{const active=b.dataset.mode==='deep';b.classList.toggle('active',active);b.setAttribute('aria-selected',String(active))});works[id]=withWorkReference(works[id],await loadWorkReferences());if(current!==id)return;renderWork();$('#searchResults').hidden=true;$('#searchInput').value='';if(scrollToDetails)$('#workSection').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})}
 function toast(msg){const t=$('#toast');clearTimeout(toastTimer);t.textContent=msg;t.classList.add('show');toastTimer=setTimeout(()=>t.classList.remove('show'),2200)}
 function paintPreferenceSignals(){const box=$('#preferenceSignals');if(!box)return;const tags=tasteProfile.learnedTags||[];box.innerHTML=tags.length?`<div class="preference-title"><span>추천에서 학습한 취향</span><small>${Number(tasteProfile.feedbackCount)||0}개의 반응</small></div><div class="preference-tags">${tags.map(item=>`<span class="${item.sentiment==='more'?'more':'less'}">${item.sentiment==='more'?'＋':'−'} #${esc(item.tag)}</span>`).join('')}</div>`:'<p>추천에 반응하면 개인화된 취향 신호가 여기에 쌓입니다.</p>'}
@@ -438,6 +449,7 @@ authForm.onsubmit=async event=>{
 $$('[data-orbit-pick]').forEach(button => {
   button.addEventListener('click', () => {
     const id = button.dataset.orbitPick;
+    if (!id) return;
     selectWork(id, {scrollToDetails: false});
     $('#orbitStatus').textContent = `${works[id].title} 선택됨`;
   });

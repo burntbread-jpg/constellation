@@ -73,6 +73,22 @@ test('recommendations keep different same-name works separate and exclude unreli
   ]);
 });
 
+test('recommendations give sourced literary works a boost and exclude light novels by edition', async () => {
+  const code=await composeServer();
+  const {recommendationDedupe,recognitionBoost,PREFERRED_LITERARY_BOOKS}=await import('data:text/javascript;base64,'+
+    Buffer.from(code+'\nexport {recommendationDedupe,recognitionBoost,PREFERRED_LITERARY_BOOKS}').toString('base64'));
+  const book={mediaType:'BOOK',year:2025,editionVerified:true,posterUrl:'https://example.org/poster.jpg',
+    description:'여행을 떠나기 전 동료와 함께 보낸 시간과 잊고 있던 약속을 다시 돌아보는 이야기.'};
+  const prelude={...book,id:'prelude',title:'장송의 프리렌 -전주-',creator:'하치모쿠 메이'};
+  const imprinted={...book,id:'imprinted-light-novel',title:'검은 탑',creator:'박 작가',publishers:['제이노블']};
+  const film={...book,id:'other-adaptation',title:'검은 탑',creator:'이 감독',mediaType:'FILM',tags:['라이트노벨 원작']};
+  const awardBook={...book,id:'martian',title:'마션',creator:'앤디 위어',year:2011,tags:['웹소설','라이트노벨']};
+  assert.deepEqual(recommendationDedupe([prelude,imprinted,film,awardBook]).map(work=>work.id),[film.id,awardBook.id]);
+  const snowCountry=PREFERRED_LITERARY_BOOKS.find(work=>work.title==='설국');
+  assert.ok(snowCountry?.recognition.some(source=>source.label.includes('UNESCO')));
+  assert.ok(recognitionBoost(snowCountry)>recognitionBoost(book));
+});
+
 test('catalog search and recommendations filter web fiction with a verified literary award exception', async t => {
   const {default:worker}=await import('../dist/server/index.js');
   const code=await composeServer();

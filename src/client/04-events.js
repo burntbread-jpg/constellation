@@ -69,6 +69,7 @@ authForm.onsubmit=async event=>{
 $$('[data-orbit-pick]').forEach(button => {
   button.addEventListener('click', () => {
     const id = button.dataset.orbitPick;
+    if (!id) return;
     selectWork(id, {scrollToDetails: false});
     $('#orbitStatus').textContent = `${works[id].title} 선택됨`;
   });
