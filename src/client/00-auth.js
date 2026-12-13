@@ -52,7 +52,7 @@ async function verifyEmailCode(email,code){
   if(!response.ok||!session?.access_token)throw new Error('코드가 맞지 않거나 만료됐어요. 가장 최근 코드로 다시 시도해 주세요.');
   writeStoredAuth({...session,expires_at:session.expires_at||Math.floor(Date.now()/1000)+(Number(session.expires_in)||3600)});
 }
-async function signOut(){const config=await loadAuthConfig(),token=authSession?.access_token;writeStoredAuth(null);authUser=null;canReviewMetadata=false;renderAuthState();renderMetadataAccess();if(token)await nativeFetch(`${config.supabaseUrl}/auth/v1/logout`,{method:'POST',headers:{apikey:config.publishableKey,authorization:`Bearer ${token}`}}).catch(()=>{});archive=[];archiveReady=false;archiveError='로그인이 필요합니다.';document.querySelector('#archiveCount').textContent='0';renderWork();}
+async function signOut(){const config=await loadAuthConfig(),token=authSession?.access_token;writeStoredAuth(null);authUser=null;canReviewMetadata=false;renderAuthState();renderMetadataAccess();if(token)await nativeFetch(`${config.supabaseUrl}/auth/v1/logout`,{method:'POST',headers:{apikey:config.publishableKey,authorization:`Bearer ${token}`}}).catch(()=>{});archive=[];recommendationCache.clear();hiddenRecommendations.clear();archiveReady=false;archiveError='로그인이 필요합니다.';document.querySelector('#archiveCount').textContent='0';renderWork();}
 function openAuthDialog(){
   if(authUser){if(confirm(`${authUser.email} 계정에서 로그아웃할까요?`))signOut().then(()=>toast('로그아웃했습니다.'));return}
   document.querySelector('#authDialog').showModal();

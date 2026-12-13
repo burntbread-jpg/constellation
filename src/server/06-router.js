@@ -287,7 +287,7 @@ async function vercelCron(request,env,task){
   }
 }
 
-async function routeApi(request,env,url){
+async function routeApi(request,env,url,context){
   const {pathname}=url;
   if(pathname==='/api/auth-config')return request.method==='GET'?json({supabaseUrl:env.SUPABASE_URL||'',publishableKey:env.SUPABASE_PUBLISHABLE_KEY||'',method:'magic-link'},env.SUPABASE_URL&&env.SUPABASE_PUBLISHABLE_KEY?200:503):methodNotAllowed(['GET']);
   if(pathname==='/api/auth-session'){
@@ -317,7 +317,7 @@ async function routeApi(request,env,url){
   if(pathname.startsWith('/api/metadata-reports/')){const id=pathname.slice('/api/metadata-reports/'.length);return request.method==='PATCH'?reviewMetadataReport(request,env,id):methodNotAllowed(['PATCH'])}
   if(pathname==='/api/metadata-changes')return request.method==='GET'?metadataChangeHistory(request,env):methodNotAllowed(['GET']);
   if(pathname.startsWith('/api/metadata-changes/')){const id=pathname.slice('/api/metadata-changes/'.length);return request.method==='PATCH'?rollbackMetadataChange(request,env,id):methodNotAllowed(['PATCH'])}
-  if(pathname==='/api/recommendations')return request.method==='POST'?trackedRecommendations(request,env):methodNotAllowed(['POST']);
+  if(pathname==='/api/recommendations')return request.method==='POST'?trackedRecommendations(request,env,context):methodNotAllowed(['POST']);
   if(pathname==='/api/recommendation-feedback')return request.method==='POST'?trackedRecommendationFeedback(request,env):methodNotAllowed(['POST']);
   if(pathname==='/api/connections')return request.method==='GET'?connections(request,env):methodNotAllowed(['GET']);
   if(pathname==='/api/constellation')return request.method==='GET'?constellationMap(request,env):methodNotAllowed(['GET']);
@@ -356,7 +356,7 @@ async function routeApi(request,env,url){
 }
 
 export default{
-  async fetch(request,env){
+  async fetch(request,env,context){
     const startedAt=performance.now(),id=requestId(request);
     try{
       const url=new URL(request.url);
@@ -364,7 +364,7 @@ export default{
       const limited=url.pathname.startsWith('/api/')?await rateLimit(request,env,url):null;
       const rejected=url.pathname.startsWith('/api/')?(limited?.response||validateMutation(request,url)):null;
       const response=url.pathname.startsWith('/api/')
-        ?rejected||await routeApi(request,env,url)
+        ?rejected||await routeApi(request,env,url,context)
         :env.ASSETS?await env.ASSETS.fetch(request):new Response('Not found',{status:404});
       const duration=performance.now()-startedAt;
       if(url.pathname.startsWith('/api/'))recordApiHealth(response.status,duration);

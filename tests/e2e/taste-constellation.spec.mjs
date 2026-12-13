@@ -215,6 +215,10 @@ test('a one-character anime title can be searched and opened', async ({page}) =>
 });
 
 test('search opens a work and Connection Mode navigates to a recommendation', async ({page}) => {
+  const requestedModes=[];
+  page.on('request', request=>{
+    if(new URL(request.url()).pathname==='/api/recommendations')requestedModes.push(request.postDataJSON().mode);
+  });
   await page.locator('#searchInput').fill('퍼소나');
   await expect(page.getByRole('option', {name: /퍼소나/})).toBeVisible();
   await page.getByRole('option', {name: /퍼소나/}).click();
@@ -224,6 +228,11 @@ test('search opens a work and Connection Mode navigates to a recommendation', as
   await page.getByRole('tab', {name: 'STORY'}).click();
   await expect(page.locator('.rec-card')).toHaveCount(3);
   await expect(page.locator('#recommendations')).toContainText('컨택트');
+  await page.getByRole('tab', {name: 'MOOD'}).click();
+  await expect(page.locator('.rec-card')).toHaveCount(3);
+  await page.getByRole('tab', {name: 'STORY'}).click();
+  await expect(page.locator('.rec-card')).toHaveCount(3);
+  expect(requestedModes.filter(mode=>mode==='story')).toEqual(['story']);
   await page.locator('[data-recommendation="tmdb:movie:329865"]').click();
   await expect(page.locator('#workTitle')).toHaveText('컨택트');
   await expect(page.locator('#workQuote')).toHaveText('“말이 통하지 않는 외계인 앞에서 인류의 첫 무기가 질문이 되는 작품.”');

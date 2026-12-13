@@ -1701,7 +1701,8 @@ test('live recommendations cross media and explain the shared Taste DNA', async 
   assert.ok(data.diagnostics.pgvectorCandidates >= 1);
   assert.equal(data.diagnostics.dimensions, 25);
   assert.ok(data.items.every(item => typeof item.personalization === 'number'));
-  assert.ok(data.diagnostics.queries.length >= 1 && data.diagnostics.queries.length <= 3);
+  assert.equal(data.diagnostics.catalogFirst, true);
+  assert.deepEqual(data.diagnostics.queries, []);
   assert.ok(data.diagnostics.mediaTypes.length >= 1);
   assert.ok(data.items.length >= 1);
   assert.ok(data.items.some(item => item.mediaType !== 'BOOK'));
@@ -1922,6 +1923,39 @@ test('authenticated recommendations fall back when profile persistence fails', a
   assert.ok(data.items.length >= 3);
 });
 
+test('recommendation indexing and metrics can finish after the response', {timeout:2000}, async t => {
+  const pending=[],writes=[];
+  state.recommendationMetrics=[];
+  const fetchBefore=globalThis.fetch;
+  const {promise,resolve}=Promise.withResolvers();
+  t.mock.method(globalThis,'fetch',async (input,init)=>{
+    const {pathname}=new URL(input);
+    if(pathname.endsWith('/upsert_work_catalog')||pathname.endsWith('/record_recommendation_metrics')){
+      writes.push(pathname.split('/').at(-1));
+      await promise;
+    }
+    return fetchBefore(input,init);
+  });
+  try{
+    const result=await worker.fetch(new Request('https://site.test/api/recommendations',{
+      method:'POST',headers:{'content-type':'application/json'},
+      body:JSON.stringify({work:{id:'book:source',title:'희극',mediaType:'BOOK',
+        analysis:{tags:[{tag:'유머와 아이러니',category:'MOOD',score:1}]}},mode:'deep',scope:'discovery'})
+    }),env,{waitUntil:job=>pending.push(job)});
+    assert.equal(result.status,200);
+    const data=await result.json();
+    assert.equal(data.diagnostics.catalogFirst,false);
+    assert.equal(data.items.length,3);
+    assert.deepEqual(writes,['upsert_work_catalog','record_recommendation_metrics']);
+    assert.equal(pending.length,2);
+    assert.equal(state.recommendationMetrics.length,0);
+  }finally{
+    resolve();
+    await Promise.all(pending);
+  }
+  assert.ok(state.recommendationMetrics.some(row=>row.key.endsWith('|impression')));
+});
+
 test('catalog indexing ignores client-owned metadata, recomputes analysis, and deduplicates IDs', async () => {
   state.failProfiles = false;
   state.failProviders = false;
@@ -1932,13 +1966,14 @@ test('catalog indexing ignores client-owned metadata, recomputes analysis, and d
     body: JSON.stringify({
       work: {
         id: 'openlibrary:/works/OL1W', title: 'HACKED TITLE', mediaType: 'BOOK',
-        analysis: {tags: [{tag: '고독', category: 'MOOD', score: 999}], aiComment: 'PRIVATE: do not persist'}
+        analysis: {tags: [{tag: '유머와 아이러니', category: 'MOOD', score: 999}], aiComment: 'PRIVATE: do not persist'}
       },
-      mode: 'deep'
+      mode: 'deep', scope: 'discovery'
     })
   }), env);
   assert.equal(result.status, 200);
   const data = await result.json();
+  assert.equal(data.diagnostics.catalogFirst, false);
   assert.ok(data.diagnostics.catalogIndexed > 0);
   assert.equal(state.works.get('openlibrary:/works/OL1W').title, '기억의 책');
   assert.notEqual(state.works.get('openlibrary:/works/OL1W').taste_analysis?.aiComment, 'PRIVATE: do not persist');
