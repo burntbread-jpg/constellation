@@ -12,7 +12,7 @@
   <link rel="icon" href="icon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="icon-192.png" />
   <title>취향 성좌 — 장르 밖으로 이어지는 작품</title>
-  <link rel="stylesheet" href="styles.css?v=2" />
+  <link rel="stylesheet" href="styles.css?v=3" />
   <link rel="stylesheet" href="live-search.css" />
   <link rel="stylesheet" href="archive.css?v=52" />
   <link rel="stylesheet" href="pwa.css?v=45" />
@@ -87,6 +87,12 @@
             <blockquote id="workQuote">“고슴도치의 딜레마를 세계의 종말까지 밀어붙인 작품.”</blockquote>
             <div id="tasteTags" class="tags"></div>
             <button id="saveBtn" class="save-btn"><span>＋</span> 내 성좌에 담기</button>
+            <section id="saveAuthCard" class="inline-auth" aria-labelledby="saveAuthTitle" hidden>
+              <h3 id="saveAuthTitle">이 작품을 내 성좌에 담으세요</h3>
+              <p>로그인하면 이 작품과 감상을 저장할 수 있어요.</p>
+              <button class="google-sign-in" data-google-sign-in="save" type="button"><img src="/google-g.png" width="18" height="18" alt="" loading="lazy" />Google로 로그인</button>
+              <p class="auth-message" role="status"></p>
+            </section>
           </div>
           <div class="work-facts">
             <div class="score-row"><span>BRIDGE SCORE</span><strong id="bridgeScore">94</strong><div class="meter"><i id="bridgeMeter" style="width:94%"></i></div><small>매체와 장르 사이를 연결하는 힘</small></div>
@@ -113,6 +119,14 @@
     </section>
 
     <section id="archiveView" class="archive-view" hidden>
+      <section id="archiveAuthCard" class="inline-auth archive-auth" aria-labelledby="archiveAuthTitle" hidden>
+        <span class="auth-star" aria-hidden="true">✦</span>
+        <h1 id="archiveAuthTitle">내 성좌를 열어보세요</h1>
+        <p>로그인하면 저장한 작품과 감상을 이어서 볼 수 있어요.</p>
+        <button class="google-sign-in" data-google-sign-in="archive" type="button"><img src="/google-g.png" width="18" height="18" alt="" loading="lazy" />Google로 로그인</button>
+        <p class="auth-message" role="status"></p>
+      </section>
+      <div id="archiveContent">
       <div class="archive-head"><div><p class="eyebrow">MY CONSTELLATION</p><h1>나의 취향은<br />어떤 모양일까?</h1></div><p id="tasteStatement">당신은 SF를 좋아하는 사람이 아니라,<br/><strong>정체성과 고독을 다루는 작품</strong>을 좋아합니다.</p></div>
       <div class="archive-grid">
         <div class="map-card">
@@ -162,6 +176,7 @@
         </div>
         <div id="archiveLibrary" class="archive-library"></div>
       </section>
+      </div>
     </section>
   </main>
   <footer class="site-footer"><a href="/privacy.html">개인정보 안내</a><span>취향 데이터는 사용자의 성좌를 만드는 데만 사용됩니다.</span></footer>
@@ -280,13 +295,13 @@
     <span class="auth-star" aria-hidden="true">✦</span>
     <h2 id="authTitle">내 성좌에 로그인</h2>
     <p class="auth-lead">좋아하는 작품을 모아 나만의 성좌를 이어가세요.</p>
-    <button id="authGoogle" class="google-sign-in" type="button" autofocus>
+    <button id="authGoogle" class="google-sign-in" data-google-sign-in="" type="button" autofocus>
       <img src="/google-g.png" width="18" height="18" alt="" loading="lazy" />
       <span>Google로 로그인</span>
     </button>
     <p id="authMessage" class="auth-message" role="status"></p>
     <a class="auth-privacy" href="/privacy.html">개인정보 안내</a>
   </dialog>
-  <script src="app.js?v=113"></script>
+  <script src="app.js?v=114"></script>
 </body>
 </html>

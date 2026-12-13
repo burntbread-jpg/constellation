@@ -11,3 +11,7 @@
 .auth-message{margin:0;color:#f3d7b0;font-size:.875rem;line-height:1.45}
 .auth-message:not(:empty){margin-top:.8rem}
 .auth-privacy{display:inline-block;margin-top:1rem;color:#aab1bf;font-size:.82rem;text-underline-offset:3px}
+.inline-auth{max-width:25rem;padding:1.2rem;border:1px solid #394328;border-radius:14px;background:#191d24}
+.inline-auth :is(h1,h3){margin:0;font-size:1.25rem}
+.inline-auth p:not(.auth-message){margin:.5rem 0 1rem;color:#b1b8c6}
+.archive-auth{margin:auto;text-align:center}

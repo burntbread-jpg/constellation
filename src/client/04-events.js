@@ -26,25 +26,7 @@ $('#identityExceptionList').onclick=e=>{const button=e.target.closest('[data-ide
 $('#duplicatePreviewBody').onchange=e=>{if(e.target.matches('[data-duplicate-confirm]'))$('#duplicatePreviewBody [data-duplicate-merge]').disabled=!e.target.checked};$('#duplicatePreviewBody').onclick=e=>{const button=e.target.closest('[data-duplicate-merge]');if(button)submitDuplicateMerge(button)};
 $('#metadataQualitySearch').oninput=renderMetadataQuality;$('#metadataQualityMedia').onchange=renderMetadataQuality;$('#metadataQualityField').onchange=renderMetadataQuality;$('#metadataQualitySort').onchange=renderMetadataQuality;
 $('#authButton').onclick=openAuthDialog;
-const authGoogle=$('#authGoogle'), authMessage=$('#authMessage');
-function resetGoogleSignIn(){
-  authGoogle.disabled=false;
-  authMessage.textContent='';
-}
-authGoogle.onclick=async()=>{
-  authGoogle.disabled=true;
-  authMessage.textContent='Google 계정 선택 화면으로 이동 중…';
-  try{await startGoogleSignIn()}
-  catch{
-    authGoogle.disabled=false;
-    authMessage.textContent='Google 로그인에 연결하지 못했어요. 다시 시도해 주세요.';
-    if($('#authDialog').open)authGoogle.focus();
-  }
-};
-window.addEventListener('pageshow',resetGoogleSignIn);
-$('#authDialog').addEventListener('close',()=>{
-  if(!authGoogle.disabled)resetGoogleSignIn();
-});
+for(const button of $$('[data-google-sign-in]'))button.onclick=()=>startGoogleSignIn(button);
 $$('[data-orbit-pick]').forEach(button => {
   button.addEventListener('click', () => {
     const id = button.dataset.orbitPick;
@@ -54,8 +36,17 @@ $$('[data-orbit-pick]').forEach(button => {
   });
 });
 $('#archiveCount').textContent='…';renderWork();
-initializeAuth().then(()=>{
-  void loadArchive();
+initializeAuth().then(async()=>{
+  paintArchiveAuth();
+  const archiveJob=loadArchive();
+  if(authUser&&googleReturn?.action==='archive')showView('archive');
+  const work=googleReturn?.work;
+  if(authUser&&googleReturn?.action==='save'&&work?.id&&work.title){
+    works[work.id]={...work,...works[work.id]};
+    await selectWork(work.id);
+    await archiveJob;
+    if(archiveReady&&!archive.includes(work.id))await openSaveNote(work.id);
+  }
   if(canReviewMetadata)void loadMetadataReviewQueue();
 });
 enableAppShell();

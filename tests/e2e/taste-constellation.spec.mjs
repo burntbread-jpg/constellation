@@ -183,6 +183,53 @@ test('Google login stays visible during setup and can retry after a network erro
   await expect(googleButton).toBeFocused();
 });
 
+for(const action of ['save','archive']){
+  test(`Google login resumes the ${action} action from its inline card`,async ({page})=>{
+    const origin=new URL(page.url()).origin, provider=origin+'/mock-supabase';
+    let archiveWrites=0;
+    await page.route('**/api/archive',route=>{
+      const request=route.request();
+      if(request.method()==='POST')archiveWrites++;
+      return request.headers().authorization
+        ?route.fulfill({json:{items:[]}})
+        :route.fulfill({status:401,json:{error:'로그인이 필요합니다.'}});
+    });
+    await page.route('**/api/auth-config',route=>route.fulfill({json:{supabaseUrl:provider,publishableKey:'test'}}));
+    await page.route('**/api/auth-session',route=>route.fulfill({json:{user:{email:'reader@example.test'}}}));
+    await page.route('**/mock-supabase/auth/v1/authorize?*',route=>route.fulfill({
+      status:302,headers:{location:origin+'/?auth=google&code=inline-login'}
+    }));
+    await page.route('**/mock-supabase/auth/v1/token?grant_type=pkce',route=>route.fulfill({
+      json:{access_token:'inline-test-token',refresh_token:'inline-refresh',expires_in:3600}
+    }));
+    await page.reload();
+    await expect(page.locator('#authButton')).toHaveText('로그인');
+    if(action==='save'){
+      await page.getByRole('combobox',{name:'작품 검색'}).fill('퍼소나');
+      await page.getByRole('option',{name:/퍼소나/}).click();
+      await page.locator('#saveBtn').click();
+    }else{
+      await page.locator('[data-view="archive"]').click();
+      await expect(page.locator('#archiveContent')).toBeHidden();
+    }
+    const card=page.locator(action==='save'?'#saveAuthCard':'#archiveAuthCard');
+    await expect(card).toBeVisible();
+    await expect(page.locator('#authDialog')).toBeHidden();
+    const signIn=card.getByRole('button',{name:'Google로 로그인'});
+    if(action==='save')await expect(signIn).toBeFocused();
+    await signIn.click();
+    await expect(page.locator('#authButton')).toHaveText('reader@example.test');
+    if(action==='save'){
+      await expect(page.locator('#saveDialog')).toBeVisible();
+      await expect(page.locator('#saveDialogTitle')).toHaveText('퍼소나');
+    }else{
+      await expect(page.locator('#archiveContent')).toBeVisible();
+      await expect(card).toBeHidden();
+    }
+    expect(archiveWrites).toBe(0);
+  });
+}
+
 test('poster orbit changes the featured work in place and keeps all curated awards visible', async ({page}) => {
   await page.route('**/*', route => route.request().resourceType()==='image' ?
     route.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="64" height="94"/>'}) :
