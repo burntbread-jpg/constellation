@@ -127,7 +127,11 @@ test('Google OAuth exchanges a PKCE code and keeps the existing API session cont
     expect(route.request().headers().authorization).toBe('Bearer valid-test-session');
     return route.fulfill({json:{user:{email:'reader@example.test'},canReview:true}});
   });
-  await page.route('**/mock-supabase/auth/v1/settings', route => route.fulfill({json:{external:{google:true}}}));
+  let settingsRequests=0;
+  await page.route('**/mock-supabase/auth/v1/settings', route => {
+    settingsRequests++;
+    return route.fulfill({status:503});
+  });
   await page.route('**/mock-supabase/auth/v1/authorize?*', route => {
     const params = new URL(route.request().url()).searchParams;
     expect(params.get('provider')).toBe('google');
@@ -145,8 +149,10 @@ test('Google OAuth exchanges a PKCE code and keeps the existing API session cont
   });
   await page.reload();
   await page.locator('#authButton').click();
-  await expect(page.getByRole('button',{name:'Google로 로그인'})).toBeVisible();
-  await expect(page.locator('#authEmail')).toBeHidden();
+  const googleButton=page.getByRole('button',{name:'Google로 로그인'});
+  await expect(googleButton).toBeVisible();
+  await expect(googleButton).toBeFocused();
+  await expect(page.locator('#authDialog input')).toHaveCount(0);
   await page.getByRole('button',{name:'Google로 로그인'}).click();
   await expect(page.locator('#authButton')).toHaveText('reader@example.test');
   await expect(page.getByRole('button',{name:/관리 설정/})).toBeVisible();
@@ -155,6 +161,26 @@ test('Google OAuth exchanges a PKCE code and keeps the existing API session cont
   expect(session).not.toContain('discard-me');
   await page.reload();
   await expect(page.locator('#authButton')).toHaveText('reader@example.test');
+  expect(settingsRequests).toBe(0);
+});
+
+test('Google login stays visible during setup and can retry after a network error', async ({page}) => {
+  let finishConfig;
+  const configWait=new Promise(resolve=>{finishConfig=resolve});
+  await page.route('**/api/auth-config',async route=>{
+    await configWait;
+    await route.fulfill({status:503});
+  });
+  await page.locator('#authButton').click();
+  const googleButton=page.getByRole('button',{name:'Google로 로그인'});
+  await expect(googleButton).toBeEnabled();
+  await googleButton.click();
+  await expect(page.locator('#authMessage')).toContainText('이동 중');
+  await expect(page.locator('#authDialog input')).toHaveCount(0);
+  finishConfig();
+  await expect(page.locator('#authMessage')).toContainText('다시 시도');
+  await expect(googleButton).toBeEnabled();
+  await expect(googleButton).toBeFocused();
 });
 
 test('poster orbit changes the featured work in place and keeps all curated awards visible', async ({page}) => {

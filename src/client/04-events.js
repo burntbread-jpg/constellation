@@ -26,46 +26,25 @@ $('#identityExceptionList').onclick=e=>{const button=e.target.closest('[data-ide
 $('#duplicatePreviewBody').onchange=e=>{if(e.target.matches('[data-duplicate-confirm]'))$('#duplicatePreviewBody [data-duplicate-merge]').disabled=!e.target.checked};$('#duplicatePreviewBody').onclick=e=>{const button=e.target.closest('[data-duplicate-merge]');if(button)submitDuplicateMerge(button)};
 $('#metadataQualitySearch').oninput=renderMetadataQuality;$('#metadataQualityMedia').onchange=renderMetadataQuality;$('#metadataQualityField').onchange=renderMetadataQuality;$('#metadataQualitySort').onchange=renderMetadataQuality;
 $('#authButton').onclick=openAuthDialog;
-const authForm=$('#authForm'), authEmail=$('#authEmail'), authCode=$('#authCode');
-const authMessage=$('#authMessage'), authSubmit=$('#authSubmit'), authSendCode=$('#authSendCode');
-let authBusy=false;
-const authGoogle=$('#authGoogle');
+const authGoogle=$('#authGoogle'), authMessage=$('#authMessage');
+function resetGoogleSignIn(){
+  authGoogle.disabled=false;
+  authMessage.textContent='';
+}
 authGoogle.onclick=async()=>{
   authGoogle.disabled=true;
+  authMessage.textContent='Google 계정 선택 화면으로 이동 중…';
   try{await startGoogleSignIn()}
-  catch{authMessage.textContent='Google 로그인을 시작하지 못했어요. 다시 시도해 주세요.';authGoogle.disabled=false}
+  catch{
+    authGoogle.disabled=false;
+    authMessage.textContent='Google 로그인에 연결하지 못했어요. 다시 시도해 주세요.';
+    if($('#authDialog').open)authGoogle.focus();
+  }
 };
-window.addEventListener('pageshow',()=>{authGoogle.disabled=false});
-
-function setAuthBusy(busy){
-  authBusy=busy;
-  authEmail.readOnly=busy;
-  authSubmit.disabled=busy;
-  authSendCode.disabled=busy;
-}
-authSendCode.onclick=async()=>{
-  if(authBusy||!authEmail.reportValidity())return;
-  setAuthBusy(true);
-  authMessage.textContent='인증 코드를 보내고 있어요…';
-  try{
-    await requestEmailCode(authEmail.value.trim());
-    authCode.value='';
-    authMessage.textContent='가장 최근 메일의 인증 코드를 입력해 주세요.';
-    authCode.focus();
-  }catch(error){authMessage.textContent=error.message}
-  finally{setAuthBusy(false)}
-};
-authForm.onsubmit=async event=>{
-  event.preventDefault();
-  if(authBusy)return;
-  setAuthBusy(true);
-  authMessage.textContent='인증 코드를 확인하고 있어요…';
-  try{
-    await verifyEmailCode(authEmail.value.trim(),authCode.value.trim());
-    location.reload();
-  }catch(error){authMessage.textContent=error.message}
-  finally{setAuthBusy(false)}
-};
+window.addEventListener('pageshow',resetGoogleSignIn);
+$('#authDialog').addEventListener('close',()=>{
+  if(!authGoogle.disabled)resetGoogleSignIn();
+});
 $$('[data-orbit-pick]').forEach(button => {
   button.addEventListener('click', () => {
     const id = button.dataset.orbitPick;

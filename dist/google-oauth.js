@@ -33,20 +33,3 @@ export async function exchangeGoogleCallback(loadAuthConfig) {
   const {access_token,refresh_token,expires_at,expires_in} = session;
   return {access_token,refresh_token,expires_at:expires_at||Math.floor(Date.now()/1000)+(Number(expires_in)||3600)};
 }
-
-export async function updateLoginOptions(loadAuthConfig) {
-  const button = document.querySelector('#authGoogle');
-  const email = document.querySelector('#authEmailFields');
-  const message = document.querySelector('#authMessage');
-  try {
-    const config = await loadAuthConfig();
-    const response = await fetch(`${config.supabaseUrl}/auth/v1/settings`,{headers:{apikey:config.publishableKey},signal:AbortSignal.timeout(4000)});
-    const settings = response.ok ? await response.json() : {};
-    button.hidden = settings.external?.google !== true;
-  } catch {
-    button.hidden = true;
-  }
-  email.hidden = !button.hidden;
-  message.textContent = button.hidden ? '이메일로 일회용 인증 코드를 받아 입력해 주세요.' : 'Google 계정으로 로그인해 주세요.';
-  if (document.querySelector('#authDialog').open) (button.hidden ? document.querySelector('#authEmail') : button).focus();
-}
