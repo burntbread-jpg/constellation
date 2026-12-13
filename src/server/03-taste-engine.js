@@ -373,7 +373,10 @@ function approvedEditorialExamples(work){
   const examples=WORK_REFERENCES.filter(item=>item.reviewStatus==='approved-3' && item.mediaType===work.media_type &&
     item!==own && referenceKey(work.title)!==referenceKey(item.title));
   const start=stableHash(work.id+work.title)%Math.max(1,examples.length);
-  const selected=Array.from({length:Math.min(2,examples.length)},(_,i)=>examples[(start+i)%examples.length].editorialIntro);
+  const selected=Array.from({length:Math.min(2,examples.length)},(_,i)=>{
+    const example=examples[(start+i)%examples.length];
+    return example.approvedEditorialIntro||example.editorialIntro;
+  });
   const previous=[...CURATED_EDITORIAL].filter(([key,line])=>APPROVED_THREE_STAR_KEYS.has(key) &&
     key.startsWith(work.media_type+':') && key!==work.media_type+':'+searchKey(work.title) &&
     line.length<=55 && !EDITORIAL_WEAK_ENDING.test(line));

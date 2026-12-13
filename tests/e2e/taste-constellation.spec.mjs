@@ -191,6 +191,7 @@ test('poster orbit changes the featured work in place and keeps all curated awar
   const orbit = page.getByRole('group', {name: '포스터 성운'});
   const awards = page.locator('#awardContext');
   await expect(orbit.getByRole('link', {name: '신세기 에반게리온 작품 정보'})).toBeVisible();
+  await expect(page.locator('#workQuote')).toHaveText('“고슴도치의 딜레마를 세계의 종말까지 밀어붙인 작품.”');
   await expect(awards.getByText('Seiun Award')).toBeVisible();
   await expect(awards.getByText('Animation Kobe Award')).toBeVisible();
   await expect(awards.getByText('Nihon SF Taisho')).toBeVisible();
@@ -202,6 +203,7 @@ test('poster orbit changes the featured work in place and keeps all curated awar
   await page.locator('.quick-picks [data-work="parasite"]').click();
   await expect(orbit.getByRole('link', {name: '기생충 작품 정보'})).toBeVisible();
   await expect(page.locator('#workTitle')).toHaveText('기생충');
+  await expect(page.locator('#workQuote')).toHaveText('“한 집의 잔디를 적신 비가 다른 집의 안방을 삼키는 작품.”');
   await expect(awards.getByText('Cannes Palme d’Or')).toBeVisible();
   await expect(related).toHaveCount(2);
   expect((await related.allTextContents()).every(title=>!initial.includes(title))).toBe(true);

@@ -6,8 +6,10 @@ import {composeServer,workReferences} from '../scripts/build.mjs';
 const manifest = JSON.parse(fs.readFileSync('quality/catalog-review-100.json', 'utf8'));
 const report = JSON.parse(fs.readFileSync('quality/reports/catalog-review-100.json', 'utf8'));
 const revisions = JSON.parse(fs.readFileSync('quality/reports/editorial-style-revisions.json', 'utf8'));
-const currentLine = ({id,title,mediaType,year,editorialIntro}) => revisions.find(row =>
-  row.id === (id || null) && row.title === title && row.mediaType === mediaType && row.year === year)?.after || editorialIntro;
+const metaphorRevisions = JSON.parse(fs.readFileSync('quality/reports/editorial-metaphor-revisions.json', 'utf8'));
+const identity = ({id,title,mediaType,year}) => JSON.stringify([id||null,title,mediaType,year]);
+const currentLines = new Map([...revisions,...metaphorRevisions].map(row=>[identity(row),row.after]));
+const currentLine = work => currentLines.get(identity(work)) || work.editorialIntro;
 
 test('new editorial lines preserve work identity and editions reuse their original line', async () => {
   const code=await composeServer();
@@ -158,7 +160,8 @@ test('the complete local catalog has distinct lines and the audited edits overri
     assert.ok(line.length>=25 && line.length<=55,identity);
     assert.match(line,/^[^.!?。！？]+ 작품\.$/u,identity);
     const work={id:'audit:'+index,title,mediaType,year:Number(year)};
-    const expected=currentLine({...work,id:null,editorialIntro:line});
+    const ref=refs.find(row=>row.title===title&&row.mediaType===mediaType&&row.year===Number(year));
+    const expected=currentLine({...work,id:ref?.id,editorialIntro:line});
     const displayed=withWorkReference({...work,quote:'stale',editorialIntro:'stale'},refs);
     assert.equal(displayed.quote||displayed.editorialIntro,expected,identity);
     const response=await worker.fetch(new Request('https://audit.test/api/editorial-intro',{
@@ -220,9 +223,10 @@ test('editorial revisions reach details and recommendations without leaking betw
     assert.match(row.after,/^[^.!?。！？]{19,52}작품\.$/u,row.title);
     assert.ok(row.detail && (row.source || row.basis),row.title);
     assert.notEqual(row.before,row.after,row.title);
-    assert.equal(ref?.editorialIntro,row.after,row.title);
-    assert.equal(curatedEditorial(ref),row.after,row.title);
-    assert.equal(recommendationEditorial({...ref,id:ref.id||'catalog:editorial-test',editorialIntro:row.before}),row.after,row.title);
+    const expected=currentLine(ref);
+    assert.equal(ref?.editorialIntro,expected,row.title);
+    assert.equal(curatedEditorial(ref),expected,row.title);
+    assert.equal(recommendationEditorial({...ref,id:ref.id||'catalog:editorial-test',editorialIntro:row.before}),expected,row.title);
   }
   const stoker={id:'tmdb:movie:86825',title:'스토커',mediaType:'FILM',year:2013};
   assert.match(curatedEditorial(stoker),/처음 보는 삼촌/u);
@@ -235,7 +239,7 @@ test('editorial revisions reach details and recommendations without leaking betw
   assert.match(curatedEditorial({title:'NANA',mediaType:'MANGA',year:2000}),/두 여자/u);
 });
 
-test('personal editorial references publish the 39 approved originals and the approved Minari edit', async () => {
+test('personal editorial approvals preserve the scored wording when public copy has a later edit', async () => {
   const records=JSON.parse(fs.readFileSync('src/server/editorial-personal.json','utf8'));
   const {default:worker}=await import('../dist/server/index.js');
   assert.equal(records.filter(record=>record.reviewStatus==='approved-3').length,39);
@@ -247,13 +251,50 @@ test('personal editorial references publish the 39 approved originals and the ap
   for(const [index,record] of records.entries()){
     const {title,year,mediaType,creator,editorialIntro}=record;
     const match=references.find(item=>item.title===title && item.year===year && item.mediaType===mediaType);
-    assert.equal(match?.editorialIntro,editorialIntro,title);
+    assert.equal(match?.approvedEditorialIntro||match?.editorialIntro,editorialIntro,title);
+    const expected=currentLine({...record,id:match.id});
+    assert.equal(match.editorialIntro,expected,title);
     const response=await worker.fetch(new Request('https://site.test/api/editorial-intro',{
       method:'POST',headers:{'cf-connecting-ip':'198.51.100.'+(index+1)},
       body:JSON.stringify({work:{id:'review:'+index,title,year,mediaType,creator}})
     }),{});
-    assert.equal((await response.json()).text,editorialIntro,title);
+    assert.equal((await response.json()).text,expected,title);
   }
+});
+
+test('the metaphor audit covers every previously published reference and serves the selected edits', async () => {
+  const inventory=JSON.parse(fs.readFileSync('quality/reports/editorial-metaphor-inventory.json','utf8'));
+  const baseline=await workReferences({includeMetaphorEdits:false});
+  const published=await workReferences();
+  assert.deepEqual(inventory.map(identity),baseline.map(identity));
+  const added=metaphorRevisions.filter(row=>row.newReference);
+  assert.deepEqual(published.map(identity),[...baseline,...added].map(identity));
+  assert.deepEqual(inventory.filter(row=>row.status==='revised').map(identity),
+    metaphorRevisions.filter(row=>!row.newReference).map(identity));
+  const selected=new Map(metaphorRevisions.map(row=>[identity(row),row]));
+  const {default:worker}=await import('../dist/server/index.js');
+  for(const [i,old] of baseline.entries()){
+    const edit=selected.get(identity(old)),work=published[i];
+    assert.equal(work.editorialIntro,edit?.after||old.editorialIntro,old.title);
+    if(!edit)continue;
+    assert.equal(edit.before,old.editorialIntro,old.title);
+    assert.notEqual(edit.after,edit.before,old.title);
+    assert.ok(edit.after.length>=25&&edit.after.length<=55&&edit.detail&&edit.source.startsWith('https://'),old.title);
+    assert.match(edit.after,/^[^.!?。！？]+ 작품\.$/u,old.title);
+    const response=await worker.fetch(new Request('https://audit.test/api/editorial-intro',{
+      method:'POST',headers:{'cf-connecting-ip':`192.0.2.${1+i%250}`},
+      body:JSON.stringify({work:{...work,id:work.id||`audit:${i}`}})
+    }),{});
+    assert.equal((await response.json()).text,edit.after,old.title);
+  }
+  const evangelion=published.find(row=>row.title==='신세기 에반게리온'&&row.year===1995);
+  assert.equal(evangelion.editorialIntro,'고슴도치의 딜레마를 세계의 종말까지 밀어붙인 작품.');
+  assert.equal(published.find(row=>row.title==='인사이드 아웃'&&row.year===2015).approvedEditorialIntro,undefined);
+  const [laputa]=added;
+  const response=await worker.fetch(new Request('https://audit.test/api/editorial-intro',{
+    method:'POST',body:JSON.stringify({work:{id:'provider:castle',title:'Castle in the Sky',mediaType:'ANIME',year:1986}})
+  }),{});
+  assert.equal((await response.json()).text,laputa.after);
 });
 
 test('v7 edited lines and subsequent revisions replace stale copy only on the matching work', async () => {

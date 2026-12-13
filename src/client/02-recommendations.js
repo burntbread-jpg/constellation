@@ -2,7 +2,7 @@ let workReferencesJob;
 const hiddenRecommendations = new Set();
 const availableRecommendation = work => !archive.includes(work.id) && !hiddenRecommendations.has(referenceKey(work.title));
 function loadWorkReferences() {
-  return workReferencesJob ||= fetch('/work-reference.json?v=11')
+  return workReferencesJob ||= fetch('/work-reference.json?v=12')
     .then(response => response.ok ? response.json() : Promise.reject())
     .then(items => Array.isArray(items) ? items : [])
     .catch(() => { workReferencesJob = null; return []; });

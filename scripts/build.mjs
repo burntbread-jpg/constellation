@@ -33,7 +33,7 @@ export async function compose(parts) {
     .join('\n')}\n`;
 }
 
-export async function workReferences() {
+export async function workReferences({includeMetaphorEdits = true} = {}) {
   const audit = JSON.parse(await readFile(join(root, 'quality/reports/catalog-review-100.json'), 'utf8'));
   const evidence = JSON.parse(await readFile(join(root, 'src/server/work-evidence.json'), 'utf8'));
   const references = new Map();
@@ -79,6 +79,24 @@ export async function workReferences() {
       throw new Error(`Editorial revision baseline changed: ${id || title}`);
     }
     references.set(slot, {...previous, editorialIntro:after, edited:true});
+  }
+  if (includeMetaphorEdits) {
+    const metaphorEdits = JSON.parse(await readFile(join(root, 'quality/reports/editorial-metaphor-revisions.json'), 'utf8'));
+    for (const {id,title,mediaType,year,before,after,priorReview,newReference,creator,aliases,source} of metaphorEdits) {
+      const identity = key({title,mediaType,year});
+      const slot = Array.from(references.entries()).find(([,item]) =>
+        key(item)===identity && (item.id||null)===id)?.[0];
+      const previous = references.get(slot);
+      if (newReference && !previous) {
+        references.set(identity,{title,mediaType,year,creator,aliases,editorialIntro:after,evidenceUrl:source,edited:true});
+        continue;
+      }
+      if (!previous || previous.editorialIntro!==before || previous.reviewStatus!==priorReview) {
+        throw new Error(`Editorial metaphor baseline changed: ${id||identity}`);
+      }
+      references.set(slot, {...previous,editorialIntro:after,edited:true,
+        ...(priorReview ? {approvedEditorialIntro:before} : {})});
+    }
   }
   return [...references.values()];
 }
