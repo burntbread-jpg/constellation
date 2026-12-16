@@ -19,19 +19,44 @@ export const bundles = {
     'src/client/06-duplicates.js'
   ],
   server: [
+    'src/work-reference.js',
     'src/server/01-providers.js',
     'src/server/02-storage.js',
     'src/server/03-taste-engine.js',
     'src/server/04-archive.js',
-    'src/work-reference.js',
     'src/server/connection-themes.js',
     'src/server/05-recommendations.js',
     'src/server/06-router.js'
   ]
 };
 
+// Preload only the illustrated, reviewed subset, not the entire editorial archive.
+export async function instantReferences() {
+  const exclusions = JSON.parse(await readFile(join(root, 'src/server/catalog-exclusions.json'), 'utf8'));
+  const blocked = new Set(exclusions.map(item => item.id));
+  // Description, tags, and recognition are used when selecting, saving, and ranking.
+  // Omit private review history and fields not needed by the public client.
+  const fields = ['id','providerId','externalId','canonicalKey','title','originalTitle','aliases',
+    'year','mediaType','creator','source','posterUrl','editorialIntro','description','edited','tags',
+    'recognition','countries','evidenceUrl','editionVerified'];
+  return (await workReferences()).filter(work =>
+    work.title && work.year && work.posterUrl && work.creator && work.editorialIntro &&
+    !blocked.has(work.id) && !blocked.has(work.providerId) && work.catalogStatus !== 'quarantined')
+    .map(work => Object.fromEntries(fields.filter(field => Object.hasOwn(work,field)).map(field => [field,work[field]])));
+}
+
+// Preserve a useful first result for the launch shortcuts and the reference query
+// even if the connection drops before the preloaded index arrives.
 export async function compose(parts) {
-  return `${(await Promise.all(parts.map(file => readFile(join(root, file), 'utf8'))))
+  let catalog = '';
+  if (parts === bundles.client) {
+    const first = new Set(['신세기 에반게리온|1995','기생충|2019','Her|2013','컨택트|2016']);
+    const launch = (await instantReferences()).filter(item => first.has(item.title+'|'+item.year))
+      .map(({id,title,mediaType,year,creator,posterUrl,aliases,editorialIntro}) =>
+        ({id,title,mediaType,year,creator,posterUrl,aliases,editorialIntro}));
+    catalog = 'let instantReferences = ' + JSON.stringify(launch) + ';\n';
+  }
+  return catalog + `${(await Promise.all(parts.map(file => readFile(join(root, file), 'utf8'))))
     .map(source => source.replace(/\r\n/g, '\n').trimEnd())
     .join('\n')}\n`;
 }
@@ -135,6 +160,7 @@ async function build() {
   const references = await workReferences();
   await writeFile(join(root, 'dist/server/index.js'), await composeServer(references));
   await writeFile(join(root, 'dist/client/work-reference.json'), JSON.stringify(references));
+  await writeFile(join(root, 'dist/client/search-catalog.json'), JSON.stringify(await instantReferences()));
 
   // Sites serves root assets while local previews use dist/client. Keep both views in sync.
   for (const entry of await readdir(join(root, 'dist/client'), {withFileTypes: true})) {
