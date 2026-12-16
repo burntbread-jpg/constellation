@@ -20,6 +20,31 @@ function cardTitleKey(refs){
   return s=>{const k=referenceKey(s);return names.get(k)||k};
 }
 
+// @internal Match localized catalog aliases, not all works with a similar
+// @internal name. In particular, adaptations and unrelated books are distinct.
+function archiveTitleIndex(rows,key){
+  const index=new Map();
+  const labels=w=>[key(w.title),key(w.originalTitle||w.original_title)].filter(Boolean);
+  function add(row){
+    if(!row)return;
+    for(const label of labels(row)){
+      if(!index.has(label))index.set(label,[]);
+      index.get(label).push(row);
+    }
+  }
+  rows.forEach(add);
+  const has=work=>labels(work).some(label=>index.get(label)?.some(saved=>{
+    const media=saved.mediaType||saved.media_type||saved.type;
+    if(media&&media!=='OTHER'&&media!==(work.mediaType||work.type))return false;
+    if(media==='BOOK'||media==='MANGA'){
+      return missingCreator(saved.creator)||missingCreator(work.creator)||referenceKey(saved.creator)===referenceKey(work.creator);
+    }
+    const year=Number(saved.year||saved.release_year);
+    return !year||!work.year||year===Number(work.year);
+  }));
+  return {add,has};
+}
+
 function missingCreator(value) {
   return /^(?:작자미상|미상|정보없음|제작진정보없음|영화|tv시리즈|일본애니메이션|애니메이션|도서|위키백과작품정보|wikipedia작품정보|wikidata작품정보)?$/u.test(referenceKey(value));
 }
@@ -962,7 +987,7 @@ async function editorialIntro(request,env){let payload;try{payload=await request
 function sanitizeReview(p){const n=Number(p.rating);return{rating:Number.isFinite(n)?Math.max(1,Math.min(5,Math.round(n))):5,myComment:String(p.myComment||'').trim().slice(0,500)}}
 async function archive(request,env){if(!dbReady(env))return json({error:'Supabase가 아직 연결되지 않았습니다.'},503);const user=await currentUser(request);if(!user)return json({error:'로그인이 필요합니다.'},401);if(request.method==='GET'){const rows=await supabase(env,`archive_items?user_id=eq.${encodeURIComponent(user.id)}&select=created_at,updated_at,rating,my_comment,ai_comment,analysis_status,analysis_json,archive_state,work_json&order=updated_at.desc`);return json({items:(rows||[]).filter(x=>x.work_json).map(x=>toClientWork(x.work_json,x)),user:{email:user.email},engine:'archive-management-v1'})}if(request.method==='POST'){let p;try{p=await request.json()}catch{return json({error:'JSON 요청 본문이 올바르지 않습니다.'},400)}if(!p||typeof p!=='object'||Array.isArray(p))return json({error:'JSON 요청 본문이 올바르지 않습니다.'},400);const work=normalizeWork(p.work||{});if(!work.id||!work.title)return json({error:'저장할 작품 정보가 올바르지 않습니다.'},400);await ensureProfile(env,user);const review=sanitizeReview(p),archiveState=p.archiveState==='planned'?'planned':'completed',analysis=await analyzeTasteAssisted(work,review.myComment,review.rating,env),item={user_id:user.id,work_id:work.id,work_json:work,rating:review.rating,my_comment:review.myComment,ai_comment:analysis.aiComment,analysis_status:'complete',analysis_json:analysis,taste_vector:tasteVector(analysis.tags)},tags=analysis.tags.map(x=>({user_id:user.id,work_id:work.id,tag:x.tag,category:x.category,score:x.score,evidence:x.evidence,engine:analysis.engine}));await supabase(env,'rpc/save_archive_analysis',{method:'POST',body:{p_work:work,p_item:item,p_tags:tags}});if(archiveState==='planned'||p.archiveState==='completed')await supabase(env,`archive_items?user_id=eq.${encodeURIComponent(user.id)}&work_id=eq.${encodeURIComponent(work.id)}`,{method:'PATCH',prefer:'return=minimal',body:{archive_state:archiveState,updated_at:new Date().toISOString()}});return json({saved:true,work:toClientWork(work,{...item,archive_state:archiveState,created_at:new Date().toISOString()})},201)}return json({error:'지원하지 않는 요청입니다.'},405)}
 async function trackedArchive(request,env){if(request.method!=='POST')return archive(request,env);let payload={};try{payload=await request.clone().json()}catch{}const context=payload?.recommendationContext,user=await currentUser(request),workId=String(payload?.work?.id||'').slice(0,240);let existing=null;if(context&&user&&dbReady(env)&&workId)try{existing=await supabase(env,`archive_items?user_id=eq.${encodeURIComponent(user.id)}&work_id=eq.${encodeURIComponent(workId)}&select=work_id&limit=1`)}catch{}const response=await archive(request,env);if(response.status===201&&context&&user&&existing?.length===0&&String(context.fromWorkId||'')&&String(context.fromWorkId)!==workId)await recordRecommendationMetrics(env,[{eventType:'save',mode:context.mode,sourceMediaType:context.sourceMediaType,targetMediaType:payload?.work?.mediaType||payload?.work?.type}],request);return response}
-async function updateArchive(request,env,id){if(!dbReady(env))return json({error:'Supabase가 아직 연결되지 않았습니다.'},503);const user=await currentUser(request);if(!user)return json({error:'로그인이 필요합니다.'},401);let payload;try{payload=await request.json()}catch{return json({error:'JSON 요청 본문이 올바르지 않습니다.'},400)}if(!payload||typeof payload!=='object'||Array.isArray(payload))return json({error:'수정할 아카이브 정보가 올바르지 않습니다.'},400);const rows=await supabase(env,`archive_items?user_id=eq.${encodeURIComponent(user.id)}&work_id=eq.${encodeURIComponent(id)}&select=work_json,created_at,archive_state&limit=1`),row=rows?.[0];if(!row?.work_json)return json({error:'저장된 작품을 찾을 수 없습니다.'},404);const rating=Math.max(1,Math.min(5,Math.round(Number(payload.rating)||5))),myComment=String(payload.myComment||'').trim().slice(0,500),archiveState=payload.archiveState==='planned'?'planned':'completed',work=normalizeWork(row.work_json),analysis=await analyzeTasteAssisted(work,myComment,rating,env),item={user_id:user.id,work_id:id,work_json:work,rating,my_comment:myComment,ai_comment:analysis.aiComment,analysis_status:'complete',analysis_json:analysis,taste_vector:tasteVector(analysis.tags)},tags=analysis.tags.map(x=>({user_id:user.id,work_id:id,tag:x.tag,category:x.category,score:x.score,evidence:x.evidence,engine:analysis.engine}));await supabase(env,'rpc/save_archive_analysis',{method:'POST',body:{p_work:work,p_item:item,p_tags:tags}});await supabase(env,`archive_items?user_id=eq.${encodeURIComponent(user.id)}&work_id=eq.${encodeURIComponent(id)}`,{method:'PATCH',prefer:'return=minimal',body:{archive_state:archiveState,updated_at:new Date().toISOString()}});return json({saved:true,work:toClientWork(work,{...item,archive_state:archiveState,created_at:row.created_at,updated_at:new Date().toISOString()})})}
+async function updateArchive(request,env,id){if(!dbReady(env))return json({error:'Supabase가 아직 연결되지 않았습니다.'},503);const user=await currentUser(request);if(!user)return json({error:'로그인이 필요합니다.'},401);let payload;try{payload=await request.json()}catch{return json({error:'JSON 요청 본문이 올바르지 않습니다.'},400)}if(!payload||typeof payload!=='object'||Array.isArray(payload))return json({error:'수정할 아카이브 정보가 올바르지 않습니다.'},400);const rows=await supabase(env,`archive_items?user_id=eq.${encodeURIComponent(user.id)}&work_id=eq.${encodeURIComponent(id)}&select=work_json,created_at,archive_state&limit=1`),row=rows?.[0];if(!row?.work_json)return json({error:'저장된 작품을 찾을 수 없습니다.'},404);const rating=Math.max(1,Math.min(5,Math.round(Number(payload.rating)||5))),myComment=String(payload.myComment||'').trim().slice(0,500),archiveState=payload.archiveState==='planned'?'planned':'completed',work=normalizeWork(row.work_json.media_type?toClientWork(row.work_json):row.work_json),analysis=await analyzeTasteAssisted(work,myComment,rating,env),item={user_id:user.id,work_id:id,work_json:work,rating,my_comment:myComment,ai_comment:analysis.aiComment,analysis_status:'complete',analysis_json:analysis,taste_vector:tasteVector(analysis.tags)},tags=analysis.tags.map(x=>({user_id:user.id,work_id:id,tag:x.tag,category:x.category,score:x.score,evidence:x.evidence,engine:analysis.engine}));await supabase(env,'rpc/save_archive_analysis',{method:'POST',body:{p_work:work,p_item:item,p_tags:tags}});await supabase(env,`archive_items?user_id=eq.${encodeURIComponent(user.id)}&work_id=eq.${encodeURIComponent(id)}`,{method:'PATCH',prefer:'return=minimal',body:{archive_state:archiveState,updated_at:new Date().toISOString()}});return json({saved:true,work:toClientWork(work,{...item,archive_state:archiveState,created_at:row.created_at,updated_at:new Date().toISOString()})})}
 async function removeArchive(request,env,id){if(!dbReady(env))return json({error:'Supabase가 아직 연결되지 않았습니다.'},503);const user=await currentUser(request);if(!user)return json({error:'로그인이 필요합니다.'},401);const filters=`user_id=eq.${encodeURIComponent(user.id)}`;await Promise.all([supabase(env,`connections?${filters}&from_work_id=eq.${encodeURIComponent(id)}`,{method:'DELETE',prefer:'return=minimal'}),supabase(env,`connections?${filters}&to_work_id=eq.${encodeURIComponent(id)}`,{method:'DELETE',prefer:'return=minimal'})]);await supabase(env,`archive_items?${filters}&work_id=eq.${encodeURIComponent(id)}`,{method:'DELETE',prefer:'return=minimal'});return json({saved:false})}
 async function removeAccountData(request,env){if(!dbReady(env))return json({error:'Supabase가 아직 연결되지 않았습니다.'},503);const user=await currentUser(request);if(!user)return json({error:'로그인이 필요합니다.'},401);let payload;try{payload=await request.json()}catch{return json({error:'삭제 확인 정보가 올바르지 않습니다.'},400)}if(payload?.confirmation!=='DELETE')return json({error:'삭제 확인 문구가 일치하지 않습니다.'},400);const result=await supabase(env,'rpc/delete_user_private_data',{method:'POST',body:{p_user_id:user.id}});return json({deleted:true,scope:['archive','taste-profile','connections','recommendation-feedback','metadata-reports'],counts:result?.counts||result||{}})}
 async function tasteProfile(request,env){if(!dbReady(env))return json({error:'Supabase가 아직 연결되지 않았습니다.'},503);const user=await currentUser(request);if(!user)return json({error:'로그인이 필요합니다.'},401);const rows=await supabase(env,`taste_tags?user_id=eq.${encodeURIComponent(user.id)}&select=tag,category,score,work_id`);const totals=new Map;for(const row of rows||[]){const p=totals.get(row.tag)||{tag:row.tag,category:row.category,total:0,count:0};p.total+=Number(row.score)||0;p.count++;totals.set(row.tag,p)}const tags=[...totals.values()].map(x=>({tag:x.tag,category:x.category,score:Math.round(Math.min(99,(x.total/x.count)*100+Math.min(8,x.count*2))),count:x.count})).sort((a,b)=>b.score-a.score).slice(0,8);const statement=tags.length>1?`당신은 장르보다 ‘${tags[0].tag}’과 ‘${tags[1].tag}’을 다루는 작품에 끌립니다.`:tags.length?`당신의 성좌에서 ‘${tags[0].tag}’의 빛이 가장 먼저 보입니다.`:'작품을 저장하면 당신만의 Taste DNA가 만들어집니다.';return json({tags,statement,engine:'metadata-lexicon-v1'})}
@@ -975,7 +1000,7 @@ function recommendationEditorial(work){
 }
 const recommendationsV5Core=recommendationsV5;
 recommendationsV5=async function(request,env,context){const response=await recommendationsV5Core(request,env,context);if(!response.ok)return response;const data=await response.json();if(Array.isArray(data.items))data.items=data.items.map(item=>({...item,editorialIntro:recommendationEditorial(item)}));return json(data,response.status)};
-function connectionItems(rows){return(rows||[]).map(row=>{const raw=row.work_json||{},work=raw.media_type?toClientWork(raw):raw;return{...work,editorialIntro:recommendationEditorial(work),similarity:Number(row.score),sharedTags:row.shared_tags||[],reason:row.reason,fromWorkId:row.from_work_id,mode:row.connection_type,persisted:true}})}
+function connectionItems(rows){return(rows||[]).map(row=>{const {_rankKey,_rankTags,_rankIndex,...raw}=row.work_json||{},work=raw.media_type?toClientWork(raw):raw;return{...work,editorialIntro:recommendationEditorial(work),similarity:Number(row.score),sharedTags:row.shared_tags||[],reason:row.reason,fromWorkId:row.from_work_id,mode:row.connection_type,persisted:true}})}
 async function connections(request,env){if(!dbReady(env))return json({error:'Supabase가 아직 연결되지 않았습니다.'},503);const user=await currentUser(request);if(!user)return json({error:'로그인이 필요합니다.'},401);const rows=await supabase(env,`connections?user_id=eq.${encodeURIComponent(user.id)}&select=from_work_id,connection_type,reason,score,shared_tags,work_json&order=updated_at.desc&limit=60`);return json({items:connectionItems(rows),engine:'persistent-connection-graph-v1'})}
 // Editorial themes keyed by medium, release year and title.
 const CONNECTION_THEMES=new Map([
@@ -1255,7 +1280,81 @@ function connectionPool(items){
   for(const w of reviewedPool)if(!titles.has(w.mediaType+referenceKey(w.title)))pool.push(w);
   return pool;
 }
-async function recommendationsV5(request,env,context){let payload;try{payload=await request.json()}catch{return json({error:'JSON 요청 본문이 올바르지 않습니다.'},400)}if(!payload||typeof payload!=='object'||Array.isArray(payload))return json({error:'추천할 작품 정보가 올바르지 않습니다.'},400);const source=normalizeWork(payload.work||{}),mode=['story','mood','idea','visual','deep'].includes(payload.mode)?payload.mode:'deep';if(!source.id||!source.title)return json({error:'추천할 작품 정보가 올바르지 않습니다.'},400);const user=await currentUser(request),sourceAnalysis=connectionAnalysis(source,payload.work?.analysis),cacheKey=`${mode}:${RECOMMENDATION_CACHE_VERSION}`,discovery=payload.scope==='discovery';let feedback=[],archiveRows=[],cachedRows=[],userPersistence=false;if(user&&dbReady(env)){try{await ensureProfile(env,user,false);[feedback,archiveRows,cachedRows]=await Promise.all([supabase(env,`recommendation_feedback?user_id=eq.${encodeURIComponent(user.id)}&select=from_work_id,to_work_id,to_work_title_key,connection_mode,value,shared_tags&order=updated_at.desc&limit=200`),supabase(env,`archive_items?user_id=eq.${encodeURIComponent(user.id)}&select=work_id,work_json&limit=500`),supabase(env,`connections?user_id=eq.${encodeURIComponent(user.id)}&from_work_id=eq.${encodeURIComponent(source.id)}&connection_type=eq.${encodeURIComponent(cacheKey)}&select=from_work_id,connection_type,reason,score,shared_tags,work_json&order=score.desc&limit=12`)]);userPersistence=true}catch(error){console.error('Personalized catalog recommendations unavailable; using public-safe path',error)}}const affinity=new Map,rejected=new Set,rejectedTitleKeys=new Set;for(const row of feedback||[]){const value=Number(row.value)||0;if(value<0){rejected.add(row.to_work_id);if(row.to_work_title_key)rejectedTitleKeys.add(row.to_work_title_key)}for(const tag of Array.isArray(row.shared_tags)?row.shared_tags:[])affinity.set(tag,(affinity.get(tag)||0)+value)}
+// Taste is evidence about the *reader*, not a substitute for a connection to
+// the selected work. Never learn from six-tag padding, a wish list, or a low
+// score. Both sides of a match must have an editorial or lexical basis.
+const tasteVocabulary=new Map(LEXICON.map(([name,category,terms])=>[name,{category,terms}]));
+function supportedTasteTags(work,analysis){
+  const edited=CONNECTION_THEMES.get([work.media_type,work.release_year,work.title].join('|'))||[];
+  const result=new Map();
+  for(const tag of edited)if(tasteVocabulary.has(tag))result.set(tag,.93);
+  for(const item of Array.isArray(analysis?.tags)?analysis.tags:[]){
+    const word=tasteVocabulary.get(item?.tag),score=Number(item?.score);
+    if(!word||item.category!==word.category||!Number.isFinite(score)||score<.5||score>1)continue;
+    const evidence=String(item.evidence||'').toLowerCase();
+    if(evidence.length<2||!word.terms.includes(evidence))continue;
+    if(evidence===String(work.tags?.[0]||'').toLowerCase()&&evidence!==item.tag)continue;
+    result.set(item.tag,Math.max(result.get(item.tag)||0,score));
+  }
+  return result;
+}
+function archiveTaste(rows,affinity){
+  const weights=new Map(),seen=archiveTitleIndex([],cardKey);
+  let total=0,count=0;
+  // Stable order and one vote per title, including alternate provider IDs.
+  for(const row of [...rows].sort((a,b)=>Number(b.rating)-Number(a.rating)||String(a.work_id).localeCompare(String(b.work_id)))){
+    const raw=row.work_json,rating=Number(row.rating);
+    if(row.archive_state!=='completed'||![4,5].includes(rating)||!raw?.title)continue;
+    const identity=raw.media_type?toClientWork(raw):raw;
+    if(!cardKey(identity.title)||seen.has(identity))continue;
+    const work=raw.media_type?raw:normalizeWork(raw);
+    const tags=supportedTasteTags(work,row.analysis_json);
+    if(!tags.size)continue;
+    seen.add(identity);
+    count++;
+    const vote=rating===5?1:.55;
+    total+=vote;
+    for(const [tag,score] of tags){
+      if((affinity.get(tag)||0)<0)continue;
+      weights.set(tag,(weights.get(tag)||0)+vote*score);
+    }
+  }
+  // Shrink thin samples towards a neutral prior; repeated independent signals
+  // count more than a single default five. Dilute inconsistent histories.
+  for(const [tag,weight] of weights)weights.set(tag,weight/(total+1));
+  return {weights,count};
+}
+function archiveFit(taste,tags,mode){
+  if(!taste.weights.size)return null;
+  const matches=[],axis=MODE_CATEGORY[mode];
+  for(const [tag,score] of tags){
+    const signal=taste.weights.get(tag);
+    if(signal)matches.push({tag,value:signal*score*(axis&&tasteVocabulary.get(tag).category!==axis ? .65 : 1)});
+  }
+  matches.sort((a,b)=>b.value-a.value||a.tag.localeCompare(b.tag));
+  if(!matches.length)return null;
+  // Reward at most two strong matches, not the longest metadata block.
+  // Keep this below the cost of a repeat exposure.
+  const boost=Math.min(.26,.36*(matches[0].value+.45*(matches[1]?.value||0)));
+  return boost>=.02?{tag:matches[0].tag,boost:Number(boost.toFixed(4))}:null;
+}
+async function recommendationStamp(user,source,mode,archiveRows,feedback,taste,sourceAnalysis){
+  // Store one opaque freshness stamp on the existing per-user edge. Keeping
+  // the PK unchanged avoids creating a new graph edge on every rating edit.
+  const data=[user.id,source.id,source.title,mode,
+    archiveRows.map(r=>[r.work_id,r.work_json?.title,r.rating,r.archive_state]).sort(),
+    [...taste.weights].sort(),taste.weights.size?sourceAnalysis.tags.map(t=>[t.tag,t.score]):[],
+    feedback.map(f=>[f.from_work_id,f.to_work_id,f.connection_mode,f.value,f.shared_tags]).sort()];
+  const hash=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(data)));
+  return Array.from(new Uint8Array(hash),b=>b.toString(16).padStart(2,'0')).join('');
+}
+async function recommendationsV5(request,env,context){let payload;try{payload=await request.json()}catch{return json({error:'JSON 요청 본문이 올바르지 않습니다.'},400)}if(!payload||typeof payload!=='object'||Array.isArray(payload))return json({error:'추천할 작품 정보가 올바르지 않습니다.'},400);const source=normalizeWork(payload.work||{}),mode=['story','mood','idea','visual','deep'].includes(payload.mode)?payload.mode:'deep';if(!source.id||!source.title)return json({error:'추천할 작품 정보가 올바르지 않습니다.'},400);
+const user=await currentUser(request),sourceAnalysis=connectionAnalysis(source,payload.work?.analysis),cacheKey=`${mode}:${RECOMMENDATION_CACHE_VERSION}`,discovery=payload.scope==='discovery';
+let feedback=[],archiveRows=[],cachedRows=[],userPersistence=false;
+if(user&&dbReady(env)){try{await ensureProfile(env,user,false);[feedback,archiveRows,cachedRows]=await Promise.all([supabase(env,`recommendation_feedback?user_id=eq.${encodeURIComponent(user.id)}&select=from_work_id,to_work_id,to_work_title_key,connection_mode,value,shared_tags&order=updated_at.desc&limit=200`),
+  supabase(env,`archive_items?user_id=eq.${encodeURIComponent(user.id)}&select=work_id,work_json,archive_state,rating,analysis_json&order=updated_at.desc&limit=500`),
+  supabase(env,`connections?user_id=eq.${encodeURIComponent(user.id)}&from_work_id=eq.${encodeURIComponent(source.id)}&connection_type=eq.${encodeURIComponent(cacheKey)}&select=from_work_id,connection_type,reason,score,shared_tags,work_json&order=score.desc&limit=12`)]);userPersistence=true}catch(error){console.error('Personalized catalog recommendations unavailable; using public-safe path',error)}}
+const affinity=new Map,rejected=new Set,rejectedTitleKeys=new Set;for(const row of feedback||[]){const value=Number(row.value)||0;if(value<0){rejected.add(row.to_work_id);if(row.to_work_title_key)rejectedTitleKeys.add(row.to_work_title_key)}for(const tag of Array.isArray(row.shared_tags)?row.shared_tags:[])affinity.set(tag,(affinity.get(tag)||0)+value)}
 const keys=(input,limit)=>Array.isArray(input)?input.slice(-limit).filter(t=>typeof t==='string').map(t=>cardKey(t.slice(0,240))).filter(Boolean):[];
 // Repeat exposure is a ranking signal, never a reason to drop a good match in a thin pool.
 // A visit is different: exclude the entire reviewed title, even if its provider ID changes.
@@ -1263,10 +1362,37 @@ const shown=new Map(),prior=keys(payload.shown,18),exposed=new Set(keys(payload.
 for(const key of prior)shown.set(key,(shown.get(key)||0)+1);
 const visited=new Set([cardKey(source.title),...keys(payload.recent,10)].filter(Boolean));
 const wasVisited=w=>visited.has(cardKey(w.title))||visited.has(cardKey(w.originalTitle));
-const excludedTitleKeys=new Set([...archiveRows.map(row=>recommendationTitleKey(row.work_json?.title)),...rejectedTitleKeys].filter(Boolean)),sourceFeedback=new Map((feedback||[]).filter(row=>row.from_work_id===source.id&&row.connection_mode===mode).map(row=>[row.to_work_id,Number(row.value)||0])),excluded=new Set([source.id,...archiveRows.map(row=>row.work_id),...rejected]),cachedItems=recommendationDedupe(connectionItems(cachedRows)).filter(item=>!excluded.has(item.id)&&!wasVisited(item)&&!excludedTitleKeys.has(recommendationTitleKey(item.title))).map(item=>({...item,mode,feedback:sourceFeedback.get(item.id)||0}));if(!discovery&&!shown.size&&!cachedItems.some(w=>exposed.has(cardKey(w.title)))&&cachedItems.length>=3&&new Set(cachedItems.slice(0,3).map(w=>cardKey(w.title))).size===3&&cachedItems.some(hasWorkRecognition)){const items=cachedItems.slice(0,3).map(item=>{const personalization=Math.max(-.12,Math.min(.12,(item.sharedTags||[]).reduce((sum,tag)=>sum+(affinity.get(tag)||0)*.025,0)));return{...item,personalization:Number(personalization.toFixed(4))}}).sort(compareConnectionRank);return json({items,mode,engine:'pgvector-catalog-feedback-v1',cached:true,diagnostics:{pgvectorCandidates:items.length,catalogCache:true,excludedSaved:archiveRows.length,rejected:rejected.size,preferenceTags:affinity.size,globalFeedbackSignals:feedback.length,dimensions:LEXICON.length}})}const queries=[];for(const tag of sourceAnalysis.tags){const seed=PUBLIC_TAG_SEEDS[tag.tag];if(seed&&!queries.includes(seed))queries.push(seed);if(queries.length===2)break}if(!queries.includes(source.title))queries.push(source.title);for(const seed of PUBLIC_MODE_SEEDS[mode]||PUBLIC_MODE_SEEDS.deep){if(queries.length>=3)break;if(!queries.includes(seed))queries.push(seed)}const catalog=await catalogMatches(env,sourceAnalysis,excluded,mode);
+const alreadySaved=archiveTitleIndex(archiveRows.map(r=>r.work_json),cardKey).has;
+const sourceFeedback=new Map(feedback.filter(row=>row.from_work_id===source.id&&row.connection_mode===mode).map(row=>[row.to_work_id,Number(row.value)||0]));
+const excluded=new Set([source.id,...archiveRows.map(row=>row.work_id),...rejected]);
+const available=work=>!excluded.has(work.id)&&!rejectedTitleKeys.has(recommendationTitleKey(work.title))&&!wasVisited(work)&&!alreadySaved(work);
+const taste=archiveTaste(archiveRows,affinity);
+const diagnostics={excludedSaved:archiveRows.length,rejected:rejected.size,preferenceTags:affinity.size,globalFeedbackSignals:feedback.length,
+  archiveSignals:taste.count,archivePreferenceTags:taste.weights.size,dimensions:LEXICON.length};
+const stamp=userPersistence&&!discovery&&!shown.size&&!exposed.size&&!keys(payload.recent,10).length
+  ?await recommendationStamp(user,source,mode,archiveRows,feedback,taste,sourceAnalysis):null;
+const feedbackValue=item=>Math.max(-.12,Math.min(.12,(item.sharedTags||[]).reduce((sum,tag)=>sum+(affinity.get(tag)||0)*.025,0)));
+const present=(item,match)=>({...item,...(match?{archiveMatch:match}:{}),personalization:Number((feedbackValue(item)+(match?.boost||0)).toFixed(4))});
+// Never let a stale deck become an additional candidate source. Contextual
+// runs are still recorded as graph edges but never reused as a fresh trio.
+if(stamp){
+  const fresh=cachedRows.filter(row=>row.work_json?._rankKey===stamp&&Array.isArray(row.work_json._rankTags))
+    .sort((a,b)=>a.work_json._rankIndex-b.work_json._rankIndex);
+  const cachedItems=recommendationDedupe(connectionItems(fresh)).filter(available);
+  if(cachedItems.length===3&&new Set(cachedItems.map(w=>cardKey(w.title))).size===3&&cachedItems.some(hasWorkRecognition)){
+    const items=cachedItems.map(item=>{
+      const evidence=fresh.find(row=>row.work_json.id===item.id)?.work_json._rankTags||[];
+      const match=archiveFit(taste,evidence,mode);
+      return present({...item,mode,feedback:sourceFeedback.get(item.id)||0},match);
+    }).sort(compareConnectionRank);
+    return json({items,mode,scope:'featured',engine:'pgvector-catalog-feedback-v1',cached:true,
+      diagnostics:{...diagnostics,pgvectorCandidates:items.length,catalogCache:true}});
+  }
+}
+const queries=[];for(const tag of sourceAnalysis.tags){const seed=PUBLIC_TAG_SEEDS[tag.tag];if(seed&&!queries.includes(seed))queries.push(seed);if(queries.length===2)break}if(!queries.includes(source.title))queries.push(source.title);for(const seed of PUBLIC_MODE_SEEDS[mode]||PUBLIC_MODE_SEEDS.deep){if(queries.length>=3)break;if(!queries.includes(seed))queries.push(seed)}const catalog=await catalogMatches(env,sourceAnalysis,excluded,mode);
 const sourceTitle=recommendationTitleKey(source.title),sourceModeVector=weightedVectorValues(sourceAnalysis.tags,mode),sourceOverallVector=vectorValues(sourceAnalysis.tags);
 const rank=pool=>pool
-  .filter(work=>!excluded.has(work.id)&&!excludedTitleKeys.has(recommendationTitleKey(work.title))&&!wasVisited(work)&&(!discovery||!hasWorkRecognition(work)))
+  .filter(work=>available(work)&&(!discovery||!hasWorkRecognition(work)))
   .map(work=>{
     const normalized=immutableCandidateMetadata.get(work)||normalizeWork(work);
     const profile=reviewedProfiles.get(work.id),analysis=profile?.analysis||connectionAnalysis(normalized,work._catalogAnalysis);
@@ -1283,11 +1409,14 @@ const rank=pool=>pool
     const relevance=Math.min(3,shared.length)*.07+focus+tieBreak;
     const key=cardKey(work.title),times=shown.get(key)||0;
     const repeatCost=times ? Math.min(.80,.25+times*.25) : exposed.has(key) ? .28 : 0;
-    return{work,shared,pgSimilarity,repeatCost,similarity:Math.max(.2,similarity),score:similarity+(crossMedia?.16:0)+(mode==='deep'&&crossMedia?.06:0)+metadataBonus+feedbackBoost+relevance+recognitionBoost(work)*.52-repeatCost};
+    const evidence=taste.weights.size&&similarity>=.32&&(shared.length||pgSimilarity>=.48)
+      ?[...supportedTasteTags(normalized,analysis)]:[];
+    const match=archiveFit(taste,evidence,mode);
+    return{work,shared,pgSimilarity,repeatCost,match,evidence,similarity:Math.max(.2,similarity),score:similarity+(crossMedia?.16:0)+(mode==='deep'&&crossMedia?.06:0)+metadataBonus+feedbackBoost+relevance+recognitionBoost(work)*.52+(match?.boost||0)-repeatCost};
   }).sort((a,b)=>b.score-a.score);
 
-const localCandidates=[...cachedItems,...PREFERRED_LITERARY_BOOKS,...catalog,...PUBLIC_FALLBACK_CATALOG];
-let ranked=rank(cachedItems.length||catalog.length?connectionPool(localCandidates):publicCandidates);
+const localCandidates=[...PREFERRED_LITERARY_BOOKS,...catalog,...PUBLIC_FALLBACK_CATALOG];
+let ranked=rank(catalog.length?connectionPool(localCandidates):publicCandidates);
 const relevant=item=>item.similarity>=.32&&(item.shared.length||item.pgSimilarity>=.48);
 const cross=item=>item.work.mediaType!==source.media_type;
 const qualified=ranked.filter(item=>cross(item)&&relevant(item));
@@ -1328,7 +1457,28 @@ if(prior.length>=3&&chosen.length===3){
     }
   }
 }
-const baseItems=chosen.map(item=>({...stripCatalogMeta(item.work),similarity:Number(item.similarity.toFixed(4)),sharedTags:item.shared.slice(0,3).map(tag=>tag.tag),reason:connectionReason(source,item.shared,mode),fromWorkId:source.id,mode,feedback:sourceFeedback.get(item.work.id)||0,persisted:false}));let persisted=false;if(userPersistence&&!discovery&&baseItems.length){try{await supabase(env,'rpc/save_connections',{method:'POST',body:{p_user_id:user.id,p_connections:baseItems.map(item=>({from_work_id:source.id,to_work_id:item.id,connection_type:cacheKey,reason:item.reason,score:item.similarity,shared_tags:item.sharedTags,work_json:item}))}});persisted=true}catch(error){console.error('Catalog recommendation graph persistence unavailable',error)}}const items=baseItems.map(item=>{const personalization=Math.max(-.12,Math.min(.12,(item.sharedTags||[]).reduce((sum,tag)=>sum+(affinity.get(tag)||0)*.025,0)));return{...item,persisted,personalization:Number(personalization.toFixed(4))}}).sort(compareConnectionRank),engine=catalog.length?'pgvector-catalog-feedback-v1':'metadata-catalog-safety-net-v1';return json({items,mode,scope:discovery?'discovery':'featured',engine,cached:false,diagnostics:{queries:catalogFirst?[]:queries,candidates:ranked.length,pgvectorCandidates:catalog.length,catalogFirst,catalogIndexed:indexed,dimensions:LEXICON.length,modeWeighting:mode==='deep'?'all':'weighted',mediaTypes:[...new Set(items.map(item=>item.mediaType))],excludedSaved:archiveRows.length,rejected:rejected.size,preferenceTags:affinity.size,globalFeedbackSignals:feedback.length,builtInSafetyNet:true}})}
+const baseItems=chosen.map(item=>({...stripCatalogMeta(item.work),similarity:Number(item.similarity.toFixed(4)),
+  sharedTags:item.shared.slice(0,3).map(tag=>tag.tag),reason:connectionReason(source,item.shared,mode),
+  fromWorkId:source.id,mode,feedback:sourceFeedback.get(item.work.id)||0}));
+let persisted=false;
+if(userPersistence&&!discovery&&baseItems.length){
+  try{
+    await supabase(env,'rpc/save_connections',{method:'POST',body:{p_user_id:user.id,
+      // Keep only public candidate features so a warm hit can reproduce
+      // catalog-only evidence. Never persist the reader profile or explanation.
+      p_connections:baseItems.map((item,i)=>({from_work_id:source.id,to_work_id:item.id,connection_type:cacheKey,
+        reason:item.reason,score:item.similarity,shared_tags:item.sharedTags,work_json:{...item,
+          _rankKey:stamp,_rankTags:stamp?chosen[i].evidence:[],_rankIndex:i}}))}});
+    persisted=true;
+  }catch(error){console.error('Catalog recommendation graph persistence unavailable',error)}
+}
+const items=baseItems.map((item,i)=>present({...item,persisted},chosen[i].match)).sort(compareConnectionRank);
+return json({items,mode,scope:discovery?'discovery':'featured',
+  engine:catalog.length?'pgvector-catalog-feedback-v1':'metadata-catalog-safety-net-v1',cached:false,
+  diagnostics:{...diagnostics,queries:catalogFirst?[]:queries,candidates:ranked.length,pgvectorCandidates:catalog.length,
+    catalogFirst,catalogIndexed:indexed,modeWeighting:mode==='deep'?'all':'weighted',
+    mediaTypes:[...new Set(items.map(item=>item.mediaType))],builtInSafetyNet:true}});
+}
 async function recommendationFeedbackV2(request,env){const user=await currentUser(request);if(!user)return json({error:'로그인이 필요합니다.'},401);if(!dbReady(env))return json({error:'Supabase가 아직 연결되지 않았습니다.'},503);let payload;try{payload=await request.json()}catch{return json({error:'JSON 요청 본문이 올바르지 않습니다.'},400)}const fromWorkId=String(payload?.fromWorkId||'').slice(0,240),toWorkId=String(payload?.toWorkId||'').slice(0,240),mode=['story','mood','idea','visual','deep'].includes(payload?.mode)?payload.mode:'deep',value=Number(payload?.value),sharedTags=Array.isArray(payload?.sharedTags)?payload.sharedTags.slice(0,8).map(tag=>String(tag).slice(0,100)):[];if(!fromWorkId||!toWorkId||![1,-1].includes(value))return json({error:'추천 반응 정보가 올바르지 않습니다.'},400);await ensureProfile(env,user,false);let targetRows=[];try{targetRows=await supabase(env,'works?id=eq.'+encodeURIComponent(toWorkId)+'&select=title&limit=1')}catch{}const toWorkTitleKey=recommendationTitleKey(targetRows?.[0]?.title||'');await supabase(env,'recommendation_feedback?on_conflict=user_id,from_work_id,to_work_id,connection_mode',{method:'POST',prefer:'resolution=merge-duplicates,return=minimal',body:{user_id:user.id,from_work_id:fromWorkId,to_work_id:toWorkId,to_work_title_key:toWorkTitleKey||null,connection_mode:mode,value,shared_tags:sharedTags,updated_at:new Date().toISOString()}});if(value===-1)await Promise.all(['v2','v3',RECOMMENDATION_CACHE_VERSION].map(version=>supabase(env,`connections?user_id=eq.${encodeURIComponent(user.id)}&from_work_id=eq.${encodeURIComponent(fromWorkId)}&to_work_id=eq.${encodeURIComponent(toWorkId)}&connection_type=eq.${encodeURIComponent(`${mode}:${version}`)}`,{method:'DELETE',prefer:'return=minimal'})));return json({saved:true,value,learnedTags:sharedTags.length})}
 // Backfilled archive rows are older snapshots of taste similarity, not discovery paths.
 // Compute similarity from current vectors; only actual recommendations can add discovery edges.
