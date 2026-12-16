@@ -465,3 +465,20 @@ test('a reviewed title is selectable before providers respond and slow responses
   await expect(page.locator('#workYear')).toHaveText('2021');
   await expect(page.locator('#workCreator')).toHaveText('드니 빌뇌브');
 });
+
+test('reload keeps the exact opened recommendation when provider search is unavailable',async({page})=>{
+  await page.locator('#searchInput').fill('퍼소나');
+  await page.getByRole('option',{name:/퍼소나/}).first().click();
+  await expect(page.locator('#workTitle')).toHaveText('퍼소나');
+  await page.locator('[data-recommendation="tmdb:movie:329865"]').click();
+  await expect(page.locator('#workTitle')).toHaveText('컨택트');
+  await page.getByRole('tab',{name:'STORY'}).click();
+  const original=page.url();
+  await page.route('**/api/search?*',route=>route.abort());
+  await page.reload();
+  await expect(page.locator('#workTitle')).toHaveText('컨택트');
+  await expect(page.getByRole('tab',{name:'STORY'})).toHaveAttribute('aria-selected','true');
+  expect(page.url()).toBe(original);
+  await page.goBack();
+  await expect(page.locator('#workTitle')).toHaveText('퍼소나');
+});
