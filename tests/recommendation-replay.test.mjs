@@ -19,7 +19,7 @@ const byEdition=(title,year)=>{
 function offline(t){
   t.mock.method(globalThis,'fetch',async()=>Response.json({error:'offline'},{status:503}));
 }
-async function readCards(reader,work,tab,{shown=[],recent=[],exposed=[]}={}){
+async function readDeck(reader,work,tab,{shown=[],recent=[],exposed=[]}={}){
   const discovery=tab==='discovery';
   const response=await worker.fetch(new Request('https://site.test/api/recommendations',{
     method:'POST',headers:{'content-type':'application/json','cf-connecting-ip':reader,'x-taste-check':'1'},
@@ -27,7 +27,13 @@ async function readCards(reader,work,tab,{shown=[],recent=[],exposed=[]}={}){
   }),{});
   assert.equal(response.status,200);
   const {items}=await response.json();
+  return items;
+}
+async function readCards(reader,work,tab,context={}){
+  const {recent=[]}=context;
+  const items=await readDeck(reader,work,tab,context);
   assert.equal(items.length,3,work.title+' '+tab);
+  assert.ok(items.every(w=>!w.exploratory));
   const names=items.map(w=>w.title);
   assert.equal(new Set(names.map(key)).size,3);
   assert.ok(!names.some(n=>[work.title,...recent].map(key).includes(key(n))),work.title+' '+tab);
@@ -101,4 +107,41 @@ test('visited localized names are excluded in every mode without banning deliber
   const engaged=await readCards('new-search',persona,'deep',{recent:before});
   assert.ok(!engaged.some(title=>before.includes(title)));
   assert.deepEqual(await readCards('new-search',persona,'deep'),before);
+});
+
+test('after ten visits every reviewed connection is still explainable, not a forced third card',async t=>{
+  offline(t);
+  let trios=0;
+  for(const [i,ref] of refs.entries()){
+    const work=byEdition(ref.title,ref.year),cold=[],shown=[];
+    for(const tab of tabs){
+      const deck=await readDeck('trail-cold-'+i,work,tab,{shown:cold});
+      assert.ok(deck.every(item=>item.similarity>=.32),work.title+' '+tab);
+      cold.push(...deck.map(item=>item.title));
+    }
+    const recent=[...new Set(cold)].slice(-10);
+    const forbidden=new Set([work.title,...recent].map(key));
+    for(const tab of tabs){
+      const items=await readDeck('trail-replay-'+i,work,tab,{shown,recent});
+      assert.ok(items.length>=1&&items.length<=3,work.title+' '+tab);
+      if(items.length===3)trios++;
+      const titles=items.map(item=>item.title);
+      assert.equal(new Set(titles.map(key)).size,items.length);
+      assert.ok(titles.every(name=>!forbidden.has(key(name))),work.title+' '+tab);
+      assert.ok(items.every(item=>item.sharedTags.length&&!item.exploratory),work.title+' '+tab);
+      shown.push(...titles);
+    }
+  }
+  assert.ok(trios>=refs.length*tabs.length*.99,'retain three choices when enough evidence remains');
+});
+
+test('the art of loving is not a technology query in any connection mode',async t=>{
+  offline(t);
+  const work=byEdition('사랑의 기술',1956),shown=[];
+  for(const tab of tabs){
+    const cards=await readDeck('contextual-terms',work,tab,{shown});
+    assert.equal(cards.length,3);
+    assert.ok(cards.every(item=>item.sharedTags.includes('사랑과 친밀감')&&!item.sharedTags.includes('기술과 미래')),tab);
+    shown.push(...cards.map(w=>w.title));
+  }
 });
