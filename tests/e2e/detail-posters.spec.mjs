@@ -6,14 +6,18 @@ import {expect, test} from '@playwright/test';
 const original='https://books.google.com/books/content?id=uQKKDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api';
 const high=original.replace('zoom=1','zoom=4');
 
-for (const failed of [false,true]) {
-  test('Childhood’s End: '+(failed?'recover original on image failure':'show same-edition full cover only on selection'),async({page})=>{
+for (const failure of [null,'network','placeholder']) {
+  const failed=Boolean(failure);
+  test('Childhood’s End: '+(failed?'recover original on '+failure:'show same-edition full cover only on selection'),async({page})=>{
     const requested=[];
     await page.route('**/api/**',route=>route.fulfill({json:{items:[]}}));
     await page.route(/^https:\/\//,route=>{
       const url=route.request().url();
       requested.push(url);
-      if(failed&&url===high)return route.abort();
+      if(failure==='network'&&url===high)return route.abort();
+      if(failure==='placeholder'&&url===high)return route.fulfill({
+        contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="1" height="1"/>'
+      });
       return route.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1191"/>'});
     });
     await page.goto('/');
