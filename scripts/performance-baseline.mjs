@@ -22,10 +22,12 @@ globalThis.fetch=async(url,init={})=>{
   if(target.hostname.includes('googleapis.com'))return json({items:[]});
   if(target.hostname.includes('openlibrary.org'))return json({docs:[]});
   if(target.hostname.includes('anilist.co'))return json({data:{Page:{media:[]}}});
-  return originalFetch(url,init);
+  if(target.hostname==='ko.wikipedia.org')return json({query:{pages:[]}});
+  if(target.hostname==='www.wikidata.org')return json({search:[]});
+  throw new Error('Unexpected external provider in deterministic benchmark: '+target.hostname);
 };
 
-const env={SUPABASE_URL:'https://mock.supabase.test',SUPABASE_SERVICE_ROLE_KEY:'performance-only-key'};
+const env={TRUST_SITES_IDENTITY_HEADERS:'true',SUPABASE_URL:'https://mock.supabase.test',SUPABASE_SERVICE_ROLE_KEY:'performance-only-key'};
 const auth={'oai-authenticated-user-id':'11111111-1111-4111-8111-111111111111','oai-authenticated-user-email':'baseline@example.test'};
 const sourceWork={id:'baseline:evangelion',title:'신세기 에반게리온',creator:'안노 히데아키',year:1995,mediaType:'ANIME',description:'고슴도치의 딜레마를 세계의 종말까지 밀어붙인 작품.'};
 const cases={

@@ -26,36 +26,46 @@ function saveWorkLocation(replace){
 }
 async function restoreWorkLocation(){
   const turn=++navigationTurn;
-  const params=new URLSearchParams(location.search),id=params.get('work')||'evangelion';
+  const params=new URLSearchParams(location.search),requestedId=params.get('work')||'evangelion';
   const title=params.get('title'),media=params.get('media'),year=params.get('year');
   const mode=Array.from(document.querySelectorAll('#modeTabs button')).find(b=>b.dataset.mode===params.get('mode'))?.dataset.mode||'deep';
   const state=history.state||{};
   if(!document.querySelector('#archiveView').hidden)showView('discover');
-  if(!Object.hasOwn(works,id)&&title&&title.length<=500){
+  const matches=w=>(!media||cardMedia(w)===media)&&(!year||Number(w.year)===Number(year))&&
+    (!title||[w.title,w.originalTitle,...(w.aliases||[])].some(name=>name&&referenceKey(name)===referenceKey(title)));
+  // A link may select an existing entry; only validated records supply a registration key.
+  let workId=Object.keys(works).find(key=>key===requestedId);
+  if(!workId&&requestedId.length<=500&&(!title||title.length<=500)){
     const saved=state.work;
-    if(saved?.id===id&&saved.title===title&&cardMedia(saved)===media&&String(saved.year||'')===(year||'')){
-      works[id]=saved;
-      return selectWork(id,{restore:{mode,recent:state.recent},origin:state.origin});
+    if(saved?.id===requestedId&&saved.title===title&&cardMedia(saved)===media&&String(saved.year||'')===(year||'')){
+      works[saved.id]=saved;
+      return selectWork(saved.id,{restore:{mode,recent:state.recent},origin:state.origin});
     }
-    const matches=w=>w.mediaType===media&&referenceKey(w.title)===referenceKey(title)&&(!year||Number(w.year)===Number(year));
-    const refs=(await loadWorkReferences()).filter(w=>matches(w)&&w.posterUrl).map(localReference);
-    let match=refs.find(w=>w.id===id);
-    if(!match){
+    // Fresh links lack history.state. Resolve only an exact ID or a documented provider alias.
+    // Never silently replace a missing ID with another work from the same title and year.
+    const refs=(await loadWorkReferences()).filter(w=>w.posterUrl&&matches(w)).map(localReference);
+    if(turn!==navigationTurn)return;
+    const exact=refs.filter(w=>w.id===requestedId||w.providerId===requestedId);
+    let match=null;
+    if(exact.length===1){
+      const record=exact[0];
+      match=record.id===requestedId?record:{...record,id:record.providerId};
+    }
+    if(!match&&title&&media){
       try{
         const response=await fetch('/api/search?q='+encodeURIComponent(title));
-        const items=(await response.json()).items||[];
-        match=items.find(w=>w.id===id&&matches(w));
+        const items=response.ok?(await response.json()).items||[]:[];
+        match=items.find(w=>w.id===requestedId&&matches(w));
       }catch{}
     }
     if(turn!==navigationTurn)return;
-    if(match)works[match.id]=match;
-    else if(refs.length===1&&year){
-      const ref=refs[0];works[ref.id]=ref;
-      return selectWork(ref.id,{restore:{mode,recent:state.recent},origin:state.origin});
+    if(match){
+      workId=match.id;
+      works[match.id]=match;
     }
   }
   if(turn!==navigationTurn)return;
-  if(!Object.hasOwn(works,id)){
+  if(!workId||(params.has('work')&&!matches(works[workId]))){
     toast('해당 작품을 찾지 못했습니다. 제목을 다시 검색해 주세요.');
     renderWork();return;
   }
@@ -65,6 +75,6 @@ async function restoreWorkLocation(){
     if(current==='evangelion'){history.replaceState(null,'',home);document.title='취향 성좌';scrollTo(0,0)}
     return;
   }
-  await selectWork(id,{restore:{mode,recent:state.recent},origin:state.origin});
+  await selectWork(workId,{restore:{mode,recent:state.recent},origin:state.origin});
 }
 window.addEventListener('popstate',restoreWorkLocation);

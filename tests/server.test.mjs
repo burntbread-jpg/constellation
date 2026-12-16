@@ -2126,3 +2126,108 @@ test('one-letter Dune includes book and both distinct films, filtered by media w
     assert.ok(data.items.every(w=>w.posterUrl&&w.creator&&w.editorialIntro.endsWith('작품.')));
   }
 });
+
+test('search preserves same-year numbered films and removes trailers, study aids and unrelated shorts', async t=>{
+  const previous=globalThis.fetch;
+  t.after(()=>{globalThis.fetch=previous});
+  globalThis.fetch=async input=>{
+    const url=new URL(input);
+    if(url.hostname==='api.themoviedb.org'){
+      const results=['달빛 산책','달빛 산책 2','달빛 산책: 공식 예고편','달빛 산책 (비하인드 영상)','달빛 산책 - Official Trailer','달'].map(
+        (title,i)=>({title,id:i+1,media_type:'movie',release_date:'2025-03-12'}));
+      return Response.json({results});
+    }
+    if(url.hostname==='ko.wikipedia.org')return Response.json({query:{pages:[
+      {pageid:1,title:'달빛 산책 (2025년 영화)',terms:{description:['2025년 영화']}},
+      {pageid:2,title:'달빛 산책 등장인물 목록',terms:{description:['영화의 등장인물 목록']}}
+    ]}});
+    if(url.hostname==='www.googleapis.com')return Response.json({items:[
+      {id:'guide',volumeInfo:{title:'달빛 산책: Study Guide',publisher:'Study',publishedDate:'2025'}},
+      {id:'reader',volumeInfo:{title:'달빛 산책',publisher:'인쇄',publishedDate:'2025',categories:['만화']}}
+    ]});
+    return Response.json({});
+  };
+  const result=await worker.fetch(new Request('https://site.test/api/search?q=달빛%20산책'),{TMDB_READ_TOKEN:'fixture',GOOGLE_BOOKS_API_KEY:'fixture'});
+  assert.equal(result.status,200);
+  const {items}=await result.json();
+  assert.deepEqual(items.map(w=>w.mediaType+':'+w.title).sort(),['FILM:달빛 산책','FILM:달빛 산책 2','MANGA:달빛 산책']);
+  assert.equal(new Set(items.map(w=>w.canonicalKey)).size,3);
+});
+
+test('search does not merge same-title comics with different credited authors',async t=>{
+  const previous=globalThis.fetch;
+  t.after(()=>{globalThis.fetch=previous});
+  globalThis.fetch=async input=>{
+    if(new URL(input).hostname==='www.googleapis.com')return Response.json({items:['나연','나연','하준'].map((author,i)=>({
+      id:String(i), volumeInfo:{title:'푸른 정원 '+(i+1)+'권',authors:[author],publisher:'인쇄',publishedDate:'2025',categories:['Manga']}
+    }))});
+    return Response.json({});
+  };
+  const response=await worker.fetch(new Request('https://site.test/api/search?q=푸른%20정원'),{GOOGLE_BOOKS_API_KEY:'fixture'});
+  const {items}=await response.json();
+  assert.deepEqual(items.map(w=>[w.creator,w.editionCount]),[['나연',2],['하준',1]]);
+  assert.equal(new Set(items.map(w=>w.canonicalKey)).size,2);
+});
+
+test('a slow source cannot hide verified titles or block a media-specific search',async t=>{
+  const previous=globalThis.fetch,hosts=[];
+  t.after(()=>{globalThis.fetch=previous});
+  let slow=true;
+  globalThis.fetch=async(input,{signal}={})=>{
+    const host=new URL(input).hostname;
+    hosts.push(host);
+    if(host==='www.wikidata.org'&&slow){
+      return new Promise((resolve,reject)=>{
+        const guard=setTimeout(()=>resolve(Response.json({search:[]})),4000);
+        signal?.addEventListener('abort',()=>{clearTimeout(guard);reject(signal.reason)},{once:true});
+      });
+    }
+    return Response.json({});
+  };
+  const url='https://site.test/api/search?q='+encodeURIComponent('컨택트 영화');
+  const run=async suffix=>{
+    const response=await worker.fetch(new Request(url+suffix),{TMDB_READ_TOKEN:'test',GOOGLE_BOOKS_API_KEY:'test'});
+    if(!suffix)assert.equal(response.headers.get('cache-control'),'no-store');
+    return response.json();
+  };
+  const partial=await run('');
+  assert.ok(partial.items.some(w=>w.title==='컨택트'&&Number(w.year)===2016));
+  assert.equal(partial.partial,true);
+  assert.equal(partial.sources.Wikidata,'error');
+  assert.deepEqual(hosts.sort(),['api.themoviedb.org','ko.wikipedia.org','www.wikidata.org']);
+  slow=false;
+  const complete=await run('&full=1');
+  assert.equal(complete.partial,false);
+  assert.equal(complete.sources.Wikidata,'ok');
+});
+
+test('matched credits and one-line reviews do not depend on reviewed cover availability', async t=>{
+  const previous=globalThis.fetch;
+  t.after(()=>{globalThis.fetch=previous});
+  globalThis.fetch=async input=>Response.json(new URL(input).hostname==='api.themoviedb.org'?{results:[
+    {media_type:'movie',id:49047,title:'그래비티',original_title:'Gravity',release_date:'2013-10-03',poster_path:'/fixture.jpg'},
+    {media_type:'movie',id:123456,title:'그래비티',original_title:'Gravity',release_date:'2020-01-01'}
+  ]}:{});
+  const response=await worker.fetch(new Request('https://site.test/api/search?q=그래비티'),{TMDB_READ_TOKEN:'test'});
+  const {items}=await response.json();
+  const verified=items.find(w=>Number(w.year)===2013),unrelated=items.find(w=>Number(w.year)===2020);
+  assert.equal(verified.creator,'알폰소 쿠아론');
+  assert.match(verified.editorialIntro,/망원경/);
+  assert.match(verified.posterUrl,/fixture\.jpg$/);
+  assert.notEqual(unrelated.creator,verified.creator);
+  assert.ok(!unrelated.editorialIntro&&!unrelated.posterUrl);
+});
+
+test('two verified film covers, credits and introductions survive upstream outages',async t=>{
+  const previous=globalThis.fetch;
+  t.after(()=>{globalThis.fetch=previous});
+  globalThis.fetch=async()=>Response.json({}, {status:503});
+  for(const [title,id,creator] of [['가타카','782','앤드루 니콜'],['괴물','1255','봉준호']]){
+    const response=await worker.fetch(new Request('https://site.test/api/search?q='+encodeURIComponent(title)),{});
+    const {items}=await response.json();
+    const match=items.find(w=>w.providerId==='tmdb:movie:'+id);
+    assert.equal(match.creator,creator);
+    assert.match(match.posterUrl,/^https:\/\/image\.tmdb\.org\/t\/p\/original\/.+\.jpg$/u);
+    assert.ok(match.editorialIntro&&match.description);
+  }
+});

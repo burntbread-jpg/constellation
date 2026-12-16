@@ -211,7 +211,7 @@ async function rateLimit(request,env,url){
 }
 
 async function publicMetadata(response,maxAge){
-  if(!response.ok)return response;
+  if(!response.ok||response.headers.get('X-Search-Partial')==='1')return response;
   const headers=new Headers(response.headers);
   headers.set('cache-control',`public, max-age=${maxAge}, stale-while-revalidate=${Math.max(60,maxAge*2)}`);
   headers.set('vary','Accept-Encoding');

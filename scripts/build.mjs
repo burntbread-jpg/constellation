@@ -41,9 +41,13 @@ export async function workReferences({includeMetaphorEdits = true} = {}) {
   const evidence = JSON.parse(await readFile(join(root, 'src/server/work-evidence.json'), 'utf8'));
   const references = new Map();
   const key = ({title, mediaType, year}) => JSON.stringify([title, mediaType, year]);
-  for (const {title, mediaType, year, creator, intro, description, posterUrl, posterReachable, canonicalKey} of audit.items) {
+  for (const {title, mediaType, year, creator, intro, description, posterUrl, posterReachable, canonicalKey, artworkSource, externalId} of audit.items) {
+    // Keep old catalog: links intact. An audited identifier is an additional lookup key,
+    // never a replacement for an edition ID already saved in an archive.
+    const provider = {'FILM:TMDB':'tmdb:movie','BOOK:Google Books':'googlebooks','BOOK:Open Library':'openlibrary','MANGA:AniList':'anilist'}[mediaType+':'+artworkSource];
+    const providerId = provider && externalId ? provider+':'+externalId : null;
     if (posterReachable) references.set(key({title, mediaType, year}), {
-      title, mediaType, year, creator, editorialIntro: intro, description, posterUrl, canonicalKey
+      title, mediaType, year, creator, editorialIntro: intro, description, posterUrl, canonicalKey, ...(providerId ? {providerId} : {})
     });
   }
   for (const item of evidence.filter(item=>!item.supplement)) references.set(key(item), {...references.get(key(item)), ...item});

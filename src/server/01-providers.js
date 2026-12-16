@@ -34,7 +34,7 @@ function isExcludedDigitalFiction(work) {
   return (loveSick||genreEbook||DIGITAL_FICTION_PACKAGE.test(title)||WEB_NOVEL_PATTERN.test(metadata)) &&
     !literaryAwardException(work);
 }
-const STUDY_BOOK_PATTERN=/\b(?:study aids?|textbooks?|test preparation|juvenile nonfiction|education(?:al)? workbooks?)\b|교양\s*수업|학습(?:서|지|교재)|문제집|워크북|수험서|입시|내신|기출\s*문제|모의\s*고사|자습서|평가\s*문제집|교과서|강의\s*교재|청소년\s*교양/iu;
+const STUDY_BOOK_PATTERN=/\b(?:study (?:aids?|guides?)|workbooks?|test prep|textbooks?|test preparation|juvenile nonfiction|education(?:al)? workbooks?)\b|교양\s*수업|학습(?:서|지|교재)|문제집|워크북|수험서|입시|내신|기출\s*문제|모의\s*고사|자습서|평가\s*문제집|교과서|강의\s*교재|청소년\s*교양/iu;
 const isStudyBookMetadata=value=>STUDY_BOOK_PATTERN.test([value?.title,value?.subtitle,value?.description,...(value?.tags||[]),...(value?.categories||[])].filter(Boolean).join(' '));
 const isPublishedBook=work=>{
   const media=work?.mediaType||work?.media_type;
@@ -45,6 +45,8 @@ const isPublishedBook=work=>{
 };
 const isCatalogWork=work=>Boolean(work?.title)&&work.catalogStatus!=='quarantined'&&
   !CATALOG_NON_WORK_IDS.has(work.id)&&
+  !/(?:[:：]|[\s]+[-–—]|\s*[(（])\s*(?:시즌\s*\d+\s*)?(?:제작 이야기|벽난로|메이킹(?:\s*(?:필름|영상))?|비하인드(?:\s*영상)?|(?:공식\s*)?(?:예고편|티저)|(?:official\s+)?(?:teaser\s+)?trailer|behind the scenes|making of|fireplace)[)）]?\s*$/iu.test(work.title)&&
+  !(/^Wiki/i.test(work.source)&&/(?:등장인물|에피소드|회차|방영분)\s*목록$|\(동음이의\)$/u.test(work.title))&&
   !/기생충\s*challenge\b|^릿터\s*\d+\s*호/iu.test(work.title)&&isPublishedBook(work);
 async function openLibrary(q,signal){const u=new URL('https://openlibrary.org/search.json');u.searchParams.set('q',q);u.searchParams.set('limit','6');u.searchParams.set('fields','key,title,author_name,first_publish_year,cover_i,subject,publisher,language');const r=await timedFetch(u,{signal,headers:{'user-agent':'TasteConstellation/1.0'}});if(!r.ok)throw new Error(`Open Library ${r.status}`);const d=await r.json();return(d.docs||[]).filter(x=>(x.publisher||[]).length&&!isExcludedDigitalFiction({title:x.title,creator:x.author_name?.join(', '),mediaType:'BOOK',tags:x.subject||[]})&&!isStudyBookMetadata({title:x.title,tags:x.subject||[]})).map((x,providerRank)=>({id:`openlibrary:${x.key}`,externalId:x.key,title:x.title,originalTitle:null,creator:x.author_name?.slice(0,2).join(', ')||'작자 미상',year:x.first_publish_year||null,mediaType:'BOOK',posterUrl:x.cover_i?`https://covers.openlibrary.org/b/id/${x.cover_i}-M.jpg`:null,description:'Open Library 도서 정보',tags:(x.subject||[]).slice(0,8),publishers:(x.publisher||[]).slice(0,8),editionVerified:true,source:'Open Library',providerRank}))}
 async function aniList(q,signal){const query=`query($search:String){Page(page:1,perPage:6){media(search:$search,type:ANIME,sort:SEARCH_MATCH){id title{userPreferred native} description(asHtml:false) startDate{year} coverImage{extraLarge large} genres tags{rank name} staff(perPage:1,sort:RELEVANCE){nodes{name{full}}}}}}`;const r=await timedFetch('https://graphql.anilist.co',{signal,method:'POST',headers:{'content-type':'application/json','accept':'application/json'},body:JSON.stringify({query,variables:{search:q}})});if(!r.ok)throw new Error(`AniList ${r.status}`);const d=await r.json();return(d.data?.Page?.media||[]).map((x,providerRank)=>({id:`anilist:${x.id}`,externalId:String(x.id),title:x.title.userPreferred,originalTitle:x.title.native,creator:x.staff?.nodes?.[0]?.name?.full||'제작진 정보 없음',year:x.startDate?.year||null,mediaType:'ANIME',posterUrl:x.coverImage?.extraLarge||x.coverImage?.large||null,description:clean(x.description)||'AniList 애니메이션 정보',tags:[...(x.genres||[]),...(x.tags||[]).sort((a,b)=>b.rank-a.rank).slice(0,6).map(t=>t.name)].slice(0,10),source:'AniList',providerRank}))}
@@ -53,10 +55,11 @@ async function googleBooks(q,env,signal){if(!env.GOOGLE_BOOKS_API_KEY)return[];c
 const bookImage=links=>{const value=links?.extraLarge||links?.large||links?.medium||links?.small||links?.thumbnail||links?.smallThumbnail;return value?String(value).replace('http:','https:'):null};
 const KOREAN_LITERARY_PUBLISHERS=['민음사','문학동네','창비','열린책들','을유문화사','현대문학','문예출판사','펭귄클래식코리아','책세상'];
 const publisherPriority=name=>{const key=entityText(name);const index=KOREAN_LITERARY_PUBLISHERS.findIndex(item=>key.includes(entityText(item)));return index<0?0:KOREAN_LITERARY_PUBLISHERS.length-index};
-async function wikipediaSeriesCover(title){const u=new URL('https://ko.wikipedia.org/w/api.php');for(const[key,value]of Object.entries({action:'query',format:'json',formatversion:'2',generator:'prefixsearch',gpssearch:title,gpsnamespace:'0',gpslimit:'5',prop:'pageimages|pageterms',piprop:'original|thumbnail',pithumbsize:'1200',pilicense:'any',wbptterms:'description',redirects:'1',origin:'*'}))u.searchParams.set(key,value);const response=await timedFetch(u,{headers:{'user-agent':'TasteConstellation/1.0 (series cover selection)'}});if(!response.ok)throw new Error(`Wikipedia ${response.status}`);const data=await response.json(),wanted=searchKey(title),pages=(data.query?.pages||[]).filter(page=>page.original?.source||page.thumbnail?.source).map(page=>{const key=searchKey(page.title),description=(page.terms?.description||[]).join(' ');return{page,score:(key===wanted?100:key.startsWith(wanted)||wanted.startsWith(key)?55:0)+(/만화|코믹|manga|comic/iu.test(description)?20:0)+(page.original?.source?10:0)-(/동음이의|분류:/u.test(`${page.title} ${description}`)?100:0)}}).filter(candidate=>candidate.score>=75&&wikipediaMediaType(candidate.page.title,(candidate.page.terms?.description||[]).join(' '))==='MANGA').sort((a,b)=>b.score-a.score),chosen=pages[0]?.page;if(!chosen)return null;return{posterUrl:String(chosen.original?.source||chosen.thumbnail?.source).replace(/^http:/,'https:'),pageTitle:chosen.title,pageUrl:`https://ko.wikipedia.org/wiki/${encodeURIComponent(String(chosen.title).replace(/ /g,'_'))}`,source:'Wikipedia'}}
+async function wikipediaSeriesCover(title,signal){const u=new URL('https://ko.wikipedia.org/w/api.php');for(const[key,value]of Object.entries({action:'query',format:'json',formatversion:'2',generator:'prefixsearch',gpssearch:title,gpsnamespace:'0',gpslimit:'5',prop:'pageimages|pageterms',piprop:'original|thumbnail',pithumbsize:'1200',pilicense:'any',wbptterms:'description',redirects:'1',origin:'*'}))u.searchParams.set(key,value);const response=await timedFetch(u,{signal,headers:{'user-agent':'TasteConstellation/1.0 (series cover selection)'}});if(!response.ok)throw new Error(`Wikipedia ${response.status}`);const data=await response.json(),wanted=searchKey(title),pages=(data.query?.pages||[]).filter(page=>page.original?.source||page.thumbnail?.source).map(page=>{const key=searchKey(page.title),description=(page.terms?.description||[]).join(' ');return{page,score:(key===wanted?100:key.startsWith(wanted)||wanted.startsWith(key)?55:0)+(/만화|코믹|manga|comic/iu.test(description)?20:0)+(page.original?.source?10:0)-(/동음이의|분류:/u.test(`${page.title} ${description}`)?100:0)}}).filter(candidate=>candidate.score>=75&&wikipediaMediaType(candidate.page.title,(candidate.page.terms?.description||[]).join(' '))==='MANGA').sort((a,b)=>b.score-a.score),chosen=pages[0]?.page;if(!chosen)return null;return{posterUrl:String(chosen.original?.source||chosen.thumbnail?.source).replace(/^http:/,'https:'),pageTitle:chosen.title,pageUrl:`https://ko.wikipedia.org/wiki/${encodeURIComponent(String(chosen.title).replace(/ /g,'_'))}`,source:'Wikipedia'}}
 function wikipediaMediaType(title,description){
   const kind=title?.match(/\((소설|영화|텔레비전|만화|애니메이션)\)$/u)?.[1];
   const evidence=kind||description||'';
+  if(!kind&&/(?:동음이의|분류:|위키미디어 목록|disambiguation|Wikimedia list)/iu.test(evidence))return'OTHER';
   if(/\banime\b|(?:일본|japanese).*애니메이션|japanese.*animated/iu.test(evidence))return'ANIME';
   if(/영화|\b(?:film|movie)\b/iu.test(evidence))return'FILM';
   if(/애니메이션|animated/iu.test(evidence))return'ANIME';
@@ -65,8 +68,8 @@ function wikipediaMediaType(title,description){
   if(/소설|문학|novel|book/iu.test(evidence))return'BOOK';
   return'OTHER';
 }
-async function wikipediaSearch(q){const u=new URL('https://ko.wikipedia.org/w/api.php');for(const[key,value]of Object.entries({action:'query',format:'json',formatversion:'2',generator:'prefixsearch',gpssearch:q,gpsnamespace:'0',gpslimit:'8',prop:'pageimages|pageterms',piprop:'original|thumbnail',pithumbsize:'1200',pilicense:'any',wbptterms:'description',redirects:'1',origin:'*'}))u.searchParams.set(key,value);const response=await timedFetch(u,{headers:{'user-agent':'TasteConstellation/1.0 (search identity fallback)'}});if(!response.ok)throw new Error(`Wikipedia ${response.status}`);const data=await response.json();return(data.query?.pages||[]).map((page,providerRank)=>{const description=(page.terms?.description||[]).join(' '),mediaType=wikipediaMediaType(page.title,description);return{id:`wikipedia:${page.pageid||searchKey(page.title)}`,externalId:String(page.pageid||''),title:page.title,originalTitle:null,creator:'Wikipedia 작품 정보',year:year(description),mediaType,posterUrl:page.original?.source||page.thumbnail?.source?String(page.original?.source||page.thumbnail?.source).replace(/^http:/,'https:'):null,description:description||'Wikipedia 작품 정보',tags:[mediaType],source:'Wikipedia',providerRank}}).filter(item=>item.mediaType!=='OTHER')}
-async function wikidataSearchIdentity(q){const language=/[가-힣]/u.test(q)?'ko':'en',data=await wikidata({action:'wbsearchentities',search:q,language,uselang:'ko',type:'item',limit:'8'});return(data.search||[]).map((item,providerRank)=>{const label=item.label||item.display?.label?.value||'',description=item.description||item.display?.description?.value||'',mediaType=wikipediaMediaType(label,description);return{id:`wikidata:${item.id}`,externalId:item.id,title:label,originalTitle:item.match?.language==='en'&&item.match?.text!==label?item.match.text:null,creator:'Wikidata 작품 정보',year:year(description),mediaType,posterUrl:null,description:description||'Wikidata 작품 정보',tags:[mediaType],source:'Wikidata',providerRank}}).filter(item=>item.title&&item.mediaType!=='OTHER')}
+async function wikipediaSearch(q,signal){const u=new URL('https://ko.wikipedia.org/w/api.php');for(const[key,value]of Object.entries({action:'query',format:'json',formatversion:'2',generator:'prefixsearch',gpssearch:q,gpsnamespace:'0',gpslimit:'8',prop:'pageimages|pageterms',piprop:'original|thumbnail',pithumbsize:'1200',pilicense:'any',wbptterms:'description',redirects:'1',origin:'*'}))u.searchParams.set(key,value);const response=await timedFetch(u,{signal,headers:{'user-agent':'TasteConstellation/1.0 (search identity fallback)'}});if(!response.ok)throw new Error(`Wikipedia ${response.status}`);const data=await response.json();return(data.query?.pages||[]).map((page,providerRank)=>{const description=(page.terms?.description||[]).join(' '),mediaType=wikipediaMediaType(page.title,description);return{id:`wikipedia:${page.pageid||searchKey(page.title)}`,externalId:String(page.pageid||''),title:page.title,originalTitle:null,creator:'Wikipedia 작품 정보',year:year(description),mediaType,posterUrl:page.original?.source||page.thumbnail?.source?String(page.original?.source||page.thumbnail?.source).replace(/^http:/,'https:'):null,description:description||'Wikipedia 작품 정보',tags:[mediaType],source:'Wikipedia',providerRank}}).filter(item=>item.mediaType!=='OTHER')}
+async function wikidataSearchIdentity(q,signal){const language=/[가-힣]/u.test(q)?'ko':'en',data=await wikidata({action:'wbsearchentities',search:q,language,uselang:'ko',type:'item',limit:'8'},signal);return(data.search||[]).map((item,providerRank)=>{const label=item.label||item.display?.label?.value||'',description=item.description||item.display?.description?.value||'',mediaType=wikipediaMediaType(label,description);return{id:`wikidata:${item.id}`,externalId:item.id,title:label,originalTitle:item.match?.language==='en'&&item.match?.text!==label?item.match.text:null,creator:'Wikidata 작품 정보',year:year(description),mediaType,posterUrl:null,description:description||'Wikidata 작품 정보',tags:[mediaType],source:'Wikidata',providerRank}}).filter(item=>item.title&&item.mediaType!=='OTHER')}
 async function wikipediaArtwork(title,originalTitle,mediaType){const mediaHint={FILM:'영화',TV:'텔레비전',ANIME:'애니메이션',BOOK:'소설',MANGA:'만화'}[mediaType]||'',queries=[title,originalTitle,mediaHint?`${title} ${mediaHint}`:''].filter((value,index,list)=>value&&list.indexOf(value)===index);for(const query of queries){const u=new URL('https://ko.wikipedia.org/w/api.php');for(const[key,value]of Object.entries({action:'query',format:'json',formatversion:'2',generator:'prefixsearch',gpssearch:query,gpsnamespace:'0',gpslimit:'6',prop:'pageimages|pageterms',piprop:'original|thumbnail',pithumbsize:'1200',pilicense:'any',wbptterms:'description',redirects:'1',origin:'*'}))u.searchParams.set(key,value);const response=await timedFetch(u,{headers:{'user-agent':'TasteConstellation/1.0 (artwork fallback)'}});if(!response.ok)continue;const data=await response.json(),wanted=[title,originalTitle].filter(Boolean).map(searchKey),ranked=(data.query?.pages||[]).filter(page=>page.original?.source||page.thumbnail?.source).map(page=>{const key=searchKey(page.title),description=(page.terms?.description||[]).join(' '),exact=wanted.includes(key),near=wanted.some(value=>value&&(key.startsWith(value)||value.startsWith(key))),typeMatch=mediaType==='FILM'?/영화|film/iu.test(description):mediaType==='TV'?/텔레비전|드라마|series/iu.test(description):mediaType==='ANIME'?/애니메이션|anime/iu.test(description):mediaType==='MANGA'?/만화|manga|comic/iu.test(description):mediaType==='BOOK'?/소설|책|novel|book/iu.test(description):false;return{page,score:(exact?100:near?58:0)+(typeMatch?28:0)+(page.original?.source?8:0)-(/동음이의|분류:/u.test(`${page.title} ${description}`)?120:0)}}).filter(candidate=>candidate.score>=58).sort((a,b)=>b.score-a.score),chosen=ranked[0]?.page;if(chosen)return{posterUrl:String(chosen.original?.source||chosen.thumbnail?.source).replace(/^http:/,'https:'),pageTitle:chosen.title,pageUrl:`https://ko.wikipedia.org/wiki/${encodeURIComponent(String(chosen.title).replace(/ /g,'_'))}`,source:'Wikipedia'}}return null}
 async function tmdbAnimeArtwork(title,originalTitle,env){if(!env.TMDB_READ_TOKEN)return null;for(const query of [originalTitle,title].filter((value,index,list)=>value&&list.indexOf(value)===index)){const url=new URL('https://api.themoviedb.org/3/search/multi');url.searchParams.set('query',query);url.searchParams.set('language','ko-KR');url.searchParams.set('include_adult','false');const response=await timedFetch(url,{headers:{authorization:`Bearer ${env.TMDB_READ_TOKEN}`,accept:'application/json'}});if(!response.ok)continue;const data=await response.json(),wanted=[title,originalTitle].filter(Boolean).map(searchKey),ranked=(data.results||[]).filter(item=>(item.media_type==='movie'||item.media_type==='tv')&&item.poster_path&&item.original_language==='ja'&&(item.genre_ids||[]).includes(16)).map(item=>{const keys=[item.title,item.name,item.original_title,item.original_name].filter(Boolean).map(searchKey),exact=keys.some(key=>wanted.includes(key)),near=keys.some(key=>wanted.some(value=>key.startsWith(value)||value.startsWith(key)));return{item,score:(exact?100:near?65:0)+(item.media_type==='tv'?8:4)+(Number(item.popularity)||0)/100}}).filter(candidate=>candidate.score>=65).sort((a,b)=>b.score-a.score),chosen=ranked[0]?.item;if(chosen)return{posterUrl:`https://image.tmdb.org/t/p/original${chosen.poster_path}`,source:'TMDB',pageUrl:`https://www.themoviedb.org/${chosen.media_type}/${chosen.id}`}}return null}
 async function artwork(request,env){const u=new URL(request.url),title=(u.searchParams.get('title')||'').trim().slice(0,300),creator=(u.searchParams.get('creator')||'').trim().slice(0,200),originalTitle=(u.searchParams.get('originalTitle')||'').trim().slice(0,300),mediaType=(u.searchParams.get('mediaType')||'OTHER').toUpperCase(),externalId=(u.searchParams.get('externalId')||'').trim().slice(0,100);if(!title)return json({posterUrl:null,message:'작품 제목이 필요합니다.'},400);if((mediaType==='FILM'||mediaType==='TV')&&env.TMDB_READ_TOKEN){const kind=mediaType==='FILM'?'movie':'tv';let id=/^\d+$/.test(externalId)?externalId:null,defaultPath=null;if(!id){const searchUrl=new URL(`https://api.themoviedb.org/3/search/${kind}`);searchUrl.searchParams.set('query',originalTitle||title);searchUrl.searchParams.set('language','ko-KR');searchUrl.searchParams.set('include_adult','false');const found=await timedFetch(searchUrl,{headers:{authorization:`Bearer ${env.TMDB_READ_TOKEN}`,accept:'application/json'}});if(found.ok){const data=await found.json(),first=data.results?.[0];id=first?.id?String(first.id):null;defaultPath=first?.poster_path||null}}if(id){const imagesUrl=new URL(`https://api.themoviedb.org/3/${kind}/${id}/images`);imagesUrl.searchParams.set('include_image_language','ko,en,null');const imagesResponse=await timedFetch(imagesUrl,{headers:{authorization:`Bearer ${env.TMDB_READ_TOKEN}`,accept:'application/json'}});if(imagesResponse.ok){const data=await imagesResponse.json(),ranked=(data.posters||[]).map(item=>({...item,score:(item.file_path===defaultPath?80:0)+(item.iso_639_1==='ko'?45:item.iso_639_1==='en'?25:8)+Math.min(24,(Number(item.height)||0)/80)+(Number(item.vote_average)||0)*2+Math.log2((Number(item.vote_count)||0)+1)})).sort((a,b)=>b.score-a.score),chosen=ranked[0];if(chosen?.file_path)return json({posterUrl:`https://image.tmdb.org/t/p/original${chosen.file_path}`,source:'TMDB',kind:'official-poster',selection:'한국어 대표 포스터·고해상도·커뮤니티 평가 우선',alternatives:ranked.slice(1,4).map(item=>`https://image.tmdb.org/t/p/w780${item.file_path}`)})}if(defaultPath)return json({posterUrl:`https://image.tmdb.org/t/p/original${defaultPath}`,source:'TMDB',kind:'official-poster',selection:'공식 대표 포스터'})}}if(mediaType==='ANIME'){try{const results=await aniList(originalTitle||title),matched=results[0];if(matched?.posterUrl)return json({posterUrl:matched.posterUrl,source:'AniList',kind:'official-cover',selection:'공식 고해상도 대표 커버'})}catch(error){console.error('AniList artwork unavailable',error)}}if(mediaType==='BOOK'){const candidates=[];if(env.GOOGLE_BOOKS_API_KEY){const url=new URL('https://www.googleapis.com/books/v1/volumes');url.searchParams.set('q',`intitle:${title}${creator?` inauthor:${creator}`:''}`);url.searchParams.set('langRestrict','ko');url.searchParams.set('maxResults','40');url.searchParams.set('key',env.GOOGLE_BOOKS_API_KEY);const response=await timedFetch(url);if(response.ok){const data=await response.json();for(const item of data.items||[]){const info=item.volumeInfo||{},hasQualityCover=Boolean(info.imageLinks?.medium||info.imageLinks?.large||info.imageLinks?.extraLarge),posterUrl=hasQualityCover?bookImage(info.imageLinks):null;if(!posterUrl)continue;const titleScore=searchKey(info.title)===searchKey(title)?70:searchKey(info.title).includes(searchKey(title))?28:0,creatorScore=creator&&searchKey((info.authors||[]).join(' ')).includes(searchKey(creator))?30:0,imageScore=info.imageLinks?.extraLarge?30:info.imageLinks?.large?24:info.imageLinks?.medium?18:10,culturalScore=publisherPriority(info.publisher)*3,languageScore=info.language==='ko'?35:0,metadataScore=(info.industryIdentifiers?.length||0)>0?6:0;candidates.push({posterUrl,publisher:info.publisher||null,isbn:(info.industryIdentifiers||[]).find(x=>x.type==='ISBN_13')?.identifier||null,score:titleScore+creatorScore+imageScore+culturalScore+languageScore+metadataScore,source:'Google Books'})}}}if(!candidates.length){const url=new URL('https://openlibrary.org/search.json');url.searchParams.set('q',title);url.searchParams.set('lang','ko');url.searchParams.set('limit','20');url.searchParams.set('fields','cover_i,publisher,language,title,author_name');const response=await timedFetch(url,{headers:{'user-agent':'TasteConstellation/1.0'}});if(response.ok){const data=await response.json();for(const item of data.docs||[]){if(!item.cover_i)continue;const titleScore=searchKey(item.title)===searchKey(title)?70:searchKey(item.title).includes(searchKey(title))?25:0,creatorScore=creator&&searchKey((item.author_name||[]).join(' ')).includes(searchKey(creator))?25:0,publisher=(item.publisher||[]).sort((a,b)=>publisherPriority(b)-publisherPriority(a))[0]||null;candidates.push({posterUrl:`https://covers.openlibrary.org/b/id/${item.cover_i}-L.jpg`,publisher,isbn:null,score:titleScore+creatorScore+20+publisherPriority(publisher)*3+(item.language?.includes('kor')?35:0),source:'Open Library'})}}}const chosen=candidates.sort((a,b)=>b.score-a.score)[0];if(chosen&&chosen.score>=45)return json({posterUrl:chosen.posterUrl,source:chosen.source,kind:'korean-edition-cover',publisher:chosen.publisher,isbn:chosen.isbn,selection:'한국어판·표지 해상도·주요 문학 출판사·서지 완성도 우선',note:'번역의 질은 구조화 데이터만으로 단정하지 않으며 대표 판본 후보를 우선 표시합니다.'})}try{const fallback=await wikipediaArtwork(title,originalTitle,mediaType);if(fallback?.posterUrl)return json({posterUrl:fallback.posterUrl,source:fallback.source,kind:'reference-image',selection:'동일 작품의 Wikipedia 대표 이미지',referenceUrl:fallback.pageUrl})}catch(error){console.error('Wikipedia artwork fallback unavailable',error)}return json({posterUrl:null,source:null,selection:'사용 가능한 공식 이미지를 찾지 못했습니다.'})}
@@ -94,7 +97,7 @@ async function resilientArtwork(request,env){
   return json({posterUrl:null,source:null,selection:'세 공급자에서 동일 작품으로 검증된 이미지를 찾지 못했습니다.',fallbackChain:['AniList','TMDB','Wikipedia']});
 }
 const searchKey=value=>entityText(value).replace(/[^a-z0-9가-힣ぁ-んァ-ン一-龯]/g,'');
-const PRINT_MANGA_PATTERN=/\bmanga\b|comics?\s*(?:&|and)\s*graphic novels?|graphic novels?|일본\s*만화|코믹스|만화책/iu;
+const PRINT_MANGA_PATTERN=/^(?:만화|漫画|マンガ|comics?)$|\bmanga\b|comics?\s*(?:&|and)\s*graphic novels?|graphic novels?|일본\s*만화|코믹스|만화책/iu;
 function classifyPrintMedia(item){
   if(item.mediaType!=='BOOK')return item;
   const manga=(item.tags||[]).some(tag=>PRINT_MANGA_PATTERN.test(tag))||
@@ -103,33 +106,65 @@ function classifyPrintMedia(item){
 }
 function titleBigrams(value){const key=searchKey(value);if(key.length<2)return new Set(key?[key]:[]);return new Set(Array.from({length:key.length-1},(_,index)=>key.slice(index,index+2)))}
 function titleSimilarity(left,right){const a=titleBigrams(left),b=titleBigrams(right);if(!a.size||!b.size)return 0;let shared=0;for(const gram of a)if(b.has(gram))shared++;return 2*shared/(a.size+b.size)}
-function searchIdentityScore(item,query){const q=seriesBaseTitle(query),qKey=searchKey(q),aliases=[item.title,item.originalTitle].filter(Boolean).map(seriesBaseTitle),keys=aliases.map(searchKey),exact=keys.some(key=>key===qKey),contained=keys.some(key=>key.includes(qKey)||qKey.includes(key)),similarity=Math.max(0,...aliases.map(value=>titleSimilarity(value,q))),rank=Math.max(0,Number(item.providerRank)||0),provider=item.source,providerTrust=provider==='TMDB'?18:provider==='Wikipedia'?16:provider==='Wikidata'?15:provider==='AniList'?14:provider==='Google Books'?5:3,structured=provider==='Wikipedia'||provider==='Wikidata',base=exact?100:contained?76:structured?0:similarity>=.72?66:similarity>=.56?52:similarity*55;return Math.round(base+providerTrust-Math.min(15,rank*3)+(item.posterUrl?3:0)+(item.year?2:0))}
+function searchIdentityScore(item,query){const normalize=identityFamily(item)==='PRINT'?seriesBaseTitle:String,q=normalize(query),qKey=searchKey(q),aliases=[item.title,item.originalTitle].filter(Boolean).map(normalize),keys=aliases.map(searchKey),exact=keys.some(key=>key===qKey),contained=keys.some(key=>key&&qKey&&(key.includes(qKey)||(Array.from(key).length>=2&&qKey.includes(key)))),similarity=Math.max(0,...aliases.map(value=>titleSimilarity(value,q))),rank=Math.max(0,Number(item.providerRank)||0),provider=item.source,providerTrust=provider==='TMDB'?18:provider==='Wikipedia'?16:provider==='Wikidata'?15:provider==='AniList'?14:provider==='Google Books'?5:3,structured=provider==='Wikipedia'||provider==='Wikidata',base=exact?100:contained?76:structured?0:similarity>=.72?66:similarity>=.56?52:similarity*55;return Math.round(base+providerTrust-Math.min(15,rank*3)+(item.posterUrl?3:0)+(item.year?2:0))}
 function rankSearchResults(items,query){return items.map(classifyPrintMedia).map(applyEditorialMedium).map(item=>({...item,identityScore:searchIdentityScore(item,query)})).filter(item=>item.identityScore>=55).sort((a,b)=>b.identityScore-a.identityScore||Number(a.providerRank||0)-Number(b.providerRank||0)).map(({providerRank,...item})=>item)}
-function sortSearchResults(items,query){const wanted=searchKey(seriesBaseTitle(query)),mangaPriority=item=>item.mediaType==='MANGA'?0:1;return items.sort((a,b)=>{const aExact=searchKey(seriesBaseTitle(a.title))===wanted,bExact=searchKey(seriesBaseTitle(b.title))===wanted;if(aExact&&bExact&&mangaPriority(a)!==mangaPriority(b))return mangaPriority(a)-mangaPriority(b);return(Number(b.identityScore)||0)-(Number(a.identityScore)||0)})}
+function sortSearchResults(items,query){
+  const exact=item=>identityFamily(item)==='PRINT'
+    ? searchKey(seriesBaseTitle(item.title))===searchKey(seriesBaseTitle(query))
+    : searchKey(item.title)===searchKey(query);
+  return items.sort((a,b)=>Number(exact(b))-Number(exact(a))
+    ||(exact(a)?Number(b.mediaType==='MANGA')-Number(a.mediaType==='MANGA'):0)
+    ||(Number(b.identityScore)||0)-(Number(a.identityScore)||0));
+}
 const EDITION_WORDS='완결|완전판|애장판|특장판|한정판|특별판|초회판|초회한정특별판|합본판|개정판|신장판|소장판|컬러판|박스세트|세트|전권|deluxe|collector.?s edition|box set';
 const hasVolumeMarker=title=>new RegExp(`(?:^|[\\s.·_:-])(?:제\\s*)?(?:vol(?:ume)?[.\\s]*)?\\d+(?:\\s*[-~]\\s*\\d+)?\\s*(?:권|권째)?(?:\\s*[\\[(][^\\])]*(?:${EDITION_WORDS})[^\\])]*[\\])])?\\s*$|[\\[(][^\\])]*(?:전\\s*\\d+\\s*권|${EDITION_WORDS})[^\\])]*[\\])]`,'iu').test(String(title||''));
 function seriesBaseTitle(title){const original=String(title||'').normalize('NFKC').trim(),edition=new RegExp(`\\s*[\\[(][^\\])]*(?:전\\s*\\d+\\s*권|${EDITION_WORDS})[^\\])]*[\\])]\\s*`,'giu'),volume=/(?:[\s.·_:-]+)(?:제\s*)?(?:vol(?:ume)?[.\s]*)?\d+(?:\s*[-~]\s*\d+)?\s*(?:권|권째)?\s*$/iu,trailingEdition=new RegExp(`\\s*[-–—:]?\\s*(?:${EDITION_WORDS})\\s*$`,'iu');let value=original.replace(/^\s*\[(?:세트|SET|전권|예약판매)[^\]]*\]\s*/iu,'').replace(edition,' ').replace(volume,'').replace(trailingEdition,'').replace(volume,'').replace(/[\s.·_:-]+$/u,'').replace(/\s+/g,' ').trim();return value||original}
-const identityAliases=item=>[item.title,item.originalTitle].filter(Boolean).map(seriesBaseTitle).map(searchKey).filter(Boolean);
+// A volume marker is meaningful for film sequels and TV seasons. Strip it only in print.
+const identityAliases=item=>[item.title,item.originalTitle].filter(Boolean)
+  .map(identityFamily(item)==='PRINT'?seriesBaseTitle:String).map(searchKey).filter(Boolean);
 const identityFamily=item=>item.mediaType==='BOOK'||item.mediaType==='MANGA'?'PRINT':item.mediaType;
 const sameIdentity=(left,right)=>{if(left.mediaType!==right.mediaType)return false;const aliases=new Set(identityAliases(left));if(!identityAliases(right).some(alias=>aliases.has(alias)))return false;if(identityFamily(left)==='PRINT'){
   const leftEdit=editedWork(left),rightEdit=editedWork(right);
   if(leftEdit?.id&&rightEdit?.id&&leftEdit.id!==rightEdit.id&&leftEdit.year===rightEdit.year&&leftEdit.title===rightEdit.title)return false;
-  const a=searchKey(left.creator),b=searchKey(right.creator);
-  return !a||!b||a===b||left.mediaType==='MANGA';
+  const credited=w=>/^Wiki/i.test(w.source)||/^(?:작자 미상|정보 없음|미상)$/u.test(w.creator)?'':searchKey(w.creator);
+  const a=credited(left),b=credited(right);
+  return !a||!b||a===b;
 }const a=Number(left.year),b=Number(right.year);return a===b};
 function canonicalIdentity(item){const aliases=identityAliases(item).sort((a,b)=>a.length-b.length||a.localeCompare(b)),family=identityFamily(item),yearPart=family==='PRINT'?'series':Number(item.year)||'unknown';return`${item.mediaType.toLowerCase()}:${aliases[0]||searchKey(item.id)}:${yearPart}`}
-function dedupe(items,query=''){const groups=[],qKey=searchKey(seriesBaseTitle(query));for(const item of items){const baseTitle=seriesBaseTitle(item.title),baseKey=searchKey(baseTitle),print=identityFamily(item)==='PRINT',derivative=/리버시|외전|스핀\s*오프|후속편|속편|side\s*story|reversi|4컷\s*만화|팬북|가이드북|캐릭터북|화보집|일러스트집|설정집|소설판/iu.test(baseTitle);if(print&&qKey&&baseKey!==qKey&&baseKey.includes(qKey)&&derivative)continue;const prepared={...item,_baseTitle:baseTitle},group=groups.find(candidate=>candidate.some(existing=>sameIdentity(existing,prepared)));if(group)group.push(prepared);else groups.push([prepared])}return groups.map(group=>{const ranked=[...group].sort((a,b)=>{const score=x=>(x.posterUrl?8:0)+(x.title===x._baseTitle?6:0)-(hasVolumeMarker(x.title)?2:0)+(x.originalTitle?2:0)+(x.source==='AniList'?2:x.source==='TMDB'?1:0);return score(b)-score(a)}),best=ranked[0],print=identityFamily(best)==='PRINT',aliases=[...new Set(group.flatMap(identityAliases))];if(!print)return{...best,canonicalKey:canonicalIdentity(best),identityAliases:aliases};const editionItems=group.filter(x=>x.source!=='Wikipedia'),merged={...best,title:best._baseTitle,editionCount:Math.max(1,editionItems.length),source:[...new Set(group.map(x=>x.source))].join(' · '),identityAliases:aliases};return{...merged,canonicalKey:canonicalIdentity(merged)}}).map(({_baseTitle,...item})=>item).slice(0,18)}
-async function enrichSeriesCovers(items){return Promise.all(items.map(async item=>{if(item.mediaType!=='MANGA')return item;try{const cover=await wikipediaSeriesCover(item.title);return cover?{...item,posterUrl:cover.posterUrl,artworkSource:cover.source,wikipediaUrl:cover.pageUrl,artworkSelection:'Wikipedia 시리즈 문서의 대표 이미지(1권 표지 우선)'}:item}catch(error){console.error('Wikipedia series cover unavailable',error);return item}}))}
+function dedupe(items,query=''){const groups=[],qKey=searchKey(seriesBaseTitle(query));for(const item of items){const baseTitle=seriesBaseTitle(item.title),baseKey=searchKey(baseTitle),print=identityFamily(item)==='PRINT',derivative=/리버시|외전|스핀\s*오프|후속편|속편|side\s*story|reversi|4컷\s*만화|팬북|가이드북|캐릭터북|화보집|일러스트집|설정집|소설판/iu.test(baseTitle);if(print&&qKey&&baseKey!==qKey&&baseKey.includes(qKey)&&derivative)continue;const prepared={...item,_baseTitle:baseTitle},group=groups.find(candidate=>candidate.every(existing=>sameIdentity(existing,prepared)));if(group)group.push(prepared);else groups.push([prepared])}return groups.map(group=>{const ranked=[...group].sort((a,b)=>{const score=x=>(x.posterUrl?8:0)+(x.title===x._baseTitle?6:0)-(hasVolumeMarker(x.title)?2:0)+(x.originalTitle?2:0)+(x.source==='AniList'?2:x.source==='TMDB'?1:0);return score(b)-score(a)}),best=ranked[0],print=identityFamily(best)==='PRINT',aliases=[...new Set(group.flatMap(identityAliases))];if(!print)return{...best,canonicalKey:canonicalIdentity(best),identityAliases:aliases};const editionItems=group.filter(x=>x.source!=='Wikipedia'),merged={...best,title:best._baseTitle,editionCount:Math.max(1,editionItems.length),source:[...new Set(group.map(x=>x.source))].join(' · '),identityAliases:aliases};return{...merged,canonicalKey:canonicalIdentity(merged)}}).map(({_baseTitle,...item})=>item).slice(0,18)}
+async function enrichSeriesCovers(items,candidates,signal){
+  return Promise.all(items.map(async item=>{
+    if(item.mediaType!=='MANGA')return item;
+    const wiki=candidates.find(w=>w.source==='Wikipedia'&&w.posterUrl&&w.mediaType==='MANGA'&&
+      searchKey(w.title)===searchKey(item.title));
+    if(wiki)return {...item,posterUrl:wiki.posterUrl,artworkSource:'Wikipedia',
+      wikipediaUrl:'https://ko.wikipedia.org/wiki/'+encodeURIComponent(wiki.title.replace(/ /g,'_'))};
+    if(signal.aborted)return item;
+    try{
+      const cover=await wikipediaSeriesCover(item.title,signal);
+      return cover?{...item,posterUrl:cover.posterUrl,artworkSource:cover.source,wikipediaUrl:cover.pageUrl,
+        artworkSelection:'Wikipedia 시리즈 문서의 대표 이미지(1권 표지 우선)'}:item;
+    }catch{return item}
+  }));
+}
 const searchMediaLabels = {영화:'FILM', 소설:'BOOK', 책:'BOOK', 애니:'ANIME', 애니메이션:'ANIME', 만화:'MANGA'};
 const seasonSuffix = /(?:시즌\s*(\d+)|(\d+)\s*기|season\s*(\d+)|第\s*(\d+)\s*期)$/iu;
 function reviewedTitleKey(title) {
   return referenceKey(String(title || '').trim().replace(seasonSuffix, (_, ko, term, en, ja) => '시즌' + (ko || term || en || ja)));
 }
+// Index only public, immutable references; never retain a reader's query or result.
+const reviewedTitleIndex=new Map(), exactCatalogTitles=new Set();
+for(const work of WORK_REFERENCES){
+  exactCatalogTitles.add(referenceKey(work.title));
+  if(isExcludedDigitalFiction(work))continue;
+  for(const key of new Set([work.title,work.originalTitle,...(work.aliases||[])].map(reviewedTitleKey).filter(Boolean))){
+    if(!reviewedTitleIndex.has(key))reviewedTitleIndex.set(key,[]);
+    reviewedTitleIndex.get(key).push(work);
+  }
+}
 function reviewedSearchMatches(key, mediaType, searchableOnly = false) {
-  return WORK_REFERENCES.filter(item =>
-    (!item.edited || item.posterUrl) && !isExcludedDigitalFiction(item) &&
-    (!searchableOnly || item.searchable) && (!mediaType || item.mediaType === mediaType) &&
-    [item.title, item.originalTitle, ...(item.aliases || [])].some(title => reviewedTitleKey(title) === key)
+  return (reviewedTitleIndex.get(key)||[]).filter(item =>
+    (!item.edited || item.posterUrl) && (!searchableOnly || item.searchable) && (!mediaType || item.mediaType === mediaType)
   ).map(item => ({
     ...item,
     id: item.id || `catalog:${canonicalIdentity(item)}`,
@@ -138,6 +173,12 @@ function reviewedSearchMatches(key, mediaType, searchableOnly = false) {
     source: item.source || '검수 카탈로그'
   }));
 }
+function enrichSearchMetadata(work){
+  const candidates=new Set([work.title,work.originalTitle].filter(Boolean)
+    .flatMap(title=>reviewedTitleIndex.get(reviewedTitleKey(title))||[]));
+  if(!candidates.size)return work;
+  return withWorkReference(work,[...candidates]);
+}
 function cleanSearchList(items){
   const key=w=>reviewedTitleKey(w.title
     .replace(/\s*\((?:\d{4}년?\s*)?(?:영화|애니메이션|드라마|텔레비전|소설|만화)\)$/u,'')
@@ -145,8 +186,7 @@ function cleanSearchList(items){
   const result=[];
   for(const w of items){
     if(!w.title||/\uFFFD|(?:\p{M}\p{M}){2}/u.test(w.title)||
-      (w.title.match(/\p{M}/gu)||[]).length>Math.max(3,w.title.length*.25)||
-      /[:：]\s*(?:시즌\s*\d+\s*)?(?:제작 이야기|벽난로|메이킹(?:\s*필름)?|비하인드|예고편|making of|fireplace)$/iu.test(w.title))continue;
+      (w.title.match(/\p{M}/gu)||[]).length>Math.max(3,w.title.length*.25))continue;
     const wiki=/^Wiki/i.test(w.source);
     if(result.some(other=>other.id===w.id||(
       other.mediaType===w.mediaType&&key(w)===key(other)&&
@@ -159,7 +199,7 @@ function cleanSearchList(items){
 async function search(request,env,context){
   const url = new URL(request.url);
   const query = (url.searchParams.get('q') || '').trim();
-  const qualifier = !WORK_REFERENCES.some(item => referenceKey(item.title) === referenceKey(query)) &&
+  const qualifier = !exactCatalogTitles.has(referenceKey(query)) &&
     query.match(/(?:\s+|\s*\()(영화|소설|책|애니메이션|애니|만화)\)?$/u);
   const q = qualifier ? query.slice(0, qualifier.index).trim() : query;
   const mediaType = qualifier ? searchMediaLabels[qualifier[1]] : null;
@@ -169,9 +209,18 @@ async function search(request,env,context){
   const sources = reviewed.length ? {'검수 카탈로그':'ok'} : {};
   const policy = {query, identityPolicy:'exact-title-media-v4', bookPolicy:'published-general-reading-only'};
   if (shortQuery) return json({items:cleanSearchList(reviewed), sources, ...policy});
+  const verified=reviewedSearchMatches(key,mediaType).filter(work=>work.posterUrl&&work.year);
+  // Share a single deadline including optional cover lookup. Explicit retries keep the
+  // former seven-second provider window when a slower edition is worth waiting for.
+  const full=url.searchParams.get('full')==='1';
+  const signal=AbortSignal.timeout(full?7000:verified.length?1500:3000);
+  const screen=!mediaType||['FILM','ANIME','TV'].includes(mediaType);
+  const print=!mediaType||['BOOK','MANGA'].includes(mediaType);
   const providers = [
-    ['TMDB',tmdb(q,env)],['Google Books',googleBooks(q,env)],['Open Library',openLibrary(q)],
-    ['AniList',aniList(q)],['Wikipedia',wikipediaSearch(q)],['Wikidata',wikidataSearchIdentity(q)]
+    ...(screen?[['TMDB',tmdb(q,env,signal)]]:[]),
+    ...(print?[['Google Books',googleBooks(q,env,signal)],['Open Library',openLibrary(q,signal)]]:[]),
+    ...(!mediaType||mediaType==='ANIME'?[['AniList',aniList(q,signal)]]:[]),
+    ['Wikipedia',wikipediaSearch(q,signal)],['Wikidata',wikidataSearchIdentity(q,signal)]
   ];
   const settled = await Promise.allSettled(providers.map(([,result]) => result));
   const candidates = settled.flatMap((result,index) => {
@@ -189,9 +238,9 @@ async function search(request,env,context){
       [item.title,item.originalTitle].some(title => title &&
         [match.title,match.originalTitle,...(match.aliases || [])].some(alias => alias && reviewedTitleKey(alias) === reviewedTitleKey(title))))
   ));
-  const ranked = sortSearchResults((await enrichSeriesCovers(dedupe(rankSearchResults(external,q),q))).filter(isCatalogWork),q);
-  const remaining=ranked.filter(item=>!mediaType||item.mediaType===mediaType);
-  const verified=reviewedSearchMatches(key,mediaType).filter(work=>work.posterUrl&&work.year);
+  const candidatesByMedia=rankSearchResults(external,q).filter(item=>!mediaType||item.mediaType===mediaType);
+  const grouped=dedupe(candidatesByMedia,q);
+  const remaining=sortSearchResults((await enrichSeriesCovers(grouped,candidates,signal)).filter(isCatalogWork),q);
   const exactWorks=verified.map(reference=>{
     const index=remaining.findIndex(item=>{
       if(item.mediaType!==reference.mediaType)return false;
@@ -206,13 +255,23 @@ async function search(request,env,context){
   });
   if(exactWorks.length)sources['검수 카탈로그']='ok';
   const items=cleanSearchList([...reviewed,...exactWorks.filter(work=>!reviewed.some(item=>item.id===work.id)),
-    ...remaining.filter(item=>!exactWorks.some(work=>sameIdentity(work,item)))]).slice(0,18);
+    ...remaining.filter(item=>!exactWorks.some(work=>sameIdentity(work,item))).map(enrichSearchMetadata)]).slice(0,18);
   if (!items.length && key) {
     items.push(...reviewedSearchMatches(key, mediaType).slice(0,18));
     if (items.length) sources['검수 카탈로그'] = 'ok';
   }
+  const printed=items.filter(item=>identityFamily(item)==='PRINT'&&item.canonicalKey);
+  const keys=printed.map(w=>w.canonicalKey);
+  for(const work of printed){
+    if(keys.indexOf(work.canonicalKey)!==keys.lastIndexOf(work.canonicalKey)){
+      work.canonicalKey+=':'+(searchKey(work.creator)||searchKey(work.id));
+    }
+  }
   await finishRecommendationWrite(context,persistCatalogWorks(env,items));
-  return json({items,sources,...policy});
+  const partial=Object.values(sources).includes('error');
+  const response=json({items,sources,partial,...policy});
+  if(partial)response.headers.set('X-Search-Partial','1');
+  return response;
 }
 const WIKIDATA_API='https://www.wikidata.org/w/api.php';
 const AWARD_CATALOG={
@@ -229,7 +288,7 @@ const AWARD_CATALOG={
 AWARD_CATALOG.TV=AWARD_CATALOG.FILM;
 function authoritativeAwards(items,mediaType){const rules=AWARD_CATALOG[mediaType]||[];return items.filter(item=>rules.some(([,pattern])=>pattern.test(item.label))).map(item=>{const match=rules.find(([,pattern])=>pattern.test(item.label));return{...item,canonical:match?.[0]||item.label,tier:'top'}})}
 const entityText=value=>String(value||'').normalize('NFKC').toLowerCase().replace(/[^a-z0-9가-힣ぁ-んァ-ン一-龯]/g,'');
-async function wikidata(params){const u=new URL(WIKIDATA_API);for(const[key,value]of Object.entries({...params,format:'json',origin:'*'}))u.searchParams.set(key,value);const r=await timedFetch(u,{headers:{'user-agent':'TasteConstellation/1.0 (cultural-context enrichment)'}});if(!r.ok)throw new Error(`Wikidata ${r.status}`);return r.json()}
+async function wikidata(params,signal){const u=new URL(WIKIDATA_API);for(const[key,value]of Object.entries({...params,format:'json',origin:'*'}))u.searchParams.set(key,value);const r=await timedFetch(u,{signal,headers:{'user-agent':'TasteConstellation/1.0 (cultural-context enrichment)'}});if(!r.ok)throw new Error(`Wikidata ${r.status}`);return r.json()}
 const claimIds=(entity,property)=>[...(entity?.claims?.[property]||[])].filter(claim=>claim.rank!=='deprecated').map(claim=>claim.mainsnak?.datavalue?.value?.id).filter(Boolean);
 const claimYears=entity=>[...(entity?.claims?.P577||[])].map(claim=>claim.mainsnak?.datavalue?.value?.time?.match(/[+-](\d{4})-/)?.[1]).filter(Boolean).map(Number);
 function entityLabels(entity){return[...Object.values(entity?.labels||{}),...Object.values(entity?.aliases||{}).flat()].map(item=>item?.value).filter(Boolean)}

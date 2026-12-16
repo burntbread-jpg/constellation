@@ -11,40 +11,57 @@ $('#recommendations').onclick=e=>{const feedback=e.target.closest('[data-feedbac
 $$('[data-work]').forEach(b=>b.onclick=()=>selectWork(b.dataset.work));$$('[data-view]').forEach(b=>b.onclick=()=>showView(b.dataset.view));$('#saveBtn').onclick=save;$('#reportMetadataBtn').onclick=()=>openMetadataReport();$('#metadataProvenance').onclick=e=>{const button=e.target.closest('[data-metadata-missing]');if(button)openMetadataReport(button.dataset.metadataMissing)};$('#metadataReportForm').onsubmit=e=>{e.preventDefault();submitMetadataReport()};
 $('#saveForm').onsubmit=e=>{e.preventDefault();submitSave()};
 const searchCache=new Map();
+let partialQuery=null;
 function paintSearch(data){
   const focused=document.activeElement?.dataset.result;
   data.items.forEach(w=>works[w.id]={...w,...works[w.id]});$('#searchResults').innerHTML=data.items.map(w=>{const poster=safeUrl(w.posterUrl);return`<button class="search-result" role="option" data-result="${esc(w.id)}"><span class="result-thumb" ${poster?`style="background-image:url('${esc(poster)}')"`:''}></span><span><strong>${esc(w.title)}<em class="provider-pill">${esc(w.source)}</em></strong><small>${esc(w.mediaType)} · ${esc(w.year||'연도 미상')} · ${esc(w.creator)}</small></span></button>`}).join('')||'<div class="search-message">검색 결과가 없습니다. 다른 제목으로 찾아보세요.</div>';
   if(focused)Array.from(document.querySelectorAll('[data-result]')).find(b=>b.dataset.result===focused)?.focus({preventScroll:true});
+  partialQuery=data.partial?$('#searchInput').value.trim():null;
+  if(data.partial){
+    $('#sourceStatus').className='source-status partial';
+    $('#sourceStatus').textContent='일부 검색처에서 응답하지 않았어요. 검색창에서 Enter를 누르면 더 오래 기다려요.';
+    if(!data.items.length)$('#searchResults').innerHTML='<div class="search-message">아직 결과가 없어요. Enter로 다시 찾아보세요.</div>';
+    return;
+  }
   const active=Object.entries(data.sources).filter(([,v])=>v==='ok').map(([k])=>k),waiting=Object.entries(data.sources).filter(([,v])=>v==='needs_key').map(([k])=>k);$('#sourceStatus').className='source-status '+(waiting.length?'partial':'');$('#sourceStatus').innerHTML=`<span class="live-dot"></span> ${esc(active.join(' · '))} 실시간 연결${waiting.length?` · ${esc(waiting.join(' · '))} 키 등록 대기`:''}`;
 }
-$('#searchInput').oninput=async e=>{
+$('#searchInput').oninput=e=>runSearch(e);
+$('#searchInput').onkeydown=e=>{
+  if(e.key==='Enter'&&!e.isComposing&&partialQuery===e.target.value.trim()){
+    e.preventDefault();runSearch(e,true);
+  }
+};
+async function runSearch(e,full=false){
+  partialQuery=null;
   const q=e.target.value.trim(),key=referenceKey(q);
   clearTimeout(searchTimer);searchController?.abort();
   if(!key){setSearchOpen(false);return}
   const controller=searchController=new AbortController();
   setSearchOpen(true);
-  const cached=searchCache.get(q);
+  const cached=!full&&searchCache.get(q);
   if(cached&&Date.now()-cached.at<120000){paintSearch(cached.data);return}
   $('#searchResults').innerHTML='<div class="search-message">영화·책·애니를 함께 찾고 있어요…</div>';
   $('#sourceStatus').className='source-status loading';
+  $('#sourceStatus').textContent=full?'전체 검색처의 응답을 기다리고 있어요…':'검색 중…';
   let preview=false,finished=false;
   void loadWorkReferences().then(refs=>{
     if(controller.signal.aborted||finished)return;
     const items=refs.filter(w=>w.posterUrl&&w.year&&[w.title,w.originalTitle,...(w.aliases||[])].some(t=>referenceKey(t)===key)).map(localReference);
-    if(items.length){preview=true;paintSearch({items,sources:{'검수 카탈로그':'ok'}})}
+    if(items.length){preview=items;paintSearch({items,sources:{'검수 카탈로그':'ok'}})}
   });
   searchTimer=setTimeout(async()=>{
     try{
-      const r=await fetch('/api/search?q='+encodeURIComponent(q),{signal:controller.signal});
+      const r=await fetch('/api/search?q='+encodeURIComponent(q)+(full?'&full=1':''),{signal:controller.signal});
       if(!r.ok)throw new Error('search');
       const data=await r.json();
       if(controller.signal.aborted)return;
       finished=true;
-      if(data.items.length){
+      if(data.items.length&&!data.partial){
         if(searchCache.size>=30)searchCache.delete(searchCache.keys().next().value);
         searchCache.set(q,{at:Date.now(),data});
       }
       if(!preview||data.items.length)paintSearch(data);
+      else if(data.partial)paintSearch({...data,items:preview});
     }catch(err){
       if(controller.signal.aborted||preview)return;
       $('#searchResults').innerHTML='<div class="search-message">검색 서비스에 잠시 연결할 수 없습니다. 다시 시도해 주세요.</div>';

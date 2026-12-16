@@ -6,6 +6,10 @@ function referenceKey(value) {
   return String(value || '').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
 }
 
+function missingCreator(value) {
+  return /^(?:작자미상|미상|정보없음|제작진정보없음|영화|tv시리즈|일본애니메이션|애니메이션|도서|위키백과작품정보|wikipedia작품정보|wikidata작품정보)?$/u.test(referenceKey(value));
+}
+
 function withWorkReference(work, references) {
   const media = work.mediaType || work.type;
   const titles = [work.title, work.originalTitle].map(referenceKey).filter(Boolean);
@@ -13,18 +17,23 @@ function withWorkReference(work, references) {
   const creator = referenceKey(work.creator);
   const matched = references.filter(item =>
     (item.mediaType === media || (media === 'OTHER' && item.mediaType === 'GAME')) &&
-    (year === item.year || ((!year || media==='BOOK' || media==='MANGA') && creator && creator === referenceKey(item.creator))) &&
+    (year === item.year || ((!year || media==='BOOK' || media==='MANGA') && !missingCreator(creator) && creator === referenceKey(item.creator))) &&
+    (!['BOOK','MANGA'].includes(media) || missingCreator(creator) || missingCreator(item.creator) ||
+      creator === referenceKey(item.creator) || (work.id && (item.id===work.id || item.providerId===work.id))) &&
     [item.title, ...(item.aliases || [])].some(title => titles.includes(referenceKey(title))));
   if (matched.length !== 1) return work;
   const item = matched[0];
-  if(item.edited)work={...work,editorialIntro:item.editorialIntro,quote:null};
+  // A missing cover does not invalidate an independently reviewed credit or one-line review.
+  if(missingCreator(creator)&&!missingCreator(item.creator))work={...work,creator:item.creator};
+  if(item.editorialIntro&&(item.edited||!work.editorialIntro||isGenericEditorial(work.editorialIntro))){
+    work={...work,editorialIntro:item.editorialIntro,...(item.edited?{quote:null}:{})};
+  }
   if(!item.posterUrl)return work;
   return {
     ...work,
     mediaType: item.mediaType,
     type: item.mediaType,
     year: work.year || item.year,
-    creator: !creator || /^(작자미상|미상|정보없음|제작진정보없음|영화|애니메이션|도서)$/.test(creator) ? item.creator || work.creator : work.creator,
     posterUrl: item.posterUrl || work.posterUrl,
     reviewedPosterUrl: item.posterUrl,
     canonicalKey: work.canonicalKey || item.canonicalKey,

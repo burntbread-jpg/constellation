@@ -63,6 +63,10 @@ function referenceKey(value) {
   return String(value || '').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
 }
 
+function missingCreator(value) {
+  return /^(?:작자미상|미상|정보없음|제작진정보없음|영화|tv시리즈|일본애니메이션|애니메이션|도서|위키백과작품정보|wikipedia작품정보|wikidata작품정보)?$/u.test(referenceKey(value));
+}
+
 function withWorkReference(work, references) {
   const media = work.mediaType || work.type;
   const titles = [work.title, work.originalTitle].map(referenceKey).filter(Boolean);
@@ -70,18 +74,23 @@ function withWorkReference(work, references) {
   const creator = referenceKey(work.creator);
   const matched = references.filter(item =>
     (item.mediaType === media || (media === 'OTHER' && item.mediaType === 'GAME')) &&
-    (year === item.year || ((!year || media==='BOOK' || media==='MANGA') && creator && creator === referenceKey(item.creator))) &&
+    (year === item.year || ((!year || media==='BOOK' || media==='MANGA') && !missingCreator(creator) && creator === referenceKey(item.creator))) &&
+    (!['BOOK','MANGA'].includes(media) || missingCreator(creator) || missingCreator(item.creator) ||
+      creator === referenceKey(item.creator) || (work.id && (item.id===work.id || item.providerId===work.id))) &&
     [item.title, ...(item.aliases || [])].some(title => titles.includes(referenceKey(title))));
   if (matched.length !== 1) return work;
   const item = matched[0];
-  if(item.edited)work={...work,editorialIntro:item.editorialIntro,quote:null};
+  // A missing cover does not invalidate an independently reviewed credit or one-line review.
+  if(missingCreator(creator)&&!missingCreator(item.creator))work={...work,creator:item.creator};
+  if(item.editorialIntro&&(item.edited||!work.editorialIntro||isGenericEditorial(work.editorialIntro))){
+    work={...work,editorialIntro:item.editorialIntro,...(item.edited?{quote:null}:{})};
+  }
   if(!item.posterUrl)return work;
   return {
     ...work,
     mediaType: item.mediaType,
     type: item.mediaType,
     year: work.year || item.year,
-    creator: !creator || /^(작자미상|미상|정보없음|제작진정보없음|영화|애니메이션|도서)$/.test(creator) ? item.creator || work.creator : work.creator,
     posterUrl: item.posterUrl || work.posterUrl,
     reviewedPosterUrl: item.posterUrl,
     canonicalKey: work.canonicalKey || item.canonicalKey,
@@ -100,7 +109,9 @@ function hasWorkRecognition(work) {
   return Boolean(work.recognition?.length || work.wikidata?.awards?.some(award =>
     award.canonical || award.tier === 'top' || work.wikidata.catalogVersion === 2));
 }
+// Lookup keys can come from provider records, so this registry has no inherited properties.
 const works={
+ __proto__:null,
  evangelion:{externalId:'30',title:'신세기 에반게리온',creator:'안노 히데아키',type:'ANIME',year:'1995',award:'🏆 Seiun',quote:'“고슴도치의 딜레마를 세계의 종말까지 밀어붙인 작품.”',tags:['고독','자아정체성','부모와 자식','종말'],score:94,posterUrl:'https://image.tmdb.org/t/p/w500/k3NQ7gVfnNPWbdCgg0x0Tv8CNNN.jpg',artwork:{source:'TMDB',kind:'official-poster',selection:'공식 대표 포스터'},poster:'poster-eva',posterText:'NEON<br>GENESIS<br><b>EVANGELION</b>'},
  parasite:{externalId:'496243',title:'기생충',creator:'봉준호',type:'FILM',year:'2019',award:'🏆 Cannes · Oscar',quote:'“한 집의 잔디를 적신 비가 다른 집의 안방을 삼키는 작품.”',tags:['계급','공간','상승 욕망','침입'],score:91,posterUrl:'https://image.tmdb.org/t/p/w500/jjHccoFjbqlfr4VGLVLT7yek0Xn.jpg',poster:'poster-parasite',posterText:'PARA<br><b>SITE</b>'},
  her:{externalId:'152601',title:'Her',creator:'스파이크 존즈',type:'FILM',year:'2013',award:'🏆 Academy',quote:'“남의 사랑을 대필하던 남자가 목소리 하나에 자기 연애의 빈칸을 내주는 작품.”',tags:['외로움','인간과 비인간','친밀감','상실'],score:88,posterUrl:'https://image.tmdb.org/t/p/w500/tK1ybNdv4A3zuJkpvVKrslvAhEN.jpg',poster:'poster-her',posterText:'A SPIKE JONZE<br><b>HER</b>'}
@@ -260,7 +271,7 @@ const hiddenRecommendations = new Set();
 let recentTitles=[];
 const availableRecommendation = work => !recentTitles.some(title=>referenceKey(title)===referenceKey(work.title)) && !archive.includes(work.id) && !hiddenRecommendations.has(referenceKey(work.title));
 function loadWorkReferences() {
-  return workReferencesJob ||= fetch('/work-reference.json?v=13')
+  return workReferencesJob ||= fetch('/work-reference.json?v=14')
     .then(response => response.ok ? response.json() : Promise.reject())
     .then(items => Array.isArray(items) ? items : [])
     .catch(() => { workReferencesJob = null; return []; });
@@ -490,36 +501,46 @@ function saveWorkLocation(replace){
 }
 async function restoreWorkLocation(){
   const turn=++navigationTurn;
-  const params=new URLSearchParams(location.search),id=params.get('work')||'evangelion';
+  const params=new URLSearchParams(location.search),requestedId=params.get('work')||'evangelion';
   const title=params.get('title'),media=params.get('media'),year=params.get('year');
   const mode=Array.from(document.querySelectorAll('#modeTabs button')).find(b=>b.dataset.mode===params.get('mode'))?.dataset.mode||'deep';
   const state=history.state||{};
   if(!document.querySelector('#archiveView').hidden)showView('discover');
-  if(!Object.hasOwn(works,id)&&title&&title.length<=500){
+  const matches=w=>(!media||cardMedia(w)===media)&&(!year||Number(w.year)===Number(year))&&
+    (!title||[w.title,w.originalTitle,...(w.aliases||[])].some(name=>name&&referenceKey(name)===referenceKey(title)));
+  // A link may select an existing entry; only validated records supply a registration key.
+  let workId=Object.keys(works).find(key=>key===requestedId);
+  if(!workId&&requestedId.length<=500&&(!title||title.length<=500)){
     const saved=state.work;
-    if(saved?.id===id&&saved.title===title&&cardMedia(saved)===media&&String(saved.year||'')===(year||'')){
-      works[id]=saved;
-      return selectWork(id,{restore:{mode,recent:state.recent},origin:state.origin});
+    if(saved?.id===requestedId&&saved.title===title&&cardMedia(saved)===media&&String(saved.year||'')===(year||'')){
+      works[saved.id]=saved;
+      return selectWork(saved.id,{restore:{mode,recent:state.recent},origin:state.origin});
     }
-    const matches=w=>w.mediaType===media&&referenceKey(w.title)===referenceKey(title)&&(!year||Number(w.year)===Number(year));
-    const refs=(await loadWorkReferences()).filter(w=>matches(w)&&w.posterUrl).map(localReference);
-    let match=refs.find(w=>w.id===id);
-    if(!match){
+    // Fresh links lack history.state. Resolve only an exact ID or a documented provider alias.
+    // Never silently replace a missing ID with another work from the same title and year.
+    const refs=(await loadWorkReferences()).filter(w=>w.posterUrl&&matches(w)).map(localReference);
+    if(turn!==navigationTurn)return;
+    const exact=refs.filter(w=>w.id===requestedId||w.providerId===requestedId);
+    let match=null;
+    if(exact.length===1){
+      const record=exact[0];
+      match=record.id===requestedId?record:{...record,id:record.providerId};
+    }
+    if(!match&&title&&media){
       try{
         const response=await fetch('/api/search?q='+encodeURIComponent(title));
-        const items=(await response.json()).items||[];
-        match=items.find(w=>w.id===id&&matches(w));
+        const items=response.ok?(await response.json()).items||[]:[];
+        match=items.find(w=>w.id===requestedId&&matches(w));
       }catch{}
     }
     if(turn!==navigationTurn)return;
-    if(match)works[match.id]=match;
-    else if(refs.length===1&&year){
-      const ref=refs[0];works[ref.id]=ref;
-      return selectWork(ref.id,{restore:{mode,recent:state.recent},origin:state.origin});
+    if(match){
+      workId=match.id;
+      works[match.id]=match;
     }
   }
   if(turn!==navigationTurn)return;
-  if(!Object.hasOwn(works,id)){
+  if(!workId||(params.has('work')&&!matches(works[workId]))){
     toast('해당 작품을 찾지 못했습니다. 제목을 다시 검색해 주세요.');
     renderWork();return;
   }
@@ -529,7 +550,7 @@ async function restoreWorkLocation(){
     if(current==='evangelion'){history.replaceState(null,'',home);document.title='취향 성좌';scrollTo(0,0)}
     return;
   }
-  await selectWork(id,{restore:{mode,recent:state.recent},origin:state.origin});
+  await selectWork(workId,{restore:{mode,recent:state.recent},origin:state.origin});
 }
 window.addEventListener('popstate',restoreWorkLocation);
 
@@ -545,40 +566,57 @@ $('#recommendations').onclick=e=>{const feedback=e.target.closest('[data-feedbac
 $$('[data-work]').forEach(b=>b.onclick=()=>selectWork(b.dataset.work));$$('[data-view]').forEach(b=>b.onclick=()=>showView(b.dataset.view));$('#saveBtn').onclick=save;$('#reportMetadataBtn').onclick=()=>openMetadataReport();$('#metadataProvenance').onclick=e=>{const button=e.target.closest('[data-metadata-missing]');if(button)openMetadataReport(button.dataset.metadataMissing)};$('#metadataReportForm').onsubmit=e=>{e.preventDefault();submitMetadataReport()};
 $('#saveForm').onsubmit=e=>{e.preventDefault();submitSave()};
 const searchCache=new Map();
+let partialQuery=null;
 function paintSearch(data){
   const focused=document.activeElement?.dataset.result;
   data.items.forEach(w=>works[w.id]={...w,...works[w.id]});$('#searchResults').innerHTML=data.items.map(w=>{const poster=safeUrl(w.posterUrl);return`<button class="search-result" role="option" data-result="${esc(w.id)}"><span class="result-thumb" ${poster?`style="background-image:url('${esc(poster)}')"`:''}></span><span><strong>${esc(w.title)}<em class="provider-pill">${esc(w.source)}</em></strong><small>${esc(w.mediaType)} · ${esc(w.year||'연도 미상')} · ${esc(w.creator)}</small></span></button>`}).join('')||'<div class="search-message">검색 결과가 없습니다. 다른 제목으로 찾아보세요.</div>';
   if(focused)Array.from(document.querySelectorAll('[data-result]')).find(b=>b.dataset.result===focused)?.focus({preventScroll:true});
+  partialQuery=data.partial?$('#searchInput').value.trim():null;
+  if(data.partial){
+    $('#sourceStatus').className='source-status partial';
+    $('#sourceStatus').textContent='일부 검색처에서 응답하지 않았어요. 검색창에서 Enter를 누르면 더 오래 기다려요.';
+    if(!data.items.length)$('#searchResults').innerHTML='<div class="search-message">아직 결과가 없어요. Enter로 다시 찾아보세요.</div>';
+    return;
+  }
   const active=Object.entries(data.sources).filter(([,v])=>v==='ok').map(([k])=>k),waiting=Object.entries(data.sources).filter(([,v])=>v==='needs_key').map(([k])=>k);$('#sourceStatus').className='source-status '+(waiting.length?'partial':'');$('#sourceStatus').innerHTML=`<span class="live-dot"></span> ${esc(active.join(' · '))} 실시간 연결${waiting.length?` · ${esc(waiting.join(' · '))} 키 등록 대기`:''}`;
 }
-$('#searchInput').oninput=async e=>{
+$('#searchInput').oninput=e=>runSearch(e);
+$('#searchInput').onkeydown=e=>{
+  if(e.key==='Enter'&&!e.isComposing&&partialQuery===e.target.value.trim()){
+    e.preventDefault();runSearch(e,true);
+  }
+};
+async function runSearch(e,full=false){
+  partialQuery=null;
   const q=e.target.value.trim(),key=referenceKey(q);
   clearTimeout(searchTimer);searchController?.abort();
   if(!key){setSearchOpen(false);return}
   const controller=searchController=new AbortController();
   setSearchOpen(true);
-  const cached=searchCache.get(q);
+  const cached=!full&&searchCache.get(q);
   if(cached&&Date.now()-cached.at<120000){paintSearch(cached.data);return}
   $('#searchResults').innerHTML='<div class="search-message">영화·책·애니를 함께 찾고 있어요…</div>';
   $('#sourceStatus').className='source-status loading';
+  $('#sourceStatus').textContent=full?'전체 검색처의 응답을 기다리고 있어요…':'검색 중…';
   let preview=false,finished=false;
   void loadWorkReferences().then(refs=>{
     if(controller.signal.aborted||finished)return;
     const items=refs.filter(w=>w.posterUrl&&w.year&&[w.title,w.originalTitle,...(w.aliases||[])].some(t=>referenceKey(t)===key)).map(localReference);
-    if(items.length){preview=true;paintSearch({items,sources:{'검수 카탈로그':'ok'}})}
+    if(items.length){preview=items;paintSearch({items,sources:{'검수 카탈로그':'ok'}})}
   });
   searchTimer=setTimeout(async()=>{
     try{
-      const r=await fetch('/api/search?q='+encodeURIComponent(q),{signal:controller.signal});
+      const r=await fetch('/api/search?q='+encodeURIComponent(q)+(full?'&full=1':''),{signal:controller.signal});
       if(!r.ok)throw new Error('search');
       const data=await r.json();
       if(controller.signal.aborted)return;
       finished=true;
-      if(data.items.length){
+      if(data.items.length&&!data.partial){
         if(searchCache.size>=30)searchCache.delete(searchCache.keys().next().value);
         searchCache.set(q,{at:Date.now(),data});
       }
       if(!preview||data.items.length)paintSearch(data);
+      else if(data.partial)paintSearch({...data,items:preview});
     }catch(err){
       if(controller.signal.aborted||preview)return;
       $('#searchResults').innerHTML='<div class="search-message">검색 서비스에 잠시 연결할 수 없습니다. 다시 시도해 주세요.</div>';

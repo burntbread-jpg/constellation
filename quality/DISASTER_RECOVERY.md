@@ -41,3 +41,30 @@
 - 복구 검증이 실패하면 쓰기를 재개하지 않고 직전 정상 Sites 버전과 더 이른 DB 복구 지점으로 되돌린다.
 - 논리 백업은 원본 보존용이며 운영 DB에 직접 수동 편집하지 않는다. 불일치가 있으면 격리 환경에서 원인을 확인한다.
 - 사고가 끝나면 실제 RPO/RTO, 손실 범위, 수행한 명령, 후속 조치를 기록한다.
+
+## 논리 백업 v2 검증과 격리 복원 훈련
+
+- v2는 압축된 파일 **바이트**의 SHA-256을 기록한다. 각 테이블을 기본키 순으로 넘겨 받으며, 서버가 1,000행 미만으로 잘라 보내도 전체 건수까지 계속 읽는다. 중복 키·페이지 누락·건수 변경 시 내보내기를 중단한다. 테이블 간 단일 시점 스냅샷은 아니므로 쓰기 정지 또는 플랫폼 백업이 여전히 필요하다.
+- 대상은 프로필·작품·아카이브·태그·연결·피드백·일별 추천 지표와 기존 운영 이력 등 15개 테이블이다. 인증 정보, Storage, 실험용 A/B 테이블, 일시적 요청 제한 상태, 스키마·시퀀스 자체는 포함하지 않는다. 전체 복구는 검증된 플랫폼 백업을 기준으로 한다.
+- 원본과 별도 보관한 신뢰 가능한 체크섬의 사본을 압축 파일과 같은 이름에 .sha256을 붙여 옆에 둔다. 아래 명령은 DB나 키 없이 압축 파일, 테이블 목록·행 수·테이블별 해시를 검사한다. 서명이나 출처 검증을 대신하지 않는다.
+- v1의 파일 해시는 실제 압축 바이트가 아니라 Buffer를 JSON으로 직렬화한 값이었다. v2 검증기로 v1을 통과시키거나 기존 해시를 덮어쓰지 않는다. 이전 백업은 원본을 보존하고 격리된 별도 검증 대상으로 취급한다. 브라우저용 개인 아카이브 JSON은 계속 v1이다.
+
+~~~sh
+node scripts/export-supabase-backup.mjs --verify /secure/path/backup.json.gz
+node --test tests/recovery.test.mjs
+~~~
+
+### PostgreSQL 격리 연습 (운영 접속 없음)
+
+저장소 루트에서 실행한다. 훈련 도구는 임시 폴더에만 설치한다. 운영 주소와 키, 실데이터나 기존 백업 파일을 사용하지 않는다.
+
+~~~sh
+dr_dir=$(mktemp -d)
+cp scripts/drill-recovery.mjs scripts/export-supabase-backup.mjs "$dr_dir/"
+npm install --prefix "$dr_dir" --ignore-scripts --no-package-lock --no-save @electric-sql/pglite@0.6.3 @electric-sql/pglite-pgvector@0.1.3
+node "$dr_dir/drill-recovery.mjs"
+~~~
+
+서로 독립된 메모리 PostgreSQL 두 개에 저장소의 schema.sql과 pgvector를 적용한다(pg_cron만 제외). 첫 DB의 합성 8행을 한 행씩 나누어 읽는 모의 REST 응답에서 백업을 만들고 두 번째 DB에 복원한다. 15개 테이블(데이터가 있는 테이블 7개)의 행이 원본과 같고, 벡터 거리 0, 무효 외래 키 거부, 손상 파일 거부가 모두 확인되어야 통과다. 실행 뒤 임시 도구 폴더를 정리한다. 이 시간은 운영 RTO나 플랫폼 PITR 성공을 뜻하지 않는다.
+
+브라우저 경로는 별도 테스트인 tests/e2e/archive-recovery.spec.mjs에서 합성 작품 JSON 내보내기, 비어 있는 목록에서 잘못된 파일 거부, 별점·감상 복원을 확인한다. 실사용 분석은 quality/RECOMMENDATION_FUNNEL.md에 따라 live만 계산하며, 표본이 없는 날의 전환율을 0%로 간주하지 않는다.
