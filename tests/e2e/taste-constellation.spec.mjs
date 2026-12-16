@@ -697,3 +697,23 @@ test('verified film to recommended book survives save and reload without countin
   await activate(page.locator('[data-view="archive"]'));
   await expect(page.locator('#archiveLibrary')).toContainText('클라라와 태양');
 });
+
+test('historical deep links resolve corrected years and provider aliases without changing editions', async ({page}) => {
+  for(const [work, title, media, year, id, expected] of [
+    ['wikipedia:4064062','공각기동대 THE GHOST IN THE SHELL','ANIME','','wikipedia:4064062','2026'],
+    ['wikidata:Q24040912','시간을 달리는 소녀 (드라마)','TV','1972','tmdb:tv:300593','1972'],
+    ['googlebooks:vgWFEQAAQBAJ','구조의 변신을 추구하는 폴리매스','BOOK','2025','googlebooks:vgWFEQAAQBAJ','2025']
+  ]) {
+    const params=new URLSearchParams({work,title,media});
+    if(year)params.set('year',year);
+    await page.goto('/?'+params);
+    await expect(page.locator('#workTitle')).toHaveText(title);
+    await expect.poll(()=>new URL(page.url()).searchParams.get('work')).toBe(id);
+    await expect.poll(()=>new URL(page.url()).searchParams.get('year')).toBe(expected);
+    await page.reload();
+    await expect(page.locator('#workTitle')).toHaveText(title);
+    expect(new URL(page.url()).searchParams.get('work')).toBe(id);
+  }
+  await page.goto('/?work=wikidata%3AQ24040912&media=TV&year=2016&title='+encodeURIComponent('시간을 달리는 소녀 (드라마)'));
+  await expect(page.locator('#workTitle')).not.toHaveText('시간을 달리는 소녀 (드라마)');
+});
