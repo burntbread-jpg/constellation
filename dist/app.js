@@ -1,3 +1,4 @@
+let instantReferences = [{"title":"Her","mediaType":"FILM","year":2013,"creator":"스파이크 존즈","posterUrl":"https://image.tmdb.org/t/p/original/tK1ybNdv4A3zuJkpvVKrslvAhEN.jpg","aliases":["그녀"],"editorialIntro":"남의 사랑을 대필하던 남자가 목소리 하나에 자기 연애의 빈칸을 내주는 작품."},{"title":"컨택트","mediaType":"FILM","year":2016,"creator":"드니 빌뇌브","posterUrl":"https://image.tmdb.org/t/p/original/yHEMUTIYZFHN3jjkKmTFrvhj64a.jpg","aliases":["Arrival"],"editorialIntro":"말이 통하지 않는 외계인 앞에서 인류의 첫 무기가 질문이 되는 작품."},{"title":"기생충","mediaType":"FILM","year":2019,"creator":"봉준호","posterUrl":"https://image.tmdb.org/t/p/original/jjHccoFjbqlfr4VGLVLT7yek0Xn.jpg","aliases":["Parasite"],"editorialIntro":"한 집의 잔디를 적신 비가 다른 집의 안방을 삼키는 작품."},{"title":"신세기 에반게리온","mediaType":"ANIME","year":1995,"creator":"안노 히데아키","posterUrl":"https://image.tmdb.org/t/p/original/k3NQ7gVfnNPWbdCgg0x0Tv8CNNN.jpg","aliases":["에반게리온","Neon Genesis Evangelion","新世紀エヴァンゲリオン"],"editorialIntro":"고슴도치의 딜레마를 세계의 종말까지 밀어붙인 작품."}];
 const AUTH_STORAGE_KEY='taste-constellation.supabase-session.v1';
 const nativeFetch=window.fetch.bind(window);
 let authConfig=null,authSession=null,authUser=null,authReadyPromise=null;
@@ -109,6 +110,22 @@ function hasWorkRecognition(work) {
   return Boolean(work.recognition?.length || work.wikidata?.awards?.some(award =>
     award.canonical || award.tier === 'top' || work.wikidata.catalogVersion === 2));
 }
+
+// Keep exact title, season and media matching the same before and after network results.
+const searchMediaLabels = {영화:'FILM', 소설:'BOOK', 책:'BOOK', 애니:'ANIME', 애니메이션:'ANIME', 만화:'MANGA'};
+const seasonSuffix = /(?:시즌\s*(\d+)|(\d+)\s*기|season\s*(\d+)|第\s*(\d+)\s*期)$/iu;
+function reviewedTitleKey(title) {
+  return referenceKey(String(title || '').trim().replace(seasonSuffix, (_, ko, term, en, ja) => '시즌' + (ko || term || en || ja)));
+}
+
+function reviewedQuery(query, exactCatalogTitles) {
+  const qualifier = !exactCatalogTitles.has(referenceKey(query)) &&
+    query.match(/(?:\s+|\s*\()(영화|소설|책|애니메이션|애니|만화)\)?$/u);
+  const q = qualifier ? query.slice(0, qualifier.index).trim() : query;
+  const mediaType = qualifier ? searchMediaLabels[qualifier[1]] : null;
+  const key = reviewedTitleKey(q);
+  return {q, mediaType, key};
+}
 // Lookup keys can come from provider records, so this registry has no inherited properties.
 const works={
  __proto__:null,
@@ -129,7 +146,19 @@ const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=value=>String(value??'').replace(/[&<>'"]/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[ch]));
 const attr=value=>encodeURIComponent(String(value??''));
 const safeUrl=value=>{if(!value)return'';try{const u=new URL(String(value),location.origin);return u.protocol==='http:'||u.protocol==='https:'?u.href:''}catch{return''}};
-function setSearchOpen(open){$('#searchResults').hidden=!open;$('#searchInput').setAttribute('aria-expanded',String(open))}
+function setSearchOpen(open){
+  $('#searchResults').hidden=!open;
+  $('#searchInput').setAttribute('aria-expanded',String(open));
+  if(!open&&searchController){
+    clearTimeout(searchTimer);
+    searchController.abort();
+    searchController=null;
+    partialQuery=null;
+    $('#searchResults').replaceChildren();
+    $('#sourceStatus').className='source-status';
+    $('#sourceStatus').textContent='검수한 작품은 바로 표시하고 다른 결과를 이어서 찾아요.';
+  }
+}
 function updateConnectionStatus(){const status=$('#connectionStatus');if(!status)return;status.hidden=navigator.onLine;document.documentElement.classList.toggle('is-offline',!navigator.onLine)}
 async function installApp(){if(!installPrompt){toast('공유 버튼을 누른 뒤 ‘홈 화면에 추가’를 선택하세요.');return}const prompt=installPrompt;installPrompt=null;$('#installApp').hidden=true;await prompt.prompt();const choice=await prompt.userChoice;if(choice.outcome==='accepted')toast('취향 성좌를 홈 화면에 설치했어요.')}
 function enableAppShell(){const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true,isIos=/iphone|ipad|ipod/i.test(navigator.userAgent);updateConnectionStatus();if(isIos&&!standalone)$('#installApp').hidden=false;addEventListener('online',()=>{updateConnectionStatus();toast('연결이 복구됐어요.')});addEventListener('offline',updateConnectionStatus);addEventListener('beforeinstallprompt',event=>{event.preventDefault();installPrompt=event;$('#installApp').hidden=false});addEventListener('appinstalled',()=>{installPrompt=null;$('#installApp').hidden=true});$('#installApp').onclick=installApp;if('serviceWorker'in navigator)addEventListener('load',()=>navigator.serviceWorker.register('/service-worker.js').catch(()=>{}))}
@@ -266,12 +295,16 @@ function paintDetailPoster(w, poster) {
 function paintPoster(w){const p=$('#workPoster'),poster=safeUrl(w.posterUrl);paintDetailPoster(w,poster);p.className='poster '+(poster?'poster-live':(w.poster||'poster-live'));p.style.backgroundImage=poster?`linear-gradient(0deg,rgba(8,10,14,.36),rgba(8,10,14,.02)),url("${poster}")`:'';p.innerHTML=poster?`<span></span><i>${esc(w.year||'')}</i>`:`<span>${esc(w.posterText||w.title)}</span><i>${esc(w.year||'')}</i>`;p.title=w.artwork?.selection||'';p.setAttribute('aria-label',poster?`${w.title} 대표 이미지. ${w.artwork?.selection||'공식 데이터 제공처 이미지'}`:`${w.title} 이미지 준비 중`)}
 function renderWork(){$('#saveAuthCard').hidden=true;const w=works[current];paintPoster(w);$('#workType').textContent=w.type||w.mediaType;$('#workYear').textContent=w.year||'연도 확인 중';paintBridgeContext(w);paintPublishers(w);paintMetadataProvenance(w);const source=$('#workSource');source.textContent=w.source||'';source.hidden=!w.source;$('#workTitle').textContent=w.title;$('#workCreator').textContent=w.creator;const intro=w.quote||(!isGenericEditorial(w.editorialIntro)&&w.editorialIntro),quote=$('#workQuote');quote.textContent=intro?`“${intro.replace(/^[“"]|[”"]$/g,'')}”`:w.description?'줄거리 · '+w.description.slice(0,180):'';quote.hidden=!quote.textContent;delete quote.dataset.editorialEngine;const dna=w.analysis?.tags?.map(t=>t.tag)||w.tags||[];$('#tasteTags').innerHTML=(dna.length?dna:['Taste DNA 분석 전']).map(t=>`<span class="tag">#${esc(t)}</span>`).join('');$('#saveBtn').classList.toggle('saved',archive.includes(current));$('#saveBtn').innerHTML=archive.includes(current)?'<span>✓</span> 내 성좌에서 빼기':'<span>＋</span> 내 성좌에 담기';renderRecs();loadArtwork(current,w);loadCulturalContext(current,w);loadBookPublishers(current,w);loadMetadataProvenance(current,w);loadEditorialIntro(current,w);resolveWorkMetadata(current,w)}
 async function batchMetadataRepair(){const button=$('#metadataQualityBatch'),selected=metadataQualityItems.filter(item=>metadataQualitySelected.has(item.work.id)).slice(0,10);if(!selected.length)return;if(!confirm(`선택한 ${selected.length}개 작품의 누락 정보를 조사해 검수 대기에 등록할까요? 작품 정보는 자동 변경되지 않습니다.`))return;button.disabled=true;button.textContent='무료 데이터 조사 중…';let submitted=0,skipped=0;try{for(const entry of selected){const w=entry.work,r=await fetch(`/api/search?q=${encodeURIComponent(w.originalTitle||w.title||'')}`),data=await r.json();if(!r.ok){skipped++;continue}const best=(data.items||[]).map(item=>({item,assessment:scoreMetadataCandidate(item,w)})).sort((a,b)=>b.assessment.score-a.assessment.score)[0];if(!best||best.assessment.score<55){skipped++;continue}let usedOther=false;for(const field of entry.missing){if(submitted>=20)break;const issue={year:'year',creator:'creator',poster:'poster',media_type:'media_type',intro:'other',source:'other'}[field]||'other';if(issue==='other'&&usedOther)continue;const value=metadataCandidateValue(best.item,field);if(value===null||value===undefined||String(value).trim()==='')continue;if(issue==='other')usedOther=true;const response=await fetch('/api/metadata-reports',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({work:{...w,id:w.id},issueType:issue,suggestedValue:String(value),evidenceType:'authority_database',sourceUrl:metadataCandidateUrl(best.item),note:`${best.item.source||'무료 메타데이터'} 일괄 보강 후보 · 작품 일치 참고 점수 ${best.assessment.score}점. 원문 확인 후 승인해 주세요.`})});if(response.ok)submitted++;else skipped++}}metadataQualitySelected.clear();renderMetadataQuality();await loadMetadataReviewQueue();toast(`${submitted}건을 검수 대기에 등록했어요.${skipped?` ${skipped}건은 근거 부족으로 건너뛰었습니다.`:''}`)}catch{toast('일괄 보강 중 일부 데이터를 불러오지 못했습니다.')}finally{button.textContent='선택 작품 일괄 보강';paintMetadataQualitySelection()}}
+const instantJob=fetch('/search-catalog.json?v=1')
+  .then(r=>r.ok?r.json():Promise.reject())
+  .then(refs=>instantReferences=Array.isArray(refs)&&refs.length?refs:instantReferences)
+  .catch(()=>loadWorkReferences().then(refs=>instantReferences=refs.length?refs.filter(w=>w.posterUrl&&w.year):instantReferences));
 let workReferencesJob;
 const hiddenRecommendations = new Set();
 let recentTitles=[];
 const availableRecommendation = work => !recentTitles.some(title=>referenceKey(title)===referenceKey(work.title)) && !archive.includes(work.id) && !hiddenRecommendations.has(referenceKey(work.title));
 function loadWorkReferences() {
-  return workReferencesJob ||= fetch('/work-reference.json?v=14')
+  return workReferencesJob ||= fetch('/work-reference.json?v=15')
     .then(response => response.ok ? response.json() : Promise.reject())
     .then(items => Array.isArray(items) ? items : [])
     .catch(() => { workReferencesJob = null; return []; });
@@ -353,7 +386,7 @@ async function renderRecs(){
   box.innerHTML='<p class="recommendation-loading">작품을 찾는 중…</p>';
   let curated=[];
   try {
-    curated=scope==='featured'&&recs[selected]?reviewedConnections(selected,selectedMode,await loadWorkReferences()):[];
+    curated=scope==='featured'&&recs[selected]?reviewedConnections(selected,selectedMode,await instantJob):[];
     if(controller.signal.aborted || selected!==current || selectedMode!==mode)return;
     if(curated.length>=3){recommendationCache.set(key,curated);paintRecommendations(curated);return;}
     if(curated.length)paintRecommendations(curated);
@@ -396,10 +429,31 @@ async function sendRecommendationFeedback(button){const value=Number(button.data
 async function selectWork(id,{scrollToDetails=true,origin=null,restore=null}={}){
   if(!Object.hasOwn(works,id))return;
   const turn=++navigationTurn;
-  searchController?.abort();clearTimeout(searchTimer);setSearchOpen(false);
+  setSearchOpen(false);
   if(restore)recentTitles=restore.recent||[];
   else if(id!==current)recentTitles=origin||!scrollToDetails?[...recentTitles,works[current].title].slice(-10):[];
-  arrival=origin;current=id;mode=restore?.mode||'deep';$$('#modeTabs button').forEach(b=>{const active=b.dataset.mode===mode;b.classList.toggle('active',active);b.setAttribute('aria-selected',String(active))});works[id]=withWorkReference(works[id],await loadWorkReferences());if(current!==id||turn!==navigationTurn)return;renderWork();saveWorkLocation(!!restore);$('#searchResults').hidden=true;$('#searchInput').value='';if(scrollToDetails)$('#workSection').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})}
+  arrival=origin;
+  current=id;
+  mode=restore?.mode||'deep';
+  $$('#modeTabs button').forEach(b=>{
+    const active=b.dataset.mode===mode;
+    b.classList.toggle('active',active);
+    b.setAttribute('aria-selected',String(active));
+  });
+  const reviewed=withWorkReference(works[id],instantReferences);
+  if(reviewed.reviewedPosterUrl)works[id]=reviewed;
+  else{
+    const refs=await loadWorkReferences();
+    if(current!==id||turn!==navigationTurn)return;
+    works[id]=withWorkReference(works[id],refs);
+  }
+  renderWork();
+  saveWorkLocation(!!restore);
+  $('#searchInput').value='';
+  if(scrollToDetails)$('#workSection').scrollIntoView({
+    behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'
+  });
+}
 function toast(msg){const t=$('#toast');clearTimeout(toastTimer);t.textContent=msg;t.classList.add('show');toastTimer=setTimeout(()=>t.classList.remove('show'),2200)}
 function paintPreferenceSignals(){const box=$('#preferenceSignals');if(!box)return;const tags=tasteProfile.learnedTags||[];box.innerHTML=tags.length?`<div class="preference-title"><span>추천에서 학습한 취향</span><small>${Number(tasteProfile.feedbackCount)||0}개의 반응</small></div><div class="preference-tags">${tags.map(item=>`<span class="${item.sentiment==='more'?'more':'less'}">${item.sentiment==='more'?'＋':'−'} #${esc(item.tag)}</span>`).join('')}</div>`:'<p>추천에 반응하면 개인화된 취향 신호가 여기에 쌓입니다.</p>'}
 function paintBridgeWork(){const box=$('#bridgeWork');if(!box)return;const items=archive.filter(id=>works[id]);if(!items.length){box.innerHTML='<p>작품을 저장하면 성좌의 핵심 다리를 분석합니다.</p>';return}const ranked=items.map(id=>{const graphLinks=connectionGraph.filter(edge=>edge.fromWorkId===id||edge.id===id).length,vectorLinks=similarityEdges.filter(edge=>edge.sourceId===id||edge.targetId===id).length,profile=bridgeProfile(works[id]);return{id,profile,links:graphLinks+vectorLinks,total:profile.score+(graphLinks+vectorLinks)*4}}).sort((a,b)=>b.total-a.total),best=ranked[0],w=works[best.id];box.innerHTML=`<div class="bridge-work-title"><span>성좌의 핵심 다리</span><strong>${best.profile.score}</strong></div><h4>${esc(w.title)}</h4><p>${esc(best.profile.context)}</p><small>${best.links}개의 성좌 연결 · ${best.profile.awards.length?best.profile.awards.map(esc).join(' · '):'메타데이터 기반 분석'}</small>`}
@@ -500,6 +554,8 @@ function saveWorkLocation(replace){
   document.title=work.title+' · 취향 성좌';
 }
 async function restoreWorkLocation(){
+  setSearchOpen(false);
+  $('#searchInput').value='';
   const turn=++navigationTurn;
   const params=new URLSearchParams(location.search),requestedId=params.get('work')||'evangelion';
   const title=params.get('title'),media=params.get('media'),year=params.get('year');
@@ -518,9 +574,13 @@ async function restoreWorkLocation(){
     }
     // Fresh links lack history.state. Resolve only an exact ID or a documented provider alias.
     // Never silently replace a missing ID with another work from the same title and year.
-    const refs=(await loadWorkReferences()).filter(w=>w.posterUrl&&matches(w)).map(localReference);
+    const byIdentity=references=>references.filter(w=>w.posterUrl&&matches(w)).map(localReference)
+      .filter(w=>w.id===requestedId||w.providerId===requestedId);
+    let exact=byIdentity(instantReferences);
+    if(!exact.length)exact=byIdentity(await instantJob);
+    // A previously shared work may have a cover, but still lack a verified credit or review.
+    if(!exact.length)exact=byIdentity(await loadWorkReferences());
     if(turn!==navigationTurn)return;
-    const exact=refs.filter(w=>w.id===requestedId||w.providerId===requestedId);
     let match=null;
     if(exact.length===1){
       const record=exact[0];
@@ -567,67 +627,157 @@ $$('[data-work]').forEach(b=>b.onclick=()=>selectWork(b.dataset.work));$$('[data
 $('#saveForm').onsubmit=e=>{e.preventDefault();submitSave()};
 const searchCache=new Map();
 let partialQuery=null;
-function paintSearch(data){
-  const focused=document.activeElement?.dataset.result;
-  data.items.forEach(w=>works[w.id]={...w,...works[w.id]});$('#searchResults').innerHTML=data.items.map(w=>{const poster=safeUrl(w.posterUrl);return`<button class="search-result" role="option" data-result="${esc(w.id)}"><span class="result-thumb" ${poster?`style="background-image:url('${esc(poster)}')"`:''}></span><span><strong>${esc(w.title)}<em class="provider-pill">${esc(w.source)}</em></strong><small>${esc(w.mediaType)} · ${esc(w.year||'연도 미상')} · ${esc(w.creator)}</small></span></button>`}).join('')||'<div class="search-message">검색 결과가 없습니다. 다른 제목으로 찾아보세요.</div>';
-  if(focused)Array.from(document.querySelectorAll('[data-result]')).find(b=>b.dataset.result===focused)?.focus({preventScroll:true});
-  partialQuery=data.partial?$('#searchInput').value.trim():null;
-  if(data.partial){
-    $('#sourceStatus').className='source-status partial';
-    $('#sourceStatus').textContent='일부 검색처에서 응답하지 않았어요. 검색창에서 Enter를 누르면 더 오래 기다려요.';
-    if(!data.items.length)$('#searchResults').innerHTML='<div class="search-message">아직 결과가 없어요. Enter로 다시 찾아보세요.</div>';
-    return;
-  }
-  const active=Object.entries(data.sources).filter(([,v])=>v==='ok').map(([k])=>k),waiting=Object.entries(data.sources).filter(([,v])=>v==='needs_key').map(([k])=>k);$('#sourceStatus').className='source-status '+(waiting.length?'partial':'');$('#sourceStatus').innerHTML=`<span class="live-dot"></span> ${esc(active.join(' · '))} 실시간 연결${waiting.length?` · ${esc(waiting.join(' · '))} 키 등록 대기`:''}`;
+function previewFor(query){
+  const {key,mediaType}=reviewedQuery(query,new Set(instantReferences.map(w=>referenceKey(w.title))));
+  return instantReferences.filter(w=>(!mediaType||mediaType===w.mediaType)&&
+    [w.title,w.originalTitle,...(w.aliases||[])].some(t=>key&&reviewedTitleKey(t)===key)).map(localReference);
 }
-$('#searchInput').oninput=e=>runSearch(e);
+function sameSearchOption(a,b){
+  if(a.id===b.id||a.providerId===b.id||b.providerId===a.id)return true;
+  if(a.mediaType!==b.mediaType||!a.year||Number(a.year)!==Number(b.year))return false;
+  // A remake, a numbered sequel or another writer's book must not inherit this row.
+  if(referenceKey(a.title)!==referenceKey(b.title))return false;
+  const left=referenceKey(a.creator),right=referenceKey(b.creator);
+  return left===right||(!['BOOK','MANGA'].includes(a.mediaType)&&(missingCreator(left)||missingCreator(right)));
+}
+function mergeSearch(preview,data){
+  const items=preview.map(work=>({...data.items.find(item=>sameSearchOption(work,item)),...work}));
+  const ids=new Set(items.map(work=>work.id));
+  for(const item of data.items){
+    if(item?.id&&item.title&&!ids.has(item.id)&&!preview.some(work=>sameSearchOption(work,item))){
+      items.push(item);
+      ids.add(item.id);
+    }
+  }
+  const sources={...data.sources};
+  if(preview.length)sources['검수 카탈로그']='ok';
+  return {...data,items:items.slice(0,18),sources};
+}
+function addSearchOption(work){
+  const option=document.createElement('button');
+  option.type='button';
+  option.className='search-result';
+  option.setAttribute('role','option');
+  option.dataset.result=work.id;
+  option.innerHTML='<span class="result-thumb"></span><span><strong></strong><small></small></span>';
+  // A 36 px search thumbnail should never request a full-size TMDB poster.
+  const poster=safeUrl(work.posterUrl).replace(/^https:\/\/image\.tmdb\.org\/t\/p\/(original|w\d+)\//,'https://image.tmdb.org/t/p/w92/');
+  if(poster)option.firstElementChild.style.backgroundImage='url('+JSON.stringify(poster)+')';
+  const label=option.querySelector('strong');
+  label.textContent=work.title;
+  if(work.source){
+    const source=document.createElement('em');
+    source.className='provider-pill';
+    source.textContent=work.source;
+    label.append(source);
+  }
+  option.querySelector('small').textContent=[work.mediaType,work.year||'연도 미상',work.creator].filter(Boolean).join(' · ');
+  $('#searchResults').append(option);
+}
+function paintSearch(data,{pending=false,full=false}={}){
+  const list=$('#searchResults'),status=$('#sourceStatus');
+  list.querySelector('.search-message')?.remove();
+  // The first rows are stable even between pointerdown and click, or while using the keyboard.
+  const visible=new Set([...list.querySelectorAll('[data-result]')].map(option=>option.dataset.result));
+  for(const work of data.items){
+    if(typeof work.id!=='string'||!work.id||['__proto__','constructor','prototype'].includes(work.id))continue;
+    works[work.id]={...work,...works[work.id]};
+    if(!visible.has(work.id))addSearchOption(work);
+  }
+  partialQuery=data.partial?$('#searchInput').value.trim():null;
+  const active=Object.keys(data.sources).filter(key=>data.sources[key]==='ok');
+  let message='';
+  status.className='source-status';
+  if(pending){
+    status.classList.add('loading');
+    message=data.items.length?'검수한 작품을 먼저 표시했어요. 다른 결과도 찾는 중…'
+      :full?'전체 검색처의 응답을 기다리고 있어요…':'영화·책·애니를 함께 찾고 있어요…';
+    status.textContent=message;
+  }else if(data.partial){
+    status.classList.add('partial');
+    const note=data.failed?'검색 서비스에 연결하지 못했어요.':'일부 검색처에서 응답하지 않았어요.';
+    status.textContent=note+' 검색창에서 Enter로 다시 시도할 수 있어요.';
+    message=note+' 다시 검색하기';
+  }else{
+    status.textContent=active.length?active.join(' · ')+' 검색 완료':'검색 완료';
+    if(!data.items.length)message='검색 결과가 없습니다. 다른 제목으로 찾아보세요.';
+  }
+  if(message){
+    const note=document.createElement(data.partial?'button':'div');
+    note.className='search-message';
+    note.textContent=message;
+    if(data.partial){
+      note.type='button';
+      note.setAttribute('role','option');
+      note.classList.add('search-result');
+      note.dataset.retrySearch='';
+    }else note.setAttribute('role','presentation');
+    list.append(note);
+  }
+}
+$('#searchInput').oninput=e=>runSearch(e.target.value);
+$('#searchInput').onclick=e=>{
+  if($('#searchResults').hidden&&e.target.value.trim())runSearch(e.target.value);
+};
 $('#searchInput').onkeydown=e=>{
   if(e.key==='Enter'&&!e.isComposing&&partialQuery===e.target.value.trim()){
-    e.preventDefault();runSearch(e,true);
+    e.preventDefault();runSearch(e.target.value,true);
   }
 };
-async function runSearch(e,full=false){
-  partialQuery=null;
-  const q=e.target.value.trim(),key=referenceKey(q);
-  clearTimeout(searchTimer);searchController?.abort();
-  if(!key){setSearchOpen(false);return}
+function runSearch(value,full=false){
+  const q=value.trim();
+  setSearchOpen(false);
+  if(!referenceKey(q))return;
   const controller=searchController=new AbortController();
   setSearchOpen(true);
   const cached=!full&&searchCache.get(q);
   if(cached&&Date.now()-cached.at<120000){paintSearch(cached.data);return}
-  $('#searchResults').innerHTML='<div class="search-message">영화·책·애니를 함께 찾고 있어요…</div>';
-  $('#sourceStatus').className='source-status loading';
-  $('#sourceStatus').textContent=full?'전체 검색처의 응답을 기다리고 있어요…':'검색 중…';
-  let preview=false,finished=false;
-  void loadWorkReferences().then(refs=>{
-    if(controller.signal.aborted||finished)return;
-    const items=refs.filter(w=>w.posterUrl&&w.year&&[w.title,w.originalTitle,...(w.aliases||[])].some(t=>referenceKey(t)===key)).map(localReference);
-    if(items.length){preview=items;paintSearch({items,sources:{'검수 카탈로그':'ok'}})}
+  let preview=previewFor(q),result;
+  paintSearch({items:preview,sources:{}},{pending:true,full});
+  if(!preview.length)void instantJob.then(()=>{
+    if(controller!==searchController||result?.items.length)return;
+    preview=previewFor(q);
+    if(preview.length)paintSearch({...result,items:preview,sources:{}},{pending:!result,full});
   });
   searchTimer=setTimeout(async()=>{
+    const timeout=setTimeout(()=>controller.abort(),full?20000:12000);
     try{
       const r=await fetch('/api/search?q='+encodeURIComponent(q)+(full?'&full=1':''),{signal:controller.signal});
       if(!r.ok)throw new Error('search');
       const data=await r.json();
-      if(controller.signal.aborted)return;
-      finished=true;
-      if(data.items.length&&!data.partial){
+      if(controller!==searchController)return;
+      if(!Array.isArray(data?.items)||data.items.some(item=>!item?.id||!item.title))throw new Error('invalid results');
+      const merged=result=mergeSearch(preview,data);
+      if(merged.items.length&&!merged.partial&&data.items.length){
         if(searchCache.size>=30)searchCache.delete(searchCache.keys().next().value);
-        searchCache.set(q,{at:Date.now(),data});
+        searchCache.set(q,{at:Date.now(),data:merged});
       }
-      if(!preview||data.items.length)paintSearch(data);
-      else if(data.partial)paintSearch({...data,items:preview});
-    }catch(err){
-      if(controller.signal.aborted||preview)return;
-      $('#searchResults').innerHTML='<div class="search-message">검색 서비스에 잠시 연결할 수 없습니다. 다시 시도해 주세요.</div>';
-      $('#sourceStatus').className='source-status partial';
-    }
-  },220);
+      paintSearch(merged);
+    }catch{
+      if(controller!==searchController)return;
+      result={items:preview,sources:{},partial:true,failed:true};
+      paintSearch(result);
+    }finally{clearTimeout(timeout)}
+  },full?0:220);
+}
+$('#searchResults').onclick=e=>{
+  const retry=e.target.closest('[data-retry-search]');
+  if(retry){
+    e.stopPropagation();
+    $('#searchInput').focus();
+    runSearch($('#searchInput').value,true);
+    return;
+  }
+  const option=e.target.closest('[data-result]');
+  if(option)void selectWork(option.dataset.result);
 };
-$('#searchResults').onclick=e=>{const b=e.target.closest('[data-result]');if(b){setSearchOpen(false);selectWork(b.dataset.result)}};
-$('#searchResults').onkeydown=e=>{const items=$$('#searchResults [data-result]'),index=items.indexOf(document.activeElement);if(e.key==='ArrowDown'&&items.length){e.preventDefault();items[(index+1)%items.length].focus()}if(e.key==='ArrowUp'&&items.length){e.preventDefault();items[(index-1+items.length)%items.length].focus()}};
+$('#searchResults').onkeydown=e=>{
+  const items=$$('#searchResults [role="option"]'),index=items.indexOf(document.activeElement);
+  if(e.key==='ArrowDown'&&items.length){e.preventDefault();items[(index+1)%items.length].focus()}
+  if(e.key==='ArrowUp'&&items.length){e.preventDefault();items[(index-1+items.length)%items.length].focus()}
+};
 document.addEventListener('click',e=>{const undo=e.target.closest('[data-undo-archive-delete]');if(undo){restoreArchiveItem(pendingArchiveRestore);return}const retry=e.target.closest('[data-retry-archive]');if(retry){retry.disabled=true;retry.textContent='불러오는 중…';loadArchive();return}if(!e.target.closest('.search-wrap'))setSearchOpen(false)});
-document.addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&String(e.key).toLowerCase()==='k'){e.preventDefault();$('#searchInput').focus()}if(e.key==='Escape')setSearchOpen(false);if(e.key==='ArrowDown'&&document.activeElement===$('#searchInput')){const first=$('#searchResults [data-result]');if(first){e.preventDefault();first.focus()}}});
+document.addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&String(e.key).toLowerCase()==='k'){e.preventDefault();$('#searchInput').focus()}if(e.key==='Escape')setSearchOpen(false);if(e.key==='ArrowDown'&&document.activeElement===$('#searchInput')){const first=$('#searchResults [role="option"]');if(first){e.preventDefault();first.focus()}}});
 $('#metadataReviewBtn').onclick=openMetadataReview;$('#metadataReviewList').onclick=e=>{const button=e.target.closest('[data-review-decision]');if(button)reviewMetadata(button)};$('#metadataChangeList').onclick=e=>{const button=e.target.closest('[data-rollback-change]');if(button)rollbackMetadata(button)};
 $('#operationsHealthRefresh').onclick=loadOperationalHealth;
 $('#operationsHealthSummary').onclick=e=>{const button=e.target.closest('[data-health-alert-action]');if(button)updateHealthAlertLifecycle(button)};
