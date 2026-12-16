@@ -266,7 +266,14 @@ test('the metaphor audit covers every previously published reference and serves 
   const inventory=JSON.parse(fs.readFileSync('quality/reports/editorial-metaphor-inventory.json','utf8'));
   const baseline=await workReferences({includeMetaphorEdits:false});
   const published=await workReferences();
-  assert.deepEqual(inventory.map(identity),baseline.map(identity));
+  // The historical snapshot must account for every original ID, in the original order.
+  // These two post-audit editions are verified separately below; never rewrite the snapshot.
+  const additions=[
+    {id:'openlibrary:/works/OL457179W',title:'한밤의 아이들',mediaType:'BOOK',year:1981},
+    {id:'anilist:164',title:'모노노케 히메',mediaType:'ANIME',year:1997}
+  ].map(identity);
+  assert.deepEqual(baseline.map(identity).filter(key=>additions.includes(key)),additions);
+  assert.deepEqual(baseline.map(identity).filter(key=>!additions.includes(key)),inventory.map(identity));
   const added=metaphorRevisions.filter(row=>row.newReference);
   assert.deepEqual(published.map(identity),[...baseline,...added].map(identity));
   assert.deepEqual(inventory.filter(row=>row.status==='revised').map(identity),
@@ -421,4 +428,51 @@ test('stage 5 migrations preserve reviewed identities and explicit quarantine', 
   assert.match(seed, /resolved_id/);
   assert.match(seed, /'verified',now\(\)/);
   assert.match(quarantine, /new\.catalog_status = 'quarantined'/);
+});
+
+test('all 30 fixed recommendation seeds have a credit, a cover and a reviewed line even without providers',async t=>{
+  // Evaluation seeds are a repeatable cross-media sample, not a claim about live traffic.
+  const seeds=JSON.parse(fs.readFileSync('quality/recommendation-eval-set.json','utf8'));
+  const catalog=JSON.parse(fs.readFileSync('dist/client/search-catalog.json','utf8'));
+  const {default:worker}=await import('../dist/server/index.js');
+  t.mock.method(globalThis,'fetch',async()=>new Response(null,{status:503}));
+  const search=async q=>(await (await worker.fetch(new Request('https://audit.test/api/search?q='+encodeURIComponent(q)),{})).json()).items;
+  assert.equal(seeds.length,30);
+  for(const seed of seeds){
+    const matches=w=>w.title===seed.title&&w.mediaType===seed.mediaType&&Number(w.year)===seed.year;
+    const fast=catalog.filter(matches);
+    const results=(await search(seed.title)).filter(matches);
+    assert.equal(fast.length,1,seed.title);
+    assert.equal(results.length,1,seed.title);
+    const [result]=results;
+    assert.equal(result.creator,seed.id==='eval:anime:fullmetal'?'미즈시마 세이지':seed.creator,seed.title);
+    assert.ok(/^https:\/\//u.test(result.posterUrl)&&result.editorialIntro?.trim(),seed.title);
+    for(const field of ['creator','posterUrl','editorialIntro'])assert.equal(fast[0][field],result[field],seed.title);
+  }
+  const [show]=await search('Fullmetal Alchemist (애니)');
+  assert.equal(show.id,'tmdb:tv:37863');
+  assert.equal(show.providerId,'anilist:121');
+  assert.equal((await search('원령공주'))[0].id,'anilist:164');
+  assert.equal((await search('Midnight’s Children'))[0].id,'openlibrary:/works/OL457179W');
+  assert.match((await search('노르웨이의 숲'))[0].posterUrl,/11525283-L\.jpg$/);
+});
+
+test('instant entries preserve all the exact identities returned by reviewed search',async t=>{
+  const {default:worker}=await import('../dist/server/index.js');
+  const catalog=JSON.parse(fs.readFileSync('dist/client/search-catalog.json','utf8'));
+  const localSource=fs.readFileSync('src/client/navigation.js','utf8').split('// A title lookup')[0];
+  const keys=fs.readFileSync('src/work-reference.js','utf8');
+  const {localReference}=await import('data:text/javascript;base64,'+
+    Buffer.from(keys+'\n'+localSource+'\nexport {localReference}').toString('base64'));
+  t.mock.method(globalThis,'fetch',async()=>new Response(null,{status:503}));
+  const ids=new Set();
+  for(const [i,item] of catalog.entries()){
+    const local=localReference(item);
+    assert.ok(!ids.has(local.id),item.title);
+    ids.add(local.id);
+    const request=new Request('https://audit.test/api/search?q='+encodeURIComponent(item.title),
+      {headers:{'cf-connecting-ip':'203.0.113.'+(i+1)}});
+    const {items}=await (await worker.fetch(request,{})).json();
+    assert.ok(items.some(w=>w.id===local.id&&w.year===local.year&&w.mediaType===local.mediaType),local.id);
+  }
 });

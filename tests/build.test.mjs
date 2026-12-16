@@ -1,7 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
-import {bundles, compose, composeServer} from '../scripts/build.mjs';
+import {Script} from 'node:vm';
+import {gzipSync} from 'node:zlib';
+import {bundles, compose, composeServer, instantReferences} from '../scripts/build.mjs';
 
 const normalize = value => value.replace(/\r\n/g, '\n');
 
@@ -9,6 +11,18 @@ test('client deployment artifact matches the modular source', async () => {
   const generated = await compose(bundles.client);
   const deployed = await readFile(new URL('../dist/client/app.js', import.meta.url), 'utf8');
   assert.equal(normalize(deployed), normalize(generated));
+});
+
+test('the preloaded search catalog and shell stay aligned, executable and smaller together', async()=>{
+  const asset=file=>readFile(new URL('../dist/client/'+file,import.meta.url),'utf8');
+  const [app,html,worker,catalog]=await Promise.all(['app.js','index.html','service-worker.js','search-catalog.json'].map(asset));
+  assert.doesNotThrow(()=>new Script(app));
+  const version=html.match(/rel="preload" href="\/(search-catalog\.json\?v=\d+)"/)?.[1];
+  assert.ok(version&&app.includes(version)&&worker.includes(version));
+  assert.deepEqual(JSON.parse(catalog),await instantReferences());
+  // v118 shipped 120,299 bytes of JS plus 206,409 of references (~97 KB gzip).
+  assert.ok(Buffer.byteLength(catalog)<=90_000);
+  assert.ok(gzipSync(app).length+gzipSync(catalog).length<=70_000);
 });
 
 test('AI editorial review artifact matches its lazy-loaded source', async () => {
