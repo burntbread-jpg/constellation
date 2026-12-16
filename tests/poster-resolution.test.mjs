@@ -43,7 +43,11 @@ test('every production catalog row has a matching poster decision, including abs
     assert.match(detail.sha256,/^[a-f0-9]{64}$/);
     assert.notEqual(detail.sha256,row.sha256);
     const [difference,correlation,before,after] = detail.comparison;
-    assert.ok(correlation>=.9 && difference<=25 || row.visualReview && correlation>=.73 && difference<50,work.title);
+    if (detail.match==='openlibrary-edition-scan') {
+      assert.match(row.visualReview,/same ISBN/i);
+    } else {
+      assert.ok(correlation>=.9 && difference<=25 || row.visualReview && correlation>=.73 && difference<50,work.title);
+    }
     assert.ok(after>=before*1.1,work.title);
     assert.equal(mapping[row.source],detail.url);
     expected[row.source]=detail.url;
@@ -61,9 +65,14 @@ test('every production catalog row has a matching poster decision, including abs
 
 test('only exact verified volume, cover, app and ISBN links are served, never guessed title variants',()=>{
   const providers = new Set(['play.google.com','books.google.com','covers.openlibrary.org',
-    'image.aladin.co.kr','contents.kyobobook.co.kr','minumsa.minumsa.com','d28hgpri8am2if.cloudfront.net',
+    'image.aladin.co.kr','contents.kyobobook.co.kr','d28hgpri8am2if.cloudfront.net',
     'shogakukan-comic.jp','media.springernature.com','cdn.cloudflare.steamstatic.com']);
-  for (const {detail,source,title} of report.records) {
+  const editionScans = {
+    27: ['9780345350473','207515','6475177','OL9387971M','OL24201837M'],
+    397: ['9780525947653','362209','15244993','OL3686161M','OL62423561M'],
+    505: ['9780312406912','181493','11733523','OL9492220M','OL18524728M']
+  };
+  for (const {detail,source,title,index} of report.records) {
     if(!detail)continue;
     const base = new URL(source), image = new URL(detail.url);
     assert.ok(providers.has(image.hostname),title);
@@ -77,6 +86,17 @@ test('only exact verified volume, cover, app and ISBN links are served, never gu
       case 'openlibrary-cover':
         assert.equal(image.href,base.href.replace(/-[LM]\.jpg$/,'.jpg'));
         break;
+      case 'openlibrary-edition-scan': {
+        const [isbn,from,to,prior,alternate] = editionScans[index];
+        assert.equal(detail.isbn,isbn);
+        assert.equal(base.origin,'https://covers.openlibrary.org');
+        assert.match(base.pathname,new RegExp('^/b/id/'+from+'-[ML][.]jpg$'));
+        assert.equal(image.href,'https://covers.openlibrary.org/b/id/'+to+'.jpg');
+        assert.equal(detail.baselineEdition,'https://openlibrary.org/books/'+prior);
+        assert.equal(detail.evidence,'https://openlibrary.org/books/'+alternate);
+        assert.equal(detail.displayPolicy,'https://openlibrary.org/dev/docs/api/covers');
+        break;
+      }
       case 'isbn':
         assert.match(detail.isbn,/^97[89]\d{10}$/);
         assert.match(detail.evidence,/^https:\/\//);
@@ -92,4 +112,28 @@ test('only exact verified volume, cover, app and ISBN links are served, never gu
       default:assert.fail('Unverified image for '+title);
     }
   }
+});
+
+test('1984 retains its original novel identity without carrying the French graphic adaptation artwork',()=>{
+  const index=refs.findIndex(w=>w.canonicalKey==='book:1984:1949');
+  const work=refs[index],row=report.records[index];
+  assert.deepEqual([work.title,work.mediaType,work.year,work.creator],['1984','BOOK',1949,'조지 오웰']);
+  assert.equal(row.baselineReplacement.isbn,'9782246825760');
+  assert.ok(!refs.some(item=>item.posterUrl===row.baselineReplacement.url));
+  assert.ok(!Object.hasOwn(mapping,row.baselineReplacement.url));
+  assert.equal(row.detail.isbn,'9780141036144');
+  assert.equal(row.detail.displayPolicy,'https://openlibrary.org/dev/docs/api/covers');
+  assert.ok(!refs.some(item=>item.posterUrl?.includes('077_1984')));
+  assert.match(work.posterUrl,/15255303-M\.jpg$/);
+  assert.match(mapping[work.posterUrl],/15255303\.jpg$/);
+  assert.deepEqual(row.detail.size,[1515,2518]);
+});
+
+test('publisher cover reuse restrictions leave the existing catalog-provider thumbnail in place',()=>{
+  const index=refs.findIndex(w=>w.canonicalKey==='book:백년의고독:1967');
+  const row=report.records[index];
+  assert.equal(row.reason,'display-policy');
+  assert.equal(row.policyReview.evidence,'https://minumsa.com/about/rights/');
+  assert.equal(mapping[row.source],undefined);
+  assert.ok(!Object.values(mapping).some(url=>new URL(url).hostname==='minumsa.minumsa.com'));
 });
