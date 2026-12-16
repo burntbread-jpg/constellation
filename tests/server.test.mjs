@@ -217,7 +217,9 @@ function mockSupabase(url, init = {}) {
   if (method === 'POST' && table === 'save_archive_analysis') {
     const {p_work: work, p_item: item, p_tags: tags} = body;
     if (!state.works.has(work.id)) state.works.set(work.id, work);
-    state.archive.set(`${item.user_id}:${item.work_id}`, item);
+    const key=`${item.user_id}:${item.work_id}`;
+    // The SQL upsert retains the existing archive_state unless PATCH changes it.
+    state.archive.set(key, {...item,archive_state:state.archive.get(key)?.archive_state||'completed'});
     state.tags = state.tags.filter(tag => !(tag.user_id === item.user_id && tag.work_id === item.work_id));
     state.tags.push(...tags);
     return response(null, 204);
@@ -376,8 +378,9 @@ function mockSupabase(url, init = {}) {
   if (method === 'GET' && table === 'connections') {
     const filteredUserId = parsed.searchParams.get('user_id')?.replace(/^eq\./, '');
     const fromWorkId = parsed.searchParams.get('from_work_id')?.replace(/^eq\./, '');
-    const connectionType = parsed.searchParams.get('connection_type')?.replace(/^eq\./, '');
-    return response(state.connections.filter(row => row.user_id === filteredUserId && (!fromWorkId || row.from_work_id === fromWorkId) && (!connectionType || row.connection_type === connectionType)));
+    const filter = parsed.searchParams.get('connection_type');
+    const connectionType = filter?.replace(/^(?:eq|neq)\./, '');
+    return response(state.connections.filter(row => row.user_id === filteredUserId && (!fromWorkId || row.from_work_id === fromWorkId) && (!connectionType || (filter.startsWith('neq.') ? row.connection_type !== connectionType : row.connection_type === connectionType))));
   }
   if (method === 'GET' && table === 'recommendation_feedback') {
     const value = key => parsed.searchParams.get(key)?.replace(/^eq\./, '');
@@ -2233,4 +2236,42 @@ test('two verified film covers, credits and introductions survive upstream outag
     assert.match(match.posterUrl,/^https:\/\/image\.tmdb\.org\/t\/p\/original\/.+\.jpg$/u);
     assert.ok(match.editorialIntro&&match.description);
   }
+});
+
+test('30 archived works keep their media and do not turn restored vectors into discovery paths',async()=>{
+  const catalog=JSON.parse(await readFile(new URL('../dist/search-catalog.json',import.meta.url),'utf8'));
+  const works=Object.entries({BOOK:7,FILM:8,ANIME:7,MANGA:6,GAME:1,TV:1}).flatMap(([type,count])=>
+    catalog.filter(w=>w.mediaType===type).slice(0,count).map(w=>({...w,id:w.id||w.providerId||w.canonicalKey})));
+  assert.equal(new Set(works.map(w=>w.id)).size,30);
+  const save=(work,rating=4,archiveState='completed')=>worker.fetch(new Request('https://site.test/api/archive',{
+    method:'POST',headers:{...headers,'content-type':'application/json'},
+    body:JSON.stringify({work,rating,archiveState,myComment:'기억과 사랑의 이야기'})
+  }),env);
+  for(const [i,work]of works.entries()){
+    const res=await save(work,4,i?'completed':'planned');
+    assert.equal(res.status,201);
+    assert.equal((await res.json()).work.mediaType,work.mediaType);
+  }
+  const limited=await save(works[0],2);
+  assert.equal(limited.status,429);
+  assert.equal(limited.headers.get('retry-after'),'60');
+  assert.equal(state.archive.size,30);
+  assert.equal(state.archive.get(userId+':'+works[0].id).archive_state,'planned');
+  state.rateBuckets.clear(); // new test window
+  assert.equal((await save(works[0],2)).status,201);
+  const list=await (await worker.fetch(new Request('https://site.test/api/archive',{headers}),env)).json();
+  const graph=await (await worker.fetch(new Request('https://site.test/api/constellation',{headers}),env)).json();
+  const expected=works.map(w=>w.id).sort();
+  assert.deepEqual(list.items.map(w=>w.id).sort(),expected);
+  assert.deepEqual(graph.nodes.map(w=>w.id).sort(),expected);
+  const updated=list.items.find(w=>w.id===works[0].id);
+  assert.equal(updated.archiveState,'completed');
+  assert.equal(updated.rating,2);
+  assert.equal(graph.stats.works,30);
+  assert.ok(state.connections.some(c=>c.connection_type==='archive'));
+  assert.equal(graph.stats.discoveryConnections,0);
+  assert.equal(graph.stats.vectorConnections,100);
+  assert.equal(graph.edges.length,100);
+  assert.ok(graph.edges.every(e=>e.type==='taste'&&e.sourceId!==e.targetId));
+  assert.equal(new Set(graph.edges.map(e=>e.id)).size,100);
 });

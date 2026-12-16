@@ -65,7 +65,8 @@ test('archive library displays the editorial Bridge Score instead of graph centr
 test('saved archive metadata cannot overwrite curated launch copy', async () => {
   const archive = await readFile(new URL('../src/client/03-archive.js', import.meta.url), 'utf8');
   assert.match(archive, /works\[w\.id\]=\{\.\.\.w,\.\.\.works\[w\.id\]\}/);
-  assert.match(archive, /works\[current\]=\{\.\.\.data\.work,\.\.\.works\[current\]\}/);
+  assert.match(archive, /mergeArchiveWork\(data\.work\)/);
+  assert.match(archive, /const merged=\{\.\.\.w,\.\.\.works\[w\.id\]\}/);
 });
 
 test('catalog migration stores editorial hooks and repairs verified anime covers', async () => {
