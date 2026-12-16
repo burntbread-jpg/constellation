@@ -1,4 +1,4 @@
-const instantJob=fetch('/search-catalog.json?v=3')
+const instantJob=fetch('/search-catalog.json?v=4')
   .then(r=>r.ok?r.json():Promise.reject())
   .then(refs=>instantReferences=Array.isArray(refs)&&refs.length?refs:instantReferences)
   .catch(()=>loadWorkReferences().then(refs=>instantReferences=refs.length?refs.filter(w=>w.posterUrl&&w.year&&!w.directOnly&&w.catalogStatus!=='quarantined'):instantReferences));
@@ -8,7 +8,7 @@ let recentTitles=[],cardKey=referenceKey;
 instantJob.then(refs=>cardKey=cardTitleKey(refs));
 const availableRecommendation = work => ![works[current].title,...recentTitles].some(t=>cardKey(t)===cardKey(work.title)) && !archive.includes(work.id) && !hiddenRecommendations.has(cardKey(work.title));
 function loadWorkReferences() {
-  return workReferencesJob ||= fetch('/work-reference.json?v=17')
+  return workReferencesJob ||= fetch('/work-reference.json?v=18')
     .then(response => response.ok ? response.json() : Promise.reject())
     .then(items => Array.isArray(items) ? items : [])
     .catch(() => { workReferencesJob = null; return []; });

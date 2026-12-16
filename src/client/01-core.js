@@ -174,7 +174,7 @@ function paintDetailPoster(w, poster, base) {
 }
 function paintPoster(w){
   const p=$('#workPoster'),base=safeUrl(w.posterUrl),poster=safeUrl(detailArt[base])||base;
-  if (base&&!navigator.connection?.saveData&&!/^https:\/\/(image\.tmdb\.org|s4\.anilist\.co)\//.test(base)) artJob||=fetch('/detail-posters.json?v=2')
+  if (base&&!navigator.connection?.saveData&&!/^https:\/\/(image\.tmdb\.org|s4\.anilist\.co)\//.test(base)) artJob||=fetch('/detail-posters.json?v=3')
     .then(r=>r.ok?r.json():{}).then(map=>{
       detailArt=map||{};
       const work=works[current];
