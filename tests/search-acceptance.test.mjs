@@ -64,6 +64,25 @@ test('anime aliases do not displace a dated original, a second adaptation or a s
     [['MANGA',2001],['ANIME',2003],['ANIME',2005],['ANIME',2009],['FILM',2017]].sort());
 });
 
+test('the verified Korean first manga volume does not become a separate book',async t=>{
+  const title='강철의 연금술사';
+  // Google Books 3iU3nQAACAAJ is Haksan’s 2004 Korean comic Vol. 1, ISBN 9788952953742.
+  // https://books.google.co.kr/books?id=3iU3nQAACAAJ
+  // https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=487554
+  // A different 2004 light novel can have the same title and original author credit.
+  // https://www.yes24.com/product/goods/1404752
+  mock(t,{items:[
+    book('3iU3nQAACAAJ',title+' 1','Hiromu Arakawa','2004-04-25'),
+    book('novel-9788968313783',title+' 1','Hiromu Arakawa','2004-08-01')
+  ]});
+  const manga=(await search(title)).filter(w=>w.mediaType==='MANGA');
+  assert.deepEqual(manga.map(w=>[w.title,w.year]),[[title,2001]]);
+  assert.deepEqual((await search(title+' 책')).map(w=>w.id),['googlebooks:novel-9788968313783']);
+  const volume=await search(title+' 1');
+  assert.ok(volume.some(w=>w.id==='googlebooks:3iU3nQAACAAJ'&&w.mediaType==='MANGA'));
+  assert.ok(volume.some(w=>w.id==='googlebooks:novel-9788968313783'&&w.mediaType==='BOOK'));
+});
+
 test('screen aliases and malformed titles disappear without swallowing real adaptations',async t=>{
   const a='아마데우스',s='센과 치히로의 행방불명';
   mock(t,{results:[movie(279,a,1984),tv(246864,a,2025),movie(1001196,s+' : 라이브 온 스테이지',2023)],
