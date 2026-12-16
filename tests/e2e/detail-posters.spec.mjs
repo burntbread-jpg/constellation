@@ -34,3 +34,26 @@ for (const failure of [null,'network','placeholder']) {
     await expect.poll(()=>page.locator('#workPoster').evaluate(el=>el.style.backgroundImage)).toContain(src);
   });
 }
+
+test('1984 uses the verified original novel cover even if the larger image fails',async({page})=>{
+  const low='https://covers.openlibrary.org/b/id/15255303-M.jpg';
+  const high=low.replace('-M.jpg','.jpg');
+  const artwork=[];
+  await page.route('**/api/**',route=>route.fulfill({json:{items:[]}}));
+  await page.route(/^https:\/\//,route=>{
+    artwork.push(route.request().url());
+    if(route.request().url()===high)return route.abort();
+    return route.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="300" height="511"/>'});
+  });
+  await page.goto('/');
+  await page.locator('#searchInput').fill('1984');
+  const row=page.locator('#searchResults button').filter({hasText:'조지 오웰'}).first();
+  await expect(row).toBeVisible();
+  expect(artwork).not.toContain(high);
+  await row.click();
+  await expect(page.locator('#workTitle')).toHaveText('1984');
+  await expect(page.locator('#workYear')).toHaveText('1949');
+  await expect.poll(()=>artwork.includes(high)).toBe(true);
+  await expect(page.locator('#detailPoster')).toHaveAttribute('src',low);
+  expect(artwork.some(url=>/10502178|077_1984/.test(url))).toBe(false);
+});
