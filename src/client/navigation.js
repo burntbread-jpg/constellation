@@ -1,14 +1,15 @@
 let navigationTurn=0;
 function localReference(item){
+  item=publicReference(item);
   const key=[item.title,item.originalTitle].filter(Boolean).map(referenceKey).sort((a,b)=>a.length-b.length||a.localeCompare(b))[0];
   const edition=['MANGA','BOOK'].includes(item.mediaType)?'series':item.year;
   return {...item,id:item.id||['catalog',item.mediaType.toLowerCase(),key,edition].join(':'),source:item.source||'검수 카탈로그'};
 }
 // A title lookup may return a different edition or a synthetic catalogue ID.
-// Keep only public work metadata in this history entry, never archive notes or account data.
+// @internal Keep only public work metadata in this history entry, never archive notes or account data.
 function navigationSnapshot(work){
   const fields=['id','externalId','canonicalKey','title','originalTitle','mediaType','type',
-    'year','creator','source','posterUrl','description','editorialIntro','tags','recognition'];
+    'year','creator','editionLabel','source','posterUrl','description','editorialIntro','tags','recognition'];
   const snapshot=Object.fromEntries(fields.filter(key=>Object.hasOwn(work,key)).map(key=>[key,work[key]]));
   return JSON.stringify(snapshot).length<=32768?snapshot:null;
 }
@@ -35,7 +36,7 @@ async function restoreWorkLocation(){
   if(!document.querySelector('#archiveView').hidden)showView('discover');
   const matches=w=>(!media||cardMedia(w)===media)&&(!year||Number(w.year)===Number(year))&&
     (!title||[w.title,w.originalTitle,...(w.aliases||[])].some(name=>name&&referenceKey(name)===referenceKey(title)));
-  // A link may select an existing entry; only validated records supply a registration key.
+  // @internal A link may select an existing entry; only validated records supply a registration key.
   let workId=Object.keys(works).find(key=>key===requestedId);
   if(!workId&&requestedId.length<=500&&(!title||title.length<=500)){
     const saved=state.work;
@@ -43,13 +44,13 @@ async function restoreWorkLocation(){
       works[saved.id]=saved;
       return selectWork(saved.id,{restore:{mode,recent:state.recent},origin:state.origin});
     }
-    // Fresh links lack history.state. Resolve only an exact ID or a documented provider alias.
-    // Never silently replace a missing ID with another work from the same title and year.
-    const byIdentity=references=>references.filter(w=>w.posterUrl&&matches(w)).map(localReference)
-      .filter(w=>w.id===requestedId||w.providerId===requestedId);
+    // @internal Fresh links lack history.state. Resolve only an exact ID or a documented provider alias.
+    // @internal Never silently replace a missing ID with another work from the same title and year.
+    const byIdentity=references=>references.filter(w=>w.posterUrl&&w.catalogStatus!=='quarantined'&&matches(w)).map(localReference)
+      .filter(w=>w.id===requestedId||w.providerId===requestedId||(year&&title&&media&&w.legacyId===requestedId));
     let exact=byIdentity(instantReferences);
     if(!exact.length)exact=byIdentity(await instantJob);
-    // A previously shared work may have a cover, but still lack a verified credit or review.
+    // @internal A previously shared work may have a cover, but still lack a verified credit or review.
     if(!exact.length)exact=byIdentity(await loadWorkReferences());
     if(turn!==navigationTurn)return;
     let match=null;

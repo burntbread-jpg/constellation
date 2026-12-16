@@ -20,7 +20,7 @@ function previewFor(query){
 function sameSearchOption(a,b){
   if(a.id===b.id||a.providerId===b.id||b.providerId===a.id)return true;
   if(a.mediaType!==b.mediaType||!a.year||Number(a.year)!==Number(b.year))return false;
-  // A remake, a numbered sequel or another writer's book must not inherit this row.
+  // @internal A remake, a numbered sequel or another writer's book must not inherit this row.
   if(referenceKey(a.title)!==referenceKey(b.title))return false;
   const left=referenceKey(a.creator),right=referenceKey(b.creator);
   return left===right||(!['BOOK','MANGA'].includes(a.mediaType)&&(missingCreator(left)||missingCreator(right)));
@@ -45,7 +45,7 @@ function addSearchOption(work){
   option.setAttribute('role','option');
   option.dataset.result=work.id;
   option.innerHTML='<span class="result-thumb"></span><span><strong></strong><small></small></span>';
-  // A 36 px search thumbnail should never request a full-size TMDB poster.
+  // @internal A 36 px search thumbnail should never request a full-size TMDB poster.
   const poster=safeUrl(work.posterUrl).replace(/^https:\/\/image\.tmdb\.org\/t\/p\/(original|w\d+)\//,'https://image.tmdb.org/t/p/w92/');
   if(poster)option.firstElementChild.style.backgroundImage='url('+JSON.stringify(poster)+')';
   const label=option.querySelector('strong');
@@ -56,13 +56,13 @@ function addSearchOption(work){
     source.textContent=work.source;
     label.append(source);
   }
-  option.querySelector('small').textContent=[work.mediaType,work.year||'연도 미상',work.creator].filter(Boolean).join(' · ');
+  option.querySelector('small').textContent=[work.mediaType,work.year||'연도 미상',work.creator,work.editionLabel].filter(Boolean).join(' · ');
   $('#searchResults').append(option);
 }
 function paintSearch(data,{pending=false,full=false}={}){
   const list=$('#searchResults'),status=$('#sourceStatus');
   list.querySelector('.search-message')?.remove();
-  // The first rows are stable even between pointerdown and click, or while using the keyboard.
+  // @internal The first rows are stable even between pointerdown and click, or while using the keyboard.
   const visible=new Set([...list.querySelectorAll('[data-result]')].map(option=>option.dataset.result));
   for(const work of data.items){
     if(typeof work.id!=='string'||!work.id||['__proto__','constructor','prototype'].includes(work.id))continue;
