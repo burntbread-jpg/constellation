@@ -8,7 +8,9 @@ const report = JSON.parse(fs.readFileSync('quality/reports/catalog-review-100.js
 const revisions = JSON.parse(fs.readFileSync('quality/reports/editorial-style-revisions.json', 'utf8'));
 const metaphorRevisions = JSON.parse(fs.readFileSync('quality/reports/editorial-metaphor-revisions.json', 'utf8'));
 const identity = ({id,title,mediaType,year}) => JSON.stringify([id||null,title,mediaType,year]);
+const completion = JSON.parse(fs.readFileSync('quality/reports/catalog-completion.json','utf8'));
 const currentLines = new Map([...revisions,...metaphorRevisions].map(row=>[identity(row),row.after]));
+for(const row of completion)if(row.changes.editorialIntro)currentLines.set(identity(row),row.changes.editorialIntro);
 const currentLine = work => currentLines.get(identity(work)) || work.editorialIntro;
 
 test('new editorial lines preserve work identity and editions reuse their original line', async () => {
@@ -265,7 +267,7 @@ test('personal editorial approvals preserve the scored wording when public copy 
 test('the metaphor audit covers every previously published reference and serves the selected edits', async () => {
   const inventory=JSON.parse(fs.readFileSync('quality/reports/editorial-metaphor-inventory.json','utf8'));
   const baseline=await workReferences({includeMetaphorEdits:false});
-  const published=await workReferences();
+  const published=await workReferences({includeCompletion:false});
   // The historical snapshot must account for every original ID, in the original order.
   // These two post-audit editions are verified separately below; never rewrite the snapshot.
   const additions=[

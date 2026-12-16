@@ -1154,7 +1154,9 @@ test('search groups complete and limited manga editions without title-specific r
   const result = await worker.fetch(new Request('https://site.test/api/search?q=강철의%20연금술사'), {...env, GOOGLE_BOOKS_API_KEY: 'test-key'});
   assert.equal(result.status, 200);
   const data = await result.json();
-  assert.deepEqual(data.items.map(item => [item.title, item.mediaType]), [['강철의 연금술사', 'MANGA'], ['강철의 연금술사', 'ANIME']]);
+  assert.deepEqual(data.items.map(item => [item.title, item.mediaType]), [['강철의 연금술사', 'MANGA'], ['강철의 연금술사', 'ANIME'], ['강철의 연금술사', 'FILM']]);
+  assert.equal(data.items[2].year,2017);
+  assert.equal(data.items[2].id,'tmdb:movie:426285');
   assert.equal(data.items[0].editionCount, 3);
   assert.equal(data.items[0].posterUrl, 'https://upload.wikimedia.org/fma-volume-1.jpg');
   assert.equal(data.items[0].artworkSource, 'Wikipedia');
@@ -2201,18 +2203,19 @@ test('a slow source cannot hide verified titles or block a media-specific search
   assert.equal(complete.sources.Wikidata,'ok');
 });
 
+// Gravity now has an independently verified poster. Use another documented cover gap.
 test('matched credits and one-line reviews do not depend on reviewed cover availability', async t=>{
   const previous=globalThis.fetch;
   t.after(()=>{globalThis.fetch=previous});
   globalThis.fetch=async input=>Response.json(new URL(input).hostname==='api.themoviedb.org'?{results:[
-    {media_type:'movie',id:49047,title:'그래비티',original_title:'Gravity',release_date:'2013-10-03',poster_path:'/fixture.jpg'},
-    {media_type:'movie',id:123456,title:'그래비티',original_title:'Gravity',release_date:'2020-01-01'}
+    {media_type:'movie',id:814681,title:'피아니스트',original_title:'The Pianist',release_date:'2021-10-03',poster_path:'/fixture.jpg'},
+    {media_type:'movie',id:123456,title:'피아니스트',original_title:'The Pianist',release_date:'2020-01-01'}
   ]}:{});
-  const response=await worker.fetch(new Request('https://site.test/api/search?q=그래비티'),{TMDB_READ_TOKEN:'test'});
+  const response=await worker.fetch(new Request('https://site.test/api/search?q=피아니스트'),{TMDB_READ_TOKEN:'test'});
   const {items}=await response.json();
-  const verified=items.find(w=>Number(w.year)===2013),unrelated=items.find(w=>Number(w.year)===2020);
-  assert.equal(verified.creator,'알폰소 쿠아론');
-  assert.match(verified.editorialIntro,/망원경/);
+  const verified=items.find(w=>Number(w.year)===2021),unrelated=items.find(w=>Number(w.year)===2020);
+  assert.equal(verified.creator,'조은선');
+  assert.match(verified.editorialIntro,/피아노/);
   assert.match(verified.posterUrl,/fixture\.jpg$/);
   assert.notEqual(unrelated.creator,verified.creator);
   assert.ok(!unrelated.editorialIntro&&!unrelated.posterUrl);
