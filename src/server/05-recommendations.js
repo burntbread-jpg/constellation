@@ -119,7 +119,16 @@ function connectionAnalysis(work,existing){
 const reviewedPool=WORK_REFERENCES.filter(w=>w.posterUrl&&w.description&&w.creator&&w.year&&w.editorialIntro)
   .map(w=>({...w,id:w.id||`catalog:${canonicalIdentity(w)}`,editionVerified:w.mediaType==='BOOK',source:'검수 카탈로그'}))
   .filter(recommendationReady);
-const reviewedProfiles=new Map(reviewedPool.map(w=>[w.id,connectionAnalysis(normalizeWork(w))]));
+// Share only immutable title features. Feedback, history, exclusions, and ranking
+// remain per-request, even for a warm Worker serving multiple readers.
+const reviewedProfiles=new Map(reviewedPool.map(work=>{
+  const normalized=normalizeWork(work),analysis=connectionAnalysis(normalized);
+  const vectors=Object.fromEntries([...Object.keys(MODE_CATEGORY),'deep'].map(mode=>
+    [mode,weightedVectorValues(analysis.tags,mode)]));
+  return [work.id,{analysis,vectors}];
+}));
+const publicCandidates=connectionPool([...PREFERRED_LITERARY_BOOKS,...PUBLIC_FALLBACK_CATALOG]);
+const immutableCandidateMetadata=new WeakMap(publicCandidates.map(work=>[work,normalizeWork(work)]));
 function connectionPool(items){
   const pool=recommendationDedupe(items);
   const titles=new Set(pool.map(w=>w.mediaType+referenceKey(w.title)));
@@ -130,13 +139,14 @@ async function recommendationsV5(request,env,context){let payload;try{payload=aw
 const recent=Array.isArray(payload.recent)?payload.recent.slice(-10).filter(t=>typeof t==='string').map(t=>recommendationTitleKey(t.slice(0,240))):[];
 const excludedTitleKeys=new Set([recommendationTitleKey(source.title),...recent,...archiveRows.map(row=>recommendationTitleKey(row.work_json?.title)),...rejectedTitleKeys].filter(Boolean)),sourceFeedback=new Map((feedback||[]).filter(row=>row.from_work_id===source.id&&row.connection_mode===mode).map(row=>[row.to_work_id,Number(row.value)||0])),excluded=new Set([source.id,...archiveRows.map(row=>row.work_id),...rejected]),cachedItems=recommendationDedupe(connectionItems(cachedRows)).filter(item=>!excluded.has(item.id)&&!excludedTitleKeys.has(recommendationTitleKey(item.title))).map(item=>({...item,mode,feedback:sourceFeedback.get(item.id)||0}));if(!discovery&&!shown.size&&cachedItems.length>=3&&new Set(cachedItems.slice(0,3).map(w=>referenceKey(w.title))).size===3&&cachedItems.some(hasWorkRecognition)){const items=cachedItems.slice(0,3).map(item=>{const personalization=Math.max(-.12,Math.min(.12,(item.sharedTags||[]).reduce((sum,tag)=>sum+(affinity.get(tag)||0)*.025,0)));return{...item,personalization:Number(personalization.toFixed(4))}}).sort(compareConnectionRank);return json({items,mode,engine:'pgvector-catalog-feedback-v1',cached:true,diagnostics:{pgvectorCandidates:items.length,catalogCache:true,excludedSaved:archiveRows.length,rejected:rejected.size,preferenceTags:affinity.size,globalFeedbackSignals:feedback.length,dimensions:LEXICON.length}})}const queries=[];for(const tag of sourceAnalysis.tags){const seed=PUBLIC_TAG_SEEDS[tag.tag];if(seed&&!queries.includes(seed))queries.push(seed);if(queries.length===2)break}if(!queries.includes(source.title))queries.push(source.title);for(const seed of PUBLIC_MODE_SEEDS[mode]||PUBLIC_MODE_SEEDS.deep){if(queries.length>=3)break;if(!queries.includes(seed))queries.push(seed)}const catalog=await catalogMatches(env,sourceAnalysis,excluded,mode);
 const sourceTitle=recommendationTitleKey(source.title),sourceModeVector=weightedVectorValues(sourceAnalysis.tags,mode),sourceOverallVector=vectorValues(sourceAnalysis.tags);
-const rank=candidates=>connectionPool(candidates)
+const rank=pool=>pool
   .filter(work=>!excluded.has(work.id)&&!excludedTitleKeys.has(recommendationTitleKey(work.title))&&recommendationTitleKey(work.title)!==sourceTitle&&(!discovery||!hasWorkRecognition(work)))
   .map(work=>{
-    const normalized=normalizeWork(work),analysis=reviewedProfiles.get(work.id)||connectionAnalysis(normalized,work._catalogAnalysis);
+    const normalized=immutableCandidateMetadata.get(work)||normalizeWork(work);
+    const profile=reviewedProfiles.get(work.id),analysis=profile?.analysis||connectionAnalysis(normalized,work._catalogAnalysis);
     const shared=sourceAnalysis.tags.filter(a=>a.score>.27&&analysis.tags.some(b=>b.tag===a.tag&&b.score>.27)).sort((a,b)=>Number(b.category===MODE_CATEGORY[mode])-Number(a.category===MODE_CATEGORY[mode])||b.score-a.score);
-    const modeSimilarity=cosineSimilarity(sourceModeVector,weightedVectorValues(analysis.tags,mode));
-    const overallSimilarity=cosineSimilarity(sourceOverallVector,vectorValues(analysis.tags));
+    const modeSimilarity=cosineSimilarity(sourceModeVector,profile?.vectors[mode]||weightedVectorValues(analysis.tags,mode));
+    const overallSimilarity=cosineSimilarity(sourceOverallVector,profile?.vectors.deep||vectorValues(analysis.tags));
     const pgSimilarity=Math.max(0,Math.min(1,Number(work._catalogSimilarity)||0));
     const similarity=pgSimilarity?pgSimilarity*.28+modeSimilarity*.42+overallSimilarity*.30:modeSimilarity*.56+overallSimilarity*.44;
     const crossMedia=normalized.media_type!==source.media_type,metadataBonus=(work.posterUrl?.015:0)+(work.description?.015:0);
@@ -149,7 +159,7 @@ const rank=candidates=>connectionPool(candidates)
   }).sort((a,b)=>b.score-a.score);
 
 const localCandidates=[...cachedItems,...PREFERRED_LITERARY_BOOKS,...catalog,...PUBLIC_FALLBACK_CATALOG];
-let ranked=rank(localCandidates);
+let ranked=rank(cachedItems.length||catalog.length?connectionPool(localCandidates):publicCandidates);
 const qualified=ranked.filter(item=>item.work.mediaType!==source.media_type&&item.similarity>=.32&&(item.shared.length||item.pgSimilarity>=.48));
 let chosen=diverseRecommendations(qualified,3,source.media_type,mode);
 const catalogFirst=chosen.length===3&&new Set(chosen.map(item=>item.work.mediaType)).size>=2;
@@ -160,7 +170,7 @@ if(!catalogFirst){
   const external=recommendationDedupe(batches.flat());
   const result=await finishRecommendationWrite(context,persistCatalogWorks(env,[...external,...PUBLIC_FALLBACK_CATALOG]));
   indexed=result||0;
-  if(external.length)ranked=rank([...localCandidates,...external]);
+  if(external.length)ranked=rank(connectionPool([...localCandidates,...external]));
   chosen=diverseRecommendations(ranked,3,source.media_type,mode);
 }
 const baseItems=chosen.map(item=>({...stripCatalogMeta(item.work),similarity:Number(item.similarity.toFixed(4)),sharedTags:item.shared.slice(0,3).map(tag=>tag.tag),reason:connectionReason(source,item.shared,mode),fromWorkId:source.id,mode,feedback:sourceFeedback.get(item.work.id)||0,persisted:false}));let persisted=false;if(userPersistence&&!discovery&&baseItems.length){try{await supabase(env,'rpc/save_connections',{method:'POST',body:{p_user_id:user.id,p_connections:baseItems.map(item=>({from_work_id:source.id,to_work_id:item.id,connection_type:cacheKey,reason:item.reason,score:item.similarity,shared_tags:item.sharedTags,work_json:item}))}});persisted=true}catch(error){console.error('Catalog recommendation graph persistence unavailable',error)}}const items=baseItems.map(item=>{const personalization=Math.max(-.12,Math.min(.12,(item.sharedTags||[]).reduce((sum,tag)=>sum+(affinity.get(tag)||0)*.025,0)));return{...item,persisted,personalization:Number(personalization.toFixed(4))}}).sort(compareConnectionRank),engine=catalog.length?'pgvector-catalog-feedback-v1':'metadata-catalog-safety-net-v1';return json({items,mode,scope:discovery?'discovery':'featured',engine,cached:false,diagnostics:{queries:catalogFirst?[]:queries,candidates:ranked.length,pgvectorCandidates:catalog.length,catalogFirst,catalogIndexed:indexed,dimensions:LEXICON.length,modeWeighting:mode==='deep'?'all':'weighted',mediaTypes:[...new Set(items.map(item=>item.mediaType))],excludedSaved:archiveRows.length,rejected:rejected.size,preferenceTags:affinity.size,globalFeedbackSignals:feedback.length,builtInSafetyNet:true}})}
