@@ -111,6 +111,7 @@ function connectionAnalysis(work,existing){
     if(entry)tags.set(name,{tag:name,category:entry[1],score:.93});
   }
   for(const t of base.tags){
+    if(!currentEvidence(work,base,t))continue;
     const inferred=t.evidence===work.media_type||t.evidence===(work.tags||[])[0]&&!curated.includes(t.tag)&&t.tag!==t.evidence;
     if(inferred&&curated.length)continue;
     if(!tags.has(t.tag))tags.set(t.tag,{...t,score:inferred?t.score*.28:Math.min(1,t.score)});
@@ -145,6 +146,7 @@ function supportedTasteTags(work,analysis){
   const result=new Map();
   for(const tag of edited)if(tasteVocabulary.has(tag))result.set(tag,.93);
   for(const item of Array.isArray(analysis?.tags)?analysis.tags:[]){
+    if(!currentEvidence(work,analysis,item))continue;
     const word=tasteVocabulary.get(item?.tag),score=Number(item?.score);
     if(!word||item.category!==word.category||!Number.isFinite(score)||score<.5||score>1)continue;
     const evidence=String(item.evidence||'').toLowerCase();
@@ -155,7 +157,7 @@ function supportedTasteTags(work,analysis){
   return result;
 }
 function archiveTaste(rows,affinity){
-  const weights=new Map(),seen=archiveTitleIndex([],cardKey);
+  const weights=new Map(),counts=new Map(),seen=archiveTitleIndex([],cardKey);
   let total=0,count=0;
   // Stable order and one vote per title, including alternate provider IDs.
   for(const row of [...rows].sort((a,b)=>Number(b.rating)-Number(a.rating)||String(a.work_id).localeCompare(String(b.work_id)))){
@@ -173,12 +175,13 @@ function archiveTaste(rows,affinity){
     for(const [tag,score] of tags){
       if((affinity.get(tag)||0)<0)continue;
       weights.set(tag,(weights.get(tag)||0)+vote*score);
+      counts.set(tag,(counts.get(tag)||0)+1);
     }
   }
   // Shrink thin samples towards a neutral prior; repeated independent signals
   // count more than a single default five. Dilute inconsistent histories.
   for(const [tag,weight] of weights)weights.set(tag,weight/(total+1));
-  return {weights,count};
+  return {weights,count,counts};
 }
 function archiveFit(taste,tags,mode){
   if(!taste.weights.size)return null;
@@ -197,20 +200,54 @@ function archiveFit(taste,tags,mode){
 async function recommendationStamp(user,source,mode,archiveRows,feedback,taste,sourceAnalysis){
   // Store one opaque freshness stamp on the existing per-user edge. Keeping
   // the PK unchanged avoids creating a new graph edge on every rating edit.
-  const data=[user.id,source.id,source.title,mode,
-    archiveRows.map(r=>[r.work_id,r.work_json?.title,r.rating,r.archive_state]).sort(),
-    [...taste.weights].sort(),taste.weights.size?sourceAnalysis.tags.map(t=>[t.tag,t.score]):[],
-    feedback.map(f=>[f.from_work_id,f.to_work_id,f.connection_mode,f.value,f.shared_tags]).sort()];
+  const data=['source-evidence-v1',user.id,source.id,source.title,source.original_title,source.media_type,mode,
+    archiveRows.map(r=>[r.work_id,r.work_json?.title,r.work_json?.original_title,r.rating,r.archive_state]).sort(),
+    [...taste.weights].sort(),sourceAnalysis.tags.map(t=>[t.tag,t.category,t.score]),
+    feedback.map(f=>[f.from_work_id,f.to_work_id,f.to_work_title_key,f.connection_mode,f.value,f.shared_tags]).sort()];
   const hash=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(data)));
   return Array.from(new Uint8Array(hash),b=>b.toString(16).padStart(2,'0')).join('');
+}
+function tasteInputs(env,user,{forRanking=false}={}){
+  const id=encodeURIComponent(user.id);
+  const fields=forRanking?'from_work_id,to_work_id,to_work_title_key,connection_mode,':'';
+  return [
+    supabase(env,`recommendation_feedback?user_id=eq.${id}&select=${fields}value,shared_tags&order=updated_at.desc&limit=200`),
+    supabase(env,`archive_items?user_id=eq.${id}&select=work_id,work_json,archive_state,rating,analysis_json&order=updated_at.desc&limit=500`)
+  ];
+}
+function preferenceSignals(rows){
+  const signals=new Map();
+  for(const row of rows||[])for(const tag of Array.isArray(row.shared_tags)?row.shared_tags:[]){
+    const current=signals.get(tag)||{tag,value:0,count:0};
+    current.value+=Number(row.value)||0;
+    current.count++;
+    signals.set(tag,current);
+  }
+  return {signals,affinity:new Map([...signals].map(([tag,item])=>[tag,item.value]))};
 }
 async function recommendationsV5(request,env,context){let payload;try{payload=await request.json()}catch{return json({error:'JSON 요청 본문이 올바르지 않습니다.'},400)}if(!payload||typeof payload!=='object'||Array.isArray(payload))return json({error:'추천할 작품 정보가 올바르지 않습니다.'},400);const source=normalizeWork(payload.work||{}),mode=['story','mood','idea','visual','deep'].includes(payload.mode)?payload.mode:'deep';if(!source.id||!source.title)return json({error:'추천할 작품 정보가 올바르지 않습니다.'},400);
 const user=await currentUser(request),sourceAnalysis=connectionAnalysis(source,payload.work?.analysis),cacheKey=`${mode}:${RECOMMENDATION_CACHE_VERSION}`,discovery=payload.scope==='discovery';
 let feedback=[],archiveRows=[],cachedRows=[],userPersistence=false;
-if(user&&dbReady(env)){try{await ensureProfile(env,user,false);[feedback,archiveRows,cachedRows]=await Promise.all([supabase(env,`recommendation_feedback?user_id=eq.${encodeURIComponent(user.id)}&select=from_work_id,to_work_id,to_work_title_key,connection_mode,value,shared_tags&order=updated_at.desc&limit=200`),
-  supabase(env,`archive_items?user_id=eq.${encodeURIComponent(user.id)}&select=work_id,work_json,archive_state,rating,analysis_json&order=updated_at.desc&limit=500`),
-  supabase(env,`connections?user_id=eq.${encodeURIComponent(user.id)}&from_work_id=eq.${encodeURIComponent(source.id)}&connection_type=eq.${encodeURIComponent(cacheKey)}&select=from_work_id,connection_type,reason,score,shared_tags,work_json&order=score.desc&limit=12`)]);userPersistence=true}catch(error){console.error('Personalized catalog recommendations unavailable; using public-safe path',error)}}
-const affinity=new Map,rejected=new Set,rejectedTitleKeys=new Set;for(const row of feedback||[]){const value=Number(row.value)||0;if(value<0){rejected.add(row.to_work_id);if(row.to_work_title_key)rejectedTitleKeys.add(row.to_work_title_key)}for(const tag of Array.isArray(row.shared_tags)?row.shared_tags:[])affinity.set(tag,(affinity.get(tag)||0)+value)}
+if(user&&dbReady(env)){
+  // Cache availability must not decide whether vetoes and already saved
+  // titles are honored. Read independently and never cache a partial profile.
+  const [votes,shelf,cache,profile]=await Promise.allSettled([
+    ...tasteInputs(env,user,{forRanking:true}),
+    supabase(env,`connections?user_id=eq.${encodeURIComponent(user.id)}&from_work_id=eq.${encodeURIComponent(source.id)}&connection_type=eq.${encodeURIComponent(cacheKey)}&select=from_work_id,connection_type,reason,score,shared_tags,work_json&order=score.desc&limit=12`),
+    ensureProfile(env,user,false)
+  ]);
+  feedback=votes.value||[];
+  archiveRows=shelf.value||[];
+  cachedRows=cache.value||[];
+  userPersistence=[votes,shelf,profile].every(result=>result.status==='fulfilled');
+  if(!userPersistence)console.error('Incomplete recommendation profile; skipping graph writes');
+}
+const {affinity}=preferenceSignals(feedback);
+const rejected=new Set(),rejectedTitleKeys=new Set();
+for(const row of feedback)if(Number(row.value)<0){
+  rejected.add(row.to_work_id);
+  if(row.to_work_title_key)rejectedTitleKeys.add(cardKey(row.to_work_title_key));
+}
 const keys=(input,limit)=>Array.isArray(input)?input.slice(-limit).filter(t=>typeof t==='string').map(t=>cardKey(t.slice(0,240))).filter(Boolean):[];
 // Repeat exposure is a ranking signal, never a reason to drop a good match in a thin pool.
 // A visit is different: exclude the entire reviewed title, even if its provider ID changes.
@@ -221,7 +258,7 @@ const wasVisited=w=>visited.has(cardKey(w.title))||visited.has(cardKey(w.origina
 const alreadySaved=archiveTitleIndex(archiveRows.map(r=>r.work_json),cardKey).has;
 const sourceFeedback=new Map(feedback.filter(row=>row.from_work_id===source.id&&row.connection_mode===mode).map(row=>[row.to_work_id,Number(row.value)||0]));
 const excluded=new Set([source.id,...archiveRows.map(row=>row.work_id),...rejected]);
-const available=work=>!excluded.has(work.id)&&!rejectedTitleKeys.has(recommendationTitleKey(work.title))&&!wasVisited(work)&&!alreadySaved(work);
+const available=work=>!excluded.has(work.id)&&!rejectedTitleKeys.has(cardKey(work.title))&&!rejectedTitleKeys.has(cardKey(work.originalTitle))&&!wasVisited(work)&&!alreadySaved(work);
 const taste=archiveTaste(archiveRows,affinity);
 const diagnostics={excludedSaved:archiveRows.length,rejected:rejected.size,preferenceTags:affinity.size,globalFeedbackSignals:feedback.length,
   archiveSignals:taste.count,archivePreferenceTags:taste.weights.size,dimensions:LEXICON.length};
@@ -239,7 +276,7 @@ if(stamp){
     const items=cachedItems.map(item=>{
       const evidence=fresh.find(row=>row.work_json.id===item.id)?.work_json._rankTags||[];
       const match=archiveFit(taste,evidence,mode);
-      return present({...item,mode,feedback:sourceFeedback.get(item.id)||0},match);
+      return present({...item,exploratory:false,mode,feedback:sourceFeedback.get(item.id)||0},match);
     }).sort(compareConnectionRank);
     return json({items,mode,scope:'featured',engine:'pgvector-catalog-feedback-v1',cached:true,
       diagnostics:{...diagnostics,pgvectorCandidates:items.length,catalogCache:true}});
@@ -265,7 +302,7 @@ const rank=pool=>pool
     const relevance=Math.min(3,shared.length)*.07+focus+tieBreak;
     const key=cardKey(work.title),times=shown.get(key)||0;
     const repeatCost=times ? Math.min(.80,.25+times*.25) : exposed.has(key) ? .28 : 0;
-    const evidence=taste.weights.size&&similarity>=.32&&(shared.length||pgSimilarity>=.48)
+    const evidence=taste.weights.size&&similarity>=.32&&shared.length
       ?[...supportedTasteTags(normalized,analysis)]:[];
     const match=archiveFit(taste,evidence,mode);
     return{work,shared,pgSimilarity,repeatCost,match,evidence,similarity:Math.max(.2,similarity),score:similarity+(crossMedia?.16:0)+(mode==='deep'&&crossMedia?.06:0)+metadataBonus+feedbackBoost+relevance+recognitionBoost(work)*.52+(match?.boost||0)-repeatCost};
@@ -273,7 +310,7 @@ const rank=pool=>pool
 
 const localCandidates=[...PREFERRED_LITERARY_BOOKS,...catalog,...PUBLIC_FALLBACK_CATALOG];
 let ranked=rank(catalog.length?connectionPool(localCandidates):publicCandidates);
-const relevant=item=>item.similarity>=.32&&(item.shared.length||item.pgSimilarity>=.48);
+const relevant=item=>item.similarity>=.32&&item.shared.length;
 const cross=item=>item.work.mediaType!==source.media_type;
 const qualified=ranked.filter(item=>cross(item)&&relevant(item));
 let chosen=diverseRecommendations(qualified,3,source.media_type,mode);
@@ -290,7 +327,23 @@ if(!catalogFirst){
   // not let the repetition cost promote filler above real connections.
   if(ranked.filter(item=>cross(item)&&relevant(item)).length<3)
     ranked=ranked.map(x=>({...x,score:x.score+(relevant(x)?x.repeatCost:0)})).sort((a,b)=>b.score-a.score);
-  chosen=diverseRecommendations(ranked,3,source.media_type,mode);
+  // Do not force a third cross-media pick ahead of a stronger same-medium
+  // connection. After a long trail the price of contrast must not be filler.
+  const linked=ranked.filter(item=>item.shared.length);
+  const strong=linked.filter(relevant);
+  const hasTrio=pool=>new Set(pool.map(item=>cardKey(item.work.title))).size>=3;
+  const supported=hasTrio(strong)?strong:linked;
+  chosen=diverseRecommendations(supported,3,source.media_type,mode);
+  // If a query itself has no verifiable signal (for example a blank custom
+  // work), offer a clearly labelled browse slot rather than claiming affinity.
+  // A known work with an exhausted pool gets a short deck, never filler.
+  if(chosen.length<3&&!supportedTasteTags(source,sourceAnalysis).size){
+    const used=new Set(chosen.map(item=>cardKey(item.work.title)));
+    const browse=ranked.filter(item=>!item.shared.length&&!used.has(cardKey(item.work.title)));
+    for(const next of diverseRecommendations(browse,3-chosen.length,source.media_type,mode)){
+      chosen.push({...next,exploratory:true,similarity:0,match:null});
+    }
+  }
 }
 // The UI sends full trios for previous modes. A reorder is not a new connection.
 // Keep the best pair and both media when a qualified alternative exists; in a
@@ -314,10 +367,11 @@ if(prior.length>=3&&chosen.length===3){
   }
 }
 const baseItems=chosen.map(item=>({...stripCatalogMeta(item.work),similarity:Number(item.similarity.toFixed(4)),
-  sharedTags:item.shared.slice(0,3).map(tag=>tag.tag),reason:connectionReason(source,item.shared,mode),
+  sharedTags:item.shared.slice(0,3).map(tag=>tag.tag),exploratory:Boolean(item.exploratory),
+  reason:item.exploratory?'공통 주제를 확인하기 어려워 둘러볼 작품을 제안합니다.':connectionReason(source,item.shared,mode),
   fromWorkId:source.id,mode,feedback:sourceFeedback.get(item.work.id)||0}));
 let persisted=false;
-if(userPersistence&&!discovery&&baseItems.length){
+if(userPersistence&&!discovery&&baseItems.length&&!baseItems.some(item=>item.exploratory)){
   try{
     await supabase(env,'rpc/save_connections',{method:'POST',body:{p_user_id:user.id,
       // Keep only public candidate features so a warm hit can reproduce
@@ -335,8 +389,22 @@ return json({items,mode,scope:discovery?'discovery':'featured',
     catalogFirst,catalogIndexed:indexed,modeWeighting:mode==='deep'?'all':'weighted',
     mediaTypes:[...new Set(items.map(item=>item.mediaType))],builtInSafetyNet:true}});
 }
-async function recommendationFeedbackV2(request,env){const user=await currentUser(request);if(!user)return json({error:'로그인이 필요합니다.'},401);if(!dbReady(env))return json({error:'Supabase가 아직 연결되지 않았습니다.'},503);let payload;try{payload=await request.json()}catch{return json({error:'JSON 요청 본문이 올바르지 않습니다.'},400)}const fromWorkId=String(payload?.fromWorkId||'').slice(0,240),toWorkId=String(payload?.toWorkId||'').slice(0,240),mode=['story','mood','idea','visual','deep'].includes(payload?.mode)?payload.mode:'deep',value=Number(payload?.value),sharedTags=Array.isArray(payload?.sharedTags)?payload.sharedTags.slice(0,8).map(tag=>String(tag).slice(0,100)):[];if(!fromWorkId||!toWorkId||![1,-1].includes(value))return json({error:'추천 반응 정보가 올바르지 않습니다.'},400);await ensureProfile(env,user,false);let targetRows=[];try{targetRows=await supabase(env,'works?id=eq.'+encodeURIComponent(toWorkId)+'&select=title&limit=1')}catch{}const toWorkTitleKey=recommendationTitleKey(targetRows?.[0]?.title||'');await supabase(env,'recommendation_feedback?on_conflict=user_id,from_work_id,to_work_id,connection_mode',{method:'POST',prefer:'resolution=merge-duplicates,return=minimal',body:{user_id:user.id,from_work_id:fromWorkId,to_work_id:toWorkId,to_work_title_key:toWorkTitleKey||null,connection_mode:mode,value,shared_tags:sharedTags,updated_at:new Date().toISOString()}});if(value===-1)await Promise.all(['v2','v3',RECOMMENDATION_CACHE_VERSION].map(version=>supabase(env,`connections?user_id=eq.${encodeURIComponent(user.id)}&from_work_id=eq.${encodeURIComponent(fromWorkId)}&to_work_id=eq.${encodeURIComponent(toWorkId)}&connection_type=eq.${encodeURIComponent(`${mode}:${version}`)}`,{method:'DELETE',prefer:'return=minimal'})));return json({saved:true,value,learnedTags:sharedTags.length})}
+async function recommendationFeedbackV2(request,env){const user=await currentUser(request);if(!user)return json({error:'로그인이 필요합니다.'},401);if(!dbReady(env))return json({error:'Supabase가 아직 연결되지 않았습니다.'},503);let payload;try{payload=await request.json()}catch{return json({error:'JSON 요청 본문이 올바르지 않습니다.'},400)}const fromWorkId=String(payload?.fromWorkId||'').slice(0,240),toWorkId=String(payload?.toWorkId||'').slice(0,240),mode=['story','mood','idea','visual','deep'].includes(payload?.mode)?payload.mode:'deep',value=Number(payload?.value),sharedTags=Array.isArray(payload?.sharedTags)?payload.sharedTags.slice(0,8).map(tag=>String(tag).slice(0,100)):[];if(!fromWorkId||!toWorkId||![1,-1].includes(value))return json({error:'추천 반응 정보가 올바르지 않습니다.'},400);await ensureProfile(env,user,false);let targetRows=[];try{targetRows=await supabase(env,'works?id=eq.'+encodeURIComponent(toWorkId)+'&select=title&limit=1')}catch{}const toWorkTitleKey=cardKey(targetRows?.[0]?.title||'');await supabase(env,'recommendation_feedback?on_conflict=user_id,from_work_id,to_work_id,connection_mode',{method:'POST',prefer:'resolution=merge-duplicates,return=minimal',body:{user_id:user.id,from_work_id:fromWorkId,to_work_id:toWorkId,to_work_title_key:toWorkTitleKey||null,connection_mode:mode,value,shared_tags:sharedTags,updated_at:new Date().toISOString()}});if(value===-1)await Promise.all(['v2','v3',RECOMMENDATION_CACHE_VERSION].map(version=>supabase(env,`connections?user_id=eq.${encodeURIComponent(user.id)}&from_work_id=eq.${encodeURIComponent(fromWorkId)}&to_work_id=eq.${encodeURIComponent(toWorkId)}&connection_type=eq.${encodeURIComponent(`${mode}:${version}`)}`,{method:'DELETE',prefer:'return=minimal'})));return json({saved:true,value,learnedTags:sharedTags.length})}
 // Backfilled archive rows are older snapshots of taste similarity, not discovery paths.
 // Compute similarity from current vectors; only actual recommendations can add discovery edges.
 async function constellationMap(request,env){const user=await currentUser(request);if(!user)return json({error:'로그인이 필요합니다.'},401);if(!dbReady(env))return json({error:'Supabase가 아직 연결되지 않았습니다.'},503);const [archiveRows,vectorRows,connectionRows]=await Promise.all([supabase(env,`archive_items?user_id=eq.${encodeURIComponent(user.id)}&select=work_id,work_json,rating,my_comment,ai_comment,analysis_json,created_at&order=updated_at.desc&limit=200`),supabase(env,'rpc/taste_similarity_edges',{method:'POST',body:{p_user_id:user.id,p_limit:100}}),supabase(env,`connections?user_id=eq.${encodeURIComponent(user.id)}&connection_type=neq.archive&select=from_work_id,to_work_id,connection_type,reason,score,shared_tags&order=score.desc&limit=300`)]),rows=(archiveRows||[]).filter(row=>row.work_json),savedIds=new Set(rows.map(row=>row.work_id)),analysisById=new Map(rows.map(row=>[row.work_id,row.analysis_json])),edges=[],seen=new Set;for(const edge of vectorRows||[]){if(!savedIds.has(edge.source_work_id)||!savedIds.has(edge.target_work_id))continue;const key=[edge.source_work_id,edge.target_work_id].sort().join('|'),left=analysisById.get(edge.source_work_id)?.tags||[],right=new Set((analysisById.get(edge.target_work_id)?.tags||[]).map(tag=>tag.tag)),shared=left.filter(tag=>right.has(tag.tag)).sort((a,b)=>Number(b.score)-Number(a.score)).slice(0,4).map(tag=>tag.tag),score=Math.max(0,Math.min(1,Number(edge.similarity)||0));edges.push({id:`vector:${key}`,sourceId:edge.source_work_id,targetId:edge.target_work_id,type:'taste',score,sharedTags:shared,reason:shared.length?`두 작품은 ${shared.join(' · ')}의 취향 결을 공유합니다.`:'두 작품의 전체 Taste DNA가 닮았습니다.'});seen.add(key)}for(const edge of connectionRows||[]){if(!savedIds.has(edge.from_work_id)||!savedIds.has(edge.to_work_id))continue;const key=[edge.from_work_id,edge.to_work_id].sort().join('|'),existing=edges.find(item=>[item.sourceId,item.targetId].sort().join('|')===key);if(existing){existing.discovery=true;existing.mode=String(edge.connection_type||'').split(':')[0];existing.reason=edge.reason||existing.reason;existing.sharedTags=[...new Set([...existing.sharedTags,...(edge.shared_tags||[])])].slice(0,4);existing.score=Math.max(existing.score,Math.max(0,Math.min(1,Number(edge.score)||0)));continue}edges.push({id:`discovery:${key}`,sourceId:edge.from_work_id,targetId:edge.to_work_id,type:'discovery',discovery:true,mode:String(edge.connection_type||'').split(':')[0],score:Math.max(0,Math.min(1,Number(edge.score)||0)),sharedTags:(edge.shared_tags||[]).slice(0,4),reason:edge.reason||'추천을 따라 발견한 연결입니다.'});seen.add(key)}const centrality=new Map(rows.map(row=>[row.work_id,0]));for(const edge of edges){centrality.set(edge.sourceId,(centrality.get(edge.sourceId)||0)+edge.score);centrality.set(edge.targetId,(centrality.get(edge.targetId)||0)+edge.score)}const adjacency=new Map(rows.map(row=>[row.work_id,[]]));for(const edge of edges.filter(edge=>edge.score>=.42)){adjacency.get(edge.sourceId)?.push(edge.targetId);adjacency.get(edge.targetId)?.push(edge.sourceId)}const clusterById=new Map;let cluster=0;for(const row of rows){if(clusterById.has(row.work_id))continue;const queue=[row.work_id];clusterById.set(row.work_id,cluster);while(queue.length){const id=queue.shift();for(const next of adjacency.get(id)||[])if(!clusterById.has(next)){clusterById.set(next,cluster);queue.push(next)}}cluster++}const nodes=rows.map(row=>({...toClientWork(row.work_json,row),centrality:Number((centrality.get(row.work_id)||0).toFixed(4)),cluster:clusterById.get(row.work_id)||0})).sort((a,b)=>b.centrality-a.centrality),bridge=nodes[0]?.id||null;return json({nodes,edges,bridge,stats:{works:nodes.length,connections:edges.length,clusters:cluster,vectorConnections:edges.filter(edge=>edge.type==='taste').length,discoveryConnections:edges.filter(edge=>edge.discovery).length},engine:'constellation-graph-v2'})}
-async function tasteProfileV2(request,env){const user=await currentUser(request);if(!user||!dbReady(env))return tasteProfile(request,env);const response=await tasteProfile(request,env);if(!response.ok)return response;const data=await response.json(),rows=await supabase(env,`recommendation_feedback?user_id=eq.${encodeURIComponent(user.id)}&select=value,shared_tags&order=updated_at.desc&limit=200`),signals=new Map;for(const row of rows||[])for(const tag of Array.isArray(row.shared_tags)?row.shared_tags:[]){const current=signals.get(tag)||{tag,value:0,count:0};current.value+=Number(row.value)||0;current.count++;signals.set(tag,current)}const learnedTags=[...signals.values()].filter(item=>item.value!==0).sort((a,b)=>Math.abs(b.value)-Math.abs(a.value)||b.count-a.count).slice(0,6).map(item=>({...item,sentiment:item.value>0?'more':'less'}));const positive=learnedTags.find(item=>item.value>0),statement=positive&&data.tags?.length?`${data.statement} 추천 반응에서는 ‘${positive.tag}’의 연결에 특히 끌립니다.`:data.statement;return json({...data,statement,learnedTags,feedbackCount:(rows||[]).length,engine:'taste-profile-feedback-v2'})}
+async function tasteProfileV2(request,env){
+  if(!dbReady(env))return json({error:'Supabase가 아직 연결되지 않았습니다.'},503);
+  const user=await currentUser(request);
+  if(!user)return json({error:'로그인이 필요합니다.'},401);
+  const [rows,archiveRows]=await Promise.all(tasteInputs(env,user));
+  const {signals,affinity}=preferenceSignals(rows);
+  const data=tasteProfile(archiveRows||[],affinity);
+  const learnedTags=[...signals.values()].filter(item=>item.value!==0)
+    .sort((a,b)=>Math.abs(b.value)-Math.abs(a.value)||b.count-a.count)
+    .slice(0,6).map(item=>({...item,sentiment:item.value>0?'more':'less'}));
+  const positive=learnedTags.find(item=>item.value>0);
+  const statement=positive&&data.tags.length
+    ?`${data.statement} 추천에서는 ‘${positive.tag}’에 특히 좋은 반응을 보였어요.`:data.statement;
+  return json({...data,statement,learnedTags,feedbackCount:(rows||[]).length,engine:'taste-profile-feedback-v2'});
+}

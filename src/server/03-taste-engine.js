@@ -32,7 +32,39 @@ function vectorValues(tags,category){const scores=new Map((tags||[]).map(x=>[x.t
 function weightedVectorValues(tags,mode){const category=MODE_CATEGORY[mode],scores=new Map((tags||[]).map(x=>[x.tag,Number(x.score)||0]));return LEXICON.map(([tag,group])=>(scores.get(tag)||0)*(category?(group===category?1.8:.35):1))}
 const vectorLiteral=values=>`[${values.map(value=>(Number(value)||0).toFixed(4)).join(',')}]`;
 function cosineSimilarity(a,b){let dot=0,aa=0,bb=0;for(let i=0;i<a.length;i++){dot+=a[i]*b[i];aa+=a[i]*a[i];bb+=b[i]*b[i]}return aa&&bb?dot/Math.sqrt(aa*bb):0}
-function analyzeTaste(work,myComment,rating){const source=[work.title,work.original_title,work.creator,work.description,...(work.tags||[]),myComment].filter(Boolean).join(' ').toLowerCase();const found=[];for(const [tag,category,words] of LEXICON){let hits=0;for(const word of words)if(source.includes(word.toLowerCase()))hits++;if(hits)found.push({tag,category,score:Math.min(.96,.62+hits*.08+(myComment.toLowerCase().includes(tag.toLowerCase())?.06:0)),evidence:words.find(w=>source.includes(w.toLowerCase()))||tag})}const preferred=FALLBACK[work.media_type]||FALLBACK.OTHER;let cursor=stableHash(`${work.id}:${myComment}`)%preferred.length;while(found.length<6){const tag=preferred[cursor%preferred.length],entry=LEXICON.find(x=>x[0]===tag);if(entry&&!found.some(x=>x.tag===tag))found.push({tag,category:entry[1],score:.58+((stableHash(work.id+tag)%23)/100),evidence:(work.tags||[])[0]||work.media_type});cursor++}found.sort((a,b)=>b.score-a.score);const tags=found.slice(0,8).map((x,i)=>({...x,score:Number(Math.max(.5,x.score-i*.015).toFixed(2))}));const [a,b]=tags;const reflection=myComment?`“${myComment.slice(0,72)}${myComment.length>72?'…':''}”라는 감상에서 ${a.tag}과 ${b.tag}의 결을 읽었습니다.`:`${work.title}에서 ${a.tag}과 ${b.tag}의 결이 가장 선명하게 드러납니다.`;return{engine:'metadata-lexicon-v1',generatedAt:new Date().toISOString(),rating,tags,aiComment:reflection,summary:`${a.tag}을 중심으로 ${b.tag}과 맞닿는 작품`,cost:'free'}}
+// Short Korean terms can be syllables inside unrelated words. Match a room
+// or house with particles, not 방법, 이방인, 뒤집는 or 편집. Test each term
+// independently so a second, valid occurrence in a note still counts.
+const koreanContext=new Map([
+  ['집',/(?:^|[^가-힣]|시골|고향|우리|빈|외갓|옆|초가|이웃|새)집(?=$|[^가-힣]|[이은을도만과의에]|으로|까지|처럼|밖|안)/u],
+  ['방',/(?:^|[^가-힣]|다락|단칸|건넌|지하|쪽|빈|안)방(?=$|[^가-힣]|[이은을도만과의에]|으로|까지|처럼|밖|안)/u],
+  ['정의',/(?:^|[^가-힣]|사회)정의/u]
+]);
+function tasteText(work,comment=''){
+  return [work.title,work.original_title,work.creator,work.description,...(work.tags||[]),comment]
+    .filter(Boolean).join(' ').toLowerCase();
+}
+function tasteWord(text,term){
+  if(!text.includes(term))return false;
+  if(term==='기술')return text.replace(/(?:사랑|연애|설득|협상|대화|말하기|글쓰기)의\s*기술/gu,' ').includes(term);
+  return koreanContext.get(term)?.test(text)??true;
+}
+function currentEvidence(work,analysis,tag){
+  // Historical metadata may have mistaken 감정의 for 정의. Do not fetch
+  // private notes, rewrite saved ratings, or suppress note-only evidence.
+  const term=tag?.evidence;
+  if(analysis?.wordContext===1||(!koreanContext.has(term)&&term!=='기술'))return true;
+  const text=tasteText(work);
+  return !text.includes(term)||tasteWord(text,term);
+}
+function analyzeTaste(work,myComment,rating){
+  const source=tasteText(work,myComment),found=[];
+  for(const [tag,category,words] of LEXICON){
+    const hits=words.filter(word=>tasteWord(source,word.toLowerCase()));
+    if(hits.length)found.push({tag,category,score:Math.min(.96,.62+hits.length*.08+
+      (myComment.toLowerCase().includes(tag.toLowerCase())?.06:0)),evidence:hits[0]});
+  }
+  const preferred=FALLBACK[work.media_type]||FALLBACK.OTHER;let cursor=stableHash(`${work.id}:${myComment}`)%preferred.length;while(found.length<6){const tag=preferred[cursor%preferred.length],entry=LEXICON.find(x=>x[0]===tag);if(entry&&!found.some(x=>x.tag===tag))found.push({tag,category:entry[1],score:.58+((stableHash(work.id+tag)%23)/100),evidence:(work.tags||[])[0]||work.media_type});cursor++}found.sort((a,b)=>b.score-a.score);const tags=found.slice(0,8).map((x,i)=>({...x,score:Number(Math.max(.5,x.score-i*.015).toFixed(2))}));const [a,b]=tags;const reflection=myComment?`“${myComment.slice(0,72)}${myComment.length>72?'…':''}”라는 감상에서 ${a.tag}과 ${b.tag}의 결을 읽었습니다.`:`${work.title}에서 ${a.tag}과 ${b.tag}의 결이 가장 선명하게 드러납니다.`;return{engine:'metadata-lexicon-v1',wordContext:1,generatedAt:new Date().toISOString(),rating,tags,aiComment:reflection,summary:`${a.tag}을 중심으로 ${b.tag}과 맞닿는 작품`,cost:'free'}}
 const LOCAL_AI_BLOCKED_HOSTS=new Set(['api.openai.com','api.anthropic.com','generativelanguage.googleapis.com','api.mistral.ai','api.cohere.com']);
 const EDITORIAL_PROMPT_VERSION='personal-editorial-v8-copyedit';
 const EDITORIAL_WEAK_ENDING = /마주(?:하|한|할|해|했|치|친|칠|쳐|쳤)|충돌하|담긴|그려지는|보여주는|(?:다|요)\s+작품\.|[가-힣]{2,}의\s+작품\.|성장의 밑거름|거대한 파도|의 의미를 새로 묻/u;
