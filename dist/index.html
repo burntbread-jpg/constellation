@@ -15,7 +15,7 @@
   <title>취향 성좌 — 장르 밖으로 이어지는 작품</title>
   <link rel="stylesheet" href="styles.css?v=3" />
   <link rel="stylesheet" href="live-search.css" />
-  <link rel="stylesheet" href="archive.css?v=52" />
+  <link rel="stylesheet" href="archive.css?v=53" />
   <link rel="stylesheet" href="pwa.css?v=45" />
   <link rel="stylesheet" href="accessibility.css?v=45" />
   <link rel="stylesheet" href="metadata.css?v=84" />
@@ -142,7 +142,7 @@
             </div>
             <div class="constellation-legend" aria-label="지도 범례"><span class="taste">Taste DNA 유사도</span><span class="discovery">추천에서 발견</span></div>
           <div id="constellation" class="constellation" aria-label="저장한 작품의 취향 연결 지도"></div>
-          <div id="connectionDetail" class="map-detail">선을 따라가면 작품 사이에 숨어 있던 이유가 보입니다.</div>
+          <div id="connectionDetail" class="map-detail" role="status">선을 따라가면 작품 사이에 숨어 있던 이유가 보입니다.</div>
         </div>
         <div class="dna-card">
           <div class="card-title"><span>나의 Taste DNA</span><small>저장한 작품을 바탕으로</small></div>
@@ -164,14 +164,16 @@
             <button id="exportArchiveJson" type="button">JSON 백업</button>
             <button id="exportArchiveCsv" type="button">CSV 내보내기</button>
             <button id="importArchiveButton" type="button">JSON 가져오기</button>
+            <button id="cancelArchiveImport" type="button" hidden>가져오기 중단</button>
             <input id="importArchiveFile" type="file" accept="application/json,.json" hidden />
             <button id="deleteAccountData" class="archive-delete-all" type="button">내 취향 데이터 모두 삭제</button>
           </div>
         </div>
+        <p id="archiveImportProgress" role="status" hidden></p>
         <details class="privacy-note"><summary>내 데이터는 어떻게 사용되나요?</summary><p>저장 작품, 별점, 한줄평과 추천 반응은 로그인한 사용자의 Taste DNA와 성좌를 만드는 데만 사용됩니다. 개인 기록은 공유 리포트에 포함되지 않으며, 외부 광고 서비스로 전송하지 않습니다. ‘내 취향 데이터 모두 삭제’를 실행하면 개인 기록·추천 학습값·정보 신고가 한 번에 제거되고 공용 작품 정보만 남습니다. <a href="/privacy.html">보관 기간 자세히 보기</a></p></details>
         <div class="archive-controls">
           <label class="archive-search"><span>검색</span><input id="archiveSearch" type="search" placeholder="제목·작가·Taste DNA" /></label>
-          <label><span>매체</span><select id="archiveTypeFilter"><option value="all">전체 매체</option><option value="FILM">영화</option><option value="TV">TV</option><option value="ANIME">애니</option><option value="BOOK">책</option><option value="MANGA">만화</option></select></label>
+          <label><span>매체</span><select id="archiveTypeFilter"><option value="all">전체 매체</option><option value="FILM">영화</option><option value="TV">TV</option><option value="ANIME">애니</option><option value="BOOK">책</option><option value="MANGA">만화</option><option value="GAME">게임</option></select></label>
           <label><span>상태</span><select id="archiveStateFilter"><option value="all">전체 상태</option><option value="completed">감상 완료</option><option value="planned">보고 싶음</option></select></label>
           <label><span>정렬</span><select id="archiveSort"><option value="updated">최근 수정</option><option value="saved">저장일</option><option value="rating">별점</option><option value="bridge">Bridge Score</option><option value="title">제목</option></select></label>
         </div>
@@ -200,6 +202,7 @@
       <label class="comment-field"><span>한 줄 평 <small>선택</small></span>
         <textarea id="commentInput" maxlength="500" rows="3" placeholder="기억하고 싶은 장면이나 생각"></textarea>
       </label>
+      <div id="saveFeedback" role="status"></div>
       <button id="analyzeSaveBtn" class="analyze-save" type="submit">성좌에 담기</button>
     </form>
   </dialog>
@@ -303,6 +306,6 @@
     <p id="authMessage" class="auth-message" role="status"></p>
     <a class="auth-privacy" href="/privacy.html">개인정보 안내</a>
   </dialog>
-  <script src="app.js?v=121"></script>
+  <script src="app.js?v=122"></script>
 </body>
 </html>

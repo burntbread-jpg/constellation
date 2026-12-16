@@ -17,11 +17,11 @@
     "scenarios": 150,
     "recommendations": 450,
     "scenarioPassRate": 1,
-    "tagAlignment": 0.9844,
+    "tagAlignment": 0.9822,
     "crossMediaRate": 1,
-    "modeDifferentiation": 0.9467,
+    "modeDifferentiation": 0.9333,
     "editorialQuality": 1,
-    "perCaseUniqueRate": 0.4933
+    "perCaseUniqueRate": 0.4956
   },
   "perMode": {
     "story": {
@@ -33,7 +33,7 @@
     "mood": {
       "scenarios": 30,
       "passRate": 1,
-      "tagAlignment": 0.9889,
+      "tagAlignment": 0.9778,
       "crossMediaRate": 1
     },
     "idea": {
@@ -118,7 +118,7 @@
     {
       "id": "eval:anime:ghost-shell",
       "title": "공각기동대",
-      "modeDifferentiation": 1,
+      "modeDifferentiation": 0.6,
       "uniqueRate": 0.2667
     },
     {
@@ -149,7 +149,7 @@
       "id": "eval:film:eternal-sunshine",
       "title": "이터널 선샤인",
       "modeDifferentiation": 1,
-      "uniqueRate": 0.7333
+      "uniqueRate": 0.6667
     },
     {
       "id": "eval:anime:gunbuster",
@@ -203,7 +203,7 @@
       "id": "eval:manga:parasyte",
       "title": "기생수",
       "modeDifferentiation": 1,
-      "uniqueRate": 0.5333
+      "uniqueRate": 0.6667
     },
     {
       "id": "eval:anime:fullmetal",
