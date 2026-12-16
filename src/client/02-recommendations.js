@@ -1,13 +1,14 @@
-const instantJob=fetch('/search-catalog.json?v=2')
+const instantJob=fetch('/search-catalog.json?v=3')
   .then(r=>r.ok?r.json():Promise.reject())
   .then(refs=>instantReferences=Array.isArray(refs)&&refs.length?refs:instantReferences)
   .catch(()=>loadWorkReferences().then(refs=>instantReferences=refs.length?refs.filter(w=>w.posterUrl&&w.year&&!w.directOnly&&w.catalogStatus!=='quarantined'):instantReferences));
 let workReferencesJob;
 const hiddenRecommendations = new Set();
-let recentTitles=[];
-const availableRecommendation = work => !recentTitles.some(title=>referenceKey(title)===referenceKey(work.title)) && !archive.includes(work.id) && !hiddenRecommendations.has(referenceKey(work.title));
+let recentTitles=[],cardKey=referenceKey;
+instantJob.then(refs=>cardKey=cardTitleKey(refs));
+const availableRecommendation = work => ![works[current].title,...recentTitles].some(t=>cardKey(t)===cardKey(work.title)) && !archive.includes(work.id) && !hiddenRecommendations.has(cardKey(work.title));
 function loadWorkReferences() {
-  return workReferencesJob ||= fetch('/work-reference.json?v=16')
+  return workReferencesJob ||= fetch('/work-reference.json?v=17')
     .then(response => response.ok ? response.json() : Promise.reject())
     .then(items => Array.isArray(items) ? items : [])
     .catch(() => { workReferencesJob = null; return []; });
@@ -24,7 +25,7 @@ function reviewedConnections(id, connectionMode, references) {
     .sort((a,b) => Number(hasWorkRecognition(b)) - Number(hasWorkRecognition(a)));
 }
 
-// Attribution belongs to the active visit, never to a cached work.
+// @internal Attribution belongs to the active visit, never to a cached work.
 let arrival=null, observationKey='', observer;
 const seenCards=new Set(), eventQueue=[];
 function flushRecommendationEvents(){
@@ -94,16 +95,22 @@ async function renderRecs(){
     if(controller.signal.aborted || selected!==current || selectedMode!==mode)return;
     if(curated.length>=3){recommendationCache.set(key,curated);paintRecommendations(curated);return;}
     if(curated.length)paintRecommendations(curated);
-    const shown=Array.from(document.querySelectorAll('#modeTabs button')).flatMap(tab=>recommendationCache.get(selected+':'+tab.dataset.mode)||[]).map(w=>w.title);
+    // @internal Keys are <provider:work:id>:<mode>. Never prefix-match a shorter work ID.
+    // @internal Keep only other sources' last ten default trios in memory; never append them to the URL.
+    const shown=[],others=[];
+    for(const [k,list] of recommendationCache){
+      const own=k.slice(0,k.lastIndexOf(':'))===selected;
+      if(own||k.endsWith(':deep'))(own?shown:others).push(...list.map(w=>w.title));
+    }
     const response=await fetch('/api/recommendations',{
       method:'POST',headers:{'content-type':'application/json'},signal:controller.signal,
-      body:JSON.stringify({work:{...works[selected],id:selected},mode:scope==='discovery'?'deep':selectedMode,scope,recent:recentTitles,shown})
+      body:JSON.stringify({work:{...works[selected],id:selected},mode:scope==='discovery'?'deep':selectedMode,scope,recent:recentTitles,shown,exposed:others.slice(-30)})
     });
     const data=await response.json();
     if(!response.ok)throw new Error(data.error);
     if(controller.signal.aborted || selected!==current || selectedMode!==mode)return;
     const items=[...curated];
-    for(const item of data.items||[])if(items.length<3&&availableRecommendation(item)&&!items.some(work=>referenceKey(work.title)===referenceKey(item.title)))items.push(item);
+    for(const item of data.items||[])if(items.length<3&&availableRecommendation(item)&&!items.some(work=>cardKey(work.title)===cardKey(item.title)))items.push(item);
     if(curated.length)items.sort((a,b)=>Number(hasWorkRecognition(b))-Number(hasWorkRecognition(a)));
     if(items.length===3)recommendationCache.set(key,items);
     const persisted=items.filter(item=>item.persisted);
@@ -120,7 +127,7 @@ function paintRecommendations(items){items.forEach(w=>works[w.id]={...works[w.id
   if(w.curatedReason)return`<article class="rec-card rec-action"><button class="rec-open" data-recommendation="${esc(w.id)}"><span class="type">${esc(w.mediaType)}</span><h4>${esc(w.title)}</h4><span class="creator">${esc(w.creator)}</span><p class="reason">“${esc(w.editorialIntro||w.curatedReason)}”</p><small>${esc(w.recognition?.[0]?.label||'')}</small></button></article>`;
   const fallback=String(w.description||'').split(/[.!?。]\s*/)[0].slice(0,120),intro=isGenericEditorial(w.editorialIntro)?'':w.editorialIntro,sourceMedia=w.fromMediaType||works[w.fromWorkId||current]?.mediaType||works[w.fromWorkId||current]?.type||'OTHER',metric=`data-source-media="${esc(sourceMedia)}" data-target-media="${esc(w.mediaType||w.type||'OTHER')}"`;return`<article class="rec-card rec-action" data-card-id="${esc(w.id)}"><button class="rec-open" data-recommendation="${esc(w.id)}"><span class="type">${esc(w.mediaType)}</span><span class="match-score">${Math.round((w.similarity||0)*100)}% DNA</span><h4>${esc(w.title)}</h4><span class="creator">${esc(w.creator)}</span><p class="reason">${intro?`“${esc(intro)}”`:esc(fallback)}</p><small>${w.recognition?.[0]?esc(w.recognition[0].label)+' · ':''}${(w.sharedTags||[]).map(t=>`#${esc(t)}`).join(' ')}${w.persisted?' · 성좌에 기록됨':' · 무료 메타데이터 연결'}</small></button><div class="rec-feedback" aria-label="이 추천이 마음에 드나요?"><span>이 연결은 어때요?</span><button data-feedback="1" data-from="${esc(w.fromWorkId||current)}" data-to="${esc(w.id)}" data-mode="${esc(w.mode||mode)}" ${metric} data-shared="${esc(JSON.stringify(w.sharedTags||[]))}" class="${w.feedback===1?'selected':''}" aria-label="좋은 추천">♥</button><button data-feedback="-1" data-from="${esc(w.fromWorkId||current)}" data-to="${esc(w.id)}" data-mode="${esc(w.mode||mode)}" ${metric} data-shared="${esc(JSON.stringify(w.sharedTags||[]))}" aria-label="관심 없는 추천">숨기기</button></div></article>`}).join(''):'<div class="recommendation-loading">이 모드에서 충분히 닮은 작품을 찾지 못했습니다.</div>';observeCards()}
 async function sendRecommendationFeedback(button){const value=Number(button.dataset.feedback),card=button.closest('.rec-card');let sharedTags=[];try{sharedTags=JSON.parse(button.dataset.shared||'[]')}catch{}button.disabled=true;try{const r=await fetch('/api/recommendation-feedback',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({fromWorkId:button.dataset.from,toWorkId:button.dataset.to,mode:button.dataset.mode,value,sharedTags,discovery:mode==='discovery',sourceMediaType:button.dataset.sourceMedia,targetMediaType:button.dataset.targetMedia})}),data=await r.json();if(!r.ok)throw new Error(data.error||'feedback');if(value===-1){
-  hiddenRecommendations.add(referenceKey(works[button.dataset.to].title));
+  hiddenRecommendations.add(cardKey(works[button.dataset.to].title));
   const key=`${current}:${mode}`, visible=recommendationCache.get(key);
   for(const [cachedKey,items] of recommendationCache){
     if(items.some(item=>!availableRecommendation(item)))recommendationCache.delete(cachedKey);

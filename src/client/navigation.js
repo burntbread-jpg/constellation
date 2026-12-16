@@ -5,7 +5,7 @@ function localReference(item){
   const edition=['MANGA','BOOK'].includes(item.mediaType)?'series':item.year;
   return {...item,id:item.id||['catalog',item.mediaType.toLowerCase(),key,edition].join(':'),source:item.source||'검수 카탈로그'};
 }
-// A title lookup may return a different edition or a synthetic catalogue ID.
+// A title lookup can miss an edition.
 // @internal Keep only public work metadata in this history entry, never archive notes or account data.
 function navigationSnapshot(work){
   const fields=['id','externalId','canonicalKey','title','originalTitle','mediaType','type',
