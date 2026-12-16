@@ -25,6 +25,8 @@ function saveWorkLocation(replace){
   document.title=work.title+' · 취향 성좌';
 }
 async function restoreWorkLocation(){
+  setSearchOpen(false);
+  $('#searchInput').value='';
   const turn=++navigationTurn;
   const params=new URLSearchParams(location.search),requestedId=params.get('work')||'evangelion';
   const title=params.get('title'),media=params.get('media'),year=params.get('year');
@@ -43,9 +45,13 @@ async function restoreWorkLocation(){
     }
     // Fresh links lack history.state. Resolve only an exact ID or a documented provider alias.
     // Never silently replace a missing ID with another work from the same title and year.
-    const refs=(await loadWorkReferences()).filter(w=>w.posterUrl&&matches(w)).map(localReference);
+    const byIdentity=references=>references.filter(w=>w.posterUrl&&matches(w)).map(localReference)
+      .filter(w=>w.id===requestedId||w.providerId===requestedId);
+    let exact=byIdentity(instantReferences);
+    if(!exact.length)exact=byIdentity(await instantJob);
+    // A previously shared work may have a cover, but still lack a verified credit or review.
+    if(!exact.length)exact=byIdentity(await loadWorkReferences());
     if(turn!==navigationTurn)return;
-    const exact=refs.filter(w=>w.id===requestedId||w.providerId===requestedId);
     let match=null;
     if(exact.length===1){
       const record=exact[0];

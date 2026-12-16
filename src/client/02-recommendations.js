@@ -1,9 +1,13 @@
+const instantJob=fetch('/search-catalog.json?v=1')
+  .then(r=>r.ok?r.json():Promise.reject())
+  .then(refs=>instantReferences=Array.isArray(refs)&&refs.length?refs:instantReferences)
+  .catch(()=>loadWorkReferences().then(refs=>instantReferences=refs.length?refs.filter(w=>w.posterUrl&&w.year):instantReferences));
 let workReferencesJob;
 const hiddenRecommendations = new Set();
 let recentTitles=[];
 const availableRecommendation = work => !recentTitles.some(title=>referenceKey(title)===referenceKey(work.title)) && !archive.includes(work.id) && !hiddenRecommendations.has(referenceKey(work.title));
 function loadWorkReferences() {
-  return workReferencesJob ||= fetch('/work-reference.json?v=14')
+  return workReferencesJob ||= fetch('/work-reference.json?v=15')
     .then(response => response.ok ? response.json() : Promise.reject())
     .then(items => Array.isArray(items) ? items : [])
     .catch(() => { workReferencesJob = null; return []; });
@@ -85,7 +89,7 @@ async function renderRecs(){
   box.innerHTML='<p class="recommendation-loading">작품을 찾는 중…</p>';
   let curated=[];
   try {
-    curated=scope==='featured'&&recs[selected]?reviewedConnections(selected,selectedMode,await loadWorkReferences()):[];
+    curated=scope==='featured'&&recs[selected]?reviewedConnections(selected,selectedMode,await instantJob):[];
     if(controller.signal.aborted || selected!==current || selectedMode!==mode)return;
     if(curated.length>=3){recommendationCache.set(key,curated);paintRecommendations(curated);return;}
     if(curated.length)paintRecommendations(curated);
@@ -128,7 +132,28 @@ async function sendRecommendationFeedback(button){const value=Number(button.data
 async function selectWork(id,{scrollToDetails=true,origin=null,restore=null}={}){
   if(!Object.hasOwn(works,id))return;
   const turn=++navigationTurn;
-  searchController?.abort();clearTimeout(searchTimer);setSearchOpen(false);
+  setSearchOpen(false);
   if(restore)recentTitles=restore.recent||[];
   else if(id!==current)recentTitles=origin||!scrollToDetails?[...recentTitles,works[current].title].slice(-10):[];
-  arrival=origin;current=id;mode=restore?.mode||'deep';$$('#modeTabs button').forEach(b=>{const active=b.dataset.mode===mode;b.classList.toggle('active',active);b.setAttribute('aria-selected',String(active))});works[id]=withWorkReference(works[id],await loadWorkReferences());if(current!==id||turn!==navigationTurn)return;renderWork();saveWorkLocation(!!restore);$('#searchResults').hidden=true;$('#searchInput').value='';if(scrollToDetails)$('#workSection').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})}
+  arrival=origin;
+  current=id;
+  mode=restore?.mode||'deep';
+  $$('#modeTabs button').forEach(b=>{
+    const active=b.dataset.mode===mode;
+    b.classList.toggle('active',active);
+    b.setAttribute('aria-selected',String(active));
+  });
+  const reviewed=withWorkReference(works[id],instantReferences);
+  if(reviewed.reviewedPosterUrl)works[id]=reviewed;
+  else{
+    const refs=await loadWorkReferences();
+    if(current!==id||turn!==navigationTurn)return;
+    works[id]=withWorkReference(works[id],refs);
+  }
+  renderWork();
+  saveWorkLocation(!!restore);
+  $('#searchInput').value='';
+  if(scrollToDetails)$('#workSection').scrollIntoView({
+    behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'
+  });
+}

@@ -18,7 +18,19 @@ const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=value=>String(value??'').replace(/[&<>'"]/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[ch]));
 const attr=value=>encodeURIComponent(String(value??''));
 const safeUrl=value=>{if(!value)return'';try{const u=new URL(String(value),location.origin);return u.protocol==='http:'||u.protocol==='https:'?u.href:''}catch{return''}};
-function setSearchOpen(open){$('#searchResults').hidden=!open;$('#searchInput').setAttribute('aria-expanded',String(open))}
+function setSearchOpen(open){
+  $('#searchResults').hidden=!open;
+  $('#searchInput').setAttribute('aria-expanded',String(open));
+  if(!open&&searchController){
+    clearTimeout(searchTimer);
+    searchController.abort();
+    searchController=null;
+    partialQuery=null;
+    $('#searchResults').replaceChildren();
+    $('#sourceStatus').className='source-status';
+    $('#sourceStatus').textContent='검수한 작품은 바로 표시하고 다른 결과를 이어서 찾아요.';
+  }
+}
 function updateConnectionStatus(){const status=$('#connectionStatus');if(!status)return;status.hidden=navigator.onLine;document.documentElement.classList.toggle('is-offline',!navigator.onLine)}
 async function installApp(){if(!installPrompt){toast('공유 버튼을 누른 뒤 ‘홈 화면에 추가’를 선택하세요.');return}const prompt=installPrompt;installPrompt=null;$('#installApp').hidden=true;await prompt.prompt();const choice=await prompt.userChoice;if(choice.outcome==='accepted')toast('취향 성좌를 홈 화면에 설치했어요.')}
 function enableAppShell(){const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true,isIos=/iphone|ipad|ipod/i.test(navigator.userAgent);updateConnectionStatus();if(isIos&&!standalone)$('#installApp').hidden=false;addEventListener('online',()=>{updateConnectionStatus();toast('연결이 복구됐어요.')});addEventListener('offline',updateConnectionStatus);addEventListener('beforeinstallprompt',event=>{event.preventDefault();installPrompt=event;$('#installApp').hidden=false});addEventListener('appinstalled',()=>{installPrompt=null;$('#installApp').hidden=true});$('#installApp').onclick=installApp;if('serviceWorker'in navigator)addEventListener('load',()=>navigator.serviceWorker.register('/service-worker.js').catch(()=>{}))}
