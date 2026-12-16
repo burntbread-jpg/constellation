@@ -1,8 +1,9 @@
 let workReferencesJob;
 const hiddenRecommendations = new Set();
-const availableRecommendation = work => !archive.includes(work.id) && !hiddenRecommendations.has(referenceKey(work.title));
+let recentTitles=[];
+const availableRecommendation = work => !recentTitles.some(title=>referenceKey(title)===referenceKey(work.title)) && !archive.includes(work.id) && !hiddenRecommendations.has(referenceKey(work.title));
 function loadWorkReferences() {
-  return workReferencesJob ||= fetch('/work-reference.json?v=12')
+  return workReferencesJob ||= fetch('/work-reference.json?v=13')
     .then(response => response.ok ? response.json() : Promise.reject())
     .then(items => Array.isArray(items) ? items : [])
     .catch(() => { workReferencesJob = null; return []; });
@@ -78,7 +79,7 @@ async function renderRecs(){
   recommendationController?.abort();
   const controller=recommendationController=new AbortController();
   const cached=recommendationCache.get(key);
-  if(cached?.length){paintRecommendations(cached);box.setAttribute('aria-busy','false');return;}
+  if(cached?.length&&cached.every(availableRecommendation)){paintRecommendations(cached);box.setAttribute('aria-busy','false');return;}
   paintPosterOrbit(works[selected]);
   box.setAttribute('aria-busy','true');
   box.innerHTML='<p class="recommendation-loading">작품을 찾는 중…</p>';
@@ -88,9 +89,10 @@ async function renderRecs(){
     if(controller.signal.aborted || selected!==current || selectedMode!==mode)return;
     if(curated.length>=3){recommendationCache.set(key,curated);paintRecommendations(curated);return;}
     if(curated.length)paintRecommendations(curated);
+    const shown=Array.from(document.querySelectorAll('#modeTabs button')).flatMap(tab=>recommendationCache.get(selected+':'+tab.dataset.mode)||[]).map(w=>w.title);
     const response=await fetch('/api/recommendations',{
       method:'POST',headers:{'content-type':'application/json'},signal:controller.signal,
-      body:JSON.stringify({work:{...works[selected],id:selected},mode:scope==='discovery'?'deep':selectedMode,scope})
+      body:JSON.stringify({work:{...works[selected],id:selected},mode:scope==='discovery'?'deep':selectedMode,scope,recent:recentTitles,shown})
     });
     const data=await response.json();
     if(!response.ok)throw new Error(data.error);
@@ -123,4 +125,10 @@ async function sendRecommendationFeedback(button){const value=Number(button.data
   if(!$('#recommendations .rec-card'))renderRecs();
   toast('추천을 숨겼어요.');
 }else{button.classList.add('selected');toast(data.learnedTags?'이 취향의 결을 다음 추천에 반영할게요.':'좋은 연결로 기억했어요.')}}catch(error){button.disabled=false;toast(error.message||'반응을 저장하지 못했습니다.')}}
-async function selectWork(id,{scrollToDetails=true,origin=null}={}){arrival=origin;current=id;mode='deep';$$('#modeTabs button').forEach(b=>{const active=b.dataset.mode==='deep';b.classList.toggle('active',active);b.setAttribute('aria-selected',String(active))});works[id]=withWorkReference(works[id],await loadWorkReferences());if(current!==id)return;renderWork();$('#searchResults').hidden=true;$('#searchInput').value='';if(scrollToDetails)$('#workSection').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})}
+async function selectWork(id,{scrollToDetails=true,origin=null,restore=null}={}){
+  if(!Object.hasOwn(works,id))return;
+  const turn=++navigationTurn;
+  searchController?.abort();clearTimeout(searchTimer);setSearchOpen(false);
+  if(restore)recentTitles=restore.recent||[];
+  else if(id!==current)recentTitles=origin||!scrollToDetails?[...recentTitles,works[current].title].slice(-10):[];
+  arrival=origin;current=id;mode=restore?.mode||'deep';$$('#modeTabs button').forEach(b=>{const active=b.dataset.mode===mode;b.classList.toggle('active',active);b.setAttribute('aria-selected',String(active))});works[id]=withWorkReference(works[id],await loadWorkReferences());if(current!==id||turn!==navigationTurn)return;renderWork();saveWorkLocation(!!restore);$('#searchResults').hidden=true;$('#searchInput').value='';if(scrollToDetails)$('#workSection').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})}

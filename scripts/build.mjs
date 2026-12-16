@@ -11,10 +11,12 @@ export const bundles = {
     'src/client/01-core.js',
     'src/client/02-recommendations.js',
     'src/client/03-archive.js',
+    'src/client/navigation.js',
     'src/client/04-events.js'
   ],
   review: [
-    'src/client/05-ai-ab.js'
+    'src/client/05-ai-ab.js',
+    'src/client/06-duplicates.js'
   ],
   server: [
     'src/server/01-providers.js',
@@ -22,6 +24,7 @@ export const bundles = {
     'src/server/03-taste-engine.js',
     'src/server/04-archive.js',
     'src/work-reference.js',
+    'src/server/connection-themes.js',
     'src/server/05-recommendations.js',
     'src/server/06-router.js'
   ]
@@ -43,7 +46,7 @@ export async function workReferences({includeMetaphorEdits = true} = {}) {
       title, mediaType, year, creator, editorialIntro: intro, description, posterUrl, canonicalKey
     });
   }
-  for (const item of evidence) references.set(key(item), {...references.get(key(item)), ...item});
+  for (const item of evidence.filter(item=>!item.supplement)) references.set(key(item), {...references.get(key(item)), ...item});
   const auditEdits = JSON.parse(await readFile(join(root, 'src/server/editorial-audit.json'), 'utf8'));
   for (const [identity, editorialIntro] of Object.entries(auditEdits)) {
     const [mediaType, title, year] = identity.split('|');
@@ -97,6 +100,11 @@ export async function workReferences({includeMetaphorEdits = true} = {}) {
       references.set(slot, {...previous,editorialIntro:after,edited:true,
         ...(priorReview ? {approvedEditorialIntro:before} : {})});
     }
+  }
+  for(const {supplement,...item} of evidence.filter(item=>item.supplement)){
+    const original=references.get(key(item));
+    if(!original)throw new Error('Missing supplement target '+item.title);
+    references.set(key(item),{...item,...original,aliases:[...new Set([...(item.aliases||[]),...(original.aliases||[])])]});
   }
   return [...references.values()];
 }

@@ -2090,3 +2090,39 @@ test('constellation graph combines Taste DNA similarity with saved discovery pat
   assert.ok(data.stats.connections >= 1);
   assert.ok(data.bridge);
 });
+
+test('recent navigation excludes returning titles even under a different provider ID', async()=>{
+  const recommend=async(work,recent=[],mode='deep')=>{
+    const response=await worker.fetch(new Request('https://site.test/api/recommendations',{
+      method:'POST',headers:{'content-type':'application/json','cf-connecting-ip':'journey-test'},
+      body:JSON.stringify({work,mode,recent})
+    }),{});
+    assert.equal(response.status,200);
+    const {items}=await response.json();
+    assert.equal(items.length,3);
+    assert.equal(new Set(items.map(w=>w.title)).size,3);
+    for(const item of items)assert.ok(![work.title,...recent].includes(item.title),item.title);
+    return items;
+  };
+  let work={id:'other:38',title:'이터널 선샤인',year:2004,mediaType:'FILM'};
+  const recent=['설국','퍼소나'];
+  for(let i=0;i<7;i++){
+    const items=await recommend(work,recent);
+    recent.push(work.title);
+    work=items[0];
+  }
+  const persona={id:'film:797',title:'퍼소나',year:1966,mediaType:'FILM'};
+  const amadeus={id:'film:279',title:'아마데우스',year:1984,mediaType:'FILM'};
+  for(const mode of ['deep','idea','story','mood','visual']){
+    const titles=async w=>(await recommend(w,[],mode)).map(item=>item.title).sort();
+    assert.notDeepEqual(await titles(persona),await titles(amadeus));
+  }
+});
+
+test('one-letter Dune includes book and both distinct films, filtered by media when requested',async()=>{
+  for(const q of ['듄','듄 영화']){
+    const data=await (await worker.fetch(new Request('https://site.test/api/search?q='+encodeURIComponent(q)),env)).json();
+    assert.deepEqual(data.items.map(w=>w.year).sort(),q==='듄'?[1965,1984,2021]:[1984,2021]);
+    assert.ok(data.items.every(w=>w.posterUrl&&w.creator&&w.editorialIntro.endsWith('작품.')));
+  }
+});

@@ -76,7 +76,7 @@ test('PWA shell and HTML request the same current client bundle', async () => {
   assert.ok(version);
   assert.match(worker, new RegExp(`app\\.js\\?v=${version}`));
   assert.match(worker, new RegExp(`taste-constellation-shell-v${version}`));
-  assert.match(worker,/ai-ab\.js\?v=6/);
+  assert.match(worker,/ai-ab\.js\?v=7/);
 });
 
 test('work details diagnose incomplete metadata and link each gap to a correction report', async () => {
@@ -348,7 +348,7 @@ test('GitHub Actions blocks build, recommendation, security, accessibility, and 
 
 test('review dashboard presents duplicate detection as a read-only operation', async () => {
   const html=await readFile(new URL('../dist/client/index.html',import.meta.url),'utf8');
-  const core=await readFile(new URL('../src/client/01-core.js',import.meta.url),'utf8');
+  const core=await readFile(new URL('../src/client/06-duplicates.js',import.meta.url),'utf8');
   assert.match(html,/id="duplicateCandidateList"/);
   assert.match(core,/\/api\/duplicate-candidates/);
   assert.match(core,/읽기 전용 탐지 결과 · 병합되지 않음/);
@@ -357,7 +357,7 @@ test('review dashboard presents duplicate detection as a read-only operation', a
 
 test('duplicate merge requires explicit confirmation and submits reviewed fields', async()=>{
   const html=await readFile(new URL('../dist/client/index.html',import.meta.url),'utf8');
-  const core=await readFile(new URL('../src/client/01-core.js',import.meta.url),'utf8');
+  const core=await readFile(new URL('../src/client/06-duplicates.js',import.meta.url),'utf8');
   assert.match(html,/id="duplicatePreviewDialog"/);
   assert.match(core,/\/api\/duplicate-preview/);
   assert.match(core,/data-duplicate-confirm/);
@@ -367,13 +367,13 @@ test('duplicate merge requires explicit confirmation and submits reviewed fields
 
 test('review dashboard exposes duplicate merge audit and integrity status',async()=>{
   const html=await readFile(new URL('../dist/client/index.html',import.meta.url),'utf8');
-  const core=await readFile(new URL('../src/client/01-core.js',import.meta.url),'utf8');
+  const core=await readFile(new URL('../src/client/06-duplicates.js',import.meta.url),'utf8');
   assert.match(html,/id="duplicateMergeSummary"/);assert.match(html,/id="duplicateMergeList"/);
   assert.match(core,/\/api\/duplicate-merges/);assert.match(core,/무결성 정상/);assert.match(core,/감사 기록/);
 });
 
 test('review dashboard can safely restore a merged work catalog',async()=>{
-  const core=await readFile(new URL('../src/client/01-core.js',import.meta.url),'utf8');
+  const core=await readFile(new URL('../src/client/06-duplicates.js',import.meta.url),'utf8');
   const router=await readFile(new URL('../src/server/06-router.js',import.meta.url),'utf8');
   const migration=await readFile(new URL('../supabase/migrations/20261011_stage48_duplicate_merge_recovery.sql',import.meta.url),'utf8');
   assert.match(core,/confirmation:'RESTORE_CATALOG'/);assert.match(core,/개인화 데이터는 대표 작품에 유지/);
@@ -385,12 +385,12 @@ test('work detail omits the generic culture bridge sentence and restored pairs s
   const core=await readFile(new URL('../src/client/01-core.js',import.meta.url),'utf8');
   const storage=await readFile(new URL('../src/server/02-storage.js',import.meta.url),'utf8');
   assert.doesNotMatch(html,/id="cultureContext"/);assert.doesNotMatch(core,/\$\('#cultureContext'\)/);
-  assert.match(storage,/restoredPairs/);assert.match(core,/구분 예외/);
+  assert.match(storage,/restoredPairs/);assert.match(await readFile(new URL('../src/client/06-duplicates.js',import.meta.url),'utf8'),/구분 예외/);
 });
 
 test('review dashboard manages persistent work identity exceptions',async()=>{
   const html=await readFile(new URL('../dist/client/index.html',import.meta.url),'utf8');
-  const core=await readFile(new URL('../src/client/01-core.js',import.meta.url),'utf8');
+  const core=await readFile(new URL('../src/client/06-duplicates.js',import.meta.url),'utf8');
   const router=await readFile(new URL('../src/server/06-router.js',import.meta.url),'utf8');
   const migration=await readFile(new URL('../supabase/migrations/20261012_stage50_identity_exceptions.sql',import.meta.url),'utf8');
   assert.match(html,/id="identityExceptionList"/);assert.match(core,/서로 다른 작품/);assert.match(core,/\/api\/identity-exceptions/);
@@ -549,7 +549,7 @@ test('AI editorial default activation requires a private 40-work personal blinde
   assert.match(server,/const AI_EDITORIAL_AB_SAMPLE=/);assert.equal((server.match(/\['(?:ANIME|FILM|BOOK|MANGA)'/g)||[]).length,40);
   assert.match(server,/sample:generated>=target/);assert.match(server,/eligible\.length>=target/);assert.match(server,/personalReviews/);assert.match(server,/uniqueEditorialAbControl/);assert.match(server,/appendAiEditorialAbItems/);assert.match(server,/recommendationReady/);assert.match(server,/\[1,2,3\]\.includes\(scoreA\)/);assert.match(server,/aiPassRate>=Number\(run\.min_pass_rate/);assert.match(server,/personalApproved/);assert.match(server,/preferenceUplift>=Number\(run\.min_preference_uplift/);
   assert.doesNotMatch(server,/candidateFirst}}/);assert.match(server,/control_quality_pass:controlQualityPass/);assert.match(server,/candidate_spoiler:candidateSpoiler/);
-  assert.match(client,/loadAiEditorialAbModule/);assert.match(client,/ai-ab\.js\?v=6/);
+  assert.match(client,/loadAiEditorialAbModule/);assert.match(client,/ai-ab\.js\?v=7/);
   assert.match(aiAbClient,/data-ai-ab-work-select/);assert.match(aiAbClient,/data-ai-ab-skip/);assert.match(aiAbClient,/건너뛴 작품은 평가 결과에 포함되지 않습니다/);assert.match(aiAbClient,/chooseAiEditorialAbWork/);assert.match(aiAbClient,/skipAiEditorialAbWork/);assert.match(aiAbClient,/\[1,'부족함'\]/);assert.match(aiAbClient,/최소 40작품·각 1회 검수/);assert.match(aiAbClient,/총량 제한이 없습니다/);assert.match(aiAbClient,/새 5작품 AI 후보 생성/);assert.match(aiAbClient,/내 품질 통과율/);assert.match(aiAbClient,/AI 통과율/);
   assert.match(html,/aiEditorialAbSummary/);assert.match(html,/ai-ab\.css\?v=1/);assert.match(aiAbCss,/ai-ab-work-picker/);assert.match(html,/href="favicon\.ico"/);assert.ok(favicon.length>100);
 });

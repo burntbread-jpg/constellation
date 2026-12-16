@@ -138,7 +138,25 @@ function reviewedSearchMatches(key, mediaType, searchableOnly = false) {
     source: item.source || '검수 카탈로그'
   }));
 }
-async function search(request,env){
+function cleanSearchList(items){
+  const key=w=>reviewedTitleKey(w.title
+    .replace(/\s*\((?:\d{4}년?\s*)?(?:영화|애니메이션|드라마|텔레비전|소설|만화)\)$/u,'')
+    .replace(/\s*시즌\s*(\d+)$/u,' $1'));
+  const result=[];
+  for(const w of items){
+    if(!w.title||/\uFFFD|(?:\p{M}\p{M}){2}/u.test(w.title)||
+      (w.title.match(/\p{M}/gu)||[]).length>Math.max(3,w.title.length*.25)||
+      /[:：]\s*(?:시즌\s*\d+\s*)?(?:제작 이야기|벽난로|메이킹(?:\s*필름)?|비하인드|예고편|making of|fireplace)$/iu.test(w.title))continue;
+    const wiki=/^Wiki/i.test(w.source);
+    if(result.some(other=>other.id===w.id||(
+      other.mediaType===w.mediaType&&key(w)===key(other)&&
+      (wiki||/^Wiki/i.test(other.source))&&(!w.year||!other.year||Number(w.year)===Number(other.year))
+    )))continue;
+    result.push(w);
+  }
+  return result;
+}
+async function search(request,env,context){
   const url = new URL(request.url);
   const query = (url.searchParams.get('q') || '').trim();
   const qualifier = !WORK_REFERENCES.some(item => referenceKey(item.title) === referenceKey(query)) &&
@@ -150,7 +168,7 @@ async function search(request,env){
   const reviewed = key ? reviewedSearchMatches(key, mediaType, !shortQuery && !mediaType) : [];
   const sources = reviewed.length ? {'검수 카탈로그':'ok'} : {};
   const policy = {query, identityPolicy:'exact-title-media-v4', bookPolicy:'published-general-reading-only'};
-  if (shortQuery) return json({items:reviewed, sources, ...policy});
+  if (shortQuery) return json({items:cleanSearchList(reviewed), sources, ...policy});
   const providers = [
     ['TMDB',tmdb(q,env)],['Google Books',googleBooks(q,env)],['Open Library',openLibrary(q)],
     ['AniList',aniList(q)],['Wikipedia',wikipediaSearch(q)],['Wikidata',wikidataSearchIdentity(q)]
@@ -187,13 +205,13 @@ async function search(request,env){
       editionCount:provider.editionCount};
   });
   if(exactWorks.length)sources['검수 카탈로그']='ok';
-  const items=[...reviewed,...exactWorks.filter(work=>!reviewed.some(item=>item.id===work.id)),
-    ...remaining.filter(item=>!exactWorks.some(work=>sameIdentity(work,item)))].slice(0,18);
+  const items=cleanSearchList([...reviewed,...exactWorks.filter(work=>!reviewed.some(item=>item.id===work.id)),
+    ...remaining.filter(item=>!exactWorks.some(work=>sameIdentity(work,item)))]).slice(0,18);
   if (!items.length && key) {
     items.push(...reviewedSearchMatches(key, mediaType).slice(0,18));
     if (items.length) sources['검수 카탈로그'] = 'ok';
   }
-  await persistCatalogWorks(env,items);
+  await finishRecommendationWrite(context,persistCatalogWorks(env,items));
   return json({items,sources,...policy});
 }
 const WIKIDATA_API='https://www.wikidata.org/w/api.php';

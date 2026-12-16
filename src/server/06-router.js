@@ -295,7 +295,7 @@ async function routeApi(request,env,url,context){
     const user=await currentUser(request);
     return user?json({user,canReview:Boolean(metadataReviewer(request,env))}):json({error:'로그인이 필요합니다.'},401);
   }
-  if(pathname==='/api/search')return request.method==='GET'?publicMetadata(await search(request,env),300):methodNotAllowed(['GET']);
+  if(pathname==='/api/search')return request.method==='GET'?publicMetadata(await search(request,env,context),300):methodNotAllowed(['GET']);
   if(pathname==='/api/artwork')return request.method==='GET'?publicMetadata(await resilientArtwork(request,env),86400):methodNotAllowed(['GET']);
   if(pathname==='/api/cultural-context')return request.method==='GET'?publicMetadata(await culturalContext(request),86400):methodNotAllowed(['GET']);
   if(pathname==='/api/book-publishers')return request.method==='GET'?publicMetadata(await bookPublishers(request,env),21600):methodNotAllowed(['GET']);

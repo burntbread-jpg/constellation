@@ -426,3 +426,42 @@ test('visible cards, click, cross-media open and save carry the selected mode', 
   await page.locator('#analyzeSaveBtn').click();
   expect((await saved).postDataJSON().recommendationContext).toMatchObject({mode:'discovery',sourceMediaType:'FILM'});
 });
+
+test('navigation retains a work, its tab and excluded titles across back, forward and refresh',async({page})=>{
+  const requests=[];
+  page.on('request',r=>{if(new URL(r.url()).pathname==='/api/recommendations')requests.push(r.postDataJSON())});
+  await page.locator('#searchInput').fill('퍼소나');
+  await page.getByRole('option',{name:/퍼소나/}).first().click();
+  await expect(page.locator('#workTitle')).toHaveText('퍼소나');
+  await page.getByRole('tab',{name:'STORY'}).click();
+  const original=page.url();
+  await page.locator('[data-recommendation="tmdb:movie:329865"]').click();
+  await expect(page.locator('#workTitle')).toHaveText('컨택트');
+  await expect.poll(()=>requests.at(-1)?.recent).toContain('퍼소나');
+  await page.goBack();
+  await expect(page.locator('#workTitle')).toHaveText('퍼소나');
+  await expect(page.getByRole('tab',{name:'STORY'})).toHaveAttribute('aria-selected','true');
+  expect(page.url()).toBe(original);
+  await page.goForward();
+  await expect(page.locator('#workTitle')).toHaveText('컨택트');
+  await page.goBack();
+  await page.reload();
+  await expect(page.locator('#workTitle')).toHaveText('퍼소나');
+  await expect(page.getByRole('tab',{name:'STORY'})).toHaveAttribute('aria-selected','true');
+  await page.goBack();
+  await expect(page.locator('#workTitle')).toHaveText('신세기 에반게리온');
+});
+test('a reviewed title is selectable before providers respond and slow responses cannot reopen search',async({page})=>{
+  await page.route('**/api/search?*',async route=>{await new Promise(r=>setTimeout(r,2000));await route.fulfill({json:{items:[],sources:{}}})});
+  await page.locator('#searchInput').fill('듄');
+  const option=page.getByRole('option',{name:/2021/});
+  await expect(option).toBeVisible({timeout:1500});
+  await option.click();
+  await expect(page.locator('#workYear')).toHaveText('2021');
+  await expect(page.locator('#searchResults')).toBeHidden();
+  const url=page.url();
+  await page.goto('/');
+  await page.goto(url);
+  await expect(page.locator('#workYear')).toHaveText('2021');
+  await expect(page.locator('#workCreator')).toHaveText('드니 빌뇌브');
+});

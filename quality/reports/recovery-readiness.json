@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "migrationCount": 40,
+  "migrationCount": 41,
   "migrations": [
     {
       "name": "20261005_stage15_archive_management.sql",
@@ -201,9 +201,14 @@
       "name": "20261111153013_personalize_editorial_ab_review.sql",
       "sha256": "0efdb6bb595326faf169a2b58919ed344ae118dce8f3ec7a2973d0baa4a22491",
       "bytes": 1077
+    },
+    {
+      "name": "20261216090000_recommendation_funnel.sql",
+      "sha256": "1ff5e7751971d20c4911d924d134117e464ec35287a6358b6c4e6f59d75ebe28",
+      "bytes": 4029
     }
   ],
-  "schemaSha256": "0339b69e5f6c716d5c543b5dc2f38e2ced7667847b949bd6bdf1038f5d881eb0",
+  "schemaSha256": "6213f720ea3486fd5cad26b76d2f557d35c6a4304f1870af23b9113144fd693d",
   "requiredTables": [
     "profiles",
     "works",
