@@ -86,7 +86,7 @@ const PUBLIC_FALLBACK_CATALOG=[
  {id:'fallback:manga:fullmetal-alchemist',title:'강철의 연금술사',originalTitle:'鋼の錬金術師',creator:'아라카와 히로무',year:2001,mediaType:'MANGA',posterUrl:'https://upload.wikimedia.org/wikipedia/ko/0/0b/%EA%B0%95%EC%B2%A0%EC%9D%98_%EC%97%B0%EA%B8%88%EC%88%A0%EC%82%AC_1%EA%B6%8C_%ED%91%9C%EC%A7%80.jpg',description:'금지된 연금술로 몸을 잃은 형제가 대가와 책임, 국가 폭력의 진실을 좇는 만화',editorialIntro:'죽은 엄마를 되돌리려다 몸을 잃은 형제가, 대가 없는 기적은 없다는 법칙과 싸우는 작품.',tags:['형제','대가','신체','국가'],source:'Taste Constellation'}
 ];
 const PREFERRED_LITERARY_BOOKS = WORK_REFERENCES
-  .filter(work => work.mediaType==='BOOK'&&work.recognition?.length&&work.posterUrl)
+  .filter(work => !work.searchOnly&&work.mediaType==='BOOK'&&work.recognition?.length&&work.posterUrl)
   .map(work => ({...work,id:work.id||`catalog:${canonicalIdentity(work)}`,editionVerified:true,source:'검수 카탈로그'}));
 const recognitionBoost = work => work.mediaType==='BOOK'&&work.recognition?.length ? .27 : hasWorkRecognition(work) ? .16 : 0;
 function compareConnectionRank(a, b) {
@@ -116,7 +116,7 @@ function connectionAnalysis(work,existing){
   }
   return {...base,tags:[...tags.values()]};
 }
-const reviewedPool=WORK_REFERENCES.filter(w=>w.posterUrl&&w.description&&w.creator&&w.year&&w.editorialIntro)
+const reviewedPool=WORK_REFERENCES.filter(w=>!w.searchOnly&&w.posterUrl&&w.description&&w.creator&&w.year&&w.editorialIntro)
   .map(w=>({...w,id:w.id||`catalog:${canonicalIdentity(w)}`,editionVerified:w.mediaType==='BOOK',source:'검수 카탈로그'}))
   .filter(recommendationReady);
 // Share only immutable title features. Feedback, history, exclusions, and ranking
