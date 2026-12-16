@@ -1,13 +1,13 @@
-const instantJob=fetch('/search-catalog.json?v=1')
+const instantJob=fetch('/search-catalog.json?v=2')
   .then(r=>r.ok?r.json():Promise.reject())
   .then(refs=>instantReferences=Array.isArray(refs)&&refs.length?refs:instantReferences)
-  .catch(()=>loadWorkReferences().then(refs=>instantReferences=refs.length?refs.filter(w=>w.posterUrl&&w.year):instantReferences));
+  .catch(()=>loadWorkReferences().then(refs=>instantReferences=refs.length?refs.filter(w=>w.posterUrl&&w.year&&!w.directOnly&&w.catalogStatus!=='quarantined'):instantReferences));
 let workReferencesJob;
 const hiddenRecommendations = new Set();
 let recentTitles=[];
 const availableRecommendation = work => !recentTitles.some(title=>referenceKey(title)===referenceKey(work.title)) && !archive.includes(work.id) && !hiddenRecommendations.has(referenceKey(work.title));
 function loadWorkReferences() {
-  return workReferencesJob ||= fetch('/work-reference.json?v=15')
+  return workReferencesJob ||= fetch('/work-reference.json?v=16')
     .then(response => response.ok ? response.json() : Promise.reject())
     .then(items => Array.isArray(items) ? items : [])
     .catch(() => { workReferencesJob = null; return []; });
@@ -15,9 +15,10 @@ function loadWorkReferences() {
 
 function reviewedConnections(id, connectionMode, references) {
   const list = recs[id]?.[connectionMode] || recs[id]?.deep || [];
+  const reviewed=references.filter(ref=>!ref.searchOnly);
   return list.map(([mediaType,title,creator,reason,originalTitle]) => {
     const key = `static:${mediaType.toLowerCase()}:${encodeURIComponent(title)}`;
-    const work = withWorkReference({id:key, title, creator, mediaType, originalTitle, source:'Connection Mode'}, references);
+    const work = withWorkReference({id:key, title, creator, mediaType, originalTitle, source:'Connection Mode'}, reviewed);
     return {...work, id:work.referenceId || key, curatedReason:reason};
   }).filter(work => work.year && work.posterUrl && work.editorialIntro && availableRecommendation(work))
     .sort((a,b) => Number(hasWorkRecognition(b)) - Number(hasWorkRecognition(a)));
@@ -143,7 +144,7 @@ async function selectWork(id,{scrollToDetails=true,origin=null,restore=null}={})
     b.classList.toggle('active',active);
     b.setAttribute('aria-selected',String(active));
   });
-  const reviewed=withWorkReference(works[id],instantReferences);
+  const selected=works[id],reviewed=withWorkReference(selected,selected.searchOnly?[selected]:instantReferences);
   if(reviewed.reviewedPosterUrl)works[id]=reviewed;
   else{
     const refs=await loadWorkReferences();

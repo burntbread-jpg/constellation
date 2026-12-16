@@ -10,25 +10,33 @@ function missingCreator(value) {
   return /^(?:작자미상|미상|정보없음|제작진정보없음|영화|tv시리즈|일본애니메이션|애니메이션|도서|위키백과작품정보|wikipedia작품정보|wikidata작품정보)?$/u.test(referenceKey(value));
 }
 
+// @internal A corrected provider identity may coexist with historical, year-qualified links.
+function publicReference(work) {
+  return work.providerOnly ? {...work,legacyId:work.id,id:work.providerId} : work;
+}
+
 function withWorkReference(work, references) {
   const media = work.mediaType || work.type;
   const titles = [work.title, work.originalTitle].map(referenceKey).filter(Boolean);
   const year = Number(work.year);
   const creator = referenceKey(work.creator);
-  const matched = references.filter(item =>
+  const matched = references.filter(item => item.catalogStatus!=='quarantined' && (!item.directOnly||item.id===work.id) &&
     (item.mediaType === media || (media === 'OTHER' && item.mediaType === 'GAME')) &&
     (year === item.year || ((!year || media==='BOOK' || media==='MANGA') && !missingCreator(creator) && creator === referenceKey(item.creator))) &&
     (!['BOOK','MANGA'].includes(media) || missingCreator(creator) || missingCreator(item.creator) ||
       creator === referenceKey(item.creator) || (work.id && (item.id===work.id || item.providerId===work.id))) &&
     [item.title, ...(item.aliases || [])].some(title => titles.includes(referenceKey(title))));
-  if (matched.length !== 1) return work;
-  const item = matched[0];
-  // A missing cover does not invalidate an independently reviewed credit or one-line review.
+  const item = matched.find(ref => work.id && (ref.id===work.id || ref.providerId===work.id)) ||
+    (matched.length===1 && matched[0]);
+  if (!item) return work;
+  // @internal A missing cover does not invalidate an independently reviewed credit or one-line review.
   if(missingCreator(creator)&&!missingCreator(item.creator))work={...work,creator:item.creator};
   if(item.editorialIntro&&(item.edited||!work.editorialIntro||isGenericEditorial(work.editorialIntro))){
     work={...work,editorialIntro:item.editorialIntro,...(item.edited?{quote:null}:{})};
   }
-  if(!item.posterUrl)return work;
+  // @internal Do not transfer a cover from one physical edition to another.
+  if(!item.posterUrl || (item.searchOnly && item.id && (media==='BOOK'||media==='MANGA') &&
+    work.id && ![item.id,item.providerId].includes(work.id)))return work;
   return {
     ...work,
     mediaType: item.mediaType,
@@ -43,7 +51,7 @@ function withWorkReference(work, references) {
     recognition: item.recognition,
     referenceCountries: item.countries,
     evidenceUrl: item.evidenceUrl,
-    referenceId: item.id,
+    referenceId: publicReference(item).id,
     referenceSource: item.source
   };
 }
@@ -53,7 +61,7 @@ function hasWorkRecognition(work) {
     award.canonical || award.tier === 'top' || work.wikidata.catalogVersion === 2));
 }
 
-// Keep exact title, season and media matching the same before and after network results.
+// @internal Keep exact title, season and media matching the same before and after network results.
 const searchMediaLabels = {영화:'FILM', 소설:'BOOK', 책:'BOOK', 애니:'ANIME', 애니메이션:'ANIME', 만화:'MANGA'};
 const seasonSuffix = /(?:시즌\s*(\d+)|(\d+)\s*기|season\s*(\d+)|第\s*(\d+)\s*期)$/iu;
 function reviewedTitleKey(title) {
