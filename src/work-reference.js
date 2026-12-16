@@ -17,6 +17,31 @@ function cardTitleKey(refs){
   return s=>{const k=referenceKey(s);return names.get(k)||k};
 }
 
+// @internal Match localized catalog aliases, not all works with a similar
+// @internal name. In particular, adaptations and unrelated books are distinct.
+function archiveTitleIndex(rows,key){
+  const index=new Map();
+  const labels=w=>[key(w.title),key(w.originalTitle||w.original_title)].filter(Boolean);
+  function add(row){
+    if(!row)return;
+    for(const label of labels(row)){
+      if(!index.has(label))index.set(label,[]);
+      index.get(label).push(row);
+    }
+  }
+  rows.forEach(add);
+  const has=work=>labels(work).some(label=>index.get(label)?.some(saved=>{
+    const media=saved.mediaType||saved.media_type||saved.type;
+    if(media&&media!=='OTHER'&&media!==(work.mediaType||work.type))return false;
+    if(media==='BOOK'||media==='MANGA'){
+      return missingCreator(saved.creator)||missingCreator(work.creator)||referenceKey(saved.creator)===referenceKey(work.creator);
+    }
+    const year=Number(saved.year||saved.release_year);
+    return !year||!work.year||year===Number(work.year);
+  }));
+  return {add,has};
+}
+
 function missingCreator(value) {
   return /^(?:작자미상|미상|정보없음|제작진정보없음|영화|tv시리즈|일본애니메이션|애니메이션|도서|위키백과작품정보|wikipedia작품정보|wikidata작품정보)?$/u.test(referenceKey(value));
 }
