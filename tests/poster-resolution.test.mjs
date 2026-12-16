@@ -93,3 +93,18 @@ test('only exact verified volume, cover, app and ISBN links are served, never gu
     }
   }
 });
+
+test('1984 retains its original novel identity without carrying the French graphic adaptation artwork',()=>{
+  const index=refs.findIndex(w=>w.canonicalKey==='book:1984:1949');
+  const work=refs[index],row=report.records[index];
+  assert.deepEqual([work.title,work.mediaType,work.year,work.creator],['1984','BOOK',1949,'조지 오웰']);
+  assert.equal(row.baselineReplacement.isbn,'9782246825760');
+  assert.ok(!refs.some(item=>item.posterUrl===row.baselineReplacement.url));
+  assert.ok(!Object.hasOwn(mapping,row.baselineReplacement.url));
+  assert.equal(row.detail.isbn,'9780141036144');
+  assert.equal(row.detail.displayPolicy,'https://openlibrary.org/dev/docs/api/covers');
+  assert.ok(!refs.some(item=>item.posterUrl?.includes('077_1984')));
+  assert.match(work.posterUrl,/15255303-M\.jpg$/);
+  assert.match(mapping[work.posterUrl],/15255303\.jpg$/);
+  assert.deepEqual(row.detail.size,[1515,2518]);
+});
