@@ -482,3 +482,59 @@ test('reload keeps the exact opened recommendation when provider search is unava
   await page.goBack();
   await expect(page.locator('#workTitle')).toHaveText('퍼소나');
 });
+
+test('a copied recommendation link restores its verified provider ID outside the opening history',async({page})=>{
+  await page.locator('#searchInput').fill('퍼소나');
+  await page.getByRole('option',{name:/퍼소나/}).first().click();
+  await page.locator('[data-recommendation="tmdb:movie:329865"]').click();
+  await expect(page.locator('#workTitle')).toHaveText('컨택트');
+  await page.getByRole('tab',{name:'STORY'}).click();
+  const original=page.url();
+  await page.route('**/api/search?*',route=>route.abort());
+  await page.goto('/');
+  await page.goto(original);
+  await expect(page.locator('#workTitle')).toHaveText('컨택트');
+  expect(page.url()).toBe(original);
+  await expect(page.getByRole('tab',{name:'STORY'})).toHaveAttribute('aria-selected','true');
+  await page.goBack();
+  await expect(page.locator('#workTitle')).toHaveText('신세기 에반게리온');
+  await page.goForward();
+  await expect(page.locator('#workTitle')).toHaveText('컨택트');
+  expect(page.url()).toBe(original);
+});
+
+test('short work links need no provider and do not accept mismatched film metadata',async({page})=>{
+  await page.route('**/api/search?*',route=>route.abort());
+  await page.goto('/?work=tmdb%3Amovie%3A329865&mode=idea');
+  await expect(page.locator('#workTitle')).toHaveText('컨택트');
+  await expect(page.getByRole('tab',{name:'IDEA'})).toHaveAttribute('aria-selected','true');
+  await page.reload();
+  await expect(page.locator('#workTitle')).toHaveText('컨택트');
+  await page.goto('/?work=tmdb%3Amovie%3A329865&title=듄&media=FILM&year=2021');
+  await expect(page.locator('#toast')).toContainText('해당 작품을 찾지 못했습니다');
+  await expect(page.locator('#workTitle')).not.toHaveText('듄');
+});
+
+test('partial searches are labelled and retryable without a stale cache', async ({page})=>{
+  let calls=0;
+  await page.route('**/api/search?*',route=>{
+    const full=new URL(route.request().url()).searchParams.get('full')==='1';
+    calls++;
+    return route.fulfill({json:{items:full?[persona]:[],sources:{TMDB:full?'ok':'error'},partial:!full}});
+  });
+  await page.locator('#searchInput').fill('부분 응답 확인');
+  await expect(page.locator('#sourceStatus')).toContainText('일부 검색처');
+  await page.locator('#searchInput').press('Enter');
+  await expect(page.getByRole('option',{name:/퍼소나/})).toBeVisible();
+  expect(calls).toBe(2);
+});
+
+test('the reviewed film opens with its own cover, credit and review without provider search',async ({page})=>{
+  await page.route('**/api/search?*',route=>route.abort());
+  await page.goto('/?work=tmdb%3Amovie%3A1255');
+  await expect(page.locator('#workTitle')).toHaveText('괴물');
+  await expect(page.locator('#workYear')).toHaveText('2006');
+  await expect(page.locator('#workCreator')).toHaveText('봉준호');
+  await expect(page.locator('#workQuote')).toContainText('전화기 너머 딸의 목소리');
+  await expect(page.locator('#detailPoster')).toHaveAttribute('src',/tqDQzYGi1EWHgUZY91YRSJLDJVf\.jpg$/);
+});
