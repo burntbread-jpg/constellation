@@ -1,5 +1,5 @@
-const CACHE='taste-constellation-shell-v118';
-const SHELL=['/','/index.html','/privacy.html','/styles.css?v=3','/live-search.css','/archive.css?v=52','/pwa.css?v=45','/accessibility.css?v=45','/metadata.css?v=84','/ai-ab.css?v=1','/poster-nebula.css?v=2','/app.js?v=118','/ai-ab.js?v=7','/taste-note.css?v=1','/work-reference.json?v=14','/manifest.webmanifest','/icon.svg','/icon-192.png','/icon-512.png'];
+const CACHE='taste-constellation-shell-v119';
+const SHELL=['/','/index.html','/privacy.html','/styles.css?v=3','/live-search.css','/archive.css?v=52','/pwa.css?v=45','/accessibility.css?v=45','/metadata.css?v=84','/ai-ab.css?v=1','/poster-nebula.css?v=2','/app.js?v=119','/ai-ab.js?v=7','/taste-note.css?v=1','/search-catalog.json?v=1','/manifest.webmanifest','/icon.svg','/icon-192.png','/icon-512.png'];
 
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting()));
