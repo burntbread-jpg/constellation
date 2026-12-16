@@ -1,4 +1,4 @@
-// Lookup keys can come from provider records, so this registry has no inherited properties.
+// @internal Lookup keys can come from provider records, so this registry has no inherited properties.
 const works={
  __proto__:null,
  evangelion:{externalId:'30',title:'신세기 에반게리온',creator:'안노 히데아키',type:'ANIME',year:'1995',award:'🏆 Seiun',quote:'“고슴도치의 딜레마를 세계의 종말까지 밀어붙인 작품.”',tags:['고독','자아정체성','부모와 자식','종말'],score:94,posterUrl:'https://image.tmdb.org/t/p/w500/k3NQ7gVfnNPWbdCgg0x0Tv8CNNN.jpg',artwork:{source:'TMDB',kind:'official-poster',selection:'공식 대표 포스터'},poster:'poster-eva',posterText:'NEON<br>GENESIS<br><b>EVANGELION</b>'},
@@ -159,7 +159,7 @@ function paintDetailPoster(w, poster, base) {
   image.onerror = () => {
     if (poster!==base) {
       delete detailArt[base];
-      if (works[current]===w) paintPoster(w);
+      if (works[current]?.posterUrl===base) paintPoster(works[current]);
       return;
     }
     image.hidden = true;
@@ -168,12 +168,13 @@ function paintDetailPoster(w, poster, base) {
       loadArtwork(current, w);
     }
   };
+  image.onload=()=>{if(poster!==base&&image.naturalWidth<190)image.onerror()};
   if (poster) image.src = poster;
   else image.removeAttribute('src');
 }
 function paintPoster(w){
   const p=$('#workPoster'),base=safeUrl(w.posterUrl),poster=safeUrl(detailArt[base])||base;
-  if (base&&!base.startsWith('https://image.tmdb.org/')) artJob||=fetch('/detail-posters.json?v=1')
+  if (base&&!navigator.connection?.saveData&&!/^https:\/\/(image\.tmdb\.org|s4\.anilist\.co)\//.test(base)) artJob||=fetch('/detail-posters.json?v=2')
     .then(r=>r.ok?r.json():{}).then(map=>{
       detailArt=map||{};
       const work=works[current];
