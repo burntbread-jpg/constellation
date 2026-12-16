@@ -26,37 +26,46 @@ function saveWorkLocation(replace){
 }
 async function restoreWorkLocation(){
   const turn=++navigationTurn;
-  const params=new URLSearchParams(location.search),id=params.get('work')||'evangelion';
+  const params=new URLSearchParams(location.search),requestedId=params.get('work')||'evangelion';
   const title=params.get('title'),media=params.get('media'),year=params.get('year');
   const mode=Array.from(document.querySelectorAll('#modeTabs button')).find(b=>b.dataset.mode===params.get('mode'))?.dataset.mode||'deep';
   const state=history.state||{};
   if(!document.querySelector('#archiveView').hidden)showView('discover');
   const matches=w=>(!media||cardMedia(w)===media)&&(!year||Number(w.year)===Number(year))&&
     (!title||[w.title,w.originalTitle,...(w.aliases||[])].some(name=>name&&referenceKey(name)===referenceKey(title)));
-  if(!Object.hasOwn(works,id)&&id.length<=500&&(!title||title.length<=500)){
+  // A link may select an existing entry; only validated records supply a registration key.
+  let workId=Object.keys(works).find(key=>key===requestedId);
+  if(!workId&&requestedId.length<=500&&(!title||title.length<=500)){
     const saved=state.work;
-    if(saved?.id===id&&saved.title===title&&cardMedia(saved)===media&&String(saved.year||'')===(year||'')){
-      works[id]=saved;
-      return selectWork(id,{restore:{mode,recent:state.recent},origin:state.origin});
+    if(saved?.id===requestedId&&saved.title===title&&cardMedia(saved)===media&&String(saved.year||'')===(year||'')){
+      works[saved.id]=saved;
+      return selectWork(saved.id,{restore:{mode,recent:state.recent},origin:state.origin});
     }
     // Fresh links lack history.state. Resolve only an exact ID or a documented provider alias.
     // Never silently replace a missing ID with another work from the same title and year.
     const refs=(await loadWorkReferences()).filter(w=>w.posterUrl&&matches(w)).map(localReference);
     if(turn!==navigationTurn)return;
-    const exact=refs.filter(w=>w.id===id||w.providerId===id);
-    let match=exact.length===1?{...exact[0],id}:null;
+    const exact=refs.filter(w=>w.id===requestedId||w.providerId===requestedId);
+    let match=null;
+    if(exact.length===1){
+      const record=exact[0];
+      match=record.id===requestedId?record:{...record,id:record.providerId};
+    }
     if(!match&&title&&media){
       try{
         const response=await fetch('/api/search?q='+encodeURIComponent(title));
         const items=response.ok?(await response.json()).items||[]:[];
-        match=items.find(w=>w.id===id&&matches(w));
+        match=items.find(w=>w.id===requestedId&&matches(w));
       }catch{}
     }
     if(turn!==navigationTurn)return;
-    if(match)works[id]=match;
+    if(match){
+      workId=match.id;
+      works[match.id]=match;
+    }
   }
   if(turn!==navigationTurn)return;
-  if(!Object.hasOwn(works,id)||(params.has('work')&&!matches(works[id]))){
+  if(!workId||(params.has('work')&&!matches(works[workId]))){
     toast('해당 작품을 찾지 못했습니다. 제목을 다시 검색해 주세요.');
     renderWork();return;
   }
@@ -66,6 +75,6 @@ async function restoreWorkLocation(){
     if(current==='evangelion'){history.replaceState(null,'',home);document.title='취향 성좌';scrollTo(0,0)}
     return;
   }
-  await selectWork(id,{restore:{mode,recent:state.recent},origin:state.origin});
+  await selectWork(workId,{restore:{mode,recent:state.recent},origin:state.origin});
 }
 window.addEventListener('popstate',restoreWorkLocation);

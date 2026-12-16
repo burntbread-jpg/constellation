@@ -1,4 +1,6 @@
+// Lookup keys can come from provider records, so this registry has no inherited properties.
 const works={
+ __proto__:null,
  evangelion:{externalId:'30',title:'신세기 에반게리온',creator:'안노 히데아키',type:'ANIME',year:'1995',award:'🏆 Seiun',quote:'“고슴도치의 딜레마를 세계의 종말까지 밀어붙인 작품.”',tags:['고독','자아정체성','부모와 자식','종말'],score:94,posterUrl:'https://image.tmdb.org/t/p/w500/k3NQ7gVfnNPWbdCgg0x0Tv8CNNN.jpg',artwork:{source:'TMDB',kind:'official-poster',selection:'공식 대표 포스터'},poster:'poster-eva',posterText:'NEON<br>GENESIS<br><b>EVANGELION</b>'},
  parasite:{externalId:'496243',title:'기생충',creator:'봉준호',type:'FILM',year:'2019',award:'🏆 Cannes · Oscar',quote:'“한 집의 잔디를 적신 비가 다른 집의 안방을 삼키는 작품.”',tags:['계급','공간','상승 욕망','침입'],score:91,posterUrl:'https://image.tmdb.org/t/p/w500/jjHccoFjbqlfr4VGLVLT7yek0Xn.jpg',poster:'poster-parasite',posterText:'PARA<br><b>SITE</b>'},
  her:{externalId:'152601',title:'Her',creator:'스파이크 존즈',type:'FILM',year:'2013',award:'🏆 Academy',quote:'“남의 사랑을 대필하던 남자가 목소리 하나에 자기 연애의 빈칸을 내주는 작품.”',tags:['외로움','인간과 비인간','친밀감','상실'],score:88,posterUrl:'https://image.tmdb.org/t/p/w500/tK1ybNdv4A3zuJkpvVKrslvAhEN.jpg',poster:'poster-her',posterText:'A SPIKE JONZE<br><b>HER</b>'}
