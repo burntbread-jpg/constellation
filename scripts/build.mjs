@@ -36,7 +36,7 @@ export async function instantReferences() {
   const blocked = new Set(exclusions.map(item => item.id));
   // Description, tags, and recognition are used when selecting, saving, and ranking.
   // Omit private review history and fields not needed by the public client.
-  const fields = ['id','providerId','externalId','canonicalKey','title','originalTitle','aliases',
+  const fields = ['id','providerId','externalId','canonicalKey','title','originalTitle','aliases','cardFamily',
     'year','mediaType','creator','source','posterUrl','editorialIntro','description','edited','tags',
     'recognition','countries','evidenceUrl','editionVerified'];
   return (await workReferences()).filter(work =>
@@ -178,7 +178,7 @@ export async function composeServer(references = null) {
   const editions=links.map(({target,...edition})=>{
     const reference=referencesByKey.get(JSON.stringify([target.title,target.mediaType,target.year]));
     if(!reference?.editorialIntro)throw new Error(`Editorial edition target missing: ${edition.id}`);
-    return [edition.id,{...edition,targetMediaType:reference.mediaType,text:reference.editorialIntro}];
+    return [edition.id,{...edition,target,targetMediaType:reference.mediaType,text:reference.editorialIntro}];
   });
   const excludedIds=[...exclusions,...data.filter(work=>work.catalogStatus==='quarantined'||work.directOnly)].map(item=>item.id).filter(Boolean);
   return `const WORK_REFERENCES = ${JSON.stringify(data)};\nconst EDITORIAL_EDITIONS = new Map(${JSON.stringify(editions)});\nconst CATALOG_NON_WORK_IDS = new Set(${JSON.stringify(excludedIds)});\n${await compose(bundles.server)}`;

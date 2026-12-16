@@ -17,11 +17,11 @@
     "scenarios": 150,
     "recommendations": 450,
     "scenarioPassRate": 1,
-    "tagAlignment": 0.9822,
+    "tagAlignment": 0.9844,
     "crossMediaRate": 1,
-    "modeDifferentiation": 0.92,
+    "modeDifferentiation": 0.9467,
     "editorialQuality": 1,
-    "perCaseUniqueRate": 0.4844
+    "perCaseUniqueRate": 0.4933
   },
   "perMode": {
     "story": {
@@ -33,7 +33,7 @@
     "mood": {
       "scenarios": 30,
       "passRate": 1,
-      "tagAlignment": 0.9778,
+      "tagAlignment": 0.9889,
       "crossMediaRate": 1
     },
     "idea": {
@@ -89,12 +89,12 @@
       "id": "eval:film:parasite",
       "title": "기생충",
       "modeDifferentiation": 1,
-      "uniqueRate": 0.4
+      "uniqueRate": 0.3333
     },
     {
       "id": "eval:film:her",
       "title": "Her",
-      "modeDifferentiation": 0.8,
+      "modeDifferentiation": 1,
       "uniqueRate": 0.5333
     },
     {
@@ -124,8 +124,8 @@
     {
       "id": "eval:book:no-longer-human",
       "title": "인간 실격",
-      "modeDifferentiation": 0.8,
-      "uniqueRate": 0.4
+      "modeDifferentiation": 1,
+      "uniqueRate": 0.4667
     },
     {
       "id": "eval:film:melancholia",
@@ -173,19 +173,19 @@
       "id": "eval:book:never-let-me-go",
       "title": "나를 보내지 마",
       "modeDifferentiation": 1,
-      "uniqueRate": 0.5333
+      "uniqueRate": 0.6667
     },
     {
       "id": "eval:film:synecdoche",
       "title": "시네도키, 뉴욕",
       "modeDifferentiation": 1,
-      "uniqueRate": 0.4667
+      "uniqueRate": 0.5333
     },
     {
       "id": "eval:anime:perfect-blue",
       "title": "퍼펙트 블루",
-      "modeDifferentiation": 0.8,
-      "uniqueRate": 0.4
+      "modeDifferentiation": 1,
+      "uniqueRate": 0.4667
     },
     {
       "id": "eval:book:beloved",
@@ -209,7 +209,7 @@
       "id": "eval:anime:fullmetal",
       "title": "강철의 연금술사",
       "modeDifferentiation": 1,
-      "uniqueRate": 0.6
+      "uniqueRate": 0.5333
     },
     {
       "id": "eval:book:midnights-children",
@@ -226,14 +226,14 @@
     {
       "id": "eval:anime:mononoke",
       "title": "모노노케 히메",
-      "modeDifferentiation": 0.8,
+      "modeDifferentiation": 1,
       "uniqueRate": 0.5333
     },
     {
       "id": "eval:book:frankenstein",
       "title": "프랑켄슈타인",
       "modeDifferentiation": 1,
-      "uniqueRate": 0.6667
+      "uniqueRate": 0.7333
     },
     {
       "id": "eval:film:children-men",

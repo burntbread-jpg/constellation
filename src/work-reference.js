@@ -6,6 +6,17 @@ function referenceKey(value) {
   return String(value || '').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
 }
 
+// @internal Normalize reviewed localized names without guessing from substring matches.
+function cardTitleKey(refs){
+  // @internal A canonical name or conflicting alias resolves only to itself.
+  const names=new Map();
+  for(const w of refs)for(const a of [w.title,...w.aliases||[]]){
+    const k=referenceKey(a),t=referenceKey(w.cardFamily||w.title);
+    if(k)names.set(k,names.has(k)&&names.get(k)!==t?k:t);
+  }
+  return s=>{const k=referenceKey(s);return names.get(k)||k};
+}
+
 function missingCreator(value) {
   return /^(?:작자미상|미상|정보없음|제작진정보없음|영화|tv시리즈|일본애니메이션|애니메이션|도서|위키백과작품정보|wikipedia작품정보|wikidata작품정보)?$/u.test(referenceKey(value));
 }

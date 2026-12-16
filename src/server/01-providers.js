@@ -109,7 +109,9 @@ const searchKey=value=>entityText(value).replace(/[^a-z0-9가-힣ぁ-んァ-ン�
 const PRINT_MANGA_PATTERN=/^(?:만화|漫画|マンガ|comics?)$|\bmanga\b|comics?\s*(?:&|and)\s*graphic novels?|graphic novels?|일본\s*만화|코믹스|만화책/iu;
 function classifyPrintMedia(item){
   if(item.mediaType!=='BOOK')return item;
-  const manga=(item.tags||[]).some(tag=>PRINT_MANGA_PATTERN.test(tag))||
+  // Edition links store a series title when a provider sends a numbered volume.
+  const edition=EDITORIAL_EDITIONS.has(item.id)&&editorialEdition({...item,title:seriesBaseTitle(item.title)});
+  const manga=edition?.targetMediaType==='MANGA'||(item.tags||[]).some(tag=>PRINT_MANGA_PATTERN.test(tag))||
     /(?:만화판|코믹스|그래픽 노블)/u.test(item.title);
   return manga?{...item,mediaType:'MANGA'}:item;
 }
@@ -185,17 +187,47 @@ function enrichSearchMetadata(work){
   if(!candidates.size)return work;
   return withWorkReference(work,[...candidates]);
 }
+function validSearchTitle(title){
+  return Boolean(title)&&!/\uFFFD|(?:\p{M}\p{M}){2}/u.test(title)&&
+    (title.match(/\p{M}/gu)||[]).length<=Math.max(3,title.length*.25);
+}
+function overlapsReviewedResult(item,verified){
+  // The unrelated Korean novel remains findable via "기생수 책" and volume queries.
+  // Its 2016 Google Books volumes were incorrectly linked to the Iwaaki comic.
+  if(item.mediaType==='BOOK'&&referenceKey(item.creator)==='김지선'&&
+    referenceKey(seriesBaseTitle(item.title))==='기생수'&&
+    verified.some(w=>w.mediaType==='MANGA'&&referenceKey(w.title)==='기생수'))return true;
+  return verified.some(work=>{
+    const aliases=[work.title,work.originalTitle,...(work.aliases||[])].map(referenceKey).filter(Boolean);
+    if(!item.year&&work.mediaType===item.mediaType&&identityFamily(item)!=='PRINT'&&
+      [item.title,item.originalTitle].some(title=>aliases.includes(referenceKey(title))))return true;
+    if(work.mediaType!=='TV'||!['TV','FILM'].includes(item.mediaType))return false;
+    const title=referenceKey(item.title);
+    // TV metadata may use bare numerals on Wiki. A numbered movie is still a sequel.
+    return aliases.some(base=>{
+      if(!title.startsWith(base)||title===base)return false;
+      const tail=title.slice(base.length);
+      return /(?:메이킹(?:필름|영상)?|벽난로(?:영상)?|제작이야기|fireplace)$/u.test(tail)||
+        (item.mediaType==='TV'&&(/^(?:시즌\d+|\d+기|season\d+)$/u.test(tail)||
+          (/^Wiki/i.test(item.source)&&/^\d{1,2}$/u.test(tail))));
+    });
+  });
+}
 function cleanSearchList(items){
   const key=w=>reviewedTitleKey(w.title
     .replace(/\s*\((?:\d{4}년?\s*)?(?:영화|애니메이션|드라마|텔레비전|소설|만화)\)$/u,'')
     .replace(/\s*시즌\s*(\d+)$/u,' $1'));
   const result=[];
   for(const w of items){
-    if(!w.title||/\uFFFD|(?:\p{M}\p{M}){2}/u.test(w.title)||
-      (w.title.match(/\p{M}/gu)||[]).length>Math.max(3,w.title.length*.25))continue;
+    if(!validSearchTitle(w.title))continue;
+    // Resolve only checked id + title + year aliases whose target is actually present.
+    const target=editorialEdition(w)?.target;
+    if(target&&items.some(other=>other.id!==w.id&&other.title===target.title&&
+      other.mediaType===target.mediaType&&Number(other.year)===target.year&&!editorialEdition(other)))continue;
     const wiki=/^Wiki/i.test(w.source);
     if(result.some(other=>other.id===w.id||(
-      other.mediaType===w.mediaType&&key(w)===key(other)&&
+      (other.mediaType===w.mediaType||(wiki&&w.mediaType==='FILM'&&other.mediaType==='ANIME'))&&
+      key(w)===key(other)&&
       (wiki||/^Wiki/i.test(other.source))&&(!w.year||!other.year||Number(w.year)===Number(other.year))
     )))continue;
     result.push(w);
@@ -232,7 +264,8 @@ async function search(request,env,context){
     return result.status==='fulfilled' ? result.value : [];
   });
   const season = q.match(seasonSuffix)?.slice(1).find(Boolean);
-  const external = candidates.filter(item => isCatalogWork(item) && (!season || [item.title,item.originalTitle].some(title =>
+  const external = candidates.filter(item => validSearchTitle(item.title) && isCatalogWork(item) &&
+    !overlapsReviewedResult(item,verified) && (!season || [item.title,item.originalTitle].some(title =>
     title?.trim().match(seasonSuffix)?.slice(1).includes(season))) && !reviewed.some(match =>
     match.id === item.id ||
     (match.mediaType === item.mediaType &&
