@@ -12,67 +12,157 @@ $$('[data-work]').forEach(b=>b.onclick=()=>selectWork(b.dataset.work));$$('[data
 $('#saveForm').onsubmit=e=>{e.preventDefault();submitSave()};
 const searchCache=new Map();
 let partialQuery=null;
-function paintSearch(data){
-  const focused=document.activeElement?.dataset.result;
-  data.items.forEach(w=>works[w.id]={...w,...works[w.id]});$('#searchResults').innerHTML=data.items.map(w=>{const poster=safeUrl(w.posterUrl);return`<button class="search-result" role="option" data-result="${esc(w.id)}"><span class="result-thumb" ${poster?`style="background-image:url('${esc(poster)}')"`:''}></span><span><strong>${esc(w.title)}<em class="provider-pill">${esc(w.source)}</em></strong><small>${esc(w.mediaType)} · ${esc(w.year||'연도 미상')} · ${esc(w.creator)}</small></span></button>`}).join('')||'<div class="search-message">검색 결과가 없습니다. 다른 제목으로 찾아보세요.</div>';
-  if(focused)Array.from(document.querySelectorAll('[data-result]')).find(b=>b.dataset.result===focused)?.focus({preventScroll:true});
-  partialQuery=data.partial?$('#searchInput').value.trim():null;
-  if(data.partial){
-    $('#sourceStatus').className='source-status partial';
-    $('#sourceStatus').textContent='일부 검색처에서 응답하지 않았어요. 검색창에서 Enter를 누르면 더 오래 기다려요.';
-    if(!data.items.length)$('#searchResults').innerHTML='<div class="search-message">아직 결과가 없어요. Enter로 다시 찾아보세요.</div>';
-    return;
-  }
-  const active=Object.entries(data.sources).filter(([,v])=>v==='ok').map(([k])=>k),waiting=Object.entries(data.sources).filter(([,v])=>v==='needs_key').map(([k])=>k);$('#sourceStatus').className='source-status '+(waiting.length?'partial':'');$('#sourceStatus').innerHTML=`<span class="live-dot"></span> ${esc(active.join(' · '))} 실시간 연결${waiting.length?` · ${esc(waiting.join(' · '))} 키 등록 대기`:''}`;
+function previewFor(query){
+  const {key,mediaType}=reviewedQuery(query,new Set(instantReferences.map(w=>referenceKey(w.title))));
+  return instantReferences.filter(w=>(!mediaType||mediaType===w.mediaType)&&
+    [w.title,w.originalTitle,...(w.aliases||[])].some(t=>key&&reviewedTitleKey(t)===key)).map(localReference);
 }
-$('#searchInput').oninput=e=>runSearch(e);
+function sameSearchOption(a,b){
+  if(a.id===b.id||a.providerId===b.id||b.providerId===a.id)return true;
+  if(a.mediaType!==b.mediaType||!a.year||Number(a.year)!==Number(b.year))return false;
+  // A remake, a numbered sequel or another writer's book must not inherit this row.
+  if(referenceKey(a.title)!==referenceKey(b.title))return false;
+  const left=referenceKey(a.creator),right=referenceKey(b.creator);
+  return left===right||(!['BOOK','MANGA'].includes(a.mediaType)&&(missingCreator(left)||missingCreator(right)));
+}
+function mergeSearch(preview,data){
+  const items=preview.map(work=>({...data.items.find(item=>sameSearchOption(work,item)),...work}));
+  const ids=new Set(items.map(work=>work.id));
+  for(const item of data.items){
+    if(item?.id&&item.title&&!ids.has(item.id)&&!preview.some(work=>sameSearchOption(work,item))){
+      items.push(item);
+      ids.add(item.id);
+    }
+  }
+  const sources={...data.sources};
+  if(preview.length)sources['검수 카탈로그']='ok';
+  return {...data,items:items.slice(0,18),sources};
+}
+function addSearchOption(work){
+  const option=document.createElement('button');
+  option.type='button';
+  option.className='search-result';
+  option.setAttribute('role','option');
+  option.dataset.result=work.id;
+  option.innerHTML='<span class="result-thumb"></span><span><strong></strong><small></small></span>';
+  // A 36 px search thumbnail should never request a full-size TMDB poster.
+  const poster=safeUrl(work.posterUrl).replace(/^https:\/\/image\.tmdb\.org\/t\/p\/(original|w\d+)\//,'https://image.tmdb.org/t/p/w92/');
+  if(poster)option.firstElementChild.style.backgroundImage='url('+JSON.stringify(poster)+')';
+  const label=option.querySelector('strong');
+  label.textContent=work.title;
+  if(work.source){
+    const source=document.createElement('em');
+    source.className='provider-pill';
+    source.textContent=work.source;
+    label.append(source);
+  }
+  option.querySelector('small').textContent=[work.mediaType,work.year||'연도 미상',work.creator].filter(Boolean).join(' · ');
+  $('#searchResults').append(option);
+}
+function paintSearch(data,{pending=false,full=false}={}){
+  const list=$('#searchResults'),status=$('#sourceStatus');
+  list.querySelector('.search-message')?.remove();
+  // The first rows are stable even between pointerdown and click, or while using the keyboard.
+  const visible=new Set([...list.querySelectorAll('[data-result]')].map(option=>option.dataset.result));
+  for(const work of data.items){
+    if(typeof work.id!=='string'||!work.id||['__proto__','constructor','prototype'].includes(work.id))continue;
+    works[work.id]={...work,...works[work.id]};
+    if(!visible.has(work.id))addSearchOption(work);
+  }
+  partialQuery=data.partial?$('#searchInput').value.trim():null;
+  const active=Object.keys(data.sources).filter(key=>data.sources[key]==='ok');
+  let message='';
+  status.className='source-status';
+  if(pending){
+    status.classList.add('loading');
+    message=data.items.length?'검수한 작품을 먼저 표시했어요. 다른 결과도 찾는 중…'
+      :full?'전체 검색처의 응답을 기다리고 있어요…':'영화·책·애니를 함께 찾고 있어요…';
+    status.textContent=message;
+  }else if(data.partial){
+    status.classList.add('partial');
+    const note=data.failed?'검색 서비스에 연결하지 못했어요.':'일부 검색처에서 응답하지 않았어요.';
+    status.textContent=note+' 검색창에서 Enter로 다시 시도할 수 있어요.';
+    message=note+' 다시 검색하기';
+  }else{
+    status.textContent=active.length?active.join(' · ')+' 검색 완료':'검색 완료';
+    if(!data.items.length)message='검색 결과가 없습니다. 다른 제목으로 찾아보세요.';
+  }
+  if(message){
+    const note=document.createElement(data.partial?'button':'div');
+    note.className='search-message';
+    note.textContent=message;
+    if(data.partial){
+      note.type='button';
+      note.setAttribute('role','option');
+      note.classList.add('search-result');
+      note.dataset.retrySearch='';
+    }else note.setAttribute('role','presentation');
+    list.append(note);
+  }
+}
+$('#searchInput').oninput=e=>runSearch(e.target.value);
+$('#searchInput').onclick=e=>{
+  if($('#searchResults').hidden&&e.target.value.trim())runSearch(e.target.value);
+};
 $('#searchInput').onkeydown=e=>{
   if(e.key==='Enter'&&!e.isComposing&&partialQuery===e.target.value.trim()){
-    e.preventDefault();runSearch(e,true);
+    e.preventDefault();runSearch(e.target.value,true);
   }
 };
-async function runSearch(e,full=false){
-  partialQuery=null;
-  const q=e.target.value.trim(),key=referenceKey(q);
-  clearTimeout(searchTimer);searchController?.abort();
-  if(!key){setSearchOpen(false);return}
+function runSearch(value,full=false){
+  const q=value.trim();
+  setSearchOpen(false);
+  if(!referenceKey(q))return;
   const controller=searchController=new AbortController();
   setSearchOpen(true);
   const cached=!full&&searchCache.get(q);
   if(cached&&Date.now()-cached.at<120000){paintSearch(cached.data);return}
-  $('#searchResults').innerHTML='<div class="search-message">영화·책·애니를 함께 찾고 있어요…</div>';
-  $('#sourceStatus').className='source-status loading';
-  $('#sourceStatus').textContent=full?'전체 검색처의 응답을 기다리고 있어요…':'검색 중…';
-  let preview=false,finished=false;
-  void loadWorkReferences().then(refs=>{
-    if(controller.signal.aborted||finished)return;
-    const items=refs.filter(w=>w.posterUrl&&w.year&&[w.title,w.originalTitle,...(w.aliases||[])].some(t=>referenceKey(t)===key)).map(localReference);
-    if(items.length){preview=items;paintSearch({items,sources:{'검수 카탈로그':'ok'}})}
+  let preview=previewFor(q),result;
+  paintSearch({items:preview,sources:{}},{pending:true,full});
+  if(!preview.length)void instantJob.then(()=>{
+    if(controller!==searchController||result?.items.length)return;
+    preview=previewFor(q);
+    if(preview.length)paintSearch({...result,items:preview,sources:{}},{pending:!result,full});
   });
   searchTimer=setTimeout(async()=>{
+    const timeout=setTimeout(()=>controller.abort(),full?20000:12000);
     try{
       const r=await fetch('/api/search?q='+encodeURIComponent(q)+(full?'&full=1':''),{signal:controller.signal});
       if(!r.ok)throw new Error('search');
       const data=await r.json();
-      if(controller.signal.aborted)return;
-      finished=true;
-      if(data.items.length&&!data.partial){
+      if(controller!==searchController)return;
+      if(!Array.isArray(data?.items)||data.items.some(item=>!item?.id||!item.title))throw new Error('invalid results');
+      const merged=result=mergeSearch(preview,data);
+      if(merged.items.length&&!merged.partial&&data.items.length){
         if(searchCache.size>=30)searchCache.delete(searchCache.keys().next().value);
-        searchCache.set(q,{at:Date.now(),data});
+        searchCache.set(q,{at:Date.now(),data:merged});
       }
-      if(!preview||data.items.length)paintSearch(data);
-      else if(data.partial)paintSearch({...data,items:preview});
-    }catch(err){
-      if(controller.signal.aborted||preview)return;
-      $('#searchResults').innerHTML='<div class="search-message">검색 서비스에 잠시 연결할 수 없습니다. 다시 시도해 주세요.</div>';
-      $('#sourceStatus').className='source-status partial';
-    }
-  },220);
+      paintSearch(merged);
+    }catch{
+      if(controller!==searchController)return;
+      result={items:preview,sources:{},partial:true,failed:true};
+      paintSearch(result);
+    }finally{clearTimeout(timeout)}
+  },full?0:220);
+}
+$('#searchResults').onclick=e=>{
+  const retry=e.target.closest('[data-retry-search]');
+  if(retry){
+    e.stopPropagation();
+    $('#searchInput').focus();
+    runSearch($('#searchInput').value,true);
+    return;
+  }
+  const option=e.target.closest('[data-result]');
+  if(option)void selectWork(option.dataset.result);
 };
-$('#searchResults').onclick=e=>{const b=e.target.closest('[data-result]');if(b){setSearchOpen(false);selectWork(b.dataset.result)}};
-$('#searchResults').onkeydown=e=>{const items=$$('#searchResults [data-result]'),index=items.indexOf(document.activeElement);if(e.key==='ArrowDown'&&items.length){e.preventDefault();items[(index+1)%items.length].focus()}if(e.key==='ArrowUp'&&items.length){e.preventDefault();items[(index-1+items.length)%items.length].focus()}};
+$('#searchResults').onkeydown=e=>{
+  const items=$$('#searchResults [role="option"]'),index=items.indexOf(document.activeElement);
+  if(e.key==='ArrowDown'&&items.length){e.preventDefault();items[(index+1)%items.length].focus()}
+  if(e.key==='ArrowUp'&&items.length){e.preventDefault();items[(index-1+items.length)%items.length].focus()}
+};
 document.addEventListener('click',e=>{const undo=e.target.closest('[data-undo-archive-delete]');if(undo){restoreArchiveItem(pendingArchiveRestore);return}const retry=e.target.closest('[data-retry-archive]');if(retry){retry.disabled=true;retry.textContent='불러오는 중…';loadArchive();return}if(!e.target.closest('.search-wrap'))setSearchOpen(false)});
-document.addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&String(e.key).toLowerCase()==='k'){e.preventDefault();$('#searchInput').focus()}if(e.key==='Escape')setSearchOpen(false);if(e.key==='ArrowDown'&&document.activeElement===$('#searchInput')){const first=$('#searchResults [data-result]');if(first){e.preventDefault();first.focus()}}});
+document.addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&String(e.key).toLowerCase()==='k'){e.preventDefault();$('#searchInput').focus()}if(e.key==='Escape')setSearchOpen(false);if(e.key==='ArrowDown'&&document.activeElement===$('#searchInput')){const first=$('#searchResults [role="option"]');if(first){e.preventDefault();first.focus()}}});
 $('#metadataReviewBtn').onclick=openMetadataReview;$('#metadataReviewList').onclick=e=>{const button=e.target.closest('[data-review-decision]');if(button)reviewMetadata(button)};$('#metadataChangeList').onclick=e=>{const button=e.target.closest('[data-rollback-change]');if(button)rollbackMetadata(button)};
 $('#operationsHealthRefresh').onclick=loadOperationalHealth;
 $('#operationsHealthSummary').onclick=e=>{const button=e.target.closest('[data-health-alert-action]');if(button)updateHealthAlertLifecycle(button)};

@@ -23,6 +23,11 @@ export default defineConfig({
   },
   projects: [
     {name: 'desktop-chromium', use: {...devices['Desktop Chrome']}},
-    {name: 'mobile-chromium', use: {...devices['iPhone 13'], browserName: 'chromium'}}
+    {name: 'mobile-chromium', use: {...devices['iPhone 13'], browserName: 'chromium'}},
+    // Opt in locally after installing both Playwright browsers. Emulation is not hardware QA.
+    ...(process.env.PLAYWRIGHT_MOBILE_ENGINES==='1' ? [
+      {name: 'android-chromium', use: {...devices['Pixel 7'], browserName: 'chromium'}},
+      {name: 'iphone-webkit', use: {...devices['iPhone 13'], browserName: 'webkit'}}
+    ] : [])
   ]
 });

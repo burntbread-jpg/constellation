@@ -52,3 +52,19 @@ function hasWorkRecognition(work) {
   return Boolean(work.recognition?.length || work.wikidata?.awards?.some(award =>
     award.canonical || award.tier === 'top' || work.wikidata.catalogVersion === 2));
 }
+
+// Keep exact title, season and media matching the same before and after network results.
+const searchMediaLabels = {영화:'FILM', 소설:'BOOK', 책:'BOOK', 애니:'ANIME', 애니메이션:'ANIME', 만화:'MANGA'};
+const seasonSuffix = /(?:시즌\s*(\d+)|(\d+)\s*기|season\s*(\d+)|第\s*(\d+)\s*期)$/iu;
+function reviewedTitleKey(title) {
+  return referenceKey(String(title || '').trim().replace(seasonSuffix, (_, ko, term, en, ja) => '시즌' + (ko || term || en || ja)));
+}
+
+function reviewedQuery(query, exactCatalogTitles) {
+  const qualifier = !exactCatalogTitles.has(referenceKey(query)) &&
+    query.match(/(?:\s+|\s*\()(영화|소설|책|애니메이션|애니|만화)\)?$/u);
+  const q = qualifier ? query.slice(0, qualifier.index).trim() : query;
+  const mediaType = qualifier ? searchMediaLabels[qualifier[1]] : null;
+  const key = reviewedTitleKey(q);
+  return {q, mediaType, key};
+}
