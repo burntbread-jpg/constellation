@@ -113,9 +113,23 @@ async function expectNoSeriousAccessibilityViolations(page, label) {
 
 test.beforeEach(async ({page}) => {
   await installApiMocks(page);
+  // External artwork and font hosts are not part of these isolated API/UI journeys.
+  await page.route(/^https:\/\//,route=>route.request().resourceType()==='image'
+    ?route.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="100" height="150"/>'})
+    :route.abort());
   await page.goto('/');
   await expect(page.locator('#archiveCount')).toHaveText('0');
 });
+// WebKit cannot mock a 302 with route.fulfill; use an equivalent same-origin
+// callback navigation there, while retaining the original HTTP redirect on Chromium.
+function mockAuthReturn(route,origin,code){
+  const target=origin+'/?auth=google&code='+encodeURIComponent(code);
+  if(route.request().frame().page().context().browser().browserType().name()==='webkit'){
+    return route.fulfill({contentType:'text/html',body:'<script>location.replace('+JSON.stringify(target)+')</script>'});
+  }
+  return route.fulfill({status:302,headers:{location:target}});
+}
+
 test('Google OAuth exchanges a PKCE code and keeps the existing API session contract', async ({page}) => {
   const origin = new URL(page.url()).origin;
   const provider = origin + '/mock-supabase';
@@ -139,7 +153,7 @@ test('Google OAuth exchanges a PKCE code and keeps the existing API session cont
     expect(params.get('code_challenge_method')).toBe('s256');
     challenge = params.get('code_challenge');
     expect(challenge).toMatch(/^[a-zA-Z0-9_-]{43}$/);
-    return route.fulfill({status:302,headers:{location:origin+'/?auth=google&code=test-authorization-code'}});
+    return mockAuthReturn(route,origin,'test-authorization-code');
   });
   await page.route('**/mock-supabase/auth/v1/token?grant_type=pkce', route => {
     const {auth_code,code_verifier} = route.request().postDataJSON();
@@ -196,9 +210,7 @@ for(const action of ['save','archive']){
     });
     await page.route('**/api/auth-config',route=>route.fulfill({json:{supabaseUrl:provider,publishableKey:'test'}}));
     await page.route('**/api/auth-session',route=>route.fulfill({json:{user:{email:'reader@example.test'}}}));
-    await page.route('**/mock-supabase/auth/v1/authorize?*',route=>route.fulfill({
-      status:302,headers:{location:origin+'/?auth=google&code=inline-login'}
-    }));
+    await page.route('**/mock-supabase/auth/v1/authorize?*',route=>mockAuthReturn(route,origin,'inline-login'));
     await page.route('**/mock-supabase/auth/v1/token?grant_type=pkce',route=>route.fulfill({
       json:{access_token:'inline-test-token',refresh_token:'inline-refresh',expires_in:3600}
     }));
@@ -537,4 +549,151 @@ test('the reviewed film opens with its own cover, credit and review without prov
   await expect(page.locator('#workCreator')).toHaveText('봉준호');
   await expect(page.locator('#workQuote')).toContainText('전화기 너머 딸의 목소리');
   await expect(page.locator('#detailPoster')).toHaveAttribute('src',/tqDQzYGi1EWHgUZY91YRSJLDJVf\.jpg$/);
+});
+
+test('a cold verified search is immediately actionable before catalog and provider responses', async ({page})=>{
+  let release;
+  const gate=new Promise(resolve=>{release=resolve});
+  let archiveRequests=0;
+  await page.route('**/work-reference.json*',async route=>{
+    archiveRequests++;
+    await gate;
+    await route.abort();
+  });
+  await page.route('**/api/search?*',async route=>{
+    await gate;
+    await route.fulfill({json:{items:[persona],sources:{TMDB:'ok'}}});
+  });
+  try{
+    await page.reload();
+    const input=page.locator('#searchInput');
+    await input.fill('장송의 프리렌 시즌 2 (애니)');
+    await expect(page.getByRole('option')).toHaveCount(1);
+    await expect(page.getByRole('option')).toContainText('2026');
+    await input.fill('듄 (영화)');
+    await expect(page.getByRole('option')).toHaveCount(2);
+    await expect(page.locator('#searchResults')).not.toContainText('BOOK');
+    await input.fill('에반게리온');
+    await expect(page.getByRole('option')).toContainText('신세기 에반게리온');
+    const started=page.waitForRequest(r=>new URL(r.url()).searchParams.get('q')==='컨택트 영화');
+    await input.fill('컨택트 영화');
+    await started;
+    await expect(page.locator('#sourceStatus')).toContainText('먼저 표시');
+    await page.getByRole('option',{name:/컨택트.*2016/}).click();
+    await expect(page.locator('#workTitle')).toHaveText('컨택트');
+    await expect(page.locator('#workCreator')).toHaveText('드니 빌뇌브');
+    const selected=page.url();
+    await page.reload();
+    await expect(page.locator('#workTitle')).toHaveText('컨택트');
+    expect(page.url()).toBe(selected);
+    expect(archiveRequests).toBe(0);
+  }finally{release()}
+});
+
+test('a provider completion keeps the selected row in place, appends other years and survives caching',async({page})=>{
+  let release;
+  const gate=new Promise(resolve=>{release=resolve});
+  let requests=0;
+  const older={...recommendations[0],id:'tmdb:movie:210275',year:1970,creator:'파울리노 비오타'};
+  await page.route('**/api/search?*',async route=>{
+    requests++;
+    await gate;
+    await route.fulfill({json:{items:[older,recommendations[0]],sources:{TMDB:'ok'}}});
+  });
+  const input=page.locator('#searchInput');
+  await input.fill('컨택트');
+  await input.press('ArrowDown');
+  const first=page.getByRole('option').first();
+  await expect(first).toBeFocused();
+  const original=await first.elementHandle();
+  release();
+  await expect(page.getByRole('option')).toHaveCount(2);
+  await expect(first).toBeFocused();
+  expect(await original.evaluate(el=>el.isConnected)).toBe(true);
+  await expect(first).toContainText('2016');
+  await expect(page.getByRole('option').last()).toContainText('1970');
+  await input.fill('');
+  await expect(page.locator('#searchResults')).toBeHidden();
+  await input.fill('컨택트');
+  await expect(page.getByRole('option')).toHaveCount(2);
+  await expect(page.locator('#sourceStatus')).toContainText('검색 완료');
+  expect(requests).toBe(1);
+});
+
+test('a superseded or dismissed query cannot overwrite, reopen or leave loading status',async({page})=>{
+  // Simulate an upstream that cannot be cancelled, including while reading the JSON body.
+  await page.addInitScript(()=>{
+    const fetch=window.fetch.bind(window);
+    window.fetch=(url,options)=>{
+      const query=new URL(url,location.href).searchParams.get('q');
+      if(query!=='먼저'||!String(url).startsWith('/api/search?'))return fetch(url,options);
+      return Promise.resolve({ok:true,json:()=>new Promise(resolve=>{
+        window.finishOldSearch=()=>resolve({items:[{id:'late',title:'오래된 결과',mediaType:'BOOK'}],sources:{TMDB:'ok'}});
+      })});
+    };
+  });
+  await page.reload();
+  const input=page.locator('#searchInput');
+  const list=page.locator('#searchResults');
+  for(const next of ['기생충','','Escape']){
+    await input.fill('먼저');
+    await page.waitForFunction(()=>typeof window.finishOldSearch==='function');
+    if(next==='Escape')await input.press('Escape');
+    else await input.fill(next);
+    await page.evaluate(()=>{window.finishOldSearch();delete window.finishOldSearch});
+    await expect(list).not.toContainText('오래된 결과');
+    if(next==='기생충')await expect(list).toContainText('봉준호');
+    else{
+      await expect(list).toBeHidden();
+      await expect(page.locator('#sourceStatus')).not.toHaveClass(/loading/);
+    }
+  }
+});
+
+test('an outage retains exact results and supports touch retry, then plain no-match results',async({page})=>{
+  const queries=[];
+  await page.route('**/api/search?*',async route=>{
+    const params=new URL(route.request().url()).searchParams;
+    queries.push(params.get('full'));
+    if(queries.length===1)return route.fulfill({status:503});
+    return route.fulfill({json:{items:[],sources:{TMDB:'ok'}}});
+  });
+  const input=page.locator('#searchInput');
+  await input.fill('기생충');
+  await expect(page.locator('#searchResults [data-result]')).toContainText('봉준호');
+  const retry=page.getByRole('option',{name:/다시 검색하기/});
+  await retry.click();
+  await expect(page.locator('#sourceStatus')).toContainText('검색 완료');
+  await expect(page.getByRole('option')).toContainText('봉준호');
+  expect(queries).toEqual([null,'1']);
+  await input.fill('결과 없는 검색');
+  await expect(page.locator('#searchResults')).toContainText('검색 결과가 없습니다');
+  await expect(page.getByRole('option')).toHaveCount(0);
+});
+
+test('verified film to recommended book survives save and reload without counting test traffic',async({page,isMobile})=>{
+  const activate=target=>isMobile?target.tap():target.click();
+  await page.locator('#searchInput').fill('컨택트 영화');
+  await activate(page.getByRole('option',{name:/2016.*드니 빌뇌브/}));
+  await expect(page.locator('#workTitle')).toHaveText('컨택트');
+  await activate(page.getByRole('tab',{name:'DISCOVERY'}));
+  await activate(page.locator('[data-recommendation="openlibrary:/works/OL27448W"]'));
+  await expect(page.locator('#workTitle')).toHaveText('클라라와 태양');
+  await expect(page.locator('#workType')).toHaveText('BOOK');
+  await activate(page.locator('#saveBtn'));
+  await page.locator('#commentInput').fill('햇빛과 언어를 다르게 보는 두 시선');
+  const saved=page.waitForRequest(r=>r.method()==='POST'&&new URL(r.url()).pathname==='/api/archive');
+  await activate(page.locator('#analyzeSaveBtn'));
+  const request=await saved;
+  expect(request.headers()['x-taste-check']).toBe('1');
+  expect(request.postDataJSON()).toMatchObject({
+    work:{id:'openlibrary:/works/OL27448W',title:'클라라와 태양'},
+    recommendationContext:{mode:'discovery',sourceMediaType:'FILM',fromWorkId:'catalog:film:컨택트:2016'}
+  });
+  await expect(page.locator('#archiveCount')).toHaveText('1');
+  await page.reload();
+  await expect(page.locator('#workTitle')).toHaveText('클라라와 태양');
+  await expect(page.locator('#archiveCount')).toHaveText('1');
+  await activate(page.locator('[data-view="archive"]'));
+  await expect(page.locator('#archiveLibrary')).toContainText('클라라와 태양');
 });
