@@ -190,8 +190,8 @@ function localRateLimit(key,limit,windowMs=60000){
 }
 
 async function rateLimit(request,env,url){
-  const mutating=['POST','PATCH','DELETE'].includes(request.method),limit=mutating?30:180,windowSeconds=60,scope=mutating?'write':'read';
-  const identity=request.headers.get('oai-authenticated-user-id')||request.headers.get('oai-authenticated-user-email')||request.headers.get('cf-connecting-ip')||'anonymous';
+  const mutating=['POST','PATCH','DELETE'].includes(request.method),limit=url.pathname==='/api/recommendation-events'?120:mutating?30:180,windowSeconds=60,scope=mutating?'write':'read';
+  const identity=request.headers.get('oai-authenticated-user-id')||request.headers.get('oai-authenticated-user-email')||request.headers.get('cf-connecting-ip')||(env.VERCEL&&url.pathname==='/api/recommendation-events'&&request.headers.get('x-vercel-forwarded-for'))||'anonymous';
   const route=url.pathname.replace(/\/[0-9a-f-]{8,}$/i,'/:id').replace(/\/\d+$/,'/:id'),material=`taste-rate-v2:${scope}:${route}:${identity}`;
   const digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(material)),bucketKey=[...new Uint8Array(digest)].map(value=>value.toString(16).padStart(2,'0')).join('');
   let result;
@@ -305,6 +305,7 @@ async function routeApi(request,env,url,context){
   if(pathname==='/api/metadata-reports')return request.method==='POST'?metadataReport(request,env):request.method==='GET'?metadataReportQueue(request,env):methodNotAllowed(['GET','POST']);
   if(pathname==='/api/my-metadata-reports')return request.method==='GET'?myMetadataReports(request,env):methodNotAllowed(['GET']);
   if(pathname==='/api/metadata-quality')return request.method==='GET'?metadataQualityDashboard(request,env):methodNotAllowed(['GET']);
+  if(pathname==='/api/recommendation-events')return request.method==='POST'?recommendationEvents(request,env):methodNotAllowed(['POST']);
   if(pathname==='/api/recommendation-metrics')return request.method==='GET'?recommendationMetricsDashboard(request,env):methodNotAllowed(['GET']);
   if(pathname==='/api/duplicate-candidates')return request.method==='GET'?duplicateWorkCandidates(request,env):methodNotAllowed(['GET']);
   if(pathname==='/api/duplicate-preview')return request.method==='GET'?duplicateMergePreviewGuarded(request,env):methodNotAllowed(['GET']);

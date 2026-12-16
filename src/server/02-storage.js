@@ -17,11 +17,61 @@ function metadataReviewer(request,env){const ids=String(env.METADATA_REVIEWER_ID
 function metadataProposalKey(value){return String(value??'').trim().toLocaleLowerCase()}
 async function metadataReportQueue(request,env){if(!await currentUser(request))return json({error:'로그인이 필요합니다.'},401);if(!metadataReviewer(request,env))return json({error:'검수 권한이 없습니다.'},403);if(!dbReady(env))return json({error:'Supabase가 아직 연결되지 않았습니다.'},503);const rows=await supabase(env,'metadata_reports?status=eq.pending&select=id,work_id,work_title,canonical_key,issue_type,current_value,suggested_value,note,evidence_type,source_url,status,created_at&order=created_at.asc&limit=100'),groups=new Map;for(const row of rows||[]){const key=`${row.work_id}\u0000${row.issue_type}`,group=groups.get(key)||{count:0,values:new Set};group.count++;group.values.add(metadataProposalKey(row.suggested_value||row.note));groups.set(key,group)}const items=(rows||[]).map(row=>{const group=groups.get(`${row.work_id}\u0000${row.issue_type}`);return{...row,related_count:group.count,alternative_count:group.values.size}});return json({items,count:items.length,groupCount:groups.size,conflictCount:[...groups.values()].filter(group=>group.values.size>1).length})}
 function workMetadataQuality(row){const creator=String(row.creator||'').trim(),media=String(row.media_type||'').toUpperCase(),source=String(row.source||'').trim(),checks=[['title',Boolean(String(row.title||'').trim())],['year',Boolean(Number.isInteger(Number(row.release_year))&&Number(row.release_year)>=1800&&Number(row.release_year)<=new Date().getFullYear()+3)],['creator',Boolean(creator&&!['작자 미상','제작진 정보 없음','정보 없음','미상'].includes(creator))],['poster',Boolean(safeUrl(row.poster_url))],['description',Boolean(String(row.description||'').trim().length>=24)],['intro',Boolean(String(row.editorial_intro||'').trim().length>=12&&!isGenericEditorial(row.editorial_intro))],['media_type',Boolean(media&&media!=='OTHER')],['source',Boolean(source)],['canonical_key',Boolean(String(row.canonical_key||'').trim())]],missing=checks.filter(([,ok])=>!ok).map(([field])=>field);return{score:Math.round((checks.length-missing.length)/checks.length*100),missing}}
-const RECOMMENDATION_METRIC_MEDIA=new Set(['ANIME','FILM','TV','BOOK','MANGA','OTHER']),RECOMMENDATION_METRIC_MODES=new Set(['story','mood','idea','visual','deep']);
+const RECOMMENDATION_METRIC_MEDIA=new Set(['ANIME','FILM','TV','BOOK','MANGA','GAME','OTHER']),RECOMMENDATION_METRIC_MODES=new Set(['story','mood','idea','visual','deep','discovery']);
 const recommendationMetricMedia=value=>{const media=String(value||'OTHER').toUpperCase();return RECOMMENDATION_METRIC_MEDIA.has(media)?media:'OTHER'};
 const recommendationMetricMode=value=>RECOMMENDATION_METRIC_MODES.has(String(value))?String(value):'deep';
-async function recordRecommendationMetrics(env,events){if(!dbReady(env)||!Array.isArray(events)||!events.length)return 0;const safe=events.slice(0,100).map(event=>({event_type:['impression','like','hide','save'].includes(event?.eventType)?event.eventType:'',mode:recommendationMetricMode(event?.mode),source_media_type:recommendationMetricMedia(event?.sourceMediaType),target_media_type:recommendationMetricMedia(event?.targetMediaType),count:Math.max(1,Math.min(100,Number(event?.count)||1))})).filter(event=>event.event_type);if(!safe.length)return 0;try{const result=await supabase(env,'rpc/record_recommendation_metrics',{method:'POST',body:{p_events:safe}});return Number(Array.isArray(result)?result[0]:result)||0}catch(error){console.error('Anonymous recommendation metrics unavailable',{message:error instanceof Error?error.message:String(error)});return 0}}
-async function recommendationMetricsDashboard(request,env){if(!await currentUser(request))return json({error:'로그인이 필요합니다.'},401);if(!metadataReviewer(request,env))return json({error:'검수 권한이 없습니다.'},403);if(!dbReady(env))return json({error:'Supabase가 아직 연결되지 않았습니다.'},503);const url=new URL(request.url),days=Math.max(7,Math.min(90,Number(url.searchParams.get('days'))||30)),since=new Date(Date.now()-(days-1)*86400000).toISOString().slice(0,10),rows=await supabase(env,`recommendation_metrics_daily?metric_date=gte.${since}&select=metric_date,connection_mode,source_media_type,target_media_type,event_type,event_count&order=metric_date.asc&limit=5000`),empty=()=>({impressions:0,likes:0,hides:0,saves:0,crossMediaImpressions:0}),totals=empty(),modes=new Map,dates=new Map;for(const row of rows||[]){const count=Math.max(0,Number(row.event_count)||0),key={impression:'impressions',like:'likes',hide:'hides',save:'saves'}[row.event_type];if(!key)continue;totals[key]+=count;if(row.event_type==='impression'&&row.source_media_type!==row.target_media_type)totals.crossMediaImpressions+=count;const mode=modes.get(row.connection_mode)||empty(),day=dates.get(row.metric_date)||empty();mode[key]+=count;day[key]+=count;if(row.event_type==='impression'&&row.source_media_type!==row.target_media_type){mode.crossMediaImpressions+=count;day.crossMediaImpressions+=count}modes.set(row.connection_mode,mode);dates.set(row.metric_date,day)}const rates=value=>({saveRate:value.impressions?Number((value.saves/value.impressions).toFixed(4)):0,likeRate:value.impressions?Number((value.likes/value.impressions).toFixed(4)):0,hideRate:value.impressions?Number((value.hides/value.impressions).toFixed(4)):0,crossMediaRate:value.impressions?Number((value.crossMediaImpressions/value.impressions).toFixed(4)):0});return json({days,since,totals:{...totals,...rates(totals)},byMode:[...modes].map(([mode,value])=>({mode,...value,...rates(value)})).sort((a,b)=>b.impressions-a.impressions),daily:[...dates].map(([date,value])=>({date,...value,...rates(value)})),privacy:{userIdentifiers:false,workIdentifiers:false,freeText:false,retentionDays:730,aggregation:'daily'}})}
+function metricTraffic(request,env){
+  const h=request.headers;
+  return h.get('x-taste-check')==='1'||/bot\b|headless|lighthouse|playwright|vercel-cron|uptimerobot|pingdom|curl\/|^node$/i.test(h.get('user-agent')||'')||
+    (env.VERCEL_ENV&&env.VERCEL_ENV!=='production')?'check':'live';
+}
+async function recommendationEvents(request,env){
+  if(!request.headers.get('content-type')?.startsWith('application/json'))return json({error:'JSON required'},415);
+  const body=await request.json().catch(()=>null),events=body?.events;
+  if(!Array.isArray(events)||!events.length||events.length>6||events.some(e=>
+    !['impression','click','open'].includes(e?.eventType)||!RECOMMENDATION_METRIC_MODES.has(e.mode)||
+    !RECOMMENDATION_METRIC_MEDIA.has(e.sourceMediaType)||!RECOMMENDATION_METRIC_MEDIA.has(e.targetMediaType)
+  ))return json({error:'Invalid events'},400);
+  const recorded=await recordRecommendationMetrics(env,events,request);
+  return json({ok:!!recorded},recorded?200:503);
+}
+async function recordRecommendationMetrics(env,events,request){if(!dbReady(env)||!Array.isArray(events)||!events.length)return 0;const safe=events.slice(0,100).map(event=>({traffic:metricTraffic(request,env),event_type:['impression','click','open','like','hide','save'].includes(event?.eventType)?event.eventType:'',mode:recommendationMetricMode(event?.mode),source_media_type:recommendationMetricMedia(event?.sourceMediaType),target_media_type:recommendationMetricMedia(event?.targetMediaType),count:1})).filter(event=>event.event_type);if(!safe.length)return 0;try{const result=await supabase(env,'rpc/record_recommendation_metrics',{method:'POST',body:{p_events:safe}});return Number(Array.isArray(result)?result[0]:result)||0}catch(error){console.error('Anonymous recommendation metrics unavailable',{message:error instanceof Error?error.message:String(error)});return 0}}
+async function recommendationMetricsDashboard(request,env){
+  if(!await currentUser(request))return json({error:'로그인이 필요합니다.'},401);
+  if(!metadataReviewer(request,env))return json({error:'검수 권한이 없습니다.'},403);
+  if(!dbReady(env))return json({error:'Supabase가 아직 연결되지 않았습니다.'},503);
+  const url=new URL(request.url),days=Math.max(7,Math.min(90,Number(url.searchParams.get('days'))||30));
+  const since=new Date(Date.now()-(days-1)*86400000).toISOString().slice(0,10);
+  const empty=()=>({impressions:0,clicks:0,opens:0,likes:0,hides:0,saves:0,crossMediaImpressions:0,crossMediaOpens:0,crossMediaSaves:0});
+  const totals=empty(),checks=empty(),legacy=empty(),modes=new Map,dates=new Map,pairs=new Map;
+  function add(value,row,key){
+    const count=Math.max(0,Number(row.event_count)||0);
+    value[key]+=count;
+    const cross={impressions:'crossMediaImpressions',opens:'crossMediaOpens',saves:'crossMediaSaves'}[key];
+    if(cross&&row.source_media_type!==row.target_media_type&&![row.source_media_type,row.target_media_type].includes('OTHER'))value[cross]+=count;
+  }
+  for(let offset=0;;offset+=500){
+    const rows=await supabase(env,`recommendation_metrics_daily?metric_date=gte.${since}&select=metric_date,traffic,connection_mode,source_media_type,target_media_type,event_type,event_count&order=metric_date,traffic,connection_mode,source_media_type,target_media_type,event_type&limit=500&offset=${offset}`);
+    for(const row of rows){
+      const key={impression:'impressions',click:'clicks',open:'opens',like:'likes',hide:'hides',save:'saves'}[row.event_type];
+      if(!key)continue;
+      if(row.traffic!=='live'){add(row.traffic==='check'?checks:legacy,row,key);continue}
+      add(totals,row,key);
+      for(const [map,id] of [[modes,row.connection_mode],[dates,row.metric_date],[pairs,row.source_media_type+' → '+row.target_media_type]]){
+        if(!map.has(id))map.set(id,empty());
+        add(map.get(id),row,key);
+      }
+    }
+    if(rows.length<500)break;
+  }
+  const ratio=(n,d)=>d?Number((n/d).toFixed(4)):null;
+  const rates=v=>({...v,clickRate:ratio(v.clicks,v.impressions),saveRate:ratio(v.saves,v.impressions),
+    openSaveRate:ratio(v.saves,v.opens),likeRate:ratio(v.likes,v.impressions),hideRate:ratio(v.hides,v.impressions),
+    crossMediaRate:ratio(v.crossMediaOpens,v.opens),crossMediaSaveRate:ratio(v.crossMediaSaves,v.crossMediaOpens)});
+  const group=(map,key)=>[...map].map(([id,v])=>({[key]:id,...rates(v)}));
+  return json({days,since,totals:rates(totals),checks:rates(checks),legacy,byMode:group(modes,'mode'),byMedia:group(pairs,'pair'),daily:group(dates,'date'),
+    privacy:{userIdentifiers:false,workIdentifiers:false,freeText:false,retentionDays:730,aggregation:'daily'}});
+}
 async function metadataQualityDashboard(request,env){if(!await currentUser(request))return json({error:'로그인이 필요합니다.'},401);if(!metadataReviewer(request,env))return json({error:'검수 권한이 없습니다.'},403);if(!dbReady(env))return json({error:'Supabase가 아직 연결되지 않았습니다.'},503);const rows=await supabase(env,'works?select=id,external_id,title,original_title,creator,release_year,media_type,poster_url,description,editorial_intro,source,canonical_key,catalog_status,metadata_quality_score,metadata_verified_at,cultural_context&order=updated_at.desc&limit=500'),ranked=(rows||[]).map(row=>{const quality=workMetadataQuality(row);return{work:toClientWork(row),score:quality.score,missing:quality.missing}}).filter(item=>item.missing.length).sort((a,b)=>a.score-b.score||String(a.work.title).localeCompare(String(b.work.title),'ko')),items=ranked.slice(0,100),total=(rows||[]).length,reviewed=(rows||[]).filter(row=>['curated','verified'].includes(row.catalog_status)),ready=reviewed.filter(row=>Number(row.metadata_quality_score)>=90);return json({items,total,complete:total-ranked.length,incomplete:ranked.length,average:total?Math.round((rows||[]).reduce((sum,row)=>sum+workMetadataQuality(row).score,0)/total):0,catalog:{reviewed:reviewed.length,ready:ready.length,coverage:reviewed.length?Math.round(ready.length/reviewed.length*100):0,candidates:(rows||[]).filter(row=>row.catalog_status==='candidate').length,quarantined:(rows||[]).filter(row=>row.catalog_status==='quarantined').length}})}
 const duplicateTitle=value=>String(value||'').normalize('NFKC').toLowerCase().replace(/\[[^\]]*\]|\([^)]*(?:완결|세트|개정|특장|한정|판)[^)]*\)/gu,' ').replace(/(?:제?\s*\d+\s*권|vol\.?\s*\d+|전\s*\d+\s*권|완결|세트|개정판|합본판|특장판|애장판)/giu,' ').replace(/[^a-z0-9가-힣ぁ-んァ-ン一-龯]/gu,'');
 const duplicateCreator=value=>String(value||'').normalize('NFKC').toLowerCase().replace(/[^a-z0-9가-힣ぁ-んァ-ン一-龯]/gu,'');

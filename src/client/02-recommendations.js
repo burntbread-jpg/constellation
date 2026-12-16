@@ -18,8 +18,59 @@ function reviewedConnections(id, connectionMode, references) {
     .sort((a,b) => Number(hasWorkRecognition(b)) - Number(hasWorkRecognition(a)));
 }
 
+// Attribution belongs to the active visit, never to a cached work.
+let arrival=null, observationKey='', observer;
+const seenCards=new Set(), eventQueue=[];
+function flushRecommendationEvents(){
+  while(eventQueue.length){
+    const events=eventQueue.splice(0,6);
+    void nativeFetch('/api/recommendation-events',{method:'POST',keepalive:true,credentials:'omit',
+      headers:{'content-type':'application/json',...(checkTraffic?{'x-taste-check':'1'}:{})},body:JSON.stringify({events})}).catch(()=>{});
+  }
+}
+function queueRecommendationEvent(eventType,dimensions){
+  if(!eventQueue.length)setTimeout(flushRecommendationEvents,50);
+  eventQueue.push({eventType,...dimensions});
+}
+window.addEventListener('pagehide',flushRecommendationEvents);
+const cardMedia=work=>work.mediaType||work.type||'OTHER';
+const dimensionsFor=id=>({mode,sourceMediaType:cardMedia(works[current]),targetMediaType:cardMedia(works[id])});
+function markSeen(id){
+  if(seenCards.has(id))return;
+  seenCards.add(id);
+  queueRecommendationEvent('impression',dimensionsFor(id));
+}
+function observeCards(){
+  observer?.disconnect();
+  if(!window.IntersectionObserver||document.hidden)return;
+  observer=new IntersectionObserver(entries=>{
+    for(const {target,intersectionRatio} of entries){
+      if(!target.isConnected||document.hidden||intersectionRatio<0.5)continue;
+      markSeen(target.dataset.recommendation);
+      observer.unobserve(target);
+    }
+  },{threshold:0.5});
+  for(const card of document.querySelectorAll('#recommendations [data-recommendation]'))observer.observe(card);
+}
+document.addEventListener('visibilitychange',()=>{
+  if(document.hidden)flushRecommendationEvents();
+  else observeCards();
+});
+async function openRecommendation(card){
+  const id=card.dataset.recommendation;
+  if(!works[id]||current===id||card.disabled)return;
+  card.disabled=true;
+  const dimensions=dimensionsFor(id);
+  markSeen(id);
+  queueRecommendationEvent('click',dimensions);
+  const origin={mode,sourceMediaType:dimensions.sourceMediaType,fromWorkId:current};
+  await selectWork(id,{origin});
+  if(current===id&&arrival===origin)queueRecommendationEvent('open',dimensions);
+}
 async function renderRecs(){
   const box=$('#recommendations'), selected=current, selectedMode=mode, key=`${current}:${mode}`;
+  observer?.disconnect();
+  if(observationKey!==key){observationKey=key;seenCards.clear()}
   const scope=mode==='discovery'?'discovery':'featured';
   const tab=$('#modeTabs [aria-selected="true"]');
   $('#connectionIntro').textContent=tab.dataset.intro;
@@ -60,8 +111,8 @@ async function renderRecs(){
 }
 function paintRecommendations(items){items.forEach(w=>works[w.id]={...works[w.id],...w});paintPosterOrbit(works[current],items);$('#recommendations').innerHTML=items.length?items.map(w=>{
   if(w.curatedReason)return`<article class="rec-card rec-action"><button class="rec-open" data-recommendation="${esc(w.id)}"><span class="type">${esc(w.mediaType)}</span><h4>${esc(w.title)}</h4><span class="creator">${esc(w.creator)}</span><p class="reason">“${esc(w.editorialIntro||w.curatedReason)}”</p><small>${esc(w.recognition?.[0]?.label||'')}</small></button></article>`;
-  const fallback=String(w.description||'').split(/[.!?。]\s*/)[0].slice(0,120),intro=isGenericEditorial(w.editorialIntro)?'':w.editorialIntro,sourceMedia=w.fromMediaType||works[w.fromWorkId||current]?.mediaType||works[w.fromWorkId||current]?.type||'OTHER',metric=`data-source-media="${esc(sourceMedia)}" data-target-media="${esc(w.mediaType||w.type||'OTHER')}"`;return`<article class="rec-card rec-action" data-card-id="${esc(w.id)}"><button class="rec-open" data-recommendation="${esc(w.id)}"><span class="type">${esc(w.mediaType)}</span><span class="match-score">${Math.round((w.similarity||0)*100)}% DNA</span><h4>${esc(w.title)}</h4><span class="creator">${esc(w.creator)}</span><p class="reason">${intro?`“${esc(intro)}”`:esc(fallback)}</p><small>${w.recognition?.[0]?esc(w.recognition[0].label)+' · ':''}${(w.sharedTags||[]).map(t=>`#${esc(t)}`).join(' ')}${w.persisted?' · 성좌에 기록됨':' · 무료 메타데이터 연결'}</small></button><div class="rec-feedback" aria-label="이 추천이 마음에 드나요?"><span>이 연결은 어때요?</span><button data-feedback="1" data-from="${esc(w.fromWorkId||current)}" data-to="${esc(w.id)}" data-mode="${esc(w.mode||mode)}" ${metric} data-shared="${esc(JSON.stringify(w.sharedTags||[]))}" class="${w.feedback===1?'selected':''}" aria-label="좋은 추천">♥</button><button data-feedback="-1" data-from="${esc(w.fromWorkId||current)}" data-to="${esc(w.id)}" data-mode="${esc(w.mode||mode)}" ${metric} data-shared="${esc(JSON.stringify(w.sharedTags||[]))}" aria-label="관심 없는 추천">숨기기</button></div></article>`}).join(''):'<div class="recommendation-loading">이 모드에서 충분히 닮은 작품을 찾지 못했습니다.</div>'}
-async function sendRecommendationFeedback(button){const value=Number(button.dataset.feedback),card=button.closest('.rec-card');let sharedTags=[];try{sharedTags=JSON.parse(button.dataset.shared||'[]')}catch{}button.disabled=true;try{const r=await fetch('/api/recommendation-feedback',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({fromWorkId:button.dataset.from,toWorkId:button.dataset.to,mode:button.dataset.mode,value,sharedTags,sourceMediaType:button.dataset.sourceMedia,targetMediaType:button.dataset.targetMedia})}),data=await r.json();if(!r.ok)throw new Error(data.error||'feedback');if(value===-1){
+  const fallback=String(w.description||'').split(/[.!?。]\s*/)[0].slice(0,120),intro=isGenericEditorial(w.editorialIntro)?'':w.editorialIntro,sourceMedia=w.fromMediaType||works[w.fromWorkId||current]?.mediaType||works[w.fromWorkId||current]?.type||'OTHER',metric=`data-source-media="${esc(sourceMedia)}" data-target-media="${esc(w.mediaType||w.type||'OTHER')}"`;return`<article class="rec-card rec-action" data-card-id="${esc(w.id)}"><button class="rec-open" data-recommendation="${esc(w.id)}"><span class="type">${esc(w.mediaType)}</span><span class="match-score">${Math.round((w.similarity||0)*100)}% DNA</span><h4>${esc(w.title)}</h4><span class="creator">${esc(w.creator)}</span><p class="reason">${intro?`“${esc(intro)}”`:esc(fallback)}</p><small>${w.recognition?.[0]?esc(w.recognition[0].label)+' · ':''}${(w.sharedTags||[]).map(t=>`#${esc(t)}`).join(' ')}${w.persisted?' · 성좌에 기록됨':' · 무료 메타데이터 연결'}</small></button><div class="rec-feedback" aria-label="이 추천이 마음에 드나요?"><span>이 연결은 어때요?</span><button data-feedback="1" data-from="${esc(w.fromWorkId||current)}" data-to="${esc(w.id)}" data-mode="${esc(w.mode||mode)}" ${metric} data-shared="${esc(JSON.stringify(w.sharedTags||[]))}" class="${w.feedback===1?'selected':''}" aria-label="좋은 추천">♥</button><button data-feedback="-1" data-from="${esc(w.fromWorkId||current)}" data-to="${esc(w.id)}" data-mode="${esc(w.mode||mode)}" ${metric} data-shared="${esc(JSON.stringify(w.sharedTags||[]))}" aria-label="관심 없는 추천">숨기기</button></div></article>`}).join(''):'<div class="recommendation-loading">이 모드에서 충분히 닮은 작품을 찾지 못했습니다.</div>';observeCards()}
+async function sendRecommendationFeedback(button){const value=Number(button.dataset.feedback),card=button.closest('.rec-card');let sharedTags=[];try{sharedTags=JSON.parse(button.dataset.shared||'[]')}catch{}button.disabled=true;try{const r=await fetch('/api/recommendation-feedback',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({fromWorkId:button.dataset.from,toWorkId:button.dataset.to,mode:button.dataset.mode,value,sharedTags,discovery:mode==='discovery',sourceMediaType:button.dataset.sourceMedia,targetMediaType:button.dataset.targetMedia})}),data=await r.json();if(!r.ok)throw new Error(data.error||'feedback');if(value===-1){
   hiddenRecommendations.add(referenceKey(works[button.dataset.to].title));
   const key=`${current}:${mode}`, visible=recommendationCache.get(key);
   for(const [cachedKey,items] of recommendationCache){
@@ -72,4 +123,4 @@ async function sendRecommendationFeedback(button){const value=Number(button.data
   if(!$('#recommendations .rec-card'))renderRecs();
   toast('추천을 숨겼어요.');
 }else{button.classList.add('selected');toast(data.learnedTags?'이 취향의 결을 다음 추천에 반영할게요.':'좋은 연결로 기억했어요.')}}catch(error){button.disabled=false;toast(error.message||'반응을 저장하지 못했습니다.')}}
-async function selectWork(id,{scrollToDetails=true}={}){current=id;mode='deep';$$('#modeTabs button').forEach(b=>{const active=b.dataset.mode==='deep';b.classList.toggle('active',active);b.setAttribute('aria-selected',String(active))});works[id]=withWorkReference(works[id],await loadWorkReferences());if(current!==id)return;renderWork();$('#searchResults').hidden=true;$('#searchInput').value='';if(scrollToDetails)$('#workSection').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})}
+async function selectWork(id,{scrollToDetails=true,origin=null}={}){arrival=origin;current=id;mode='deep';$$('#modeTabs button').forEach(b=>{const active=b.dataset.mode==='deep';b.classList.toggle('active',active);b.setAttribute('aria-selected',String(active))});works[id]=withWorkReference(works[id],await loadWorkReferences());if(current!==id)return;renderWork();$('#searchResults').hidden=true;$('#searchInput').value='';if(scrollToDetails)$('#workSection').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})}

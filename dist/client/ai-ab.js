@@ -55,3 +55,22 @@ $('#aiEditorialAbSummary').onclick=e=>{const button=e.target.closest('[data-ai-a
 $('#aiEditorialAbList').onchange=e=>{const select=e.target.closest('[data-ai-ab-work-select]');if(select)chooseAiEditorialAbWork(select.value)};
 $('#aiEditorialAbList').onclick=e=>{const skip=e.target.closest('[data-ai-ab-skip]');if(skip){skipAiEditorialAbWork(skip.dataset.aiAbSkip);return}if(e.target.closest('[data-ai-ab-reset-skips]')){aiEditorialAbSkipped.clear();aiEditorialAbSelectedId=null;renderAiEditorialAbWorks()}};
 $('#aiEditorialAbList').onsubmit=e=>{const form=e.target.closest('[data-ai-ab-item]');if(form){e.preventDefault();submitAiEditorialAbReview(form)}};
+
+async function loadRecommendationMetrics(){const summary=$('#recommendationMetricsSummary');if(!summary)return;summary.innerHTML='<p class="review-empty">익명 추천 지표를 집계하고 있어요.</p>';try{const response=await fetch('/api/recommendation-metrics?days=30',{cache:'no-store'}),data=await response.json();if(response.status===401||response.status===403){summary.innerHTML='<p class="review-empty">추천 학습 지표는 지정된 검수자만 확인할 수 있습니다.</p>';return}if(!response.ok)throw new Error(data.error||'추천 지표를 불러오지 못했습니다.');const total=data.totals,checks=data.checks;
+  const percent=value=>value==null?'—':(value*100).toFixed(1)+'%';
+  const metric=(label,value,detail)=>`<article class="recommendation-metric-card"><span>${label}</span><strong>${value}</strong><small>${detail}</small></article>`;
+  const breakdown=(label,item)=>`<span>${esc(label)} · 노출 ${item.impressions} · 클릭 ${item.clicks} · 열람 ${item.opens} · 타 매체 ${item.crossMediaOpens} · 저장 ${item.saves}</span>`;
+  summary.innerHTML=[
+    metric('추천 노출',total.impressions,'카드가 절반 이상 보이거나 클릭됨'),
+    metric('카드 클릭률',percent(total.clickRate),`${total.clicks}회 클릭 / 노출`),
+    metric('다른 매체 이동률',percent(total.crossMediaRate),`${total.crossMediaOpens}건 / 상세 열람 ${total.opens}건`),
+    metric('열람 후 성좌 저장률',percent(total.openSaveRate),`${total.saves}건 저장 · 노출 대비 ${percent(total.saveRate)}`),
+    metric('타 매체 이동 후 저장률',percent(total.crossMediaSaveRate),`${total.crossMediaSaves}건 / 이동 ${total.crossMediaOpens}건`),
+    metric('좋아요 · 숨김',total.likes+' · '+total.hides,percent(total.likeRate)+' · '+percent(total.hideRate)),
+    '<div class="recommendation-metric-modes">',
+    ...data.byMode.map(item=>breakdown(item.mode.toUpperCase(),item)),
+    ...data.byMedia.map(item=>breakdown(item.pair,item)),
+    breakdown('점검용 · 집계 제외',checks),
+    '<span>이전 방식의 노출은 제외합니다. — 표시는 분모가 0인 경우입니다.</span></div>'
+  ].join('')}catch(error){summary.innerHTML=`<p class="review-empty">${esc(error.message)}</p>`}}
+async function loadAiAssistStatus(){const summary=$('#aiAssistStatusSummary');if(!summary)return;summary.innerHTML='<p class="review-empty">AI 보조 안전장치를 확인하고 있어요.</p>';try{const response=await fetch('/api/ai-assist/status',{cache:'no-store'}),data=await response.json();if(response.status===401||response.status===403){summary.innerHTML='<p class="review-empty">AI 보조 상태는 지정된 검수자만 확인할 수 있습니다.</p>';return}if(!response.ok)throw new Error(data.error||'AI 보조 상태를 불러오지 못했습니다.');const enabled=Boolean(data.enabled),reason={disabled:'명시적으로 비활성화됨',zero_cost_not_confirmed:'무료 운영 확인 필요',model_missing:'모델 이름 미설정',metered_provider_blocked:'유료 API 호스트 차단됨',secure_endpoint_required:'보안 연결 필요',chat_endpoint_required:'호환 엔드포인트 필요',endpoint_invalid:'엔드포인트 오류',ready:'품질 게이트 통과 시 보조'}[data.reason]||data.reason,guards=['유료 API 차단','개인 감상문 미전송','공개 메타데이터만 사용','3.5초 제한','품질 실패 시 기본 엔진'];summary.innerHTML=`<article class="ai-assist-status-card"><strong>${enabled?'보조 활성':'기본 엔진 운용'}</strong><span>${esc(reason)}</span><p>${enabled?`${esc(data.model)} 모델이 소개글과 Taste DNA 후보를 보조합니다.`:'검증된 메타데이터 엔진이 모든 결과를 생성합니다. 기능 손실이나 외부 비용은 없습니다.'}</p><div class="ai-assist-guardrails">${guards.map(item=>`<span>✓ ${esc(item)}</span>`).join('')}</div></article>`}catch(error){summary.innerHTML=`<p class="review-empty">${esc(error.message)}</p>`}}

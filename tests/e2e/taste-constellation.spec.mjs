@@ -403,3 +403,26 @@ test('privacy page publishes the active retention policy on desktop and mobile',
   const overflow=await page.evaluate(()=>document.documentElement.scrollWidth-document.documentElement.clientWidth);
   expect(overflow).toBeLessThanOrEqual(1);
 });
+
+test('visible cards, click, cross-media open and save carry the selected mode', async ({page})=>{
+  const events=[];
+  page.on('request',req=>{
+    if(new URL(req.url()).pathname==='/api/recommendation-events'){
+      events.push(...req.postDataJSON().events.map(e=>({...e,check:req.headers()['x-taste-check']})));
+    }
+  });
+  await page.locator('#searchInput').fill('퍼소나');
+  await page.getByRole('option',{name:/퍼소나/}).click();
+  await page.getByRole('tab',{name:'DISCOVERY'}).click();
+  const book=page.locator('[data-recommendation="openlibrary:/works/OL27448W"]');
+  await book.scrollIntoViewIfNeeded();
+  const flow=()=>events.filter(e=>e.mode==='discovery'&&e.targetMediaType==='BOOK');
+  await expect.poll(()=>flow().length).toBe(1);
+  await book.click();
+  await expect.poll(()=>flow().map(e=>e.eventType)).toEqual(['impression','click','open']);
+  expect(flow().every(e=>e.check==='1'&&e.sourceMediaType==='FILM')).toBe(true);
+  await page.locator('#saveBtn').click();
+  const saved=page.waitForRequest(r=>r.method()==='POST'&&new URL(r.url()).pathname==='/api/archive');
+  await page.locator('#analyzeSaveBtn').click();
+  expect((await saved).postDataJSON().recommendationContext).toMatchObject({mode:'discovery',sourceMediaType:'FILM'});
+});
