@@ -31,31 +31,32 @@ async function restoreWorkLocation(){
   const mode=Array.from(document.querySelectorAll('#modeTabs button')).find(b=>b.dataset.mode===params.get('mode'))?.dataset.mode||'deep';
   const state=history.state||{};
   if(!document.querySelector('#archiveView').hidden)showView('discover');
-  if(!Object.hasOwn(works,id)&&title&&title.length<=500){
+  const matches=w=>(!media||cardMedia(w)===media)&&(!year||Number(w.year)===Number(year))&&
+    (!title||[w.title,w.originalTitle,...(w.aliases||[])].some(name=>name&&referenceKey(name)===referenceKey(title)));
+  if(!Object.hasOwn(works,id)&&id.length<=500&&(!title||title.length<=500)){
     const saved=state.work;
     if(saved?.id===id&&saved.title===title&&cardMedia(saved)===media&&String(saved.year||'')===(year||'')){
       works[id]=saved;
       return selectWork(id,{restore:{mode,recent:state.recent},origin:state.origin});
     }
-    const matches=w=>w.mediaType===media&&referenceKey(w.title)===referenceKey(title)&&(!year||Number(w.year)===Number(year));
-    const refs=(await loadWorkReferences()).filter(w=>matches(w)&&w.posterUrl).map(localReference);
-    let match=refs.find(w=>w.id===id);
-    if(!match){
+    // Fresh links lack history.state. Resolve only an exact ID or a documented provider alias.
+    // Never silently replace a missing ID with another work from the same title and year.
+    const refs=(await loadWorkReferences()).filter(w=>w.posterUrl&&matches(w)).map(localReference);
+    if(turn!==navigationTurn)return;
+    const exact=refs.filter(w=>w.id===id||w.providerId===id);
+    let match=exact.length===1?{...exact[0],id}:null;
+    if(!match&&title&&media){
       try{
         const response=await fetch('/api/search?q='+encodeURIComponent(title));
-        const items=(await response.json()).items||[];
+        const items=response.ok?(await response.json()).items||[]:[];
         match=items.find(w=>w.id===id&&matches(w));
       }catch{}
     }
     if(turn!==navigationTurn)return;
-    if(match)works[match.id]=match;
-    else if(refs.length===1&&year){
-      const ref=refs[0];works[ref.id]=ref;
-      return selectWork(ref.id,{restore:{mode,recent:state.recent},origin:state.origin});
-    }
+    if(match)works[id]=match;
   }
   if(turn!==navigationTurn)return;
-  if(!Object.hasOwn(works,id)){
+  if(!Object.hasOwn(works,id)||(params.has('work')&&!matches(works[id]))){
     toast('해당 작품을 찾지 못했습니다. 제목을 다시 검색해 주세요.');
     renderWork();return;
   }
