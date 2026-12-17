@@ -4,9 +4,9 @@ import {readFileSync} from 'node:fs';
 const catalog=JSON.parse(readFileSync(new URL('../../dist/client/search-catalog.json',import.meta.url)));
 const reference=(title,year,id)=>({...catalog.find(w=>w.title===title&&w.year===year),id});
 const persona=reference('퍼소나',1966,'tmdb:movie:797');
-const snow=reference('설국',1948,'googlebooks:FG98DwAAQBAJ');
+const snow={...reference('설국',1948,'googlebooks:FG98DwAAQBAJ'),similarity:.72};
 const sunshine=reference('이터널 선샤인',2004,'tmdb:movie:38');
-const safe=[reference('기생충',2019,'tmdb:movie:496243'),reference('듄',1965,'test:book:dune'),reference('컨택트',2016,'tmdb:movie:329865')];
+const safe=[reference('기생충',2019,'tmdb:movie:496243'),{...reference('듄',1965,'test:book:dune'),exploratory:true,similarity:.45},reference('컨택트',2016,'tmdb:movie:329865')];
 
 test('the old Persona → Snow Country → Eternal Sunshine route cannot suggest a visited alias after refresh or changing mode',async({page})=>{
   // The old first two edges are no longer the default. Force those edges,
@@ -42,7 +42,12 @@ test('the old Persona → Snow Country → Eternal Sunshine route cannot suggest
   };
   await page.goto('/?check=1');
   await find(persona);
-  await page.locator('.rec-open').filter({hasText:snow.title}).click();
+  const snowCard=page.locator('.rec-open').filter({hasText:snow.title});
+  await expect(snowCard.locator('.match-score')).toHaveText('작품 연결 72/100');
+  await expect(snowCard).not.toContainText('% DNA');
+  await expect(page.locator('.rec-open').filter({hasText:'기생충'}).locator('.match-score')).toHaveCount(0);
+  await expect(page.locator('.rec-open').filter({hasText:'듄'}).locator('.match-score')).toHaveText('연결 근거 부족 · 둘러보기');
+  await snowCard.click();
   await expect(title).toHaveText(snow.title);
   await page.locator('.rec-open').filter({hasText:sunshine.title}).click();
   await verify();

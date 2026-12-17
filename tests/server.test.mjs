@@ -5,6 +5,7 @@ import {readFile} from 'node:fs/promises';
 const source = await readFile(new URL('../dist/server/index.js', import.meta.url), 'utf8');
 const {default: worker} = await import(`data:text/javascript;base64,${Buffer.from(source).toString('base64')}`);
 
+const reviewedTitles=JSON.parse(await readFile(new URL('../dist/search-catalog.json',import.meta.url)));
 const originalFetch = globalThis.fetch;
 const userId = '11111111-1111-4111-8111-111111111111';
 const headers = {
@@ -1721,7 +1722,7 @@ test('live recommendations cross media and explain the shared Taste DNA', async 
   const cached = await worker.fetch(new Request('https://site.test/api/recommendations', {
     method: 'POST',
     headers: {...headers, 'content-type': 'application/json'},
-    body: JSON.stringify({work: {id: 'book:source', title: '기억을 걷는 사람', mediaType: 'BOOK'}, mode: 'deep'})
+    body: JSON.stringify({work: {id: 'book:source', title: '기억을 걷는 사람', mediaType: 'BOOK', description: '기억과 상실, 가족과 우주'}, mode: 'deep'})
   }), env);
   const cachedData = await cached.json();
   assert.equal(cachedData.cached, true);
@@ -2274,4 +2275,214 @@ test('30 archived works keep their media and do not turn restored vectors into d
   assert.equal(graph.edges.length,100);
   assert.ok(graph.edges.every(e=>e.type==='taste'&&e.sourceId!==e.targetId));
   assert.equal(new Set(graph.edges.map(e=>e.id)).size,100);
+});
+
+// No fixture account or remote database. These exercise the same request,
+// storage and worker paths as the UI, not a stand-alone scoring replica.
+function tasteWork(title,year){
+  const ref=reviewedTitles.find(w=>w.title===title&&(!year||w.year===year));
+  assert.ok(ref,title);
+  return {...ref,id:ref.id||ref.providerId||ref.canonicalKey||'fixture:'+title};
+}
+async function tasteRequest(path,body,method='POST',auth=headers){
+  const result=await worker.fetch(new Request('https://site.test/api/'+path,{
+    method,headers:{...auth,'content-type':'application/json'},body:JSON.stringify(body)
+  }),env);
+  assert.ok(result.ok,path+' '+result.status);
+  return result.json();
+}
+const measureTaste=(work,mode='deep',context={})=>tasteRequest('recommendations',{work,mode,...context});
+const tasteDeck=data=>data.items.map(({id,similarity,personalization,archiveMatch})=>({id,similarity,personalization,archiveMatch}));
+const deckNames=data=>data.items.map(w=>w.title).sort();
+
+test('unrelated 0/1/3/5 saved works move actual cross-media choices, not only exclusion counts or DNA percentages',async()=>{
+  const seed=tasteWork('인터스텔라');
+  const family=['동경 이야기','괴물','작은 아씨들','도쿄 갓파더즈','강철의 연금술사'];
+  const baseline=await measureTaste(seed);
+  assert.equal(baseline.diagnostics.archiveSignals,0);
+  assert.ok(baseline.items.every(w=>!w.archiveMatch&&!w.personalization));
+  const scores=new Map(baseline.items.map(w=>[w.id,w.similarity]));
+  for(const [index,title] of family.entries()){
+    assert.ok(!deckNames(baseline).includes(title),'control: no removed card can explain a change');
+    await tasteRequest('archive',{work:tasteWork(title),rating:5,myComment:'가족 이야기'});
+    if(index===1||index===3)continue;
+    const result=await measureTaste(seed);
+    assert.equal(result.cached,false);
+    assert.equal(result.diagnostics.archiveSignals,index+1);
+    assert.equal(result.items.length,3);
+    assert.ok(result.items.every(w=>w.mediaType!==seed.mediaType&&w.similarity>=.32));
+    assert.ok(result.items.some(w=>w.archiveMatch?.tag==='가족'&&w.personalization>0));
+    for(const item of result.items){
+      if(scores.has(item.id))assert.equal(item.similarity,scores.get(item.id));
+      assert.ok(!('analysis' in item)&&!Object.keys(item).some(key=>key.startsWith('_rank')));
+    }
+    if(index>=2)assert.notDeepEqual(deckNames(result),deckNames(baseline));
+    const again=await measureTaste(seed);
+    assert.deepEqual(tasteDeck(again),tasteDeck(result),'warm results must agree with cold ranking');
+  }
+  assert.doesNotMatch(JSON.stringify((await tasteRequest('connections',undefined,'GET')).items),/_rank(?:Key|Tags|Index)|archiveMatch|가족 이야기/);
+  const other=await tasteRequest('recommendations',{work:seed},'POST',{'oai-authenticated-user-id':'other-reader'});
+  assert.deepEqual(tasteDeck(other),tasteDeck(baseline),'no signals cross between users on a warm worker');
+});
+
+test('planned, low, unrated, generic medium defaults and deleted items do not contribute archive preference',async()=>{
+  const seed=tasteWork('인터스텔라'),work=tasteWork('공각기동대',1995);
+  const path='archive/'+encodeURIComponent(work.id),baseline=await measureTaste(seed);
+  const save=(rating,archiveState)=>tasteRequest('archive',{work,rating,archiveState});
+  const change=(rating,archiveState='completed')=>tasteRequest(path,{rating,archiveState},'PATCH');
+  await save(5,'planned');
+  assert.deepEqual(tasteDeck(await measureTaste(seed)),tasteDeck(baseline));
+  await change(2);
+  assert.deepEqual(tasteDeck(await measureTaste(seed)),tasteDeck(baseline));
+  const edited=await change(5);
+  assert.equal(edited.work.mediaType,work.mediaType);
+  assert.equal(edited.work.year,work.year);
+  assert.equal(edited.work.posterUrl,work.posterUrl);
+  const high=await measureTaste(seed);
+  assert.equal(high.cached,false);
+  assert.equal(high.diagnostics.archiveSignals,1);
+  assert.notDeepEqual(deckNames(high),deckNames(baseline));
+  const highFour=await change(4);
+  assert.equal(highFour.work.rating,4);
+  const four=await measureTaste(seed);
+  assert.equal(four.cached,false);
+  assert.ok(four.items.some(w=>w.personalization>0));
+  assert.ok(Math.max(...four.items.map(w=>w.personalization))<Math.max(...high.items.map(w=>w.personalization)));
+  await change(1);
+  assert.deepEqual(tasteDeck(await measureTaste(seed)),tasteDeck(baseline));
+  await change(5);
+  assert.deepEqual(tasteDeck(await measureTaste(seed)),tasteDeck(high));
+  await tasteRequest(path,undefined,'DELETE');
+  assert.deepEqual(tasteDeck(await measureTaste(seed)),tasteDeck(baseline));
+  await tasteRequest('archive',{work:{id:'fallback:empty',title:'단편 X',mediaType:'FILM'},rating:5});
+  state.archive.set('unrated',{user_id:userId,work_id:work.id,work_json:work,archive_state:'completed'});
+  assert.equal((await measureTaste(seed)).diagnostics.archiveSignals,0);
+});
+
+test('verified Punpun translation is excluded even after warming all modes; same-title unrelated print is not',async()=>{
+  const work=tasteWork('신세기 에반게리온',1995),saved=tasteWork('잘 자, 푼푼',2007);
+  const modes=['deep','story','mood','idea','visual'];
+  const before=await Promise.all(modes.map(mode=>measureTaste(work,mode)));
+  assert.ok(before.some(deck=>deckNames(deck).includes('오야스미 푼푼')));
+  // The same string on an unrelated record is not proof of the same work.
+  await tasteRequest('archive',{work:{...saved,id:'test:unrelated',creator:'다른 저자'},rating:1});
+  assert.ok(deckNames(await measureTaste(work)).includes('오야스미 푼푼'));
+  await tasteRequest('archive',{work:saved,rating:5});
+  for(const mode of modes){
+    const next=await measureTaste(work,mode);
+    assert.ok(next.items.every(w=>!w.title.includes('푼푼')));
+    const recent=next.items.map(w=>w.title);
+    const followed=await measureTaste(work,mode,{recent});
+    assert.ok(followed.items.every(w=>!recent.includes(w.title)&&!w.title.includes('푼푼')));
+  }
+});
+
+test('Taste DNA uses the same rated, supported preferences as the active recommendation engine',async()=>{
+  const profile=()=>tasteRequest('taste-profile',undefined,'GET');
+  const work=tasteWork('공각기동대',1995);
+  const path='archive/'+encodeURIComponent(work.id);
+  await tasteRequest('archive',{work,rating:5,archiveState:'planned'});
+  assert.deepEqual((await profile()).tags,[],'the wish list is not a positive vote');
+  await tasteRequest(path,{rating:1,archiveState:'completed'},'PATCH');
+  assert.deepEqual((await profile()).tags,[],'a completed one-star work is not a positive vote');
+  await tasteRequest('archive',{work:{id:'test:blank',title:'단편 X',mediaType:'FILM'},rating:5});
+  assert.deepEqual((await profile()).tags,[],'padding must not appear as inferred taste');
+  await tasteRequest(path,{rating:4,archiveState:'completed'},'PATCH');
+  const four=await profile();
+  assert.ok(four.tags.length>0);
+  assert.equal(four.archiveSignals,1);
+  await tasteRequest(path,{rating:5,archiveState:'completed'},'PATCH');
+  const five=await profile();
+  assert.ok(five.tags[0].score>four.tags[0].score);
+  state.feedback.set('negative',{user_id:userId,from_work_id:'first',to_work_id:'second',connection_mode:'deep',value:-1,shared_tags:[five.tags[0].tag]});
+  const updated=await profile();
+  assert.ok(!updated.tags.some(item=>item.tag===five.tags[0].tag));
+  assert.equal(updated.learnedTags[0].sentiment,'less');
+  await tasteRequest(path,undefined,'DELETE');
+  assert.deepEqual((await profile()).tags,[]);
+});
+
+test('a cold graph cache outage does not erase archive or feedback constraints',async t=>{
+  const work=tasteWork('인터스텔라'),baseline=await measureTaste(work);
+  const [saved,blocked]=baseline.items;
+  await tasteRequest('archive',{work:saved,rating:5});
+  state.feedback.set('veto',{user_id:userId,from_work_id:work.id,to_work_id:blocked.id,connection_mode:'deep',value:-1,shared_tags:[]});
+  const before=globalThis.fetch;
+  t.mock.method(globalThis,'fetch',async (input,init)=>new URL(input).pathname.endsWith('/connections')?response({error:'offline'},503):before(input,init));
+  const deck=await measureTaste(work);
+  assert.equal(deck.diagnostics.excludedSaved,1);
+  assert.equal(deck.diagnostics.rejected,1);
+  assert.equal(deck.diagnostics.archiveSignals,1);
+  assert.ok(deck.items.every(item=>![saved.title,blocked.title].includes(item.title)));
+});
+
+test('unreadable custom queries get explicit browse cards, never invented affinities or graph edges',async()=>{
+  const deck=await measureTaste({id:'unknown:cold-start',title:'단편 X',mediaType:'OTHER'});
+  assert.equal(deck.items.length,3);
+  assert.ok(deck.items.every(w=>w.exploratory===true&&!w.similarity&&!w.personalization&&!w.persisted&&!w.archiveMatch));
+  assert.equal(state.connections.length,0);
+});
+
+test('negative feedback excludes the reviewed alias even when the provider id changes',async()=>{
+  const source=tasteWork('인간 실격');
+  const before=await measureTaste(source,'deep',{scope:'discovery'});
+  assert.ok(before.items.some(w=>/푼푼/.test(w.title)));
+  state.feedback.set('alias',{user_id:userId,from_work_id:source.id,to_work_id:'retired:punpun',
+    to_work_title_key:'goodnightpunpun',connection_mode:'deep',value:-1,shared_tags:[]});
+  const after=await measureTaste(source,'deep',{scope:'discovery'});
+  assert.ok(after.items.every(w=>!/푼푼/.test(w.title)));
+});
+
+test('Korean substrings are not evidence of rooms, justice or technology; real mentions survive',async()=>{
+  const examples=[
+    ['사랑의 기술',1956,'기술'],['매트릭스',1999,'집'],['모브 사이코 100',2016,'집'],
+    ['이방인',1942,'방'],['강철의 연금술사',2003,'방'],['안드로이드는 전기양의 꿈을 꾸는가?',1968,'정의']
+  ];
+  for(const [title,year,falseTerm] of examples){
+    const {work}=await tasteRequest('archive',{work:tasteWork(title,year),rating:5});
+    assert.ok(!work.analysis.tags.some(tag=>tag.evidence===falseTerm),title);
+    if(title==='사랑의 기술'){
+      const profile=await tasteRequest('taste-profile',undefined,'GET');
+      assert.ok(profile.tags.some(t=>t.tag==='사랑과 친밀감'));
+      assert.ok(!profile.tags.some(t=>t.tag==='기술과 미래'));
+    }
+  }
+  const {work}=await tasteRequest('archive',{work:{id:'test:terms',title:'사랑의 기술',mediaType:'BOOK',
+    description:'편집 방법과 감정의 변화. 집에 홀로 남은 사람은 빈 방에서 정의를 말한다.'},rating:5,myComment:'디지털 기술'});
+  // 집 and 방 share an axis; only the first supporting phrase is retained.
+  for(const term of ['집','정의','기술'])assert.ok(work.analysis.tags.some(tag=>tag.evidence===term),term);
+  const room=await tasteRequest('archive',{work:{id:'test:room',title:'사라진 사람',mediaType:'FILM',
+    description:'이방인은 단칸방에서 탈출할 방법을 찾는다.'},rating:5});
+  assert.ok(room.work.analysis.tags.some(tag=>tag.evidence==='방'));
+});
+
+test('an old metadata false positive cannot leak back into the current Taste DNA',async()=>{
+  const work=tasteWork('사랑의 기술',1956);
+  state.archive.set(work.id,{user_id:userId,work_id:work.id,work_json:work,archive_state:'completed',rating:5,
+    analysis_json:{engine:'metadata-lexicon-v1',tags:[{tag:'기술과 미래',category:'IDEA',score:.78,evidence:'기술'}]}});
+  const profile=await tasteRequest('taste-profile',undefined,'GET');
+  assert.deepEqual(profile.tags.map(t=>t.tag),['사랑과 친밀감']);
+  const deck=await measureTaste(tasteWork('인터스텔라'));
+  assert.equal(deck.diagnostics.archivePreferenceTags,1);
+  assert.ok(!deck.items.some(w=>w.archiveMatch?.tag==='기술과 미래'));
+});
+
+test('changing a selected work note invalidates its cached source analysis even without a positive archive rating',async()=>{
+  const seed=tasteWork('인터스텔라'),path='archive/'+encodeURIComponent(seed.id);
+  const initial=await tasteRequest('archive',{work:seed,rating:2,myComment:''});
+  const first=await measureTaste(initial.work);
+  assert.equal(first.diagnostics.archiveSignals,0);
+  assert.equal(first.items.length,3);
+  assert.equal((await measureTaste(initial.work)).cached,true);
+  const edit=await tasteRequest(path,{
+    rating:2,archiveState:'completed',myComment:'기술과 미래, 인공지능, 사이보그, 신체와 변형, 자아정체성, 정체성'
+  },'PATCH');
+  assert.notDeepEqual(edit.work.analysis.tags,initial.work.analysis.tags);
+  const changed=await measureTaste(edit.work);
+  // An unrelated title forces recomputation without adding a real exclusion.
+  const direct=await measureTaste(edit.work,'deep',{recent:['This QA seed is not in the catalog']});
+  assert.equal(direct.diagnostics.archiveSignals,0);
+  assert.notDeepEqual(tasteDeck(direct),tasteDeck(first),'control: the actual selected-work analysis changed');
+  assert.equal(changed.cached,false);
+  assert.deepEqual(tasteDeck(changed),tasteDeck(direct));
 });
