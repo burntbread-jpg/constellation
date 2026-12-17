@@ -326,6 +326,38 @@ test('search opens a work and Connection Mode navigates to a recommendation', as
 });
 
 test('save, archive, delete, and undo keep the constellation in sync', async ({page}) => {
+  // This is a private archive journey. The generic browsing fixture does not
+  // establish a session and must not allow a guest to exercise persistence.
+  const origin=new URL(page.url()).origin, provider=origin+'/mock-supabase';
+  const token='archive-journey-token', authorization='Bearer '+token;
+  let challenge;
+  await page.route('**/api/auth-config',route=>route.fulfill({json:{supabaseUrl:provider,publishableKey:'test'}}));
+  await page.route('**/api/auth-session',route=>route.request().headers().authorization===authorization
+    ?route.fulfill({json:{user:{id:'archive-reader',email:'reader@example.test'}}})
+    :route.fulfill({status:401,json:{error:'로그인이 필요합니다.'}}));
+  await page.route('**/mock-supabase/auth/v1/authorize?*',route=>{
+    const params=new URL(route.request().url()).searchParams;
+    expect(params.get('provider')).toBe('google');
+    expect(params.get('code_challenge_method')).toBe('s256');
+    challenge=params.get('code_challenge');
+    return mockAuthReturn(route,origin,'archive-journey-code');
+  });
+  await page.route('**/mock-supabase/auth/v1/token?grant_type=pkce',route=>{
+    const {auth_code,code_verifier}=route.request().postDataJSON();
+    expect(auth_code).toBe('archive-journey-code');
+    expect(createHash('sha256').update(code_verifier).digest('base64url')).toBe(challenge);
+    return route.fulfill({json:{access_token:token,refresh_token:'archive-journey-refresh',expires_in:3600}});
+  });
+  await page.route(url=>/^\/api\/archive(?:\/|$)/.test(url.pathname),route=>route.request().headers().authorization===authorization
+    ?route.fallback()
+    :route.fulfill({status:401,json:{error:'로그인이 필요합니다.'}}));
+  await page.reload();
+  await expect(page.locator('#authLabel')).toHaveText('로그인');
+  await page.locator('#authButton').click();
+  await page.getByRole('button',{name:'Google로 로그인'}).click();
+  await expect(page.locator('#authLabel')).toHaveText('reader@example.test');
+  await expect(page.locator('#archiveCount')).toHaveText('0');
+
   await page.getByRole('button', {name: '에반게리온', exact: true}).click();
   await page.locator('#saveBtn').click();
   await expect(page.locator('#saveDialog')).toBeVisible();
@@ -334,21 +366,32 @@ test('save, archive, delete, and undo keep the constellation in sync', async ({p
   await rating.press('ArrowLeft');
   await expect(page.getByRole('radio',{name:'4점'})).toBeChecked();
   await page.getByRole('radio',{name:'3점'}).check();
-  await page.locator('#commentInput').fill('타인에게 다가가려는 두려움까지 기억하게 한다.');
-  const saved=page.waitForRequest(request=>request.method()==='POST'&&new URL(request.url()).pathname==='/api/archive');
+  const review={rating:3,myComment:'타인에게 다가가려는 두려움까지 기억하게 한다.'};
+  const isSave=request=>request.method()==='POST'&&new URL(request.url()).pathname==='/api/archive';
+  await page.locator('#commentInput').fill(review.myComment);
+  const saved=page.waitForRequest(isSave);
   await page.locator('#analyzeSaveBtn').click();
-  expect((await saved).postDataJSON()).toMatchObject({rating:3,myComment:'타인에게 다가가려는 두려움까지 기억하게 한다.'});
+  const original=await saved;
+  expect(original.headers().authorization).toBe(authorization);
+  expect(original.postDataJSON()).toMatchObject({work:{id:'evangelion'},...review});
   await expect(page.locator('#archiveCount')).toHaveText('1');
   await expect(page.locator('#saveBtn')).toContainText('내 성좌에서 빼기');
 
   await page.locator('[data-view="archive"]').click();
   await expect(page.locator('#archiveLibrary')).toContainText('신세기 에반게리온');
   page.once('dialog', dialog => dialog.accept());
+  const deleted=page.waitForResponse(response=>response.request().method()==='DELETE'&&new URL(response.url()).pathname==='/api/archive/evangelion');
   await page.locator('[data-library-delete="evangelion"]').click();
+  expect((await deleted).ok()).toBe(true);
   await expect(page.locator('#archiveCount')).toHaveText('0');
   await expect(page.locator('#undoArchiveDelete')).toBeVisible();
 
+  const restored=page.waitForResponse(response=>isSave(response.request()));
   await page.locator('#undoArchiveDelete').click();
+  const restoreResponse=await restored;
+  expect(restoreResponse.ok()).toBe(true);
+  expect(restoreResponse.request().headers().authorization).toBe(authorization);
+  expect(restoreResponse.request().postDataJSON()).toMatchObject({work:{id:'evangelion'},archiveState:'completed',...review});
   await expect(page.locator('#archiveCount')).toHaveText('1');
   await expect(page.locator('#archiveLibrary')).toContainText('신세기 에반게리온');
 });
