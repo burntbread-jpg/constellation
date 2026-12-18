@@ -386,6 +386,7 @@ test('save, archive, delete, and undo keep the constellation in sync', async ({p
   await expect(page.locator('#archiveCount')).toHaveText('0');
   await expect(page.locator('#undoArchiveDelete')).toBeVisible();
 
+  await page.waitForTimeout(7000); // Previous undo prompt expired after 6.5 s.
   const restored=page.waitForResponse(response=>isSave(response.request()));
   await page.locator('#undoArchiveDelete').click();
   const restoreResponse=await restored;

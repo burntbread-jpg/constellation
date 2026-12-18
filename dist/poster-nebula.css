@@ -49,3 +49,18 @@
 @media(max-width:520px){.nebula-hero kbd{display:none}
 .nebula-hero input{padding-right:18px}
 }
+
+/* A title card when an exact edition has no verified cover. */
+.nebula-featured .type-cover{
+  justify-content:center;
+  background:radial-gradient(ellipse at 100% 90%,#57498677,transparent 64%),linear-gradient(145deg,#11141e,#1f1d35);
+  padding:9%;
+}
+.nebula-featured .type-cover span{
+  display:block;color:#f4f2eb;font:600 clamp(13px,1.6vw,21px)/1.4 system-ui;
+  letter-spacing:-.04em;overflow-wrap:anywhere;word-break:keep-all;
+}
+.nebula-featured .type-cover span:before{
+  content:'✦';display:block;color:#dbff69;font-size:16px;margin-bottom:12px;
+}
+.nebula-featured .type-cover i{display:block;color:#c7c2dd;margin-top:12px}

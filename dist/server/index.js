@@ -54,6 +54,17 @@ function publicReference(work) {
   return work.providerOnly ? {...work,legacyId:work.id,id:work.providerId} : work;
 }
 
+// @internal Supplement the v125 audit without transferring any edition cover by title alone.
+function verifiedCover(item,work){
+  if(item.id==='googlebooks:rpXAjwEACAAJ'&&work.id===item.id)
+    return 'https://m.media-amazon.com/images/P/3770493826.01.L.jpg';
+  if(item.id==='wikidata:Q13511909'&&Number(work.year)===2013)
+    return 'https://d1admssb6xldlj.cloudfront.net/images/series/kv/arise_1_new.jpg';
+  if((!item.id||item.id.startsWith('catalog:'))&&item.title==='눈길'&&item.mediaType==='BOOK'&&item.year===1977&&
+     Number(work.year)===1977&&work.creator==='이청준'&&!work.posterUrl&&!/^(googlebooks|openlibrary):/.test(work.id||''))
+    return 'https://image.yes24.com/goods/8153479/XL';
+  return '';
+}
 function withWorkReference(work, references) {
   const media = work.mediaType || work.type;
   const titles = [work.title, work.originalTitle].map(referenceKey).filter(Boolean);
@@ -74,6 +85,8 @@ function withWorkReference(work, references) {
     work={...work,editorialIntro:item.editorialIntro,...(item.edited?{quote:null}:{})};
   }
   // @internal Do not transfer a cover from one physical edition to another.
+  const supplement=!item.posterUrl&&verifiedCover(item,work);
+  if(supplement)return {...work,posterUrl:supplement,reviewedPosterUrl:supplement};
   if(!item.posterUrl || (item.searchOnly && item.id && (media==='BOOK'||media==='MANGA') &&
     work.id && ![item.id,item.providerId].includes(work.id)))return work;
   return {
@@ -449,7 +462,79 @@ const claimYears=entity=>[...(entity?.claims?.P577||[])].map(claim=>claim.mainsn
 function entityLabels(entity){return[...Object.values(entity?.labels||{}),...Object.values(entity?.aliases||{}).flat()].map(item=>item?.value).filter(Boolean)}
 function mediaHintScore(entity,mediaType){const description=Object.values(entity?.descriptions||{}).map(item=>item?.value).join(' ').toLowerCase(),hints={FILM:['film','movie','영화'],TV:['television','tv series','series','텔레비전','드라마'],BOOK:['novel','book','literary','소설','책','문학'],ANIME:['anime','animation','animated','애니메이션']}[mediaType]||[];return hints.some(hint=>description.includes(hint))?0.2:0}
 function candidateScore(entity,{title,originalTitle,year:releaseYear,mediaType}){const wanted=[title,originalTitle].map(entityText).filter(Boolean),labels=entityLabels(entity).map(entityText),titleScore=wanted.some(value=>labels.includes(value))?.55:0,kindScore=mediaHintScore(entity,mediaType),years=claimYears(entity),yearScore=releaseYear&&years.some(value=>Math.abs(value-Number(releaseYear))<=1)?.25:0;return Number((titleScore+kindScore+yearScore).toFixed(2))}
-async function culturalContext(request){const u=new URL(request.url),title=(u.searchParams.get('title')||'').trim().slice(0,300),originalTitle=(u.searchParams.get('originalTitle')||'').trim().slice(0,300),releaseYear=u.searchParams.get('year'),mediaType=(u.searchParams.get('mediaType')||'OTHER').toUpperCase();if(title.length<1)return json({matched:false,source:'Wikidata',message:'작품 제목이 필요합니다.'},400);const language=/[가-힣]/.test(title)?'ko':'en';let search=await wikidata({action:'wbsearchentities',search:title,language,uselang:'ko',type:'item',limit:'8'});if(!search.search?.length&&language!=='en')search=await wikidata({action:'wbsearchentities',search:title,language:'en',uselang:'ko',type:'item',limit:'8'});const ids=(search.search||[]).map(item=>item.id).filter(Boolean);if(!ids.length)return json({matched:false,source:'Wikidata'});const detail=await wikidata({action:'wbgetentities',ids:ids.join('|'),props:'labels|aliases|descriptions|claims',languages:'ko|en',languagefallback:'1'}),ranked=Object.values(detail.entities||{}).map(entity=>({entity,confidence:candidateScore(entity,{title,originalTitle,year:releaseYear,mediaType})})).sort((a,b)=>b.confidence-a.confidence),best=ranked[0];if(!best||best.confidence<.65)return json({matched:false,source:'Wikidata',confidence:best?.confidence||0});const awardIds=[...new Set(claimIds(best.entity,'P166'))].slice(0,40),countryIds=[...new Set(claimIds(best.entity,'P495'))].slice(0,6),related=[...awardIds,...countryIds].slice(0,50),labels=related.length?await wikidata({action:'wbgetentities',ids:related.join('|'),props:'labels',languages:'ko|en',languagefallback:'1'}):{entities:{}},labelFor=id=>labels.entities?.[id]?.labels?.ko?.value||labels.entities?.[id]?.labels?.en?.value||id,toItems=ids=>ids.map(id=>({id,label:labelFor(id)})),rawAwards=toItems(awardIds),awards=authoritativeAwards(rawAwards,mediaType);return json({matched:true,entityId:best.entity.id,entityUrl:`https://www.wikidata.org/wiki/${best.entity.id}`,label:best.entity.labels?.ko?.value||best.entity.labels?.en?.value||title,awards,countries:toItems(countryIds),excludedAwardCount:Math.max(0,rawAwards.length-awards.length),confidence:best.confidence,source:'Wikidata',catalogVersion:2,awardCatalog:{literature:10,film:12,animation:7},properties:{awards:'P166',countries:'P495'}})}
+// Verified entries remain available across cold starts and Wikidata outages.
+// https://www.oscars.org/oscars/ceremonies/1985
+const reviewedContext=new Map([
+  ['FILM|1984|아마데우스',['Q190956',[['Q30','미국']], [{id:'Q102427',label:'아카데미 작품상'}]]],
+  ['FILM|1966|퍼소나',['Q695255',[['Q34','스웨덴']],[]]],
+  ['FILM|2014|인터스텔라',['Q13417189',[['Q30','미국'],['Q145','영국']],[]]]
+]);
+const recentContexts=new Map();
+async function culturalContext(request){
+  const params=new URL(request.url).searchParams;
+  const title=(params.get('title')||'').trim(),year=params.get('year'),type=(params.get('mediaType')||'').toUpperCase();
+  const reviewed=reviewedContext.get([type,year,title].join('|'));
+  if(reviewed){
+    const [entityId,places,prizes]=reviewed;
+    return json({matched:true,entityId,entityUrl:'https://www.wikidata.org/wiki/'+entityId,label:title,
+      countries:places.map(([id,label])=>({id,label})),awards:authoritativeAwards(prizes,type),
+      confidence:1,source:'Wikidata',reviewed:true,catalogVersion:2});
+  }
+  const key=JSON.stringify([type,year,title,params.get('originalTitle')||'']);
+  const cached=recentContexts.get(key);
+  if(cached&&Date.now()-cached.time<3600000)return json(cached.data);
+  const signal=AbortSignal.timeout(6000);
+  const lookup=async params=>{
+    for(let attempt=0;;attempt++){
+      try{
+        const result=await wikidata(params,signal);
+        if(!result||result.error)throw new Error('Wikidata unavailable');
+        return result;
+      }catch(error){
+        if(attempt||signal.aborted||/^Wikidata 4/.test(error.message))throw error;
+        await new Promise(resolve=>setTimeout(resolve,180));
+      }
+    }
+  };
+  try{
+    const response=await resolveCulturalContext(request,lookup);
+    if(response.ok&&year&&key.length<=700){
+      const data=await response.clone().json();
+      if(data.matched){
+        if(recentContexts.size>=128)recentContexts.delete(recentContexts.keys().next().value);
+        recentContexts.set(key,{time:Date.now(),data});
+      }
+    }
+    return response;
+  }
+  catch(error){
+    if(cached&&Date.now()-cached.time<86400000)return json({...cached.data,stale:true});
+    console.warn('cultural-context unavailable',error.name);
+    return json({matched:false,source:'Wikidata',unavailable:true},503);
+  }
+}
+async function resolveCulturalContext(request,lookup){const u=new URL(request.url),title=(u.searchParams.get('title')||'').trim().slice(0,300),originalTitle=(u.searchParams.get('originalTitle')||'').trim().slice(0,300),releaseYear=u.searchParams.get('year'),mediaType=(u.searchParams.get('mediaType')||'OTHER').toUpperCase();if(title.length<1)return json({matched:false,source:'Wikidata',message:'작품 제목이 필요합니다.'},400);const language=/[가-힣]/.test(title)?'ko':'en';let best;
+  const queries=[[title,language]];
+  const refs=WORK_REFERENCES.filter(w=>w.title===title&&w.year===Number(releaseYear)&&w.mediaType===mediaType&&w.catalogStatus!=='quarantined');
+  const alias=refs.length===1&&refs[0].aliases?.find(name=>/^[a-z]/i.test(name)&&name!==title);
+  if(originalTitle&&originalTitle!==title)queries.push([originalTitle,'en']);
+  else if(alias)queries.push([alias,'en']);
+  else if(language!=='en')queries.push([title,'en']);
+  for(const [query,lang] of queries){
+    const search=await lookup({action:'wbsearchentities',search:query,language:lang,uselang:'ko',type:'item',limit:'8'});
+    const ids=(search.search||[]).map(item=>item.id).filter(Boolean);
+    if(!ids.length)continue;
+    const detail=await lookup({action:'wbgetentities',ids:ids.join('|'),props:'labels|aliases|descriptions|claims',languages:'ko|en',languagefallback:'1'});
+    for(const entity of Object.values(detail.entities||{})){
+      const dates=claimYears(entity);
+      if(releaseYear&&dates.length&&!dates.some(year=>Math.abs(year-Number(releaseYear))<=1))continue;
+      const confidence=candidateScore(entity,{title,originalTitle:query===alias?alias:originalTitle,year:releaseYear,mediaType});
+      if(!best||confidence>best.confidence)best={entity,confidence};
+    }
+    if(best?.confidence>=.65)break;
+  }
+  if(!best||best.confidence<.65)return json({matched:false,source:'Wikidata',confidence:best?.confidence||0});
+  const awardIds=[...new Set(claimIds(best.entity,'P166'))].slice(0,40),countryIds=[...new Set(claimIds(best.entity,'P495'))].slice(0,6),related=[...awardIds,...countryIds].slice(0,50),labels=related.length?await lookup({action:'wbgetentities',ids:related.join('|'),props:'labels',languages:'ko|en',languagefallback:'1'}):{entities:{}},labelFor=id=>labels.entities?.[id]?.labels?.ko?.value||labels.entities?.[id]?.labels?.en?.value||id,toItems=ids=>ids.map(id=>({id,label:labelFor(id)})),rawAwards=toItems(awardIds),awards=authoritativeAwards(rawAwards,mediaType);return json({matched:true,entityId:best.entity.id,entityUrl:`https://www.wikidata.org/wiki/${best.entity.id}`,label:best.entity.labels?.ko?.value||best.entity.labels?.en?.value||title,awards,countries:toItems(countryIds),excludedAwardCount:Math.max(0,rawAwards.length-awards.length),confidence:best.confidence,source:'Wikidata',catalogVersion:2,awardCatalog:{literature:10,film:12,animation:7},properties:{awards:'P166',countries:'P495'}})}
 async function bookPublishers(request,env){const u=new URL(request.url),title=(u.searchParams.get('title')||'').trim().slice(0,300),creator=(u.searchParams.get('creator')||'').trim().slice(0,200);if(!title)return json({publishers:[],message:'작품 제목이 필요합니다.'},400);const sources=[];if(env.GOOGLE_BOOKS_API_KEY)sources.push((async()=>{const url=new URL('https://www.googleapis.com/books/v1/volumes');url.searchParams.set('q',`intitle:${title}${creator?` inauthor:${creator}`:''}`);url.searchParams.set('langRestrict','ko');url.searchParams.set('maxResults','20');url.searchParams.set('key',env.GOOGLE_BOOKS_API_KEY);const response=await timedFetch(url);if(!response.ok)throw new Error(`Google Books ${response.status}`);const data=await response.json();return(data.items||[]).map(item=>item.volumeInfo?.publisher).filter(Boolean).map(name=>({name,source:'Google Books'}))})());sources.push((async()=>{const url=new URL('https://openlibrary.org/search.json');url.searchParams.set('q',title);url.searchParams.set('lang','ko');url.searchParams.set('limit','12');url.searchParams.set('fields','title,author_name,publisher,language');const response=await timedFetch(url,{headers:{'user-agent':'TasteConstellation/1.0'}});if(!response.ok)throw new Error(`Open Library ${response.status}`);const data=await response.json();return(data.docs||[]).filter(item=>item.language?.includes('kor')).flatMap(item=>(item.publisher||[]).map(name=>({name,source:'Open Library'})))})());const settled=await Promise.allSettled(sources),map=new Map;for(const item of settled.flatMap(result=>result.status==='fulfilled'?result.value:[])){const name=String(item.name||'').trim().slice(0,200),key=entityText(name);if(!key)continue;const previous=map.get(key)||{name,sources:[]};if(!previous.sources.includes(item.source))previous.sources.push(item.source);map.set(key,previous)}return json({publishers:[...map.values()].slice(0,12),language:'ko',sources:{googleBooks:!!env.GOOGLE_BOOKS_API_KEY,openLibrary:true}})}
 async function currentUser(request){const email=request.headers.get('oai-authenticated-user-email')||null,raw=request.headers.get('oai-authenticated-user-id')||email;if(!raw)return null;let id=raw;if(!/^[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(raw)){const bytes=new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(`taste-constellation:${raw}`))).slice(0,16);bytes[6]=(bytes[6]&15)|80;bytes[8]=(bytes[8]&63)|128;const hex=[...bytes].map(value=>value.toString(16).padStart(2,'0')).join('');id=`${hex.slice(0,8)}-${hex.slice(8,12)}-${hex.slice(12,16)}-${hex.slice(16,20)}-${hex.slice(20,32)}`}return{id,email}}
 function dbReady(env){return Boolean(env.SUPABASE_URL&&env.SUPABASE_SERVICE_ROLE_KEY)}
@@ -1388,7 +1473,7 @@ function archiveFit(taste,tags,mode){
 async function recommendationStamp(user,source,mode,archiveRows,feedback,taste,sourceAnalysis){
   // Store one opaque freshness stamp on the existing per-user edge. Keeping
   // the PK unchanged avoids creating a new graph edge on every rating edit.
-  const data=['source-evidence-v1',user.id,source.id,source.title,source.original_title,source.media_type,mode,
+  const data=['source-evidence-v2',user.id,source.id,source.title,source.original_title,source.media_type,mode,
     archiveRows.map(r=>[r.work_id,r.work_json?.title,r.work_json?.original_title,r.rating,r.archive_state]).sort(),
     [...taste.weights].sort(),sourceAnalysis.tags.map(t=>[t.tag,t.category,t.score]),
     feedback.map(f=>[f.from_work_id,f.to_work_id,f.to_work_title_key,f.connection_mode,f.value,f.shared_tags]).sort()];
@@ -1472,6 +1557,7 @@ if(stamp){
 }
 const queries=[];for(const tag of sourceAnalysis.tags){const seed=PUBLIC_TAG_SEEDS[tag.tag];if(seed&&!queries.includes(seed))queries.push(seed);if(queries.length===2)break}if(!queries.includes(source.title))queries.push(source.title);for(const seed of PUBLIC_MODE_SEEDS[mode]||PUBLIC_MODE_SEEDS.deep){if(queries.length>=3)break;if(!queries.includes(seed))queries.push(seed)}const catalog=await catalogMatches(env,sourceAnalysis,excluded,mode);
 const sourceTitle=recommendationTitleKey(source.title),sourceModeVector=weightedVectorValues(sourceAnalysis.tags,mode),sourceOverallVector=vectorValues(sourceAnalysis.tags);
+const sourceSupport=supportedTasteTags(source,sourceAnalysis);
 const rank=pool=>pool
   .filter(work=>available(work)&&(!discovery||!hasWorkRecognition(work)))
   .map(work=>{
@@ -1485,13 +1571,17 @@ const rank=pool=>pool
     const crossMedia=normalized.media_type!==source.media_type,metadataBonus=(work.posterUrl?.015:0)+(work.description?.015:0);
     const feedbackBoost=(sourceFeedback.get(work.id)||0)*.08+Math.max(-.12,Math.min(.12,shared.reduce((n,t)=>n+(affinity.get(t.tag)||0)*.025,0)));
     const axis=MODE_CATEGORY[mode];
+    const targetSupport=supportedTasteTags(normalized,analysis);
+    const strength=t=>Math.min(sourceSupport.get(t.tag)||0,targetSupport.get(t.tag)||0);
+    shared.sort((a,b)=>strength(b)-strength(a));
+    const supported=shared.filter(t=>strength(t)>0);
     const focus=axis?Math.min(2,analysis.tags.filter(t=>t.score>.5&&t.category===axis).length)*.13:0;
     const tieBreak=(stableHash([sourceTitle,mode,work.title].join('|'))%100)*.0007;
-    const relevance=Math.min(3,shared.length)*.07+focus+tieBreak;
+    const relevance=Math.min(3,shared.length)*.07+focus+tieBreak+(mode==='deep'?Math.min(2,supported.length)*.08:0);
     const key=cardKey(work.title),times=shown.get(key)||0;
     const repeatCost=times ? Math.min(.80,.25+times*.25) : exposed.has(key) ? .28 : 0;
     const evidence=taste.weights.size&&similarity>=.32&&shared.length
-      ?[...supportedTasteTags(normalized,analysis)]:[];
+      ?[...targetSupport]:[];
     const match=archiveFit(taste,evidence,mode);
     return{work,shared,pgSimilarity,repeatCost,match,evidence,similarity:Math.max(.2,similarity),score:similarity+(crossMedia?.16:0)+(mode==='deep'&&crossMedia?.06:0)+metadataBonus+feedbackBoost+relevance+recognitionBoost(work)*.52+(match?.boost||0)-repeatCost};
   }).sort((a,b)=>b.score-a.score);

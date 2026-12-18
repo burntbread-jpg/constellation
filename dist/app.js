@@ -162,6 +162,16 @@ function publicReference(work) {
   return work.providerOnly ? {...work,legacyId:work.id,id:work.providerId} : work;
 }
 
+function verifiedCover(item,work){
+  if(item.id==='googlebooks:rpXAjwEACAAJ'&&work.id===item.id)
+    return 'https://m.media-amazon.com/images/P/3770493826.01.L.jpg';
+  if(item.id==='wikidata:Q13511909'&&Number(work.year)===2013)
+    return 'https://d1admssb6xldlj.cloudfront.net/images/series/kv/arise_1_new.jpg';
+  if((!item.id||item.id.startsWith('catalog:'))&&item.title==='눈길'&&item.mediaType==='BOOK'&&item.year===1977&&
+     Number(work.year)===1977&&work.creator==='이청준'&&!work.posterUrl&&!/^(googlebooks|openlibrary):/.test(work.id||''))
+    return 'https://image.yes24.com/goods/8153479/XL';
+  return '';
+}
 function withWorkReference(work, references) {
   const media = work.mediaType || work.type;
   const titles = [work.title, work.originalTitle].map(referenceKey).filter(Boolean);
@@ -180,6 +190,8 @@ function withWorkReference(work, references) {
   if(item.editorialIntro&&(item.edited||!work.editorialIntro||isGenericEditorial(work.editorialIntro))){
     work={...work,editorialIntro:item.editorialIntro,...(item.edited?{quote:null}:{})};
   }
+  const supplement=!item.posterUrl&&verifiedCover(item,work);
+  if(supplement)return {...work,posterUrl:supplement,reviewedPosterUrl:supplement};
   if(!item.posterUrl || (item.searchOnly && item.id && (media==='BOOK'||media==='MANGA') &&
     work.id && ![item.id,item.providerId].includes(work.id)))return work;
   return {
@@ -279,9 +291,22 @@ function paintBridgeContext(w) {
   const sourceUrl = safeUrl(w.evidenceUrl);
   if (sourceUrl) rows.push(link(sourceUrl,'작품 정보 출처 ↗'));
   else if (rows.length) rows.push(link(namuUrl,'나무위키 작품 정보 ↗'));
-  $('#awardContext').innerHTML = rows.join('') || '<small>확인된 주요 수상·국가 정보가 없습니다.</small>';
+  $('#awardContext').innerHTML = rows.join('') || (w.contextUnavailable
+    ? '<button type="button" id="contextRetry">수상·국가 정보 다시 불러오기</button>'
+    : '<small>확인된 주요 수상·국가 정보가 없습니다.</small>');
+  const retry=$('#contextRetry');
+  if(retry)retry.onclick=()=>{retry.disabled=true;retry.textContent='확인 중…';loadCulturalContext(current,w)};
 }
-async function loadCulturalContext(id,w){if(w.mediaType==='GAME'&&w.evidenceUrl||w.wikidata?.matched&&w.wikidata.catalogVersion===2)return;if(culturalContextCache.has(id)){await culturalContextCache.get(id);return}const params=new URLSearchParams({title:w.title||'',originalTitle:w.originalTitle||'',year:w.year||'',mediaType:w.type||w.mediaType||'OTHER'}),job=fetch(`/api/cultural-context?${params}`).then(async r=>{const data=await r.json();if(!r.ok)throw new Error(data.error||'Wikidata');if(data.matched){works[id].wikidata=data;if(current===id)paintBridgeContext(works[id]);if(archive.includes(id))paintBridgeWork()}return data}).catch(()=>null);culturalContextCache.set(id,job);await job}
+async function loadCulturalContext(id,w){if(w.mediaType==='GAME'&&w.evidenceUrl||w.wikidata?.matched&&w.wikidata.catalogVersion===2)return;if(culturalContextCache.has(id)){await culturalContextCache.get(id);return}const params=new URLSearchParams({title:w.title||'',originalTitle:w.originalTitle||'',year:w.year||'',mediaType:w.type||w.mediaType||'OTHER'}),job=fetch(`/api/cultural-context?${params}`).then(async r=>{const data=await r.json();if(!r.ok)throw new Error(data.error||'Wikidata');if(works[id]){
+    delete works[id].contextUnavailable;
+    if(data.matched)works[id].wikidata=data;
+    if(current===id)paintBridgeContext(works[id]);
+    if(data.matched&&archive.includes(id))paintBridgeWork();
+  }
+  return data}).catch(()=>{
+    culturalContextCache.delete(id);
+    if(works[id]){works[id].contextUnavailable=true;if(current===id)paintBridgeContext(works[id])}
+    return null});culturalContextCache.set(id,job);await job}
 function paintPublishers(w){const box=$('#publisherContext'),type=w.type||w.mediaType||'OTHER';if(type!=='BOOK'){box.hidden=true;box.innerHTML='';return}const publishers=(w.publishers||[]).map(item=>typeof item==='string'?item:item.name).filter(Boolean);box.hidden=false;box.innerHTML=publishers.length?`<strong>한국어판 출판사</strong><div>${publishers.map(name=>`<span>▣ ${esc(name)}</span>`).join('')}</div><small>Google Books·Open Library에서 확인된 판본</small>`:'<small>한국어판 출판사 정보를 확인하고 있습니다.</small>'}
 async function loadBookPublishers(id,w){const type=w.type||w.mediaType||'OTHER';if(type!=='BOOK'||w._publishersLoaded)return;if(publisherCache.has(id)){await publisherCache.get(id);return}const params=new URLSearchParams({title:w.title||'',creator:w.creator||''}),job=fetch(`/api/book-publishers?${params}`).then(async r=>{const data=await r.json();if(!r.ok)throw new Error(data.error||'publishers');works[id].publishers=data.publishers||[];works[id]._publishersLoaded=true;if(current===id)paintPublishers(works[id]);return data}).catch(()=>{works[id]._publishersLoaded=true;if(current===id)paintPublishers(works[id]);return null});publisherCache.set(id,job);await job}
 async function loadEditorialIntro(id,w){if(w.quote||(w.editorialIntro&&!isGenericEditorial(w.editorialIntro)))return;if(editorialCache.has(id)){await editorialCache.get(id);return}const job=fetch('/api/editorial-intro',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({work:{...w,id}})}).then(async r=>{const data=await r.json();if(!r.ok)throw new Error(data.error||'editorial');if(data.text&&data.engine!=='metadata-editorial-v2'&&!isGenericEditorial(data.text)){works[id].editorialIntro=data.text;if(current===id&&!works[id].quote){const quote=$('#workQuote');quote.textContent=`“${data.text}”`;quote.hidden=false;quote.dataset.editorialEngine=data.engine||''}}return data}).catch(()=>null);editorialCache.set(id,job);await job}
@@ -303,7 +328,7 @@ async function updateHealthAlertLifecycle(button){await loadAiEditorialAbModule(
 
 
 let aiEditorialAbModule;
-function loadAiEditorialAbModule(){if(typeof loadAiEditorialAb==='function')return Promise.resolve();if(aiEditorialAbModule)return aiEditorialAbModule;aiEditorialAbModule=new Promise((resolve,reject)=>{const script=document.createElement('script');script.src='/ai-ab.js?v=8';script.onload=resolve;script.onerror=()=>{aiEditorialAbModule=null;script.remove();reject(new Error('A/B 검수 화면을 불러오지 못했습니다.'))};document.head.append(script)});return aiEditorialAbModule}
+function loadAiEditorialAbModule(){if(typeof loadAiEditorialAb==='function')return Promise.resolve();if(aiEditorialAbModule)return aiEditorialAbModule;aiEditorialAbModule=new Promise((resolve,reject)=>{const script=document.createElement('script');script.src='/ai-ab.js?v=9';script.onload=resolve;script.onerror=()=>{aiEditorialAbModule=null;script.remove();reject(new Error('A/B 검수 화면을 불러오지 못했습니다.'))};document.head.append(script)});return aiEditorialAbModule}
 function scheduleOperationalHealth(){clearInterval(operationsHealthTimer);operationsHealthTimer=setInterval(()=>{const dialog=$('#metadataReviewDialog');if(dialog?.open)loadOperationalHealth();else{clearInterval(operationsHealthTimer);operationsHealthTimer=null}},60000)}
 const metadataQualityLabels={year:'연도',creator:'창작자',poster:'이미지',intro:'소개',media_type:'매체',source:'출처'};
 let metadataQualityItems=[],metadataCandidateContext=null,metadataQualitySelected=new Set;
@@ -372,7 +397,8 @@ let detailArt={},artJob;
 function paintDetailPoster(w, poster, base) {
   const image = $('#detailPoster');
   image.alt = `${w.title} 대표 이미지`;
-  if (image.getAttribute('src') === (poster || null)) return;
+  if (poster && !image.hidden && image.getAttribute('src') === poster) return;
+  for(const key of ['backgroundSize','backgroundRepeat','backgroundPosition'])$('#workPoster').style[key]='';
   image.hidden = !poster;
   image.onerror = () => {
     if (poster!==base) {
@@ -381,25 +407,42 @@ function paintDetailPoster(w, poster, base) {
       return;
     }
     image.hidden = true;
+    const frame=$('#workPoster');
+    frame.classList.add('type-cover');
+    frame.style.backgroundImage='';
+    frame.querySelector('span').textContent=w.title;
+    frame.setAttribute('aria-label',w.title+' 이미지 준비 중');
     if (w.reviewedPosterUrl && w.posterUrl === w.reviewedPosterUrl && works[current] === w) {
       w.reviewedPosterUrl = null;
       loadArtwork(current, w);
     }
   };
-  image.onload=()=>{if(poster!==base&&image.naturalWidth<190)image.onerror()};
+  image.onload=()=>{
+    if(poster!==base&&image.naturalWidth<190)return image.onerror();
+    const frame=$('#workPoster');
+    const scale=Math.min(window.devicePixelRatio||1,3);
+    if(image.naturalWidth<400||image.naturalHeight<600){
+      const width=Math.max(106,Math.floor(Math.min(image.naturalWidth,image.naturalHeight*2/3)/scale));
+      frame.style.backgroundSize='100% 100%, min(100%, '+width+'px) auto';
+      frame.style.backgroundRepeat='no-repeat';
+      frame.style.backgroundPosition='center';
+    }
+  };
   if (poster) image.src = poster;
   else image.removeAttribute('src');
 }
 function paintPoster(w){
+  const cover=verifiedCover({...w,mediaType:w.mediaType||w.type},w);
+  if(!w.posterUrl&&cover)w.posterUrl=w.reviewedPosterUrl=cover;
   const p=$('#workPoster'),base=safeUrl(w.posterUrl),poster=safeUrl(detailArt[base])||base;
-  if (base&&!navigator.connection?.saveData&&!/^https:\/\/(image\.tmdb\.org|s4\.anilist\.co)\//.test(base)) artJob||=fetch('/detail-posters.json?v=2')
+  if (base&&!navigator.connection?.saveData&&!/^https:\/\/(image\.tmdb\.org|s4\.anilist\.co)\//.test(base)) artJob||=fetch('/detail-posters.json?v=3')
     .then(r=>r.ok?r.json():{}).then(map=>{
       detailArt=map||{};
       const work=works[current];
       if (detailArt[work?.posterUrl]) paintPoster(work);
     }).catch(()=>{});
   paintDetailPoster(w,poster,base);
-  p.className='poster '+(poster?'poster-live':(w.poster||'poster-live'));p.style.backgroundImage=poster?`linear-gradient(0deg,rgba(8,10,14,.36),rgba(8,10,14,.02)),url("${poster}")`:'';p.innerHTML=poster?`<span></span><i>${esc(w.year||'')}</i>`:`<span>${esc(w.posterText||w.title)}</span><i>${esc(w.year||'')}</i>`;p.title=w.artwork?.selection||'';p.setAttribute('aria-label',poster?`${w.title} 대표 이미지. ${w.artwork?.selection||'공식 데이터 제공처 이미지'}`:`${w.title} 이미지 준비 중`)}
+  p.className='poster '+(poster?'poster-live':(w.poster||'type-cover'));p.style.backgroundImage=poster?`linear-gradient(0deg,rgba(8,10,14,.36),rgba(8,10,14,.02)),url("${poster}")`:'';p.innerHTML=poster?`<span></span><i>${esc(w.year||'')}</i>`:`<span>${esc(w.posterText||w.title)}</span><i>${esc(w.year||'')}</i>`;p.title=w.artwork?.selection||'';p.setAttribute('aria-label',poster?`${w.title} 대표 이미지. ${w.artwork?.selection||'공식 데이터 제공처 이미지'}`:`${w.title} 이미지 준비 중`)}
 function renderWork(){$('#saveAuthCard').hidden=true;const w=works[current];paintPoster(w);$('#workType').textContent=w.type||w.mediaType;$('#workYear').textContent=w.year||'연도 확인 중';paintBridgeContext(w);paintPublishers(w);paintMetadataProvenance(w);const source=$('#workSource');source.textContent=w.source||'';source.hidden=!w.source;$('#workTitle').textContent=w.title;$('#workCreator').textContent=[w.creator,w.editionLabel].filter(Boolean).join(' · ');const intro=w.quote||(!isGenericEditorial(w.editorialIntro)&&w.editorialIntro),quote=$('#workQuote');quote.textContent=intro?`“${intro.replace(/^[“"]|[”"]$/g,'')}”`:w.description?'줄거리 · '+w.description.slice(0,180):'';quote.hidden=!quote.textContent;delete quote.dataset.editorialEngine;const dna=w.analysis?.tags?.map(t=>t.tag)||w.tags||[];$('#tasteTags').innerHTML=(dna.length?dna:['Taste DNA 분석 전']).map(t=>`<span class="tag">#${esc(t)}</span>`).join('');$('#saveBtn').classList.toggle('saved',archive.includes(current));$('#saveBtn').innerHTML=archive.includes(current)?'<span>✓</span> 내 성좌에서 빼기':'<span>＋</span> 내 성좌에 담기';renderRecs();loadArtwork(current,w);loadCulturalContext(current,w);loadBookPublishers(current,w);loadMetadataProvenance(current,w);loadEditorialIntro(current,w);resolveWorkMetadata(current,w)}
 async function batchMetadataRepair(){const button=$('#metadataQualityBatch'),selected=metadataQualityItems.filter(item=>metadataQualitySelected.has(item.work.id)).slice(0,10);if(!selected.length)return;if(!confirm(`선택한 ${selected.length}개 작품의 누락 정보를 조사해 검수 대기에 등록할까요? 작품 정보는 자동 변경되지 않습니다.`))return;button.disabled=true;button.textContent='무료 데이터 조사 중…';let submitted=0,skipped=0;try{for(const entry of selected){const w=entry.work,r=await fetch(`/api/search?q=${encodeURIComponent(w.originalTitle||w.title||'')}`),data=await r.json();if(!r.ok){skipped++;continue}const best=(data.items||[]).map(item=>({item,assessment:scoreMetadataCandidate(item,w)})).sort((a,b)=>b.assessment.score-a.assessment.score)[0];if(!best||best.assessment.score<55){skipped++;continue}let usedOther=false;for(const field of entry.missing){if(submitted>=20)break;const issue={year:'year',creator:'creator',poster:'poster',media_type:'media_type',intro:'other',source:'other'}[field]||'other';if(issue==='other'&&usedOther)continue;const value=metadataCandidateValue(best.item,field);if(value===null||value===undefined||String(value).trim()==='')continue;if(issue==='other')usedOther=true;const response=await fetch('/api/metadata-reports',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({work:{...w,id:w.id},issueType:issue,suggestedValue:String(value),evidenceType:'authority_database',sourceUrl:metadataCandidateUrl(best.item),note:`${best.item.source||'무료 메타데이터'} 일괄 보강 후보 · 작품 일치 참고 점수 ${best.assessment.score}점. 원문 확인 후 승인해 주세요.`})});if(response.ok)submitted++;else skipped++}}metadataQualitySelected.clear();renderMetadataQuality();await loadMetadataReviewQueue();toast(`${submitted}건을 검수 대기에 등록했어요.${skipped?` ${skipped}건은 근거 부족으로 건너뛰었습니다.`:''}`)}catch{toast('일괄 보강 중 일부 데이터를 불러오지 못했습니다.')}finally{button.textContent='선택 작품 일괄 보강';paintMetadataQualitySelection()}}
 const instantJob=fetch('/search-catalog.json?v=3')
@@ -594,7 +637,7 @@ function clearArchiveSession(){
   for(const work of Object.values(works))for(const key of privateArchiveFields)delete work[key];
   archive=[];archiveReady=false;archiveError='로그인이 필요합니다.';
   tasteProfile={tags:[],statement:''};similarityEdges=[];connectionGraph=[];constellationGraph=null;
-  pendingArchiveRestore=null;archiveRestoreInFlight=false;
+  dismissUndo();archiveRestoreInFlight=false;
   arrival=null;recentTitles=[];hiddenRecommendations.clear();invalidateRecommendations();
   observer?.disconnect();clearTimeout(toastTimer);
   $('#toast').textContent='';$('#toast').classList.remove('show');
@@ -775,8 +818,28 @@ const renderArchiveManagerBase=renderArchiveManager;
 renderArchiveManager=function(){renderArchiveManagerBase();$$('#archiveLibrary small').forEach(element=>{element.textContent=element.textContent.replace('연도 미상','연도 확인 중')});repairArchiveMetadata()};
 function openArchiveEditor(id){const work=works[id];if(!work)return;$('#editArchiveId').value=id;$('#editArchiveTitle').textContent=`${work.title} 수정`;$('#editArchiveState').value=work.archiveState||'completed';$('#editArchiveRating').value=String(work.rating||5);$('#editArchiveComment').value=work.myComment||'';$('#editArchiveDialog').showModal()}
 async function updateArchiveItem(){const owner=authUser,id=$('#editArchiveId').value,button=$('#updateArchiveBtn');button.disabled=true;button.textContent='Taste DNA 다시 계산 중…';try{const r=await fetch(`/api/archive/${encodeURIComponent(id)}`,{method:'PATCH',headers:{'content-type':'application/json'},body:JSON.stringify({rating:Number($('#editArchiveRating').value),myComment:$('#editArchiveComment').value,archiveState:$('#editArchiveState').value})}),data=await r.json();if(owner!==authUser)return;if(!r.ok)throw new Error(data.error||'update');mergeArchiveWork(data.work);invalidateRecommendations();await Promise.all([loadTasteProfile(),loadConstellationGraph()]);if(owner!==authUser)return;$('#editArchiveDialog').close();renderArchive();paintBridgeWork();renderTasteReport();renderArchiveManager();if(current===id)renderWork();toast('아카이브와 Taste DNA를 수정했어요.')}catch(error){if(owner===authUser)toast(error.message||'수정하지 못했습니다.')}finally{button.disabled=false;button.textContent='수정 내용 저장'}}
-async function deleteArchiveItem(id){const owner=authUser,work=works[id]&&{...works[id]};if(!work||!confirm(`“${work.title}”을 내 성좌에서 삭제할까요?`))return;try{const r=await fetch(`/api/archive/${encodeURIComponent(id)}`,{method:'DELETE'}),data=await r.json();if(owner!==authUser)return;if(!r.ok)throw new Error(data.error||'delete');for(const key of privateArchiveFields)delete works[id][key];archive=archive.filter(item=>item!==id);invalidateRecommendations();$('#archiveCount').textContent=archive.length;await Promise.all([loadTasteProfile(),loadConstellationGraph()]);if(owner!==authUser)return;renderArchive();paintBridgeWork();renderTasteReport();renderArchiveManager();if(current===id)renderWork();pendingArchiveRestore=work;const t=$('#toast');clearTimeout(toastTimer);t.innerHTML='삭제했어요. <button id="undoArchiveDelete" data-undo-archive-delete>실행 취소</button>';t.classList.add('show');toastTimer=setTimeout(()=>{t.classList.remove('show');pendingArchiveRestore=null},6500)}catch(error){if(owner===authUser)toast(error.message||'삭제하지 못했습니다.')}}
-async function restoreArchiveItem(work){if(!work||!authUser||archiveRestoreInFlight)return;const owner=authUser;archiveRestoreInFlight=true;const button=$('[data-undo-archive-delete]');if(button){button.disabled=true;button.textContent='복원 중…'}try{const r=await fetch('/api/archive',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({work,rating:work.rating||5,myComment:work.myComment||'',archiveState:work.archiveState||'completed'})}),data=await r.json();if(owner!==authUser)return;if(!r.ok)throw new Error(data.error||'restore');works[work.id]={...work,...data.work};archive=[work.id,...archive.filter(id=>id!==work.id)];invalidateRecommendations();pendingArchiveRestore=null;$('#archiveCount').textContent=archive.length;await Promise.all([loadTasteProfile(),loadConstellationGraph()]);if(owner!==authUser)return;renderArchive();paintBridgeWork();renderTasteReport();renderArchiveManager();if(current===work.id)renderWork();toast('작품을 다시 성좌에 복원했어요.')}catch(error){if(owner===authUser)toast(error.message||'복원하지 못했습니다.')}finally{archiveRestoreInFlight=false}}
+let undoTimer;
+function dismissUndo(){
+  clearTimeout(undoTimer);
+  pendingArchiveRestore=null;
+  $('#archiveUndo')?.remove();
+}
+function offerUndo(work){
+  dismissUndo();
+  pendingArchiveRestore=work;
+  const box=document.createElement('div');
+  box.id='archiveUndo';
+  box.className='toast show';
+  box.setAttribute('role','status');
+  box.style.cssText='pointer-events:auto;bottom:calc(24px + env(safe-area-inset-bottom));width:max-content;max-width:94vw';
+  box.innerHTML='삭제했어요. <button id="undoArchiveDelete" data-undo-archive-delete>실행 취소</button> <button aria-label="복원 안내 닫기">닫기</button>';
+  box.lastElementChild.onclick=dismissUndo;
+  for(const button of box.querySelectorAll('button'))button.style.cssText='min-height:44px;padding:0 10px;color:inherit;font-weight:700;text-decoration:underline';
+  document.body.append(box);
+  undoTimer=setTimeout(dismissUndo,30000);
+}
+async function deleteArchiveItem(id){if(archiveRestoreInFlight)return;const owner=authUser,work=works[id]&&{...works[id]};if(!work||!confirm(`“${work.title}”을 내 성좌에서 삭제할까요?`))return;try{const r=await fetch(`/api/archive/${encodeURIComponent(id)}`,{method:'DELETE'}),data=await r.json();if(owner!==authUser)return;if(!r.ok)throw new Error(data.error||'delete');for(const key of privateArchiveFields)delete works[id][key];archive=archive.filter(item=>item!==id);invalidateRecommendations();$('#archiveCount').textContent=archive.length;await Promise.all([loadTasteProfile(),loadConstellationGraph()]);if(owner!==authUser)return;renderArchive();paintBridgeWork();renderTasteReport();renderArchiveManager();if(current===id)renderWork();offerUndo(work)}catch(error){if(owner===authUser)toast(error.message||'삭제하지 못했습니다.')}}
+async function restoreArchiveItem(work){if(!work||!authUser||archiveRestoreInFlight)return;const owner=authUser;archiveRestoreInFlight=true;clearTimeout(undoTimer);const button=$('[data-undo-archive-delete]');if(button){button.disabled=true;button.textContent='복원 중…'}try{const r=await fetch('/api/archive',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({work,rating:work.rating||5,myComment:work.myComment||'',archiveState:work.archiveState||'completed'})}),data=await r.json();if(owner!==authUser)return;if(!r.ok)throw new Error(data.error||'restore');works[work.id]={...work,...data.work};archive=[work.id,...archive.filter(id=>id!==work.id)];invalidateRecommendations();if(pendingArchiveRestore===work)dismissUndo();$('#archiveCount').textContent=archive.length;await Promise.all([loadTasteProfile(),loadConstellationGraph()]);if(owner!==authUser)return;renderArchive();paintBridgeWork();renderTasteReport();renderArchiveManager();if(current===work.id)renderWork();toast('작품을 다시 성좌에 복원했어요.')}catch(error){if(owner===authUser&&pendingArchiveRestore===work){offerUndo(work);$('#archiveUndo').firstChild.textContent='복원 실패. 다시 시도하세요. '}}finally{archiveRestoreInFlight=false}}
 async function deleteAllAccountData(){if(!confirm('저장한 작품, 감상, Taste DNA, 추천 반응과 성좌 연결을 모두 삭제합니다. 이 작업은 되돌릴 수 없습니다. 계속할까요?'))return;const phrase=prompt('최종 확인을 위해 DELETE를 입력해 주세요.');if(phrase!=='DELETE'){if(phrase!==null)toast('확인 문구가 일치하지 않아 삭제하지 않았습니다.');return}const button=$('#deleteAccountData');button.disabled=true;button.textContent='삭제하는 중…';try{const response=await fetch('/api/account-data',{method:'DELETE',headers:{'content-type':'application/json'},body:JSON.stringify({confirmation:phrase})}),data=await response.json();if(!response.ok)throw new Error(data.error||'delete');archive=[];archiveReady=true;invalidateRecommendations();archiveError='';tasteProfile={tags:[],statement:''};similarityEdges=[];connectionGraph=[];constellationGraph={nodes:[],edges:[],bridge:null};$('#archiveCount').textContent='0';renderArchive();paintPreferenceSignals();paintBridgeWork();renderTasteReport();renderArchiveManager();toast('개인 취향 데이터를 모두 삭제했습니다.')}catch(error){toast(error.message||'데이터를 삭제하지 못했습니다.')}finally{button.disabled=false;button.textContent='내 취향 데이터 모두 삭제'}}
 let navigationTurn=0;
 function localReference(item){

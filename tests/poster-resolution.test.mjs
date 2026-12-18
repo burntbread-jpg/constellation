@@ -62,7 +62,7 @@ test('every production catalog row has a matching poster decision, including abs
 test('only exact verified volume, cover, app and ISBN links are served, never guessed title variants',()=>{
   const providers = new Set(['play.google.com','books.google.com','covers.openlibrary.org',
     'image.aladin.co.kr','contents.kyobobook.co.kr','minumsa.minumsa.com','d28hgpri8am2if.cloudfront.net',
-    'shogakukan-comic.jp','media.springernature.com','cdn.cloudflare.steamstatic.com']);
+    'shogakukan-comic.jp','m.media-amazon.com','media.springernature.com','cdn.cloudflare.steamstatic.com']);
   for (const {detail,source,title} of report.records) {
     if(!detail)continue;
     const base = new URL(source), image = new URL(detail.url);
@@ -76,6 +76,13 @@ test('only exact verified volume, cover, app and ISBN links are served, never gu
         break;
       case 'openlibrary-cover':
         assert.equal(image.href,base.href.replace(/-[LM]\.jpg$/,'.jpg'));
+        break;
+      case 'openlibrary-isbn10':
+        assert.match(detail.isbn,/^\d{9}[\dX]$/);
+        assert.equal([...detail.isbn].reduce((s,n,i)=>s+(n==='X'?10:Number(n))*(10-i),0)%11,0);
+        assert.equal(base.hostname,'covers.openlibrary.org');
+        assert.equal(detail.evidence,source.replace(/-[LM]\.jpg$/,'.json'));
+        assert.equal(image.href,'https://m.media-amazon.com/images/P/'+detail.isbn+'.01.L.jpg');
         break;
       case 'isbn':
         assert.match(detail.isbn,/^97[89]\d{10}$/);

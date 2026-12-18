@@ -20,7 +20,7 @@ const request=(path,index=0)=>new Request('https://catalog.test/api/'+path,{
 
 test('completion accounts for every prior identity and protects both historical approvals and the fast subset',async()=>{
   const report=await coverage();
-  assert.equal(await read('quality/reports/catalog-coverage.json'),serializeCoverage(report));
+  assert.equal((await read('quality/reports/catalog-coverage.json')).replaceAll('\r\n','\n'),serializeCoverage(report));
   assert.equal(report.prior.records,30);
   assert.equal(report.remaining.records,524);
   assert.equal(report.prior.fieldUpdates,0);

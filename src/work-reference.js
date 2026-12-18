@@ -51,6 +51,17 @@ function publicReference(work) {
   return work.providerOnly ? {...work,legacyId:work.id,id:work.providerId} : work;
 }
 
+// @internal Supplement the v125 audit without transferring any edition cover by title alone.
+function verifiedCover(item,work){
+  if(item.id==='googlebooks:rpXAjwEACAAJ'&&work.id===item.id)
+    return 'https://m.media-amazon.com/images/P/3770493826.01.L.jpg';
+  if(item.id==='wikidata:Q13511909'&&Number(work.year)===2013)
+    return 'https://d1admssb6xldlj.cloudfront.net/images/series/kv/arise_1_new.jpg';
+  if((!item.id||item.id.startsWith('catalog:'))&&item.title==='눈길'&&item.mediaType==='BOOK'&&item.year===1977&&
+     Number(work.year)===1977&&work.creator==='이청준'&&!work.posterUrl&&!/^(googlebooks|openlibrary):/.test(work.id||''))
+    return 'https://image.yes24.com/goods/8153479/XL';
+  return '';
+}
 function withWorkReference(work, references) {
   const media = work.mediaType || work.type;
   const titles = [work.title, work.originalTitle].map(referenceKey).filter(Boolean);
@@ -71,6 +82,8 @@ function withWorkReference(work, references) {
     work={...work,editorialIntro:item.editorialIntro,...(item.edited?{quote:null}:{})};
   }
   // @internal Do not transfer a cover from one physical edition to another.
+  const supplement=!item.posterUrl&&verifiedCover(item,work);
+  if(supplement)return {...work,posterUrl:supplement,reviewedPosterUrl:supplement};
   if(!item.posterUrl || (item.searchOnly && item.id && (media==='BOOK'||media==='MANGA') &&
     work.id && ![item.id,item.providerId].includes(work.id)))return work;
   return {

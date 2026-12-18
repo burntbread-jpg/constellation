@@ -200,7 +200,7 @@ function archiveFit(taste,tags,mode){
 async function recommendationStamp(user,source,mode,archiveRows,feedback,taste,sourceAnalysis){
   // Store one opaque freshness stamp on the existing per-user edge. Keeping
   // the PK unchanged avoids creating a new graph edge on every rating edit.
-  const data=['source-evidence-v1',user.id,source.id,source.title,source.original_title,source.media_type,mode,
+  const data=['source-evidence-v2',user.id,source.id,source.title,source.original_title,source.media_type,mode,
     archiveRows.map(r=>[r.work_id,r.work_json?.title,r.work_json?.original_title,r.rating,r.archive_state]).sort(),
     [...taste.weights].sort(),sourceAnalysis.tags.map(t=>[t.tag,t.category,t.score]),
     feedback.map(f=>[f.from_work_id,f.to_work_id,f.to_work_title_key,f.connection_mode,f.value,f.shared_tags]).sort()];
@@ -284,6 +284,7 @@ if(stamp){
 }
 const queries=[];for(const tag of sourceAnalysis.tags){const seed=PUBLIC_TAG_SEEDS[tag.tag];if(seed&&!queries.includes(seed))queries.push(seed);if(queries.length===2)break}if(!queries.includes(source.title))queries.push(source.title);for(const seed of PUBLIC_MODE_SEEDS[mode]||PUBLIC_MODE_SEEDS.deep){if(queries.length>=3)break;if(!queries.includes(seed))queries.push(seed)}const catalog=await catalogMatches(env,sourceAnalysis,excluded,mode);
 const sourceTitle=recommendationTitleKey(source.title),sourceModeVector=weightedVectorValues(sourceAnalysis.tags,mode),sourceOverallVector=vectorValues(sourceAnalysis.tags);
+const sourceSupport=supportedTasteTags(source,sourceAnalysis);
 const rank=pool=>pool
   .filter(work=>available(work)&&(!discovery||!hasWorkRecognition(work)))
   .map(work=>{
@@ -297,13 +298,17 @@ const rank=pool=>pool
     const crossMedia=normalized.media_type!==source.media_type,metadataBonus=(work.posterUrl?.015:0)+(work.description?.015:0);
     const feedbackBoost=(sourceFeedback.get(work.id)||0)*.08+Math.max(-.12,Math.min(.12,shared.reduce((n,t)=>n+(affinity.get(t.tag)||0)*.025,0)));
     const axis=MODE_CATEGORY[mode];
+    const targetSupport=supportedTasteTags(normalized,analysis);
+    const strength=t=>Math.min(sourceSupport.get(t.tag)||0,targetSupport.get(t.tag)||0);
+    shared.sort((a,b)=>strength(b)-strength(a));
+    const supported=shared.filter(t=>strength(t)>0);
     const focus=axis?Math.min(2,analysis.tags.filter(t=>t.score>.5&&t.category===axis).length)*.13:0;
     const tieBreak=(stableHash([sourceTitle,mode,work.title].join('|'))%100)*.0007;
-    const relevance=Math.min(3,shared.length)*.07+focus+tieBreak;
+    const relevance=Math.min(3,shared.length)*.07+focus+tieBreak+(mode==='deep'?Math.min(2,supported.length)*.08:0);
     const key=cardKey(work.title),times=shown.get(key)||0;
     const repeatCost=times ? Math.min(.80,.25+times*.25) : exposed.has(key) ? .28 : 0;
     const evidence=taste.weights.size&&similarity>=.32&&shared.length
-      ?[...supportedTasteTags(normalized,analysis)]:[];
+      ?[...targetSupport]:[];
     const match=archiveFit(taste,evidence,mode);
     return{work,shared,pgSimilarity,repeatCost,match,evidence,similarity:Math.max(.2,similarity),score:similarity+(crossMedia?.16:0)+(mode==='deep'&&crossMedia?.06:0)+metadataBonus+feedbackBoost+relevance+recognitionBoost(work)*.52+(match?.boost||0)-repeatCost};
   }).sort((a,b)=>b.score-a.score);
