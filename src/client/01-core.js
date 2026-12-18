@@ -204,7 +204,7 @@ function paintPoster(w){
   const cover=verifiedCover({...w,mediaType:w.mediaType||w.type},w);
   if(!w.posterUrl&&cover)w.posterUrl=w.reviewedPosterUrl=cover;
   const p=$('#workPoster'),base=safeUrl(w.posterUrl),poster=safeUrl(detailArt[base])||base;
-  if (base&&!navigator.connection?.saveData&&!/^https:\/\/(image\.tmdb\.org|s4\.anilist\.co)\//.test(base)) artJob||=fetch('/detail-posters.json?v=3')
+  if (base&&!navigator.connection?.saveData) artJob||=fetch('/detail-posters.json?v=4')
     .then(r=>r.ok?r.json():{}).then(map=>{
       detailArt=map||{};
       const work=works[current];

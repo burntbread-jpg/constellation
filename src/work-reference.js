@@ -53,6 +53,10 @@ function publicReference(work) {
 
 // @internal Supplement the v125 audit without transferring any edition cover by title alone.
 function verifiedCover(item,work){
+  if(!work.posterUrl&&item.id==='tmdb:movie:814681'&&Number(work.year)===2021)
+    return 'https://jimff.org/db/9904_db/FILM_PHOTO//mm_348319e202464c.jpg';
+  if(item.id==='tmdb:tv:84196'&&Number(work.year)===1997)
+    return 'https://image.tmdb.org/t/p/original/rTel6bl56y8aJ48Hg7V4nihn2fA.jpg';
   if(item.id==='googlebooks:rpXAjwEACAAJ'&&work.id===item.id)
     return 'https://m.media-amazon.com/images/P/3770493826.01.L.jpg';
   if(item.id==='wikidata:Q13511909'&&Number(work.year)===2013)

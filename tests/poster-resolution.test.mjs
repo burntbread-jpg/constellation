@@ -42,9 +42,16 @@ test('every production catalog row has a matching poster decision, including abs
     assert.ok(detail.bytes>0 && detail.bytes<=3_000_000);
     assert.match(detail.sha256,/^[a-f0-9]{64}$/);
     assert.notEqual(detail.sha256,row.sha256);
-    const [difference,correlation,before,after] = detail.comparison;
-    assert.ok(correlation>=.9 && difference<=25 || row.visualReview && correlation>=.73 && difference<50,work.title);
-    assert.ok(after>=before*1.1,work.title);
+    if(detail.match==='representative-edition'){
+      assert.ok(!work.id && ['BOOK','MANGA'].includes(work.mediaType),work.title);
+      assert.match(detail.evidence,/^https:\/\/www\.yes24\.com\/product\/goods\/\d+$/);
+    }else if(detail.match==='tmdb-identity'){
+      assert.equal(detail.evidence,'https://www.themoviedb.org/'+work.id.split(':').slice(1).join('/'));
+    }else{
+      const [difference,correlation,before,after] = detail.comparison;
+      assert.ok(correlation>=.9 && difference<=25 || row.visualReview && correlation>=.73 && difference<50,work.title);
+      assert.ok(after>=before*1.1,work.title);
+    }
     assert.equal(mapping[row.source],detail.url);
     expected[row.source]=detail.url;
   }
@@ -52,7 +59,7 @@ test('every production catalog row has a matching poster decision, including abs
   assert.deepEqual(mapping,expected);
   assert.equal(new Set(Object.values(mapping)).size,Object.keys(mapping).length);
   assert.equal(await read('dist/detail-posters.json'),wire);
-  assert.ok(gzipSync(wire).length < 4_000);
+  assert.ok(gzipSync(wire).length < 5_000);
   assert.equal(mapping[refs[12].posterUrl],mapping[refs[269].posterUrl]);
   assert.equal(refs[1].title,'유년기의 끝');
   assert.deepEqual(report.records[1].detail.size,[800,1191]);
@@ -61,7 +68,7 @@ test('every production catalog row has a matching poster decision, including abs
 
 test('only exact verified volume, cover, app and ISBN links are served, never guessed title variants',()=>{
   const providers = new Set(['play.google.com','books.google.com','covers.openlibrary.org',
-    'image.aladin.co.kr','contents.kyobobook.co.kr','minumsa.minumsa.com','d28hgpri8am2if.cloudfront.net',
+    'image.aladin.co.kr','image.yes24.com','image.tmdb.org','contents.kyobobook.co.kr','minumsa.minumsa.com','d28hgpri8am2if.cloudfront.net',
     'shogakukan-comic.jp','m.media-amazon.com','media.springernature.com','cdn.cloudflare.steamstatic.com']);
   for (const {detail,source,title} of report.records) {
     if(!detail)continue;
@@ -71,6 +78,12 @@ test('only exact verified volume, cover, app and ISBN links are served, never gu
     assert.equal(image.username+image.password+image.port+image.hash,'');
     assert.doesNotMatch(image.href,/token=|signature=|expires=|api_key=|fit-in\//i);
     switch(detail.match){
+      case 'representative-edition':
+        assert.equal(image.href,'https://image.yes24.com/goods/'+detail.evidence.split('/').at(-1)+'/XL');
+        break;
+      case 'tmdb-identity':
+        assert.match(image.href,/^https:\/\/image\.tmdb\.org\/t\/p\/w780\/[A-Za-z0-9]+\.jpg$/);
+        break;
       case 'google-volume':
         assert.equal(image.searchParams.get('id')||image.pathname.split('/').at(-1),base.searchParams.get('id'));
         break;

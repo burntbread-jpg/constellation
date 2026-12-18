@@ -51,6 +51,6 @@ test('supplemental covers respect physical editions and media',async()=>{
   const source=await readFile('src/work-reference.js','utf8');
   const {withWorkReference}=await import('data:text/javascript;base64,'+Buffer.from(source+'\nexport {withWorkReference};').toString('base64'));
   const refs=JSON.parse(await readFile('dist/client/work-reference.json','utf8'));
-  for(const i of [379,441,475])assert.ok(withWorkReference(refs[i],refs).reviewedPosterUrl);
+  for(const i of [379,424,439,441,475])assert.ok(withWorkReference(refs[i],refs).reviewedPosterUrl);
   for(const i of [379,475])assert.ok(!withWorkReference({...refs[i],id:'googlebooks:other'},refs).posterUrl);
 });
