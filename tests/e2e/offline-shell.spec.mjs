@@ -12,7 +12,12 @@ test('offline navigation retains the privacy document instead of sending readers
   test.skip(browserName==='webkit','Playwright does not provide service-worker coverage on WebKit');
   await loadShell(page);
   await context.setOffline(true);
-  const styles=Promise.all(['/styles.css?v=3','/archive.css?v=53'].map(path=>page.waitForResponse(r=>new URL(r.url()).pathname+new URL(r.url()).search===path && r.fromServiceWorker())));
+  // The privacy page must use the same versioned styles as the cached app shell.
+  const paths=await page.locator('link[rel="stylesheet"]').evaluateAll(links=>
+    links.map(link=>new URL(link.href)).filter(url=>['/styles.css','/archive.css'].includes(url.pathname))
+      .map(url=>url.pathname+url.search));
+  expect(paths).toHaveLength(2);
+  const styles=Promise.all(paths.map(path=>page.waitForResponse(r=>new URL(r.url()).pathname+new URL(r.url()).search===path && r.fromServiceWorker())));
   await page.goto('/privacy.html');
   expect((await styles).every(response=>response.ok())).toBe(true);
   await expect(page).toHaveTitle('개인정보 안내 — 취향 성좌');

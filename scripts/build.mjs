@@ -25,6 +25,11 @@ export const bundles = {
     'src/server/03-taste-engine.js',
     'src/server/04-archive.js',
     'src/server/connection-themes.js',
+    'src/server/connection-scenes.js',
+    'src/server/connection-motifs.js',
+    'src/server/connection-parallels.js',
+    'src/server/connection-comparisons.js',
+    'src/server/edition-links.js',
     'src/server/05-recommendations.js',
     'src/server/06-router.js'
   ]

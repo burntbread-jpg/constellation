@@ -131,7 +131,7 @@ function packedPositions(map,nodes){
     const y=(row*74+18+(col%2?5:0))*100/height;
     return [x,y];
   });
-  // Keep hubs central. Filter changes do not move a star out from under a finger.
+  // @internal Keep hubs central. Filter changes do not move a star out from under a finger.
   slots.sort(([x,y],[u,v])=>Math.hypot(x-50,y-50)-Math.hypot(u-50,v-50));
   return new Map(nodes.map((node,index)=>[node.id,slots[index]]));
 }

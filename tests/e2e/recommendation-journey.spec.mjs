@@ -20,7 +20,7 @@ test('the old Persona → Snow Country → Eternal Sunshine route cannot suggest
     if(url.pathname!=='/api/recommendations')return send([]);
     const body=req.postDataJSON();
     requests.push(body);
-    if(body.work.title===persona.title)return send([snow,...safe.slice(0,2)]);
+    if(body.work.title===persona.title)return send([{...snow,connectionBasis:'theme',reason:'침묵 속의 두 얼굴 <b>거리</b>'},...safe.slice(0,2)]);
     if(body.work.title===snow.title)return send([sunshine,...safe.slice(1)]);
     return send([
       {...snow,id:'alt:book:1',title:'Snow Country'},
@@ -43,6 +43,8 @@ test('the old Persona → Snow Country → Eternal Sunshine route cannot suggest
   await page.goto('/?check=1');
   await find(persona);
   const snowCard=page.locator('.rec-open').filter({hasText:snow.title});
+  await expect(snowCard.locator('.bridge-note')).toHaveText('침묵 속의 두 얼굴 <b>거리</b>');
+  await expect(snowCard.locator('.reason')).toBeVisible();
   await expect(snowCard.locator('.match-score')).toHaveText('작품 연결 72/100');
   await expect(snowCard).not.toContainText('% DNA');
   await expect(page.locator('.rec-open').filter({hasText:'기생충'}).locator('.match-score')).toHaveCount(0);

@@ -21,8 +21,8 @@ async function exchangeGoogleCallback(){
 }
 async function loadAuthConfig(){if(authConfig)return authConfig;const response=await nativeFetch('/api/auth-config',{headers:{accept:'application/json'}});if(!response.ok)throw new Error('로그인 설정을 불러오지 못했습니다.');authConfig=await response.json();return authConfig}
 function sameAuthFamily(a,b){return Boolean(a?.family&&a.family===b?.family)}
-// A shared storage change across accounts must discard the old in-memory deck
-// and archive. Rotating credentials within the same login is not a switch.
+// @internal A shared storage change across accounts must discard the old in-memory deck
+// @internal and archive. Rotating credentials within the same login is not a switch.
 function syncStoredAuth(){
   const stored=readStoredAuth();
   if(stored?.access_token===authSession?.access_token)return;
@@ -44,7 +44,7 @@ async function refreshAuthSession(){
     if(authSession!==prior)return sameAuthFamily(authSession,prior)?authSession:null;
     const response=await nativeFetch(`${config.supabaseUrl}/auth/v1/token?grant_type=refresh_token`,{method:'POST',headers:{apikey:config.publishableKey,'content-type':'application/json'},body:JSON.stringify({refresh_token:prior.refresh_token})});
     const data=response.ok?await response.json():null;
-    // A refresh started before logout must not revive or overwrite that login.
+    // @internal A refresh started before logout must not revive or overwrite that login.
     if(authSession!==prior)return sameAuthFamily(authSession,prior)?authSession:null;
     if(readStoredAuth()?.access_token!==prior.access_token){
       syncStoredAuth();
@@ -102,7 +102,7 @@ async function signOut(){
   writeStoredAuth(null);
   clearLocalAccount();
   renderWork();
-  // The remote revoke may be slow or unavailable; local privacy does not wait.
+  // @internal The remote revoke may be slow or unavailable; local privacy does not wait.
   if(token)try{
     const config=await loadAuthConfig();
     await nativeFetch(`${config.supabaseUrl}/auth/v1/logout`,{method:'POST',keepalive:true,headers:{apikey:config.publishableKey,authorization:`Bearer ${token}`}});

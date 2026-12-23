@@ -19,6 +19,27 @@ const byEdition=(title,year)=>{
 function offline(t){
   t.mock.method(globalThis,'fetch',async()=>Response.json({error:'offline'},{status:503}));
 }
+test('Dune connects desert politics, ecology and heroic power across editions without leaking to namesakes',async t=>{
+  offline(t);
+  const novel=byEdition('듄',1965);
+  const seen=new Map();
+  for(const [i,work] of [novel,byEdition('듄',2021),byEdition('듄',1984)].entries()){
+    for(const mode of ['deep','story','visual','idea']){
+      const trio=await readDeck('10.90.0.'+i,work,mode);
+      assert.equal(new Set(trio.map(w=>w.reason)).size,3);
+      for(const item of trio){
+        assert.notEqual(item.title,'위플래쉬');
+        assert.notEqual(item.mediaType,work.mediaType);
+        if(item.connectionBasis==='scene')seen.set(item.title,item.reason);
+      }
+    }
+  }
+  for(const [title,keyword] of [['아라비아의 로렌스',/구원자/],['은하영웅전설',/역사/],['어둠의 왼손',/얼음/],['바람계곡의 나우시카',/왕충/]]){
+    assert.match(seen.get(title),keyword);
+  }
+  const other=await readDeck('10.90.0.9',{...novel,year:1999},'deep');
+  assert.ok(other.every(w=>w.connectionBasis!=='scene'));
+});
 async function readDeck(reader,work,tab,{shown=[],recent=[],exposed=[]}={}){
   const discovery=tab==='discovery';
   const response=await worker.fetch(new Request('https://site.test/api/recommendations',{

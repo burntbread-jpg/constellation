@@ -1,7 +1,7 @@
-const CACHE='taste-constellation-shell-v127';
+const CACHE='taste-constellation-shell-v128';
 const CACHE_PREFIX='taste-constellation-shell-';
 const OFFLINE_DOCUMENTS=new Map([['/','/index.html'],['/index.html','/index.html'],['/privacy.html','/privacy.html']]);
-const SHELL=['/','/index.html','/privacy.html','/styles.css?v=3','/live-search.css','/archive.css?v=53','/constellation-map.css?v=1','/archive-portability.js?v=1','/pwa.css?v=45','/accessibility.css?v=45','/metadata.css?v=84','/ai-ab.css?v=1','/poster-nebula.css?v=4','/app.js?v=127','/ai-ab.js?v=9','/taste-note.css?v=1','/search-catalog.json?v=3','/manifest.webmanifest','/icon.svg','/icon-192.png','/icon-512.png'];
+const SHELL=['/','/index.html','/privacy.html','/styles.css?v=3','/live-search.css','/archive.css?v=54','/constellation-map.css?v=1','/archive-portability.js?v=1','/pwa.css?v=45','/accessibility.css?v=45','/metadata.css?v=84','/ai-ab.css?v=1','/poster-nebula.css?v=4','/app.js?v=128','/ai-ab.js?v=9','/taste-note.css?v=1','/search-catalog.json?v=3','/manifest.webmanifest','/icon.svg','/icon-192.png','/icon-512.png'];
 
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting()));
