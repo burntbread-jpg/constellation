@@ -1,0 +1,393 @@
+[
+  {
+    "title": "SIGNALIS",
+    "year": 2022,
+    "mediaType": "GAME",
+    "sources": [
+      {
+        "url": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+        "label": "rose-engine 개발사 프레스킷",
+        "anchor": "Description, Features, History: Elster searches for missing crew; alien memories; top-down, first-person and pixel art"
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "기억과 단서",
+        "text": "추락한 우주선의 레플리카 엘스터는 실종된 동료를 찾아 지하 시설로 내려가고 자기 것이 아닌 과거의 기억을 마주한다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "불안과 상실",
+        "text": "동료를 찾는 마음과 주인 없는 기억이 겹치며 무엇을 잃었는지도 알 수 없는 불안이 남는다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "정체성과 기억",
+        "text": "자신의 과거인지 알 수 없는 기억이 엘스터의 탐색에 끼어든다. 정체성은 경험한 기억에 있는가, 기억을 의심하는 판단에 있는가?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "시점과 화면 구성",
+        "text": "위에서 내려다보는 탐색과 세밀한 1인칭 퍼즐 화면을 교차하고 저폴리곤 모델과 2D 스프라이트로 픽셀 애니메이션을 만든다.",
+        "src": 0,
+        "kind": "observed"
+      }
+    }
+  },
+  {
+    "title": "오징어 게임",
+    "year": 2021,
+    "mediaType": "TV",
+    "sources": [
+      {
+        "url": "https://www.netflix.com/title/81040344",
+        "label": "Netflix 1시즌 회차 소개",
+        "anchor": "Episodes 1–2: Gi-hun joins for cash and players vote whether to stay; outside life remains harsh"
+      },
+      {
+        "url": "https://www.netflix.com/tudum/articles/squid-game-honeycomb-candy-maker",
+        "label": "Netflix 제작진 인터뷰",
+        "anchor": "Designer Chae describes clouds hand-drawn on wall with crayons"
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "선택과 대가",
+        "text": "생활고에 시달리던 기훈은 상금에 이끌려 놀이에 참가한다. 첫 경기 뒤 참가자들은 게임을 계속할지 투표하지만 바깥의 생활도 가혹하다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "낯익음 속 공포",
+        "text": "어린이 놀이의 즐거움이 죽음의 위험으로 뒤집히며 안전했던 기억마저 섬뜩해진다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "생존과 자율성",
+        "text": "참가자들은 투표로 퇴장할 수 있지만 바깥에서는 경제적 곤경을 마주한다. 생존 자원이 부족한 상황에서 이 선택은 얼마나 자유로운가?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "색채와 미술",
+        "text": "달고나 경기 세트의 벽에 구름을 크레용으로 직접 그려 어린이 놀이터의 분위기를 구현한다.",
+        "src": 1,
+        "kind": "observed"
+      }
+    }
+  },
+  {
+    "title": "에이리언: 어스",
+    "year": 2025,
+    "mediaType": "TV",
+    "sources": [
+      {
+        "url": "https://www.fxnetworks.com/shows/alien-earth/podcast/episode-3",
+        "label": "FX 공식 제작진 팟캐스트",
+        "anchor": "Hermit's difficulty recognizing sister within Hybrid; products have will, corporate machinations split family"
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "가족과 신체 변화",
+        "text": "웬디와 오빠는 기업의 개입으로 헤어졌다 다시 만나지만 오빠는 하이브리드 신체 속의 동생을 알아보기 어려워한다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "낯섦과 애착",
+        "text": "동생을 만나도 새 신체에서 그 사람을 알아보기 어렵기에 재회의 기쁨과 이질감이 뒤섞인다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "자율성과 소유",
+        "text": "기업이 만든 하이브리드가 자신의 의지를 드러낼 때 그 존재는 기업의 상품인가, 스스로 판단할 권리를 가진 사람인가?",
+        "src": 0,
+        "kind": "inference"
+      }
+    }
+  },
+  {
+    "title": "작은 아씨들",
+    "year": 2022,
+    "mediaType": "TV",
+    "sources": [
+      {
+        "url": "https://www.netflix.com/kr-en/title/81610895",
+        "label": "Netflix 작품 소개",
+        "anchor": "Three cash-strapped sisters embroiled in a conspiracy involving wealthy powerful people"
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "가족과 권력",
+        "text": "가난하고 서로에게 의지하는 세 자매가 부유한 권력층의 음모에 말려들며 생계 문제가 가족의 안전과 맞물린다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "친밀함과 불안",
+        "text": "서로밖에 의지할 곳이 없는 자매가 권력자의 비밀에 얽히며 가까운 사람을 보호하고 싶지만 그럴 힘이 부족한 불안을 낳는다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "부와 가족",
+        "text": "자매가 돈이 부족한 상황에서 막대한 부를 가진 이들의 음모와 맞닥뜨린다. 경제적 안전을 얻기 위해 가족의 안전을 얼마나 걸 수 있는가?",
+        "src": 0,
+        "kind": "inference"
+      }
+    }
+  },
+  {
+    "title": "백년의 고독",
+    "year": 2024,
+    "mediaType": "TV",
+    "sources": [
+      {
+        "url": "https://www.netflix.com/tudum/articles/one-hundred-years-of-solitude-release-date-news-cast-trailer",
+        "label": "Netflix Tudum 시리즈 소개",
+        "anchor": "Part 1: cousins opposed by parents establish Macondo; descendants face war, impossible love and curse"
+      },
+      {
+        "url": "https://about.netflix.com/en/news/one-hundred-years-of-solitude-contributed-over-225-billion-colombian-pesos",
+        "label": "Netflix 제작 기록",
+        "anchor": "Macondo physically built in Colombia by Colombian workers"
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "떠남과 정착",
+        "text": "호세 아르카디오와 우르술라는 가족의 반대를 무릅쓰고 결혼해 마콘도를 세운다. 그러나 새 공동체에서도 후손들은 전쟁과 이루기 어려운 사랑에 시달린다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "향수와 숙명",
+        "text": "강가에 새 마을을 세운 희망과 대를 이어 반복되는 고난 사이에서 오래된 가족사를 되돌아보는 씁쓸한 그리움이 남는다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "자유와 숙명",
+        "text": "부부는 집안의 반대를 벗어나 새 터전을 택하지만 후손들은 저주와 역사에 묶인다. 새로운 사회를 만드는 일이 과거에서 벗어나는 길이 되는가?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "공간과 세트",
+        "text": "상상의 마콘도를 콜롬비아 현지에 실제 세트로 지어 배우가 오갈 수 있는 물리적 공간으로 구현했다.",
+        "src": 1,
+        "kind": "observed"
+      }
+    }
+  },
+  {
+    "title": "기생수: 더 그레이",
+    "year": 2024,
+    "mediaType": "TV",
+    "sources": [
+      {
+        "url": "https://www.netflix.com/tudum/articles/parasyte-the-gray-release-date-news",
+        "label": "Netflix Tudum 출연자·감독 인터뷰",
+        "anchor": "Su-in saved by parasite after accident; after meeting Heidi learns benefits of coexistence"
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "몸과 공존",
+        "text": "사고를 당한 수인은 자신을 살려 준 기생생물 하이디와 한 몸을 공유하게 되고 인간과 기생생물 사이에서 추적을 피해야 한다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "고독에서 신뢰로",
+        "text": "혼자 살아가야 한다고 믿었던 수인이 몸 안의 낯선 존재에게 생명을 빚지면서 연결의 필요를 깨닫는 쓸쓸한 따뜻함이 생긴다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "생존과 타자",
+        "text": "기생생물과 공존한 수인은 혼자라는 자기 인식을 바꾼다. 다른 존재에 생명을 의존하는 순간에도 개인의 독립성을 지킬 수 있을까?",
+        "src": 0,
+        "kind": "inference"
+      }
+    }
+  },
+  {
+    "title": "비하인드 허 아이즈",
+    "year": 2021,
+    "mediaType": "TV",
+    "sources": [
+      {
+        "url": "https://www.netflix.com/kr-en/title/80244630",
+        "label": "Netflix 회차 소개",
+        "anchor": "Louise has affair with psychiatrist boss, befriends wife despite warnings, doubts past"
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "관계와 비밀",
+        "text": "루이즈는 직장 상사 데이비드와 연인이 되면서도 그의 아내 아델과 몰래 가까워진다. 둘의 결혼에 깊숙이 얽히자 과거의 비밀을 조사한다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "애착과 의심",
+        "text": "루이즈는 한 사람의 경고를 들으면서 다른 사람을 믿고 싶어 한다. 친밀한 관계가 확신을 주기는커녕 의심을 키우는 불안이 남는다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "신뢰와 진실",
+        "text": "데이비드와 아델 모두에게 가까워진 루이즈는 어느 쪽의 말을 믿을지 고민한다. 관계를 지키려는 믿음과 확인해야 할 진실이 충돌할 때 무엇을 우선해야 할까?",
+        "src": 0,
+        "kind": "inference"
+      }
+    }
+  },
+  {
+    "title": "올 허 폴트: 그날의 책임",
+    "year": 2025,
+    "mediaType": "TV",
+    "sources": [
+      {
+        "url": "https://www.peacocktv.com/stream-tv/all-her-fault",
+        "label": "Peacock 회차 소개",
+        "anchor": "Marissa arrives at unfamiliar door; press conference collapses; detective faces questionable offer"
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "실종과 추적",
+        "text": "마리사는 첫 놀이 약속을 마친 아들을 데리러 갔지만 낯선 여성이 문을 열고 아이를 모른다고 한다. 수색을 위한 기자회견은 오히려 가족에게 의심을 집중시킨다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "일상의 붕괴",
+        "text": "아이를 맡겼다가 데리러 가는 일상이 실종과 낯선 현관문으로 바뀌고 사람들의 시선까지 의심으로 변하는 공포를 남긴다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "가족 보호와 원칙",
+        "text": "수사관 알카라스는 자신의 도덕적 신념에 어긋나는 제안에 흔들린다. 아이를 찾기 위해 원칙을 어디까지 양보할 수 있을까?",
+        "src": 0,
+        "kind": "inference"
+      }
+    }
+  },
+  {
+    "title": "더 폴리티션",
+    "year": 2019,
+    "mediaType": "TV",
+    "sources": [
+      {
+        "url": "https://www.netflix.com/kr-en/title/80241248",
+        "label": "Netflix 시즌 1 회차 소개",
+        "anchor": "Payton seeks authentic-seeming running mate and courts student uninterested in politics"
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "경쟁과 대가",
+        "text": "학생회장 선거에 경쟁자가 등장하자 페이턴은 자신을 더 진실해 보이게 할 러닝메이트를 찾고 정치에는 관심 없는 학생의 표에도 매달린다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "야망과 풍자",
+        "text": "진실해 보이기 위해 후보를 고르고 정치에 관심 없는 학생까지 공략하는 모습에서 교내 선거가 과장된 권력 게임처럼 우스꽝스러워진다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "진정성과 성공",
+        "text": "페이턴은 사람을 선거 전략의 일부로 삼아 진실해 보이려 한다. 인정받기 위한 진정성의 연출은 실제 진정성과 양립할 수 있을까?",
+        "src": 0,
+        "kind": "inference"
+      }
+    }
+  },
+  {
+    "title": "아마데우스",
+    "year": 2025,
+    "mediaType": "TV",
+    "sources": [
+      {
+        "url": "https://www.sky.com/watch/amadeus",
+        "label": "Sky Original 공식 소개",
+        "anchor": "Joe Barton adaptation: Mozart seeks creative freedom; Salieri's reputation and faith threatened"
+      },
+      {
+        "url": "https://www.sky.com/watch/amadeus/series/99389855-f945-453d-8457-ccd628d6ccce",
+        "label": "Sky 2025 시리즈 페이지",
+        "anchor": "Constanze visits aged Salieri, who tells his story"
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "경쟁과 명성",
+        "text": "스물다섯 모차르트는 빈에서 창작의 자유를 찾지만 살리에리는 그의 천재성을 자신의 명성과 신앙에 대한 위협으로 받아들인다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "경탄과 질투",
+        "text": "살리에리가 동료의 음악적 재능을 알아볼수록 자기 재능과 신앙을 의심하게 되어 감탄과 질투가 분리되지 않는 씁쓸함이 생긴다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "예술과 명성",
+        "text": "타고난 재능을 신의 선물로 보면서도 그 선물이 타인에게 주어졌다는 사실에 상처받는 살리에리. 예술의 위대함을 사랑하면서 자신의 성공을 내려놓을 수 있을까?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "시간과 서술",
+        "text": "콘스탄체가 나이 든 살리에리를 찾아 과거 이야기를 듣는 회상 구도로 두 작곡가의 경쟁을 보여준다.",
+        "src": 1,
+        "kind": "observed"
+      }
+    }
+  },
+  {
+    "title": "작은 아씨들",
+    "year": 2017,
+    "mediaType": "TV",
+    "sources": [
+      {
+        "url": "https://www.pbs.org/wgbh/masterpiece/shows/little-women/episodes/s2018-e1/",
+        "label": "PBS BBC 공동제작판 1회 대본",
+        "anchor": "Girls await news of military father; Jo wants to publish writing; mother goes to father"
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "가족과 자립",
+        "text": "전쟁터에 간 아버지의 소식을 기다리는 네 자매 중 조는 자신이 쓴 글을 출판하고 싶어 하고 어머니는 아버지 곁으로 가야 하는 상황에 놓인다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "불안 속 온기",
+        "text": "아버지의 생사를 걱정하는 자매가 각자 꿈을 품고 어머니에게 의지하면서 가족 안의 소박하고도 애틋한 온기를 만든다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "자아와 역할",
+        "text": "조는 글을 세상에 내놓고 싶어 하지만 아버지가 전쟁에 나간 집 안의 가족 역할도 감당한다. 가족에 대한 사랑과 독립적인 삶을 동시에 추구할 수 있을까?",
+        "src": 0,
+        "kind": "inference"
+      }
+    }
+  }
+]

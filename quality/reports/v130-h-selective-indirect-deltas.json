@@ -1,0 +1,607 @@
+[
+  {
+    "edition": "ANIME|2014|핑퐁",
+    "mode": "idea",
+    "listChanged": false,
+    "directlyTouchesCorrection": false,
+    "old": [
+      "MANGA|1990|슬램덩크",
+      "MANGA|2013|블루 자이언트",
+      "FILM|2016|치하야후루 하편"
+    ],
+    "next": [
+      "MANGA|1990|슬램덩크",
+      "MANGA|2013|블루 자이언트",
+      "FILM|2016|치하야후루 하편"
+    ],
+    "diffs": [
+      {
+        "to": "블루 자이언트",
+        "field": "similarity",
+        "before": 0.7833,
+        "after": 0.7838
+      },
+      {
+        "to": "치하야후루 하편",
+        "field": "similarity",
+        "before": 0.7833,
+        "after": 0.7838
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|2014|핑퐁",
+    "mode": "discovery",
+    "listChanged": false,
+    "directlyTouchesCorrection": false,
+    "old": [
+      "MANGA|1990|슬램덩크",
+      "FILM|2018|치하야후루 무스비",
+      "TV|2025|아마데우스"
+    ],
+    "next": [
+      "MANGA|1990|슬램덩크",
+      "FILM|2018|치하야후루 무스비",
+      "TV|2025|아마데우스"
+    ],
+    "diffs": [
+      {
+        "to": "치하야후루 무스비",
+        "field": "similarity",
+        "before": 0.787,
+        "after": 0.7884
+      },
+      {
+        "to": "아마데우스",
+        "field": "similarity",
+        "before": 0.787,
+        "after": 0.7884
+      }
+    ]
+  },
+  {
+    "edition": "MANGA|1990|슬램덩크",
+    "mode": "idea",
+    "listChanged": false,
+    "directlyTouchesCorrection": false,
+    "old": [
+      "ANIME|2014|핑퐁",
+      "FILM|2018|치하야후루 무스비",
+      "ANIME|2023|블루 자이언트"
+    ],
+    "next": [
+      "ANIME|2014|핑퐁",
+      "FILM|2018|치하야후루 무스비",
+      "ANIME|2023|블루 자이언트"
+    ],
+    "diffs": [
+      {
+        "to": "치하야후루 무스비",
+        "field": "similarity",
+        "before": 0.7833,
+        "after": 0.7838
+      },
+      {
+        "to": "블루 자이언트",
+        "field": "similarity",
+        "before": 0.7833,
+        "after": 0.7838
+      }
+    ]
+  },
+  {
+    "edition": "MANGA|1990|슬램덩크",
+    "mode": "discovery",
+    "listChanged": false,
+    "directlyTouchesCorrection": false,
+    "old": [
+      "ANIME|2014|핑퐁",
+      "FILM|2015|엔드게임",
+      "FILM|2016|치하야후루 하편"
+    ],
+    "next": [
+      "ANIME|2014|핑퐁",
+      "FILM|2015|엔드게임",
+      "FILM|2016|치하야후루 하편"
+    ],
+    "diffs": [
+      {
+        "to": "치하야후루 하편",
+        "field": "similarity",
+        "before": 0.7833,
+        "after": 0.7838
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|2008|강철의 라인배럴",
+    "mode": "discovery",
+    "listChanged": false,
+    "directlyTouchesCorrection": false,
+    "old": [
+      "FILM|2017|강철의 연금술사",
+      "MANGA|2019|마블 스튜디오 어벤저스: 엔드게임 프렐류드",
+      "BOOK|2009|Synecdoche, New York"
+    ],
+    "next": [
+      "FILM|2017|강철의 연금술사",
+      "MANGA|2019|마블 스튜디오 어벤저스: 엔드게임 프렐류드",
+      "BOOK|2009|Synecdoche, New York"
+    ],
+    "diffs": [
+      {
+        "to": "Synecdoche, New York",
+        "field": "similarity",
+        "before": 0.787,
+        "after": 0.7884
+      }
+    ]
+  },
+  {
+    "edition": "FILM|2016|치하야후루 하편",
+    "mode": "idea",
+    "listChanged": false,
+    "directlyTouchesCorrection": false,
+    "old": [
+      "ANIME|2014|핑퐁",
+      "MANGA|2013|블루 자이언트",
+      "ANIME|1992|붉은 돼지"
+    ],
+    "next": [
+      "ANIME|2014|핑퐁",
+      "MANGA|2013|블루 자이언트",
+      "ANIME|1992|붉은 돼지"
+    ],
+    "diffs": [
+      {
+        "to": "붉은 돼지",
+        "field": "similarity",
+        "before": 0.7833,
+        "after": 0.7838
+      }
+    ]
+  },
+  {
+    "edition": "FILM|2015|눈길",
+    "mode": "mood",
+    "listChanged": false,
+    "directlyTouchesCorrection": false,
+    "old": [
+      "ANIME|2009|썸머 워즈",
+      "FILM|2003|매트릭스 3: 레볼루션",
+      "FILM|1994|쇼생크 탈출"
+    ],
+    "next": [
+      "ANIME|2009|썸머 워즈",
+      "FILM|2003|매트릭스 3: 레볼루션",
+      "FILM|1994|쇼생크 탈출"
+    ],
+    "diffs": [
+      {
+        "to": "썸머 워즈",
+        "field": "similarity",
+        "before": 0.7905,
+        "after": 0.7929
+      },
+      {
+        "to": "매트릭스 3: 레볼루션",
+        "field": "similarity",
+        "before": 0.7905,
+        "after": 0.7929
+      },
+      {
+        "to": "쇼생크 탈출",
+        "field": "similarity",
+        "before": 0.7905,
+        "after": 0.7929
+      }
+    ]
+  },
+  {
+    "edition": "FILM|2015|눈길",
+    "mode": "discovery",
+    "listChanged": false,
+    "directlyTouchesCorrection": false,
+    "old": [
+      "TV|2016|디스 이즈 어스",
+      "ANIME|2009|썸머 워즈",
+      "ANIME|2001|천년여우"
+    ],
+    "next": [
+      "TV|2016|디스 이즈 어스",
+      "ANIME|2009|썸머 워즈",
+      "ANIME|2001|천년여우"
+    ],
+    "diffs": [
+      {
+        "to": "썸머 워즈",
+        "field": "similarity",
+        "before": 0.7905,
+        "after": 0.7929
+      }
+    ]
+  },
+  {
+    "edition": "MANGA|2021|블루 자이언트 슈프림",
+    "mode": "idea",
+    "listChanged": false,
+    "directlyTouchesCorrection": false,
+    "old": [
+      "FILM|2016|치하야후루 상편",
+      "FILM|2016|치하야후루 하편",
+      "ANIME|1992|붉은 돼지"
+    ],
+    "next": [
+      "FILM|2016|치하야후루 상편",
+      "FILM|2016|치하야후루 하편",
+      "ANIME|1992|붉은 돼지"
+    ],
+    "diffs": [
+      {
+        "to": "붉은 돼지",
+        "field": "similarity",
+        "before": 0.7833,
+        "after": 0.7838
+      }
+    ]
+  },
+  {
+    "edition": "MANGA|1991|유리 가면",
+    "mode": "discovery",
+    "listChanged": false,
+    "directlyTouchesCorrection": false,
+    "old": [
+      "FILM|1984|아마데우스",
+      "FILM|1997|가타카",
+      "ANIME|2008|강철의 라인배럴"
+    ],
+    "next": [
+      "FILM|1984|아마데우스",
+      "FILM|1997|가타카",
+      "ANIME|2008|강철의 라인배럴"
+    ],
+    "diffs": [
+      {
+        "to": "가타카",
+        "field": "similarity",
+        "before": 0.787,
+        "after": 0.7884
+      },
+      {
+        "to": "강철의 라인배럴",
+        "field": "similarity",
+        "before": 0.787,
+        "after": 0.7884
+      }
+    ]
+  },
+  {
+    "edition": "FILM|2017|눈길",
+    "mode": "idea",
+    "listChanged": false,
+    "directlyTouchesCorrection": false,
+    "old": [
+      "FILM|1997|가타카",
+      "FILM|2019|기생충",
+      "BOOK|2017|파친코"
+    ],
+    "next": [
+      "FILM|1997|가타카",
+      "FILM|2019|기생충",
+      "BOOK|2017|파친코"
+    ],
+    "diffs": [
+      {
+        "to": "가타카",
+        "field": "similarity",
+        "before": 0.7905,
+        "after": 0.7929
+      },
+      {
+        "to": "기생충",
+        "field": "similarity",
+        "before": 0.7905,
+        "after": 0.7929
+      },
+      {
+        "to": "파친코",
+        "field": "similarity",
+        "before": 0.7905,
+        "after": 0.7929
+      }
+    ]
+  },
+  {
+    "edition": "MANGA|2013|블루 자이언트",
+    "mode": "idea",
+    "listChanged": false,
+    "directlyTouchesCorrection": false,
+    "old": [
+      "ANIME|2014|핑퐁",
+      "FILM|2016|치하야후루 상편",
+      "FILM|2018|치하야후루 무스비"
+    ],
+    "next": [
+      "ANIME|2014|핑퐁",
+      "FILM|2016|치하야후루 상편",
+      "FILM|2018|치하야후루 무스비"
+    ],
+    "diffs": [
+      {
+        "to": "핑퐁",
+        "field": "similarity",
+        "before": 0.7833,
+        "after": 0.7838
+      }
+    ]
+  },
+  {
+    "edition": "MANGA|2013|블루 자이언트",
+    "mode": "discovery",
+    "listChanged": false,
+    "directlyTouchesCorrection": false,
+    "old": [
+      "FILM|2015|엔드게임",
+      "ANIME|2014|핑퐁",
+      "ANIME|2025|극장판 도라에몽: 진구의 그림이야기"
+    ],
+    "next": [
+      "FILM|2015|엔드게임",
+      "ANIME|2014|핑퐁",
+      "ANIME|2025|극장판 도라에몽: 진구의 그림이야기"
+    ],
+    "diffs": [
+      {
+        "to": "핑퐁",
+        "field": "similarity",
+        "before": 0.7833,
+        "after": 0.7838
+      }
+    ]
+  },
+  {
+    "edition": "FILM|2016|치하야후루 상편",
+    "mode": "idea",
+    "listChanged": false,
+    "directlyTouchesCorrection": false,
+    "old": [
+      "MANGA|2013|블루 자이언트",
+      "ANIME|2014|핑퐁",
+      "ANIME|1992|붉은 돼지"
+    ],
+    "next": [
+      "MANGA|2013|블루 자이언트",
+      "ANIME|2014|핑퐁",
+      "ANIME|1992|붉은 돼지"
+    ],
+    "diffs": [
+      {
+        "to": "핑퐁",
+        "field": "similarity",
+        "before": 0.7833,
+        "after": 0.7838
+      },
+      {
+        "to": "붉은 돼지",
+        "field": "similarity",
+        "before": 0.7833,
+        "after": 0.7838
+      }
+    ]
+  },
+  {
+    "edition": "FILM|2016|치하야후루 상편",
+    "mode": "discovery",
+    "listChanged": false,
+    "directlyTouchesCorrection": false,
+    "old": [
+      "ANIME|2014|핑퐁",
+      "ANIME|2006|톱을 노려라! 건버스터 극장판",
+      "MANGA|2013|블루 자이언트"
+    ],
+    "next": [
+      "ANIME|2014|핑퐁",
+      "ANIME|2006|톱을 노려라! 건버스터 극장판",
+      "MANGA|2013|블루 자이언트"
+    ],
+    "diffs": [
+      {
+        "to": "핑퐁",
+        "field": "similarity",
+        "before": 0.7833,
+        "after": 0.7838
+      }
+    ]
+  },
+  {
+    "edition": "FILM|2011|Everything, Everywhere, All the Time",
+    "mode": "idea",
+    "listChanged": false,
+    "directlyTouchesCorrection": false,
+    "old": [
+      "MANGA|1990|슬램덩크",
+      "MANGA|2013|블루 자이언트",
+      "ANIME|1992|붉은 돼지"
+    ],
+    "next": [
+      "MANGA|1990|슬램덩크",
+      "MANGA|2013|블루 자이언트",
+      "ANIME|1992|붉은 돼지"
+    ],
+    "diffs": [
+      {
+        "to": "슬램덩크",
+        "field": "similarity",
+        "before": 0.7833,
+        "after": 0.7838
+      },
+      {
+        "to": "블루 자이언트",
+        "field": "similarity",
+        "before": 0.7833,
+        "after": 0.7838
+      },
+      {
+        "to": "붉은 돼지",
+        "field": "similarity",
+        "before": 0.7833,
+        "after": 0.7838
+      }
+    ]
+  },
+  {
+    "edition": "MANGA|2008|바쿠만",
+    "mode": "mood",
+    "listChanged": false,
+    "directlyTouchesCorrection": false,
+    "old": [
+      "ANIME|2014|바라카몬",
+      "FILM|2024|인사이드 아웃 2",
+      "BOOK|2009|Synecdoche, New York"
+    ],
+    "next": [
+      "ANIME|2014|바라카몬",
+      "FILM|2024|인사이드 아웃 2",
+      "BOOK|2009|Synecdoche, New York"
+    ],
+    "diffs": [
+      {
+        "to": "Synecdoche, New York",
+        "field": "similarity",
+        "before": 0.787,
+        "after": 0.7884
+      }
+    ]
+  },
+  {
+    "edition": "MANGA|2008|바쿠만",
+    "mode": "discovery",
+    "listChanged": true,
+    "directlyTouchesCorrection": false,
+    "old": [
+      "BOOK|2013|향수 그리고 향기",
+      "FILM|2016|치하야후루 상편",
+      "TV|2022|상점가의 피아니스트"
+    ],
+    "next": [
+      "ANIME|2014|시로바코",
+      "BOOK|2013|향수 그리고 향기",
+      "TV|2022|상점가의 피아니스트"
+    ],
+    "diffs": []
+  },
+  {
+    "edition": "ANIME|1992|붉은 돼지",
+    "mode": "idea",
+    "listChanged": false,
+    "directlyTouchesCorrection": false,
+    "old": [
+      "MANGA|2013|블루 자이언트",
+      "FILM|2018|치하야후루 무스비",
+      "MANGA|1990|슬램덩크"
+    ],
+    "next": [
+      "MANGA|2013|블루 자이언트",
+      "FILM|2018|치하야후루 무스비",
+      "MANGA|1990|슬램덩크"
+    ],
+    "diffs": [
+      {
+        "to": "블루 자이언트",
+        "field": "similarity",
+        "before": 0.7833,
+        "after": 0.7838
+      },
+      {
+        "to": "치하야후루 무스비",
+        "field": "similarity",
+        "before": 0.7833,
+        "after": 0.7838
+      },
+      {
+        "to": "슬램덩크",
+        "field": "similarity",
+        "before": 0.7833,
+        "after": 0.7838
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|1992|붉은 돼지",
+    "mode": "discovery",
+    "listChanged": false,
+    "directlyTouchesCorrection": false,
+    "old": [
+      "TV|2021|오징어 게임",
+      "MANGA|2013|블루 자이언트",
+      "FILM|2021|드라이브 마이 카"
+    ],
+    "next": [
+      "TV|2021|오징어 게임",
+      "MANGA|2013|블루 자이언트",
+      "FILM|2021|드라이브 마이 카"
+    ],
+    "diffs": [
+      {
+        "to": "블루 자이언트",
+        "field": "similarity",
+        "before": 0.7833,
+        "after": 0.7838
+      }
+    ]
+  },
+  {
+    "edition": "MANGA|2012|하이큐!!",
+    "mode": "idea",
+    "listChanged": false,
+    "directlyTouchesCorrection": false,
+    "old": [
+      "FILM|2018|치하야후루 무스비",
+      "FILM|2016|치하야후루 상편",
+      "ANIME|1992|붉은 돼지"
+    ],
+    "next": [
+      "FILM|2018|치하야후루 무스비",
+      "FILM|2016|치하야후루 상편",
+      "ANIME|1992|붉은 돼지"
+    ],
+    "diffs": [
+      {
+        "to": "붉은 돼지",
+        "field": "similarity",
+        "before": 0.7833,
+        "after": 0.7838
+      }
+    ]
+  },
+  {
+    "edition": "MANGA|2012|하이큐!!",
+    "mode": "discovery",
+    "listChanged": false,
+    "directlyTouchesCorrection": false,
+    "old": [
+      "ANIME|2014|핑퐁",
+      "FILM|2011|Everything, Everywhere, All the Time",
+      "ANIME|1992|붉은 돼지"
+    ],
+    "next": [
+      "ANIME|2014|핑퐁",
+      "FILM|2011|Everything, Everywhere, All the Time",
+      "ANIME|1992|붉은 돼지"
+    ],
+    "diffs": [
+      {
+        "to": "Everything, Everywhere, All the Time",
+        "field": "similarity",
+        "before": 0.7833,
+        "after": 0.7838
+      },
+      {
+        "to": "붉은 돼지",
+        "field": "similarity",
+        "before": 0.7833,
+        "after": 0.7838
+      }
+    ]
+  }
+]

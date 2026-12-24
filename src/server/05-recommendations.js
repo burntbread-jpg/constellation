@@ -1,4 +1,4 @@
-const RECOMMENDATION_CACHE_VERSION='v5';
+const RECOMMENDATION_CACHE_VERSION='v6';
 function recommendationTitleKey(value){return String(value||'').normalize('NFKC').toLowerCase().replace(/[^a-z0-9가-힣]/g,'')}
 function recommendationDedupe(items){
   const unique=[];
@@ -33,7 +33,7 @@ function finishRecommendationWrite(context,job){
   context.waitUntil(job);
 }
 async function recommendationMetricsResponse(data,env,source,mode,context){const items=(data.items||[]).map(item=>({...item,fromMediaType:source.media_type,editorialIntro:editedWork(item)?.editorialIntro||item.editorialIntro}));return json({...data,items})}
-async function trackedRecommendations(request,env,context){let payload={};try{payload=await request.clone().json()}catch{}const response=await recommendationsV5(request,env,context);if(!response.ok)return response;const data=await response.json(),source=normalizeWork(payload.work||{}),mode=recommendationMetricMode(payload.mode);return recommendationMetricsResponse(data,env,source,mode,context)}
+async function trackedRecommendations(request,env,context){let payload={};try{payload=await request.clone().json()}catch{}const response=payload.modePreview==='v130'?await recommendationsPreviewV130(request,env,context):await recommendationsV5(request,env,context);if(!response.ok)return response;const data=await response.json(),source=normalizeWork(payload.work||{}),mode=recommendationMetricMode(payload.mode);return recommendationMetricsResponse(data,env,source,mode,context)}
 async function trackedRecommendationFeedback(request,env){let payload={};try{payload=await request.clone().json()}catch{}const user=await currentUser(request),fromWorkId=String(payload?.fromWorkId||'').slice(0,240),toWorkId=String(payload?.toWorkId||'').slice(0,240),mode=recommendationMetricMode(payload?.mode),value=Number(payload?.value);let previous=[];if(user&&dbReady(env)&&fromWorkId&&toWorkId)try{previous=await supabase(env,`recommendation_feedback?user_id=eq.${encodeURIComponent(user.id)}&from_work_id=eq.${encodeURIComponent(fromWorkId)}&to_work_id=eq.${encodeURIComponent(toWorkId)}&connection_mode=eq.${encodeURIComponent(mode)}&select=value&limit=1`)}catch{}const response=await recommendationFeedbackV2(request,env);if(response.ok&&!previous.some(row=>Number(row.value)===value))await recordRecommendationMetrics(env,[{eventType:value===1?'like':'hide',mode:payload.discovery?'discovery':mode,sourceMediaType:payload?.sourceMediaType,targetMediaType:payload?.targetMediaType}],request);return response}
 async function recommendationSearch(query,env,signal){const settled=await Promise.allSettled([tmdb(query,env,signal),googleBooks(query,env,signal),openLibrary(query,signal),aniList(query,signal)]);return settled.flatMap(result=>result.status==='fulfilled'?result.value:[])}
 const cardKey=cardTitleKey(WORK_REFERENCES.filter(w=>!w.searchOnly));
@@ -202,7 +202,7 @@ function archiveFit(taste,tags,mode){
 async function recommendationStamp(user,source,mode,archiveRows,feedback,taste,sourceAnalysis){
   // Store one opaque freshness stamp on the existing per-user edge. Keeping
   // the PK unchanged avoids creating a new graph edge on every rating edit.
-  const data=['edition-parallels-v7',user.id,source.id,source.title,source.original_title,source.media_type,source.release_year||source.year,mode,
+  const data=['edition-diversity-v129',user.id,source.id,source.title,source.original_title,source.media_type,source.release_year||source.year,mode,
     archiveRows.map(r=>[r.work_id,r.work_json?.title,r.work_json?.original_title,r.rating,r.archive_state]).sort(),
     [...taste.weights].sort(),sourceAnalysis.tags.map(t=>[t.tag,t.category,t.score]),
     feedback.map(f=>[f.from_work_id,f.to_work_id,f.to_work_title_key,f.connection_mode,f.value,f.shared_tags]).sort()];
@@ -227,6 +227,18 @@ function preferenceSignals(rows){
   }
   return {signals,affinity:new Map([...signals].map(([tag,item])=>[tag,item.value]))};
 }
+function relatedObservation(a,b,mode){
+  const left=motifDetails(a),right=motifDetails(b);
+  if(!left||!right)return null;
+  const pairs=[];
+  for(const x of Object.keys(left))for(const y of Object.keys(right)){
+    if(x===y||motifGroups[x][0]!==motifGroups[y][0]||left[x]===right[y])continue;
+    const l=parallels.get(x)?.get(linkIdentity(a)),r=parallels.get(y)?.get(linkIdentity(b));
+    if(l&&l===r)continue;
+    pairs.push({left:x,right:y,tag:motifGroups[x][0],a:l||left[x],b:r||right[y],priority:Number(motifGroups[x][1]===mode)+Number(motifGroups[y][1]===mode)});
+  }
+  return pairs.sort((a,b)=>b.priority-a.priority)[0]||null;
+}
 async function recommendationsV5(request,env,context){let payload;try{payload=await request.json()}catch{return json({error:'JSON 요청 본문이 올바르지 않습니다.'},400)}if(!payload||typeof payload!=='object'||Array.isArray(payload))return json({error:'추천할 작품 정보가 올바르지 않습니다.'},400);const source=normalizeWork(payload.work||{}),mode=['story','mood','idea','visual','deep'].includes(payload.mode)?payload.mode:'deep';if(!source.id||!source.title)return json({error:'추천할 작품 정보가 올바르지 않습니다.'},400);
 const user=await currentUser(request),sourceAnalysis=connectionAnalysis(source,payload.work?.analysis),cacheKey=`${mode}:${RECOMMENDATION_CACHE_VERSION}`,discovery=payload.scope==='discovery';
 let feedback=[],archiveRows=[],cachedRows=[],userPersistence=false;
@@ -250,10 +262,19 @@ for(const row of feedback)if(Number(row.value)<0){
   rejected.add(row.to_work_id);
   if(row.to_work_title_key)rejectedTitleKeys.add(cardKey(row.to_work_title_key));
 }
+// Exposure is ephemeral and bounded. Keep only work titles and public recommendation text.
+const previousReasons=new Map();
+for(const row of (Array.isArray(payload.previousReasons)?payload.previousReasons.slice(-90):[])){
+  if(!Array.isArray(row)||typeof row[0]!=='string'||typeof row[1]!=='string')continue;
+  const k=cardKey(row[0].slice(0,240)), reason=row[1].slice(0,500);
+  if(!k||!reason)continue;
+  if(!previousReasons.has(k))previousReasons.set(k,new Set());
+  previousReasons.get(k).add(reason);
+}
 const keys=(input,limit)=>Array.isArray(input)?input.slice(-limit).filter(t=>typeof t==='string').map(t=>cardKey(t.slice(0,240))).filter(Boolean):[];
 // Repeat exposure is a ranking signal, never a reason to drop a good match in a thin pool.
 // A visit is different: exclude the entire reviewed title, even if its provider ID changes.
-const shown=new Map(),prior=keys(payload.shown,18),exposed=new Set(keys(payload.exposed,30));
+const shown=new Map(),prior=keys(payload.shown,18),exposed=new Set(keys(payload.exposed,90));
 for(const key of prior)shown.set(key,(shown.get(key)||0)+1);
 const visited=new Set([cardKey(source.title),...keys(payload.recent,10)].filter(Boolean));
 const wasVisited=w=>visited.has(cardKey(w.title))||visited.has(cardKey(w.originalTitle));
@@ -265,7 +286,7 @@ for(const candidate of publicCandidates)if(rejected.has(candidate.id))rejectedTi
 const taste=archiveTaste(archiveRows,affinity);
 const diagnostics={excludedSaved:archiveRows.length,rejected:rejected.size,preferenceTags:affinity.size,globalFeedbackSignals:feedback.length,
   archiveSignals:taste.count,archivePreferenceTags:taste.weights.size,dimensions:LEXICON.length};
-const stamp=userPersistence&&!discovery&&!shown.size&&!exposed.size&&!keys(payload.recent,10).length
+const stamp=userPersistence&&!discovery&&!shown.size&&!exposed.size&&!previousReasons.size&&!keys(payload.recent,10).length
   ?await recommendationStamp(user,source,mode,archiveRows,feedback,taste,sourceAnalysis):null;
 const feedbackValue=item=>Math.max(-.12,Math.min(.12,(item.sharedTags||[]).reduce((sum,tag)=>sum+(affinity.get(tag)||0)*.025,0)));
 const present=(item,match)=>({...item,...(match?{archiveMatch:match}:{}),personalization:Number((feedbackValue(item)+(match?.boost||0)).toFixed(4))});
@@ -314,37 +335,51 @@ const rank=pool=>pool
       const readings=parallels.get(motif[1]);
       if(reviewed===false||(!reviewed&&readings.get(a)===readings.get(b)))return null;
     }
+    // Corroborate a broader connection with two edition-specific observations
+    // on the SAME theme. Never invent an event from a shared genre.
+    const related=!direct&&!motif?relatedObservation(source,normalized,mode):null;
+    if(editionLinks.get(editionLinkKey(linkIdentity(source),linkIdentity(normalized)))===false)return null;
     const scene=direct||motif;
     if(supported.length)shared.splice(0,shared.length,...supported);
+    if(related&&!shared.some(t=>t.tag===related.tag))shared.unshift({tag:related.tag});
     if(scene&&!shared.length)shared.push({tag:scene[3]||motif?.[3]||'공통 장면'});
     if(motif&&sourceSupport.has(motif[3])&&!shared.some(t=>t.tag===motif[3]))shared.unshift({tag:motif[3]});
     // A reviewed story link should not automatically dominate visual or mood results.
     const sceneWeight=direct ? (direct[0]===mode ? .72 : mode==='deep' ? .55 : .29) : motif ? (motif[0]===mode ? .43 : .33) : 0;
-    const similarity=vectorScore+(1-vectorScore)*sceneWeight;
+    const similarity=vectorScore+(1-vectorScore)*(sceneWeight||(related?.32:0));
     const focus=axis?Math.min(2,analysis.tags.filter(t=>t.score>.5&&t.category===axis).length)*.13:0;
     const tieBreak=(stableHash([sourceTitle,mode,work.title].join('|'))%100)*.0007;
-    // Prefer a reviewed comparison among close matches. Keep the DNA percentage,
-    // the mode-specific scene bonus and the cost of repeating a card independent.
-    const comparison=scene&&pairLine(source,normalized);
-    const comparisonBonus=comparison&&(mode==='deep'||scene[0]===mode) ? .12 : comparison ? .045 : 0;
-    const sceneBoost=sceneWeight*.8+(direct ? .15 : 0)+(axis&&supported.some(t=>t.category===axis) ? .14 : 0)+comparisonBonus;
+    // Score documented overlap, not the presence, length, or polish of a pair line.
+    const sceneBoost=sceneWeight*.8+(direct ? .15 : 0)+(axis&&supported.some(t=>t.category===axis) ? .14 : 0);
     const relevance=sceneBoost+Math.min(3,shared.length)*.07+focus+tieBreak+(mode==='deep'?Math.min(2,supported.length)*.08:0)-(supported.length||scene?0:.35);
     const key=cardKey(work.title),times=shown.get(key)||0;
     const repeatCost=times ? Math.min(1.1,.55+times*.25) : exposed.has(key) ? .28 : 0;
     const evidence=taste.weights.size&&similarity>=.32&&shared.length
       ?[...targetSupport]:[];
     const match=archiveFit(taste,evidence,mode);
-    return{work,shared,scene,motif,pgSimilarity,repeatCost,match,evidence,similarity:Math.max(.2,similarity),score:similarity+(crossMedia?.16:0)+(mode==='deep'&&crossMedia?.06:0)+metadataBonus+feedbackBoost+relevance+recognitionBoost(work)*.52+(match?.boost||0)*2-repeatCost};
+    return{work,shared,scene,motif,related,overallSimilarity,supportedCount:supported.length,pgSimilarity,repeatCost,match,evidence,similarity:Math.max(.2,similarity),score:similarity+(crossMedia?.16:0)+(mode==='deep'&&crossMedia?.06:0)+metadataBonus+feedbackBoost+relevance+recognitionBoost(work)*.52+(match?.boost||0)*2-repeatCost};
   }).filter(Boolean).sort((a,b)=>b.score-a.score);
 
 const localCandidates=[...PREFERRED_LITERARY_BOOKS,...catalog,...PUBLIC_FALLBACK_CATALOG];
 let ranked=rank(catalog.length?connectionPool(localCandidates):publicCandidates);
 const relevant=item=>item.similarity>=.32&&item.shared.length;
 const cross=item=>item.work.mediaType!==source.media_type;
-const matches=ranked.filter(item=>cross(item)&&relevant(item));
-const detailed=matches.filter(item=>item.scene);
-const qualified=new Set(detailed.map(item=>cardKey(item.work.title))).size>=3 ? detailed : matches;
-let chosen=diverseRecommendations(qualified,3,source.media_type,mode);
+// First qualify by content, not by whether someone has already written prose.
+const linkedEnough=x=>relevant(x)&&(x.scene||x.supportedCount>=2||x.supportedCount>=1&&x.similarity>=.42);
+const select=(candidates)=>{
+  const fresh=x=>!shown.has(cardKey(x.work.title))&&!exposed.has(cardKey(x.work.title));
+  const typed=candidates.filter(x=>relevant(x)&&(x.scene||x.related));
+  const trusted=typed.length||motifDetails(source)?typed:candidates.filter(linkedEnough);
+  const sorted=[...trusted].sort((a,b)=>Number(Boolean(b.scene))-Number(Boolean(a.scene))||b.overallSimilarity-a.overallSimilarity||cardKey(a.work.title).localeCompare(cardKey(b.work.title)));
+  const reserves=!discovery&&(shown.size||exposed.size)?new Set(sorted.filter(x=>fresh(x)&&!hasWorkRecognition(x.work)&&cross(x)).slice(0,3)):new Set();
+  const unreserved=trusted.filter(x=>!reserves.has(x));
+  const pool=unreserved.filter(x=>fresh(x)).length>=3?unreserved:trusted;
+  const unique=list=>new Set(list.map(x=>cardKey(x.work.title))).size;
+  const unseen=pool.filter(fresh),crossFresh=unseen.filter(cross);
+  const eligible=unique(crossFresh)>=3?crossFresh:unique(unseen)>=3?unseen:pool;
+  return diverseRecommendations(eligible.map(x=>({...x,score:x.score+(fresh(x)?6:0)})),3,source.media_type,mode);
+};
+let chosen=select(ranked);
 const catalogFirst=chosen.length===3&&new Set(chosen.map(item=>item.work.mediaType)).size>=2;
 let indexed=0;
 if(!catalogFirst){
@@ -354,18 +389,7 @@ if(!catalogFirst){
   const result=await finishRecommendationWrite(context,persistCatalogWorks(env,[...external,...PUBLIC_FALLBACK_CATALOG]));
   indexed=result||0;
   if(external.length)ranked=rank(connectionPool([...localCandidates,...external]));
-  // If the expanded pool still has fewer than three qualified choices, do
-  // not let the repetition cost promote filler above real connections.
-  if(ranked.filter(item=>cross(item)&&relevant(item)).length<3)
-    ranked=ranked.map(x=>({...x,score:x.score+(relevant(x)?x.repeatCost:0)})).sort((a,b)=>b.score-a.score);
-  // Do not force a third cross-media pick ahead of a stronger same-medium
-  // connection. After a long trail the price of contrast must not be filler.
-  const linked=ranked.filter(item=>item.shared.length);
-  const strong=linked.filter(relevant);
-  const hasTrio=pool=>new Set(pool.map(item=>cardKey(item.work.title))).size>=3;
-  const detailedPool=strong.filter(item=>item.scene);
-  const supported=hasTrio(detailedPool)?detailedPool:hasTrio(strong)?strong:linked;
-  chosen=diverseRecommendations(supported,3,source.media_type,mode);
+  chosen=select(ranked);
   // If a query itself has no verifiable signal (for example a blank custom
   // work), offer a clearly labelled browse slot rather than claiming affinity.
   // A known work with an exhausted pool gets a short deck, never filler.
@@ -377,45 +401,77 @@ if(!catalogFirst){
     }
   }
 }
-// The UI sends full trios for previous modes. A reorder is not a new connection.
-// Keep the best pair and both media when a qualified alternative exists; in a
-// sparse catalog retain relevance instead of padding with unrelated titles.
+// Avoid returning an earlier trio in a new order in very small pools.
 if(prior.length>=3&&chosen.length===3){
-  const decks=new Set();
-  for(let i=0;i+3<=prior.length;i+=3)decks.add(prior.slice(i,i+3).sort().join('|'));
-  const repeats=items=>decks.has(items.map(x=>cardKey(x.work.title)).sort().join('|'));
-  if(repeats(chosen)){
-    const used=new Set(chosen.map(x=>cardKey(x.work.title)));
-    const alternatives=ranked.filter(next=>relevant(next)&&!used.has(cardKey(next.work.title)));
-    // Prefer crossing media. One same-medium connection is better than
-    // repeating the full deck or loosening the similarity threshold.
-    alternatives.sort((a,b)=>Number(Boolean(b.scene))-Number(Boolean(a.scene))||Number(cross(b))-Number(cross(a)));
-    replace:for(const next of alternatives){
-      for(let i=2;i>=0;i--){
-        const trial=chosen.slice();trial[i]=next;
-        if(!repeats(trial)&&new Set(trial.map(x=>x.work.mediaType)).size>=2){chosen=trial;break replace}
-      }
+  const sig=list=>list.slice().sort().join('|'),previous=new Set();
+  for(let i=0;i+3<=prior.length;i+=3)previous.add(sig(prior.slice(i,i+3)));
+  const titles=chosen.map(x=>cardKey(x.work.title));
+  if(previous.has(sig(titles))){
+    const represented=ranked.filter(x=>relevant(x)&&(x.scene||x.related));
+    const next=(represented.length?represented:ranked.filter(linkedEnough)).find(x=>!titles.includes(cardKey(x.work.title))&&!previous.has(sig([...titles.slice(0,2),cardKey(x.work.title)])));
+    if(next)chosen[2]=next;
+  }
+}
+const usedLenses=new Set(),directReasons=new Set(),usedTitles=new Set();
+function compose(item){
+  let reason,basis;
+  if(item.exploratory)return {reason:'공통 주제를 확인하기 어려워 둘러볼 작품을 제안합니다.',basis:'browse'};
+  let scene=item.scene;
+  const sourceId=linkIdentity(source),targetId=linkIdentity(item.work);
+  if(scene||item.related){
+    reason=pairLine(source,item.work)||comparisonFor(source,item.work);basis='pair';
+    if(!reason&&scene&&!scene[3]&&!directReasons.has(scene)){reason=scene[2];basis='scene';directReasons.add(scene)}
+    if(!reason&&item.related){reason=item.related.a+'. '+item.related.b+'.';basis='parallel'}
+    if(!reason&&item.motif){reason=parallelReading(item.motif,usedLenses);basis='parallel'}
+  }
+  if(!reason){reason=readingLens(item,source,usedLenses);basis=item.scene?'scene':'theme'}
+  if(basis==='parallel'){
+    const [first,...tail]=reason.split('. ');
+    // Context is already on screen: don't repeat the same source sentence
+    // three times. Keep the distinct, verified target observation.
+    if(tail.length&&usedLenses.has('sentence:'+first)){
+      const anchor=item.related?motifDetails(source)?.[item.related.left]:item.motif?.[4];
+      if(anchor)reason=anchor+' / '+tail.join('. ');
     }
+    usedLenses.add('sentence:'+first);
   }
+  const old=previousReasons.get(cardKey(item.work.title));
+  if(!old?.has(reason))return {reason,basis};
+  // Only another documented pair of observations counts as a changed lens.
+  const left=motifDetails(source)||{},right=motifDetails(item.work)||{};
+  for(const k of Object.keys(left)){
+    if(!right[k]||left[k]===right[k])continue;
+    if(k===item.motif?.[1]||k===item.related?.left)continue;
+    const readings=parallels.get(k),a=readings?.get(sourceId),b=readings?.get(targetId);
+    if(!a||!b||a===b||old.has(a+'. '+b+'.'))continue;
+    return {reason:a+'. '+b+'.',basis:'parallel'};
+  }
+  // A second independently sourced detail on either side also changes the
+  // perspective, provided the two edition facts support the same theme.
+  const rel=item.related,k0=item.motif?.[1],originalA=rel?left[rel.left]:left[k0],originalB=rel?right[rel.right]:right[k0];
+  for(const x of Object.keys(left))for(const y of Object.keys(right)){
+    if(motifGroups[x][0]!==motifGroups[y][0]||left[x]===right[y]||(left[x]===originalA&&right[y]===originalB))continue;
+    const a=parallels.get(x)?.get(sourceId),b=parallels.get(y)?.get(targetId);
+    if(a&&b&&a!==b&&!old.has(a+'. '+b+'.'))return {reason:a+'. '+b+'.',basis:'parallel'};
+  }
+  return null;
 }
-const usedLenses=new Set(),directReasons=new Set();
-for(const item of chosen){
-  if(!item.scene)continue;
-  item.pairLine=pairLine(source,item.work);
-  if(!item.scene[3]){
-    if(directReasons.has(item.scene)&&item.motif)item.scene=item.motif;
-    else directReasons.add(item.scene);
-  }
-  if(!item.pairLine&&item.scene[3]){
-    item.pairLine=comparisonFor(source,item.work);
-    if(!item.pairLine)item.parallel=parallelReading(item.scene,usedLenses);
-  }
+const baseItems=[],byId=new Map();
+const admit=item=>{
+  const k=cardKey(item.work.title);
+  if(usedTitles.has(k))return;
+  const copy=compose(item);if(!copy)return;
+  usedTitles.add(k);byId.set(item.work.id,item);
+  baseItems.push({...stripCatalogMeta(item.work),similarity:Number(item.similarity.toFixed(4)),
+    sharedTags:item.shared.slice(0,3).map(tag=>tag.tag),exploratory:Boolean(item.exploratory),reason:copy.reason,connectionBasis:copy.basis,
+    fromWorkId:source.id,mode,feedback:sourceFeedback.get(item.work.id)||0});
+};
+for(const x of chosen)admit(x);
+if(baseItems.length<chosen.length){
+  // A repeated card with no new evidence is replaced, never padded by talk.
+  const backups=ranked.filter(x=>linkedEnough(x)&&(!motifDetails(source)||x.scene||x.related)).sort((a,b)=>Number(!previousReasons.has(cardKey(b.work.title)))-Number(!previousReasons.has(cardKey(a.work.title)))||Number(cross(b))-Number(cross(a))||b.score-a.score);
+  for(const x of backups){if(baseItems.length>=3)break;admit(x)}
 }
-const baseItems=chosen.map(item=>({...stripCatalogMeta(item.work),similarity:Number(item.similarity.toFixed(4)),
-  sharedTags:item.shared.slice(0,3).map(tag=>tag.tag),exploratory:Boolean(item.exploratory),
-  reason:item.exploratory?'공통 주제를 확인하기 어려워 둘러볼 작품을 제안합니다.':item.pairLine||item.parallel||readingLens(item,source,usedLenses),
-  connectionBasis:item.pairLine?'pair':item.parallel?'parallel':item.exploratory?'browse':item.scene?'scene':'theme',
-  fromWorkId:source.id,mode,feedback:sourceFeedback.get(item.work.id)||0}));
 let persisted=false;
 if(userPersistence&&!discovery&&baseItems.length&&!baseItems.some(item=>item.exploratory)){
   try{
@@ -424,11 +480,11 @@ if(userPersistence&&!discovery&&baseItems.length&&!baseItems.some(item=>item.exp
       // catalog-only evidence. Never persist the reader profile or explanation.
       p_connections:baseItems.map((item,i)=>({from_work_id:source.id,to_work_id:item.id,connection_type:cacheKey,
         reason:item.reason,score:item.similarity,shared_tags:item.sharedTags,work_json:{...item,
-          _rankKey:stamp,_rankTags:stamp?chosen[i].evidence:[],_rankIndex:i}}))}});
+          _rankKey:stamp,_rankTags:stamp?byId.get(item.id).evidence:[],_rankIndex:i}}))}});
     persisted=true;
   }catch(error){console.error('Catalog recommendation graph persistence unavailable',error)}
 }
-const items=baseItems.map((item,i)=>present({...item,persisted},chosen[i].match)).sort(compareConnectionRank);
+const items=baseItems.map((item,i)=>present({...item,persisted},byId.get(item.id).match)).sort(compareConnectionRank);
 return json({items,mode,scope:discovery?'discovery':'featured',
   engine:catalog.length?'pgvector-catalog-feedback-v1':'metadata-catalog-safety-net-v1',cached:false,
   diagnostics:{...diagnostics,queries:catalogFirst?[]:queries,candidates:ranked.length,pgvectorCandidates:catalog.length,

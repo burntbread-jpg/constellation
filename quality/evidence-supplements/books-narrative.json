@@ -1,0 +1,48 @@
+[
+  {
+    "title": "멋진 신세계",
+    "year": 1932,
+    "mediaType": "BOOK",
+    "sources": [
+      {
+        "url": "https://www.penguin.co.uk/books/357838/brave-new-world-by-huxley-aldous/9780099518471",
+        "label": "Penguin 영국판·1932년 헉슬리 원작 소개",
+        "anchor": "안정을 위해 가족과 사생활을 없앤 런던, 체제에 의문을 품은 버나드가 그 바깥에서 자란 존과 만난다."
+      }
+    ],
+    "facets": {
+      "story": {
+        "kind": "observed",
+        "src": 0,
+        "axis": "encounter-exposes-system",
+        "text": "정해진 방식의 행복을 의심하던 버나드가 체제 밖에서 자란 존을 만나면서, 미래 런던 사회의 질서에 균열이 생긴다."
+      }
+    }
+  },
+  {
+    "title": "백년의 고독",
+    "year": 1967,
+    "mediaType": "BOOK",
+    "sources": [
+      {
+        "url": "https://www.penguin.co.uk/books/482987/one-hundred-years-of-solitude-by-marquez-gabriel-garcia/9780241968581",
+        "label": "Penguin 마르케스 원작 소설 소개 (영어 번역판)",
+        "anchor": "부엔디아 가족이 세운 마콘도, 일곱 세대 동안 겪는 전쟁·재난·기적. 실제 역사와 환상적 사건의 접점."
+      }
+    ],
+    "facets": {
+      "story": {
+        "kind": "observed",
+        "src": 0,
+        "axis": "town-through-generations",
+        "text": "부엔디아 가족이 작은 마을 마콘도를 세우고, 일곱 세대의 삶을 따라가는 동안 마을의 전쟁과 재난, 기적이 가족사에 들어온다."
+      },
+      "idea": {
+        "kind": "inference",
+        "src": 0,
+        "axis": "family-and-public-history",
+        "text": "같은 마을에서 대를 이어 사는 한 가족의 경험은 어디까지 개인의 기억이고 어디서부터 공동체의 역사일까?"
+      }
+    }
+  }
+]

@@ -1,0 +1,4490 @@
+[
+  {
+    "id": "b7ad5c8c5bb4c151",
+    "pairKey": "ANIME|2014|기생수~~MANGA|2003|플루토",
+    "a": "ANIME|2014|기생수",
+    "b": "MANGA|2003|플루토",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:61459",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "limb-to-face-transformation",
+          "text": "미기의 설정화에서는 가늘게 늘어난 돌기 끝에 눈이 달리고 손바닥 쪽에 이빨 난 입이 벌어진다. 손의 일부가 얼굴의 일부로 바뀐다.",
+          "source": {
+            "url": "https://www.vap.co.jp/kiseiju/sp/chara/migi.html",
+            "label": "VAP · 2014년 애니메이션 미기 캐릭터 설정화",
+            "anchor": "공식 설정화와 변형 예시 그림에서 손가락처럼 가늘게 뻗은 돌기 끝에 눈이 달리고, 손바닥 쪽에 이빨이 난 입이 나타나는 형상을 확인."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30745",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 272,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|2003|플루토",
+        "target": "ANIME|2014|기생수",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈플루토〉: 기계 부품의 정밀한 윤곽과 사실적인 얼굴 묘사. 〈기생수〉: 인체 윤곽이 늘어나고 갈라지는 형상 변화.",
+        "citations": [],
+        "hasBilateralForm": false
+      },
+      {
+        "row": 305,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|2014|기생수",
+        "target": "MANGA|2003|플루토",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈기생수〉: 인체 윤곽이 늘어나고 갈라지는 형상 변화. 〈플루토〉: 기계 부품의 정밀한 윤곽과 사실적인 얼굴 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 2,
+      "total": 2,
+      "noCitation": 2
+    }
+  },
+  {
+    "id": "fcb6d522e4a4959f",
+    "pairKey": "MANGA|1982|바람계곡의 나우시카~~MANGA|1989|베르세르크",
+    "a": "MANGA|1982|바람계곡의 나우시카",
+    "b": "MANGA|1989|베르세르크",
+    "providerA": [
+      {
+        "providerId": "anilist:30651",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30002",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 252,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|1989|베르세르크",
+        "target": "MANGA|1982|바람계곡의 나우시카",
+        "tier": "structural",
+        "method": null,
+        "reason": "화면과 지면의 질감 · 〈베르세르크〉: 촘촘하게 겹친 해칭으로 어둠과 표면을 채우는 그림. 〈바람계곡의 나우시카〉: 세밀하게 겹쳐 그린 자연물과 기계 표면.",
+        "citations": [],
+        "hasBilateralForm": false
+      },
+      {
+        "row": 257,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|1982|바람계곡의 나우시카",
+        "target": "MANGA|1989|베르세르크",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈바람계곡의 나우시카〉: 거대한 생물의 몸과 작은 인물이 한 그림에 놓이는 대비. 〈베르세르크〉: 거대한 건물과 형상을 펼침면에 배치.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 2,
+      "total": 2,
+      "noCitation": 2
+    }
+  },
+  {
+    "id": "c8f90d8c85c19014",
+    "pairKey": "ANIME|1997|소녀혁명 우테나~~MANGA|1999|20세기 소년",
+    "a": "ANIME|1997|소녀혁명 우테나",
+    "b": "MANGA|1999|20세기 소년",
+    "providerA": [
+      {
+        "providerId": "anime:소녀혁명우테나:1997",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "impossible-duelling-stage",
+          "text": "첫 결투장은 하늘에 떠 있는 성 아래 놓인다. 학원의 학생들이 겨루는 자리를 일상의 건물과 다른 공간으로 그린다.",
+          "source": {
+            "url": "https://www.youtube.com/watch?v=bYIeiV6LDs0",
+            "label": "KING AMUSEMENT CREATIVE · 1997년 TV판 1화 공식 공개·본문 소개",
+            "anchor": "왕자가 되고 싶은 우테나, 장미의 신부 안시, 학생회 결투자들의 장미 문장 반지, 결투장 상공에 떠 있는 성."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30003",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 210,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|1997|소녀혁명 우테나",
+        "target": "MANGA|1999|20세기 소년",
+        "tier": "structural",
+        "method": null,
+        "reason": "이미지의 반복 · 〈소녀혁명 우테나〉: 결투장 계단을 오르는 동일 화면의 반복. 〈20세기 소년〉: 같은 상징 문양이 여러 시간대의 그림에 반복 등장.",
+        "citations": [],
+        "hasBilateralForm": false
+      },
+      {
+        "row": 261,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|1999|20세기 소년",
+        "target": "ANIME|1997|소녀혁명 우테나",
+        "tier": "structural",
+        "method": null,
+        "reason": "이미지의 반복 · 〈20세기 소년〉: 같은 상징 문양이 여러 시간대의 그림에 반복 등장. 〈소녀혁명 우테나〉: 결투장 계단을 오르는 동일 화면의 반복.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 2,
+      "noCitation": 2
+    }
+  },
+  {
+    "id": "757a02ef77e6295f",
+    "pairKey": "ANIME|2011|마법소녀 마도카 마기카~~MANGA|2000|NANA",
+    "a": "ANIME|2011|마법소녀 마도카 마기카",
+    "b": "MANGA|2000|NANA",
+    "providerA": [
+      {
+        "providerId": "anime:마법소녀마도카마기카:2011",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "contrasting-motion-vocabularies",
+          "text": "이누카레는 마녀와 사역마가 다른 인물들과 확연히 다르게 움직이도록 설계했다. 낯선 존재임을 생김새뿐 아니라 움직임으로도 구분한다.",
+          "source": {
+            "url": "https://note.com/madoka_magica/n/na9738d2c8ac5?hl=en",
+            "label": "공식 TV판 가이드북 · 극단 이누카레 인터뷰 재록",
+            "anchor": "연출진은 마녀와 사역마의 움직임이 다른 등장인물의 움직임과 두드러지게 다르도록 했다고 설명한다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30028",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 207,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|2011|마법소녀 마도카 마기카",
+        "target": "MANGA|2000|NANA",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈마법소녀 마도카 마기카〉: 일상 캐릭터의 매끈한 선과 결계의 불규칙한 윤곽 대비. 〈NANA〉: 가늘고 긴 인체 비례와 세밀한 의상 외곽선.",
+        "citations": [],
+        "hasBilateralForm": false
+      },
+      {
+        "row": 279,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|2000|NANA",
+        "target": "ANIME|2011|마법소녀 마도카 마기카",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈NANA〉: 가늘고 긴 인체 비례와 세밀한 의상 외곽선. 〈마법소녀 마도카 마기카〉: 일상 캐릭터의 매끈한 선과 결계의 불규칙한 윤곽 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 2,
+      "noCitation": 2
+    }
+  },
+  {
+    "id": "1396b3390e9a0c9b",
+    "pairKey": "ANIME|2014|기생수~~MANGA|1996|도박묵시록 카이지",
+    "a": "ANIME|2014|기생수",
+    "b": "MANGA|1996|도박묵시록 카이지",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:61459",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "limb-to-face-transformation",
+          "text": "미기의 설정화에서는 가늘게 늘어난 돌기 끝에 눈이 달리고 손바닥 쪽에 이빨 난 입이 벌어진다. 손의 일부가 얼굴의 일부로 바뀐다.",
+          "source": {
+            "url": "https://www.vap.co.jp/kiseiju/sp/chara/migi.html",
+            "label": "VAP · 2014년 애니메이션 미기 캐릭터 설정화",
+            "anchor": "공식 설정화와 변형 예시 그림에서 손가락처럼 가늘게 뻗은 돌기 끝에 눈이 달리고, 손바닥 쪽에 이빨이 난 입이 나타나는 형상을 확인."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 306,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2014|기생수",
+        "target": "MANGA|1996|도박묵시록 카이지",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈기생수〉: 인체 윤곽이 늘어나고 갈라지는 형상 변화. 〈도박묵시록 카이지〉: 극단적으로 길어진 얼굴 윤곽과 뾰족한 선.",
+        "citations": [],
+        "hasBilateralForm": false
+      },
+      {
+        "row": 338,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|1996|도박묵시록 카이지",
+        "target": "ANIME|2014|기생수",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈도박묵시록 카이지〉: 극단적으로 길어진 얼굴 윤곽과 뾰족한 선. 〈기생수〉: 인체 윤곽이 늘어나고 갈라지는 형상 변화.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 2,
+      "noCitation": 2
+    }
+  },
+  {
+    "id": "f8b5c8850bb88948",
+    "pairKey": "MANGA|1999|20세기 소년~~MANGA|2020|장송의 프리렌",
+    "a": "MANGA|1999|20세기 소년",
+    "b": "MANGA|2020|장송의 프리렌",
+    "providerA": [
+      {
+        "providerId": "anilist:30003",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 262,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|1999|20세기 소년",
+        "target": "MANGA|2020|장송의 프리렌",
+        "tier": "structural",
+        "method": null,
+        "reason": "장면을 이어 붙이는 시간 · 〈20세기 소년〉: 유년기의 장면과 성인기의 장면을 교차 배열. 〈장송의 프리렌〉: 현재의 장면에 과거의 소소한 일화가 짧게 삽입.",
+        "citations": [],
+        "hasBilateralForm": false
+      },
+      {
+        "row": 354,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|2020|장송의 프리렌",
+        "target": "MANGA|1999|20세기 소년",
+        "tier": "structural",
+        "method": null,
+        "reason": "장면을 이어 붙이는 시간 · 〈장송의 프리렌〉: 현재의 장면에 과거의 소소한 일화가 짧게 삽입. 〈20세기 소년〉: 유년기의 장면과 성인기의 장면을 교차 배열.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 2,
+      "noCitation": 2
+    }
+  },
+  {
+    "id": "fb2ba80795f2a3ee",
+    "pairKey": "ANIME|1978|미래소년 코난~~MANGA|1982|바람계곡의 나우시카",
+    "a": "ANIME|1978|미래소년 코난",
+    "b": "MANGA|1982|바람계곡의 나우시카",
+    "providerA": [
+      {
+        "providerId": "anilist:302",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30651",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 851,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|1978|미래소년 코난",
+        "target": "MANGA|1982|바람계곡의 나우시카",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈미래소년 코난〉: 거대한 산업 시설과 작게 그린 아이의 몸동작 대비. 〈바람계곡의 나우시카〉: 거대한 생물의 몸과 작은 인물이 한 그림에 놓이는 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "769bbdf6de600712",
+    "pairKey": "ANIME|1984|바람계곡의 나우시카~~MANGA|2005|빈란드 사가",
+    "a": "ANIME|1984|바람계곡의 나우시카",
+    "b": "MANGA|2005|빈란드 사가",
+    "providerA": [
+      {
+        "providerId": "anime:바람계곡의나우시카:1984",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-scale",
+          "text": "거대한 곤충의 붉은 눈과 옆의 작은 나우시카를 한 화면에 겹쳐 생명체의 압도적인 크기를 보여 준다.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/nausicaa015.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 15",
+            "anchor": "거대한 붉은 눈의 곤충과 그 가까이 있는 나우시카"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30642",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "key-moment-composition",
+          "text": "검술 장면을 연속된 동작으로 구상하되 지면에 남기는 개별 정지 이미지의 인상과 완성도를 중시한다.",
+          "source": {
+            "url": "https://archive.kodansha.us/2019/08/06/10-years-kodansha-august-vinland-saga/index.html",
+            "label": "고단샤 작가·감독 대담",
+            "anchor": "유키무라의 대담: In the manga ... sword fighting as an entire scene ... still images"
+          }
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 269,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|2005|빈란드 사가",
+        "target": "ANIME|1984|바람계곡의 나우시카",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈빈란드 사가〉: 거대한 자연 풍경 속 작은 인물들. 〈바람계곡의 나우시카〉: 거대한 오무와 작은 글라이더의 크기 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "95001b57f3010e30",
+    "pairKey": "ANIME|1995|공각기동대~~MANGA|1994|명탐정 코난",
+    "a": "ANIME|1995|공각기동대",
+    "b": "MANGA|1994|명탐정 코난",
+    "providerA": [
+      {
+        "providerId": "anime:공각기동대:1995",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "texture",
+          "text": "도시의 빗줄기는 셀 표면에 난 흠집과 필터를 이용해 만들고, 배경 간판의 글자와 디자인을 출력해 붙여 아날로그 화면 안에 합성했다.",
+          "source": {
+            "url": "https://theghostintheshell.jp/feature/interview02_3",
+            "label": "공각기동대 공식 오시이 마모루 감독 인터뷰 #03",
+            "anchor": "제작비와 시간에 관한 문답: 간판은 컴퓨터 출력물을 붙이고 비는 셀 흠집과 필터로 처리했음을 직접 설명."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 842,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|1994|명탐정 코난",
+        "target": "ANIME|1995|공각기동대",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈명탐정 코난〉: 대화 중심 칸에 사건의 장면을 짧은 회상 그림으로 삽입. 〈공각기동대〉: 배를 탄 인물 사이에 도시 풍경을 길게 끼우는 몽타주.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "27112e3128c3d8b9",
+    "pairKey": "ANIME|1995|신세기 에반게리온~~MANGA|1981|터치",
+    "a": "ANIME|1995|신세기 에반게리온",
+    "b": "MANGA|1981|터치",
+    "providerA": [
+      {
+        "providerId": "anime:신세기에반게리온:1995",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "sketch-instead-of-painted-cels",
+          "text": "1995년 시작한 TV판은 후반부 인물을 매끈하게 채색한 셀로만 보여 주지 않는다. 선과 미완성처럼 보이는 스케치 자체도 인물의 상태를 표현하는 화면으로 쓴다.",
+          "source": {
+            "url": "https://gwern.net/doc/anime/eva/tv/1996-newtype-anno-interview",
+            "label": "Newtype 1996년 6월 안노 히데아키 인터뷰 (영문 번역 보관본)",
+            "anchor": "1995년 시작한 TV판에 관한 직접 인터뷰. 완성된 셀 이외에 스케치로도 인물을 표현할 수 있다는 연출 의도와 16화의 선에 관한 발언. 극장판이나 리빌드에 대한 주장이 아님."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "silent-transitions",
+          "text": "대사에 의존하지 않고 풍경 컷을 이용한 장면 전환과 여백으로 인물의 심리 변화와 시간 경과를 표현한다.",
+          "source": {
+            "url": "https://adpocket.shogakukan.co.jp/mangaplanning/detail/470ece82662f34902283de3bedcaf43b83c8c0168ed532ae386e9f6bf6b48879/",
+            "label": "공식 출판사·배급사 작품 안내",
+            "anchor": "카즈야 사고 사망, 타츠야의 야구부 입부와 미나미의 고시엔 소망, 대사 없이 풍경과 간격으로 심리 표현"
+          }
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 800,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|1981|터치",
+        "target": "ANIME|1995|신세기 에반게리온",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈터치〉: 대사 없이 시선과 움직임을 여러 칸에 걸쳐 이어가는 구성. 〈신세기 에반게리온〉: 정지 화면의 시간을 과감하게 길게 유지하는 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "17fb0bc7e0ead85f",
+    "pairKey": "ANIME|1999|소녀혁명 우테나 - Adolescence 묵시록~~MANGA|1998|배가본드",
+    "a": "ANIME|1999|소녀혁명 우테나 - Adolescence 묵시록",
+    "b": "MANGA|1998|배가본드",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:19738",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "surreal-theatrical-form",
+          "text": "장미의 신부를 둘러싼 결투를 동화적 서사와 초현실적 오페라 형식의 결합으로 표현한다.",
+          "source": {
+            "url": "https://gkids.com/films/adolescence-of-utena/",
+            "label": "GKIDS 공식 배급작 소개",
+            "anchor": "왕자가 되려는 우테나와 장미의 신부를 둘러싼 결투, 동화와 초현실주의 오페라 형식"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30656",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 402,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|1999|소녀혁명 우테나 - Adolescence 묵시록",
+        "target": "MANGA|1998|배가본드",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈소녀혁명 우테나 - Adolescence 묵시록〉: 장미가 덮인 무대 위에 인물을 작게 배치. 〈배가본드〉: 동작 사이에 인물의 눈과 자연 풍경을 크게 배치.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "bb80acabccd80001",
+    "pairKey": "ANIME|2005|강철의 연금술사: 샴발라를 정복하는 자~~MANGA|2020|장송의 프리렌",
+    "a": "ANIME|2005|강철의 연금술사: 샴발라를 정복하는 자",
+    "b": "MANGA|2020|장송의 프리렌",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:14003",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-editions.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 399,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|2005|강철의 연금술사: 샴발라를 정복하는 자",
+        "target": "MANGA|2020|장송의 프리렌",
+        "tier": "structural",
+        "method": null,
+        "reason": "장면을 이어 붙이는 시간 · 〈강철의 연금술사: 샴발라를 정복하는 자〉: 서로 다른 세계의 사건 진행을 교차시키는 편집. 〈장송의 프리렌〉: 현재의 장면에 과거의 소소한 일화가 짧게 삽입.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "f1efe28c7d1357c7",
+    "pairKey": "ANIME|2005|신 도라에몽~~MANGA|2003|플루토",
+    "a": "ANIME|2005|신 도라에몽",
+    "b": "MANGA|2003|플루토",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:65733",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30745",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 428,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|2005|신 도라에몽",
+        "target": "MANGA|2003|플루토",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈신 도라에몽〉: 원작의 둥근 인물 비례를 매끈한 윤곽선으로 그린 화면. 〈플루토〉: 기계 부품의 정밀한 윤곽과 사실적인 얼굴 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "a33ce8607d10f6b2",
+    "pairKey": "ANIME|2006|데스노트~~MANGA|1990|유유백서",
+    "a": "ANIME|2006|데스노트",
+    "b": "MANGA|1990|유유백서",
+    "providerA": [
+      {
+        "providerId": "anime:데스노트:2006",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "foreground-human-background-shinigami",
+          "text": "2화의 대표 장면은 팔을 머리 뒤로 올리고 앉은 라이토를 앞에 두고 그 어깨 너머에 웃는 사신을 둔다. 두 표정이 한 화면 안에서 대비된다.",
+          "source": {
+            "url": "https://www.netflix.com/jp/title/70204970",
+            "label": "넷플릭스 · 2006년 애니메이션 회차 목록과 1·2화 장면 이미지",
+            "anchor": "1화 이미지에서 라이토는 고개를 숙여 손에 기대고 얼굴 상당 부분이 그늘에 잠긴다. 2화 이미지는 머리 뒤로 팔을 든 라이토와 그 뒤에서 웃는 사신을 앞뒤로 배치한다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 878,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|1990|유유백서",
+        "target": "ANIME|2006|데스노트",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈유유백서〉: 얼굴 근접 칸과 넓게 펼친 움직임 그림의 교차. 〈데스노트〉: 필기 동작과 얼굴을 빠른 컷으로 교차하는 극적인 편집.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "434189c7fe7a65a7",
+    "pairKey": "ANIME|2013|공각기동대 ARISE~~MANGA|2001|강철의 연금술사",
+    "a": "ANIME|2013|공각기동대 ARISE",
+    "b": "MANGA|2001|강철의 연금술사",
+    "providerA": [
+      {
+        "providerId": "wikidata:Q13511909",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-editions.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30025",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 698,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|2013|공각기동대 ARISE",
+        "target": "MANGA|2001|강철의 연금술사",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈공각기동대 ARISE〉: 기계 장치의 정교한 선과 매끈한 인물 윤곽. 〈강철의 연금술사〉: 기하학적인 연성진과 둥글고 단순한 인물 외곽선.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "1f94ff2d2e06bad2",
+    "pairKey": "ANIME|2014|기생수~~MANGA|1998|피아노의 숲",
+    "a": "ANIME|2014|기생수",
+    "b": "MANGA|1998|피아노의 숲",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:61459",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "limb-to-face-transformation",
+          "text": "미기의 설정화에서는 가늘게 늘어난 돌기 끝에 눈이 달리고 손바닥 쪽에 이빨 난 입이 벌어진다. 손의 일부가 얼굴의 일부로 바뀐다.",
+          "source": {
+            "url": "https://www.vap.co.jp/kiseiju/sp/chara/migi.html",
+            "label": "VAP · 2014년 애니메이션 미기 캐릭터 설정화",
+            "anchor": "공식 설정화와 변형 예시 그림에서 손가락처럼 가늘게 뻗은 돌기 끝에 눈이 달리고, 손바닥 쪽에 이빨이 난 입이 나타나는 형상을 확인."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 911,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|1998|피아노의 숲",
+        "target": "ANIME|2014|기생수",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈피아노의 숲〉: 건반과 손과 듣는 인물 얼굴의 근접 그림을 연달아 배치. 〈기생수〉: 보통 사람의 얼굴과 일그러진 형상을 근접 이미지로 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "5263441f384928e1",
+    "pairKey": "ANIME|2014|기생수~~MANGA|2000|NANA",
+    "a": "ANIME|2014|기생수",
+    "b": "MANGA|2000|NANA",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:61459",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "limb-to-face-transformation",
+          "text": "미기의 설정화에서는 가늘게 늘어난 돌기 끝에 눈이 달리고 손바닥 쪽에 이빨 난 입이 벌어진다. 손의 일부가 얼굴의 일부로 바뀐다.",
+          "source": {
+            "url": "https://www.vap.co.jp/kiseiju/sp/chara/migi.html",
+            "label": "VAP · 2014년 애니메이션 미기 캐릭터 설정화",
+            "anchor": "공식 설정화와 변형 예시 그림에서 손가락처럼 가늘게 뻗은 돌기 끝에 눈이 달리고, 손바닥 쪽에 이빨이 난 입이 나타나는 형상을 확인."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30028",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 278,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|2000|NANA",
+        "target": "ANIME|2014|기생수",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈NANA〉: 가늘고 긴 인체 비례와 세밀한 의상 외곽선. 〈기생수〉: 인체 윤곽이 늘어나고 갈라지는 형상 변화.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "c7aa64f4040cca8f",
+    "pairKey": "ANIME|2014|기생수~~MANGA|2001|강철의 연금술사",
+    "a": "ANIME|2014|기생수",
+    "b": "MANGA|2001|강철의 연금술사",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:61459",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "limb-to-face-transformation",
+          "text": "미기의 설정화에서는 가늘게 늘어난 돌기 끝에 눈이 달리고 손바닥 쪽에 이빨 난 입이 벌어진다. 손의 일부가 얼굴의 일부로 바뀐다.",
+          "source": {
+            "url": "https://www.vap.co.jp/kiseiju/sp/chara/migi.html",
+            "label": "VAP · 2014년 애니메이션 미기 캐릭터 설정화",
+            "anchor": "공식 설정화와 변형 예시 그림에서 손가락처럼 가늘게 뻗은 돌기 끝에 눈이 달리고, 손바닥 쪽에 이빨이 난 입이 나타나는 형상을 확인."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30025",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 249,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|2001|강철의 연금술사",
+        "target": "ANIME|2014|기생수",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈강철의 연금술사〉: 기하학적인 연성진과 둥글고 단순한 인물 외곽선. 〈기생수〉: 인체 윤곽이 늘어나고 갈라지는 형상 변화.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "1b9cda43a70f2d86",
+    "pairKey": "ANIME|2016|모브 사이코 100~~MANGA|1991|유리 가면",
+    "a": "ANIME|2016|모브 사이코 100",
+    "b": "MANGA|1991|유리 가면",
+    "providerA": [
+      {
+        "providerId": "anime:모브사이코100:2016",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "paint-on-glass-ending",
+          "text": "1기 엔딩은 레이겐의 평범한 아침을 유리판 위에 수채로 그렸다. 한 장면을 찍은 뒤 같은 판의 그림을 바꿔 다시 찍었다.",
+          "source": {
+            "url": "https://animeanime.jp/article/2016/08/30/30246.html",
+            "label": "Anime! Anime! · 사토 미요의 1기 엔딩 작업 인터뷰",
+            "anchor": "유리판에 글리세린 섞은 수채로 그리고 촬영한 후 그림을 바꿔 재촬영했다. 엔딩의 소재는 레이겐의 아침이다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:cleFzgEACAAJ",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 473,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|1991|유리 가면",
+        "target": "ANIME|2016|모브 사이코 100",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈유리 가면〉: 연극에서 짧은 대사의 순간을 여러 표정 칸으로 늘림. 〈모브 사이코 100〉: 정적인 대화에서 폭발적으로 빠른 동작으로 전환.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "199df41e345465a2",
+    "pairKey": "ANIME|2017|블레이드 러너: 블랙 아웃 2022~~MANGA|2000|NANA",
+    "a": "ANIME|2017|블레이드 러너: 블랙 아웃 2022",
+    "b": "MANGA|2000|NANA",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:475946",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "animation-prequel",
+          "text": "실사 장편 블레이드 러너 2049의 이전 사건을 단편 애니메이션으로 구성한다.",
+          "source": {
+            "url": "https://www.crunchyroll.com/ko/series/GR09Z7W7R/blade-runner-black-out-2022",
+            "label": "크런치롤 공식 배급",
+            "anchor": "와타나베 신이치로가 연출한 블레이드 러너 2049의 단편 애니메이션 프롤로그."
+          }
+        },
+        "batch": "anime-films-series.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30028",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 454,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|2017|블레이드 러너: 블랙 아웃 2022",
+        "target": "MANGA|2000|NANA",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈블레이드 러너: 블랙 아웃 2022〉: 검은 윤곽과 과장된 움직임이 두드러지는 손그림 애니메이션. 〈NANA〉: 가늘고 긴 인체 비례와 세밀한 의상 외곽선.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "9e34424c7430bfd9",
+    "pairKey": "ANIME|2021|오드 택시~~MANGA|1999|20세기 소년",
+    "a": "ANIME|2021|오드 택시",
+    "b": "MANGA|1999|20세기 소년",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:116727",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "fragmented-signals",
+          "text": "의인화된 동물 캐릭터들을 비선형으로 연결하며 TV·라디오에서 단편 정보를 흘리는 시청각 구성.",
+          "source": {
+            "url": "https://www.crunchyroll.com/id/news/features/2021/6/11/feature-how-oddtaxis-big-cast-keeps-its-mystery-interesting",
+            "label": "공식 스트리밍 배급사 작품 해설",
+            "anchor": "동물 캐릭터 디자인, 비선형 구성, 라디오·TV 단서"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30003",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 628,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|2021|오드 택시",
+        "target": "MANGA|1999|20세기 소년",
+        "tier": "structural",
+        "method": null,
+        "reason": "이미지의 반복 · 〈오드 택시〉: 같은 차량 내부에서 다른 조합의 인물 대화를 되풀이. 〈20세기 소년〉: 같은 상징 문양이 여러 시간대의 그림에 반복 등장.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "51697a3ca3fa5f6f",
+    "pairKey": "MANGA|1988|기생수~~MANGA|1989|공각기동대 (만화)",
+    "a": "MANGA|1988|기생수",
+    "b": "MANGA|1989|공각기동대 (만화)",
+    "providerA": [
+      {
+        "providerId": "anilist:30401",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "anatomical-metamorphosis",
+          "text": "눈이 붙은 손이나 말을 하는 종양 같은 요괴 조형을 연상하며 신이치의 오른손에 다른 생명의 얼굴을 만들어 낸 만화적 신체 변형.",
+          "source": {
+            "url": "https://archive.kodansha.us/2016/11/02/creator-interview-hitoshi-iwaaki-parasyte/index.html",
+            "label": "코단샤 작가 인터뷰",
+            "anchor": "오른손 기생체 미기, 일본 요괴의 눈 달린 손과 말하는 종양"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "wikipedia:71932",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "precise-drawing",
+          "text": "현실적이고 정밀한 묘사로 인간·기술 융합을 보여 주는 시로 마사무네의 만화 그림.",
+          "source": {
+            "url": "https://theghostintheshell.jp/introduction/article/about-ghost-in-the-shell",
+            "label": "공각기동대 공식 원작 소개",
+            "anchor": "현실적이고 정밀한 그리기, 인간·기술 융합"
+          }
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 508,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|1989|공각기동대 (만화)",
+        "target": "MANGA|1988|기생수",
+        "tier": "structural",
+        "method": null,
+        "reason": "화면과 지면의 질감 · 〈공각기동대 (만화)〉: 기계 표면과 인체의 정교한 묘사를 한 칸에서 대비. 〈기생수〉: 일상적 인체와 유기체 표면의 그림 차이.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "02667283ea001e8f",
+    "pairKey": "MANGA|1988|기생수~~MANGA|1994|바람의 검심",
+    "a": "MANGA|1988|기생수",
+    "b": "MANGA|1994|바람의 검심",
+    "providerA": [
+      {
+        "providerId": "anilist:30401",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "anatomical-metamorphosis",
+          "text": "눈이 붙은 손이나 말을 하는 종양 같은 요괴 조형을 연상하며 신이치의 오른손에 다른 생명의 얼굴을 만들어 낸 만화적 신체 변형.",
+          "source": {
+            "url": "https://archive.kodansha.us/2016/11/02/creator-interview-hitoshi-iwaaki-parasyte/index.html",
+            "label": "코단샤 작가 인터뷰",
+            "anchor": "오른손 기생체 미기, 일본 요괴의 눈 달린 손과 말하는 종양"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 788,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|1994|바람의 검심",
+        "target": "MANGA|1988|기생수",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈바람의 검심〉: 작은 얼굴 칸에서 큰 동작 칸으로 바뀌는 페이지 구성. 〈기생수〉: 작은 표정 칸에서 변형된 형태가 칸을 채우는 전환.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "ea7d324078cc93b5",
+    "pairKey": "MANGA|1988|기생수~~MANGA|1998|배가본드",
+    "a": "MANGA|1988|기생수",
+    "b": "MANGA|1998|배가본드",
+    "providerA": [
+      {
+        "providerId": "anilist:30401",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "anatomical-metamorphosis",
+          "text": "눈이 붙은 손이나 말을 하는 종양 같은 요괴 조형을 연상하며 신이치의 오른손에 다른 생명의 얼굴을 만들어 낸 만화적 신체 변형.",
+          "source": {
+            "url": "https://archive.kodansha.us/2016/11/02/creator-interview-hitoshi-iwaaki-parasyte/index.html",
+            "label": "코단샤 작가 인터뷰",
+            "anchor": "오른손 기생체 미기, 일본 요괴의 눈 달린 손과 말하는 종양"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30656",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 266,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|1998|배가본드",
+        "target": "MANGA|1988|기생수",
+        "tier": "structural",
+        "method": null,
+        "reason": "화면과 지면의 질감 · 〈배가본드〉: 거친 먹선과 비워 둔 흰 종이 표면의 대비. 〈기생수〉: 일상적 인체와 유기체 표면의 그림 차이.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "5785590b2866b416",
+    "pairKey": "MANGA|1988|기생수~~MANGA|1999|나루토",
+    "a": "MANGA|1988|기생수",
+    "b": "MANGA|1999|나루토",
+    "providerA": [
+      {
+        "providerId": "anilist:30401",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "anatomical-metamorphosis",
+          "text": "눈이 붙은 손이나 말을 하는 종양 같은 요괴 조형을 연상하며 신이치의 오른손에 다른 생명의 얼굴을 만들어 낸 만화적 신체 변형.",
+          "source": {
+            "url": "https://archive.kodansha.us/2016/11/02/creator-interview-hitoshi-iwaaki-parasyte/index.html",
+            "label": "코단샤 작가 인터뷰",
+            "anchor": "오른손 기생체 미기, 일본 요괴의 눈 달린 손과 말하는 종양"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 818,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|1999|나루토",
+        "target": "MANGA|1988|기생수",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈나루토〉: 동작과 손 모양을 작은 칸에 놓고 큰 그림으로 이어가는 구성. 〈기생수〉: 작은 표정 칸에서 변형된 형태가 칸을 채우는 전환.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "4539ee0dea1a3dcf",
+    "pairKey": "MANGA|1988|기생수~~MANGA|2001|강철의 연금술사",
+    "a": "MANGA|1988|기생수",
+    "b": "MANGA|2001|강철의 연금술사",
+    "providerA": [
+      {
+        "providerId": "anilist:30401",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "anatomical-metamorphosis",
+          "text": "눈이 붙은 손이나 말을 하는 종양 같은 요괴 조형을 연상하며 신이치의 오른손에 다른 생명의 얼굴을 만들어 낸 만화적 신체 변형.",
+          "source": {
+            "url": "https://archive.kodansha.us/2016/11/02/creator-interview-hitoshi-iwaaki-parasyte/index.html",
+            "label": "코단샤 작가 인터뷰",
+            "anchor": "오른손 기생체 미기, 일본 요괴의 눈 달린 손과 말하는 종양"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30025",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 246,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|1988|기생수",
+        "target": "MANGA|2001|강철의 연금술사",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈기생수〉: 작은 표정 칸에서 변형된 형태가 칸을 채우는 전환. 〈강철의 연금술사〉: 신체 동작을 큰 칸에 배치하고 표정을 작은 칸으로 끊는 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "d4a8030f30445c7d",
+    "pairKey": "MANGA|1988|마스터 키튼~~MANGA|2003|플루토",
+    "a": "MANGA|1988|마스터 키튼",
+    "b": "MANGA|2003|플루토",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30745",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 782,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|1988|마스터 키튼",
+        "target": "MANGA|2003|플루토",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈마스터 키튼〉: 사물의 근접 그림들을 순서대로 연결하는 칸 배치. 〈플루토〉: 눈과 손의 근접 그림을 연속 칸으로 배열.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "9e32b4104dd547d2",
+    "pairKey": "MANGA|1998|배가본드~~MANGA|2008|바쿠만",
+    "a": "MANGA|1998|배가본드",
+    "b": "MANGA|2008|바쿠만",
+    "providerA": [
+      {
+        "providerId": "anilist:30656",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 791,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|2008|바쿠만",
+        "target": "MANGA|1998|배가본드",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈바쿠만〉: 만화 칸 속에 인물들이 그린 만화의 칸을 다시 배치. 〈배가본드〉: 동작 사이에 인물의 눈과 자연 풍경을 크게 배치.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "3cfb4f294a32c589",
+    "pairKey": "MANGA|1998|히카루의 바둑~~MANGA|2003|데스노트",
+    "a": "MANGA|1998|히카루의 바둑",
+    "b": "MANGA|2003|데스노트",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30021",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "restrained-linework",
+          "text": "오바타 다케시가 깨끗한 선과 제한적인 질감 표현으로 차갑고 절제된 인물 그림을 만든다.",
+          "source": {
+            "url": "https://www.viz.com/blog/posts/death-note-all-in-one-edition",
+            "label": "VIZ 원작 만화 편집부 해설",
+            "anchor": "오바타의 깨끗한 선과 억제된 질감, 차갑고 날카로운 그림"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 806,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|1998|히카루의 바둑",
+        "target": "MANGA|2003|데스노트",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈히카루의 바둑〉: 바둑판의 격자와 손·눈이 작은 연속 칸으로 교차. 〈데스노트〉: 독백과 대사가 많은 작은 칸과 큰 인물 그림의 교차.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "67c8b8295fc0150c",
+    "pairKey": "MANGA|2000|NANA~~MANGA|2008|바라카몬",
+    "a": "MANGA|2000|NANA",
+    "b": "MANGA|2008|바라카몬",
+    "providerA": [
+      {
+        "providerId": "anilist:30028",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "wikidata:Q6579725",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 707,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|2008|바라카몬",
+        "target": "MANGA|2000|NANA",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈바라카몬〉: 서예 붓선과 만화의 매끈한 인물 윤곽이 함께 등장. 〈NANA〉: 가늘고 긴 인체 비례와 세밀한 의상 외곽선.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "cd7bd6e309b554bd",
+    "pairKey": "MANGA|2003|데스노트~~MANGA|2007|3월의 라이온",
+    "a": "MANGA|2003|데스노트",
+    "b": "MANGA|2007|3월의 라이온",
+    "providerA": [
+      {
+        "providerId": "anilist:30021",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "restrained-linework",
+          "text": "오바타 다케시가 깨끗한 선과 제한적인 질감 표현으로 차갑고 절제된 인물 그림을 만든다.",
+          "source": {
+            "url": "https://www.viz.com/blog/posts/death-note-all-in-one-edition",
+            "label": "VIZ 원작 만화 편집부 해설",
+            "anchor": "오바타의 깨끗한 선과 억제된 질감, 차갑고 날카로운 그림"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 809,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|2007|3월의 라이온",
+        "target": "MANGA|2003|데스노트",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈3월의 라이온〉: 장기의 조용한 동작을 작은 손과 얼굴 그림들로 이어 구성. 〈데스노트〉: 필기하는 손과 관찰하는 눈을 작은 연속 컷으로 분절.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "56b9ed35d262b9c7",
+    "pairKey": "MANGA|2003|데스노트~~MANGA|2011|은수저",
+    "a": "MANGA|2003|데스노트",
+    "b": "MANGA|2011|은수저",
+    "providerA": [
+      {
+        "providerId": "anilist:30021",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "restrained-linework",
+          "text": "오바타 다케시가 깨끗한 선과 제한적인 질감 표현으로 차갑고 절제된 인물 그림을 만든다.",
+          "source": {
+            "url": "https://www.viz.com/blog/posts/death-note-all-in-one-edition",
+            "label": "VIZ 원작 만화 편집부 해설",
+            "anchor": "오바타의 깨끗한 선과 억제된 질감, 차갑고 날카로운 그림"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 797,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|2011|은수저",
+        "target": "MANGA|2003|데스노트",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈은수저〉: 넓은 농지 풍경과 실내의 작은 사물 근접 그림 교차. 〈데스노트〉: 독백과 대사가 많은 작은 칸과 큰 인물 그림의 교차.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "88f98602a9408f2f",
+    "pairKey": "MANGA|2003|플루토~~MANGA|2005|요츠바랑",
+    "a": "MANGA|2003|플루토",
+    "b": "MANGA|2005|요츠바랑",
+    "providerA": [
+      {
+        "providerId": "anilist:30745",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:X-FGMgAACAAJ",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 658,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|2005|요츠바랑",
+        "target": "MANGA|2003|플루토",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈요츠바랑〉: 작은 행동을 여러 조용한 칸으로 나누고 대사를 생략. 〈플루토〉: 행동 전후의 표정과 침묵을 작은 칸으로 느리게 분절.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "869cb1911a0fcd59",
+    "pairKey": "MANGA|1954|불새~~MANGA|1988|기생수",
+    "a": "MANGA|1954|불새",
+    "b": "MANGA|1988|기생수",
+    "providerA": [
+      {
+        "providerId": "anilist:31325",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "parallel-panel-layout",
+          "text": "연작의 「우주」편에는 네 구명정의 대화를 네 가로 칸에 동시에 배열하고 출발 전 장면으로 돌아가는 실험적 칸 구성이 등장한다.",
+          "source": {
+            "url": "https://tezukaosamu.net/en/manga/393.html",
+            "label": "데즈카 오사무 공식 아카이브",
+            "anchor": "Phoenix: Space, DESCRIPTIONS: conversations between four lifeboats in four horizontal strips"
+          }
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30401",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "anatomical-metamorphosis",
+          "text": "눈이 붙은 손이나 말을 하는 종양 같은 요괴 조형을 연상하며 신이치의 오른손에 다른 생명의 얼굴을 만들어 낸 만화적 신체 변형.",
+          "source": {
+            "url": "https://archive.kodansha.us/2016/11/02/creator-interview-hitoshi-iwaaki-parasyte/index.html",
+            "label": "코단샤 작가 인터뷰",
+            "anchor": "오른손 기생체 미기, 일본 요괴의 눈 달린 손과 말하는 종양"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 248,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|1988|기생수",
+        "target": "MANGA|1954|불새",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈기생수〉: 작은 표정 칸에서 변형된 형태가 칸을 채우는 전환. 〈불새〉: 칸의 크기 변화로 작은 개인과 광대한 공간을 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      },
+      {
+        "row": 282,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|1954|불새",
+        "target": "MANGA|1988|기생수",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈불새〉: 칸의 크기 변화로 작은 개인과 광대한 공간을 대비. 〈기생수〉: 작은 표정 칸에서 변형된 형태가 칸을 채우는 전환.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 2,
+      "noCitation": 2
+    }
+  },
+  {
+    "id": "3164cb10e113aae3",
+    "pairKey": "ANIME|1978|미래소년 코난~~MANGA|2001|강철의 연금술사",
+    "a": "ANIME|1978|미래소년 코난",
+    "b": "MANGA|2001|강철의 연금술사",
+    "providerA": [
+      {
+        "providerId": "anilist:302",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30025",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 852,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|1978|미래소년 코난",
+        "target": "MANGA|2001|강철의 연금술사",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈미래소년 코난〉: 거대한 산업 시설과 작게 그린 아이의 몸동작 대비. 〈강철의 연금술사〉: 갑옷의 큰 실루엣과 상대적으로 작은 인물의 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "b0658b7e58176dfe",
+    "pairKey": "ANIME|1979|도라에몽~~MANGA|2003|플루토",
+    "a": "ANIME|1979|도라에몽",
+    "b": "MANGA|2003|플루토",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:57911",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30745",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 426,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|1979|도라에몽",
+        "target": "MANGA|2003|플루토",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈도라에몽〉: 둥근 인물 윤곽과 단순한 기하학적 도구 형태. 〈플루토〉: 기계 부품의 정밀한 윤곽과 사실적인 얼굴 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "f976b61b36fc1c86",
+    "pairKey": "ANIME|1985|천사의 알~~MANGA|1985|시티헌터",
+    "a": "ANIME|1985|천사의 알",
+    "b": "MANGA|1985|시티헌터",
+    "providerA": [
+      {
+        "providerId": "anime:천사의알:1985",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "ink-illustration",
+          "text": "아마노 요시타카의 잉크 회화 양식을 살린 손그림의 우화적 화면.",
+          "source": {
+            "url": "https://store.gkids.com/products/angels-egg-music-collection-living-in-water-ost",
+            "label": "GKIDS 공식 음반 소개",
+            "anchor": "아마노 요시타카의 잉크 회화 양식과 손그림 알레고리"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 795,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|1985|시티헌터",
+        "target": "ANIME|1985|천사의 알",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈시티헌터〉: 정밀한 도시 배경과 과장된 인물의 표정 선 대비. 〈천사의 알〉: 고딕 건축물과 화석에 빽빽하게 그린 세밀한 선.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "dd91809aa181ccc9",
+    "pairKey": "ANIME|1988|이웃집 토토로~~MANGA|1982|바람계곡의 나우시카",
+    "a": "ANIME|1988|이웃집 토토로",
+    "b": "MANGA|1982|바람계곡의 나우시카",
+    "providerA": [
+      {
+        "providerId": "anilist:523",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "domestic-detail",
+          "text": "다다미 위 도시락 통과 식기, 찜통을 화면 아래에 놓고 그 사이에서 음식을 준비하는 소녀를 배치한 생활 밀착형 화면.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/totoro015.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 15",
+            "anchor": "다다미 위 소녀와 여러 개 도시락, 찜통·식기"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30651",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 886,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|1988|이웃집 토토로",
+        "target": "MANGA|1982|바람계곡의 나우시카",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈이웃집 토토로〉: 커다란 토토로의 둥근 형상과 작은 아이의 대비. 〈바람계곡의 나우시카〉: 거대한 생물의 몸과 작은 인물이 한 그림에 놓이는 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "420d7ccd58770950",
+    "pairKey": "ANIME|1995|공각기동대~~MANGA|1998|히카루의 바둑",
+    "a": "ANIME|1995|공각기동대",
+    "b": "MANGA|1998|히카루의 바둑",
+    "providerA": [
+      {
+        "providerId": "anime:공각기동대:1995",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "texture",
+          "text": "도시의 빗줄기는 셀 표면에 난 흠집과 필터를 이용해 만들고, 배경 간판의 글자와 디자인을 출력해 붙여 아날로그 화면 안에 합성했다.",
+          "source": {
+            "url": "https://theghostintheshell.jp/feature/interview02_3",
+            "label": "공각기동대 공식 오시이 마모루 감독 인터뷰 #03",
+            "anchor": "제작비와 시간에 관한 문답: 간판은 컴퓨터 출력물을 붙이고 비는 셀 흠집과 필터로 처리했음을 직접 설명."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 808,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|1998|히카루의 바둑",
+        "target": "ANIME|1995|공각기동대",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈히카루의 바둑〉: 돌 하나를 놓는 순간을 다른 인물의 반응 그림으로 길게 분절. 〈공각기동대〉: 배를 탄 인물 사이에 도시 풍경을 길게 끼우는 몽타주.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "be755866916135e3",
+    "pairKey": "ANIME|1995|공각기동대~~MANGA|2006|바닷마을 다이어리",
+    "a": "ANIME|1995|공각기동대",
+    "b": "MANGA|2006|바닷마을 다이어리",
+    "providerA": [
+      {
+        "providerId": "anime:공각기동대:1995",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "texture",
+          "text": "도시의 빗줄기는 셀 표면에 난 흠집과 필터를 이용해 만들고, 배경 간판의 글자와 디자인을 출력해 붙여 아날로그 화면 안에 합성했다.",
+          "source": {
+            "url": "https://theghostintheshell.jp/feature/interview02_3",
+            "label": "공각기동대 공식 오시이 마모루 감독 인터뷰 #03",
+            "anchor": "제작비와 시간에 관한 문답: 간판은 컴퓨터 출력물을 붙이고 비는 셀 흠집과 필터로 처리했음을 직접 설명."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 787,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|2006|바닷마을 다이어리",
+        "target": "ANIME|1995|공각기동대",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈바닷마을 다이어리〉: 짧은 대화 사이에 비운 풍경 칸을 삽입. 〈공각기동대〉: 배를 탄 인물 사이에 도시 풍경을 길게 끼우는 몽타주.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "00f87faaba9e5d31",
+    "pairKey": "ANIME|1995|신세기 에반게리온~~MANGA|1996|도박묵시록 카이지",
+    "a": "ANIME|1995|신세기 에반게리온",
+    "b": "MANGA|1996|도박묵시록 카이지",
+    "providerA": [
+      {
+        "providerId": "anime:신세기에반게리온:1995",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "sketch-instead-of-painted-cels",
+          "text": "1995년 시작한 TV판은 후반부 인물을 매끈하게 채색한 셀로만 보여 주지 않는다. 선과 미완성처럼 보이는 스케치 자체도 인물의 상태를 표현하는 화면으로 쓴다.",
+          "source": {
+            "url": "https://gwern.net/doc/anime/eva/tv/1996-newtype-anno-interview",
+            "label": "Newtype 1996년 6월 안노 히데아키 인터뷰 (영문 번역 보관본)",
+            "anchor": "1995년 시작한 TV판에 관한 직접 인터뷰. 완성된 셀 이외에 스케치로도 인물을 표현할 수 있다는 연출 의도와 16화의 선에 관한 발언. 극장판이나 리빌드에 대한 주장이 아님."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 340,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|1996|도박묵시록 카이지",
+        "target": "ANIME|1995|신세기 에반게리온",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈도박묵시록 카이지〉: 극단적으로 길어진 얼굴 윤곽과 뾰족한 선. 〈신세기 에반게리온〉: 마지막 부분에 등장하는 스케치선과 화면 위 문자.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "d50af588041d88dd",
+    "pairKey": "ANIME|1995|신세기 에반게리온~~MANGA|1998|히카루의 바둑",
+    "a": "ANIME|1995|신세기 에반게리온",
+    "b": "MANGA|1998|히카루의 바둑",
+    "providerA": [
+      {
+        "providerId": "anime:신세기에반게리온:1995",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "sketch-instead-of-painted-cels",
+          "text": "1995년 시작한 TV판은 후반부 인물을 매끈하게 채색한 셀로만 보여 주지 않는다. 선과 미완성처럼 보이는 스케치 자체도 인물의 상태를 표현하는 화면으로 쓴다.",
+          "source": {
+            "url": "https://gwern.net/doc/anime/eva/tv/1996-newtype-anno-interview",
+            "label": "Newtype 1996년 6월 안노 히데아키 인터뷰 (영문 번역 보관본)",
+            "anchor": "1995년 시작한 TV판에 관한 직접 인터뷰. 완성된 셀 이외에 스케치로도 인물을 표현할 수 있다는 연출 의도와 16화의 선에 관한 발언. 극장판이나 리빌드에 대한 주장이 아님."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 807,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|1998|히카루의 바둑",
+        "target": "ANIME|1995|신세기 에반게리온",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈히카루의 바둑〉: 돌 하나를 놓는 순간을 다른 인물의 반응 그림으로 길게 분절. 〈신세기 에반게리온〉: 정지 화면의 시간을 과감하게 길게 유지하는 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "2d8d8c314fadf5b9",
+    "pairKey": "ANIME|1997|모노노케 히메~~MANGA|1994|바람의 검심",
+    "a": "ANIME|1997|모노노케 히메",
+    "b": "MANGA|1994|바람의 검심",
+    "providerA": [
+      {
+        "providerId": "anilist:164",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "color-emphasis",
+          "text": "검고 푸른 숲 배경 한가운데에 붉고 흰 가면과 흰 털 장식을 한 산을 배치해 인물의 몸짓을 강조한다.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/mononoke015.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 15",
+            "anchor": "어두운 숲 배경에서 붉고 흰 가면이 강조된 산"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 790,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|1994|바람의 검심",
+        "target": "ANIME|1997|모노노케 히메",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈바람의 검심〉: 길고 강한 동작선과 바뀌는 인물의 실루엣. 〈모노노케 히메〉: 검붉게 꿈틀거리는 곡선과 숲의 세밀한 나뭇가지.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "2ff30a01e711dfc2",
+    "pairKey": "ANIME|1997|모노노케 히메~~MANGA|2001|강철의 연금술사",
+    "a": "ANIME|1997|모노노케 히메",
+    "b": "MANGA|2001|강철의 연금술사",
+    "providerA": [
+      {
+        "providerId": "anilist:164",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "color-emphasis",
+          "text": "검고 푸른 숲 배경 한가운데에 붉고 흰 가면과 흰 털 장식을 한 산을 배치해 인물의 몸짓을 강조한다.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/mononoke015.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 15",
+            "anchor": "어두운 숲 배경에서 붉고 흰 가면이 강조된 산"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30025",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 251,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|2001|강철의 연금술사",
+        "target": "ANIME|1997|모노노케 히메",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈강철의 연금술사〉: 갑옷의 큰 실루엣과 상대적으로 작은 인물의 대비. 〈모노노케 히메〉: 거대한 신들의 형상과 인간의 움직임을 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "c3bf661733d6c1c9",
+    "pairKey": "ANIME|1998|Serial Experiments Lain~~MANGA|1970|도라에몽",
+    "a": "ANIME|1998|Serial Experiments Lain",
+    "b": "MANGA|1970|도라에몽",
+    "providerA": [
+      {
+        "providerId": "anime:serialexperimentslain:1998",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "wikipedia:358135",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 512,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|1970|도라에몽",
+        "target": "ANIME|1998|Serial Experiments Lain",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈도라에몽〉: 동그라미와 단순한 곡선을 이용한 캐릭터 형태. 〈Serial Experiments Lain〉: 전깃줄이 하늘을 수직·수평으로 가로지르는 이미지.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "e60ea0a88ceb8a52",
+    "pairKey": "ANIME|1998|Serial Experiments Lain~~MANGA|1999|나루토",
+    "a": "ANIME|1998|Serial Experiments Lain",
+    "b": "MANGA|1999|나루토",
+    "providerA": [
+      {
+        "providerId": "anime:serialexperimentslain:1998",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 820,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|1999|나루토",
+        "target": "ANIME|1998|Serial Experiments Lain",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈나루토〉: 인물의 빠른 이동을 강조하는 굵은 동작선. 〈Serial Experiments Lain〉: 전깃줄이 하늘을 수직·수평으로 가로지르는 이미지.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "f5f641c2bd4e298b",
+    "pairKey": "ANIME|1998|Serial Experiments Lain~~MANGA|2005|요츠바랑",
+    "a": "ANIME|1998|Serial Experiments Lain",
+    "b": "MANGA|2005|요츠바랑",
+    "providerA": [
+      {
+        "providerId": "anime:serialexperimentslain:1998",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:X-FGMgAACAAJ",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 660,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|2005|요츠바랑",
+        "target": "ANIME|1998|Serial Experiments Lain",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈요츠바랑〉: 작은 행동을 여러 조용한 칸으로 나누고 대사를 생략. 〈Serial Experiments Lain〉: 움직임이 거의 없는 화면에 전자음과 침묵을 길게 남기는 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "3f562afb8c230b71",
+    "pairKey": "ANIME|1998|Serial Experiments Lain~~MANGA|2021|타코피의 원죄",
+    "a": "ANIME|1998|Serial Experiments Lain",
+    "b": "MANGA|2021|타코피의 원죄",
+    "providerA": [
+      {
+        "providerId": "anime:serialexperimentslain:1998",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "wikipedia:3602338",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 504,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|2021|타코피의 원죄",
+        "target": "ANIME|1998|Serial Experiments Lain",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈타코피의 원죄〉: 둥글고 단순한 타코피의 형태와 인간 캐릭터의 표정 묘사 대비. 〈Serial Experiments Lain〉: 전깃줄이 하늘을 수직·수평으로 가로지르는 이미지.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "597e79c0a8ef3e78",
+    "pairKey": "ANIME|1999|소녀혁명 우테나 - Adolescence 묵시록~~MANGA|2000|NANA",
+    "a": "ANIME|1999|소녀혁명 우테나 - Adolescence 묵시록",
+    "b": "MANGA|2000|NANA",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:19738",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "surreal-theatrical-form",
+          "text": "장미의 신부를 둘러싼 결투를 동화적 서사와 초현실적 오페라 형식의 결합으로 표현한다.",
+          "source": {
+            "url": "https://gkids.com/films/adolescence-of-utena/",
+            "label": "GKIDS 공식 배급작 소개",
+            "anchor": "왕자가 되려는 우테나와 장미의 신부를 둘러싼 결투, 동화와 초현실주의 오페라 형식"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30028",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 403,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|1999|소녀혁명 우테나 - Adolescence 묵시록",
+        "target": "MANGA|2000|NANA",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈소녀혁명 우테나 - Adolescence 묵시록〉: 장미가 덮인 무대 위에 인물을 작게 배치. 〈NANA〉: 인물의 독백을 그림 여백에 배치하는 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "f412a1d9fd8b5870",
+    "pairKey": "ANIME|2002|공각기동대 STAND ALONE COMPLEX~~MANGA|2000|NANA",
+    "a": "ANIME|2002|공각기동대 STAND ALONE COMPLEX",
+    "b": "MANGA|2000|NANA",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:1095",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "colored-episode-structure",
+          "text": "감독은 일회 완결 편의 제목 배경을 녹색, 웃는 남자와 관련된 장기 사건 편의 제목 배경을 파랑으로 구분했다.",
+          "source": {
+            "url": "https://theghostintheshell.jp/feature/interview08_2",
+            "label": "공식 출판사·배급사 작품 안내",
+            "anchor": "2002 TV 감독 인터뷰: 개별 사건 편·웃는 남자 관련 편의 구분, 타이틀 백 색상 녹색과 파랑"
+          }
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30028",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 545,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2002|공각기동대 STAND ALONE COMPLEX",
+        "target": "MANGA|2000|NANA",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈공각기동대 STAND ALONE COMPLEX〉: 미래 도시의 상세한 부품과 기계 윤곽을 그린 이미지. 〈NANA〉: 가늘고 긴 인체 비례와 세밀한 의상 외곽선.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "eb66cc5131073ac1",
+    "pairKey": "ANIME|2003|텍스놀라이즈~~MANGA|1982|바람계곡의 나우시카",
+    "a": "ANIME|2003|텍스놀라이즈",
+    "b": "MANGA|1982|바람계곡의 나우시카",
+    "providerA": [
+      {
+        "providerId": "anime:텍스놀라이즈:2003",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "pale-overexposed-figure-contours",
+          "text": "3화의 한 장면은 두 인물과 뒤의 벽을 거의 같은 밝기의 엷은 청회색으로 그린다. 뻗은 팔의 가는 윤곽과 한 인물의 짙은 머리카락만 두드러진다.",
+          "source": {
+            "url": "https://www.b-ch.com/titles/6111/003",
+            "label": "반다이 채널 · 2003년 TV판 3화 TEXHNOPHILE",
+            "anchor": "이치세가 부모에 관한 불행한 기억에서 깨어나자 닥은 자신이 만든 의수와 의족을 조정하기 시작한다. 같은 3화의 공식 스틸은 팔을 뻗은 인물과 그 앞의 다른 인물을 윤곽이 희미해질 만큼 밝은 청회색 공간에 담는다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30651",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 259,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|1982|바람계곡의 나우시카",
+        "target": "ANIME|2003|텍스놀라이즈",
+        "tier": "structural",
+        "method": null,
+        "reason": "화면과 지면의 질감 · 〈바람계곡의 나우시카〉: 세밀하게 겹쳐 그린 자연물과 기계 표면. 〈텍스놀라이즈〉: 낡고 부식된 도시 표면을 강조하는 배경 미술.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "2d1ef70913e8f3ad",
+    "pairKey": "ANIME|2005|신 도라에몽~~MANGA|2000|NANA",
+    "a": "ANIME|2005|신 도라에몽",
+    "b": "MANGA|2000|NANA",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:65733",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30028",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 430,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2005|신 도라에몽",
+        "target": "MANGA|2000|NANA",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈신 도라에몽〉: 원작의 둥근 인물 비례를 매끈한 윤곽선으로 그린 화면. 〈NANA〉: 가늘고 긴 인체 비례와 세밀한 의상 외곽선.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "ce7eed2d84cad2bc",
+    "pairKey": "ANIME|2009|강철의 연금술사 BROTHERHOOD~~MANGA|1996|도박묵시록 카이지",
+    "a": "ANIME|2009|강철의 연금술사 BROTHERHOOD",
+    "b": "MANGA|1996|도박묵시록 카이지",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:31911",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "blue-uplight-on-childhood-faces",
+          "text": "2화 대표 장면은 어린 형제의 얼굴을 나란히 놓고 아래에서 올라오는 푸른빛으로 비춘다. 닮은 두 표정이 같은 광원에 묶인다.",
+          "source": {
+            "url": "https://www.hagaren.jp/about/story.html",
+            "label": "2009년 FULLMETAL ALCHEMIST 공식 · 1화·2화 소개와 회차 스틸",
+            "anchor": "1화에서 에드와 알은 중앙에서 대총통의 명을 받아 반체제 쪽으로 돌아선 전직 국가연금술사 아이작을 추적한다. 2화 소개 스틸은 어린 형제의 얼굴에 아래서 푸른빛이 번진다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 633,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2009|강철의 연금술사 BROTHERHOOD",
+        "target": "MANGA|1996|도박묵시록 카이지",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈강철의 연금술사 BROTHERHOOD〉: 연성진의 기하학적 선이 움직이며 빛나는 화면. 〈도박묵시록 카이지〉: 극단적으로 길어진 얼굴 윤곽과 뾰족한 선.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "c90c75af2a6f7986",
+    "pairKey": "ANIME|2009|레드라인~~MANGA|1999|플라네테스",
+    "a": "ANIME|2009|레드라인",
+    "b": "MANGA|1999|플라네테스",
+    "providerA": [
+      {
+        "providerId": "anilist:6675",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "hand-drawn-movement",
+          "text": "약 십만 장의 손그림을 사용해 차가 달리는 동작을 애니메이션으로 구현했다.",
+          "source": {
+            "url": "https://madhouse.co.jp/english/works/movie_redline/",
+            "label": "MADHOUSE · 제작사 / 카탈로그 2009 영화제판, 일본 극장 2010",
+            "anchor": "군사 행성을 달리는 레이스에서 JP는 차와 운전술로 승부. 제작사는 7년, 약 십만 장의 손그림을 기록. 일본 개봉 연도는 카탈로그 키와 별개."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 804,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|1999|플라네테스",
+        "target": "ANIME|2009|레드라인",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈플라네테스〉: 세밀하게 그린 우주 장비와 기하학적 기계 윤곽. 〈레드라인〉: 손으로 그린 굵은 외곽선과 과장된 원근감.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "6198e53de2b4d8bb",
+    "pairKey": "ANIME|2009|레드라인~~MANGA|2008|바라카몬",
+    "a": "ANIME|2009|레드라인",
+    "b": "MANGA|2008|바라카몬",
+    "providerA": [
+      {
+        "providerId": "anilist:6675",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "hand-drawn-movement",
+          "text": "약 십만 장의 손그림을 사용해 차가 달리는 동작을 애니메이션으로 구현했다.",
+          "source": {
+            "url": "https://madhouse.co.jp/english/works/movie_redline/",
+            "label": "MADHOUSE · 제작사 / 카탈로그 2009 영화제판, 일본 극장 2010",
+            "anchor": "군사 행성을 달리는 레이스에서 JP는 차와 운전술로 승부. 제작사는 7년, 약 십만 장의 손그림을 기록. 일본 개봉 연도는 카탈로그 키와 별개."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "wikidata:Q6579725",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 708,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|2008|바라카몬",
+        "target": "ANIME|2009|레드라인",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈바라카몬〉: 서예 붓선과 만화의 매끈한 인물 윤곽이 함께 등장. 〈레드라인〉: 손으로 그린 굵은 외곽선과 과장된 원근감.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "f9f7e55ad9a0ba56",
+    "pairKey": "ANIME|2010|아마가미 SS~~MANGA|1999|20세기 소년",
+    "a": "ANIME|2010|아마가미 SS",
+    "b": "MANGA|1999|20세기 소년",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:52083",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30003",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 420,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2010|아마가미 SS",
+        "target": "MANGA|1999|20세기 소년",
+        "tier": "structural",
+        "method": null,
+        "reason": "이미지의 반복 · 〈아마가미 SS〉: 학교와 거리의 동일한 장소가 다른 이야기에서 되풀이. 〈20세기 소년〉: 같은 상징 문양이 여러 시간대의 그림에 반복 등장.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "942d4e2d5f9ab2ce",
+    "pairKey": "ANIME|2012|마법소녀 마도카☆마기카 [후편] 영원의 이야기~~MANGA|1998|배가본드",
+    "a": "ANIME|2012|마법소녀 마도카☆마기카 [후편] 영원의 이야기",
+    "b": "MANGA|1998|배가본드",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:152044",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "viewpoint",
+          "text": "후편에서는 마도카와 다른 길을 걷던 호무라를 또 하나의 중심인물로 삼아 그녀의 사연을 드러낸다.",
+          "source": {
+            "url": "https://www.wowow.co.jp/detail/105730",
+            "label": "WOWOW 방송 작품 소개",
+            "anchor": "마도카는 계약을 고민하고 호무라는 자기 소원을 되짚으며 마도카의 계약을 막으려 한다."
+          }
+        },
+        "batch": "anime-films-series.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30656",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 518,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2012|마법소녀 마도카☆마기카 [후편] 영원의 이야기",
+        "target": "MANGA|1998|배가본드",
+        "tier": "structural",
+        "method": null,
+        "reason": "화면과 지면의 질감 · 〈마법소녀 마도카☆마기카 [후편] 영원의 이야기〉: 종이 조각과 패턴을 합성한 결계 그림. 〈배가본드〉: 거친 먹선과 비워 둔 흰 종이 표면의 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "4f1271e8360a8478",
+    "pairKey": "ANIME|2013|공각기동대 ARISE~~MANGA|2000|NANA",
+    "a": "ANIME|2013|공각기동대 ARISE",
+    "b": "MANGA|2000|NANA",
+    "providerA": [
+      {
+        "providerId": "wikidata:Q13511909",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-editions.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30028",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 699,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2013|공각기동대 ARISE",
+        "target": "MANGA|2000|NANA",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈공각기동대 ARISE〉: 기계 장치의 정교한 선과 매끈한 인물 윤곽. 〈NANA〉: 가늘고 긴 인체 비례와 세밀한 의상 외곽선.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "cb0d886235c92bfe",
+    "pairKey": "ANIME|2014|기생수~~MANGA|1985|시티헌터",
+    "a": "ANIME|2014|기생수",
+    "b": "MANGA|1985|시티헌터",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:61459",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "limb-to-face-transformation",
+          "text": "미기의 설정화에서는 가늘게 늘어난 돌기 끝에 눈이 달리고 손바닥 쪽에 이빨 난 입이 벌어진다. 손의 일부가 얼굴의 일부로 바뀐다.",
+          "source": {
+            "url": "https://www.vap.co.jp/kiseiju/sp/chara/migi.html",
+            "label": "VAP · 2014년 애니메이션 미기 캐릭터 설정화",
+            "anchor": "공식 설정화와 변형 예시 그림에서 손가락처럼 가늘게 뻗은 돌기 끝에 눈이 달리고, 손바닥 쪽에 이빨이 난 입이 나타나는 형상을 확인."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 796,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|1985|시티헌터",
+        "target": "ANIME|2014|기생수",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈시티헌터〉: 정밀한 도시 배경과 과장된 인물의 표정 선 대비. 〈기생수〉: 인체 윤곽이 늘어나고 갈라지는 형상 변화.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "7114054dca9a1ecc",
+    "pairKey": "ANIME|2014|기생수~~MANGA|1988|마스터 키튼",
+    "a": "ANIME|2014|기생수",
+    "b": "MANGA|1988|마스터 키튼",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:61459",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "limb-to-face-transformation",
+          "text": "미기의 설정화에서는 가늘게 늘어난 돌기 끝에 눈이 달리고 손바닥 쪽에 이빨 난 입이 벌어진다. 손의 일부가 얼굴의 일부로 바뀐다.",
+          "source": {
+            "url": "https://www.vap.co.jp/kiseiju/sp/chara/migi.html",
+            "label": "VAP · 2014년 애니메이션 미기 캐릭터 설정화",
+            "anchor": "공식 설정화와 변형 예시 그림에서 손가락처럼 가늘게 뻗은 돌기 끝에 눈이 달리고, 손바닥 쪽에 이빨이 난 입이 나타나는 형상을 확인."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 783,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|1988|마스터 키튼",
+        "target": "ANIME|2014|기생수",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈마스터 키튼〉: 사물의 근접 그림들을 순서대로 연결하는 칸 배치. 〈기생수〉: 보통 사람의 얼굴과 일그러진 형상을 근접 이미지로 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "159aeeed020804cd",
+    "pairKey": "ANIME|2014|기생수~~MANGA|1990|유유백서",
+    "a": "ANIME|2014|기생수",
+    "b": "MANGA|1990|유유백서",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:61459",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "limb-to-face-transformation",
+          "text": "미기의 설정화에서는 가늘게 늘어난 돌기 끝에 눈이 달리고 손바닥 쪽에 이빨 난 입이 벌어진다. 손의 일부가 얼굴의 일부로 바뀐다.",
+          "source": {
+            "url": "https://www.vap.co.jp/kiseiju/sp/chara/migi.html",
+            "label": "VAP · 2014년 애니메이션 미기 캐릭터 설정화",
+            "anchor": "공식 설정화와 변형 예시 그림에서 손가락처럼 가늘게 뻗은 돌기 끝에 눈이 달리고, 손바닥 쪽에 이빨이 난 입이 나타나는 형상을 확인."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 879,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|1990|유유백서",
+        "target": "ANIME|2014|기생수",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈유유백서〉: 힘의 움직임을 굵은 검은 외곽선과 동작선으로 표현. 〈기생수〉: 인체 윤곽이 늘어나고 갈라지는 형상 변화.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "75bb35db9101bc08",
+    "pairKey": "ANIME|2014|기생수~~MANGA|2008|바라카몬",
+    "a": "ANIME|2014|기생수",
+    "b": "MANGA|2008|바라카몬",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:61459",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "limb-to-face-transformation",
+          "text": "미기의 설정화에서는 가늘게 늘어난 돌기 끝에 눈이 달리고 손바닥 쪽에 이빨 난 입이 벌어진다. 손의 일부가 얼굴의 일부로 바뀐다.",
+          "source": {
+            "url": "https://www.vap.co.jp/kiseiju/sp/chara/migi.html",
+            "label": "VAP · 2014년 애니메이션 미기 캐릭터 설정화",
+            "anchor": "공식 설정화와 변형 예시 그림에서 손가락처럼 가늘게 뻗은 돌기 끝에 눈이 달리고, 손바닥 쪽에 이빨이 난 입이 나타나는 형상을 확인."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "wikidata:Q6579725",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 709,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|2008|바라카몬",
+        "target": "ANIME|2014|기생수",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈바라카몬〉: 서예 붓선과 만화의 매끈한 인물 윤곽이 함께 등장. 〈기생수〉: 인체 윤곽이 늘어나고 갈라지는 형상 변화.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "2ffb3906828a7805",
+    "pairKey": "ANIME|2014|기생수~~MANGA|2011|은수저",
+    "a": "ANIME|2014|기생수",
+    "b": "MANGA|2011|은수저",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:61459",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "limb-to-face-transformation",
+          "text": "미기의 설정화에서는 가늘게 늘어난 돌기 끝에 눈이 달리고 손바닥 쪽에 이빨 난 입이 벌어진다. 손의 일부가 얼굴의 일부로 바뀐다.",
+          "source": {
+            "url": "https://www.vap.co.jp/kiseiju/sp/chara/migi.html",
+            "label": "VAP · 2014년 애니메이션 미기 캐릭터 설정화",
+            "anchor": "공식 설정화와 변형 예시 그림에서 손가락처럼 가늘게 뻗은 돌기 끝에 눈이 달리고, 손바닥 쪽에 이빨이 난 입이 나타나는 형상을 확인."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 798,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|2011|은수저",
+        "target": "ANIME|2014|기생수",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈은수저〉: 넓은 농지 풍경과 실내의 작은 사물 근접 그림 교차. 〈기생수〉: 보통 사람의 얼굴과 일그러진 형상을 근접 이미지로 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "c6f6847f6352df5a",
+    "pairKey": "ANIME|2014|기생수~~MANGA|2011|치하야후루",
+    "a": "ANIME|2014|기생수",
+    "b": "MANGA|2011|치하야후루",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:61459",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "limb-to-face-transformation",
+          "text": "미기의 설정화에서는 가늘게 늘어난 돌기 끝에 눈이 달리고 손바닥 쪽에 이빨 난 입이 벌어진다. 손의 일부가 얼굴의 일부로 바뀐다.",
+          "source": {
+            "url": "https://www.vap.co.jp/kiseiju/sp/chara/migi.html",
+            "label": "VAP · 2014년 애니메이션 미기 캐릭터 설정화",
+            "anchor": "공식 설정화와 변형 예시 그림에서 손가락처럼 가늘게 뻗은 돌기 끝에 눈이 달리고, 손바닥 쪽에 이빨이 난 입이 나타나는 형상을 확인."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:oMIDqAAACAAJ",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 480,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|2011|치하야후루",
+        "target": "ANIME|2014|기생수",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈치하야후루〉: 카드와 손 끝과 눈을 교차 배치한 근접 그림. 〈기생수〉: 보통 사람의 얼굴과 일그러진 형상을 근접 이미지로 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "1dfc6e4e8891af74",
+    "pairKey": "ANIME|2014|핑퐁~~MANGA|1990|슬램덩크",
+    "a": "ANIME|2014|핑퐁",
+    "b": "MANGA|1990|슬램덩크",
+    "providerA": [
+      {
+        "providerId": "anime:핑퐁:2014",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "split-screen-gaze-transfer",
+          "text": "3화의 분할 화면은 동작이 끝난 칸을 지우거나 색을 빼서 아직 움직이는 칸으로 시선을 넘긴다.",
+          "source": {
+            "url": "https://www.pingpong-anime.tv/taaf/",
+            "label": "공식 사이트 · 유아사 마사아키 감독의 회차별 연출 대담",
+            "anchor": "3화의 분할 화면에서 동작을 마친 칸을 지우거나 탈색해 아직 움직이는 칸으로 눈길을 모으는 연출을 설명한다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30051",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "embodied-motion",
+          "text": "선수의 움직임과 근육의 형태, 경기 중 흐르는 땀을 그려 코트에서 몸이 겪는 긴장과 운동감을 지면에 전달한다.",
+          "source": {
+            "url": "https://dictionary.sanseido-publ.co.jp/wordpress/wp-content/themes/dictionaryandbeyond/pdf/ssd16248.pdf#page=5",
+            "label": "산세이도 일본판 대영박물관 만화전 도록",
+            "anchor": "SLAM DUNK 만화 발췌 제275화 4페이지(1996), 인물의 움직임·근육 형태·경기 중 땀의 묘사"
+          }
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 220,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2014|핑퐁",
+        "target": "MANGA|1990|슬램덩크",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈핑퐁〉: 떨리는 선과 길게 늘어난 인체 비율. 〈슬램덩크〉: 뛰어오르는 인물을 가르는 동작선.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "7c15162f1c2f3d24",
+    "pairKey": "ANIME|2021|오드 택시~~MANGA|2001|강철의 연금술사",
+    "a": "ANIME|2021|오드 택시",
+    "b": "MANGA|2001|강철의 연금술사",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:116727",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "fragmented-signals",
+          "text": "의인화된 동물 캐릭터들을 비선형으로 연결하며 TV·라디오에서 단편 정보를 흘리는 시청각 구성.",
+          "source": {
+            "url": "https://www.crunchyroll.com/id/news/features/2021/6/11/feature-how-oddtaxis-big-cast-keeps-its-mystery-interesting",
+            "label": "공식 스트리밍 배급사 작품 해설",
+            "anchor": "동물 캐릭터 디자인, 비선형 구성, 라디오·TV 단서"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30025",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 629,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2021|오드 택시",
+        "target": "MANGA|2001|강철의 연금술사",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈오드 택시〉: 동물 캐릭터를 단순하고 평면적인 외곽선으로 표현. 〈강철의 연금술사〉: 기하학적인 연성진과 둥글고 단순한 인물 외곽선.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "d93dcb84386392d2",
+    "pairKey": "ANIME|2023|플루토~~MANGA|2022|지. (지구의 운동에 대하여)",
+    "a": "ANIME|2023|플루토",
+    "b": "MANGA|2022|지. (지구의 운동에 대하여)",
+    "providerA": [
+      {
+        "providerId": "anime:플루토:2023",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "character-acting-in-model-sheets",
+          "text": "설정표에서 키를 맞추느라 똑바로 서 있는 인물까지 자세를 다듬었다. 우라사와는 어떤 등은 더 굽히고, 어떤 얼굴은 덜 험하게 해 달라고 주문했다.",
+          "source": {
+            "url": "https://www.gigazine.net/gsc_news/en/20231026-pluto-naoki-urasawa-interview",
+            "label": "GIGAZINE · 애니메이션 감수에 직접 관여한 우라사와 나오키 인터뷰",
+            "anchor": "캐릭터 설정용 신장 비교표에서 곧게 서 있는 자세를 인물에 맞게 굽히거나, 지나치게 굳은 얼굴을 조정해 달라고 한 사례를 말한다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:Eb-fEAAAQBAJ",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 477,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|2022|지. (지구의 운동에 대하여)",
+        "target": "ANIME|2023|플루토",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈지. (지구의 운동에 대하여)〉: 인물이 별을 올려다보는 시선과 넓은 검은 하늘을 한 칸에 배치. 〈플루토〉: 근접한 기계 부품과 인물 얼굴을 맞붙이는 화면.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "6631ed8190e8c56e",
+    "pairKey": "MANGA|1954|불새~~MANGA|1999|20세기 소년",
+    "a": "MANGA|1954|불새",
+    "b": "MANGA|1999|20세기 소년",
+    "providerA": [
+      {
+        "providerId": "anilist:31325",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "parallel-panel-layout",
+          "text": "연작의 「우주」편에는 네 구명정의 대화를 네 가로 칸에 동시에 배열하고 출발 전 장면으로 돌아가는 실험적 칸 구성이 등장한다.",
+          "source": {
+            "url": "https://tezukaosamu.net/en/manga/393.html",
+            "label": "데즈카 오사무 공식 아카이브",
+            "anchor": "Phoenix: Space, DESCRIPTIONS: conversations between four lifeboats in four horizontal strips"
+          }
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30003",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 283,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|1954|불새",
+        "target": "MANGA|1999|20세기 소년",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈불새〉: 칸의 크기 변화로 작은 개인과 광대한 공간을 대비. 〈20세기 소년〉: 인물의 눈과 표정에 집중한 작은 연속 칸.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "f1fcd92a17771934",
+    "pairKey": "MANGA|1970|도라에몽~~MANGA|2003|플루토",
+    "a": "MANGA|1970|도라에몽",
+    "b": "MANGA|2003|플루토",
+    "providerA": [
+      {
+        "providerId": "wikipedia:358135",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30745",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 513,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|1970|도라에몽",
+        "target": "MANGA|2003|플루토",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈도라에몽〉: 동그라미와 단순한 곡선을 이용한 캐릭터 형태. 〈플루토〉: 기계 부품의 정밀한 윤곽과 사실적인 얼굴 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "c8674fe942dd30b8",
+    "pairKey": "MANGA|1989|공각기동대 (만화)~~MANGA|1998|배가본드",
+    "a": "MANGA|1989|공각기동대 (만화)",
+    "b": "MANGA|1998|배가본드",
+    "providerA": [
+      {
+        "providerId": "wikipedia:71932",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "precise-drawing",
+          "text": "현실적이고 정밀한 묘사로 인간·기술 융합을 보여 주는 시로 마사무네의 만화 그림.",
+          "source": {
+            "url": "https://theghostintheshell.jp/introduction/article/about-ghost-in-the-shell",
+            "label": "공각기동대 공식 원작 소개",
+            "anchor": "현실적이고 정밀한 그리기, 인간·기술 융합"
+          }
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30656",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 510,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|1989|공각기동대 (만화)",
+        "target": "MANGA|1998|배가본드",
+        "tier": "structural",
+        "method": null,
+        "reason": "화면과 지면의 질감 · 〈공각기동대 (만화)〉: 기계 표면과 인체의 정교한 묘사를 한 칸에서 대비. 〈배가본드〉: 거친 먹선과 비워 둔 흰 종이 표면의 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "08c1c2dbf3fe908c",
+    "pairKey": "MANGA|1989|베르세르크~~MANGA|2001|강철의 연금술사",
+    "a": "MANGA|1989|베르세르크",
+    "b": "MANGA|2001|강철의 연금술사",
+    "providerA": [
+      {
+        "providerId": "anilist:30002",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30025",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 253,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|1989|베르세르크",
+        "target": "MANGA|2001|강철의 연금술사",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈베르세르크〉: 거대한 건물과 형상을 펼침면에 배치. 〈강철의 연금술사〉: 갑옷의 큰 실루엣과 상대적으로 작은 인물의 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "82c25244ef3e20e2",
+    "pairKey": "MANGA|1990|유유백서~~MANGA|1996|도박묵시록 카이지",
+    "a": "MANGA|1990|유유백서",
+    "b": "MANGA|1996|도박묵시록 카이지",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 880,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|1990|유유백서",
+        "target": "MANGA|1996|도박묵시록 카이지",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈유유백서〉: 힘의 움직임을 굵은 검은 외곽선과 동작선으로 표현. 〈도박묵시록 카이지〉: 극단적으로 길어진 얼굴 윤곽과 뾰족한 선.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "9d0c3b35515e6dda",
+    "pairKey": "MANGA|1994|명탐정 코난~~MANGA|2003|플루토",
+    "a": "MANGA|1994|명탐정 코난",
+    "b": "MANGA|2003|플루토",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30745",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 843,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|1994|명탐정 코난",
+        "target": "MANGA|2003|플루토",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈명탐정 코난〉: 사물 단서의 근접 그림과 이를 관찰하는 눈을 연결. 〈플루토〉: 눈과 손의 근접 그림을 연속 칸으로 배열.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "5167da33a807915c",
+    "pairKey": "MANGA|1994|바람의 검심~~MANGA|2003|데스노트",
+    "a": "MANGA|1994|바람의 검심",
+    "b": "MANGA|2003|데스노트",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30021",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "restrained-linework",
+          "text": "오바타 다케시가 깨끗한 선과 제한적인 질감 표현으로 차갑고 절제된 인물 그림을 만든다.",
+          "source": {
+            "url": "https://www.viz.com/blog/posts/death-note-all-in-one-edition",
+            "label": "VIZ 원작 만화 편집부 해설",
+            "anchor": "오바타의 깨끗한 선과 억제된 질감, 차갑고 날카로운 그림"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 789,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|1994|바람의 검심",
+        "target": "MANGA|2003|데스노트",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈바람의 검심〉: 작은 얼굴 칸에서 큰 동작 칸으로 바뀌는 페이지 구성. 〈데스노트〉: 독백과 대사가 많은 작은 칸과 큰 인물 그림의 교차.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "a9393be5b7d57d71",
+    "pairKey": "MANGA|1996|도박묵시록 카이지~~MANGA|2003|플루토",
+    "a": "MANGA|1996|도박묵시록 카이지",
+    "b": "MANGA|2003|플루토",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30745",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 339,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|1996|도박묵시록 카이지",
+        "target": "MANGA|2003|플루토",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈도박묵시록 카이지〉: 극단적으로 길어진 얼굴 윤곽과 뾰족한 선. 〈플루토〉: 기계 부품의 정밀한 윤곽과 사실적인 얼굴 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "341655136c55ac9a",
+    "pairKey": "MANGA|1998|피아노의 숲~~MANGA|2003|플루토",
+    "a": "MANGA|1998|피아노의 숲",
+    "b": "MANGA|2003|플루토",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30745",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 912,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|1998|피아노의 숲",
+        "target": "MANGA|2003|플루토",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈피아노의 숲〉: 건반과 손과 듣는 인물 얼굴의 근접 그림을 연달아 배치. 〈플루토〉: 눈과 손의 근접 그림을 연속 칸으로 배열.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "cb848afdb6514279",
+    "pairKey": "MANGA|1999|나루토~~MANGA|2001|강철의 연금술사",
+    "a": "MANGA|1999|나루토",
+    "b": "MANGA|2001|강철의 연금술사",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30025",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 819,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|1999|나루토",
+        "target": "MANGA|2001|강철의 연금술사",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈나루토〉: 동작과 손 모양을 작은 칸에 놓고 큰 그림으로 이어가는 구성. 〈강철의 연금술사〉: 신체 동작을 큰 칸에 배치하고 표정을 작은 칸으로 끊는 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "8ba86043c8188005",
+    "pairKey": "MANGA|2000|NANA~~MANGA|2001|강철의 연금술사",
+    "a": "MANGA|2000|NANA",
+    "b": "MANGA|2001|강철의 연금술사",
+    "providerA": [
+      {
+        "providerId": "anilist:30028",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30025",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 280,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|2000|NANA",
+        "target": "MANGA|2001|강철의 연금술사",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈NANA〉: 가늘고 긴 인체 비례와 세밀한 의상 외곽선. 〈강철의 연금술사〉: 기하학적인 연성진과 둥글고 단순한 인물 외곽선.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "a180da051c933b75",
+    "pairKey": "MANGA|2000|NANA~~MANGA|2008|바쿠만",
+    "a": "MANGA|2000|NANA",
+    "b": "MANGA|2008|바쿠만",
+    "providerA": [
+      {
+        "providerId": "anilist:30028",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 792,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|2008|바쿠만",
+        "target": "MANGA|2000|NANA",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈바쿠만〉: 만화 칸 속에 인물들이 그린 만화의 칸을 다시 배치. 〈NANA〉: 인물의 독백을 그림 여백에 배치하는 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "2da29a6b4791cda2",
+    "pairKey": "MANGA|2000|NANA~~MANGA|2021|블루 자이언트 슈프림",
+    "a": "MANGA|2000|NANA",
+    "b": "MANGA|2021|블루 자이언트 슈프림",
+    "providerA": [
+      {
+        "providerId": "anilist:30028",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:1TwpEAAAQBAJ",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-editions.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 471,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|2021|블루 자이언트 슈프림",
+        "target": "MANGA|2000|NANA",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈블루 자이언트 슈프림〉: 연주자의 몸과 관악기를 넓은 칸에 배치. 〈NANA〉: 인물의 독백을 그림 여백에 배치하는 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "6b60b61192034a8a",
+    "pairKey": "MANGA|2001|강철의 연금술사~~MANGA|2003|플루토",
+    "a": "MANGA|2001|강철의 연금술사",
+    "b": "MANGA|2003|플루토",
+    "providerA": [
+      {
+        "providerId": "anilist:30025",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30745",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 273,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|2003|플루토",
+        "target": "MANGA|2001|강철의 연금술사",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈플루토〉: 기계 부품의 정밀한 윤곽과 사실적인 얼굴 묘사. 〈강철의 연금술사〉: 기하학적인 연성진과 둥글고 단순한 인물 외곽선.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "e53322b8cc87f73d",
+    "pairKey": "MANGA|2001|강철의 연금술사~~MANGA|2005|빈란드 사가",
+    "a": "MANGA|2001|강철의 연금술사",
+    "b": "MANGA|2005|빈란드 사가",
+    "providerA": [
+      {
+        "providerId": "anilist:30025",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30642",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "key-moment-composition",
+          "text": "검술 장면을 연속된 동작으로 구상하되 지면에 남기는 개별 정지 이미지의 인상과 완성도를 중시한다.",
+          "source": {
+            "url": "https://archive.kodansha.us/2019/08/06/10-years-kodansha-august-vinland-saga/index.html",
+            "label": "고단샤 작가·감독 대담",
+            "anchor": "유키무라의 대담: In the manga ... sword fighting as an entire scene ... still images"
+          }
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 250,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|2001|강철의 연금술사",
+        "target": "MANGA|2005|빈란드 사가",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈강철의 연금술사〉: 갑옷의 큰 실루엣과 상대적으로 작은 인물의 대비. 〈빈란드 사가〉: 거대한 자연 풍경 속 작은 인물들.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "05af7bb92ff68727",
+    "pairKey": "MANGA|2001|강철의 연금술사~~MANGA|2011|은수저",
+    "a": "MANGA|2001|강철의 연금술사",
+    "b": "MANGA|2011|은수저",
+    "providerA": [
+      {
+        "providerId": "anilist:30025",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 799,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|2011|은수저",
+        "target": "MANGA|2001|강철의 연금술사",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈은수저〉: 넓은 농지 풍경과 실내의 작은 사물 근접 그림 교차. 〈강철의 연금술사〉: 신체 동작을 큰 칸에 배치하고 표정을 작은 칸으로 끊는 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "853b3a47426665ae",
+    "pairKey": "MANGA|2003|데스노트~~MANGA|2005|요츠바랑",
+    "a": "MANGA|2003|데스노트",
+    "b": "MANGA|2005|요츠바랑",
+    "providerA": [
+      {
+        "providerId": "anilist:30021",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "restrained-linework",
+          "text": "오바타 다케시가 깨끗한 선과 제한적인 질감 표현으로 차갑고 절제된 인물 그림을 만든다.",
+          "source": {
+            "url": "https://www.viz.com/blog/posts/death-note-all-in-one-edition",
+            "label": "VIZ 원작 만화 편집부 해설",
+            "anchor": "오바타의 깨끗한 선과 억제된 질감, 차갑고 날카로운 그림"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:X-FGMgAACAAJ",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 659,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|2005|요츠바랑",
+        "target": "MANGA|2003|데스노트",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈요츠바랑〉: 작은 행동을 여러 조용한 칸으로 나누고 대사를 생략. 〈데스노트〉: 필기하는 손과 관찰하는 눈을 작은 연속 컷으로 분절.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "0ada153d8949796d",
+    "pairKey": "MANGA|2003|데스노트~~MANGA|2021|타코피의 원죄",
+    "a": "MANGA|2003|데스노트",
+    "b": "MANGA|2021|타코피의 원죄",
+    "providerA": [
+      {
+        "providerId": "anilist:30021",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "restrained-linework",
+          "text": "오바타 다케시가 깨끗한 선과 제한적인 질감 표현으로 차갑고 절제된 인물 그림을 만든다.",
+          "source": {
+            "url": "https://www.viz.com/blog/posts/death-note-all-in-one-edition",
+            "label": "VIZ 원작 만화 편집부 해설",
+            "anchor": "오바타의 깨끗한 선과 억제된 질감, 차갑고 날카로운 그림"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "wikipedia:3602338",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 503,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|2021|타코피의 원죄",
+        "target": "MANGA|2003|데스노트",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈타코피의 원죄〉: 가까운 얼굴과 바닥에 놓인 사물을 좁게 잘라 보여주는 칸. 〈데스노트〉: 독백과 대사가 많은 작은 칸과 큰 인물 그림의 교차.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "1b191a7789e9e4e9",
+    "pairKey": "MANGA|2003|플루토~~MANGA|2007|3월의 라이온",
+    "a": "MANGA|2003|플루토",
+    "b": "MANGA|2007|3월의 라이온",
+    "providerA": [
+      {
+        "providerId": "anilist:30745",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 810,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|2007|3월의 라이온",
+        "target": "MANGA|2003|플루토",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈3월의 라이온〉: 장기의 조용한 동작을 작은 손과 얼굴 그림들로 이어 구성. 〈플루토〉: 행동 전후의 표정과 침묵을 작은 칸으로 느리게 분절.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "81ce84e917f05167",
+    "pairKey": "MANGA|2003|플루토~~MANGA|2011|치하야후루",
+    "a": "MANGA|2003|플루토",
+    "b": "MANGA|2011|치하야후루",
+    "providerA": [
+      {
+        "providerId": "anilist:30745",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:oMIDqAAACAAJ",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 481,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|2011|치하야후루",
+        "target": "MANGA|2003|플루토",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈치하야후루〉: 짧은 카드 게임의 순간을 여러 작은 칸으로 분할. 〈플루토〉: 행동 전후의 표정과 침묵을 작은 칸으로 느리게 분절.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "e08e09c01bc3d1c3",
+    "pairKey": "MANGA|2003|플루토~~MANGA|2012|하이큐!!",
+    "a": "MANGA|2003|플루토",
+    "b": "MANGA|2012|하이큐!!",
+    "providerA": [
+      {
+        "providerId": "anilist:30745",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "kinetic-panel-layout",
+          "text": "공을 따라 독자의 눈이 서브에서 리시브로, 다시 세터의 손으로 이동하도록 칸을 배열하고 대각선 분할로 경기 속도와 압박의 차이를 조절한다.",
+          "source": {
+            "url": "https://www.jump-mangasho.com/interview/furudate-sensei-vol5/",
+            "label": "슈에이샤 작가·편집자 인터뷰",
+            "anchor": "2021-10-21 제5회: V리그 서브-리시브-카게야마-로메로 장면의 시선 유도와 카모메다이전 대각선 칸 설명"
+          }
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 916,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|2012|하이큐!!",
+        "target": "MANGA|2003|플루토",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈하이큐!!〉: 한 번의 점프를 작은 움직임 칸부터 큰 펼침 그림까지 늘려 표현. 〈플루토〉: 행동 전후의 표정과 침묵을 작은 칸으로 느리게 분절.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "7ff19732efade557",
+    "pairKey": "MANGA|2005|빈란드 사가~~MANGA|2007|우주형제",
+    "a": "MANGA|2005|빈란드 사가",
+    "b": "MANGA|2007|우주형제",
+    "providerA": [
+      {
+        "providerId": "anilist:30642",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "key-moment-composition",
+          "text": "검술 장면을 연속된 동작으로 구상하되 지면에 남기는 개별 정지 이미지의 인상과 완성도를 중시한다.",
+          "source": {
+            "url": "https://archive.kodansha.us/2019/08/06/10-years-kodansha-august-vinland-saga/index.html",
+            "label": "고단샤 작가·감독 대담",
+            "anchor": "유키무라의 대담: In the manga ... sword fighting as an entire scene ... still images"
+          }
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 873,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|2007|우주형제",
+        "target": "MANGA|2005|빈란드 사가",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈우주형제〉: 훈련 기기의 세부와 사람 표정을 함께 배치하는 칸. 〈빈란드 사가〉: 넓게 펼친 자연 장면에서 가까운 얼굴 칸으로 전환.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  }
+]

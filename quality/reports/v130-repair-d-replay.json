@@ -1,0 +1,226 @@
+{
+  "scope": "Frozen blind 60, 10 per mode and 5 per stratum; after-review guard replay is not a new blind score. No generalization from this purposively stratified small sample.",
+  "summary": {
+    "total": {
+      "denominator": 60,
+      "pass": 15,
+      "partial": 12,
+      "fail": 33
+    },
+    "provided": {
+      "denominator": 34,
+      "pass": 15,
+      "partial": 12,
+      "fail": 7
+    }
+  },
+  "byMode": {
+    "visual": {
+      "denominator": 10,
+      "provided": 6,
+      "pass": 4,
+      "partial": 2,
+      "fail": 4
+    },
+    "mood": {
+      "denominator": 10,
+      "provided": 4,
+      "pass": 4,
+      "partial": 0,
+      "fail": 6
+    },
+    "idea": {
+      "denominator": 10,
+      "provided": 2,
+      "pass": 2,
+      "partial": 0,
+      "fail": 8
+    },
+    "story": {
+      "denominator": 10,
+      "provided": 8,
+      "pass": 1,
+      "partial": 4,
+      "fail": 5
+    },
+    "deep": {
+      "denominator": 10,
+      "provided": 4,
+      "pass": 1,
+      "partial": 3,
+      "fail": 6
+    },
+    "discovery": {
+      "denominator": 10,
+      "provided": 10,
+      "pass": 3,
+      "partial": 3,
+      "fail": 4
+    }
+  },
+  "sourceNotes": [
+    [
+      "171187b2",
+      "상점 출입구 음료 자판기가 원문 장소이며 빈집이 아니다. 재확인 전 과거 추천 사유 격리.",
+      "https://www.tvusd.k12.ca.us/cms/lib/CA02208611/Centricity/Domain/5824/The%20Road%20Text.pdf#page=17"
+    ],
+    [
+      "11a288a5",
+      "천문연구소가 관측 자료를 보유한다. 지동설 문제와 관측 기록 자체를 혼동하면 안 된다.",
+      "https://www.anime-chi.jp/story/detail.php?id=9"
+    ],
+    [
+      "03b6efd6",
+      "수술한 융커스의 경고·실종 이후 과거와 이어진다. 서명이 첫 단서라는 이전 사유는 기각.",
+      "https://www.ntv.co.jp/monster/static/story.html"
+    ]
+  ],
+  "failures": [
+    {
+      "id": "0116859f",
+      "mode": "story",
+      "source": [
+        "신세기 에반게리온 극장판 사도신생",
+        1997,
+        "ANIME"
+      ],
+      "priorTarget": [
+        "위플래쉬",
+        2014,
+        "FILM"
+      ],
+      "finding": "신지와 겐도는 명령을 내리는 아버지와 아들이지 플레처와 앤드루 같은 사제관계가 아니다. 권위자의 인정 욕구라는 비교 가능성은 있지만 카드의 결론은 관계를 오인한다.",
+      "newTarget": [
+        "핑퐁",
+        2014,
+        "ANIME"
+      ],
+      "newReason": "신지가 조종석에 오를 때마다 어른들의 지시와 아버지에게 인정받고 싶은 마음이 포개진다. 코이즈미가 스마일에게 가르치려는 가장 어려운 기술은 친구에게 져 주지 않는 법이다. 스승과 제자의 관계가 선택과 행동을 바꾼다.",
+      "postRepairStatus": "replacement-not-graded"
+    },
+    {
+      "id": "020dea69",
+      "mode": "story",
+      "source": [
+        "당신과 나, 그리고 그녀",
+        2016,
+        "TV"
+      ],
+      "priorTarget": [
+        "배가본드",
+        1998,
+        "MANGA"
+      ],
+      "finding": "세 번째 사람에게 마음이 가는 부부와 강함의 뜻을 묻는 무사시를 각각 말한 후, 어느 쪽에서도 입증하지 않은 타인 구출을 공통 동기로 결론낸다.",
+      "newTarget": [
+        "괴물",
+        2006,
+        "FILM"
+      ],
+      "newReason": "결혼을 지키려고 초대한 세 번째 사람이 떠나면 이제 집 안에 빈자리가 생긴다. 가족이 강두의 전화 한 통을 믿고 구조대가 포기한 하수구로 내려간다. 살리려는 상대 때문에 인물은 원래의 생활을 벗어난다.",
+      "postRepairStatus": "replacement-not-graded"
+    },
+    {
+      "id": "03b6efd6",
+      "mode": "discovery",
+      "source": [
+        "버닝",
+        1981,
+        "FILM"
+      ],
+      "priorTarget": [
+        "몬스터",
+        2004,
+        "ANIME"
+      ],
+      "finding": "1981년 캠프 공포영화는 구별했다. 그러나 《몬스터》에서 텐마는 융커스의 경고 뒤 요한을 목격한다. 집도의 서명이 범인의 첫 단서에 남았다는 것은 방송사 설명과 다른 구체화다.",
+      "newTarget": [
+        "하녀",
+        2022,
+        "BOOK"
+      ],
+      "newReason": "캠프의 나뭇가지 사이에서 관리인이 들고 돌아온 전지가위가 원래 용도를 잃는다. 계단만 오르면 닿는 이층의 일을 일층의 가족에게 감춰야 한다. 처음 보이는 모습과 감춰진 사정 사이의 차이를 새로운 관점에서 살펴볼 수 있다.",
+      "postRepairStatus": "replacement-not-graded"
+    },
+    {
+      "id": "11a288a5",
+      "mode": "story",
+      "source": [
+        "매트릭스",
+        1999,
+        "FILM"
+      ],
+      "priorTarget": [
+        "지. -지구의 운동에 대하여-",
+        2024,
+        "ANIME"
+      ],
+      "finding": "지동설의 증명이 금기인 것과 별의 움직임을 기록하는 일 자체가 금기인 것은 다르다. 공식 7·9화에는 천문연구소와 천동설 연구자의 방대한 관측 기록이 명시된다.",
+      "newTarget": null,
+      "newReason": null,
+      "postRepairStatus": "withheld"
+    },
+    {
+      "id": "1268afc7",
+      "mode": "discovery",
+      "source": [
+        "기생수",
+        2014,
+        "ANIME"
+      ],
+      "priorTarget": [
+        "마더",
+        2009,
+        "FILM"
+      ],
+      "finding": "신이치의 오른손은 구체적이지만, 《마더》에서 어머니가 수사를 재개하게 하는 아들의 특정 ‘버릇’을 밝히지 않는다. 아들의 연루·기억·목격자가 전환점인 수사를 다른 인과처럼 써 핵심 연결을 뒷받침하지 못한다.",
+      "newTarget": [
+        "괴물",
+        2006,
+        "FILM"
+      ],
+      "newReason": "신이치가 집에서 가장 들키기 쉬운 비밀은 밥을 먹을 때도 같이 있는 오른손이다. 전화기에서 딸의 목소리가 들리자 한강의 어두운 하수구마다 들어가 봐야 할 이유가 생긴다. 처음 보이는 모습과 감춰진 사정 사이의 차이를 새로운 관점에서 살펴볼 수 있다.",
+      "postRepairStatus": "replacement-not-graded"
+    },
+    {
+      "id": "14b023fd",
+      "mode": "discovery",
+      "source": [
+        "공각기동대",
+        1995,
+        "ANIME"
+      ],
+      "priorTarget": [
+        "매트릭스",
+        1999,
+        "FILM"
+      ],
+      "finding": "두 영화의 신체·감각 묘사는 맞지만 사이버펑크에서 대표적으로 함께 거론되는 두 작품을 가장 익숙한 현실·정체성 축으로 잇는다. 뜻밖의 진입점이나 새로운 읽기가 없어 발견 모드로는 실패다.",
+      "newTarget": [
+        "멋진 신세계",
+        1932,
+        "BOOK"
+      ],
+      "newReason": "소령의 근육이 찢어지는 순간 살갗 아래 감춰 둔 부품의 경계가 보인다. 불안을 지우는 알약 소마는 불안해할 이유를 따질 기회까지 없앤다. 사람의 정체성을 몸이나 기술의 다른 조건에서 살펴볼 수 있다.",
+      "postRepairStatus": "replacement-not-graded"
+    },
+    {
+      "id": "171187b2",
+      "mode": "discovery",
+      "source": [
+        "로드",
+        2006,
+        "BOOK"
+      ],
+      "priorTarget": [
+        "장송의 프리렌",
+        2020,
+        "MANGA"
+      ],
+      "finding": "《로드》에서 아버지가 아들에게 주는 콜라는 빈집이 아니라 버려진 슈퍼마켓의 자판기에서 꺼낸다. 돌봄을 선물로 읽는 비유가 가능해도 중심 장면의 장소가 틀렸다.",
+      "newTarget": null,
+      "newReason": null,
+      "postRepairStatus": "withheld"
+    }
+  ]
+}

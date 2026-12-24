@@ -1,0 +1,75 @@
+[
+  {
+    "oldA": "BOOK|2024|퍼펙트 블루 (Perfect blue) 1",
+    "oldB": "TV|2004|작은 아씨들",
+    "pair": {
+      "a": "BOOK|2024|퍼펙트 블루 (Perfect blue) 1",
+      "b": "TV|2004|작은 아씨들",
+      "factA": "우하범과 성사월은 공통의 복수를 위해 주변의 이목을 피하고자 연인 행세를 시작하지만 목표에 가까워질수록 서로를 향한 마음이 흔들린다.",
+      "factB": "미득은 아버지의 빚을 갚는 조건으로 추심 일을 하다가 공교롭게도 이미 그리워하던 선우의 어머니에게 빚을 요구하게 되고, 선우는 미득에게 실망한다.",
+      "bridge": "감정이 다른 목적과 만나 반대 방향으로 움직인다. 하범과 사월은 복수를 위한 거짓 연애가 뜻밖의 애정으로 변하지만, 미득은 이미 자신에게 위로를 건넸던 선우와의 관계에 추심 일이 끼어들면서 그를 실망시킨다.",
+      "refsA": [
+        "story",
+        "idea"
+      ],
+      "refsB": [
+        "story",
+        "idea"
+      ],
+      "extraSourcesA": [
+        {
+          "url": "https://play.google.com/store/books/details/%ED%8D%BC%ED%8E%99%ED%8A%B8_%EB%B8%94%EB%A3%A8_Perfect_blue_1?hl=ko&id=AvsXEQAAQBAJ",
+          "label": "텐북 2024년 4월 판본 공식 소개",
+          "anchor": "주변의 이목을 피하기 위해 연인 행세를 하며 복수의 마지막이 다가올수록 서로를 향한 마음이 흔들린다고 명시한다."
+        }
+      ],
+      "extraSourcesB": [
+        {
+          "url": "https://programs.sbs.co.kr/programTemplate/amp/vod/littleladies/22000027482",
+          "label": "SBS 2004 제2회 공식 줄거리",
+          "anchor": "선우의 위로와 영시 낭독, 선우를 그리워하는 미득, 아버지의 빚을 대신 갚는 조건의 추심 일, 선우 어머니에게 채무를 요구하자 선우가 미득에게 실망하는 사건."
+        }
+      ]
+    },
+    "overrides": []
+  },
+  {
+    "oldA": "FILM|2011|제인 에어",
+    "oldB": "BOOK|1813|오만과 편견",
+    "pair": {
+      "a": "FILM|2011|제인 에어",
+      "b": "BOOK|1813|오만과 편견",
+      "factA": "손필드의 가정교사 제인은 고용주 로체스터에게 마음을 열지만 그가 감추려 하던 비밀을 알게 되면서 사랑과 독립적 판단의 충돌을 겪는다.",
+      "factB": "다아시의 첫 청혼을 거절한 엘리자베스는 그가 건넨 편지를 다시 읽으며 위컴과 다아시에 대한 자신의 확신이 편견에 기댔음을 인정한다.",
+      "bridge": "새로 알게 된 진실이 상대에 대한 감정을 반대 방향으로 움직인다. 제인은 이미 마음을 준 로체스터의 비밀 앞에서 그를 믿기 어려워지고, 엘리자베스는 싫어하던 다아시의 편지를 읽고 그를 나쁘게만 판단했던 자신의 확신을 의심하기 시작한다.",
+      "refsA": [
+        "story",
+        "idea"
+      ],
+      "refsB": [
+        "story",
+        "idea"
+      ],
+      "extraSourcesA": [
+        {
+          "url": "https://www.focusfeatures.com/article/unlocking_charlotte_brontes_jane_eyre",
+          "label": "2011 영화 각색가 Moira Buffini 인터뷰",
+          "anchor": "2011 영화가 제인이 손필드를 떠나는 장면으로 시작하며 제인이 사랑과 독립 사이에서 고투하는 인물이라는 각색자의 설명."
+        },
+        {
+          "url": "https://www.focusfeatures.com/jane_eyre",
+          "label": "Focus Features 2011 영화 공식 소개",
+          "anchor": "가정교사 제인과 로체스터의 가까워지는 관계 및 로체스터가 감추려 한 끔찍한 비밀."
+        }
+      ],
+      "extraSourcesB": [
+        {
+          "url": "https://www.gutenberg.org/cache/epub/1342/pg1342-images.html",
+          "label": "Project Gutenberg 원작 제34–36장",
+          "anchor": "2243–2255행 첫 청혼에 대한 분노와 거절, 2267–2270행 편지의 목적, 2330–2338행 편지를 재독하며 자신의 편견을 인정하는 엘리자베스."
+        }
+      ]
+    },
+    "overrides": []
+  }
+]

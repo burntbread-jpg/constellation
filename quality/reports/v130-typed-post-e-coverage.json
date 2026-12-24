@@ -1,0 +1,101 @@
+{
+  "schema": "typed-pair-audit/1",
+  "starts": 556,
+  "perMode": {
+    "story": {
+      "families": 82,
+      "rulesWithDirectPeer": 82,
+      "editionMemberships": 329,
+      "editionsWithReachablePeer": 327,
+      "distinctUnorderedPairs": 794
+    },
+    "mood": {
+      "families": 66,
+      "rulesWithDirectPeer": 65,
+      "editionMemberships": 347,
+      "editionsWithReachablePeer": 344,
+      "distinctUnorderedPairs": 1466
+    },
+    "idea": {
+      "families": 70,
+      "rulesWithDirectPeer": 70,
+      "editionMemberships": 379,
+      "editionsWithReachablePeer": 374,
+      "distinctUnorderedPairs": 1327
+    },
+    "visual": {
+      "families": 50,
+      "rulesWithDirectPeer": 50,
+      "editionMemberships": 213,
+      "editionsWithReachablePeer": 147,
+      "distinctUnorderedPairs": 339
+    },
+    "deep": {
+      "families": 31,
+      "rulesWithDirectPeer": 31,
+      "editionMemberships": 86,
+      "editionsWithReachablePeer": 86,
+      "distinctUnorderedPairs": 80
+    }
+  },
+  "byMedium": {
+    "BOOK": {
+      "sources": 161,
+      "story": 83,
+      "mood": 91,
+      "idea": 121,
+      "form": 103
+    },
+    "FILM": {
+      "sources": 183,
+      "story": 179,
+      "mood": 179,
+      "idea": 178,
+      "form": 95
+    },
+    "ANIME": {
+      "sources": 109,
+      "story": 104,
+      "mood": 105,
+      "idea": 105,
+      "form": 75
+    },
+    "MANGA": {
+      "sources": 59,
+      "story": 52,
+      "mood": 54,
+      "idea": 55,
+      "form": 19
+    },
+    "GAME": {
+      "sources": 1,
+      "story": 1,
+      "mood": 1,
+      "idea": 1,
+      "form": 1
+    },
+    "TV": {
+      "sources": 43,
+      "story": 37,
+      "mood": 37,
+      "idea": 37,
+      "form": 7
+    }
+  },
+  "sourceSideOnly": {
+    "upperQualifiedStarts": {
+      "story": 456,
+      "mood": 467,
+      "idea": 497,
+      "visual": 300,
+      "deep": 496,
+      "discovery": 507
+    },
+    "theoreticalMaxSlots": 8169,
+    "possibleSlots": 10008,
+    "maximumAverageDistinct": 14.692446043165468,
+    "minimumAdditionalDeckSlotsFor16": 727,
+    "minimumAdditionalSourceFacetModeGapsAtThreePerGap": 243,
+    "caution": "Upper bound for solely independently sourced cards under current per-mode requirements. Generous: allows all book forms as visual, treats every supported source as having 3 distinct independently supported targets, no duplicates, no recognition/quality exclusions. Not a bound on historical mixed-source v129 or legacy evidence, and fixing one title may fix multiple mode gaps."
+  }
+}

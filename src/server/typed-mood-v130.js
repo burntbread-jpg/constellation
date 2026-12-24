@@ -1,0 +1,38 @@
+// Match the axis label and corroborating cues in the edition description.
+// A broad affect word alone (sadness, tension, hope) is never enough.  Mood
+// claims are readings, not a promise that every viewer will feel the same.
+const typedMoodV130=[
+ ['after-loss','떠난 이의 빈자리에서 오는 슬픔',/grief|bereave|상실|mourning|melancholy|loneliness|loss|부재|그리움|longing|고독/,/(?=.*(?:잃|떠난|떠나|사별|남겨|죽|이별|부재|상실|빈자리|사라진|분향))(?=.*(?:슬픔|그리|애도|기억|외로|쓸쓸|아픔|허전|그립|빈자리|상실))/],
+ ['tender-grief','상실 뒤에도 남는 다정함',/warm|tender|consol|comfort|affection|grief|loss|상실|온기|애틋|protec|친밀|longing/,/(?=.*(?:잃|사별|죽|떠난|이별|부재|상실|슬픔|빈자리|떠나보))(?=.*(?:위로|온기|따뜻|다정|보살|돌봄|애틋|돌보|안도|애정))/],
+ ['missing-at-distance','거리가 가로막는 그리움',/yearn|longing|그리움|istan|separat|homesick|상실|filial|사랑/,/(?=.*(?:거리|멀리|멀어|떨어|떠난|떠나|전하|전할|닿지|헤어|만날 수 없|이별|만나지 못|보지 못))(?=.*(?:그리|그립|애틋|보고 싶|그립|기다리|그려|사무치|보고 싶은))/],
+ ['look-back','지나간 때를 돌아볼 때의 아쉬움',/regret|retrospect|nostalg|reproach|회한|향수|후회|belated|longing/,/(?=.*(?:과거|어린|추억|지나|뒤늦|돌아보|오래전|예전|어렸|옛|지난|기억))(?=.*(?:후회|아쉬|씁쓸|그리|그립|애틋|슬픔|뒤늦|상실|쓸쓸|향수))/],
+ ['after-harm','사람에게 입힌 상처를 의식하는 후회',/regret|shame|guilt|reproach|remorse|자책|후회/,/(?=.*(?:타인|상대|남에게|친구|사람|그에게|자신이|가족|자기가))(?=.*(?:미안|죄책|상처|해친|해를|가해|괴롭|잘못))(?=.*(?:후회|부끄|자책|죄책|미안|수치))/],
+ ['performance','기대에 닿아야 하는 공연과 경기의 압박',/pressur|competiti|approval|stage-fright|performa|ambiti|부담|열망과 불안/,/(?=.*(?:경기|평가|인정|연습|실력|관객|무대|연주|우승|경쟁|박수))(?=.*(?:긴장|불안|압박|두려|부담|초조|인정받|조바심))/],
+ ['competitive-lift','승부 안에서 치솟는 흥분',/competit|exhilar|성취|achieve|fulfill|determina/,/(?=.*(?:경쟁|시합|경기|레이스|경주|선수|승부|승리|골|팀|함께 겨루))(?=.*(?:흥분|벅|활기|짜릿|흥겨|쾌감|기쁨|전율|희열|고양))/],
+ ['ensemble','동료와 만들어 내는 공연의 벅참',/creativ|perform|practice|applause|collective-joy|성취|camarad|연대/,/(?=.*(?:동료|함께|트리오|밴드|합주|앙상블|서로))(?=.*(?:연주|무대|악기|음악|공연))(?=.*(?:벅|기쁨|활기|용기|흥분|따뜻|반가|반응|재회|감격))/],
+ ['envy','동경하던 재능 앞에서 생기는 질투',/envy|jealous|질투|감탄|경탄|approval|admir/,/(?=.*(?:질투|시기|열등|부러|비교|상처))(?=.*(?:재능|실력|작품|아름다|연주|음악|동경|감탄|탁월|감격|경탄))/],
+ ['between-company','사람들 틈에서 오히려 선명해지는 외로움',/lonel|isolat|alienat|외로|고독|고립|거리|intima|estrange/,/(?=.*(?:타인|남들|주변|또래|도시|가족|사람|친구|곁|소속|공동체|무리|사회|교실|모임))(?=.*(?:외로|고독|소외|거리감|고립|쓸쓸|혼자|단절|외롭|낯설))/],
+ ['connection-lonely','혼자였던 마음에 찾아드는 온기',/lonel|isolat|고독|외로|고립|warm|solace|tender|comfort|friendly|friendship|kindness|intimacy|고독에서/,/(?=.*(?:혼자|외로|고독|고립|쓸쓸|홀로|소외))(?=.*(?:친밀|가까|온기|위로|다정|안도|따뜻|함께|연결|돌봐|도움))/,/고립이 (?:깊어|심해)|연결되지 못/],
+ ['family-warmth','가족이 함께 생활하는 데서 오는 온기',/domestic|famil|household|affection|warm|tender|온기|애착|family|가족|comfort/,/(?=.*(?:가족|자매|어머니|엄마|부모|아이들|어른|할머니|아버지|형제))(?=.*(?:일상|함께|식탁|집에|살림|생활|끼니|서로))(?=.*(?:다정|따뜻|온기|기쁨|애정|편안|위로|안정|즐거))/],
+ ['fragile-care','지키고 싶은 사람이 생길 때의 불안',/protect|responsib|care|maternal|tender|불안|돌봄|애착|fragile|grief/,/(?=.*(?:돌보|돌봄|보살|지키|지켜|보호|살려|아이를 구|보내야|잃을까))(?=.*(?:불안|두려|위태|위험|막막|절박|공포|걱정|위협|긴장))/],
+ ['trust-ambiguity','가까워진 상대를 믿어도 되는지 남는 의심',/trust|betray|uneas|doubt|suspici|intima|불신|의심|친밀|affection|attach|매혹|애착|hesitan|uncertain-alliance/,/(?=.*(?:관계|친구|상대|연인|사랑|가족|마음|만남|함께|동행|동료|신뢰|친밀))(?=.*(?:믿|의심|불신|경계|확신하기 어렵|배신|속임|감춘|비밀을 숨|믿음))/],
+ ['unsteady-attraction','끌리면서도 선뜻 마음을 놓지 못하는 감각',/intima|fascina|longing|romant|affection|hesitan|끌림|사랑|설렘|매혹|친밀|애틋|tender|연민/,/(?=.*(?:끌리|끌림|친밀|친근|설렘|사랑|매혹|애틋|호감|가까워|다정))(?=.*(?:불안|경계|망설|머뭇|불편|불쾌|위태|낯섦|서운|어색|갈등|두려|조심))/],
+ ['first-new-love','새 관계가 열릴지 모른다는 설렘',/romant|love|설렘|excitement|호감|anticipa|연애|affection/,/(?=.*(?:첫사랑|첫 만남|사랑|연애|연인|상대|짝사랑|만나|고백))(?=.*(?:설레|설렘|기대|두근|풋풋|기쁨|반가움))/],
+ ['home-turns-unsafe','가까운 생활공간이 안전하지 않다는 불안',/domestic|home|familiar|security|일상|일상의|dread|공포|insecurity|낯익음|matern|unease/,/(?=.*(?:집 안|집안|자기 집|집이|집의|저택|가정|가족|가정부|이웃|집에서|침실|일상))(?=.*(?:위협|공포|폭력|안전하지|위험|불길|두려|침입|무너|두렵|불안|불쾌))/],
+ ['body-uncanny','익숙한 자기 몸조차 낯설어지는 불안',/bodil|body|limb|sensory|uncanny|자기|self-dread|identity|낯익음|공포/,/(?=.*(?:몸|신체|얼굴|손발|손이|팔이|피부))(?=.*(?:낯설|낯선|공포|불쾌|불길|기괴|두려|섬뜩))(?=.*(?:자기|자신|변하|몸속|변해|움직|변형|닮은))/],
+ ['trapped-space','빠져나가기 어려운 공간의 압박감',/claustrophob|confin|격리|enclosed|dread|oppress|trapped/,/(?=.*(?:갇|나갈 수 없|고립|밖으로|밀폐|폐쇄|봉쇄|탈출|벗어나기|지하|격리))(?=.*(?:압박|불안|위협|공포|긴장|답답|막막|무력|두려))/],
+ ['surveillance','감시의 시선을 의식하는 불안',/surveill|persecut|coerc|network|clinical|oppress|anxiety|dread|통제|긴장/,/(?=.*(?:감시|감청|검열|밀고|추적당|들킬|감시망|도청|통제받|처벌받))(?=.*(?:조심|경계|두려|공포|불안|긴장|위험|위축|위협|쫓기))/],
+ ['powerless-threat','통제할 길 없는 위협 앞에서 느끼는 무력감',/helpless|desper|coerc|escalat|power|apocalyptic|dread|재난|공포와 체념|nightmar|oppress/,/(?=.*(?:막을|막지 못|할 수 없|어찌할|손쓸|무력|통제할 수 없|저항할 수 없|피할 수 없|막막))(?=.*(?:위협|죽음|재난|위기|폭력|위험|공포|두려|파국|끝|멸망|파괴))/],
+ ['approaching-end','피할 수 없는 이별이나 끝을 앞둔 불안',/anticipatory|mortality|imminent|상실|고별|farewell|death|apocalyp|grief|bereav/,/(?=.*(?:이별|죽음|죽을|시한|마지막|사라질|끝을|세상을 떠|앞둔|잃을))(?=.*(?:예고|앞둔|다가|준비|남은|얼마 남지|정해진|찾아올|끝나))(?=.*(?:슬픔|불안|두려|서글|상실|쓸쓸|막막|그리))/],
+ ['wonder-at-danger','두려움과 경이가 함께 오는 감각',/wonder|awe|경이|경외|경탄|압도|fascin|매혹/,/(?=.*(?:경이|경외|경탄|매혹|신비|아름다|놀라|호기심))(?=.*(?:공포|불안|두려|두렵|위험|위협|낯설|불길))/],
+ ['strange-in-ordinary','평범하던 풍경을 낯설고 신기하게 다시 보는 감각',/everyday|familiar|rediscover|wonder|일상|낯익음/,/(?=.*(?:일상|익숙|낯익|평범|생활|집|거리|풍경))(?=.*(?:신비|경이|새롭게|낯설|낯선|놀라|신기|달리 보))/],
+ ['dislocated-self','무엇이 현실이고 누가 자신인지 믿기 어려워지는 불안',/identit|disorient|uncanny|uncertain|confusion|estrange|혼란/,/(?=.*(?:현실|자신|정체|기억|자기|꿈))(?=.*(?:구분|혼란|불확실|흐려|흔들|믿기 어렵|의심|어긋|낯설|분간))/],
+ ['comic-in-danger','위험한 상황에서 도리어 터지는 우스꽝스러움',/comic|absurd|danger|humou?r|유머|유쾌|황당/,/(?=.*(?:위험|위기|공포|위협|두려|범죄|재난|죽|무서))(?=.*(?:우스|웃음|황당|유머|유쾌|희극|엉뚱|익살|우습|익살))/],
+ ['moral-outrage','권력이나 불의 앞에서 치미는 분노',/indign|injustice|rage|분노|억울|responsib|morali|betrayed/,/(?=.*(?:차별|부당|불의|권력|억압|억울|불공평|폭력|누명|착취))(?=.*(?:분노|울분|화가|억울|답답|반발))/],
+ ['moral-disquiet','옳다고 믿던 결정 앞에서 생기는 도덕적 불안',/moral|ethic|conscience|responsib|approval|guilt|conflicted|불안과 책임/,/(?=.*(?:도덕|옳|선택|책임|양심|원칙|가치|해야 할))(?=.*(?:불안|망설|불편|죄책|갈등|긴장|부담|충돌|두려))/],
+ ['hope-after-harm','이미 겪은 좌절 뒤에 조심스럽게 돌아오는 희망',/renew|healing|hope|다시|회복|좌절과 온기|solace|regret|consol/,/(?=.*(?:좌절|잃|상처|아픔|실패|포기|상실|무너|절망|막막|어려움))(?=.*(?:희망|다시|회복|새로 시작|기대|위로|재기|용기))/],
+ ['unfair-belonging','어울리고 싶어도 받아들여지지 않을지 모른다는 마음',/belong|exclus|outsider|isolat|alienat|shame|social|lonel/,/(?=.*(?:소속|인정|어울|사람들|집단|학교|모임|받아들|친구|사회))(?=.*(?:배제|거절|소외|눈치|외면|두려|받아들여지지|쫓겨|겉돌|이방|고립))/],
+ ['inquiry-turns-tense','단서를 알아갈수록 커지는 불안',/investig|curiosity|procedural|uncertainty|unease|suspense|discovery|궁금|호기심/,/(?=.*(?:단서|사건|조사|추적|수사|비밀|진실|발견|의문))(?=.*(?:불안|불길|긴장|공포|두려|의심))/],
+ ['ambition-with-cost','해내고 싶은 마음과 실패에 대한 두려움',/aspira|ambit|pressur|희망|열망|자존|tentative-hope|취약|insecurity/,/(?=.*(?:성공|성취|야망|꿈|목표|인정|실력|능력|해내|하고 싶))(?=.*(?:실패|좌절|압박|불안|두려|부담|초조|위태|위축))/],
+ ['traveller-curiosity','새 길을 나서는 모험의 기대',/adventur|curiosity|wanderlust|discover|경이|설렘/,/(?=.*(?:여행|여정|모험|탐험|낯선|새로운 곳|길을 떠|출발|세계를))(?=.*(?:호기심|설렘|기대|짜릿|흥분|신기|경이|활기))/]
+].map(([id,label,axis,anchor,veto])=>({id,label,axis,anchor,veto}));

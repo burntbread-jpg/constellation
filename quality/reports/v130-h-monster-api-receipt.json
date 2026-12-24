@@ -1,0 +1,60 @@
+{
+  "seed": [
+    "페스트(북플라자 클래식 고전 명작)",
+    2022,
+    "BOOK"
+  ],
+  "returned": {
+    "id": "anilist:30001",
+    "providerId": "anilist:30001",
+    "canonicalKey": "manga:몬스터:series",
+    "source": "검수 카탈로그",
+    "title": "몬스터",
+    "year": 1994,
+    "mediaType": "MANGA",
+    "citations": [
+      {
+        "edition": "BOOK|2022|페스트(북플라자 클래식 고전 명작)",
+        "facet": "story",
+        "source": "https://www.yes24.com/product/goods/107510013",
+        "label": "북플라자 2022 박지현 번역 출판 소개",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|2022|페스트(북플라자 클래식 고전 명작)",
+        "facet": "idea",
+        "source": "https://www.yes24.com/product/goods/107510013",
+        "label": "북플라자 2022 박지현 번역 출판 소개",
+        "kind": "inference"
+      },
+      {
+        "edition": "MANGA|1994|몬스터",
+        "facet": "story",
+        "source": "https://www.viz.com/monster",
+        "label": "VIZ 원작 만화 출판사 안내",
+        "kind": "observed"
+      },
+      {
+        "edition": "MANGA|1994|몬스터",
+        "facet": "idea",
+        "source": "https://www.viz.com/monster",
+        "label": "VIZ 원작 만화 출판사 안내",
+        "kind": "inference"
+      },
+      {
+        "edition": "MANGA|1994|몬스터",
+        "facet": "supplement",
+        "source": "https://anilist.co/manga/30001/Monster/",
+        "label": "AniList 원작 만화 30001 · Naoki Urasawa",
+        "kind": "observed"
+      },
+      {
+        "edition": "MANGA|1994|몬스터",
+        "facet": "supplement",
+        "source": "https://www.viz.com/manga-books/manga/monster-volume-1/product/3451",
+        "label": "VIZ 우라사와 나오키 몬스터 1권",
+        "kind": "observed"
+      }
+    ]
+  }
+}

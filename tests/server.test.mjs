@@ -1053,10 +1053,14 @@ test('A/B generation never exposes a quality-gate rejected draft', async () => {
   const generated=await worker.fetch(new Request('https://site.test/api/ai-editorial-ab',{method:'POST',headers:reviewerHeaders,body:JSON.stringify({action:'generate'})}),reviewerEnv),data=await generated.json();
   assert.equal(generated.status,200);assert.equal(data.lastGeneration.accepted,0);assert.equal(state.aiAbItems.filter(item=>item.candidate_text).length,0);assert.equal(data.items.length,0);
   assert.equal(data.lastGeneration.outcomes.quality_gate_rejected,5);
-  const request=state.localAiCalls[0].messages.find(message=>message.role==='user');
-  const metadata=JSON.parse(request.content.replace(/^\/no_think\s*/,'' )).work;
-  assert.equal(metadata.mediaType,'ANIME');
-  assert.equal(metadata.year,1995);
+  // The blind queue may start with any of its sampled editions. Assert the
+  // exact sent edition for every generated candidate, not an incidental first year.
+  for(const call of state.localAiCalls){
+    const request=call.messages.find(message=>message.role==='user');
+    const metadata=JSON.parse(request.content.replace(/^\/no_think\s*/,'' )).work;
+    const entry=state.aiAbItems.find(item=>item.title===metadata.title&&item.media_type===metadata.mediaType&&item.work_json.release_year===metadata.year);
+    assert.ok(entry, 'prompt must match a sampled edition: '+JSON.stringify([metadata.title,metadata.mediaType,metadata.year]));
+  }
 });
 
 test('40-work personal blinded review uses one creator and a three-point scale', async () => {
@@ -2485,4 +2489,23 @@ test('changing a selected work note invalidates its cached source analysis even 
   assert.notDeepEqual(tasteDeck(direct),tasteDeck(first),'control: the actual selected-work analysis changed');
   assert.equal(changed.cached,false);
   assert.deepEqual(tasteDeck(changed),tasteDeck(direct));
+});
+
+test('frozen v130 facet preview honors guest/account boundaries, exclusions, and explicit local fixture saves without mutating a connection',async t=>{
+ const source=tasteWork('인터스텔라',2014), modes=['deep','story','mood','idea','visual','discovery'];
+ const choose=tab=>measureTaste(source,tab==='discovery'?'deep':tab,{modePreview:'v130',scope:tab==='discovery'?'discovery':'featured'});
+ const moments=[];const seeds=['동경 이야기','괴물','작은 아씨들','도쿄 갓파더즈','강철의 연금술사'];
+ let initial;
+ for(let n=0;n<=seeds.length;n++){
+  if(n)await tasteRequest('archive',{work:tasteWork(seeds[n-1]),rating:5,myComment:'가족 이야기'});
+  if(![0,1,3,5].includes(n))continue;
+  const connectionSize=state.connections.length;
+  const tabs=await Promise.all(modes.map(choose));
+  assert.ok(tabs.every(v=>v.engine==='mode-evidence-v130-preview'&&v.diagnostics.archiveSignals===n));
+  for(const tab of tabs)for(const x of tab.items){assert.equal(x.persisted,false);assert.ok(!seeds.slice(0,n).includes(x.title));}
+  assert.equal(state.connections.length,connectionSize);
+  const names=tabs.map(r=>r.items.map(x=>x.title).join('|'));if(n===0)initial=names;
+  moments.push({saves:n,tabsDifferentFromGuest:names.filter((v,i)=>v!==initial[i]).length,positivePreferenceCards:tabs.flatMap(r=>r.items).filter(w=>w.personalization>0).length});
+ }
+ t.diagnostic('Synthetic v130 direct-API result, not personal fit scores: '+JSON.stringify(moments));
 });

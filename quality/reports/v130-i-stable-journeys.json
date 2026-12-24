@@ -1,0 +1,301 @@
+{
+  "perMode": {
+    "deep": {
+      "sources": 556,
+      "eligibleCards": 1668,
+      "three": 556,
+      "zero": 0,
+      "one": 0,
+      "two": 0,
+      "coreZero": 0,
+      "otherZero": 0,
+      "tiers": {
+        "pair": 405,
+        "scene": 168,
+        "parallel": 1095
+      }
+    },
+    "story": {
+      "sources": 556,
+      "eligibleCards": 1668,
+      "three": 556,
+      "zero": 0,
+      "one": 0,
+      "two": 0,
+      "coreZero": 0,
+      "otherZero": 0,
+      "tiers": {
+        "pair": 388,
+        "scene": 51,
+        "parallel": 1229
+      }
+    },
+    "mood": {
+      "sources": 556,
+      "eligibleCards": 1668,
+      "three": 556,
+      "zero": 0,
+      "one": 0,
+      "two": 0,
+      "coreZero": 0,
+      "otherZero": 0,
+      "tiers": {
+        "pair": 348,
+        "parallel": 1301,
+        "scene": 19
+      }
+    },
+    "idea": {
+      "sources": 556,
+      "eligibleCards": 1668,
+      "three": 556,
+      "zero": 0,
+      "one": 0,
+      "two": 0,
+      "coreZero": 0,
+      "otherZero": 0,
+      "tiers": {
+        "pair": 303,
+        "parallel": 1345,
+        "scene": 20
+      }
+    },
+    "visual": {
+      "sources": 556,
+      "eligibleCards": 1668,
+      "three": 556,
+      "zero": 0,
+      "one": 0,
+      "two": 0,
+      "coreZero": 0,
+      "otherZero": 0,
+      "tiers": {
+        "pair": 265,
+        "parallel": 1397,
+        "scene": 6
+      }
+    },
+    "discovery": {
+      "sources": 556,
+      "eligibleCards": 1668,
+      "three": 556,
+      "zero": 0,
+      "one": 0,
+      "two": 0,
+      "coreZero": 0,
+      "otherZero": 0,
+      "tiers": {
+        "scene": 57,
+        "pair": 372,
+        "parallel": 1239
+      }
+    }
+  },
+  "sources": 556,
+  "decks": 3336,
+  "slots": 10008,
+  "distinct": 9970,
+  "canonicalDistinct": 9970,
+  "repeat": 38,
+  "lastReasonIdentical": 0,
+  "discoveryNoNew": 3,
+  "shortDecks": 0,
+  "noSharedTags": 0,
+  "belowFloor": 0,
+  "missingExplanation": 0,
+  "basis": {
+    "pair": 2081,
+    "scene": 321,
+    "parallel": 7606
+  },
+  "detailedTraces": [
+    {
+      "title": "신세기 에반게리온",
+      "year": 1995,
+      "trace": [
+        {
+          "tab": "deep",
+          "titles": [
+            "오야스미 푼푼",
+            "데미안",
+            "유년기의 끝"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "story",
+          "titles": [
+            "작은 아씨들",
+            "인터스텔라",
+            "슬램덩크"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "mood",
+          "titles": [
+            "퍼소나",
+            "고독한 군중",
+            "멜랑콜리아"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "idea",
+          "titles": [
+            "2001 스페이스 오디세이",
+            "SIGNALIS",
+            "채식주의자"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "visual",
+          "titles": [
+            "릴리 슈슈의 모든 것",
+            "눈먼 자들의 도시",
+            "동경 이야기"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "discovery",
+          "titles": [
+            "인간 실격",
+            "로드",
+            "아마데우스"
+          ],
+          "newCount": 3
+        }
+      ]
+    },
+    {
+      "title": "위플래쉬",
+      "year": 2014,
+      "trace": [
+        {
+          "tab": "deep",
+          "titles": [
+            "소녀혁명 우테나",
+            "핑퐁",
+            "작은 아씨들"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "story",
+          "titles": [
+            "제인 에어",
+            "모브 사이코 100",
+            "빈란드 사가"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "mood",
+          "titles": [
+            "데미안",
+            "노인과 바다",
+            "건버스터"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "idea",
+          "titles": [
+            "은하영웅전설",
+            "다다미 넉 장 반 세계일주",
+            "NANA"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "visual",
+          "titles": [
+            "대부",
+            "아마데우스",
+            "카우보이 비밥"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "discovery",
+          "titles": [
+            "배가본드",
+            "슬램덩크",
+            "신세기 에반게리온"
+          ],
+          "newCount": 3
+        }
+      ]
+    },
+    {
+      "title": "인터스텔라",
+      "year": 2014,
+      "trace": [
+        {
+          "tab": "deep",
+          "titles": [
+            "빌러비드",
+            "건버스터",
+            "SIGNALIS"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "story",
+          "titles": [
+            "신세기 에반게리온",
+            "장송의 프리렌",
+            "시간을 달리는 소녀"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "mood",
+          "titles": [
+            "강철의 연금술사",
+            "슈타인즈 게이트",
+            "남아 있는 나날"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "idea",
+          "titles": [
+            "어둠의 왼손",
+            "카우보이 비밥",
+            "노르웨이의 숲"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "visual",
+          "titles": [
+            "프랑켄슈타인",
+            "작은 아씨들",
+            "은하영웅전설"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "discovery",
+          "titles": [
+            "로드",
+            "솔라리스",
+            "지. -지구의 운동에 대하여-"
+          ],
+          "newCount": 3
+        }
+      ]
+    }
+  ],
+  "averageUnique": 17.931654676258994,
+  "discoveryNoNewRate": 0.00539568345323741,
+  "gates": {
+    "unique": true,
+    "discovery": true,
+    "fullTrio": true,
+    "grounded": true
+  }
+}

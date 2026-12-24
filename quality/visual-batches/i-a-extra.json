@@ -1,0 +1,38 @@
+[
+  {
+    "a": "ANIME|2019|인간 실격",
+    "b": "ANIME|2020|공각기동대 SAC_2045",
+    "visualA": {
+      "text": "3DCG 인물의 동작을 모션캡처에 맡기지 않고 한 프레임씩 형태와 부품을 조정해 손으로 그린 듯한 움직임을 만들었다.",
+      "url": "https://www.animatetimes.com/news/details.php?id=1573539217&p=2",
+      "label": "기자키 후미노리 감독 시사회 설명",
+      "anchor": "모션캡처 없이 프레임 단위로 CG를 변형했다고 설명한 HUMAN LOST 제작진 행사."
+    },
+    "visualB": {
+      "text": "실제 배우의 모션캡처를 바탕으로 CG 캐릭터를 움직이고 사람이 하기 어려운 동작은 애니메이터가 추가로 보정했다.",
+      "url": "https://wpb.shueisha.co.jp/news/entertainment/20200516-111288/",
+      "label": "神山健治·荒牧伸志 감독 인터뷰",
+      "anchor": "2020년 SAC_2045에서 배우의 모션캡처 데이터에 애니메이터의 동작을 보완한 작업."
+    },
+    "bridge": "3D 인물의 움직임을 두 가지 정반대의 방법으로 제작했다. 인간 실격에서는 모션캡처 없이 프레임마다 형태를 변형하고, SAC_2045에서는 실제 배우의 동작을 먼저 기록한 다음 불가능한 몸짓을 덧붙인다.",
+    "status": "source-checked"
+  },
+  {
+    "a": "FILM|2018|헬 페스트",
+    "b": "FILM|2019|어스",
+    "visualA": {
+      "text": "악당의 가면은 표정을 바꾸는 대신, 어느 쪽에서 빛을 받느냐에 따라 생김새가 미묘하게 달리 보이도록 만들었다.",
+      "url": "https://media.fetch.fm/media/uploads/production-notes/2018/11/09/11/30/HELLFEST_ProductionNotes_Intl_FINAL.pdf",
+      "label": "CBS Films 제작 노트 · 그레고리 플롯킨 감독",
+      "anchor": "오래된 할로윈 가면 사진을 참조해 조명에 반응하는 가면을 설계했다고 설명."
+    },
+    "visualB": {
+      "text": "어둠 속 얼굴의 표정이 읽히되 실제로 불이 켜진 것처럼 보이지 않게 실내 LED와 외부 텅스텐 빛으로 노출을 조절했다. 집 앞 네 사람 뒤에 가로등을 두어 얼굴을 감춘 윤곽을 만들었다.",
+      "url": "https://www.motionpictures.org/2019/12/how-us-cinematographer-michael-gioulakis-captured-doppelgangers-in-the-dark-2/",
+      "label": "Michael Gioulakis 촬영감독 인터뷰",
+      "anchor": "가로등은 집 앞 네 인물의 실루엣을 만들고, 꺼진 집 내부 LED로 겨우 표정을 읽을 수 있는 노출을 제어했다."
+    },
+    "bridge": "어둠에서 사람의 정체가 얼마나 읽히는지가 빛을 받는 얼굴에 달려 있다. 헬 페스트는 조명에 따라 같은 가면의 인상이 바뀌고, 어스는 가로등 역광과 적은 실내 조명으로 실제 얼굴의 인식 정보를 의도적으로 제한한다.",
+    "status": "source-checked"
+  }
+]

@@ -1,0 +1,208 @@
+{
+  "scope": "Old supplied fail rationales, frozen E sample only. Targeted replay, not independent regrading. No assessment of replacement content.",
+  "failedPublishedReasons": 8,
+  "allPreviousReasonsAbsent": true,
+  "rows": [
+    {
+      "id": "3c0e394e616c",
+      "mode": "discovery",
+      "source": [
+        "미나리",
+        2020,
+        "FILM"
+      ],
+      "formerTarget": [
+        "하녀",
+        2022,
+        "BOOK"
+      ],
+      "nowTarget": [
+        "강철의 연금술사",
+        2001,
+        "MANGA"
+      ],
+      "oldReasonAbsent": true,
+      "arms": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "id": "6bfc37d5fe4c",
+      "mode": "discovery",
+      "source": [
+        "도라에몽",
+        1970,
+        "MANGA"
+      ],
+      "formerTarget": [
+        "바람계곡의 나우시카",
+        1984,
+        "ANIME"
+      ],
+      "nowTarget": [
+        "저스트 더 투 오브 어스",
+        2017,
+        "BOOK"
+      ],
+      "oldReasonAbsent": true,
+      "arms": [
+        "x"
+      ]
+    },
+    {
+      "id": "89223ad1ecf6",
+      "mode": "discovery",
+      "source": [
+        "보물섬",
+        2025,
+        "TV"
+      ],
+      "formerTarget": [
+        "센과 치히로의 행방불명",
+        2001,
+        "ANIME"
+      ],
+      "nowTarget": [
+        "올드보이",
+        2013,
+        "FILM"
+      ],
+      "oldReasonAbsent": true,
+      "arms": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "id": "957531d4a03e",
+      "mode": "discovery",
+      "source": [
+        "진격의 거인",
+        2013,
+        "ANIME"
+      ],
+      "formerTarget": [
+        "매트릭스",
+        1999,
+        "FILM"
+      ],
+      "nowTarget": [
+        "페스트",
+        2024,
+        "TV"
+      ],
+      "oldReasonAbsent": true,
+      "arms": [
+        "x"
+      ]
+    },
+    {
+      "id": "c45b37f682c1",
+      "mode": "story",
+      "source": [
+        "기생수: 이형기생",
+        2024,
+        "FILM"
+      ],
+      "formerTarget": [
+        "바람계곡의 나우시카",
+        1984,
+        "ANIME"
+      ],
+      "nowTarget": [
+        "아키라",
+        1982,
+        "MANGA"
+      ],
+      "oldReasonAbsent": true,
+      "arms": [
+        "x"
+      ]
+    },
+    {
+      "id": "c85ab8338024",
+      "mode": "discovery",
+      "source": [
+        "안드로이드는 전기양의 꿈을 꾸는가?",
+        1968,
+        "BOOK"
+      ],
+      "formerTarget": [
+        "퍼펙트 블루",
+        1997,
+        "ANIME"
+      ],
+      "nowTarget": [
+        "공각기동대 (만화)",
+        1989,
+        "MANGA"
+      ],
+      "oldReasonAbsent": true,
+      "arms": [
+        "x"
+      ]
+    },
+    {
+      "id": "97d2628ad55f",
+      "mode": "story",
+      "source": [
+        "오징어 게임",
+        2021,
+        "TV"
+      ],
+      "formerTarget": [
+        "눈먼 자들의 도시",
+        1995,
+        "BOOK"
+      ],
+      "nowTarget": [
+        "기생수",
+        1988,
+        "MANGA"
+      ],
+      "oldReasonAbsent": true,
+      "arms": [
+        "y"
+      ]
+    },
+    {
+      "id": "d194b6c0cb63",
+      "mode": "mood",
+      "source": [
+        "스토커 : 페르소나",
+        2019,
+        "FILM"
+      ],
+      "formerTarget": [
+        "채식주의자",
+        2007,
+        "BOOK"
+      ],
+      "nowTarget": null,
+      "oldReasonAbsent": true,
+      "arms": [
+        "y"
+      ]
+    }
+  ],
+  "extraPartialReplay": {
+    "source": [
+      "슈타인즈 게이트",
+      2011,
+      "ANIME"
+    ],
+    "mode": "idea",
+    "oldTarget": [
+      "시간을 달리는 소녀",
+      2010,
+      "FILM"
+    ],
+    "nowTarget": [
+      "Kanojo ga Flag wo Oraretara",
+      2014,
+      "ANIME"
+    ],
+    "reference": "https://jfdb.jp/en/title/2290"
+  }
+}

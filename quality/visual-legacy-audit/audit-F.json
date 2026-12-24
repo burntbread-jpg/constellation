@@ -1,0 +1,1933 @@
+[
+  {
+    "id": "ba73046f5ae27ae2",
+    "a": "ANIME|2002|공각기동대 STAND ALONE COMPLEX",
+    "b": "GAME|2022|SIGNALIS",
+    "grade": "unverified",
+    "reason": "SAC의 고층과 작전 공간 직선 배열이라는 실제 장면을 확인하지 못했다. SIGNALIS의 복도 탐색은 확인되지만 반복 동선의 비교 규칙이 불명확.",
+    "aEvidence": [
+      {
+        "url": "https://theghostintheshell.jp/feature/interview08_2",
+        "label": "공각기동대 공식 감독 인터뷰 #02",
+        "anchor": "2002 SAC의 감독 설명; 단편과 연속 사건 구분",
+        "verifiedClaim": "검색된 기사 본문은 SAC 판본과 제작 설명을 확인하지만 해당 직선 배치 주장 미입증",
+        "scope": "identity"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+        "label": "rose-engine 공식 보도자료",
+        "anchor": "게임 설명과 공식 페이지의 인용 리뷰",
+        "verifiedClaim": "저폴리·픽셀 미학과 반복 탐색; 페이지에 화면 텍스트와 붉고 검은 공간, 폐쇄 복도에 대한 리뷰가 있으나 정확한 프레임·지도 반복 경로는 미확인",
+        "scope": "form-partial"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 544,
+        "grade": "unverified",
+        "reason": "SAC의 고층과 작전 공간 직선 배열이라는 실제 장면을 확인하지 못했다. SIGNALIS의 복도 탐색은 확인되지만 반복 동선의 비교 규칙이 불명확."
+      }
+    ],
+    "identityA": [
+      "tmdb:tv:1095"
+    ],
+    "identityB": [
+      "static:game:SIGNALIS"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "38fefa9f1bd54655",
+    "a": "ANIME|2005|유리가면",
+    "b": "GAME|2022|SIGNALIS",
+    "grade": "unverified",
+    "reason": "TMS는 2005 판본 및 무대 성장 서사만 입증한다. 공연/관객 얼굴 교차가 게임의 단색 타이포그래피와 공통 프레임 지각을 만드는 이유도 없다.",
+    "aEvidence": [
+      {
+        "url": "https://www.tms-e.co.jp/alltitles/2000s/587101.html",
+        "label": "TMS 2005 공식 작품 페이지",
+        "anchor": "2005-04-05 방영, 마야의 연기 성장과 스태프",
+        "verifiedClaim": "연도와 연극 내용 확인; 전체 무대/관객 얼굴 교차 기법은 미확인",
+        "scope": "identity"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+        "label": "rose-engine 공식 보도자료",
+        "anchor": "게임 설명과 공식 페이지의 인용 리뷰",
+        "verifiedClaim": "저폴리·픽셀 미학과 반복 탐색; 페이지에 화면 텍스트와 붉고 검은 공간, 폐쇄 복도에 대한 리뷰가 있으나 정확한 프레임·지도 반복 경로는 미확인",
+        "scope": "form-partial"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 640,
+        "grade": "unverified",
+        "reason": "TMS는 2005 판본 및 무대 성장 서사만 입증한다. 공연/관객 얼굴 교차가 게임의 단색 타이포그래피와 공통 프레임 지각을 만드는 이유도 없다."
+      }
+    ],
+    "identityA": [
+      "tmdb:tv:35175"
+    ],
+    "identityB": [
+      "static:game:SIGNALIS"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "01423ff0e863b293",
+    "a": "FILM|2000|화양연화",
+    "b": "MANGA|1970|도라에몽",
+    "grade": "unverified",
+    "reason": "화양연화의 느린 몸짓은 배급사 감독 발언에 근거한다. 도라에몽에서 짧은 대사와 간결한 칸을 반복하는 특정 회차를 찾지 못했고, 펀치라인과 느린 시선의 리듬을 같다고 보면 헐겁다.",
+    "aEvidence": [
+      {
+        "url": "https://www.criterion.com/current/posts/2413",
+        "label": "Criterion: 감독 발언·국숫집 계단 영상 언급",
+        "anchor": "대사가 거의 없는 계단에서 서로 지나치는 두 인물, 반복 음악과 슬로모션",
+        "verifiedClaim": "움직임을 느리게 보여 주며 말 없는 몸짓을 강조; 특정 쇼트 반복 횟수는 별도 확인 필요",
+        "scope": "form"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.shogakukan.co.jp/books/09140001",
+        "label": "Shogakukan 도라에몽 1",
+        "anchor": "후지코 F 후지오 생활 개그 만화",
+        "verifiedClaim": "개그 장르와 원작 식별만; 칸 간격·대사 길이 직접 확인 못함",
+        "scope": "identity"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 511,
+        "grade": "unverified",
+        "reason": "화양연화의 느린 몸짓은 배급사 감독 발언에 근거한다. 도라에몽에서 짧은 대사와 간결한 칸을 반복하는 특정 회차를 찾지 못했고, 펀치라인과 느린 시선의 리듬을 같다고 보면 헐겁다."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:843"
+    ],
+    "identityB": [
+      "wikipedia:358135"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "28ea063208902f7d",
+    "a": "FILM|2000|화양연화",
+    "b": "MANGA|1985|시티헌터",
+    "grade": "unverified",
+    "reason": "시티헌터 원작은 공식 출판사에서 식별했으나 칸 전환을 관찰하지 못했다. 데포르메와 슬로모션은 속도 변조라는 이름만 공유하며 직접 연출 대조가 필요.",
+    "aEvidence": [
+      {
+        "url": "https://www.criterion.com/current/posts/2413",
+        "label": "Criterion: 감독 발언·국숫집 계단 영상 언급",
+        "anchor": "대사가 거의 없는 계단에서 서로 지나치는 두 인물, 반복 음악과 슬로모션",
+        "verifiedClaim": "움직임을 느리게 보여 주며 말 없는 몸짓을 강조; 특정 쇼트 반복 횟수는 별도 확인 필요",
+        "scope": "form"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://catalog.coamix.co.jp/cityhunter/",
+        "label": "Coamix 공식 시티헌터",
+        "anchor": "호조 츠카사 원작 및 무료 열람 안내",
+        "verifiedClaim": "원작 만화 식별; 정밀/데포르메 칸 전환 실제 지면은 확인 못함",
+        "scope": "identity"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 794,
+        "grade": "unverified",
+        "reason": "시티헌터 원작은 공식 출판사에서 식별했으나 칸 전환을 관찰하지 못했다. 데포르메와 슬로모션은 속도 변조라는 이름만 공유하며 직접 연출 대조가 필요."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:843"
+    ],
+    "identityB": [
+      null
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "0639dad718913e1d",
+    "a": "FILM|2000|화양연화",
+    "b": "MANGA|2021|블루 자이언트 슈프림",
+    "grade": "unverified",
+    "reason": "SUPREME 2권의 넓은 연주 패널 확인 불가. 영화의 제한 프레임과 넓은 패널은 대비가 될 수 있지만, 현재 문장은 넓이도 작동 효과도 설명하지 않는다.",
+    "aEvidence": [
+      {
+        "url": "https://www.criterion.com/current/posts/7976-notes-on-in-the-mood-for-love",
+        "label": "Criterion: 작품 상세 장면 노트",
+        "anchor": "복도에서 매기 청이 프레임과 그림자에 갇힌 장면",
+        "verifiedClaim": "좁은 공간으로 인물을 제한하는 구도; 문틀 각각은 별도 확인 필요",
+        "scope": "form-partial"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://e-comi.shogakukan.co.jp/books/091895850000d0000000",
+        "label": "Shogakukan SUPREME 2권",
+        "anchor": "정확한 시리즈 2권 판매/미리읽기 안내",
+        "verifiedClaim": "동일 권수 식별; 넓은 연주 칸 자체 미확인",
+        "scope": "identity"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 470,
+        "grade": "unverified",
+        "reason": "SUPREME 2권의 넓은 연주 패널 확인 불가. 영화의 제한 프레임과 넓은 패널은 대비가 될 수 있지만, 현재 문장은 넓이도 작동 효과도 설명하지 않는다."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:843"
+    ],
+    "identityB": [
+      "googlebooks:1TwpEAAAQBAJ"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "43b1c2f47724512a",
+    "a": "FILM|2002|솔라리스",
+    "b": "MANGA|1999|20세기 소년",
+    "grade": "strict",
+    "reason": "양쪽의 시간 삽입이 실제 구성이다. 소더버그의 지구 회상과 정거장 현재, 원작 만화의 유년기/성인 시간선이 서로 엮이면서 현재 사건을 과거를 통해 재해석한다. 만화 자료는 정확한 원작을 분석한 연구와 VIZ, AniList를 교차했다.",
+    "aEvidence": [
+      {
+        "url": "https://www.dga.org/events/2002/november/solaris",
+        "label": "DGA 소더버그 감독 대화",
+        "anchor": "우주 정거장과 친밀한 지구 회상 촬영 대조",
+        "verifiedClaim": "지구에서의 과거 회상 장면이 우주 정거장 사건에 대조됨",
+        "scope": "form"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.viz.com/manga-books/manga/20th-century-boys-the-perfect-edition-volume-1/product/5630",
+        "label": "VIZ 원작 20세기 소년 1 (Perfect Edition)",
+        "anchor": "1969년 어린 시절 상징과 1997년 재등장",
+        "verifiedClaim": "서로 다른 시간대에 중심 표식이 반복됨; 판본은 재편집본이므로 원작 본문 이전 추가 컬러페이지와 혼동 주의",
+        "scope": "story/form-partial"
+      },
+      {
+        "url": "https://ijs.snu.ac.kr/en/publications/seoul_journal_of_japanese_studies?articleidx=558&mode=download#page=6",
+        "label": "서울대 일본연구지 원작 작품 분석",
+        "anchor": "1997↔1970년대, 2014↔2000, 2017↔1971 교차 구성 분석",
+        "verifiedClaim": "만화 원작의 명시적 비연속 시간 구성; 직접 원작 분석 연구이며 창작자 인터뷰는 아님",
+        "scope": "form"
+      },
+      {
+        "url": "https://anilist.co/manga/30003/20th-Century-Boys",
+        "label": "AniList exact provider",
+        "anchor": "우라사와 나오키 만화 30003",
+        "verifiedClaim": "카탈로그 연결 일치",
+        "scope": "identity"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 917,
+        "grade": "strict",
+        "reason": "양쪽의 시간 삽입이 실제 구성이다. 소더버그의 지구 회상과 정거장 현재, 원작 만화의 유년기/성인 시간선이 서로 엮이면서 현재 사건을 과거를 통해 재해석한다. 만화 자료는 정확한 원작을 분석한 연구와 VIZ, AniList를 교차했다."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:2103"
+    ],
+    "identityB": [
+      "anilist:30003"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "4aeb43753c77c5b5",
+    "a": "FILM|2006|판의 미로",
+    "b": "MANGA|2022|지. (지구의 운동에 대하여)",
+    "grade": "unverified",
+    "reason": "지. 1권 정확한 지면에 해칭과 넓게 비운 밤하늘의 조합이 있는지 못 봄. 판의 미로 촬영감독 근거는 색·조명 위주. 해칭의 어두운 면과 물질 표면을 같은 질감이라 하지 않는다.",
+    "aEvidence": [
+      {
+        "url": "https://theasc.com/post/historical-2/pans-labyrinth-cinematography-navarro/",
+        "label": "ASC 촬영감독 Navarro",
+        "anchor": "환상/현실의 색과 조명 설계 인터뷰",
+        "verifiedClaim": "구체적인 색/조명 방법은 확인, 뿌리·돌·흙 질감 주장은 해당 인용만으로 단정할 수 없음",
+        "scope": "form-partial"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://shogakukan-comic.jp/book?isbn=9784098607785",
+        "label": "Shogakukan 지. 1권",
+        "anchor": "라파우의 연구와 이단설; 1권 공식 페이지",
+        "verifiedClaim": "정확한 권수 확인; 특정 밤하늘/해칭 칸 확인 못함",
+        "scope": "identity"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 476,
+        "grade": "unverified",
+        "reason": "지. 1권 정확한 지면에 해칭과 넓게 비운 밤하늘의 조합이 있는지 못 봄. 판의 미로 촬영감독 근거는 색·조명 위주. 해칭의 어두운 면과 물질 표면을 같은 질감이라 하지 않는다."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:1417"
+    ],
+    "identityB": [
+      "googlebooks:Eb-fEAAAQBAJ"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "c9de4785f10fe635",
+    "a": "FILM|2014|위플래쉬",
+    "b": "MANGA|2011|치하야후루",
+    "grade": "unverified",
+    "reason": "치하야후루의 등록 판본은 2011년 한국 12권으로 2007 시리즈나 TV 2011을 대신 쓰면 안 된다. Kodansha 12권은 대회를 확인하나 카드/눈/손의 특정 배치를 확인하지 못했다. 위플래쉬 근접 편집만 입증.",
+    "aEvidence": [
+      {
+        "url": "https://www.mzed.com/courses/the-art-technique-of-film-editing",
+        "label": "편집자 Tom Cross 공개 커리큘럼",
+        "anchor": "Whiplash 장면 편집 분해, 삽입컷과 반응 편집",
+        "verifiedClaim": "삽입컷과 연주 편집의 기능은 확인; 스틱/심벌이 얼굴과 정확히 같은 크기라는 비교는 미입증",
+        "scope": "form-partial"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://kodansha.us/series/chihayafuru/volume-12/",
+        "label": "Kodansha 치하야후루 12권",
+        "anchor": "오미신궁 대회와 경쟁자, 178쪽",
+        "verifiedClaim": "연재 2007·TV2011이 아니라 등록된 12권; 손/카드/눈 근접 칸의 지면 직접 미확인",
+        "scope": "identity"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 479,
+        "grade": "unverified",
+        "reason": "치하야후루의 등록 판본은 2011년 한국 12권으로 2007 시리즈나 TV 2011을 대신 쓰면 안 된다. Kodansha 12권은 대회를 확인하나 카드/눈/손의 특정 배치를 확인하지 못했다. 위플래쉬 근접 편집만 입증."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:244786"
+    ],
+    "identityB": [
+      "googlebooks:oMIDqAAACAAJ"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "cda722316eda3543",
+    "a": "FILM|2016|컨택트",
+    "b": "MANGA|1999|플라네테스",
+    "grade": "unverified",
+    "reason": "우주비행체와 인간의 규모 대비라는 비교는 유망하나 플라네테스 원작의 특정 판넬을 찾지 못했다. 공식 Planetes 식별 자료는 작가 경력이지 패널 증거가 아니다.",
+    "aEvidence": [
+      {
+        "url": "https://theasc.com/article/arrival-cinematography-bradford-young/",
+        "label": "ASC Bradford Young 직접 인터뷰",
+        "anchor": "흐린 날의 일상과 거대한 우주선·72×40피트 스크린 설계",
+        "verifiedClaim": "환경의 부드러운 빛으로 우주선을 일상 안에 연출; 안개 속 인물과 비행체 비례 정확한 스틸은 미확인",
+        "scope": "form-partial"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://archive.kodansha.us/2019/08/06/10-years-kodansha-august-vinland-saga/index.html",
+        "label": "Kodansha 작가 인터뷰·경력",
+        "anchor": "유키무라의 1999~2004 Planetes 연재 사실",
+        "verifiedClaim": "원작 식별; 우주인의 특정 구도는 자료에서 확인되지 않음",
+        "scope": "identity"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 803,
+        "grade": "unverified",
+        "reason": "우주비행체와 인간의 규모 대비라는 비교는 유망하나 플라네테스 원작의 특정 판넬을 찾지 못했다. 공식 Planetes 식별 자료는 작가 경력이지 패널 증거가 아니다."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:329865"
+    ],
+    "identityB": [
+      null
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "564e13a971e4cc9c",
+    "a": "FILM|2019|작은 아씨들",
+    "b": "MANGA|1999|20세기 소년",
+    "grade": "strict",
+    "reason": "시간을 거슬러 서사를 배열한다는 근거가 양쪽 정확한 작품에 있다. 조의 성장 기억과 만화 속 1969/1997 시점의 교차가 관객/독자의 현재 이해를 바꾼다는 형식 연결.",
+    "aEvidence": [
+      {
+        "url": "https://www.sonypictures.com/movies/littlewomen",
+        "label": "Sony 2019 작은 아씨들 공식 소개",
+        "anchor": "조가 자신의 삶을 앞뒤로 돌아보는 구성",
+        "verifiedClaim": "과거와 현재를 비연대기로 엮는 2019년 판본",
+        "scope": "form"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.viz.com/manga-books/manga/20th-century-boys-the-perfect-edition-volume-1/product/5630",
+        "label": "VIZ 원작 20세기 소년 1 (Perfect Edition)",
+        "anchor": "1969년 어린 시절 상징과 1997년 재등장",
+        "verifiedClaim": "서로 다른 시간대에 중심 표식이 반복됨; 판본은 재편집본이므로 원작 본문 이전 추가 컬러페이지와 혼동 주의",
+        "scope": "story/form-partial"
+      },
+      {
+        "url": "https://ijs.snu.ac.kr/en/publications/seoul_journal_of_japanese_studies?articleidx=558&mode=download#page=6",
+        "label": "서울대 일본연구지 원작 작품 분석",
+        "anchor": "1997↔1970년대, 2014↔2000, 2017↔1971 교차 구성 분석",
+        "verifiedClaim": "만화 원작의 명시적 비연속 시간 구성; 직접 원작 분석 연구이며 창작자 인터뷰는 아님",
+        "scope": "form"
+      },
+      {
+        "url": "https://anilist.co/manga/30003/20th-Century-Boys",
+        "label": "AniList exact provider",
+        "anchor": "우라사와 나오키 만화 30003",
+        "verifiedClaim": "카탈로그 연결 일치",
+        "scope": "identity"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 260,
+        "grade": "strict",
+        "reason": "시간을 거슬러 서사를 배열한다는 근거가 양쪽 정확한 작품에 있다. 조의 성장 기억과 만화 속 1969/1997 시점의 교차가 관객/독자의 현재 이해를 바꾼다는 형식 연결."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:331482"
+    ],
+    "identityB": [
+      "anilist:30003"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "f42007ec4314d545",
+    "a": "FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+    "b": "MANGA|2006|바닷마을 다이어리",
+    "grade": "unverified",
+    "reason": "원작 바닷마을의 풍경 칸 배치는 확인 못했다. EEAAO의 다중 세계 룩과 짧은 컷은 다른 관람 시간을 만든다. 현재 설명은 빠른/느린 방식이 어떻게 의미 있게 대조되는지 제시하지 않는다.",
+    "aEvidence": [
+      {
+        "url": "https://theasc.com/video/clubhouse-conversations-everything-everywhere-all-at-once/",
+        "label": "ASC Seiple 촬영감독",
+        "anchor": "다중 세계마다 개별 룩을 설계함",
+        "verifiedClaim": "세계별 시각 표현 차이 확인; 빠른 교차편집의 직접 근거는 별도 필요",
+        "scope": "form-partial"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://flowers.shogakukan.co.jp/work/317/",
+        "label": "Shogakukan 월간 flowers 원작 소개",
+        "anchor": "가마쿠라 네 자매의 일상; 첫 화 샘플 안내",
+        "verifiedClaim": "요시다 아키미 원작 식별; 빈 풍경 칸을 대사 사이에 넣는 특정 페이지 미확인",
+        "scope": "identity"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 785,
+        "grade": "unverified",
+        "reason": "원작 바닷마을의 풍경 칸 배치는 확인 못했다. EEAAO의 다중 세계 룩과 짧은 컷은 다른 관람 시간을 만든다. 현재 설명은 빠른/느린 방식이 어떻게 의미 있게 대조되는지 제시하지 않는다."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:545611"
+    ],
+    "identityB": [
+      null
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "3d0da2cf000868c3",
+    "a": "GAME|2022|SIGNALIS",
+    "b": "MANGA|2021|타코피의 원죄",
+    "grade": "unverified",
+    "reason": "타코피에는 얼굴과 바닥 사물의 근접 판넬이 확인되지 않았다. 게임 붉은 텍스트와 만화 사물 프레임은 정보 전달 기능이 다르며 단순 배치만으로 충분하지 않음.",
+    "aEvidence": [
+      {
+        "url": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+        "label": "rose-engine 공식 보도자료",
+        "anchor": "게임 설명과 공식 페이지의 인용 리뷰",
+        "verifiedClaim": "저폴리·픽셀 미학과 반복 탐색; 페이지에 화면 텍스트와 붉고 검은 공간, 폐쇄 복도에 대한 리뷰가 있으나 정확한 프레임·지도 반복 경로는 미확인",
+        "scope": "form-partial"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.viz.com/manga-books/manga/takopi-s-original-sin/product/7652",
+        "label": "VIZ Taizan5 원작 미리보기 페이지",
+        "anchor": "원작 만화와 시간 되돌리기 내용",
+        "verifiedClaim": "미리보기 페이지에서 해당 얼굴/바닥 사물의 연속 칸은 미확인",
+        "scope": "identity"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 502,
+        "grade": "unverified",
+        "reason": "타코피에는 얼굴과 바닥 사물의 근접 판넬이 확인되지 않았다. 게임 붉은 텍스트와 만화 사물 프레임은 정보 전달 기능이 다르며 단순 배치만으로 충분하지 않음."
+      }
+    ],
+    "identityA": [
+      "static:game:SIGNALIS"
+    ],
+    "identityB": [
+      "wikipedia:3602338"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "43a1aa6f33d1fde2",
+    "a": "MANGA|1982|바람계곡의 나우시카",
+    "b": "TV|2024|기생수: 더 그레이",
+    "grade": "unverified",
+    "reason": "나우시카 원작의 선과 재료 표면의 특정 그림은 확인 못함. 실사 기생수의 CG 변형과 배우 동작 제작 근거는 확보했으나 두 쪽의 표면을 동일 표현으로 묶는 근거 부족.",
+    "aEvidence": [
+      {
+        "url": "https://www.viz.com/manga-books/manga/nausicaa-of-the-valley-of-the-wind-volume-2-0/product/177",
+        "label": "VIZ 미야자키 만화 2권",
+        "anchor": "거대한 오무와 나우시카",
+        "verifiedClaim": "거대한 생명체의 존재는 원작 소개로 확인되나 겹친 선과 질감 작화·특정 칸 미확인",
+        "scope": "identity"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://about.netflix.com/en/news/behind-the-scenes-inside-the-immersive-universe-of-parasyte-the-grey",
+        "label": "Netflix 2024 연상호 현장 인터뷰",
+        "anchor": "배우에게 변형 몸짓을 직접 시연, 기생수 CG 움직임과 물리 환경",
+        "verifiedClaim": "실사 배우의 움직임과 CG 변형을 연결하여 현실감을 만든다. 피부와 디지털 표면의 구체 비교는 자료가 직접 지칭하지 않음",
+        "scope": "form-partial"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 621,
+        "grade": "unverified",
+        "reason": "나우시카 원작의 선과 재료 표면의 특정 그림은 확인 못함. 실사 기생수의 CG 변형과 배우 동작 제작 근거는 확보했으나 두 쪽의 표면을 동일 표현으로 묶는 근거 부족."
+      }
+    ],
+    "identityA": [
+      "anilist:30651"
+    ],
+    "identityB": [
+      "tmdb:tv:208825"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "66c3688784e93c21",
+    "a": "ANIME|1998|마스터 키튼",
+    "b": "GAME|2022|SIGNALIS",
+    "grade": "unverified",
+    "reason": "1998 TV 애니 원본은 식별했으나 실제 단서/반응 교차 커트 근거 미확인; 게임 단색 문자가 같은 시각 기능을 수행하는지 불확실.",
+    "aEvidence": [
+      {
+        "url": "https://madhouse.co.jp/works/tv_masterkeaton/",
+        "label": "Madhouse 공식 1998 TV 작품",
+        "anchor": "원작·TV 제작진",
+        "verifiedClaim": "원작과 1998 제작판 식별; 사물 단서/반응 교차 컷 미확인",
+        "scope": "identity"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+        "label": "rose-engine 공식 보도자료",
+        "anchor": "게임 설명과 공식 페이지의 인용 리뷰",
+        "verifiedClaim": "저폴리·픽셀 미학과 반복 탐색; 페이지에 화면 텍스트와 붉고 검은 공간, 폐쇄 복도에 대한 리뷰가 있으나 정확한 프레임·지도 반복 경로는 미확인",
+        "scope": "form-partial"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 418,
+        "grade": "unverified",
+        "reason": "1998 TV 애니 원본은 식별했으나 실제 단서/반응 교차 커트 근거 미확인; 게임 단색 문자가 같은 시각 기능을 수행하는지 불확실."
+      }
+    ],
+    "identityA": [
+      "tmdb:tv:34674"
+    ],
+    "identityB": [
+      "static:game:SIGNALIS"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "0afb7ac8504b7101",
+    "a": "ANIME|1998|카우보이 비밥",
+    "b": "GAME|2022|SIGNALIS",
+    "grade": "unverified",
+    "reason": "Sunrise 디자이너는 생활감 있는 배를 설계하고 도시 미술이 분업됐다고 말한다. 그러나 원래 문장의 좁은 선내와 넓은 건조 도시의 대비 및 게임 반복 지도 구성은 장면 수준 확인 못함.",
+    "aEvidence": [
+      {
+        "url": "https://www.sunrise-world.net/feature/feature.php?id=9414",
+        "label": "Sunrise 메카 디자이너 야마네 인터뷰",
+        "anchor": "어선과 생활감 있는 선내, 행성 도시 미술 담당 분리",
+        "verifiedClaim": "선내 메카 디자인과 도시 미술 차이는 확인, 원래 좁은 선내와 넓은 건조 도시의 구도 대비는 미입증",
+        "scope": "form-partial"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+        "label": "rose-engine 공식 보도자료",
+        "anchor": "게임 설명과 공식 페이지의 인용 리뷰",
+        "verifiedClaim": "저폴리·픽셀 미학과 반복 탐색; 페이지에 화면 텍스트와 붉고 검은 공간, 폐쇄 복도에 대한 리뷰가 있으나 정확한 프레임·지도 반복 경로는 미확인",
+        "scope": "form-partial"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 194,
+        "grade": "unverified",
+        "reason": "Sunrise 디자이너는 생활감 있는 배를 설계하고 도시 미술이 분업됐다고 말한다. 그러나 원래 문장의 좁은 선내와 넓은 건조 도시의 대비 및 게임 반복 지도 구성은 장면 수준 확인 못함."
+      }
+    ],
+    "identityA": [
+      "anime:카우보이비밥:1998"
+    ],
+    "identityB": [
+      "static:game:SIGNALIS"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "2874a7c3be0d9fc5",
+    "a": "ANIME|2007|초속 5센티미터",
+    "b": "GAME|2022|SIGNALIS",
+    "grade": "unverified",
+    "reason": "GKIDS는 2007 판본의 세 짧은 이야기를 확인한다. 열차/건널목 반복 쇼트의 실제 배치와 게임 복도 반복의 공통 시각 공간 구성은 아직 증명되지 않았다.",
+    "aEvidence": [
+      {
+        "url": "https://gkids.com/films/5-centimeters-per-second/",
+        "label": "GKIDS 2007 신카이 작품 페이지",
+        "anchor": "세 이야기 구성과 멀어지는 관계",
+        "verifiedClaim": "3부 구성 확인; 여러 철도/건널목 쇼트 반복을 본문에서 확인 못함",
+        "scope": "identity"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+        "label": "rose-engine 공식 보도자료",
+        "anchor": "게임 설명과 공식 페이지의 인용 리뷰",
+        "verifiedClaim": "저폴리·픽셀 미학과 반복 탐색; 페이지에 화면 텍스트와 붉고 검은 공간, 폐쇄 복도에 대한 리뷰가 있으나 정확한 프레임·지도 반복 경로는 미확인",
+        "scope": "form-partial"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 903,
+        "grade": "unverified",
+        "reason": "GKIDS는 2007 판본의 세 짧은 이야기를 확인한다. 열차/건널목 반복 쇼트의 실제 배치와 게임 복도 반복의 공통 시각 공간 구성은 아직 증명되지 않았다."
+      }
+    ],
+    "identityA": [
+      "anilist:1689"
+    ],
+    "identityB": [
+      "static:game:SIGNALIS"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "f1bba8cdfe7c8841",
+    "a": "FILM|1953|동경 이야기",
+    "b": "MANGA|2021|블루 자이언트 슈프림",
+    "grade": "unverified",
+    "reason": "두 작품 모두 공간 배치가 특징일 수 있으나 SUPREME 2권 넓은 연주 칸 및 동경 이야기의 해당 기둥/문 칸을 확인하지 못했다. 고정 저시점과 만화 패널 폭은 별개.",
+    "aEvidence": [
+      {
+        "url": "https://www.criterion.com/films/284-tokyo-story",
+        "label": "Criterion 작품/감독 양식",
+        "anchor": "다다미 높이의 고정 숏과 느린 전개",
+        "verifiedClaim": "정적인 낮은 시점 확인; 기둥/미닫이의 정밀 프레임은 특정 장면 미확인",
+        "scope": "form-partial"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://e-comi.shogakukan.co.jp/books/091895850000d0000000",
+        "label": "Shogakukan SUPREME 2권",
+        "anchor": "동일 권수",
+        "verifiedClaim": "실제 넓은 연주 패널은 미확인",
+        "scope": "identity"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 472,
+        "grade": "unverified",
+        "reason": "두 작품 모두 공간 배치가 특징일 수 있으나 SUPREME 2권 넓은 연주 칸 및 동경 이야기의 해당 기둥/문 칸을 확인하지 못했다. 고정 저시점과 만화 패널 폭은 별개."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:18148"
+    ],
+    "identityB": [
+      "googlebooks:1TwpEAAAQBAJ"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "d9ae7072f06374d2",
+    "a": "FILM|1966|퍼소나",
+    "b": "MANGA|1988|기생수",
+    "grade": "partial",
+    "reason": "두 작품의 구체 시각 기법 일부 확인: 영화는 영사기와 필름을 직접 드러내고, 만화는 오른손을 눈/입이 있는 다른 형태로 변형한다. 전자는 매체 표면, 후자는 형체 변화다. 질감 연결 자체는 충분히 설득되지 않으며 인체와 유기체 표면의 질감 근거도 부족.",
+    "aEvidence": [
+      {
+        "url": "https://www.ingmarbergman.se/en/production/persona",
+        "label": "Ingmar Bergman 공식 작품 아카이브",
+        "anchor": "소년, 분할 얼굴, 영사기·불타는 필름 이미지의 자기반영적 프롤로그",
+        "verifiedClaim": "필름 장치와 맺어지는 메타 시각 연출 확인",
+        "scope": "form"
+      },
+      {
+        "url": "https://www.ingmarbergman.se/verk/persona-jorgen-lindstrom/media/17715",
+        "label": "공식 아카이브, Bergman 대본",
+        "anchor": "투명 필름이 영사기를 통과하는 프롤로그 원고",
+        "verifiedClaim": "영사 장치 노출 확인",
+        "scope": "form"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://archive.kodansha.us/2016/11/02/creator-interview-hitoshi-iwaaki-parasyte/index.html",
+        "label": "Kodansha 이와아키 작가 인터뷰",
+        "anchor": "1988~1995 원작·오른손 얼굴/눈의 생물 디자인",
+        "verifiedClaim": "신체 변형 형상 창작 근거; 일상 인체와 유기체 표면의 그림 질감 차이 자체는 확인 못함",
+        "scope": "form-partial"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 247,
+        "grade": "partial",
+        "reason": "두 작품의 구체 시각 기법 일부 확인: 영화는 영사기와 필름을 직접 드러내고, 만화는 오른손을 눈/입이 있는 다른 형태로 변형한다. 전자는 매체 표면, 후자는 형체 변화다. 질감 연결 자체는 충분히 설득되지 않으며 인체와 유기체 표면의 질감 근거도 부족."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:797"
+    ],
+    "identityB": [
+      "anilist:30401"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "8da046d184b51ef8",
+    "a": "FILM|1966|퍼소나",
+    "b": "MANGA|1991|유리 가면",
+    "grade": "unverified",
+    "reason": "유리 가면 36권의 실제 공연/관객 칸 미입증. 퍼소나의 얼굴 분할은 공식 아카이브에서 확인된다. 관객 반응과 합성 얼굴의 프레임 구조는 서로 다르다.",
+    "aEvidence": [
+      {
+        "url": "https://www.ingmarbergman.se/en/production/persona",
+        "label": "Ingmar Bergman 공식 작품 아카이브",
+        "anchor": "소년, 분할 얼굴, 영사기·불타는 필름 이미지의 자기반영적 프롤로그",
+        "verifiedClaim": "필름 장치와 맺어지는 메타 시각 연출 확인",
+        "scope": "form"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://mediaarts-db.artmuseums.go.jp/id/M212492",
+        "label": "일본 문화기관 원작 36권 서지",
+        "anchor": "미우치 스즈에 36권",
+        "verifiedClaim": "한국 1991 소년문화사36권과 연결되는 원작 권수만 확인, 본문 패널 미확인",
+        "scope": "identity"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 474,
+        "grade": "unverified",
+        "reason": "유리 가면 36권의 실제 공연/관객 칸 미입증. 퍼소나의 얼굴 분할은 공식 아카이브에서 확인된다. 관객 반응과 합성 얼굴의 프레임 구조는 서로 다르다."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:797"
+    ],
+    "identityB": [
+      "googlebooks:cleFzgEACAAJ"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "aff731842b7e32d4",
+    "a": "FILM|1966|퍼소나",
+    "b": "MANGA|1998|배가본드",
+    "grade": "partial",
+    "reason": "영사기와 필름 자체의 표면을 드러내는 퍼소나와 원고 붓·펜 선을 살린 배가본드의 표현 재료는 양쪽 확인되지만, 이를 동일한 질감으로 추천하기에는 기능 차이가 크다. 특정 백지 여백과 거친 먹선 장면 미확인.",
+    "aEvidence": [
+      {
+        "url": "https://www.ingmarbergman.se/en/production/persona",
+        "label": "Ingmar Bergman 공식 작품 아카이브",
+        "anchor": "소년, 분할 얼굴, 영사기·불타는 필름 이미지의 자기반영적 프롤로그",
+        "verifiedClaim": "필름 장치와 맺어지는 메타 시각 연출 확인",
+        "scope": "form"
+      },
+      {
+        "url": "https://www.ingmarbergman.se/verk/persona-jorgen-lindstrom/media/17715",
+        "label": "공식 아카이브, Bergman 대본",
+        "anchor": "투명 필름이 영사기를 통과하는 프롤로그 원고",
+        "verifiedClaim": "영사 장치 노출 확인",
+        "scope": "form"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://morning.kodansha.co.jp/news/5781.html",
+        "label": "Kodansha 모닝 편집부 화집 소개",
+        "anchor": "원작 본문 원고의 붓과 펜 그림을 재구성한 墨",
+        "verifiedClaim": "검은 선과 붓의 물질성 확인, 흰 지면 여백 대비의 특정 원작 장면은 미확인",
+        "scope": "form-partial"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 268,
+        "grade": "partial",
+        "reason": "영사기와 필름 자체의 표면을 드러내는 퍼소나와 원고 붓·펜 선을 살린 배가본드의 표현 재료는 양쪽 확인되지만, 이를 동일한 질감으로 추천하기에는 기능 차이가 크다. 특정 백지 여백과 거친 먹선 장면 미확인."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:797"
+    ],
+    "identityB": [
+      "anilist:30656"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "d2ca326ad0e1d12c",
+    "a": "FILM|1966|퍼소나",
+    "b": "MANGA|2007|3월의 라이온",
+    "grade": "partial",
+    "reason": "퍼소나의 필름 물질성, 3월 원작의 검은 칠에 이미지 삽입은 확인. 번지는 수채 배경까지 근거 없음. 매체 자기반영과 내면 이미지 삽입을 단지 흑백으로 묶음.",
+    "aEvidence": [
+      {
+        "url": "https://www.ingmarbergman.se/en/production/persona",
+        "label": "Ingmar Bergman 공식 작품 아카이브",
+        "anchor": "소년, 분할 얼굴, 영사기·불타는 필름 이미지의 자기반영적 프롤로그",
+        "verifiedClaim": "필름 장치와 맺어지는 메타 시각 연출 확인",
+        "scope": "form"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://3lion-anime.com/sp/special/interview/vol02/?p=2",
+        "label": "3월의 라이온 애니 공식 제작진 원작 회고",
+        "anchor": "원작의 검은 칠/이미지 삽입과 문자 배열",
+        "verifiedClaim": "원작 검은 배경 삽입은 제작진 인터뷰에 명시; 수채 번짐 주장 별도 확인 필요",
+        "scope": "form-partial"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 811,
+        "grade": "partial",
+        "reason": "퍼소나의 필름 물질성, 3월 원작의 검은 칠에 이미지 삽입은 확인. 번지는 수채 배경까지 근거 없음. 매체 자기반영과 내면 이미지 삽입을 단지 흑백으로 묶음."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:797"
+    ],
+    "identityB": [
+      null
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "fa6dad657fbe88c1",
+    "a": "FILM|1966|퍼소나",
+    "b": "MANGA|2008|바쿠만",
+    "grade": "unverified",
+    "reason": "퍼소나의 얼굴 분할과 영화 매체 노출은 확인. 바쿠만이 만화를 그리는 인물 이야기인 것은 확인하였으나 패널 내부에 타 만화 패널이 배치되는 특정 원고는 미확인. 기존 프레임 연결은 서로 다른 의미 작용이다.",
+    "aEvidence": [
+      {
+        "url": "https://www.ingmarbergman.se/en/production/persona",
+        "label": "Ingmar Bergman 공식 작품 아카이브",
+        "anchor": "소년, 분할 얼굴, 영사기·불타는 필름 이미지의 자기반영적 프롤로그",
+        "verifiedClaim": "필름 장치와 맺어지는 메타 시각 연출 확인",
+        "scope": "form"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.viz.com/manga-books/manga/bakuman-volume-1-0/product/2527",
+        "label": "VIZ 바쿠만 원작 1권",
+        "anchor": "원작의 만화 창작 이야기와 미리보기 안내",
+        "verifiedClaim": "그려진 작품 내부 패널이 실제로 중첩되는 본문 위치는 확인 못함",
+        "scope": "identity"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 793,
+        "grade": "unverified",
+        "reason": "퍼소나의 얼굴 분할과 영화 매체 노출은 확인. 바쿠만이 만화를 그리는 인물 이야기인 것은 확인하였으나 패널 내부에 타 만화 패널이 배치되는 특정 원고는 미확인. 기존 프레임 연결은 서로 다른 의미 작용이다."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:797"
+    ],
+    "identityB": [
+      null
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "bb2c5a7a4908d328",
+    "a": "FILM|1966|퍼소나",
+    "b": "MANGA|2022|지. (지구의 운동에 대하여)",
+    "grade": "unverified",
+    "reason": "지. 1권의 넓은 밤하늘 특정 칸을 찾지 못했다. 퍼소나의 여러 얼굴 합성/분할과 관측자-하늘 배치는 프레임 구성의 포괄 이름 외에 공통 지각 효과가 설명되지 않는다.",
+    "aEvidence": [
+      {
+        "url": "https://www.ingmarbergman.se/en/production/persona",
+        "label": "Ingmar Bergman 공식 작품 아카이브",
+        "anchor": "소년, 분할 얼굴, 영사기·불타는 필름 이미지의 자기반영적 프롤로그",
+        "verifiedClaim": "필름 장치와 맺어지는 메타 시각 연출 확인",
+        "scope": "form"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://shogakukan-comic.jp/book?isbn=9784098607785",
+        "label": "Shogakukan 지. 1권",
+        "anchor": "정확한 원작 권수·라파우 연구",
+        "verifiedClaim": "특정 별을 올려다보는 검은 하늘 패널은 미확인",
+        "scope": "identity"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 478,
+        "grade": "unverified",
+        "reason": "지. 1권의 넓은 밤하늘 특정 칸을 찾지 못했다. 퍼소나의 여러 얼굴 합성/분할과 관측자-하늘 배치는 프레임 구성의 포괄 이름 외에 공통 지각 효과가 설명되지 않는다."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:797"
+    ],
+    "identityB": [
+      "googlebooks:Eb-fEAAAQBAJ"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "75d6cbcfeea24c89",
+    "a": "FILM|1972|대부",
+    "b": "MANGA|2006|바닷마을 다이어리",
+    "grade": "unverified",
+    "reason": "Coppola 인터뷰로 세례 장면의 교차 편집과 기능을 확인했다. 요시다 원작의 풍경 빈 칸이 특정 대화 사이에 배치됐다는 직접 확인 없음. 정적 여백과 병렬 교차는 각각 다른 리듬이므로 보완 필요.",
+    "aEvidence": [
+      {
+        "url": "https://www.vanityfair.com/news/2007/12/coppola_qanda200712",
+        "label": "Coppola 직접 인터뷰",
+        "anchor": "세례와 동시 발생 사건을 병치한 중심 은유",
+        "verifiedClaim": "세례 장면과 다른 사건을 교차 편집하는 의도 확인",
+        "scope": "form"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://flowers.shogakukan.co.jp/work/317/",
+        "label": "Shogakukan 원작 공식",
+        "anchor": "요시다 아키미 가마쿠라 자매 원작",
+        "verifiedClaim": "특정 빈 풍경 패널이 대사 사이에 들어가는 장면 미확인",
+        "scope": "identity"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 786,
+        "grade": "unverified",
+        "reason": "Coppola 인터뷰로 세례 장면의 교차 편집과 기능을 확인했다. 요시다 원작의 풍경 빈 칸이 특정 대화 사이에 배치됐다는 직접 확인 없음. 정적 여백과 병렬 교차는 각각 다른 리듬이므로 보완 필요."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:238"
+    ],
+    "identityB": [
+      null
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "6b04c32bce868998",
+    "a": "FILM|1972|솔라리스",
+    "b": "MANGA|1981|터치",
+    "grade": "partial",
+    "reason": "양쪽 비언어적 시간 표현은 자료에서 확인. 솔라리스 자동차 시퀀스는 베르톤이 켈빈 집을 떠난 뒤에 나오며 첫 장면이 아니다. 터치의 대사 없는 풍경과 간격을 직접 입증했으나 특정 인물 움직임 연속칸의 확인과 안정 ID가 부족.",
+    "aEvidence": [
+      {
+        "url": "https://www.degruyterbrill.com/document/doi/10.1515/9781474437257-013/html",
+        "label": "영화 원작 직접 분석 학술서",
+        "anchor": "켈빈과 부친 집에서 만난 후 베르톤의 도로 주행, 대사 없는 긴 시퀀스",
+        "verifiedClaim": "영화 시작 장면이 아니라 초반 방문 이후의 긴 이동 장면; 시각 지속과 무대사 확인",
+        "scope": "form"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://adpocket.shogakukan.co.jp/mangaplanning/detail/470ece82662f34902283de3bedcaf43b83c8c0168ed532ae386e9f6bf6b48879/",
+        "label": "Shogakukan 원작 IP 해설",
+        "anchor": "1981~1986 연재, 대사를 줄이고 풍경・간격으로 시간과 심리를 전달",
+        "verifiedClaim": "특정 시선 연속칸은 안 나오나 대사가 없는 시각적 쉼의 서술법 확인",
+        "scope": "form"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 801,
+        "grade": "partial",
+        "reason": "양쪽 비언어적 시간 표현은 자료에서 확인. 솔라리스 자동차 시퀀스는 베르톤이 켈빈 집을 떠난 뒤에 나오며 첫 장면이 아니다. 터치의 대사 없는 풍경과 간격을 직접 입증했으나 특정 인물 움직임 연속칸의 확인과 안정 ID가 부족."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:593"
+    ],
+    "identityB": [
+      null
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "73f57e150cce1ca8",
+    "a": "FILM|2000|화양연화",
+    "b": "MANGA|1981|터치",
+    "grade": "partial",
+    "reason": "화양연화의 무언 계단 움직임과 터치의 풍경·여백을 이용한 비언어적 시간 서술은 호흡 비교로 유망하며 양쪽 출처 확보. 다만 원래 이유의 시선/움직임 연속칸까지 관찰하지 못하고 터치 카탈로그 provider ID도 없음.",
+    "aEvidence": [
+      {
+        "url": "https://www.criterion.com/current/posts/2413",
+        "label": "Criterion 감독 발언 포함 장면",
+        "anchor": "국숫집 계단 슬로모션과 말 없는 시선·몸짓",
+        "verifiedClaim": "대사보다 몸짓의 느린 진행과 반복 음악 사용 확인",
+        "scope": "form"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://adpocket.shogakukan.co.jp/mangaplanning/detail/470ece82662f34902283de3bedcaf43b83c8c0168ed532ae386e9f6bf6b48879/",
+        "label": "Shogakukan 원작 IP 해설",
+        "anchor": "1981~1986 연재, 대사를 줄이고 풍경・간격으로 시간과 심리를 전달",
+        "verifiedClaim": "특정 시선 연속칸은 안 나오나 대사가 없는 시각적 쉼의 서술법 확인",
+        "scope": "form"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 802,
+        "grade": "partial",
+        "reason": "화양연화의 무언 계단 움직임과 터치의 풍경·여백을 이용한 비언어적 시간 서술은 호흡 비교로 유망하며 양쪽 출처 확보. 다만 원래 이유의 시선/움직임 연속칸까지 관찰하지 못하고 터치 카탈로그 provider ID도 없음."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:843"
+    ],
+    "identityB": [
+      null
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "0498f0ac224578ef",
+    "a": "FILM|2001|릴리 슈슈의 모든 것",
+    "b": "MANGA|2000|NANA",
+    "grade": "unverified",
+    "reason": "릴리의 실제 소비자용 디지털 캠코더 촬영을 감독이 확인했다. NANA의 패션과 음악은 출판사 소개로 확인되나 검은 머리, 의상 패턴 및 스크린톤 장면은 직접 확인하지 못함.",
+    "aEvidence": [
+      {
+        "url": "https://www.screenslate.com/articles/music-and-film-conversation-shunji-iwai",
+        "label": "이와이 슌지 감독 직접 인터뷰",
+        "anchor": "오키나와 여행을 소비자용 캠코더로 기록, 디지털 카메라 제한",
+        "verifiedClaim": "거친 디지털 영상 연출 근거 일부; 녹색 들판의 장면 대비는 별도 미확인",
+        "scope": "form-partial"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.viz.com/manga-books/manga/nana-volume-1/product/478",
+        "label": "VIZ NANA 원작 1권",
+        "anchor": "야자와 아이 원작 및 펑크 패션 세계",
+        "verifiedClaim": "패션이 중요하다는 소개는 있지만 머리/옷/스크린톤의 특정 칸은 미확인",
+        "scope": "identity"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 325,
+        "grade": "unverified",
+        "reason": "릴리의 실제 소비자용 디지털 캠코더 촬영을 감독이 확인했다. NANA의 패션과 음악은 출판사 소개로 확인되나 검은 머리, 의상 패턴 및 스크린톤 장면은 직접 확인하지 못함."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:16664"
+    ],
+    "identityB": [
+      "anilist:30028"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "d8d4645c8b7d138b",
+    "a": "FILM|2006|더 폴",
+    "b": "MANGA|2005|빈란드 사가",
+    "grade": "unverified",
+    "reason": "더 폴의 장대한 실제 로케이션은 감독 인터뷰에서 확인, 빈란드 사가 작가가 정지 그림의 인상을 중요하게 여긴다는 설명만 확인. 양쪽 작은 인물/광대한 자연의 특정 화면을 입증하지 못했다.",
+    "aEvidence": [
+      {
+        "url": "https://mubi.com/en/notebook/posts/magical-mystery-tour-tarsem-on-the-fall",
+        "label": "Tarsem 감독 직접 인터뷰",
+        "anchor": "실제 찬드 바오리 지그재그 거대한 계단 촬영",
+        "verifiedClaim": "건축물의 실제 스케일은 확인되나 작은 인물/풍경 구도 특정 촬영법은 미확인",
+        "scope": "form-partial"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://archive.kodansha.us/2019/08/06/10-years-kodansha-august-vinland-saga/index.html",
+        "label": "Kodansha 작가 인터뷰",
+        "anchor": "검술의 연속 움직임을 구상하지만 정지 그림의 인상을 중시",
+        "verifiedClaim": "거대 자연과 작은 인물의 패널은 확인 못함",
+        "scope": "form-partial"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 271,
+        "grade": "unverified",
+        "reason": "더 폴의 장대한 실제 로케이션은 감독 인터뷰에서 확인, 빈란드 사가 작가가 정지 그림의 인상을 중요하게 여긴다는 설명만 확인. 양쪽 작은 인물/광대한 자연의 특정 화면을 입증하지 못했다."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:14784"
+    ],
+    "identityB": [
+      "anilist:30642"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "d25827c1bb585e29",
+    "a": "FILM|2006|신나는 동물농장",
+    "b": "MANGA|1982|바람계곡의 나우시카",
+    "grade": "unverified",
+    "reason": "Barnyard 2006 공식 판본은 맞고 나우시카 원작에 오무가 등장하는 것도 사실이나, 동물과 소품의 비율·거대 생물과 작은 인물의 특정 만화 칸을 찾지 못했다. 비례라는 범주만으로 연결 부족.",
+    "aEvidence": [
+      {
+        "url": "https://www.paramount.com/movies/barnyard",
+        "label": "Paramount 공식 2006 Barnyard",
+        "anchor": "2006 애니메이션 코미디, 농장 동물",
+        "verifiedClaim": "농장 소품의 동물 크기 조정 미확인",
+        "scope": "identity"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.viz.com/manga-books/manga/nausicaa-of-the-valley-of-the-wind-volume-2-0/product/177",
+        "label": "VIZ 미야자키 만화 2권",
+        "anchor": "거대 오무와 여주인공",
+        "verifiedClaim": "거대 생물 존재 확인; 구체 칸의 비율/선 표현 미확인",
+        "scope": "identity"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 495,
+        "grade": "unverified",
+        "reason": "Barnyard 2006 공식 판본은 맞고 나우시카 원작에 오무가 등장하는 것도 사실이나, 동물과 소품의 비율·거대 생물과 작은 인물의 특정 만화 칸을 찾지 못했다. 비례라는 범주만으로 연결 부족."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:9907"
+    ],
+    "identityB": [
+      "anilist:30651"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "e5ca1ed79383b3d2",
+    "a": "FILM|2006|판의 미로",
+    "b": "MANGA|1989|베르세르크",
+    "grade": "unverified",
+    "reason": "베르세르크 작가의 디테일 추구 발언 재인용은 찾았으나 해칭의 특정 컷을 보지 못함. 판의 미로 촬영감독은 색채/조명이 구체적이며 뿌리·돌·흙의 표면 근거는 별도여서 양쪽 재료 대비를 엄격 통과 못함.",
+    "aEvidence": [
+      {
+        "url": "https://theasc.com/post/historical-2/pans-labyrinth-cinematography-navarro/",
+        "label": "ASC 촬영 감독 Navarro",
+        "anchor": "환상과 현실의 조명 및 색 팔레트",
+        "verifiedClaim": "구체적 지면 표면 질감 대응은 해당 근거로 확인 못함",
+        "scope": "form-partial"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.thepopverse.com/comics-manga-berserk-detailed-illness-kentaro-miura-fist-of-the-north-star-akira-influence",
+        "label": "미우라 2019 인터뷰를 재인용한 기사",
+        "anchor": "작가가 높은 묘사 밀도를 추구함",
+        "verifiedClaim": "작가 발언의 2차 인용; 특정 해칭 페이지 확인 못함",
+        "scope": "form-partial"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 254,
+        "grade": "unverified",
+        "reason": "베르세르크 작가의 디테일 추구 발언 재인용은 찾았으나 해칭의 특정 컷을 보지 못함. 판의 미로 촬영감독은 색채/조명이 구체적이며 뿌리·돌·흙의 표면 근거는 별도여서 양쪽 재료 대비를 엄격 통과 못함."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:1417"
+    ],
+    "identityB": [
+      "anilist:30002"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "483d8ad7e3c39954",
+    "a": "FILM|2006|향수: 어느 살인자의 이야기",
+    "b": "MANGA|2003|플루토",
+    "grade": "unverified",
+    "reason": "향수의 디테일부터 전체로 가는 주관적 근접 촬영은 감독이 직접 확인. Pluto 눈/손 연속 칸은 출판사 미리읽기 안내만 확인했고 지면을 관찰하지 못함.",
+    "aEvidence": [
+      {
+        "url": "https://www.grouchoreviews.com/interviews/200",
+        "label": "Tom Tykwer 감독 직접 인터뷰",
+        "anchor": "사물의 디테일 클로즈업부터 넓은 화면으로 구성해 냄새 주관성 구현",
+        "verifiedClaim": "극근접 사물과 감각의 카메라 문법 확인",
+        "scope": "form"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.viz.com/manga-books/manga/pluto-urasawa-x-tezuka-volume-1/product/1455/paperback",
+        "label": "VIZ Pluto 원작 1권",
+        "anchor": "우라사와와 나가사키의 원작 만화 식별",
+        "verifiedClaim": "구체 눈/손 연속 패널 미확인",
+        "scope": "identity"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 604,
+        "grade": "unverified",
+        "reason": "향수의 디테일부터 전체로 가는 주관적 근접 촬영은 감독이 직접 확인. Pluto 눈/손 연속 칸은 출판사 미리읽기 안내만 확인했고 지면을 관찰하지 못함."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:1427"
+    ],
+    "identityB": [
+      "anilist:30745"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "b35684ddbd114c5b",
+    "a": "FILM|2010|인셉션",
+    "b": "MANGA|2020|장송의 프리렌",
+    "grade": "partial",
+    "reason": "인셉션의 서로 다른 속도 꿈 층 병치와 프리렌 만화에서 5칸짜리 과거 삽입을 각 자료로 확인. 동시간대 속도가 다른 층과 지나간 추억은 시간 구조가 다르고 원래 문장은 효과 차이를 보여주지 않는다. 프리렌 안정 provider ID도 없음.",
+    "aEvidence": [
+      {
+        "url": "https://www.wired.com/2010/11/pl-inception-nolan",
+        "label": "Christopher Nolan 직접 인터뷰",
+        "anchor": "꿈 각 층의 시간 차이와 지각·공간 구성",
+        "verifiedClaim": "꿈 층 설계 확인; 병렬 속도 편집은 아래 논문 참조",
+        "scope": "form-partial"
+      },
+      {
+        "url": "https://academic.oup.com/liverpool-scholarship-online/book/37940/chapter-abstract/332454508",
+        "label": "영화 직접 분석 학술서",
+        "anchor": "서로 다른 속도의 동시간대 꿈 층 사건 병치",
+        "verifiedClaim": "다중 시간 속도 편집 명시",
+        "scope": "form"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://jinji.shogakukan.co.jp//project/06/",
+        "label": "Shogakukan 담당 편집자 인터뷰",
+        "anchor": "2020 만화와 애니 각색 구별, 모험 후 이야기 시작",
+        "verifiedClaim": "원작 정확한 작품 식별; 회상 장면 자체의 설명은 아래 비교 기사 참고",
+        "scope": "identity"
+      },
+      {
+        "url": "https://www.animatetimes.com/news/details.php?id=1774239961",
+        "label": "원작 대조 전문 매체 기사",
+        "anchor": "힘멜 자서전을 읽고 과거 모험을 회상하는 원작 5칸, 애니에서 확장",
+        "verifiedClaim": "만화의 짧은 과거 삽입 예시를 2차 장면 대조로 명시; 원고 지면 자립 확인 및 안정 provider ID가 남음",
+        "scope": "form-partial"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 892,
+        "grade": "partial",
+        "reason": "인셉션의 서로 다른 속도 꿈 층 병치와 프리렌 만화에서 5칸짜리 과거 삽입을 각 자료로 확인. 동시간대 속도가 다른 층과 지나간 추억은 시간 구조가 다르고 원래 문장은 효과 차이를 보여주지 않는다. 프리렌 안정 provider ID도 없음."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:27205"
+    ],
+    "identityB": [
+      null
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "489b3002c86db3db",
+    "a": "FILM|2011|멜랑콜리아",
+    "b": "MANGA|2007|우주형제",
+    "grade": "unverified",
+    "reason": "멜랑콜리아의 고속촬영으로 회화 같은 서막을 만든 점은 제작자 직접 근거 있으나 움직임은 완전 정지가 아니다. 우주형제의 장비/표정 패널 구성은 원작 페이지에서 미확인이며 둘의 구도 작용이 다름.",
+    "aEvidence": [
+      {
+        "url": "https://www.artdigiland.com/blog/2022/1/31/on-the-hunt-for-beauty-conversation-with-manuel-alberto-claro",
+        "label": "Claro 촬영감독 직접 인터뷰",
+        "anchor": "Phantom 고속촬영 서곡, 회화와 영화의 결합 및 사전 콘티",
+        "verifiedClaim": "거의 정지한 회화적 이미지 연출; 모든 서막이 정면 정지인 것은 아님",
+        "scope": "form"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://kodansha.us/series/space-brothers/",
+        "label": "Kodansha 우주형제 원작",
+        "anchor": "고야마 츄야 만화와 우주인 선발 이야기",
+        "verifiedClaim": "훈련 기기와 표정의 특정 지면 배치는 확인 못함",
+        "scope": "identity"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 874,
+        "grade": "unverified",
+        "reason": "멜랑콜리아의 고속촬영으로 회화 같은 서막을 만든 점은 제작자 직접 근거 있으나 움직임은 완전 정지가 아니다. 우주형제의 장비/표정 패널 구성은 원작 페이지에서 미확인이며 둘의 구도 작용이 다름."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:62215"
+    ],
+    "identityB": [
+      null
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "a3abe14da5d32ebb",
+    "a": "FILM|2013|Her",
+    "b": "MANGA|1988|마스터 키튼",
+    "grade": "unverified",
+    "reason": "Her의 극근접 얼굴 촬영은 촬영감독이 확인했지만 군중 속 특정 구도는 미확인. 마스터 키튼의 연속 사물 근접칸 미확인. 도구 단서와 타인 없는 얼굴이라는 비교 자체도 약함.",
+    "aEvidence": [
+      {
+        "url": "https://www.latimes.com/entertainment/movies/moviesnow/la-et-mn-her-spike-jonze-cinematography-20131226-story.html",
+        "label": "Hoyte van Hoytema 직접 인터뷰",
+        "anchor": "보이지 않는 상대의 음성 때문에 피닉스 얼굴 극근접 촬영에 의존",
+        "verifiedClaim": "얼굴의 극근접 근거 확인; 군중 속 구체 장면은 명시되지 않음",
+        "scope": "form-partial"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.viz.com/manga-books/manga/master-keaton-volume-1/product/3678",
+        "label": "VIZ 마스터 키튼 원작",
+        "anchor": "우라사와/카츠시카/나가사키의 만화",
+        "verifiedClaim": "사물 단서 연속 칸 미확인",
+        "scope": "identity"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 784,
+        "grade": "unverified",
+        "reason": "Her의 극근접 얼굴 촬영은 촬영감독이 확인했지만 군중 속 특정 구도는 미확인. 마스터 키튼의 연속 사물 근접칸 미확인. 도구 단서와 타인 없는 얼굴이라는 비교 자체도 약함."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:152601"
+    ],
+    "identityB": [
+      null
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "25dce5bc7bc398d0",
+    "a": "FILM|2013|Her",
+    "b": "MANGA|1998|피아노의 숲",
+    "grade": "unverified",
+    "reason": "Her 얼굴 중심의 촬영은 확인했으나 피아노의 숲의 연주/관객 반응 패널 연결 미확인. 연주와 시선 반응을 편집하는 영화와 짝짓는 편이 직접적.",
+    "aEvidence": [
+      {
+        "url": "https://www.latimes.com/entertainment/movies/moviesnow/la-et-mn-her-spike-jonze-cinematography-20131226-story.html",
+        "label": "Hoyte van Hoytema 직접 인터뷰",
+        "anchor": "보이지 않는 상대의 음성 때문에 피닉스 얼굴 극근접 촬영에 의존",
+        "verifiedClaim": "얼굴의 극근접 근거 확인; 군중 속 구체 장면은 명시되지 않음",
+        "scope": "form-partial"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://kodansha.us/series/forest-of-piano/",
+        "label": "Kodansha 피아노의 숲 원작",
+        "anchor": "잇시키 마코토 연주 이야기",
+        "verifiedClaim": "건반·손·반응 패널 배열 미확인",
+        "scope": "identity"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 913,
+        "grade": "unverified",
+        "reason": "Her 얼굴 중심의 촬영은 확인했으나 피아노의 숲의 연주/관객 반응 패널 연결 미확인. 연주와 시선 반응을 편집하는 영화와 짝짓는 편이 직접적."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:152601"
+    ],
+    "identityB": [
+      null
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "354a2fb67e02a2c5",
+    "a": "FILM|2013|Her",
+    "b": "MANGA|2003|플루토",
+    "grade": "unverified",
+    "reason": "Her 얼굴 중심 극근접과 Pluto 원작 식별은 확인하였으나 눈/손의 연속 패널은 미확인하며 군중 대비도 직접 근거 없음.",
+    "aEvidence": [
+      {
+        "url": "https://www.latimes.com/entertainment/movies/moviesnow/la-et-mn-her-spike-jonze-cinematography-20131226-story.html",
+        "label": "Hoyte van Hoytema 직접 인터뷰",
+        "anchor": "보이지 않는 상대의 음성 때문에 피닉스 얼굴 극근접 촬영에 의존",
+        "verifiedClaim": "얼굴의 극근접 근거 확인; 군중 속 구체 장면은 명시되지 않음",
+        "scope": "form-partial"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.viz.com/manga-books/manga/pluto-urasawa-x-tezuka-volume-1/product/1455/paperback",
+        "label": "VIZ Pluto 원작 1권",
+        "anchor": "우라사와와 나가사키의 원작 만화 식별",
+        "verifiedClaim": "구체 눈/손 연속 패널 미확인",
+        "scope": "identity"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 274,
+        "grade": "unverified",
+        "reason": "Her 얼굴 중심 극근접과 Pluto 원작 식별은 확인하였으나 눈/손의 연속 패널은 미확인하며 군중 대비도 직접 근거 없음."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:152601"
+    ],
+    "identityB": [
+      "anilist:30745"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "40cf8a2b2c57c538",
+    "a": "FILM|2013|어바웃 타임",
+    "b": "MANGA|1999|20세기 소년",
+    "grade": "partial",
+    "reason": "어바웃 타임의 하루 되살기와 20세기 소년의 비연대기 구성에 근거는 있지만, 영화는 동일한 사건의 수정 반복이고 만화는 여러 시대의 단서 회수다. 실제 동일 날짜 쇼트 비교는 공식 공개 클립의 설명만 확인하였고 직접 재생하지 않아 엄격 통과 보류.",
+    "aEvidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=iUB-sCiZIUw",
+        "label": "공식 영화 공개 클립 검색 결과",
+        "anchor": "평범한 하루를 다시 사는 비결의 장면",
+        "verifiedClaim": "공개된 클립의 제목/설명에서 다시 하루를 사는 설정 확인; 재생·장면별 쇼트 비교는 미실시",
+        "scope": "form-partial"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://ijs.snu.ac.kr/en/publications/seoul_journal_of_japanese_studies?articleidx=558&mode=download#page=6",
+        "label": "서울대 원작 분석",
+        "anchor": "1997/1970년대, 2014/2000, 2017/1971 사이 시간 전환",
+        "verifiedClaim": "시점 교차 확정; 원작 식별 별도 VIZ",
+        "scope": "form"
+      },
+      {
+        "url": "https://www.viz.com/manga-books/manga/20th-century-boys-the-perfect-edition-volume-1/product/5630",
+        "label": "VIZ 20세기 소년 Perfect Edition Vol.1",
+        "anchor": "1969 어린 시절 표식이 1997 재등장",
+        "verifiedClaim": "원작 서사에서 표식이 되돌아옴; 그림에서 정확한 동일 배치 반복은 미확인",
+        "scope": "form-partial"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 867,
+        "grade": "partial",
+        "reason": "어바웃 타임의 하루 되살기와 20세기 소년의 비연대기 구성에 근거는 있지만, 영화는 동일한 사건의 수정 반복이고 만화는 여러 시대의 단서 회수다. 실제 동일 날짜 쇼트 비교는 공식 공개 클립의 설명만 확인하였고 직접 재생하지 않아 엄격 통과 보류."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:122906"
+    ],
+    "identityB": [
+      "anilist:30003"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "49b3eebb0b5b6162",
+    "a": "FILM|2014|위플래쉬",
+    "b": "MANGA|1994|명탐정 코난",
+    "grade": "unverified",
+    "reason": "위플래쉬의 연주·반응 삽입 편집 확인, 고쇼 아오야마 원작 초판 번역 출판 정보 확인. 눈과 사물 단서 근접 칸과 드럼/손 크기 직접 지면 및 쇼트 미확인. 안정 만화 provider ID도 없음.",
+    "aEvidence": [
+      {
+        "url": "https://www.mzed.com/courses/the-art-technique-of-film-editing",
+        "label": "Tom Cross 편집 과정",
+        "anchor": "Whiplash 음악·반응 편집과 삽입컷",
+        "verifiedClaim": "세부 악기 시각화는 확인; 손과 얼굴 정확한 크기 비교 미확인",
+        "scope": "form-partial"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.viz.com/manga-books/manga/case-closed-volume-1/product/198",
+        "label": "VIZ 고쇼 아오야마 원작 1권",
+        "anchor": "Case Closed 원작·작가·ISBN",
+        "verifiedClaim": "사물 단서와 눈의 클로즈업 패널 미확인",
+        "scope": "identity"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 844,
+        "grade": "unverified",
+        "reason": "위플래쉬의 연주·반응 삽입 편집 확인, 고쇼 아오야마 원작 초판 번역 출판 정보 확인. 눈과 사물 단서 근접 칸과 드럼/손 크기 직접 지면 및 쇼트 미확인. 안정 만화 provider ID도 없음."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:244786"
+    ],
+    "identityB": [
+      null
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "cf0df5f082136694",
+    "a": "FILM|2015|캐롤",
+    "b": "MANGA|1988|기생수",
+    "grade": "partial",
+    "reason": "캐롤의 Super16 입자와 기생수 신체 변형 작화의 출처는 확보. 캐롤의 영화 입자는 재료/시대감이고 만화의 인체 변형은 형태 자체의 변화. 두 표면·반사의 구체적 연결이 없고 유리 반사도 이 출처에서 미확인.",
+    "aEvidence": [
+      {
+        "url": "https://theasc.com/article/film-forward/",
+        "label": "ASC Ed Lachman 촬영 설명",
+        "anchor": "Super16 입자 및 시대 표현",
+        "verifiedClaim": "입자 질감 확인, 특정 유리 반사까지는 미확인",
+        "scope": "form-partial"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://archive.kodansha.us/2016/11/02/creator-interview-hitoshi-iwaaki-parasyte/index.html",
+        "label": "Kodansha 이와아키 작가 인터뷰",
+        "anchor": "1988~1995 원작·오른손 얼굴/눈의 생물 디자인",
+        "verifiedClaim": "신체 변형 형상 창작 근거; 일상 인체와 유기체 표면의 그림 질감 차이 자체는 확인 못함",
+        "scope": "form-partial"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 907,
+        "grade": "partial",
+        "reason": "캐롤의 Super16 입자와 기생수 신체 변형 작화의 출처는 확보. 캐롤의 영화 입자는 재료/시대감이고 만화의 인체 변형은 형태 자체의 변화. 두 표면·반사의 구체적 연결이 없고 유리 반사도 이 출처에서 미확인."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:258480"
+    ],
+    "identityB": [
+      "anilist:30401"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "239eaf660667353b",
+    "a": "FILM|2015|하이-라이즈",
+    "b": "MANGA|1988|기생수",
+    "grade": "partial",
+    "reason": "하이 라이즈의 콘크리트 골조/쇠락한 세트 vs 기생수 인체의 생물 변형 확인. 건축 물성과 인체 형상이라는 차이를 구체화해야 하며 기존 질감 주장은 양쪽 표면 시각효과를 실증하지 못함.",
+    "aEvidence": [
+      {
+        "url": "https://filmmakermagazine.com/95741-managing-rubble-and-the-degradation-of-the-building-ben-wheatley-on-high-rise/",
+        "label": "Ben Wheatley 감독 인터뷰",
+        "anchor": "브루탈리즘의 큰 콘크리트 골조, 색채 통제 가능한 실내 세트, 물질적 붕괴",
+        "verifiedClaim": "실내 구조와 쇠락의 미술 연출 확인",
+        "scope": "form"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://archive.kodansha.us/2016/11/02/creator-interview-hitoshi-iwaaki-parasyte/index.html",
+        "label": "Kodansha 이와아키 작가 인터뷰",
+        "anchor": "1988~1995 원작·오른손 얼굴/눈의 생물 디자인",
+        "verifiedClaim": "신체 변형 형상 창작 근거; 일상 인체와 유기체 표면의 그림 질감 차이 자체는 확인 못함",
+        "scope": "form-partial"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 336,
+        "grade": "partial",
+        "reason": "하이 라이즈의 콘크리트 골조/쇠락한 세트 vs 기생수 인체의 생물 변형 확인. 건축 물성과 인체 형상이라는 차이를 구체화해야 하며 기존 질감 주장은 양쪽 표면 시각효과를 실증하지 못함."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:254302"
+    ],
+    "identityB": [
+      "anilist:30401"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "1a2d7d3fb49694ae",
+    "a": "FILM|2015|하이-라이즈",
+    "b": "MANGA|1989|공각기동대 (만화)",
+    "grade": "partial",
+    "reason": "두 쪽 구체 미술 근거는 있으나 도시 배경·콘크리트 시트와 만화 인체/기계의 단일 칸을 직접 같은 질감으로 연결하지 못함. 브루탈리즘 구조와 기술 융합이라는 형식 차이를 밝히는 새 설명이 필요.",
+    "aEvidence": [
+      {
+        "url": "https://filmmakermagazine.com/95741-managing-rubble-and-the-degradation-of-the-building-ben-wheatley-on-high-rise/",
+        "label": "Ben Wheatley 감독 인터뷰",
+        "anchor": "브루탈리즘의 큰 콘크리트 골조, 색채 통제 가능한 실내 세트, 물질적 붕괴",
+        "verifiedClaim": "실내 구조와 쇠락의 미술 연출 확인",
+        "scope": "form"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://theghostintheshell.jp/en/introduction/article/about-ghost-in-the-shell",
+        "label": "공각기동대 원작 공식 글로벌 사이트",
+        "anchor": "1989 원작의 사실적 작화, 인간과 기술의 결합",
+        "verifiedClaim": "기계/인간 융합을 섬세한 그림으로 표현하는 방향 확인, 단일 칸 비교는 미확인",
+        "scope": "form-partial"
+      },
+      {
+        "url": "https://theghostintheshell.jp/en/feature/shirowmasamune-ex-report",
+        "label": "공식 작가 원화 전시",
+        "anchor": "배경 건물과 차량 묘사의 높은 밀도",
+        "verifiedClaim": "세밀한 미술의 원작 근거, 특정 인체/기계 한 칸 대비는 미확인",
+        "scope": "form-partial"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 509,
+        "grade": "partial",
+        "reason": "두 쪽 구체 미술 근거는 있으나 도시 배경·콘크리트 시트와 만화 인체/기계의 단일 칸을 직접 같은 질감으로 연결하지 못함. 브루탈리즘 구조와 기술 융합이라는 형식 차이를 밝히는 새 설명이 필요."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:254302"
+    ],
+    "identityB": [
+      "wikipedia:71932"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "5bd9d47e6e174ec9",
+    "a": "FILM|2015|하이-라이즈",
+    "b": "MANGA|1998|배가본드",
+    "grade": "partial",
+    "reason": "콘크리트 세트와 붓·펜 흑백 지면의 서로 다른 재료는 확인. 원래 배가본드 비어 있는 흰 종이 지면, 영화 특정 붕괴 표면을 실제 장면 단위로 입증 못했으며 단순 재료 나열.",
+    "aEvidence": [
+      {
+        "url": "https://filmmakermagazine.com/95741-managing-rubble-and-the-degradation-of-the-building-ben-wheatley-on-high-rise/",
+        "label": "Ben Wheatley 감독 인터뷰",
+        "anchor": "브루탈리즘의 큰 콘크리트 골조, 색채 통제 가능한 실내 세트, 물질적 붕괴",
+        "verifiedClaim": "실내 구조와 쇠락의 미술 연출 확인",
+        "scope": "form"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://morning.kodansha.co.jp/news/5781.html",
+        "label": "Kodansha 모닝 편집부 화집 소개",
+        "anchor": "원작 본문 원고의 붓과 펜 그림을 재구성한 墨",
+        "verifiedClaim": "검은 선과 붓의 물질성 확인, 흰 지면 여백 대비의 특정 원작 장면은 미확인",
+        "scope": "form-partial"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 267,
+        "grade": "partial",
+        "reason": "콘크리트 세트와 붓·펜 흑백 지면의 서로 다른 재료는 확인. 원래 배가본드 비어 있는 흰 종이 지면, 영화 특정 붕괴 표면을 실제 장면 단위로 입증 못했으며 단순 재료 나열."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:254302"
+    ],
+    "identityB": [
+      "anilist:30656"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "81da11b478c21e5f",
+    "a": "FILM|2016|컨택트",
+    "b": "MANGA|2020|장송의 프리렌",
+    "grade": "partial",
+    "reason": "Arrival의 기억처럼 제시되는 다른 시점 삽입과 원작 프리렌의 짧은 회상이 구체적 형식 연결로 유망. 다만 프리렌의 원래 판본 식별은 가능해도 stable provider ID 없고 5칸 회상 근거는 2차 장면 비교로 원고 직접 확인 못함. 영화의 미래 시점/만화 회고 차이를 설명해야 한다.",
+    "aEvidence": [
+      {
+        "url": "https://www.provideocoalition.com/art-of-the-cut-joe-walker-arrival/",
+        "label": "Joe Walker 편집자 직접 인터뷰",
+        "anchor": "아이와 말 등의 짧은 이미지 삽입 및 재배치",
+        "verifiedClaim": "기억으로 보이는 삽입 쇼트가 반드시 과거라는 뜻은 아니라는 비선형 편집 확인",
+        "scope": "form"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://jinji.shogakukan.co.jp//project/06/",
+        "label": "Shogakukan 담당 편집자 인터뷰",
+        "anchor": "2020 만화와 애니 각색 구별, 모험 후 이야기 시작",
+        "verifiedClaim": "원작 정확한 작품 식별; 회상 장면 자체의 설명은 아래 비교 기사 참고",
+        "scope": "identity"
+      },
+      {
+        "url": "https://www.animatetimes.com/news/details.php?id=1774239961",
+        "label": "원작 대조 전문 매체 기사",
+        "anchor": "힘멜 자서전을 읽고 과거 모험을 회상하는 원작 5칸, 애니에서 확장",
+        "verifiedClaim": "만화의 짧은 과거 삽입 예시를 2차 장면 대조로 명시; 원고 지면 자립 확인 및 안정 provider ID가 남음",
+        "scope": "form-partial"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 355,
+        "grade": "partial",
+        "reason": "Arrival의 기억처럼 제시되는 다른 시점 삽입과 원작 프리렌의 짧은 회상이 구체적 형식 연결로 유망. 다만 프리렌의 원래 판본 식별은 가능해도 stable provider ID 없고 5칸 회상 근거는 2차 장면 비교로 원고 직접 확인 못함. 영화의 미래 시점/만화 회고 차이를 설명해야 한다."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:329865"
+    ],
+    "identityB": [
+      null
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "edd9634343790376",
+    "a": "FILM|2019|작은 아씨들",
+    "b": "MANGA|2020|장송의 프리렌",
+    "grade": "partial",
+    "reason": "작은 아씨들의 전후 시점 전환은 공식 Sony 확인. 프리렌 원작 짧은 회상은 실제 원작-애니 대조 기사에서 확인했으나 원고 직접 확인과 provider ID 없음. 연결은 서사 시간 재배열로 유망하며 후속 페이지 근거 확보 필요.",
+    "aEvidence": [
+      {
+        "url": "https://www.sonypictures.com/movies/littlewomen",
+        "label": "Sony 2019 판본",
+        "anchor": "조가 삶을 앞뒤로 회고하는 구성",
+        "verifiedClaim": "현재/과거 비선형 구성 확인",
+        "scope": "form"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://jinji.shogakukan.co.jp//project/06/",
+        "label": "Shogakukan 담당 편집자 인터뷰",
+        "anchor": "2020 만화와 애니 각색 구별, 모험 후 이야기 시작",
+        "verifiedClaim": "원작 정확한 작품 식별; 회상 장면 자체의 설명은 아래 비교 기사 참고",
+        "scope": "identity"
+      },
+      {
+        "url": "https://www.animatetimes.com/news/details.php?id=1774239961",
+        "label": "원작 대조 전문 매체 기사",
+        "anchor": "힘멜 자서전을 읽고 과거 모험을 회상하는 원작 5칸, 애니에서 확장",
+        "verifiedClaim": "만화의 짧은 과거 삽입 예시를 2차 장면 대조로 명시; 원고 지면 자립 확인 및 안정 provider ID가 남음",
+        "scope": "form-partial"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 356,
+        "grade": "partial",
+        "reason": "작은 아씨들의 전후 시점 전환은 공식 Sony 확인. 프리렌 원작 짧은 회상은 실제 원작-애니 대조 기사에서 확인했으나 원고 직접 확인과 provider ID 없음. 연결은 서사 시간 재배열로 유망하며 후속 페이지 근거 확보 필요."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:331482"
+    ],
+    "identityB": [
+      null
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "73c7b95c3b2d7f8c",
+    "a": "FILM|2019|타오르는 여인의 초상",
+    "b": "MANGA|1990|슬램덩크",
+    "grade": "partial",
+    "reason": "슬램덩크의 동작, 땀과 큰 얼굴 구도는 실물 전시 카탈로그에 나오지만 타오르는 여인의 초상 인물 정면/측면 촬영 방식은 회화 제작자 인터뷰로 검증 불가. 정지된 응시와 역동적 경기 패널을 단순 프레임 배치로 연결하면 약하다.",
+    "aEvidence": [
+      {
+        "url": "https://www.criterion.com/current/posts/7084-the-brush-behind-the-film-how-painter-h-l-ne-delmaire-created-our-portrait-of-a-lady-on-fire-cover",
+        "label": "Criterion 영화 그림 제작자 인터뷰",
+        "anchor": "델메르가 영화에 쓰인 회화를 실제 작업",
+        "verifiedClaim": "작품 속 회화 확인, 정면/측면 인물 구도 비교는 미입증",
+        "scope": "form-partial"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://dictionary.sanseido-publ.co.jp/wordpress/wp-content/themes/dictionaryandbeyond/pdf/ssd16248.pdf#page=5",
+        "label": "British Museum 원작 만화 전시 카탈로그",
+        "anchor": "경기 중 근육/움직임과 땀·선수 얼굴 클로즈업 도판",
+        "verifiedClaim": "실제 출판 전시 지면과 설명을 통해 근접 얼굴과 동작의 표현 확인; 공·손·시선 연쇄 세부 미확인",
+        "scope": "form-partial"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 129,
+        "grade": "partial",
+        "reason": "슬램덩크의 동작, 땀과 큰 얼굴 구도는 실물 전시 카탈로그에 나오지만 타오르는 여인의 초상 인물 정면/측면 촬영 방식은 회화 제작자 인터뷰로 검증 불가. 정지된 응시와 역동적 경기 패널을 단순 프레임 배치로 연결하면 약하다."
+      }
+    ],
+    "identityA": [
+      "tmdb:movie:531428"
+    ],
+    "identityB": [
+      "anilist:30051"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "8374ac245f3aa1c8",
+    "a": "FILM|2023|퍼펙트 데이즈",
+    "b": "MANGA|1999|20세기 소년",
+    "grade": "partial",
+    "reason": "Wenders의 반복 일상과 20세기 소년 1969/1997 표식 반복은 자료에서 확인된다. 전자는 행동·일과의 반복, 후자는 사건의 수수께끼를 잇는 도형 반복. 같은 이미지의 구도 재등장까지 확인 못하여 구체 시각 연결은 보완 대상.",
+    "aEvidence": [
+      {
+        "url": "https://www.screenslate.com/articles/another-little-fleeting-moment-wim-wenders-perfects-days",
+        "label": "Wim Wenders 감독 직접 인터뷰",
+        "anchor": "기상, 식물, 계단, 커피와 카세트, 출근의 반복 일과",
+        "verifiedClaim": "작은 일과 반복의 영화 구조 확인",
+        "scope": "form"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.viz.com/manga-books/manga/20th-century-boys-the-perfect-edition-volume-1/product/5630",
+        "label": "VIZ 20세기 소년 Perfect Edition Vol.1",
+        "anchor": "1969 어린 시절 표식이 1997 재등장",
+        "verifiedClaim": "원작 서사에서 표식이 되돌아옴; 그림에서 정확한 동일 배치 반복은 미확인",
+        "scope": "form-partial"
+      },
+      {
+        "url": "https://ijs.snu.ac.kr/en/publications/seoul_journal_of_japanese_studies?articleidx=558&mode=download#page=6",
+        "label": "서울대 원작 분석",
+        "anchor": "1997/1970년대, 2014/2000, 2017/1971 사이 시간 전환",
+        "verifiedClaim": "시점 교차 확정; 원작 식별 별도 VIZ",
+        "scope": "form"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 458,
+        "grade": "partial",
+        "reason": "Wenders의 반복 일상과 20세기 소년 1969/1997 표식 반복은 자료에서 확인된다. 전자는 행동·일과의 반복, 후자는 사건의 수수께끼를 잇는 도형 반복. 같은 이미지의 구도 재등장까지 확인 못하여 구체 시각 연결은 보완 대상."
+      }
+    ],
+    "identityA": [
+      "wikidata:Q117663112"
+    ],
+    "identityB": [
+      "anilist:30003"
+    ],
+    "auditMethod": "individual-source-check"
+  },
+  {
+    "id": "8c9dd1f77a715070",
+    "a": "MANGA|1982|바람계곡의 나우시카",
+    "b": "TV|2023|더 라스트 오브 어스",
+    "grade": "unverified",
+    "reason": "더 라스트 오브 어스의 인간 건물과 성장하는 자연/곰팡이 미술은 Paino 등의 근거로 잘 입증됨. 나우시카 원작에서 유기체·기계 표면이 겹쳐 그려지는 특정 페이지를 직접 확인 못함. 애니판 스틸 대체 금지.",
+    "aEvidence": [
+      {
+        "url": "https://www.viz.com/manga-books/manga/nausicaa-of-the-valley-of-the-wind-volume-2-0/product/177",
+        "label": "VIZ 미야자키 만화 2권",
+        "anchor": "거대 오무와 여주인공",
+        "verifiedClaim": "거대 생물 존재 확인; 구체 칸의 비율/선 표현 미확인",
+        "scope": "identity"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.televisionacademy.com/features/news/features/the-last-of-us",
+        "label": "Television Academy John Paino 인터뷰",
+        "anchor": "직접 제작한 쇠락 세트, 98세트와 녹슨 차 및 붕괴한 건물",
+        "verifiedClaim": "폐허의 표면·오랜 시간에 의해 환경이 변하는 미술 입증",
+        "scope": "form"
+      },
+      {
+        "url": "https://www.vanityfair.com/hollywood/2023/08/awards-insider-the-last-of-us-infected",
+        "label": "제작진 VFX/미술 인터뷰, 2023 Infected",
+        "anchor": "박물관의 감염 성장물 등 실제 세트와 보형물 제작",
+        "verifiedClaim": "인공 건물에 자라는 자연·곰팡이 형태를 제작했다는 사실 확인",
+        "scope": "form"
+      }
+    ],
+    "exposureVerdicts": [
+      {
+        "row": 617,
+        "grade": "unverified",
+        "reason": "더 라스트 오브 어스의 인간 건물과 성장하는 자연/곰팡이 미술은 Paino 등의 근거로 잘 입증됨. 나우시카 원작에서 유기체·기계 표면이 겹쳐 그려지는 특정 페이지를 직접 확인 못함. 애니판 스틸 대체 금지."
+      }
+    ],
+    "identityA": [
+      "anilist:30651"
+    ],
+    "identityB": [
+      "tmdb:tv:100088"
+    ],
+    "auditMethod": "individual-source-check"
+  }
+]

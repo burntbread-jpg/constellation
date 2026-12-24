@@ -1,0 +1,209 @@
+{
+  "sources": 556,
+  "decks": 3336,
+  "slots": 10008,
+  "distinct": 7550,
+  "canonicalDistinct": 7532,
+  "repeat": 2458,
+  "lastReasonIdentical": 1868,
+  "discoveryNoNew": 284,
+  "shortDecks": 0,
+  "noSharedTags": 0,
+  "belowFloor": 0,
+  "missingExplanation": 0,
+  "basis": {
+    "pair": 3030,
+    "scene": 538,
+    "parallel": 6440
+  },
+  "detailedTraces": [
+    {
+      "title": "신세기 에반게리온",
+      "year": 1995,
+      "trace": [
+        {
+          "tab": "deep",
+          "titles": [
+            "퍼소나",
+            "오야스미 푼푼",
+            "데미안"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "story",
+          "titles": [
+            "로드",
+            "인터스텔라",
+            "슬램덩크"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "mood",
+          "titles": [
+            "릴리 슈슈의 모든 것",
+            "인간 실격",
+            "멜랑콜리아"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "idea",
+          "titles": [
+            "문라이트",
+            "유년기의 끝",
+            "아마데우스"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "visual",
+          "titles": [
+            "고독한 군중",
+            "동경 이야기",
+            "NANA"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "discovery",
+          "titles": [
+            "오야스미 푼푼",
+            "칠드런 오브 맨",
+            "파친코"
+          ],
+          "newCount": 2
+        }
+      ]
+    },
+    {
+      "title": "위플래쉬",
+      "year": 2014,
+      "trace": [
+        {
+          "tab": "deep",
+          "titles": [
+            "소녀혁명 우테나",
+            "작은 아씨들",
+            "배가본드"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "story",
+          "titles": [
+            "핑퐁",
+            "신세기 에반게리온",
+            "노인과 바다"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "mood",
+          "titles": [
+            "소녀혁명 우테나",
+            "작은 아씨들",
+            "슬램덩크"
+          ],
+          "newCount": 1
+        },
+        {
+          "tab": "idea",
+          "titles": [
+            "소녀혁명 우테나",
+            "배가본드",
+            "노인과 바다"
+          ],
+          "newCount": 0
+        },
+        {
+          "tab": "visual",
+          "titles": [
+            "소녀혁명 우테나",
+            "작은 아씨들",
+            "핑퐁"
+          ],
+          "newCount": 0
+        },
+        {
+          "tab": "discovery",
+          "titles": [
+            "소녀혁명 우테나",
+            "배가본드",
+            "슬램덩크"
+          ],
+          "newCount": 0
+        }
+      ]
+    },
+    {
+      "title": "인터스텔라",
+      "year": 2014,
+      "trace": [
+        {
+          "tab": "deep",
+          "titles": [
+            "빌러비드",
+            "건버스터",
+            "SIGNALIS"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "story",
+          "titles": [
+            "로드",
+            "신세기 에반게리온",
+            "장송의 프리렌"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "mood",
+          "titles": [
+            "장송의 프리렌",
+            "솔라리스",
+            "슈타인즈 게이트"
+          ],
+          "newCount": 2
+        },
+        {
+          "tab": "idea",
+          "titles": [
+            "카우보이 비밥",
+            "유년기의 끝",
+            "노르웨이의 숲"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "visual",
+          "titles": [
+            "프랑켄슈타인",
+            "강철의 연금술사",
+            "NANA"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "discovery",
+          "titles": [
+            "은하영웅전설",
+            "듄",
+            "바람계곡의 나우시카"
+          ],
+          "newCount": 3
+        }
+      ]
+    }
+  ],
+  "averageUnique": 13.546762589928058,
+  "discoveryNoNewRate": 0.5107913669064749,
+  "gates": {
+    "unique": false,
+    "discovery": false,
+    "fullTrio": true,
+    "grounded": true
+  }
+}

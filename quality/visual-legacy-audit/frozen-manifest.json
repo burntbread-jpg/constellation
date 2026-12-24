@@ -1,0 +1,64 @@
+{
+  "schema": "constellation-visual-legacy-audit/1",
+  "baseline": "8e397bd58daba730674252ea75138ec99d6038aa",
+  "fixedPairs": 502,
+  "exposureRows": 536,
+  "zeroCitationExposureRows": 486,
+  "uniqueEditions": 240,
+  "originalFiles": {
+    "v130-i-next-source-work.json": "170e52526070b2f75d21206570c07597b5e2edee1cc587a6cf596751cfc68361",
+    "v130-i-delivery-visual-evidence.json": "07438471ae08ba14e9b4f7b6004d604d3e61b693fc7aa0def2b127c677263739",
+    "v130-edition-facets-inventory.json": "a736e9b8f4007e40cbfe25eba5a1bbc2a970ea0e2b94701ad4bfe91eba4b4157"
+  },
+  "cohorts": {
+    "A": {
+      "file": "cohort-A.json",
+      "pairs": 91,
+      "exposures": 94,
+      "sole": 0,
+      "first": 19,
+      "sha256": "829580c86763b10b5692440caeea9fc6a0efe28806e21d8a5fe053ee6e23dcd3"
+    },
+    "B": {
+      "file": "cohort-B.json",
+      "pairs": 85,
+      "exposures": 95,
+      "sole": 0,
+      "first": 35,
+      "sha256": "acab48ef67876ce79fb93cf6a2463de2f9623d2ffbdcddab1792782b32790eaa"
+    },
+    "C": {
+      "file": "cohort-C.json",
+      "pairs": 89,
+      "exposures": 96,
+      "sole": 0,
+      "first": 35,
+      "sha256": "e2a55b4ffcc1aa38b371ead40fe9c9b23ec562927ea9970d47af850a9962e353"
+    },
+    "D": {
+      "file": "cohort-D.json",
+      "pairs": 91,
+      "exposures": 98,
+      "sole": 0,
+      "first": 38,
+      "sha256": "77edf394f1389cb5e7f7a3449c6d761fe42d632e2f617039e0846c8720a7ff07"
+    },
+    "E": {
+      "file": "cohort-E.json",
+      "pairs": 99,
+      "exposures": 106,
+      "sole": 0,
+      "first": 32,
+      "sha256": "c101f8d65a2d5a57623d098815ad316e341f281e8f8b768c6c2aa305314bd0c7"
+    },
+    "F": {
+      "file": "cohort-F.json",
+      "pairs": 47,
+      "exposures": 47,
+      "sole": 0,
+      "first": 13,
+      "sha256": "20c9259f9b3ae1524532f85b9437f2042b43e0b1a975d81a3167f99fac6076df"
+    }
+  },
+  "note": "Exact missing bilateral ledger from I delivery. Source metadata is an existing lead, never a new pass. Audit each displayed reason, including both directions if present; mark contradiction only with direct evidence. Failure to find source != factual false. Strict needs exact edition-specific form anchor on both sides and concrete perceptual analogy (or explicitly meaningful medium-specific contrast), not genre/theme. Any repaired proposal is separate from old verdict."
+}

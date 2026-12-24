@@ -1,0 +1,1543 @@
+{
+  "schema": "v130-h-scoped-regression/1",
+  "seeds": 556,
+  "initialTabs": 2780,
+  "identityOnly": 6,
+  "otherChanged": 97,
+  "rankOrCompositionChanged": 46,
+  "unexplained": 22,
+  "changes": [
+    {
+      "edition": "BOOK|2017|파친코",
+      "mode": "idea",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "FILM|2019|기생충",
+        "FILM|1997|가타카",
+        "BOOK|1874|The Two Shipmates"
+      ],
+      "next": [
+        "FILM|2019|기생충",
+        "FILM|1997|가타카"
+      ]
+    },
+    {
+      "edition": "FILM|2019|기생충",
+      "mode": "idea",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "BOOK|2017|파친코",
+        "FILM|1997|가타카",
+        "BOOK|1874|The Two Shipmates"
+      ],
+      "next": [
+        "BOOK|2017|파친코",
+        "FILM|1997|가타카"
+      ]
+    },
+    {
+      "edition": "FILM|2003|살인의 추억",
+      "mode": "mood",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "TV|2022|엔드게임",
+        "TV|2001|HERO (드라마)",
+        "FILM|2015|어 퍼펙트 데이"
+      ],
+      "next": [
+        "TV|2022|엔드게임",
+        "TV|2001|HERO (드라마)",
+        "FILM|2015|어 퍼펙트 데이"
+      ]
+    },
+    {
+      "edition": "FILM|2003|살인의 추억",
+      "mode": "discovery",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "TV|2001|HERO (드라마)",
+        "ANIME|2024|지. -지구의 운동에 대하여-",
+        "BOOK|2025|AI와 UX 디자인"
+      ],
+      "next": [
+        "TV|2001|HERO (드라마)",
+        "ANIME|2024|지. -지구의 운동에 대하여-",
+        "BOOK|2025|AI와 UX 디자인"
+      ]
+    },
+    {
+      "edition": "ANIME|2014|핑퐁",
+      "mode": "story",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "MANGA|2026|블루 자이언트 모멘텀",
+        "TV|2025|아마데우스",
+        "FILM|2016|치하야후루 하편"
+      ],
+      "next": [
+        "TV|2025|아마데우스",
+        "FILM|2016|치하야후루 하편",
+        "BOOK|1874|The Two Shipmates"
+      ]
+    },
+    {
+      "edition": "ANIME|2014|핑퐁",
+      "mode": "mood",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "TV|2016|당신과 나, 그리고 그녀",
+        "BOOK|1874|The Two Shipmates",
+        "BOOK|1979|Ramona and Her Mother"
+      ],
+      "next": [
+        "TV|2016|당신과 나, 그리고 그녀",
+        "BOOK|1874|The Two Shipmates",
+        "BOOK|1979|Ramona and Her Mother"
+      ]
+    },
+    {
+      "edition": "ANIME|2014|핑퐁",
+      "mode": "idea",
+      "listChanged": false,
+      "directlyTouchesCorrection": false,
+      "old": [
+        "MANGA|1990|슬램덩크",
+        "MANGA|2013|블루 자이언트",
+        "FILM|2016|치하야후루 하편"
+      ],
+      "next": [
+        "MANGA|1990|슬램덩크",
+        "MANGA|2013|블루 자이언트",
+        "FILM|2016|치하야후루 하편"
+      ]
+    },
+    {
+      "edition": "ANIME|2014|핑퐁",
+      "mode": "discovery",
+      "listChanged": false,
+      "directlyTouchesCorrection": false,
+      "old": [
+        "MANGA|1990|슬램덩크",
+        "FILM|2018|치하야후루 무스비",
+        "TV|2025|아마데우스"
+      ],
+      "next": [
+        "MANGA|1990|슬램덩크",
+        "FILM|2018|치하야후루 무스비",
+        "TV|2025|아마데우스"
+      ]
+    },
+    {
+      "edition": "MANGA|2001|강철의 연금술사",
+      "mode": "mood",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "FILM|2003|매트릭스 3: 레볼루션",
+        "ANIME|2009|썸머 워즈",
+        "FILM|1994|쇼생크 탈출"
+      ],
+      "next": [
+        "BOOK|1818|프랑켄슈타인",
+        "ANIME|2017|보석의 나라",
+        "ANIME|1995|공각기동대"
+      ]
+    },
+    {
+      "edition": "MANGA|2001|강철의 연금술사",
+      "mode": "discovery",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "FILM|2026|왼손 피아니스트",
+        "FILM|2003|매트릭스 3: 레볼루션",
+        "ANIME|2009|썸머 워즈"
+      ],
+      "next": [
+        "FILM|2026|왼손 피아니스트",
+        "ANIME|2004|하울의 움직이는 성",
+        "TV|2024|기생수: 더 그레이"
+      ]
+    },
+    {
+      "edition": "MANGA|1994|몬스터",
+      "mode": "story",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "FILM|2008|다크 나이트",
+        "FILM|1962|아라비아의 로렌스",
+        "TV|2001|HERO (드라마)"
+      ],
+      "next": [
+        "FILM|2008|다크 나이트",
+        "FILM|1962|아라비아의 로렌스",
+        "TV|2001|HERO (드라마)"
+      ]
+    },
+    {
+      "edition": "MANGA|1990|슬램덩크",
+      "mode": "idea",
+      "listChanged": false,
+      "directlyTouchesCorrection": false,
+      "old": [
+        "ANIME|2014|핑퐁",
+        "FILM|2018|치하야후루 무스비",
+        "ANIME|2023|블루 자이언트"
+      ],
+      "next": [
+        "ANIME|2014|핑퐁",
+        "FILM|2018|치하야후루 무스비",
+        "ANIME|2023|블루 자이언트"
+      ]
+    },
+    {
+      "edition": "MANGA|1990|슬램덩크",
+      "mode": "discovery",
+      "listChanged": false,
+      "directlyTouchesCorrection": false,
+      "old": [
+        "ANIME|2014|핑퐁",
+        "FILM|2015|엔드게임",
+        "FILM|2016|치하야후루 하편"
+      ],
+      "next": [
+        "ANIME|2014|핑퐁",
+        "FILM|2015|엔드게임",
+        "FILM|2016|치하야후루 하편"
+      ]
+    },
+    {
+      "edition": "FILM|1984|아마데우스",
+      "mode": "story",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "ANIME|2014|핑퐁",
+        "MANGA|2026|블루 자이언트 모멘텀",
+        "BOOK|1874|The Two Shipmates"
+      ],
+      "next": [
+        "ANIME|2014|핑퐁",
+        "BOOK|1874|The Two Shipmates",
+        "FILM|2018|치하야후루 무스비"
+      ]
+    },
+    {
+      "edition": "FILM|1984|아마데우스",
+      "mode": "discovery",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "ANIME|2014|핑퐁",
+        "MANGA|2026|블루 자이언트 모멘텀",
+        "BOOK|1874|The Two Shipmates"
+      ],
+      "next": [
+        "ANIME|2014|핑퐁",
+        "ANIME|1995|귀를 기울이면",
+        "BOOK|1874|The Two Shipmates"
+      ]
+    },
+    {
+      "edition": "FILM|2014|위플래쉬",
+      "mode": "mood",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "MANGA|2026|블루 자이언트 모멘텀",
+        "ANIME|2014|바라카몬",
+        "ANIME|1984|유리가면"
+      ],
+      "next": [
+        "ANIME|2014|바라카몬",
+        "ANIME|1984|유리가면",
+        "FILM|2024|인사이드 아웃 2"
+      ]
+    },
+    {
+      "edition": "FILM|2014|위플래쉬",
+      "mode": "visual",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "ANIME|2009|레드라인",
+        "FILM|2010|블랙 스완",
+        "FILM|2014|버드맨"
+      ],
+      "next": [
+        "ANIME|2009|레드라인",
+        "FILM|2010|블랙 스완",
+        "FILM|2014|버드맨"
+      ]
+    },
+    {
+      "edition": "ANIME|2008|강철의 라인배럴",
+      "mode": "mood",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "MANGA|2026|블루 자이언트 모멘텀",
+        "BOOK|2009|Synecdoche, New York",
+        "FILM|1997|가타카"
+      ],
+      "next": [
+        "ANIME|1984|유리가면",
+        "BOOK|2009|Synecdoche, New York",
+        "FILM|1997|가타카"
+      ]
+    },
+    {
+      "edition": "ANIME|2008|강철의 라인배럴",
+      "mode": "discovery",
+      "listChanged": false,
+      "directlyTouchesCorrection": false,
+      "old": [
+        "FILM|2017|강철의 연금술사",
+        "MANGA|2019|마블 스튜디오 어벤저스: 엔드게임 프렐류드",
+        "BOOK|2009|Synecdoche, New York"
+      ],
+      "next": [
+        "FILM|2017|강철의 연금술사",
+        "MANGA|2019|마블 스튜디오 어벤저스: 엔드게임 프렐류드",
+        "BOOK|2009|Synecdoche, New York"
+      ]
+    },
+    {
+      "edition": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+      "mode": "discovery",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "TV|2001|HERO (드라마)",
+        "FILM|2008|월-E",
+        "BOOK|1989|남아 있는 나날"
+      ],
+      "next": [
+        "TV|2001|HERO (드라마)",
+        "FILM|2008|월-E",
+        "BOOK|1989|남아 있는 나날"
+      ]
+    },
+    {
+      "edition": "FILM|2016|치하야후루 하편",
+      "mode": "story",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "ANIME|2014|핑퐁",
+        "MANGA|2026|블루 자이언트 모멘텀",
+        "BOOK|1874|The Two Shipmates"
+      ],
+      "next": [
+        "ANIME|2014|핑퐁",
+        "TV|2025|아마데우스",
+        "BOOK|1874|The Two Shipmates"
+      ]
+    },
+    {
+      "edition": "FILM|2016|치하야후루 하편",
+      "mode": "mood",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "FILM|2014|위플래쉬",
+        "MANGA|2026|블루 자이언트 모멘텀",
+        "ANIME|1984|유리가면"
+      ],
+      "next": [
+        "FILM|2014|위플래쉬",
+        "ANIME|1984|유리가면"
+      ]
+    },
+    {
+      "edition": "FILM|2016|치하야후루 하편",
+      "mode": "idea",
+      "listChanged": false,
+      "directlyTouchesCorrection": false,
+      "old": [
+        "ANIME|2014|핑퐁",
+        "MANGA|2013|블루 자이언트",
+        "ANIME|1992|붉은 돼지"
+      ],
+      "next": [
+        "ANIME|2014|핑퐁",
+        "MANGA|2013|블루 자이언트",
+        "ANIME|1992|붉은 돼지"
+      ]
+    },
+    {
+      "edition": "FILM|2016|치하야후루 하편",
+      "mode": "discovery",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "ANIME|2014|핑퐁",
+        "BOOK|1874|The Two Shipmates",
+        "TV|2025|아마데우스"
+      ],
+      "next": [
+        "ANIME|2014|핑퐁",
+        "BOOK|1874|The Two Shipmates",
+        "TV|2025|아마데우스"
+      ]
+    },
+    {
+      "edition": "FILM|2015|눈길",
+      "mode": "mood",
+      "listChanged": false,
+      "directlyTouchesCorrection": false,
+      "old": [
+        "ANIME|2009|썸머 워즈",
+        "FILM|2003|매트릭스 3: 레볼루션",
+        "FILM|1994|쇼생크 탈출"
+      ],
+      "next": [
+        "ANIME|2009|썸머 워즈",
+        "FILM|2003|매트릭스 3: 레볼루션",
+        "FILM|1994|쇼생크 탈출"
+      ]
+    },
+    {
+      "edition": "FILM|2015|눈길",
+      "mode": "discovery",
+      "listChanged": false,
+      "directlyTouchesCorrection": false,
+      "old": [
+        "TV|2016|디스 이즈 어스",
+        "ANIME|2009|썸머 워즈",
+        "ANIME|2001|천년여우"
+      ],
+      "next": [
+        "TV|2016|디스 이즈 어스",
+        "ANIME|2009|썸머 워즈",
+        "ANIME|2001|천년여우"
+      ]
+    },
+    {
+      "edition": "TV|2016|당신과 나, 그리고 그녀",
+      "mode": "mood",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "BOOK|1979|Ramona and Her Mother",
+        "BOOK|1874|The Two Shipmates",
+        "ANIME|2014|핑퐁"
+      ],
+      "next": [
+        "BOOK|1979|Ramona and Her Mother",
+        "BOOK|1874|The Two Shipmates",
+        "ANIME|2014|핑퐁"
+      ]
+    },
+    {
+      "edition": "MANGA|2021|블루 자이언트 슈프림",
+      "mode": "idea",
+      "listChanged": false,
+      "directlyTouchesCorrection": false,
+      "old": [
+        "FILM|2016|치하야후루 상편",
+        "FILM|2016|치하야후루 하편",
+        "ANIME|1992|붉은 돼지"
+      ],
+      "next": [
+        "FILM|2016|치하야후루 상편",
+        "FILM|2016|치하야후루 하편",
+        "ANIME|1992|붉은 돼지"
+      ]
+    },
+    {
+      "edition": "MANGA|2026|블루 자이언트 모멘텀",
+      "mode": "story",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "ANIME|2014|핑퐁",
+        "FILM|2011|Everything, Everywhere, All the Time",
+        "BOOK|1874|The Two Shipmates"
+      ],
+      "next": [
+        "BOOK|1919|데미안",
+        "FILM|2016|문라이트",
+        "ANIME|1997|소녀혁명 우테나"
+      ]
+    },
+    {
+      "edition": "MANGA|2026|블루 자이언트 모멘텀",
+      "mode": "mood",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "FILM|2014|위플래쉬",
+        "FILM|1997|가타카",
+        "ANIME|1984|유리가면"
+      ],
+      "next": []
+    },
+    {
+      "edition": "MANGA|2026|블루 자이언트 모멘텀",
+      "mode": "idea",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "FILM|2016|치하야후루 상편",
+        "ANIME|2023|블루 자이언트",
+        "FILM|2016|치하야후루 하편"
+      ],
+      "next": []
+    },
+    {
+      "edition": "MANGA|2026|블루 자이언트 모멘텀",
+      "mode": "discovery",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "ANIME|2014|핑퐁",
+        "FILM|1997|가타카",
+        "BOOK|2009|Synecdoche, New York"
+      ],
+      "next": [
+        "FILM|2014|위플래쉬",
+        "ANIME|2016|모브 사이코 100",
+        "ANIME|1995|신세기 에반게리온"
+      ]
+    },
+    {
+      "edition": "MANGA|1991|유리 가면",
+      "mode": "mood",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "FILM|2024|인사이드 아웃 2",
+        "ANIME|2008|강철의 라인배럴",
+        "FILM|2014|위플래쉬"
+      ],
+      "next": [
+        "FILM|2024|인사이드 아웃 2",
+        "ANIME|2008|강철의 라인배럴",
+        "FILM|2014|위플래쉬"
+      ]
+    },
+    {
+      "edition": "MANGA|1991|유리 가면",
+      "mode": "discovery",
+      "listChanged": false,
+      "directlyTouchesCorrection": false,
+      "old": [
+        "FILM|1984|아마데우스",
+        "FILM|1997|가타카",
+        "ANIME|2008|강철의 라인배럴"
+      ],
+      "next": [
+        "FILM|1984|아마데우스",
+        "FILM|1997|가타카",
+        "ANIME|2008|강철의 라인배럴"
+      ]
+    },
+    {
+      "edition": "TV|2017|작은 아씨들",
+      "mode": "story",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "FILM|2007|라따뚜이",
+        "FILM|2017|코코"
+      ],
+      "next": [
+        "FILM|2007|라따뚜이"
+      ]
+    },
+    {
+      "edition": "BOOK|2009|Synecdoche, New York",
+      "mode": "mood",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "MANGA|2026|블루 자이언트 모멘텀",
+        "ANIME|2008|강철의 라인배럴",
+        "FILM|1997|가타카"
+      ],
+      "next": [
+        "ANIME|2008|강철의 라인배럴",
+        "FILM|1997|가타카",
+        "ANIME|1984|유리가면"
+      ]
+    },
+    {
+      "edition": "BOOK|2009|Synecdoche, New York",
+      "mode": "discovery",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "FILM|2021|드라이브 마이 카",
+        "ANIME|2008|강철의 라인배럴",
+        "MANGA|2026|블루 자이언트 모멘텀"
+      ],
+      "next": [
+        "FILM|2021|드라이브 마이 카",
+        "ANIME|2008|강철의 라인배럴",
+        "FILM|1997|가타카"
+      ]
+    },
+    {
+      "edition": "FILM|2017|눈길",
+      "mode": "idea",
+      "listChanged": false,
+      "directlyTouchesCorrection": false,
+      "old": [
+        "FILM|1997|가타카",
+        "FILM|2019|기생충",
+        "BOOK|2017|파친코"
+      ],
+      "next": [
+        "FILM|1997|가타카",
+        "FILM|2019|기생충",
+        "BOOK|2017|파친코"
+      ]
+    },
+    {
+      "edition": "FILM|2017|눈길",
+      "mode": "discovery",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "BOOK|1874|The Two Shipmates",
+        "BOOK|2017|파친코",
+        "FILM|1997|가타카"
+      ],
+      "next": [
+        "ANIME|2023|장송의 프리렌",
+        "BOOK|1967|시간을 달리는 소녀",
+        "MANGA|1954|불새"
+      ]
+    },
+    {
+      "edition": "MANGA|2013|블루 자이언트",
+      "mode": "idea",
+      "listChanged": false,
+      "directlyTouchesCorrection": false,
+      "old": [
+        "ANIME|2014|핑퐁",
+        "FILM|2016|치하야후루 상편",
+        "FILM|2018|치하야후루 무스비"
+      ],
+      "next": [
+        "ANIME|2014|핑퐁",
+        "FILM|2016|치하야후루 상편",
+        "FILM|2018|치하야후루 무스비"
+      ]
+    },
+    {
+      "edition": "MANGA|2013|블루 자이언트",
+      "mode": "discovery",
+      "listChanged": false,
+      "directlyTouchesCorrection": false,
+      "old": [
+        "FILM|2015|엔드게임",
+        "ANIME|2014|핑퐁",
+        "ANIME|2025|극장판 도라에몽: 진구의 그림이야기"
+      ],
+      "next": [
+        "FILM|2015|엔드게임",
+        "ANIME|2014|핑퐁",
+        "ANIME|2025|극장판 도라에몽: 진구의 그림이야기"
+      ]
+    },
+    {
+      "edition": "TV|2025|아마데우스",
+      "mode": "story",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "ANIME|2014|핑퐁",
+        "MANGA|2026|블루 자이언트 모멘텀",
+        "BOOK|1874|The Two Shipmates"
+      ],
+      "next": [
+        "ANIME|2014|핑퐁",
+        "BOOK|1874|The Two Shipmates",
+        "FILM|2018|치하야후루 무스비"
+      ]
+    },
+    {
+      "edition": "TV|2025|아마데우스",
+      "mode": "discovery",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "MANGA|2026|블루 자이언트 모멘텀",
+        "ANIME|2014|핑퐁",
+        "BOOK|1874|The Two Shipmates"
+      ],
+      "next": [
+        "ANIME|2014|핑퐁",
+        "FILM|2019|작은 아씨들",
+        "BOOK|1874|The Two Shipmates"
+      ]
+    },
+    {
+      "edition": "FILM|2003|매트릭스 3: 레볼루션",
+      "mode": "mood",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "MANGA|2001|강철의 연금술사",
+        "ANIME|2009|썸머 워즈",
+        "FILM|2015|눈길"
+      ],
+      "next": [
+        "ANIME|2009|썸머 워즈",
+        "FILM|2015|눈길",
+        "FILM|1994|쇼생크 탈출"
+      ]
+    },
+    {
+      "edition": "FILM|2003|매트릭스 3: 레볼루션",
+      "mode": "discovery",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "MANGA|2001|강철의 연금술사",
+        "ANIME|2009|썸머 워즈",
+        "ANIME|2006|톱을 노려라! 건버스터 극장판"
+      ],
+      "next": [
+        "ANIME|2015|극장판 진격의 거인: 자유의 날개",
+        "ANIME|2009|썸머 워즈",
+        "MANGA|2019|마블 스튜디오 어벤저스: 엔드게임 프렐류드"
+      ]
+    },
+    {
+      "edition": "FILM|2016|치하야후루 상편",
+      "mode": "idea",
+      "listChanged": false,
+      "directlyTouchesCorrection": false,
+      "old": [
+        "MANGA|2013|블루 자이언트",
+        "ANIME|2014|핑퐁",
+        "ANIME|1992|붉은 돼지"
+      ],
+      "next": [
+        "MANGA|2013|블루 자이언트",
+        "ANIME|2014|핑퐁",
+        "ANIME|1992|붉은 돼지"
+      ]
+    },
+    {
+      "edition": "FILM|2016|치하야후루 상편",
+      "mode": "discovery",
+      "listChanged": false,
+      "directlyTouchesCorrection": false,
+      "old": [
+        "ANIME|2014|핑퐁",
+        "ANIME|2006|톱을 노려라! 건버스터 극장판",
+        "MANGA|2013|블루 자이언트"
+      ],
+      "next": [
+        "ANIME|2014|핑퐁",
+        "ANIME|2006|톱을 노려라! 건버스터 극장판",
+        "MANGA|2013|블루 자이언트"
+      ]
+    },
+    {
+      "edition": "FILM|2018|치하야후루 무스비",
+      "mode": "story",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "ANIME|2014|핑퐁",
+        "BOOK|1874|The Two Shipmates",
+        "TV|2025|아마데우스"
+      ],
+      "next": [
+        "ANIME|2014|핑퐁",
+        "BOOK|1874|The Two Shipmates",
+        "TV|2025|아마데우스"
+      ]
+    },
+    {
+      "edition": "FILM|2018|치하야후루 무스비",
+      "mode": "idea",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "ANIME|2023|블루 자이언트",
+        "ANIME|1992|붉은 돼지",
+        "MANGA|2026|블루 자이언트 모멘텀"
+      ],
+      "next": [
+        "ANIME|2023|블루 자이언트",
+        "MANGA|1990|슬램덩크",
+        "ANIME|1992|붉은 돼지"
+      ]
+    },
+    {
+      "edition": "FILM|2018|치하야후루 무스비",
+      "mode": "discovery",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "ANIME|2014|핑퐁",
+        "MANGA|2026|블루 자이언트 모멘텀",
+        "BOOK|1874|The Two Shipmates"
+      ],
+      "next": [
+        "ANIME|2014|핑퐁",
+        "TV|2025|아마데우스",
+        "BOOK|1874|The Two Shipmates"
+      ]
+    },
+    {
+      "edition": "FILM|1962|앵무새 죽이기",
+      "mode": "story",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "MANGA|1994|몬스터",
+        "TV|2001|HERO (드라마)",
+        "TV|2013|더 폴"
+      ],
+      "next": [
+        "MANGA|1994|몬스터",
+        "TV|2001|HERO (드라마)",
+        "TV|2013|더 폴"
+      ]
+    },
+    {
+      "edition": "FILM|1962|앵무새 죽이기",
+      "mode": "idea",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "TV|2001|HERO (드라마)",
+        "BOOK|1989|남아 있는 나날",
+        "ANIME|2006|공각기동대 S.A.C. Solid State Society"
+      ],
+      "next": [
+        "TV|2001|HERO (드라마)",
+        "BOOK|1989|남아 있는 나날",
+        "ANIME|2006|공각기동대 S.A.C. Solid State Society"
+      ]
+    },
+    {
+      "edition": "FILM|1962|앵무새 죽이기",
+      "mode": "discovery",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "TV|2001|HERO (드라마)",
+        "ANIME|2016|이 세상의 한구석에",
+        "TV|2024|백년의 고독"
+      ],
+      "next": [
+        "TV|2001|HERO (드라마)",
+        "ANIME|2016|이 세상의 한구석에",
+        "TV|2024|백년의 고독"
+      ]
+    },
+    {
+      "edition": "ANIME|2023|블루 자이언트",
+      "mode": "idea",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "MANGA|1990|슬램덩크",
+        "FILM|2018|치하야후루 무스비",
+        "MANGA|2026|블루 자이언트 모멘텀"
+      ],
+      "next": [
+        "MANGA|1990|슬램덩크",
+        "FILM|2018|치하야후루 무스비",
+        "FILM|2016|치하야후루 상편"
+      ]
+    },
+    {
+      "edition": "ANIME|2023|블루 자이언트",
+      "mode": "discovery",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "FILM|2011|Everything, Everywhere, All the Time",
+        "FILM|2015|엔드게임",
+        "MANGA|2026|블루 자이언트 모멘텀"
+      ],
+      "next": [
+        "FILM|2011|Everything, Everywhere, All the Time",
+        "FILM|2015|엔드게임",
+        "MANGA|1990|슬램덩크"
+      ]
+    },
+    {
+      "edition": "BOOK|2015|앵무새 죽이기",
+      "mode": "story",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "TV|2001|HERO (드라마)",
+        "FILM|1999|어스",
+        "TV|2013|더 폴"
+      ],
+      "next": [
+        "FILM|1999|어스",
+        "TV|2013|더 폴",
+        "ANIME|2003|도쿄 갓파더즈"
+      ]
+    },
+    {
+      "edition": "BOOK|2015|앵무새 죽이기",
+      "mode": "idea",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "TV|2001|HERO (드라마)",
+        "ANIME|2006|공각기동대 S.A.C. Solid State Society",
+        "FILM|2008|월-E"
+      ],
+      "next": [
+        "TV|2001|HERO (드라마)",
+        "ANIME|2006|공각기동대 S.A.C. Solid State Society",
+        "FILM|2008|월-E"
+      ]
+    },
+    {
+      "edition": "BOOK|2015|앵무새 죽이기",
+      "mode": "discovery",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "TV|2001|HERO (드라마)",
+        "MANGA|2007|오야스미 푼푼",
+        "FILM|1999|어스"
+      ],
+      "next": [
+        "TV|2001|HERO (드라마)",
+        "MANGA|2007|오야스미 푼푼",
+        "FILM|1999|어스"
+      ]
+    },
+    {
+      "edition": "BOOK|1979|Ramona and Her Mother",
+      "mode": "mood",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "BOOK|1874|The Two Shipmates",
+        "TV|2016|당신과 나, 그리고 그녀",
+        "ANIME|2014|핑퐁"
+      ],
+      "next": [
+        "BOOK|1874|The Two Shipmates",
+        "TV|2016|당신과 나, 그리고 그녀",
+        "ANIME|2014|핑퐁"
+      ]
+    },
+    {
+      "edition": "FILM|2019|더 폴",
+      "mode": "idea",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "BOOK|1989|남아 있는 나날",
+        "ANIME|2006|공각기동대 S.A.C. Solid State Society",
+        "TV|2001|HERO (드라마)"
+      ],
+      "next": [
+        "BOOK|1989|남아 있는 나날",
+        "ANIME|2006|공각기동대 S.A.C. Solid State Society",
+        "TV|2001|HERO (드라마)"
+      ]
+    },
+    {
+      "edition": "FILM|2019|더 폴",
+      "mode": "discovery",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "BOOK|1989|남아 있는 나날",
+        "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+        "TV|2001|HERO (드라마)"
+      ],
+      "next": [
+        "BOOK|1989|남아 있는 나날",
+        "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+        "TV|2001|HERO (드라마)"
+      ]
+    },
+    {
+      "edition": "TV|2022|엔드게임",
+      "mode": "mood",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "TV|2001|HERO (드라마)",
+        "FILM|2003|살인의 추억",
+        "FILM|2015|어 퍼펙트 데이"
+      ],
+      "next": [
+        "TV|2001|HERO (드라마)",
+        "FILM|2003|살인의 추억",
+        "FILM|2015|어 퍼펙트 데이"
+      ]
+    },
+    {
+      "edition": "TV|2022|엔드게임",
+      "mode": "discovery",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "FILM|2003|살인의 추억",
+        "TV|2001|HERO (드라마)",
+        "FILM|2015|어 퍼펙트 데이"
+      ],
+      "next": [
+        "FILM|2003|살인의 추억",
+        "TV|2001|HERO (드라마)",
+        "FILM|2015|어 퍼펙트 데이"
+      ]
+    },
+    {
+      "edition": "ANIME|1984|유리가면",
+      "mode": "mood",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "FILM|2024|인사이드 아웃 2",
+        "FILM|2014|위플래쉬",
+        "MANGA|2026|블루 자이언트 모멘텀"
+      ],
+      "next": [
+        "FILM|2024|인사이드 아웃 2",
+        "FILM|2014|위플래쉬",
+        "BOOK|2009|Synecdoche, New York"
+      ]
+    },
+    {
+      "edition": "TV|2001|HERO (드라마)",
+      "mode": "story",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "MANGA|1994|몬스터",
+        "FILM|2008|다크 나이트",
+        "FILM|1962|아라비아의 로렌스"
+      ],
+      "next": [
+        "MANGA|1994|몬스터",
+        "FILM|1962|앵무새 죽이기",
+        "FILM|1962|아라비아의 로렌스"
+      ]
+    },
+    {
+      "edition": "FILM|2015|어 퍼펙트 데이",
+      "mode": "mood",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "TV|2022|엔드게임",
+        "TV|2001|HERO (드라마)",
+        "FILM|2003|살인의 추억"
+      ],
+      "next": [
+        "TV|2022|엔드게임",
+        "TV|2001|HERO (드라마)",
+        "FILM|2003|살인의 추억"
+      ]
+    },
+    {
+      "edition": "FILM|2015|어 퍼펙트 데이",
+      "mode": "discovery",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "FILM|2006|괴물",
+        "TV|2001|HERO (드라마)",
+        "TV|2022|엔드게임"
+      ],
+      "next": [
+        "FILM|2006|괴물",
+        "TV|2001|HERO (드라마)",
+        "TV|2022|엔드게임"
+      ]
+    },
+    {
+      "edition": "BOOK|1874|The Two Shipmates",
+      "mode": "story",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "ANIME|2014|핑퐁",
+        "FILM|2016|치하야후루 하편",
+        "MANGA|2026|블루 자이언트 모멘텀"
+      ],
+      "next": [
+        "ANIME|2014|핑퐁",
+        "FILM|2016|치하야후루 하편",
+        "TV|2025|아마데우스"
+      ]
+    },
+    {
+      "edition": "BOOK|1874|The Two Shipmates",
+      "mode": "idea",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "FILM|2019|기생충",
+        "FILM|1997|가타카",
+        "BOOK|2017|파친코"
+      ],
+      "next": []
+    },
+    {
+      "edition": "BOOK|1874|The Two Shipmates",
+      "mode": "discovery",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "ANIME|2014|핑퐁",
+        "FILM|1997|가타카",
+        "TV|2025|아마데우스"
+      ],
+      "next": [
+        "ANIME|2014|핑퐁",
+        "FILM|1984|아마데우스",
+        "TV|2016|당신과 나, 그리고 그녀"
+      ]
+    },
+    {
+      "edition": "FILM|2011|Everything, Everywhere, All the Time",
+      "mode": "story",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "ANIME|2023|블루 자이언트",
+        "ANIME|2014|시로바코",
+        "MANGA|2026|블루 자이언트 모멘텀"
+      ],
+      "next": [
+        "ANIME|2023|블루 자이언트",
+        "ANIME|2010|다다미 넉 장 반 세계일주",
+        "BOOK|2017|파친코"
+      ]
+    },
+    {
+      "edition": "FILM|2011|Everything, Everywhere, All the Time",
+      "mode": "idea",
+      "listChanged": false,
+      "directlyTouchesCorrection": false,
+      "old": [
+        "MANGA|1990|슬램덩크",
+        "MANGA|2013|블루 자이언트",
+        "ANIME|1992|붉은 돼지"
+      ],
+      "next": [
+        "MANGA|1990|슬램덩크",
+        "MANGA|2013|블루 자이언트",
+        "ANIME|1992|붉은 돼지"
+      ]
+    },
+    {
+      "edition": "FILM|2011|Everything, Everywhere, All the Time",
+      "mode": "discovery",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "ANIME|2023|블루 자이언트",
+        "ANIME|2025|극장판 도라에몽: 진구의 그림이야기",
+        "MANGA|2026|블루 자이언트 모멘텀"
+      ],
+      "next": [
+        "ANIME|2023|블루 자이언트",
+        "MANGA|1990|슬램덩크",
+        "ANIME|2025|극장판 도라에몽: 진구의 그림이야기"
+      ]
+    },
+    {
+      "edition": "ANIME|2014|시로바코",
+      "mode": "story",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "ANIME|2023|블루 자이언트",
+        "FILM|2011|Everything, Everywhere, All the Time",
+        "MANGA|2026|블루 자이언트 모멘텀"
+      ],
+      "next": [
+        "ANIME|2023|블루 자이언트",
+        "FILM|2011|Everything, Everywhere, All the Time"
+      ]
+    },
+    {
+      "edition": "ANIME|2014|시로바코",
+      "mode": "discovery",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "FILM|2011|Everything, Everywhere, All the Time",
+        "TV|2023|바라카몬",
+        "MANGA|2026|블루 자이언트 모멘텀"
+      ],
+      "next": [
+        "FILM|2011|Everything, Everywhere, All the Time",
+        "TV|2023|바라카몬",
+        "ANIME|1997|퍼펙트 블루"
+      ]
+    },
+    {
+      "edition": "ANIME|2009|썸머 워즈",
+      "mode": "mood",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "MANGA|2001|강철의 연금술사",
+        "FILM|2003|매트릭스 3: 레볼루션",
+        "FILM|2015|눈길"
+      ],
+      "next": [
+        "FILM|2003|매트릭스 3: 레볼루션",
+        "FILM|2015|눈길",
+        "FILM|1994|쇼생크 탈출"
+      ]
+    },
+    {
+      "edition": "BOOK|1879|인형의 집",
+      "mode": "story",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "FILM|2008|다크 나이트",
+        "MANGA|1994|몬스터",
+        "TV|2001|HERO (드라마)"
+      ],
+      "next": [
+        "FILM|2008|다크 나이트",
+        "MANGA|1994|몬스터",
+        "TV|2001|HERO (드라마)"
+      ]
+    },
+    {
+      "edition": "BOOK|1879|인형의 집",
+      "mode": "discovery",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "FILM|1999|마더",
+        "MANGA|1994|몬스터",
+        "TV|2001|HERO (드라마)"
+      ],
+      "next": [
+        "FILM|1999|마더",
+        "MANGA|1994|몬스터",
+        "TV|2001|HERO (드라마)"
+      ]
+    },
+    {
+      "edition": "FILM|1997|가타카",
+      "mode": "mood",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "MANGA|2026|블루 자이언트 모멘텀",
+        "ANIME|1984|유리가면",
+        "BOOK|2009|Synecdoche, New York"
+      ],
+      "next": [
+        "ANIME|1984|유리가면",
+        "ANIME|2008|강철의 라인배럴",
+        "BOOK|2009|Synecdoche, New York"
+      ]
+    },
+    {
+      "edition": "FILM|1997|가타카",
+      "mode": "idea",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "FILM|2019|기생충",
+        "BOOK|2017|파친코",
+        "BOOK|1874|The Two Shipmates"
+      ],
+      "next": [
+        "BOOK|1932|멋진 신세계",
+        "BOOK|1985|시녀 이야기",
+        "BOOK|2017|파친코"
+      ]
+    },
+    {
+      "edition": "FILM|1997|가타카",
+      "mode": "discovery",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "MANGA|2026|블루 자이언트 모멘텀",
+        "BOOK|2017|파친코",
+        "BOOK|1948|인간 실격"
+      ],
+      "next": [
+        "BOOK|2017|파친코",
+        "BOOK|1948|인간 실격",
+        "ANIME|2008|강철의 라인배럴"
+      ]
+    },
+    {
+      "edition": "FILM|1994|쇼생크 탈출",
+      "mode": "mood",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "FILM|2003|매트릭스 3: 레볼루션",
+        "MANGA|2001|강철의 연금술사",
+        "ANIME|2009|썸머 워즈"
+      ],
+      "next": [
+        "FILM|2003|매트릭스 3: 레볼루션",
+        "ANIME|2009|썸머 워즈",
+        "FILM|2015|눈길"
+      ]
+    },
+    {
+      "edition": "FILM|1994|쇼생크 탈출",
+      "mode": "discovery",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "FILM|2003|매트릭스 3: 레볼루션",
+        "ANIME|2009|썸머 워즈",
+        "MANGA|2001|강철의 연금술사"
+      ],
+      "next": [
+        "FILM|2003|매트릭스 3: 레볼루션",
+        "ANIME|2009|썸머 워즈",
+        "FILM|2014|그랜드 부다페스트 호텔"
+      ]
+    },
+    {
+      "edition": "FILM|2008|월-E",
+      "mode": "discovery",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "ANIME|2006|공각기동대 S.A.C. Solid State Society",
+        "TV|2001|HERO (드라마)",
+        "BOOK|2015|앵무새 죽이기"
+      ],
+      "next": [
+        "ANIME|2006|공각기동대 S.A.C. Solid State Society",
+        "TV|2001|HERO (드라마)",
+        "BOOK|2015|앵무새 죽이기"
+      ]
+    },
+    {
+      "edition": "MANGA|2008|바쿠만",
+      "mode": "mood",
+      "listChanged": false,
+      "directlyTouchesCorrection": false,
+      "old": [
+        "ANIME|2014|바라카몬",
+        "FILM|2024|인사이드 아웃 2",
+        "BOOK|2009|Synecdoche, New York"
+      ],
+      "next": [
+        "ANIME|2014|바라카몬",
+        "FILM|2024|인사이드 아웃 2",
+        "BOOK|2009|Synecdoche, New York"
+      ]
+    },
+    {
+      "edition": "MANGA|2008|바쿠만",
+      "mode": "discovery",
+      "listChanged": true,
+      "directlyTouchesCorrection": false,
+      "old": [
+        "BOOK|2013|향수 그리고 향기",
+        "FILM|2016|치하야후루 상편",
+        "TV|2022|상점가의 피아니스트"
+      ],
+      "next": [
+        "ANIME|2014|시로바코",
+        "BOOK|2013|향수 그리고 향기",
+        "TV|2022|상점가의 피아니스트"
+      ]
+    },
+    {
+      "edition": "FILM|2008|다크 나이트",
+      "mode": "story",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "MANGA|1994|몬스터",
+        "FILM|1962|아라비아의 로렌스",
+        "TV|2001|HERO (드라마)"
+      ],
+      "next": [
+        "MANGA|1994|몬스터",
+        "FILM|1962|아라비아의 로렌스",
+        "FILM|1962|앵무새 죽이기"
+      ]
+    },
+    {
+      "edition": "FILM|2008|다크 나이트",
+      "mode": "discovery",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "MANGA|1994|몬스터",
+        "TV|2001|HERO (드라마)",
+        "ANIME|1986|천공의 성 라퓨타"
+      ],
+      "next": [
+        "MANGA|1994|몬스터",
+        "TV|2001|HERO (드라마)",
+        "ANIME|1986|천공의 성 라퓨타"
+      ]
+    },
+    {
+      "edition": "ANIME|2009|레드라인",
+      "mode": "visual",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "FILM|2014|위플래쉬",
+        "ANIME|1995|공각기동대",
+        "ANIME|1985|천사의 알"
+      ],
+      "next": [
+        "FILM|2014|위플래쉬",
+        "ANIME|1995|공각기동대",
+        "ANIME|1985|천사의 알"
+      ]
+    },
+    {
+      "edition": "ANIME|1992|붉은 돼지",
+      "mode": "idea",
+      "listChanged": false,
+      "directlyTouchesCorrection": false,
+      "old": [
+        "MANGA|2013|블루 자이언트",
+        "FILM|2018|치하야후루 무스비",
+        "MANGA|1990|슬램덩크"
+      ],
+      "next": [
+        "MANGA|2013|블루 자이언트",
+        "FILM|2018|치하야후루 무스비",
+        "MANGA|1990|슬램덩크"
+      ]
+    },
+    {
+      "edition": "ANIME|1992|붉은 돼지",
+      "mode": "discovery",
+      "listChanged": false,
+      "directlyTouchesCorrection": false,
+      "old": [
+        "TV|2021|오징어 게임",
+        "MANGA|2013|블루 자이언트",
+        "FILM|2021|드라이브 마이 카"
+      ],
+      "next": [
+        "TV|2021|오징어 게임",
+        "MANGA|2013|블루 자이언트",
+        "FILM|2021|드라이브 마이 카"
+      ]
+    },
+    {
+      "edition": "FILM|2017|코코",
+      "mode": "story",
+      "listChanged": true,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "FILM|2022|애프터썬",
+        "TV|2017|작은 아씨들",
+        "FILM|2007|라따뚜이"
+      ],
+      "next": [
+        "FILM|2022|애프터썬",
+        "FILM|2007|라따뚜이"
+      ]
+    },
+    {
+      "edition": "MANGA|2012|하이큐!!",
+      "mode": "idea",
+      "listChanged": false,
+      "directlyTouchesCorrection": false,
+      "old": [
+        "FILM|2018|치하야후루 무스비",
+        "FILM|2016|치하야후루 상편",
+        "ANIME|1992|붉은 돼지"
+      ],
+      "next": [
+        "FILM|2018|치하야후루 무스비",
+        "FILM|2016|치하야후루 상편",
+        "ANIME|1992|붉은 돼지"
+      ]
+    },
+    {
+      "edition": "MANGA|2012|하이큐!!",
+      "mode": "discovery",
+      "listChanged": false,
+      "directlyTouchesCorrection": false,
+      "old": [
+        "ANIME|2014|핑퐁",
+        "FILM|2011|Everything, Everywhere, All the Time",
+        "ANIME|1992|붉은 돼지"
+      ],
+      "next": [
+        "ANIME|2014|핑퐁",
+        "FILM|2011|Everything, Everywhere, All the Time",
+        "ANIME|1992|붉은 돼지"
+      ]
+    },
+    {
+      "edition": "BOOK|1884|허클베리 핀의 모험",
+      "mode": "idea",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "TV|2001|HERO (드라마)",
+        "ANIME|2006|공각기동대 S.A.C. Solid State Society",
+        "FILM|2008|월-E"
+      ],
+      "next": [
+        "TV|2001|HERO (드라마)",
+        "ANIME|2006|공각기동대 S.A.C. Solid State Society",
+        "FILM|2008|월-E"
+      ]
+    },
+    {
+      "edition": "BOOK|1884|허클베리 핀의 모험",
+      "mode": "discovery",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "TV|2001|HERO (드라마)",
+        "FILM|1962|아라비아의 로렌스",
+        "ANIME|2020|극장판 도라에몽: 진구의 신공룡"
+      ],
+      "next": [
+        "TV|2001|HERO (드라마)",
+        "FILM|1962|아라비아의 로렌스",
+        "ANIME|2020|극장판 도라에몽: 진구의 신공룡"
+      ]
+    },
+    {
+      "edition": "FILM|1962|아라비아의 로렌스",
+      "mode": "story",
+      "listChanged": false,
+      "directlyTouchesCorrection": true,
+      "old": [
+        "FILM|2008|다크 나이트",
+        "MANGA|1994|몬스터",
+        "TV|2001|HERO (드라마)"
+      ],
+      "next": [
+        "FILM|2008|다크 나이트",
+        "MANGA|1994|몬스터",
+        "TV|2001|HERO (드라마)"
+      ]
+    }
+  ]
+}

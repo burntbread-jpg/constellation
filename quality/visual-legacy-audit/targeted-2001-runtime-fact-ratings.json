@@ -1,0 +1,161 @@
+[
+  {
+    "row": 97,
+    "source": "FILM|1968|2001 스페이스 오디세이",
+    "sourceId": "tmdb:movie:62",
+    "target": "TV|2016|디스 이즈 어스",
+    "targetId": "tmdb:tv:67136",
+    "reason": "서로 다른 시간대를 연결하는 편집에 주목합니다. 한 번의 시간 도약과 두 시대를 오가는 병렬 배치라는 방법은 다릅니다. 〈2001 스페이스 오디세이〉: 던져 올린 뼈의 형태와 궤도를 도는 우주선의 형태를 매치 컷으로 연결하여 수백만 년에 걸친 시간 도약을 한 번에 보여준다. 〈디스 이즈 어스〉: 1980년대의 젊은 부모 세대와 성인이 된 자녀들의 시간을 오가면서 같은 가족의 서로 다른 생애를 병렬로 구성한다.",
+    "corrected2001FactGrade": "strict",
+    "counterpartFactGrade": "strict",
+    "factGrade": "strict",
+    "semanticLinkGrade": "partial",
+    "originalAuditImpact": "none",
+    "factReason": "1968년 영화의 뼈→우주선 단일 매치컷 및 수백만 년 단위, 2016년 TV판의 1980년대 젊은 잭·레베카 및 현대의 성인 자녀들 평행 구성 모두 확인했다. 수천 년/반복 교차라는 2001 쪽 오류가 해결되었으며 상대 작품 묘사도 유지된다.",
+    "semanticReason": "한 번의 사물 형태 매치와 시리즈의 장기적인 시대 병치는 명시적으로 구별되어 있으며 시간 편집이라는 넓은 연결은 성립한다. 하지만 시리즈가 실제로 어떤 프레임의 연속성으로 시대 사이를 건너는지를 이유에서 보여 주지 않아 형태적 매치컷과의 연결은 여전히 일반적이다.",
+    "approvedSources2001": [
+      {
+        "url": "https://www.bfi.org.uk/film/cefccdb2-b558-5623-9c17-72b4be7bd4c1/2001-a-space-odyssey",
+        "label": "BFI 1968년 작품 해설",
+        "anchor": "뼈·우주선 match cut",
+        "verifiedClaim": "단일 매치컷으로 뼈와 유사한 모양의 우주선 연결"
+      },
+      {
+        "url": "https://www.nasa.gov/history/50-years-ago-1968-welcomed-2001/",
+        "label": "NASA 역사 자료",
+        "anchor": "Dawn of Man, 4 million years",
+        "verifiedClaim": "400만 년 단위의 시간 도약 설명"
+      },
+      {
+        "url": "https://www.artdigiland.com/blog/2020/11/29/dan-richter-conversation-with-the-man-ape-of-2001-a-space-odyssey",
+        "label": "출연자 댄 리히터 직접 인터뷰",
+        "anchor": "Moonwatcher와 뼈 컷에 관한 회고",
+        "verifiedClaim": "300만 년 앞의 컷이라고 회고. NASA와 구체 숫자가 다르므로 수백만 년이 정확한 범위."
+      }
+    ],
+    "approvedSourcesCounterpart": [
+      {
+        "url": "https://www.televisionacademy.com/awards/honors/tenth/honoree5",
+        "label": "Television Academy · This Is Us",
+        "anchor": "pilot and parallel story lines",
+        "verifiedClaim": "젊은 부부와 자녀 세 명의 이야기를 병렬로 전개한다."
+      },
+      {
+        "url": "https://www.televisionacademy.com/features/news/features/place-us",
+        "label": "Television Academy · A Place for Us",
+        "anchor": "pilot, 1980s reveal",
+        "verifiedClaim": "잭과 레베카의 이야기 시간대는 1980년대였으며 세 자녀의 이야기와 연결됨."
+      },
+      {
+        "url": "https://creativecow.net/extended-family-cinematographer-yasu-tanida-reflects-on-his-time-behind-the-camera-for-all-six-seasons-of-this-is-us/",
+        "label": "촬영감독 Yasu Tanida 인터뷰",
+        "anchor": "시대별 핸드헬드와 커버리지 일관성",
+        "verifiedClaim": "촬영감독은 다른 시대를 같은 방식으로 촬영해 편집에서 부드럽게 이어지도록 했다고 증언. 이 설명은 실제 카드에 없으며 의미 등급을 상향하는 근거로 사용하지 않음."
+      }
+    ]
+  },
+  {
+    "row": 98,
+    "source": "FILM|1968|2001 스페이스 오디세이",
+    "sourceId": "tmdb:movie:62",
+    "target": "FILM|1974|대부 2",
+    "targetId": "tmdb:movie:240",
+    "reason": "서로 다른 시간대를 연결하는 편집에 주목합니다. 한 번의 시간 도약과 두 시대를 오가는 병렬 배치라는 방법은 다릅니다. 〈2001 스페이스 오디세이〉: 던져 올린 뼈의 형태와 궤도를 도는 우주선의 형태를 매치 컷으로 연결하여 수백만 년에 걸친 시간 도약을 한 번에 보여준다. 〈대부 2〉: 젊은 비토가 성장하는 과거와 마이클이 새로운 가문의 수장이 되는 시대를 교차해 두 세대의 권력 획득을 비교한다.",
+    "corrected2001FactGrade": "strict",
+    "counterpartFactGrade": "partial",
+    "factGrade": "partial",
+    "semanticLinkGrade": "partial",
+    "originalAuditImpact": "none",
+    "factReason": "수백만 년의 단일 매치컷·비토와 마이클의 시기 교차는 맞다. 다만 AFI는 II의 시작에서 마이클이 이미 비토의 뒤를 이었고, 1958년 이후 수장 지위를 공고히 한다고 명시한다. 따라서 수장이 ‘되는’ 시대·두 세대의 ‘권력 획득’이라고 동일한 상승처럼 설명하는 기존 상대쪽 문구는 부정확하다. 위세 강화와 가문의 쇠퇴라는 표현이 더 정확하다.",
+    "semanticReason": "서로 먼 시간대를 편집으로 관계 짓는다는 최소한의 형식 연결은 성립한다. 그러나 한 컷의 형태 유사성과 시대별 병렬 교차의 힘은 서로 다른 데다 현재 설명은 대부 2가 두 세대의 권력에 대해 만드는 대조를 구체적으로 가리키지 않아 VISUAL 엄격 통과가 아니다.",
+    "approvedSources2001": [
+      {
+        "url": "https://www.bfi.org.uk/film/cefccdb2-b558-5623-9c17-72b4be7bd4c1/2001-a-space-odyssey",
+        "label": "BFI 1968년 작품 해설",
+        "anchor": "뼈·우주선 match cut",
+        "verifiedClaim": "단일 매치컷으로 뼈와 유사한 모양의 우주선 연결"
+      },
+      {
+        "url": "https://www.nasa.gov/history/50-years-ago-1968-welcomed-2001/",
+        "label": "NASA 역사 자료",
+        "anchor": "Dawn of Man, 4 million years",
+        "verifiedClaim": "400만 년 단위의 시간 도약 설명"
+      },
+      {
+        "url": "https://www.artdigiland.com/blog/2020/11/29/dan-richter-conversation-with-the-man-ape-of-2001-a-space-odyssey",
+        "label": "출연자 댄 리히터 직접 인터뷰",
+        "anchor": "Moonwatcher와 뼈 컷에 관한 회고",
+        "verifiedClaim": "300만 년 앞의 컷이라고 회고. NASA와 구체 숫자가 다르므로 수백만 년이 정확한 범위."
+      }
+    ],
+    "approvedSourcesCounterpart": [
+      {
+        "url": "https://catalog.afi.com/Film/54026-THE-GODFATHERPARTII?cp=1&pos=0&sid=b76179d7-ea8c-45c3-b9b9-bcb5e8975a70&sr=0.059887946",
+        "label": "AFI catalog 1974",
+        "anchor": "1901 prologue; Michael solidifies his position",
+        "verifiedClaim": "비토의 20세기 초 상승과 이미 가문을 승계한 마이클의 1958년 이후 권력 공고화가 교차함."
+      },
+      {
+        "url": "https://www.tcm.com/articles/afi-top-100/140792/the-godfather-part-ii-1974",
+        "label": "TCM / 감독 Francis Ford Coppola 직접 발언",
+        "anchor": "비토의 상승과 아들 마이클의 쇠락 병치",
+        "verifiedClaim": "두 인물을 30대에 병치해 가문의 상승/쇠퇴를 대조함."
+      }
+    ]
+  },
+  {
+    "row": 564,
+    "source": "TV|2016|디스 이즈 어스",
+    "sourceId": "tmdb:tv:67136",
+    "target": "FILM|1968|2001 스페이스 오디세이",
+    "targetId": "fallback:film:2001",
+    "reason": "서로 다른 시간대를 연결하는 편집에 주목합니다. 한 번의 시간 도약과 두 시대를 오가는 병렬 배치라는 방법은 다릅니다. 〈디스 이즈 어스〉: 1980년대의 젊은 부모 세대와 성인이 된 자녀들의 시간을 오가면서 같은 가족의 서로 다른 생애를 병렬로 구성한다. 〈2001 스페이스 오디세이〉: 던져 올린 뼈의 형태와 궤도를 도는 우주선의 형태를 매치 컷으로 연결하여 수백만 년에 걸친 시간 도약을 한 번에 보여준다.",
+    "corrected2001FactGrade": "strict",
+    "counterpartFactGrade": "strict",
+    "factGrade": "strict",
+    "semanticLinkGrade": "partial",
+    "originalAuditImpact": "none",
+    "factReason": "1968년 영화의 뼈→우주선 단일 매치컷 및 수백만 년 단위, 2016년 TV판의 1980년대 젊은 잭·레베카 및 현대의 성인 자녀들 평행 구성 모두 확인했다. 수천 년/반복 교차라는 2001 쪽 오류가 해결되었으며 상대 작품 묘사도 유지된다.",
+    "semanticReason": "한 번의 사물 형태 매치와 시리즈의 장기적인 시대 병치는 명시적으로 구별되어 있으며 시간 편집이라는 넓은 연결은 성립한다. 하지만 시리즈가 실제로 어떤 프레임의 연속성으로 시대 사이를 건너는지를 이유에서 보여 주지 않아 형태적 매치컷과의 연결은 여전히 일반적이다.",
+    "approvedSources2001": [
+      {
+        "url": "https://www.bfi.org.uk/film/cefccdb2-b558-5623-9c17-72b4be7bd4c1/2001-a-space-odyssey",
+        "label": "BFI 1968년 작품 해설",
+        "anchor": "뼈·우주선 match cut",
+        "verifiedClaim": "단일 매치컷으로 뼈와 유사한 모양의 우주선 연결"
+      },
+      {
+        "url": "https://www.nasa.gov/history/50-years-ago-1968-welcomed-2001/",
+        "label": "NASA 역사 자료",
+        "anchor": "Dawn of Man, 4 million years",
+        "verifiedClaim": "400만 년 단위의 시간 도약 설명"
+      },
+      {
+        "url": "https://www.artdigiland.com/blog/2020/11/29/dan-richter-conversation-with-the-man-ape-of-2001-a-space-odyssey",
+        "label": "출연자 댄 리히터 직접 인터뷰",
+        "anchor": "Moonwatcher와 뼈 컷에 관한 회고",
+        "verifiedClaim": "300만 년 앞의 컷이라고 회고. NASA와 구체 숫자가 다르므로 수백만 년이 정확한 범위."
+      }
+    ],
+    "approvedSourcesCounterpart": [
+      {
+        "url": "https://www.televisionacademy.com/awards/honors/tenth/honoree5",
+        "label": "Television Academy · This Is Us",
+        "anchor": "pilot and parallel story lines",
+        "verifiedClaim": "젊은 부부와 자녀 세 명의 이야기를 병렬로 전개한다."
+      },
+      {
+        "url": "https://www.televisionacademy.com/features/news/features/place-us",
+        "label": "Television Academy · A Place for Us",
+        "anchor": "pilot, 1980s reveal",
+        "verifiedClaim": "잭과 레베카의 이야기 시간대는 1980년대였으며 세 자녀의 이야기와 연결됨."
+      },
+      {
+        "url": "https://creativecow.net/extended-family-cinematographer-yasu-tanida-reflects-on-his-time-behind-the-camera-for-all-six-seasons-of-this-is-us/",
+        "label": "촬영감독 Yasu Tanida 인터뷰",
+        "anchor": "시대별 핸드헬드와 커버리지 일관성",
+        "verifiedClaim": "촬영감독은 다른 시대를 같은 방식으로 촬영해 편집에서 부드럽게 이어지도록 했다고 증언. 이 설명은 실제 카드에 없으며 의미 등급을 상향하는 근거로 사용하지 않음."
+      }
+    ]
+  }
+]

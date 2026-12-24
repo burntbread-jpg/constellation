@@ -1,0 +1,69 @@
+[
+  {
+    "oldA": "FILM|2019|어벤져스: 엔드게임",
+    "oldB": "ANIME|2018|슈타인즈 게이트 제로",
+    "pair": {
+      "a": "FILM|2019|어벤져스: 엔드게임",
+      "b": "ANIME|2018|슈타인즈 게이트 제로",
+      "factA": "어벤져스는 사라진 사람들을 모두 되찾기 위해 과거의 스톤을 빌리려 한다. 배너는 과거 세계가 위험해진다는 경고를 듣고 가져온 시점에 돌려놓겠다고 제안한다.",
+      "factB": "미래에서 온 스즈하가 전쟁을 피하도록 역사를 바꾸자고 설득하지만 오카베는 구리스 구출 실패 후 세계선 개입을 거부한다.",
+      "bridge": "시간에 개입해 상실을 되돌리는 일에는 다른 세계의 운명까지 달려 있다. 배너는 과거에서 가져온 스톤을 제자리에 반환하여 다른 세계까지 보호할 조건을 제시하고, 오카베는 구리스를 구하려던 실패 뒤 세계선을 바꿀 권리 자체를 의심하여 미래 전쟁을 막자는 제안도 거절한다.",
+      "refsA": [
+        "story",
+        "idea"
+      ],
+      "refsB": [
+        "story",
+        "idea"
+      ],
+      "extraSourcesA": [
+        {
+          "url": "https://imsdb.com/scripts/Avengers-Endgame.html",
+          "label": "Christopher Markus·Stephen McFeely 원작 영화 대본",
+          "anchor": "대본 27쪽: 스티브와 나타샤가 과거의 스톤을 가져와 사라진 모두를 되찾자고 제안. 38쪽 토니의 합류 조건: 잃은 모든 사람을 되찾고 현재 얻은 삶은 보전. 77–78쪽 배너와 에인션트 원의 스톤 반환 조건."
+        }
+      ],
+      "extraSourcesB": [
+        {
+          "url": "https://steinsgate0-anime.com/product/",
+          "label": "TV 애니메이션 공식 에피소드 소개",
+          "anchor": "스즈하가 미래 전쟁 회피를 설득하자 오카베는 세계선 개입이 인간에게 허용된 일이 아니라며 거부."
+        }
+      ]
+    },
+    "overrides": []
+  },
+  {
+    "oldA": "FILM|1994|작은 아씨들",
+    "oldB": "TV|2018|마더",
+    "pair": {
+      "a": "FILM|1994|작은 아씨들",
+      "b": "TV|2018|마더",
+      "factA": "마미는 학교에서 체벌을 당한 에이미를 학교에서 빼고, 집에서 언니 조의 지도를 받도록 정한다.",
+      "factB": "교사 수진은 학대받는 혜나가 버려진 날 아이와 함께 떠나기로 한다.",
+      "bridge": "아이를 해치는 곳의 경계가 서로 반대다. 마미는 학교의 체벌을 거부하고 가정 안에서 조가 교육을 맡도록 한다. 수진은 가정에서 학대받는 혜나를 보호하려 교사라는 기존 역할을 넘어 아이와 함께 떠난다.",
+      "refsA": [
+        "story",
+        "idea"
+      ],
+      "refsB": [
+        "story",
+        "idea"
+      ],
+      "extraSourcesA": [
+        {
+          "url": "https://www.latimes.com/archives/la-xpm-1994-12-27-ca-13428-story.html",
+          "label": "Gillian Armstrong 감독 인터뷰(1994)",
+          "anchor": "학교에서 딸이 맞은 사건을 설명하며 어머니가 집에서 교육하기로 결정하는 장면을 언급."
+        },
+        {
+          "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=little-women-1994",
+          "label": "1994년 영화 실제 대사 전사",
+          "anchor": "체벌 사실을 들은 마미가 학교에서 에이미를 빼겠다고 말하고 조에게 교육 지도를 맡긴다. 본문 366–377행."
+        }
+      ],
+      "extraSourcesB": []
+    },
+    "overrides": []
+  }
+]

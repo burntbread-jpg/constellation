@@ -1,3 +1,8 @@
+import {visualLegacyAttestations} from './visual-legacy-attestation.mjs';
+import {visualLegacyFacts,expandVisualLegacyKeys} from './visual-legacy-facts.mjs';
+import {visualPairLedger} from './visual-pair-ledger.mjs';
+import {deepBridgeLedger} from './deep-pair-ledger.mjs';
+import {assembleEvidence,catalogCases,kinds,tuple} from './edition-evidence-ledger.mjs';
 import {mkdir, readFile, readdir, copyFile, writeFile} from 'node:fs/promises';
 import {dirname, join, resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -30,7 +35,22 @@ export const bundles = {
     'src/server/connection-parallels.js',
     'src/server/connection-comparisons.js',
     'src/server/edition-links.js',
+    'src/server/visual-evidence-v130.js',
+    'src/server/mode-evidence-v130.js',
+    'src/server/sourced-modes-v130.js',
+    'src/server/typed-story-v130.js',
+    'src/server/typed-mood-v130.js',
+    'src/server/typed-mood-supplement-v130.js',
+    'src/server/typed-idea-v130.js',
+    'src/server/typed-visual-v130.js',
+    'src/server/typed-deep-v130.js',
+    'src/server/typed-sourced-match-v130.js',
+    'src/server/deep-pair-v130.js',
+    'src/server/visual-pair-i-v130.js',
+    'src/server/edition-claim-guard-v130.js',
+    'src/server/mode-policy-v130.js',
     'src/server/05-recommendations.js',
+    'src/server/05-recommendations-preview-v130.js',
     'src/server/06-router.js'
   ]
 };
@@ -186,7 +206,33 @@ export async function composeServer(references = null) {
     return [edition.id,{...edition,target,targetMediaType:reference.mediaType,text:reference.editorialIntro}];
   });
   const excludedIds=[...exclusions,...data.filter(work=>work.catalogStatus==='quarantined'||work.directOnly)].map(item=>item.id).filter(Boolean);
-  return `const WORK_REFERENCES = ${JSON.stringify(data)};\nconst EDITORIAL_EDITIONS = new Map(${JSON.stringify(editions)});\nconst CATALOG_NON_WORK_IDS = new Set(${JSON.stringify(excludedIds)});\n${await compose(bundles.server)}`;
+  const cases=await catalogCases(data), full=await assembleEvidence(cases), keyCounts=new Map();
+  for(const w of cases) keyCounts.set(tuple(w),(keyCounts.get(tuple(w))||0)+1);
+  const compact=[...full.values()].filter(r=>keyCounts.get(r.editionKey)===1).map(r=>[r.editionKey,Object.fromEntries(kinds.filter(k=>r.facets[k]).map(k=>{
+    const x=r.facets[k],s=r.sources[x.src];return [k,{text:x.text,axis:x.axis,kind:x.kind,url:s.url,label:s.label}];
+  }))]);
+  const deepOnly=JSON.parse(await readFile(join(root,'quality/deep-evidence-only/h-new-editions.json'),'utf8')).map(r=>{
+   const k=tuple(r);if(keyCounts.get(k)!==1||compact.some(x=>x[0]===k))throw Error('New exact DEEP-only evidence collides: '+k);
+   return [k,Object.fromEntries(Object.entries(r.facets).map(([f,x])=>{const s=r.sources[x.src];if(!kinds.includes(f)||!s?.url?.startsWith('https://')||!s.label||!s.anchor||!x.text||!x.axis||!['observed','inference'].includes(x.kind))throw Error('Invalid DEEP-only source '+k);return [f,{text:x.text,axis:x.axis,kind:x.kind,url:s.url,label:s.label}];}))];
+  });
+  const deepPairs=await deepBridgeLedger([...compact,...deepOnly]);
+  // DEEP preview only. Restore provider identities that have been checked against
+  // the exact work; never manufacture IDs from titles, and never undo a block.
+  const idRows=JSON.parse(await readFile(join(root,'quality/deep-verified-provider-ids.json'),'utf8'));
+  const verifiedIds=new Map(),taken=new Set(data.map(r=>r.id||r.providerId).filter(Boolean));
+  for(const {edition,id,url,label} of idRows){
+    const r=cases.find(x=>tuple(x)===edition);
+    if(keyCounts.get(edition)!==1||!r?.searchOnly||([r.id,r.providerId].filter(Boolean).some(x=>x!==id))||r.directOnly||r.catalogStatus==='quarantined'||!r.posterUrl||!r.creator||
+       !id||!/^https:\/\//.test(url)||!label||(taken.has(id)&&(![r.id,r.providerId].includes(id)||data.some(x=>tuple(x)!==edition&&[x.id,x.providerId].includes(id))))||excludedIds.includes(id)||verifiedIds.has(edition))throw Error('Invalid DEEP-only catalog identity: '+edition+' / '+id);
+    const match=id.startsWith('wikidata:')?url.endsWith('/'+id.slice(9)):id.startsWith('openlibrary:')?url.includes(id.slice(12)):id.startsWith('anilist:')?new RegExp('/(?:manga|anime)/'+id.slice(8)+'(?:/|$)').test(url):false;
+    if(!match)throw Error('Provider identity does not match link: '+id);
+    verifiedIds.set(edition,id);taken.add(id);
+  }
+
+  const visualI=await visualPairLedger(cases,excludedIds);
+  const legacyVisualJ=expandVisualLegacyKeys(visualLegacyAttestations(),data);
+  const legacyFactsJ=expandVisualLegacyKeys(visualLegacyFacts(),data);
+  return `const VISUAL_LEGACY_J=new Map(${JSON.stringify(legacyVisualJ)});\nconst VISUAL_FACTS_J=new Map(${JSON.stringify(legacyFactsJ)});\nconst VISUAL_PAIRS_I=${JSON.stringify(visualI.pairs)};\nconst VISUAL_IDENTITIES_I=new Map(${JSON.stringify(visualI.sources)});\nconst DEEP_ONLY_H=new Map(${JSON.stringify(deepOnly)});\nconst VERIFIED_PUBLIC_DEEP_IDS_V130=new Map(${JSON.stringify([...verifiedIds])});\nconst DEEP_PAIRS_V130 = ${JSON.stringify(deepPairs.entries)};\nconst INDEPENDENT_V130 = new Map(${JSON.stringify(compact)});\nconst WORK_REFERENCES = ${JSON.stringify(data)};\nconst EDITORIAL_EDITIONS = new Map(${JSON.stringify(editions)});\nconst CATALOG_NON_WORK_IDS = new Set(${JSON.stringify(excludedIds)});\n${await compose(bundles.server)}`;
 }
 
 async function build() {

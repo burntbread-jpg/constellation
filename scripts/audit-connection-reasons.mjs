@@ -11,15 +11,15 @@ const results=[],failures=[],counts={};
 globalThis.fetch=async()=>Response.json({}, {status:503});
 for(const [index,w] of refs.entries()){
   const work={...w,id:w.id||w.providerId||'catalog:'+w.canonicalKey};
-  const shown=[];
+  const shown=[], previousReasons=[];
   for(const tab of modes){
     const discovery=tab==='discovery';
     const res=await worker.fetch(new Request('https://site.test/api/recommendations',{
       method:'POST',headers:{'content-type':'application/json','cf-connecting-ip':'10.1.'+Math.floor(index/250)+'.'+index%250,'x-taste-check':'1'},
-      body:JSON.stringify({work,shown:shown.slice(-18),mode:discovery?'deep':tab,scope:discovery?'discovery':'featured'})
+      body:JSON.stringify({work,shown:shown.slice(-18),previousReasons,mode:discovery?'deep':tab,scope:discovery?'discovery':'featured'})
     }),{});
     const {items=[]}=await res.json();
-    if(journey)shown.push(...items.map(x=>x.title));
+    if(journey){shown.push(...items.map(x=>x.title));previousReasons.push(...items.map(x=>[x.title,x.reason]));}
     const issue=[];
     if(!res.ok||items.length!==3)issue.push('count:'+res.status);
     if(items.some(x=>x.title===work.title)||new Set(items.map(x=>x.title)).size!==items.length)issue.push('duplicate');

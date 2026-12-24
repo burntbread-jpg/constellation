@@ -1,0 +1,45 @@
+[
+  {
+    "title": "아라비아의 로렌스",
+    "year": 1962,
+    "mediaType": "FILM",
+    "sources": [
+      {
+        "url": "https://catalog.afi.com/Film/23993-LAWRENCE-OFARABIA",
+        "label": "AFI Catalog · 1962년 극장판",
+        "anchor": "영국 장교 로렌스가 파이살을 만나고 두 편의 이해가 완전히 같지 않음을 깨닫는 전개, 국제적 유명세."
+      },
+      {
+        "url": "https://www.oscars.org/events/lawrence-arabia-new-50th-anniversary-4k-digitial-restoration",
+        "label": "미국 영화예술과학아카데미 · 50주년 복원 상영",
+        "anchor": "원래 65mm로 요르단·모로코·스페인 등지 촬영, Super Panavision 70 상영."
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "divided-loyalties",
+        "text": "영국 장교 로렌스는 파이살과 아라비아의 여러 세력을 만나며 자신에게 맡겨진 임무와 이들의 독립에 대한 약속 사이에 놓인다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "ambition-and-alienation",
+        "text": "공적으로는 유명해질수록 정작 누구 곁에 속하는지 확신하기 어려워지는 엇갈림이 남는다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "representation-and-power",
+        "text": "다른 이들의 대의를 대신 말해 주겠다는 한 사람의 확신은 언제 그들의 결정을 대신하는 권력이 될까?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "large-format-location",
+        "text": "세트만으로 사막을 대신하지 않고 요르단 등지에서 65mm 필름으로 촬영해 넓은 풍경을 대형 화면에 옮겼다.",
+        "src": 1,
+        "kind": "observed"
+      }
+    }
+  }
+]

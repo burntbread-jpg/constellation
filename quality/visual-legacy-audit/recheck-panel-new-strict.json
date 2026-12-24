@@ -1,0 +1,366 @@
+[
+  {
+    "id": "2ff30a01e711dfc2",
+    "a": "ANIME|1997|모노노케 히메",
+    "b": "MANGA|2001|강철의 연금술사",
+    "providerA": [
+      "anilist:164"
+    ],
+    "providerB": [
+      "anilist:30025"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://jeunepublic.veocinemas.fr/wp-content/uploads/2021/03/BetesSudSauvage.pdf#page=66",
+        "label": "영화 원장면 재수록 · 교육자료",
+        "anchor": "PDF 66쪽, 산과 거대 멧돼지의 연속 스틸",
+        "verifiedClaim": "산이 거대한 멧돼지 곁에 서고, 아시타카와 산이 멧돼지 주둥이 곁에 놓인다. 몸집의 대비가 한 프레임 안에서 직접 관찰된다."
+      },
+      {
+        "url": "https://bfidatadigipres.github.io/pdf/2022-05-02-princess-mononoke.pdf#page=1",
+        "label": "BFI Families · 1997 영화",
+        "anchor": "프로그램 p.1, 원작 스틸",
+        "verifiedClaim": "산이 자신보다 큰 흰 늑대 위에 타고 창을 든 그림. 숲의 세부 선 묘사는 별도로 평가."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://magazine.jp.square-enix.com/gangan/introduction/hagaren/",
+        "label": "스퀘어에닉스 · 월간 소년 간간",
+        "anchor": "아라카와 히로무 원작 제1화 및 표지 목록",
+        "verifiedClaim": "형이 동생의 영혼을 갑옷에 붙인 설정 확인. 큰 갑옷/작은 형제의 비례와 큰 동작/작은 표정 칸은 서로 다른 주장."
+      },
+      {
+        "url": "https://www.viz.com/manga-books/manga/fullmetal-alchemist-volume-1/product/399",
+        "label": "VIZ · Fullmetal Alchemist",
+        "anchor": "원작 영문판 1권 표지, 표지 도판 교차 확인",
+        "verifiedClaim": "앞의 작은 금발 에드워드 뒤를 훨씬 큰 갑옷 알폰스가 채워 그 크기를 인물과 함께 읽을 수 있다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 251,
+        "source": "MANGA|2001|강철의 연금술사",
+        "target": "ANIME|1997|모노노케 히메",
+        "reason": "인물과 배경의 크기 차이 · 〈강철의 연금술사〉: 갑옷의 큰 실루엣과 상대적으로 작은 인물의 대비. 〈모노노케 히메〉: 거대한 신들의 형상과 인간의 움직임을 대비."
+      }
+    ]
+  },
+  {
+    "id": "36408865be62181a",
+    "a": "ANIME|1997|소녀혁명 우테나",
+    "b": "FILM|2023|퍼펙트 데이즈",
+    "providerA": [
+      "anime:소녀혁명우테나:1997"
+    ],
+    "providerB": [
+      "wikidata:Q117663112"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.bigakukai.jp/wp-content/uploads/2023/03/2022.pdf#page=31",
+        "label": "일본미학회 연구발표",
+        "anchor": "우테나 결투장 진입 뱅크 분석 31~32쪽",
+        "verifiedClaim": "TV판의 계단 등반을 포함하는 약 2분의 뱅크 시퀀스가 되풀이된다는 화면 분석이다. 극장판 근거로 전용할 수 없다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.hammertonail.com/interviews/wim-wenders/",
+        "label": "Hammer to Nail, 빔 벤더스 인터뷰",
+        "anchor": "히라야마의 반복되는 일과와 청소 동선",
+        "verifiedClaim": "감독이 매번 같은 일을 처음처럼 수행하는 동작, 배우의 사전 연습과 반복 일과가 영화의 골격이었다고 설명한다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 459,
+        "source": "FILM|2023|퍼펙트 데이즈",
+        "target": "ANIME|1997|소녀혁명 우테나",
+        "reason": "이미지의 반복 · 〈퍼펙트 데이즈〉: 기상과 출근과 식사라는 같은 일과를 작은 차이 속에 반복. 〈소녀혁명 우테나〉: 결투장 계단을 오르는 동일 화면의 반복."
+      }
+    ]
+  },
+  {
+    "id": "c54cf2e01a297a0d",
+    "a": "ANIME|2023|장송의 프리렌",
+    "b": "FILM|2004|이터널 선샤인",
+    "providerA": [
+      "tmdb:tv:209867"
+    ],
+    "providerB": [
+      "tmdb:movie:38"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://frieren-anime.jp/news/929/",
+        "label": "프리렌 공식, 미술 제작진",
+        "anchor": "2023년 TV판 배경 미술",
+        "verifiedClaim": "장소와 계절을 살피며 배경을 만들었다. 특정 회차에서 아침과 황혼의 밝기가 전환되는 쇼트를 따로 제시하지 않는다."
+      },
+      {
+        "url": "https://shinseiki.blog/2024/04/07/saito-hata-interview-frieren/",
+        "label": "사이토 게이이치로·하타 쇼지 문답",
+        "anchor": "히멜의 플래시백, 38행 이하",
+        "verifiedClaim": "히멜이 반복해서 등장하는 회상을 어떤 연기와 온도로 현재와 연결할지 제작진이 설명한다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.dailyscript.com/scripts/Unprocessed/eternal-sunshine-script.pdf#page=34",
+        "label": "포커스 피처스 표기 찰리 카우프먼 각본",
+        "anchor": "33~34쪽, 삭제 절차 설명 및 방의 색·목소리 저하 지문",
+        "verifiedClaim": "현재와 기억이 겹치는 실험실에서 최근 기억부터 거꾸로 삭제한다고 명시한다. 이야기 전체가 기계적으로 역순이라는 주장은 아니다."
+      },
+      {
+        "url": "https://catalog.afi.com/Film/54370-ETERNAL-SUNSHINE-OF-THE-SPOTLESS-MIND",
+        "label": "AFI Catalog",
+        "anchor": "제작 노트 및 영화의 첫 장면",
+        "verifiedClaim": "기억 삭제가 끝난 뒤의 재회가 먼저 나오고 전날의 처치로 돌아간다. 전 작품이 역순이라는 해석과 구분된다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 95,
+        "source": "FILM|2004|이터널 선샤인",
+        "target": "ANIME|2023|장송의 프리렌",
+        "reason": "장면을 이어 붙이는 시간 · 〈이터널 선샤인〉: 기억 속 사건들이 시간의 역순으로 엮이는 구성. 〈장송의 프리렌〉: 현재의 여정 사이에 과거의 짧은 장면이 끼어드는 구성."
+      }
+    ]
+  },
+  {
+    "id": "1b191a7789e9e4e9",
+    "a": "MANGA|2003|플루토",
+    "b": "MANGA|2007|3월의 라이온",
+    "providerA": [
+      "anilist:30745"
+    ],
+    "providerB": [
+      null
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.jef.or.jp/journal/pdf/C-6_0701.pdf#page=1",
+        "label": "원작 표지 도판 · Japan Spotlight",
+        "anchor": "p.18, ©Urasawa/Studio Nuts·Tezuka·Nagasaki, 001 표지",
+        "verifiedClaim": "게지히트의 사람 같은 얼굴 클로즈업. 눈·손의 연속 칸이나 침묵의 지속은 표지가 증명하지 않는다."
+      },
+      {
+        "url": "https://openaccess.city.ac.uk/id/eprint/3082/1/The_Comics_Grid_Year_One_singlePage_.pdf#page=258",
+        "label": "원작 도판 재수록 · Comics Grid 연구",
+        "anchor": "플루토 1권 노스 2호 연주 장면",
+        "verifiedClaim": "건반을 짚는 손을 가까이 그리고 연주자를 옆에서 보이다 부서지는 기계와 노스 2호 얼굴을 연결한다. 눈·손만의 직결과는 구별한다."
+      },
+      {
+        "url": "https://lup.lub.lu.se/luur/download?fileOId=1604727&func=downloadFile&recordOId=1604700#page=33",
+        "label": "룬드대 연구 · 원작 지면 재수록",
+        "anchor": "Fig.5 아톰, 신발 소리와 눈물",
+        "verifiedClaim": "고개를 숙인 얼굴, 신발과 다리의 작은 칸, 떨어지는 눈물과 더 크게 들어오는 얼굴로 반응 시간을 늘린다. 말 대신 발소리가 있다."
+      },
+      {
+        "url": "https://jpellegrino.com/teaching/ENGL5570/Spring2022/The%20English%20Major%27s%20Cheat%20Sheet%20for%20Reading%20Comics%20and%20Graphic%20Novels.pdf#page=66",
+        "label": "원작 만화 도판 · Reading Comics and Graphic Novels",
+        "anchor": "p.66 두 얼굴이 교차하는 페이지",
+        "verifiedClaim": "눈썹을 찌푸린 인간형 얼굴과 부속으로 된 기계 얼굴이 마주 본 뒤 더 좁아진 양쪽 얼굴을 이어 붙인다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.denpa.pub/book/march-comes-in-like-a-lion-volume-1",
+        "label": "DENPA · 3월의 라이온",
+        "anchor": "우미노 치카 원작 1권",
+        "verifiedClaim": "고립된 장기 기사와 가와모토 가족을 확인. 기보·손·얼굴이 실린 특정 내지는 확인되지 않는다."
+      },
+      {
+        "url": "https://jmaf-promote.soulmatesinteractive.jp/manga2021/images/feature/select_3.jpg",
+        "label": "일본 미디어예술제 · 우미노/하쿠센샤 원작 도판",
+        "anchor": "1권 17쪽, 위쪽 시계·대국·얼굴·장기말 칸",
+        "verifiedClaim": "대국 시계와 두 기사를 보여준 뒤 안경 쓴 남자의 표정, 말을 누르는 손가락을 연달아 좁게 잡는다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 810,
+        "source": "MANGA|2007|3월의 라이온",
+        "target": "MANGA|2003|플루토",
+        "reason": "편집과 움직임의 박자 · 〈3월의 라이온〉: 장기의 조용한 동작을 작은 손과 얼굴 그림들로 이어 구성. 〈플루토〉: 행동 전후의 표정과 침묵을 작은 칸으로 느리게 분절."
+      }
+    ]
+  },
+  {
+    "id": "841a6eea6bd8ca36",
+    "a": "ANIME|1984|바람계곡의 나우시카",
+    "b": "ANIME|2001|센과 치히로의 행방불명",
+    "providerA": [
+      "anime:바람계곡의나우시카:1984"
+    ],
+    "providerB": [
+      null
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.ghibli.jp/gallery/nausicaa015.jpg",
+        "label": "Studio Ghibli",
+        "anchor": "공식 스틸 nausicaa015 원 이미지 실견",
+        "verifiedClaim": "보라색 각질과 붉은 눈의 거대 곤충이 프레임을 가득 채우고 푸른 옷 인물은 그 옆에 작게 있다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+        "label": "Studio Ghibli",
+        "anchor": "배급 스틸 003 실견",
+        "verifiedClaim": "화려한 2층 상점들에 둘러싸인 세 인물이 하단에 작게 놓인다. 온천·기차 스틸은 아니다."
+      },
+      {
+        "url": "https://www.ghibli.jp/gallery/chihiro042.jpg",
+        "label": "Studio Ghibli",
+        "anchor": "배급 스틸 042 실견",
+        "verifiedClaim": "전철 객실의 창 뒤로 하늘과 수면의 청색이 연결된다."
+      },
+      {
+        "url": "https://www.ghibli.jp/gallery/chihiro008.jpg",
+        "label": "Studio Ghibli",
+        "anchor": "배급 스틸 008 실견",
+        "verifiedClaim": "치히로가 붉은 램프와 그림자, 계단 및 골목이 이어지는 거리로 진입한다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 244,
+        "source": "ANIME|1984|바람계곡의 나우시카",
+        "target": "ANIME|2001|센과 치히로의 행방불명",
+        "reason": "인물과 환경의 크기를 한 화면에서 대비해, 장소를 장식이 아닌 행동의 조건으로 만듭니다. 〈바람계곡의 나우시카〉: 거대한 곤충의 붉은 눈과 옆의 작은 나우시카를 한 화면에 겹쳐 생명체의 압도적인 크기를 보여 준다. 〈센과 치히로의 행방불명〉: 과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면."
+      }
+    ]
+  },
+  {
+    "id": "e85790d11191dd31",
+    "a": "ANIME|2013|진격의 거인",
+    "b": "FILM|2006|칠드런 오브 맨",
+    "providerA": [
+      "anime:진격의거인:2013"
+    ],
+    "providerB": [
+      "tmdb:movie:9693"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.witstudio.co.jp/works/shingeki",
+        "label": "WIT Studio",
+        "anchor": "2013년 첫 TV판 Story",
+        "verifiedClaim": "50m 성벽 아래 사는 인류라는 설정 확인. 특정 숏의 인물 크기나 카메라 경로는 소개문만으로 확정할 수 없다."
+      },
+      {
+        "url": "https://fullfrontal.moe/tetsuro-araki/",
+        "label": "아라키 데쓰로 감독 인터뷰",
+        "anchor": "74~79행, 3D maneuver gear",
+        "verifiedClaim": "입체기동에는 3D CG 배경과 2D 인물이 함께 움직이는 롱숏이 적합했다고 직접 설명한다."
+      },
+      {
+        "url": "https://animesuperhero.com/toonzone-mcm-london-comic-con-october-2013-interview-wit-studio/",
+        "label": "WIT·기타다 가쓰히코 2013년 인터뷰",
+        "anchor": "배경 미술과 합친 3D 이동",
+        "verifiedClaim": "첫해 작화감독은 정지 배경 대신 3D를 써서 인물과 배경이 함께 움직이고 깊이가 생긴다고 설명한다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.latimes.com/archives/la-xpm-2006-dec-29-et-children29-story.html",
+        "label": "LA Times, 루베츠키 인터뷰",
+        "anchor": "다섯 명이 탄 Fiat의 장면·회전 장치",
+        "verifiedClaim": "차 안 배우들 사이에서 카메라가 회전하며 12쪽짜리 장면을 연속 동작처럼 따라가는 촬영 방식을 설명한다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 164,
+        "source": "FILM|2006|칠드런 오브 맨",
+        "target": "ANIME|2013|진격의 거인",
+        "reason": "움직이는 시점 · 〈칠드런 오브 맨〉: 좁은 자동차 안에서 여러 좌석을 향해 돌아가는 연속 촬영. 〈진격의 거인〉: 건물 사이를 급격히 회전하며 이동하는 가상 시점."
+      }
+    ]
+  },
+  {
+    "id": "95722e353af2e809",
+    "a": "ANIME|1997|모노노케 히메",
+    "b": "ANIME|2004|하울의 움직이는 성",
+    "providerA": [
+      "anilist:164"
+    ],
+    "providerB": [
+      "anilist:431"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.ghibli.jp/works/mononoke/",
+        "label": "Studio Ghibli",
+        "anchor": "1997 작품 및 공식 스틸 목록",
+        "verifiedClaim": "해당 판본만 확인. 특정 가면 샷을 따로 보지 않고 색 배치를 확정하지 않았다."
+      },
+      {
+        "url": "https://www.ghibli.jp/gallery/mononoke015.jpg",
+        "label": "Studio Ghibli",
+        "anchor": "공식 스틸 mononoke015 원 이미지 실견",
+        "verifiedClaim": "검푸른 나무 사이에서 산의 붉은 가면과 밝은 털가죽·팔이 어두운 몸체보다 먼저 읽힌다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.ghibli.jp/gallery/howl015.jpg",
+        "label": "Studio Ghibli",
+        "anchor": "공식 스틸 015 실견",
+        "verifiedClaim": "분홍 마름모 망토와 주황 불꽃이 어두운 벽난로 앞에서 눈에 띈다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 743,
+        "source": "ANIME|2004|하울의 움직이는 성",
+        "target": "ANIME|1997|모노노케 히메",
+        "reason": "어두운 배경 가운데에 특정 색의 옷이나 소품을 둬 인물이 어디에 있는지 먼저 보이게 합니다. 〈하울의 움직이는 성〉: 어두운 벽난로와 갈색 실내를 배경으로 하울의 분홍색 마름모 옷과 주황색 불꽃 얼굴을 두드러지게 배치한 화면. 〈모노노케 히메〉: 검고 푸른 숲 배경 한가운데에 붉고 흰 가면과 흰 털 장식을 한 산을 배치해 인물의 몸짓을 강조한다."
+      }
+    ]
+  },
+  {
+    "id": "dd91809aa181ccc9",
+    "a": "ANIME|1988|이웃집 토토로",
+    "b": "MANGA|1982|바람계곡의 나우시카",
+    "providerA": [
+      "anilist:523"
+    ],
+    "providerB": [
+      "anilist:30651"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.ghibli.jp/gallery/totoro032.jpg",
+        "label": "스튜디오 지브리 · 1988 원작 공식 스틸",
+        "anchor": "갤러리 032 비 오는 정류장의 꾸러미",
+        "verifiedClaim": "우산 든 토토로의 몸이 오른쪽 대부분을 채우고, 꾸러미를 받는 사츠키와 업힌 메이가 왼쪽 아래 작게 놓인다. 홍보 포스터가 아닌 원장면."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://wolfsonhighvisualarts.weebly.com/uploads/4/7/2/7/4727076/cartooning.pdf#page=7",
+        "label": "원작 지면 도판 · Scholastic Art",
+        "anchor": "2011년 11월호 p.7 하단 두 칸, ©Nibariki",
+        "verifiedClaim": "비행선 내부와 갑옷의 그림자를 촘촘한 평행선·겹선으로 묘사. 오른쪽 넓은 칸에서 장갑 입은 인물 쪽으로 다가간다."
+      },
+      {
+        "url": "https://www.tokuma.jp/book/b504000.html",
+        "label": "도쿠마쇼텐 · 원작 만화 1권",
+        "anchor": "ISBN 9784197735815 표지",
+        "verifiedClaim": "무기를 든 인물 뒤를 큰 곤충의 몸이 채운다. 극장판 필름 코믹이 아니다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 886,
+        "source": "ANIME|1988|이웃집 토토로",
+        "target": "MANGA|1982|바람계곡의 나우시카",
+        "reason": "인물과 배경의 크기 차이 · 〈이웃집 토토로〉: 커다란 토토로의 둥근 형상과 작은 아이의 대비. 〈바람계곡의 나우시카〉: 거대한 생물의 몸과 작은 인물이 한 그림에 놓이는 대비."
+      }
+    ]
+  }
+]

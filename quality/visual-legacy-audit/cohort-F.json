@@ -1,0 +1,2486 @@
+[
+  {
+    "id": "ba73046f5ae27ae2",
+    "pairKey": "ANIME|2002|공각기동대 STAND ALONE COMPLEX~~GAME|2022|SIGNALIS",
+    "a": "ANIME|2002|공각기동대 STAND ALONE COMPLEX",
+    "b": "GAME|2022|SIGNALIS",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:1095",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "colored-episode-structure",
+          "text": "감독은 일회 완결 편의 제목 배경을 녹색, 웃는 남자와 관련된 장기 사건 편의 제목 배경을 파랑으로 구분했다.",
+          "source": {
+            "url": "https://theghostintheshell.jp/feature/interview08_2",
+            "label": "공식 출판사·배급사 작품 안내",
+            "anchor": "2002 TV 감독 인터뷰: 개별 사건 편·웃는 남자 관련 편의 구분, 타이틀 백 색상 녹색과 파랑"
+          }
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "static:game:SIGNALIS",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "시점과 화면 구성",
+          "text": "위에서 내려다보는 탐색과 세밀한 1인칭 퍼즐 화면을 교차하고 저폴리곤 모델과 2D 스프라이트로 픽셀 애니메이션을 만든다.",
+          "source": {
+            "url": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+            "label": "rose-engine 개발사 프레스킷",
+            "anchor": "Description, Features, History: Elster searches for missing crew; alien memories; top-down, first-person and pixel art"
+          }
+        },
+        "batch": "television-game.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 544,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|2002|공각기동대 STAND ALONE COMPLEX",
+        "target": "GAME|2022|SIGNALIS",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈공각기동대 STAND ALONE COMPLEX〉: 도시의 고층 구조물과 실내 작전 공간을 정밀한 직선으로 배열. 〈SIGNALIS〉: 반복해 오가는 방을 좁은 복도로 연결한 지도 구조.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "38fefa9f1bd54655",
+    "pairKey": "ANIME|2005|유리가면~~GAME|2022|SIGNALIS",
+    "a": "ANIME|2005|유리가면",
+    "b": "GAME|2022|SIGNALIS",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:35175",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "static:game:SIGNALIS",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "시점과 화면 구성",
+          "text": "위에서 내려다보는 탐색과 세밀한 1인칭 퍼즐 화면을 교차하고 저폴리곤 모델과 2D 스프라이트로 픽셀 애니메이션을 만든다.",
+          "source": {
+            "url": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+            "label": "rose-engine 개발사 프레스킷",
+            "anchor": "Description, Features, History: Elster searches for missing crew; alien memories; top-down, first-person and pixel art"
+          }
+        },
+        "batch": "television-game.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 640,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|2005|유리가면",
+        "target": "GAME|2022|SIGNALIS",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈유리가면〉: 무대의 전체 연기와 이를 바라보는 얼굴 쇼트를 교차. 〈SIGNALIS〉: 강렬한 단색 바탕 위에 굵은 문자를 배치한 삽입 화면.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "01423ff0e863b293",
+    "pairKey": "FILM|2000|화양연화~~MANGA|1970|도라에몽",
+    "a": "FILM|2000|화양연화",
+    "b": "MANGA|1970|도라에몽",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:843",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "narrow-passage",
+          "text": "좁은 국숫집 계단에서 서로 스쳐 지나는 두 인물의 배치와 반복되는 음악이 함께 등장한다.",
+          "source": {
+            "url": "https://www.criterion.com/current/posts/2413-sight-sound-poll-2012-in-the-mood-for-love",
+            "label": "Criterion 감독 발언 포함",
+            "anchor": "좁은 국숫집 계단에서 두 인물이 시선을 나누며 지나치고 감독은 반복 음악을 두 사람이 느리게 함께 춤추는 것으로 비유했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "wikipedia:358135",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 511,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|1970|도라에몽",
+        "target": "FILM|2000|화양연화",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈도라에몽〉: 간결한 칸 배열과 짧은 대사를 반복하여 개그의 박자를 형성. 〈화양연화〉: 계단을 오가는 슬로모션을 반복하는 편집.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "28ea063208902f7d",
+    "pairKey": "FILM|2000|화양연화~~MANGA|1985|시티헌터",
+    "a": "FILM|2000|화양연화",
+    "b": "MANGA|1985|시티헌터",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:843",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "narrow-passage",
+          "text": "좁은 국숫집 계단에서 서로 스쳐 지나는 두 인물의 배치와 반복되는 음악이 함께 등장한다.",
+          "source": {
+            "url": "https://www.criterion.com/current/posts/2413-sight-sound-poll-2012-in-the-mood-for-love",
+            "label": "Criterion 감독 발언 포함",
+            "anchor": "좁은 국숫집 계단에서 두 인물이 시선을 나누며 지나치고 감독은 반복 음악을 두 사람이 느리게 함께 춤추는 것으로 비유했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 794,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|1985|시티헌터",
+        "target": "FILM|2000|화양연화",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈시티헌터〉: 정상적인 비례의 인물 칸에서 단순화된 개그 칸으로 전환. 〈화양연화〉: 계단을 오가는 슬로모션을 반복하는 편집.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "0639dad718913e1d",
+    "pairKey": "FILM|2000|화양연화~~MANGA|2021|블루 자이언트 슈프림",
+    "a": "FILM|2000|화양연화",
+    "b": "MANGA|2021|블루 자이언트 슈프림",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:843",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "narrow-passage",
+          "text": "좁은 국숫집 계단에서 서로 스쳐 지나는 두 인물의 배치와 반복되는 음악이 함께 등장한다.",
+          "source": {
+            "url": "https://www.criterion.com/current/posts/2413-sight-sound-poll-2012-in-the-mood-for-love",
+            "label": "Criterion 감독 발언 포함",
+            "anchor": "좁은 국숫집 계단에서 두 인물이 시선을 나누며 지나치고 감독은 반복 음악을 두 사람이 느리게 함께 춤추는 것으로 비유했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:1TwpEAAAQBAJ",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-editions.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 470,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|2021|블루 자이언트 슈프림",
+        "target": "FILM|2000|화양연화",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈블루 자이언트 슈프림〉: 연주자의 몸과 관악기를 넓은 칸에 배치. 〈화양연화〉: 문틀과 벽 모서리 뒤에 인물을 가두는 구도.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "43b1c2f47724512a",
+    "pairKey": "FILM|2002|솔라리스~~MANGA|1999|20세기 소년",
+    "a": "FILM|2002|솔라리스",
+    "b": "MANGA|1999|20세기 소년",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:2103",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "integrated-set-lighting",
+          "text": "정거장 세트 측면에 구멍을 뚫고 조명을 구조물 바깥에 두어 배우와 카메라가 내부를 자유롭게 이동할 수 있게 조명했다.",
+          "source": {
+            "url": "https://www.afcinema.com/Interview-with-gaffer-Jim-Plannette.html",
+            "label": "조명감독 Jim Plannette 직접 인터뷰",
+            "anchor": "정거장 구조물 측면에 구멍을 만들고 외부에 조명을 배치하여 배우와 촬영감독이 내부에서 움직일 수 있게 했다."
+          }
+        },
+        "batch": "film-more.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30003",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 917,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "FILM|2002|솔라리스",
+        "target": "MANGA|1999|20세기 소년",
+        "tier": "structural",
+        "method": null,
+        "reason": "장면을 이어 붙이는 시간 · 〈솔라리스〉: 우주 정거장의 현재와 지구에서의 기억을 교차. 〈20세기 소년〉: 유년기의 장면과 성인기의 장면을 교차 배열.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "4aeb43753c77c5b5",
+    "pairKey": "FILM|2006|판의 미로~~MANGA|2022|지. (지구의 운동에 대하여)",
+    "a": "FILM|2006|판의 미로",
+    "b": "MANGA|2022|지. (지구의 운동에 대하여)",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:1417",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "색채와 조명",
+          "text": "오필리아의 환상에는 짙은 진홍과 황금빛 호박색을 배치하고 다락방 등의 장면에서는 차가운 배경과 따뜻한 조명을 한 화면에 섞는다.",
+          "source": {
+            "url": "https://theasc.com/post/historical-2/pans-labyrinth-cinematography-navarro/",
+            "label": "ASC 감독·촬영감독 제작 인터뷰",
+            "anchor": "Ofelia fantasy mainly warm deep crimsons/ambers; attic cool background mixed with warm light"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:Eb-fEAAAQBAJ",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 476,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|2022|지. (지구의 운동에 대하여)",
+        "target": "FILM|2006|판의 미로",
+        "tier": "structural",
+        "method": null,
+        "reason": "화면과 지면의 질감 · 〈지. (지구의 운동에 대하여)〉: 촘촘한 펜 해칭과 넓게 비워 둔 밤하늘의 흑백 대비. 〈판의 미로〉: 뿌리와 돌과 흙의 표면을 강조하는 미술.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "c9de4785f10fe635",
+    "pairKey": "FILM|2014|위플래쉬~~MANGA|2011|치하야후루",
+    "a": "FILM|2014|위플래쉬",
+    "b": "MANGA|2011|치하야후루",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:244786",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "rhythmic-edit",
+          "text": "편집자는 마지막 연주에서 악기 쇼트와 인물의 감정적 반응을 음악에 동기화했다.",
+          "source": {
+            "url": "https://www.mzed.com/courses/the-art-technique-of-film-editing",
+            "label": "편집자 Tom Cross 직접 강의",
+            "anchor": "장편 영화 마지막 공연에서 음악과 드럼 쇼트, 인물의 감정 연기를 동기화하여 장면을 조립한다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:oMIDqAAACAAJ",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 479,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|2011|치하야후루",
+        "target": "FILM|2014|위플래쉬",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈치하야후루〉: 카드와 손 끝과 눈을 교차 배치한 근접 그림. 〈위플래쉬〉: 스틱과 심벌과 손을 얼굴만큼 크게 잡는 근접 구도.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "cda722316eda3543",
+    "pairKey": "FILM|2016|컨택트~~MANGA|1999|플라네테스",
+    "a": "FILM|2016|컨택트",
+    "b": "MANGA|1999|플라네테스",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:329865",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "screen-light-contrast",
+          "text": "어두운 우주선 접촉 공간의 끝에 밝은 직사각형 스크린을 두고 외계인의 형체를 부분적으로 가린다.",
+          "source": {
+            "url": "https://time.com/4677598/arrival-oscar-cinematography/",
+            "label": "감독·촬영감독 직접 인터뷰",
+            "anchor": "제임스 터렐의 빛과 공간 작품에서 영감을 얻어 어두운 공간 끝 밝은 직사각형 스크린으로 외계인의 형체를 부분적으로 숨겼다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 803,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|1999|플라네테스",
+        "target": "FILM|2016|컨택트",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈플라네테스〉: 지구와 넓은 우주 공간 속의 작은 우주인 형상. 〈컨택트〉: 안개 속에 솟은 타원형 비행체와 작은 인간의 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "564e13a971e4cc9c",
+    "pairKey": "FILM|2019|작은 아씨들~~MANGA|1999|20세기 소년",
+    "a": "FILM|2019|작은 아씨들",
+    "b": "MANGA|1999|20세기 소년",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:331482",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "시간과 서술",
+          "text": "조의 회상을 중심으로 과거와 현재를 오가며 네 자매의 성장을 비선형적으로 펼친다.",
+          "source": {
+            "url": "https://www.sonypictures.com/movies/littlewomen",
+            "label": "Sony Pictures 2019판 소개",
+            "anchor": "Greta Gerwig uses Alcott novel and writings; Jo reflects back and forth; four sisters living on own terms"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30003",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 260,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|1999|20세기 소년",
+        "target": "FILM|2019|작은 아씨들",
+        "tier": "structural",
+        "method": null,
+        "reason": "장면을 이어 붙이는 시간 · 〈20세기 소년〉: 유년기의 장면과 성인기의 장면을 교차 배열. 〈작은 아씨들〉: 현재의 사건과 과거의 사건을 교차시키는 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "f42007ec4314d545",
+    "pairKey": "FILM|2022|에브리씽 에브리웨어 올 앳 원스~~MANGA|2006|바닷마을 다이어리",
+    "a": "FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+    "b": "MANGA|2006|바닷마을 다이어리",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:545611",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "프레임 구성",
+          "text": "장면에 따라 화면비를 1.33:1과 1.85:1, 2.00:1, 2.39:1로 달리하면서 프레임의 가로 폭을 바꾼다.",
+          "source": {
+            "url": "https://shop.a24films.com/products/everything-everywhere-all-at-once-collectors-edition",
+            "label": "A24 정식 컬렉터스 에디션 영상 사양",
+            "anchor": "Presentation varies among 1.33:1, 1.85:1, 2.00:1, 2.39:1"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 785,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|2006|바닷마을 다이어리",
+        "target": "FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈바닷마을 다이어리〉: 짧은 대화 사이에 비운 풍경 칸을 삽입. 〈에브리씽 에브리웨어 올 앳 원스〉: 여러 세계의 인물과 사물을 짧은 컷으로 교차시키는 편집.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "3d0da2cf000868c3",
+    "pairKey": "GAME|2022|SIGNALIS~~MANGA|2021|타코피의 원죄",
+    "a": "GAME|2022|SIGNALIS",
+    "b": "MANGA|2021|타코피의 원죄",
+    "providerA": [
+      {
+        "providerId": "static:game:SIGNALIS",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "시점과 화면 구성",
+          "text": "위에서 내려다보는 탐색과 세밀한 1인칭 퍼즐 화면을 교차하고 저폴리곤 모델과 2D 스프라이트로 픽셀 애니메이션을 만든다.",
+          "source": {
+            "url": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+            "label": "rose-engine 개발사 프레스킷",
+            "anchor": "Description, Features, History: Elster searches for missing crew; alien memories; top-down, first-person and pixel art"
+          }
+        },
+        "batch": "television-game.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "wikipedia:3602338",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 502,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|2021|타코피의 원죄",
+        "target": "GAME|2022|SIGNALIS",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈타코피의 원죄〉: 가까운 얼굴과 바닥에 놓인 사물을 좁게 잘라 보여주는 칸. 〈SIGNALIS〉: 강렬한 단색 바탕 위에 굵은 문자를 배치한 삽입 화면.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "43a1aa6f33d1fde2",
+    "pairKey": "MANGA|1982|바람계곡의 나우시카~~TV|2024|기생수: 더 그레이",
+    "a": "MANGA|1982|바람계곡의 나우시카",
+    "b": "TV|2024|기생수: 더 그레이",
+    "providerA": [
+      {
+        "providerId": "anilist:30651",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:tv:208825",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "television-game.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 621,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "TV|2024|기생수: 더 그레이",
+        "target": "MANGA|1982|바람계곡의 나우시카",
+        "tier": "structural",
+        "method": null,
+        "reason": "화면과 지면의 질감 · 〈기생수: 더 그레이〉: 실사 피부의 질감에 기생 생물의 디지털 표면을 결합. 〈바람계곡의 나우시카〉: 세밀하게 겹쳐 그린 자연물과 기계 표면.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "66c3688784e93c21",
+    "pairKey": "ANIME|1998|마스터 키튼~~GAME|2022|SIGNALIS",
+    "a": "ANIME|1998|마스터 키튼",
+    "b": "GAME|2022|SIGNALIS",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:34674",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "static:game:SIGNALIS",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "시점과 화면 구성",
+          "text": "위에서 내려다보는 탐색과 세밀한 1인칭 퍼즐 화면을 교차하고 저폴리곤 모델과 2D 스프라이트로 픽셀 애니메이션을 만든다.",
+          "source": {
+            "url": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+            "label": "rose-engine 개발사 프레스킷",
+            "anchor": "Description, Features, History: Elster searches for missing crew; alien memories; top-down, first-person and pixel art"
+          }
+        },
+        "batch": "television-game.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 418,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|1998|마스터 키튼",
+        "target": "GAME|2022|SIGNALIS",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈마스터 키튼〉: 사물 단서의 근접 그림과 인물 반응을 교차 제시. 〈SIGNALIS〉: 강렬한 단색 바탕 위에 굵은 문자를 배치한 삽입 화면.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "0afb7ac8504b7101",
+    "pairKey": "ANIME|1998|카우보이 비밥~~GAME|2022|SIGNALIS",
+    "a": "ANIME|1998|카우보이 비밥",
+    "b": "GAME|2022|SIGNALIS",
+    "providerA": [
+      {
+        "providerId": "anime:카우보이비밥:1998",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "rhythm",
+          "text": "오프닝 Tank!의 재즈 리듬과 동기화해 솔 배스풍의 그래픽 화면을 연달아 전환한다.",
+          "source": {
+            "url": "https://www.sunrise-world.net/news/news_ttl.php?title_id=894",
+            "label": "선라이즈 공식 작품 기념 기사",
+            "anchor": "TV 시리즈 오프닝 설명: Tank!와 동기화되는 그래픽 비주얼을 솔 배스와 연결해 설명."
+          }
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "static:game:SIGNALIS",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "시점과 화면 구성",
+          "text": "위에서 내려다보는 탐색과 세밀한 1인칭 퍼즐 화면을 교차하고 저폴리곤 모델과 2D 스프라이트로 픽셀 애니메이션을 만든다.",
+          "source": {
+            "url": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+            "label": "rose-engine 개발사 프레스킷",
+            "anchor": "Description, Features, History: Elster searches for missing crew; alien memories; top-down, first-person and pixel art"
+          }
+        },
+        "batch": "television-game.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 194,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|1998|카우보이 비밥",
+        "target": "GAME|2022|SIGNALIS",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈카우보이 비밥〉: 좁은 우주선 실내와 널찍한 건조 도시 공간의 대비. 〈SIGNALIS〉: 반복해 오가는 방을 좁은 복도로 연결한 지도 구조.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "2874a7c3be0d9fc5",
+    "pairKey": "ANIME|2007|초속 5센티미터~~GAME|2022|SIGNALIS",
+    "a": "ANIME|2007|초속 5센티미터",
+    "b": "GAME|2022|SIGNALIS",
+    "providerA": [
+      {
+        "providerId": "anilist:1689",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "three-intervals",
+          "text": "한 번의 이별에서 갈라져 나온 시간을 서로 다른 때에 놓인 세 개의 짧은 이야기로 구성한다.",
+          "source": {
+            "url": "https://gkids.com/films/5-centimeters-per-second/",
+            "label": "GKIDS · 신카이 마코토 2007년 애니메이션, 실사 리메이크 제외",
+            "anchor": "어린 다카키와 아카리의 이사와 이별, 말하지 못한 감정을 따라가는 세 편의 짧은 이야기."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "static:game:SIGNALIS",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "시점과 화면 구성",
+          "text": "위에서 내려다보는 탐색과 세밀한 1인칭 퍼즐 화면을 교차하고 저폴리곤 모델과 2D 스프라이트로 픽셀 애니메이션을 만든다.",
+          "source": {
+            "url": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+            "label": "rose-engine 개발사 프레스킷",
+            "anchor": "Description, Features, History: Elster searches for missing crew; alien memories; top-down, first-person and pixel art"
+          }
+        },
+        "batch": "television-game.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 903,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2007|초속 5센티미터",
+        "target": "GAME|2022|SIGNALIS",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈초속 5센티미터〉: 철도 선로와 건널목을 여러 장면의 배경에 반복. 〈SIGNALIS〉: 반복해 오가는 방을 좁은 복도로 연결한 지도 구조.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "f1bba8cdfe7c8841",
+    "pairKey": "FILM|1953|동경 이야기~~MANGA|2021|블루 자이언트 슈프림",
+    "a": "FILM|1953|동경 이야기",
+    "b": "MANGA|2021|블루 자이언트 슈프림",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:18148",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "low-static-camera",
+          "text": "다다미에 앉은 사람의 낮은 눈높이에서 정적으로 촬영하는 오즈의 구도와 여유로운 장면 전환이 특징이다.",
+          "source": {
+            "url": "https://www.criterion.com/films/284-tokyo-story",
+            "label": "Criterion 배급 소개",
+            "anchor": "노부부가 전후 도쿄의 다 큰 자녀를 찾아가며 오즈의 정적인 낮은 카메라 구도와 느린 리듬이 설명된다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:1TwpEAAAQBAJ",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-editions.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 472,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|2021|블루 자이언트 슈프림",
+        "target": "FILM|1953|동경 이야기",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈블루 자이언트 슈프림〉: 연주자의 몸과 관악기를 넓은 칸에 배치. 〈동경 이야기〉: 방의 기둥과 미닫이문으로 나뉜 사각형 구도.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "d9ae7072f06374d2",
+    "pairKey": "FILM|1966|퍼소나~~MANGA|1988|기생수",
+    "a": "FILM|1966|퍼소나",
+    "b": "MANGA|1988|기생수",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:797",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "contrast-light",
+          "text": "스벤 뉘크비스트의 흑백 화면은 강한 명암과 부드러운 빛을 함께 사용한다.",
+          "source": {
+            "url": "https://www.criterion.com/films/28491-persona",
+            "label": "Criterion 배급 소개",
+            "anchor": "말을 멈춘 배우와 수다스러운 간호사가 고립된 섬의 오두막에서 지내며, 뉘크비스트가 강한 명암 및 부드러운 빛으로 촬영했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30401",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "anatomical-metamorphosis",
+          "text": "눈이 붙은 손이나 말을 하는 종양 같은 요괴 조형을 연상하며 신이치의 오른손에 다른 생명의 얼굴을 만들어 낸 만화적 신체 변형.",
+          "source": {
+            "url": "https://archive.kodansha.us/2016/11/02/creator-interview-hitoshi-iwaaki-parasyte/index.html",
+            "label": "코단샤 작가 인터뷰",
+            "anchor": "오른손 기생체 미기, 일본 요괴의 눈 달린 손과 말하는 종양"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 247,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|1988|기생수",
+        "target": "FILM|1966|퍼소나",
+        "tier": "structural",
+        "method": null,
+        "reason": "화면과 지면의 질감 · 〈기생수〉: 일상적 인체와 유기체 표면의 그림 차이. 〈퍼소나〉: 흑백 필름과 영사기 이미지가 영화 표면을 드러내는 서막.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "8da046d184b51ef8",
+    "pairKey": "FILM|1966|퍼소나~~MANGA|1991|유리 가면",
+    "a": "FILM|1966|퍼소나",
+    "b": "MANGA|1991|유리 가면",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:797",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "contrast-light",
+          "text": "스벤 뉘크비스트의 흑백 화면은 강한 명암과 부드러운 빛을 함께 사용한다.",
+          "source": {
+            "url": "https://www.criterion.com/films/28491-persona",
+            "label": "Criterion 배급 소개",
+            "anchor": "말을 멈춘 배우와 수다스러운 간호사가 고립된 섬의 오두막에서 지내며, 뉘크비스트가 강한 명암 및 부드러운 빛으로 촬영했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:cleFzgEACAAJ",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 474,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|1991|유리 가면",
+        "target": "FILM|1966|퍼소나",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈유리 가면〉: 무대 위 연기 장면과 관객들의 얼굴을 교대로 배치. 〈퍼소나〉: 두 얼굴을 겹치거나 반씩 합쳐 한 얼굴처럼 배열.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "aff731842b7e32d4",
+    "pairKey": "FILM|1966|퍼소나~~MANGA|1998|배가본드",
+    "a": "FILM|1966|퍼소나",
+    "b": "MANGA|1998|배가본드",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:797",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "contrast-light",
+          "text": "스벤 뉘크비스트의 흑백 화면은 강한 명암과 부드러운 빛을 함께 사용한다.",
+          "source": {
+            "url": "https://www.criterion.com/films/28491-persona",
+            "label": "Criterion 배급 소개",
+            "anchor": "말을 멈춘 배우와 수다스러운 간호사가 고립된 섬의 오두막에서 지내며, 뉘크비스트가 강한 명암 및 부드러운 빛으로 촬영했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30656",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 268,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|1998|배가본드",
+        "target": "FILM|1966|퍼소나",
+        "tier": "structural",
+        "method": null,
+        "reason": "화면과 지면의 질감 · 〈배가본드〉: 거친 먹선과 비워 둔 흰 종이 표면의 대비. 〈퍼소나〉: 흑백 필름과 영사기 이미지가 영화 표면을 드러내는 서막.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "d2ca326ad0e1d12c",
+    "pairKey": "FILM|1966|퍼소나~~MANGA|2007|3월의 라이온",
+    "a": "FILM|1966|퍼소나",
+    "b": "MANGA|2007|3월의 라이온",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:797",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "contrast-light",
+          "text": "스벤 뉘크비스트의 흑백 화면은 강한 명암과 부드러운 빛을 함께 사용한다.",
+          "source": {
+            "url": "https://www.criterion.com/films/28491-persona",
+            "label": "Criterion 배급 소개",
+            "anchor": "말을 멈춘 배우와 수다스러운 간호사가 고립된 섬의 오두막에서 지내며, 뉘크비스트가 강한 명암 및 부드러운 빛으로 촬영했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 811,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|2007|3월의 라이온",
+        "target": "FILM|1966|퍼소나",
+        "tier": "structural",
+        "method": null,
+        "reason": "화면과 지면의 질감 · 〈3월의 라이온〉: 검은 칠과 부드러운 물감처럼 번진 흑백 배경. 〈퍼소나〉: 흑백 필름과 영사기 이미지가 영화 표면을 드러내는 서막.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "fa6dad657fbe88c1",
+    "pairKey": "FILM|1966|퍼소나~~MANGA|2008|바쿠만",
+    "a": "FILM|1966|퍼소나",
+    "b": "MANGA|2008|바쿠만",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:797",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "contrast-light",
+          "text": "스벤 뉘크비스트의 흑백 화면은 강한 명암과 부드러운 빛을 함께 사용한다.",
+          "source": {
+            "url": "https://www.criterion.com/films/28491-persona",
+            "label": "Criterion 배급 소개",
+            "anchor": "말을 멈춘 배우와 수다스러운 간호사가 고립된 섬의 오두막에서 지내며, 뉘크비스트가 강한 명암 및 부드러운 빛으로 촬영했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 793,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|2008|바쿠만",
+        "target": "FILM|1966|퍼소나",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈바쿠만〉: 만화 칸 속에 인물들이 그린 만화의 칸을 다시 배치. 〈퍼소나〉: 두 얼굴을 겹치거나 반씩 합쳐 한 얼굴처럼 배열.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "bb2c5a7a4908d328",
+    "pairKey": "FILM|1966|퍼소나~~MANGA|2022|지. (지구의 운동에 대하여)",
+    "a": "FILM|1966|퍼소나",
+    "b": "MANGA|2022|지. (지구의 운동에 대하여)",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:797",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "contrast-light",
+          "text": "스벤 뉘크비스트의 흑백 화면은 강한 명암과 부드러운 빛을 함께 사용한다.",
+          "source": {
+            "url": "https://www.criterion.com/films/28491-persona",
+            "label": "Criterion 배급 소개",
+            "anchor": "말을 멈춘 배우와 수다스러운 간호사가 고립된 섬의 오두막에서 지내며, 뉘크비스트가 강한 명암 및 부드러운 빛으로 촬영했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:Eb-fEAAAQBAJ",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 478,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|2022|지. (지구의 운동에 대하여)",
+        "target": "FILM|1966|퍼소나",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈지. (지구의 운동에 대하여)〉: 인물이 별을 올려다보는 시선과 넓은 검은 하늘을 한 칸에 배치. 〈퍼소나〉: 두 얼굴을 겹치거나 반씩 합쳐 한 얼굴처럼 배열.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "75d6cbcfeea24c89",
+    "pairKey": "FILM|1972|대부~~MANGA|2006|바닷마을 다이어리",
+    "a": "FILM|1972|대부",
+    "b": "MANGA|2006|바닷마을 다이어리",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:238",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "빛과 그림자",
+          "text": "실내 벽을 밝히지 않는 조명으로 인물과 배경 사이의 어둠을 유지한다.",
+          "source": {
+            "url": "https://theasc.com/article/flashback-gordon-willis-asc-interview-at-afi-part-i/",
+            "label": "ASC 고든 윌리스 AFI 직접 인터뷰",
+            "anchor": "First Godfather film had no light on walls; direct interview first/second film"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 786,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|2006|바닷마을 다이어리",
+        "target": "FILM|1972|대부",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈바닷마을 다이어리〉: 짧은 대화 사이에 비운 풍경 칸을 삽입. 〈대부〉: 세례식과 동시 진행 사건을 교차시키는 몽타주.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "6b04c32bce868998",
+    "pairKey": "FILM|1972|솔라리스~~MANGA|1981|터치",
+    "a": "FILM|1972|솔라리스",
+    "b": "MANGA|1981|터치",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:593",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "monochrome-color-edit",
+          "text": "컬러 쇼트와 흑백 쇼트를 번갈아 보여주고, 카메라가 책장과 벽을 훑는 장면을 사용한다.",
+          "source": {
+            "url": "https://www.criterion.com/current/posts/239-solaris-inner-space",
+            "label": "Criterion 판본 해설",
+            "anchor": "컬러와 흑백 쇼트 교대, 책장과 벽을 훑는 카메라의 움직임을 구체적으로 기술한다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "silent-transitions",
+          "text": "대사에 의존하지 않고 풍경 컷을 이용한 장면 전환과 여백으로 인물의 심리 변화와 시간 경과를 표현한다.",
+          "source": {
+            "url": "https://adpocket.shogakukan.co.jp/mangaplanning/detail/470ece82662f34902283de3bedcaf43b83c8c0168ed532ae386e9f6bf6b48879/",
+            "label": "공식 출판사·배급사 작품 안내",
+            "anchor": "카즈야 사고 사망, 타츠야의 야구부 입부와 미나미의 고시엔 소망, 대사 없이 풍경과 간격으로 심리 표현"
+          }
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 801,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|1981|터치",
+        "target": "FILM|1972|솔라리스",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈터치〉: 대사 없이 시선과 움직임을 여러 칸에 걸쳐 이어가는 구성. 〈솔라리스〉: 차창 밖의 고속도로가 길게 이어지는 도입부.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "73f57e150cce1ca8",
+    "pairKey": "FILM|2000|화양연화~~MANGA|1981|터치",
+    "a": "FILM|2000|화양연화",
+    "b": "MANGA|1981|터치",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:843",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "narrow-passage",
+          "text": "좁은 국숫집 계단에서 서로 스쳐 지나는 두 인물의 배치와 반복되는 음악이 함께 등장한다.",
+          "source": {
+            "url": "https://www.criterion.com/current/posts/2413-sight-sound-poll-2012-in-the-mood-for-love",
+            "label": "Criterion 감독 발언 포함",
+            "anchor": "좁은 국숫집 계단에서 두 인물이 시선을 나누며 지나치고 감독은 반복 음악을 두 사람이 느리게 함께 춤추는 것으로 비유했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "silent-transitions",
+          "text": "대사에 의존하지 않고 풍경 컷을 이용한 장면 전환과 여백으로 인물의 심리 변화와 시간 경과를 표현한다.",
+          "source": {
+            "url": "https://adpocket.shogakukan.co.jp/mangaplanning/detail/470ece82662f34902283de3bedcaf43b83c8c0168ed532ae386e9f6bf6b48879/",
+            "label": "공식 출판사·배급사 작품 안내",
+            "anchor": "카즈야 사고 사망, 타츠야의 야구부 입부와 미나미의 고시엔 소망, 대사 없이 풍경과 간격으로 심리 표현"
+          }
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 802,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|1981|터치",
+        "target": "FILM|2000|화양연화",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈터치〉: 대사 없이 시선과 움직임을 여러 칸에 걸쳐 이어가는 구성. 〈화양연화〉: 계단을 오가는 슬로모션을 반복하는 편집.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "0498f0ac224578ef",
+    "pairKey": "FILM|2001|릴리 슈슈의 모든 것~~MANGA|2000|NANA",
+    "a": "FILM|2001|릴리 슈슈의 모든 것",
+    "b": "MANGA|2000|NANA",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:16664",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "digital-chat-texture",
+          "text": "디지털 촬영 화면에 온라인 채팅창의 문자들을 결합하여 인물의 가상 공간과 일상 공간을 구분한다.",
+          "source": {
+            "url": "https://2021.fantasiafestival.com/en/film/all-about-lily-chou-chou",
+            "label": "Fantasia 영화제 공식 프로그램",
+            "anchor": "온라인 채팅창의 문자 및 디지털 촬영 질감이 작품의 형식에 포함된다."
+          }
+        },
+        "batch": "film-cinematheque.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30028",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 325,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|2001|릴리 슈슈의 모든 것",
+        "target": "MANGA|2000|NANA",
+        "tier": "structural",
+        "method": null,
+        "reason": "화면과 지면의 질감 · 〈릴리 슈슈의 모든 것〉: 거친 디지털 영상과 넓은 녹색 들판의 대비. 〈NANA〉: 검게 채운 머리와 의상의 패턴 및 스크린톤.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "d8d4645c8b7d138b",
+    "pairKey": "FILM|2006|더 폴~~MANGA|2005|빈란드 사가",
+    "a": "FILM|2006|더 폴",
+    "b": "MANGA|2005|빈란드 사가",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:14784",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "geometric-location",
+          "text": "인도 찬드 바오리의 실제 우물을 로케이션으로 삼아 지그재그로 이어진 계단을 화면 공간으로 사용했다.",
+          "source": {
+            "url": "https://mubi.com/en/notebook/posts/magical-mystery-tour-tarsem-on-the-fall",
+            "label": "감독 Tarsem Singh 직접 인터뷰",
+            "anchor": "입원한 소녀 알렉산드리아가 부상당한 스턴트맨 로이의 모험담을 상상한다. 감독은 인도 찬드 바오리의 실제 지그재그 계단 우물을 로케이션으로 사용했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30642",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "key-moment-composition",
+          "text": "검술 장면을 연속된 동작으로 구상하되 지면에 남기는 개별 정지 이미지의 인상과 완성도를 중시한다.",
+          "source": {
+            "url": "https://archive.kodansha.us/2019/08/06/10-years-kodansha-august-vinland-saga/index.html",
+            "label": "고단샤 작가·감독 대담",
+            "anchor": "유키무라의 대담: In the manga ... sword fighting as an entire scene ... still images"
+          }
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 271,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|2005|빈란드 사가",
+        "target": "FILM|2006|더 폴",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈빈란드 사가〉: 거대한 자연 풍경 속 작은 인물들. 〈더 폴〉: 광활한 풍경 속에 작게 놓인 인물들.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "d25827c1bb585e29",
+    "pairKey": "FILM|2006|신나는 동물농장~~MANGA|1982|바람계곡의 나우시카",
+    "a": "FILM|2006|신나는 동물농장",
+    "b": "MANGA|1982|바람계곡의 나우시카",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:9907",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-cinematheque.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30651",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 495,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|2006|신나는 동물농장",
+        "target": "MANGA|1982|바람계곡의 나우시카",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈신나는 동물농장〉: 동물 크기에 맞춰 집의 사물과 농장 구조 비율을 표현. 〈바람계곡의 나우시카〉: 거대한 생물의 몸과 작은 인물이 한 그림에 놓이는 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "e5ca1ed79383b3d2",
+    "pairKey": "FILM|2006|판의 미로~~MANGA|1989|베르세르크",
+    "a": "FILM|2006|판의 미로",
+    "b": "MANGA|1989|베르세르크",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:1417",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "색채와 조명",
+          "text": "오필리아의 환상에는 짙은 진홍과 황금빛 호박색을 배치하고 다락방 등의 장면에서는 차가운 배경과 따뜻한 조명을 한 화면에 섞는다.",
+          "source": {
+            "url": "https://theasc.com/post/historical-2/pans-labyrinth-cinematography-navarro/",
+            "label": "ASC 감독·촬영감독 제작 인터뷰",
+            "anchor": "Ofelia fantasy mainly warm deep crimsons/ambers; attic cool background mixed with warm light"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30002",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 254,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|1989|베르세르크",
+        "target": "FILM|2006|판의 미로",
+        "tier": "structural",
+        "method": null,
+        "reason": "화면과 지면의 질감 · 〈베르세르크〉: 촘촘하게 겹친 해칭으로 어둠과 표면을 채우는 그림. 〈판의 미로〉: 뿌리와 돌과 흙의 표면을 강조하는 미술.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "483d8ad7e3c39954",
+    "pairKey": "FILM|2006|향수: 어느 살인자의 이야기~~MANGA|2003|플루토",
+    "a": "FILM|2006|향수: 어느 살인자의 이야기",
+    "b": "MANGA|2003|플루토",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:1427",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-even.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30745",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 604,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "FILM|2006|향수: 어느 살인자의 이야기",
+        "target": "MANGA|2003|플루토",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈향수: 어느 살인자의 이야기〉: 냄새를 표현하기 위해 코와 사물을 극단적으로 가까이 잡는 컷. 〈플루토〉: 눈과 손의 근접 그림을 연속 칸으로 배열.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "b35684ddbd114c5b",
+    "pairKey": "FILM|2010|인셉션~~MANGA|2020|장송의 프리렌",
+    "a": "FILM|2010|인셉션",
+    "b": "MANGA|2020|장송의 프리렌",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:27205",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "공간과 카메라 움직임",
+          "text": "호텔 복도 장면에서 실제로 회전하는 세트와 중력 방향이 90도 달라진 모양의 별도 세트를 사용하고 숨겨진 카메라 레일과 천장 조명으로 움직임을 이어 촬영했다.",
+          "source": {
+            "url": "https://www.latimes.com/archives/la-xpm-2010-dec-07-la-en-inception-scene-20101207-story.html",
+            "label": "촬영감독 Wally Pfister·제작진 직접 인터뷰",
+            "anchor": "Two sets, rotating corridor and matching gravity shifted 90 degrees; hidden camera track and lights installed into ceiling fixtures"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 892,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|2010|인셉션",
+        "target": "MANGA|2020|장송의 프리렌",
+        "tier": "structural",
+        "method": null,
+        "reason": "장면을 이어 붙이는 시간 · 〈인셉션〉: 서로 다른 속도의 동작을 동시에 교차하는 편집. 〈장송의 프리렌〉: 현재의 장면에 과거의 소소한 일화가 짧게 삽입.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "489b3002c86db3db",
+    "pairKey": "FILM|2011|멜랑콜리아~~MANGA|2007|우주형제",
+    "a": "FILM|2011|멜랑콜리아",
+    "b": "MANGA|2007|우주형제",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:62215",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "촬영과 시간감각",
+          "text": "본편은 ARRI Alexa로 촬영하고 도입부의 느린 움직임은 Phantom 고속 카메라로 기록해 인물과 세계의 움직임을 길게 늘어뜨린다.",
+          "source": {
+            "url": "https://hdproguide.com/melancholia-cinematographer-manuel-alberto-claro-on-available-light-vfx-and-handheld/",
+            "label": "촬영감독 Manuel Alberto Claro 직접 인터뷰",
+            "anchor": "Alexa for main film; Phantom high-speed camera for slow-motion opening; fantastic elements planned with VFX"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 874,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|2007|우주형제",
+        "target": "FILM|2011|멜랑콜리아",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈우주형제〉: 훈련 기기의 세부와 사람 표정을 함께 배치하는 칸. 〈멜랑콜리아〉: 그림처럼 정면으로 멈춰 선 서막의 인물 배치.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "a3abe14da5d32ebb",
+    "pairKey": "FILM|2013|Her~~MANGA|1988|마스터 키튼",
+    "a": "FILM|2013|Her",
+    "b": "MANGA|1988|마스터 키튼",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:152601",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "색채와 의상",
+          "text": "미래의 의상을 은색 기계 이미지 대신 따뜻한 색으로 구성하고 파란색을 배제하는 방향을 검토했으며 시어도어에게 붉은 셔츠를 입힌다.",
+          "source": {
+            "url": "https://www.latimes.com/entertainment/movies/moviesnow/la-et-mn-her-spike-jonze-future-costumes-20131223-story.html",
+            "label": "LA Times 의상 제작진 직접 인터뷰",
+            "anchor": "Costume creation; interest in absence of blue; Theodore red shirt; warm colors"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 784,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|1988|마스터 키튼",
+        "target": "FILM|2013|Her",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈마스터 키튼〉: 사물의 근접 그림들을 순서대로 연결하는 칸 배치. 〈Her〉: 군중의 도시에서 주인공 얼굴만 가까이 남기는 구도.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "25dce5bc7bc398d0",
+    "pairKey": "FILM|2013|Her~~MANGA|1998|피아노의 숲",
+    "a": "FILM|2013|Her",
+    "b": "MANGA|1998|피아노의 숲",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:152601",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "색채와 의상",
+          "text": "미래의 의상을 은색 기계 이미지 대신 따뜻한 색으로 구성하고 파란색을 배제하는 방향을 검토했으며 시어도어에게 붉은 셔츠를 입힌다.",
+          "source": {
+            "url": "https://www.latimes.com/entertainment/movies/moviesnow/la-et-mn-her-spike-jonze-future-costumes-20131223-story.html",
+            "label": "LA Times 의상 제작진 직접 인터뷰",
+            "anchor": "Costume creation; interest in absence of blue; Theodore red shirt; warm colors"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 913,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|1998|피아노의 숲",
+        "target": "FILM|2013|Her",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈피아노의 숲〉: 건반과 손과 듣는 인물 얼굴의 근접 그림을 연달아 배치. 〈Her〉: 군중의 도시에서 주인공 얼굴만 가까이 남기는 구도.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "354a2fb67e02a2c5",
+    "pairKey": "FILM|2013|Her~~MANGA|2003|플루토",
+    "a": "FILM|2013|Her",
+    "b": "MANGA|2003|플루토",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:152601",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "색채와 의상",
+          "text": "미래의 의상을 은색 기계 이미지 대신 따뜻한 색으로 구성하고 파란색을 배제하는 방향을 검토했으며 시어도어에게 붉은 셔츠를 입힌다.",
+          "source": {
+            "url": "https://www.latimes.com/entertainment/movies/moviesnow/la-et-mn-her-spike-jonze-future-costumes-20131223-story.html",
+            "label": "LA Times 의상 제작진 직접 인터뷰",
+            "anchor": "Costume creation; interest in absence of blue; Theodore red shirt; warm colors"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30745",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 274,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|2003|플루토",
+        "target": "FILM|2013|Her",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈플루토〉: 눈과 손의 근접 그림을 연속 칸으로 배열. 〈Her〉: 군중의 도시에서 주인공 얼굴만 가까이 남기는 구도.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "40cf8a2b2c57c538",
+    "pairKey": "FILM|2013|어바웃 타임~~MANGA|1999|20세기 소년",
+    "a": "FILM|2013|어바웃 타임",
+    "b": "MANGA|1999|20세기 소년",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:122906",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-odd.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30003",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 867,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "FILM|2013|어바웃 타임",
+        "target": "MANGA|1999|20세기 소년",
+        "tier": "structural",
+        "method": null,
+        "reason": "장면을 이어 붙이는 시간 · 〈어바웃 타임〉: 동일한 날짜의 장면을 세부를 바꿔서 반복 제시. 〈20세기 소년〉: 유년기의 장면과 성인기의 장면을 교차 배열.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "49b3eebb0b5b6162",
+    "pairKey": "FILM|2014|위플래쉬~~MANGA|1994|명탐정 코난",
+    "a": "FILM|2014|위플래쉬",
+    "b": "MANGA|1994|명탐정 코난",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:244786",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "rhythmic-edit",
+          "text": "편집자는 마지막 연주에서 악기 쇼트와 인물의 감정적 반응을 음악에 동기화했다.",
+          "source": {
+            "url": "https://www.mzed.com/courses/the-art-technique-of-film-editing",
+            "label": "편집자 Tom Cross 직접 강의",
+            "anchor": "장편 영화 마지막 공연에서 음악과 드럼 쇼트, 인물의 감정 연기를 동기화하여 장면을 조립한다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 844,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|1994|명탐정 코난",
+        "target": "FILM|2014|위플래쉬",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈명탐정 코난〉: 사물 단서의 근접 그림과 이를 관찰하는 눈을 연결. 〈위플래쉬〉: 스틱과 심벌과 손을 얼굴만큼 크게 잡는 근접 구도.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "cf0df5f082136694",
+    "pairKey": "FILM|2015|캐롤~~MANGA|1988|기생수",
+    "a": "FILM|2015|캐롤",
+    "b": "MANGA|1988|기생수",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:258480",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-odd.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30401",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "anatomical-metamorphosis",
+          "text": "눈이 붙은 손이나 말을 하는 종양 같은 요괴 조형을 연상하며 신이치의 오른손에 다른 생명의 얼굴을 만들어 낸 만화적 신체 변형.",
+          "source": {
+            "url": "https://archive.kodansha.us/2016/11/02/creator-interview-hitoshi-iwaaki-parasyte/index.html",
+            "label": "코단샤 작가 인터뷰",
+            "anchor": "오른손 기생체 미기, 일본 요괴의 눈 달린 손과 말하는 종양"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 907,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|2015|캐롤",
+        "target": "MANGA|1988|기생수",
+        "tier": "structural",
+        "method": null,
+        "reason": "화면과 지면의 질감 · 〈캐롤〉: 유리창 반사와 필름 입자가 화면에 남는 질감. 〈기생수〉: 일상적 인체와 유기체 표면의 그림 차이.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "239eaf660667353b",
+    "pairKey": "FILM|2015|하이-라이즈~~MANGA|1988|기생수",
+    "a": "FILM|2015|하이-라이즈",
+    "b": "MANGA|1988|기생수",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:254302",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "controlled-set-palette",
+          "text": "실내 세트마다 방의 색채와 전체적인 팔레트를 통제하며 스토리보드로 장면 구도를 준비했다.",
+          "source": {
+            "url": "https://filmmakermagazine.com/95741-managing-rubble-and-the-degradation-of-the-building-ben-wheatley-on-high-rise/",
+            "label": "Ben Wheatley 감독 직접 인터뷰",
+            "anchor": "세트를 활용해 방의 색과 전체 팔레트를 통제하고 스토리보드로 장면을 구성했다고 설명한다."
+          }
+        },
+        "batch": "film-sweep-even.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30401",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "anatomical-metamorphosis",
+          "text": "눈이 붙은 손이나 말을 하는 종양 같은 요괴 조형을 연상하며 신이치의 오른손에 다른 생명의 얼굴을 만들어 낸 만화적 신체 변형.",
+          "source": {
+            "url": "https://archive.kodansha.us/2016/11/02/creator-interview-hitoshi-iwaaki-parasyte/index.html",
+            "label": "코단샤 작가 인터뷰",
+            "anchor": "오른손 기생체 미기, 일본 요괴의 눈 달린 손과 말하는 종양"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 336,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "FILM|2015|하이-라이즈",
+        "target": "MANGA|1988|기생수",
+        "tier": "structural",
+        "method": null,
+        "reason": "화면과 지면의 질감 · 〈하이-라이즈〉: 반듯한 콘크리트와 점차 어질러지는 실내 표면. 〈기생수〉: 일상적 인체와 유기체 표면의 그림 차이.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "1a2d7d3fb49694ae",
+    "pairKey": "FILM|2015|하이-라이즈~~MANGA|1989|공각기동대 (만화)",
+    "a": "FILM|2015|하이-라이즈",
+    "b": "MANGA|1989|공각기동대 (만화)",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:254302",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "controlled-set-palette",
+          "text": "실내 세트마다 방의 색채와 전체적인 팔레트를 통제하며 스토리보드로 장면 구도를 준비했다.",
+          "source": {
+            "url": "https://filmmakermagazine.com/95741-managing-rubble-and-the-degradation-of-the-building-ben-wheatley-on-high-rise/",
+            "label": "Ben Wheatley 감독 직접 인터뷰",
+            "anchor": "세트를 활용해 방의 색과 전체 팔레트를 통제하고 스토리보드로 장면을 구성했다고 설명한다."
+          }
+        },
+        "batch": "film-sweep-even.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "wikipedia:71932",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "precise-drawing",
+          "text": "현실적이고 정밀한 묘사로 인간·기술 융합을 보여 주는 시로 마사무네의 만화 그림.",
+          "source": {
+            "url": "https://theghostintheshell.jp/introduction/article/about-ghost-in-the-shell",
+            "label": "공각기동대 공식 원작 소개",
+            "anchor": "현실적이고 정밀한 그리기, 인간·기술 융합"
+          }
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 509,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|1989|공각기동대 (만화)",
+        "target": "FILM|2015|하이-라이즈",
+        "tier": "structural",
+        "method": null,
+        "reason": "화면과 지면의 질감 · 〈공각기동대 (만화)〉: 기계 표면과 인체의 정교한 묘사를 한 칸에서 대비. 〈하이-라이즈〉: 반듯한 콘크리트와 점차 어질러지는 실내 표면.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "5bd9d47e6e174ec9",
+    "pairKey": "FILM|2015|하이-라이즈~~MANGA|1998|배가본드",
+    "a": "FILM|2015|하이-라이즈",
+    "b": "MANGA|1998|배가본드",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:254302",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "controlled-set-palette",
+          "text": "실내 세트마다 방의 색채와 전체적인 팔레트를 통제하며 스토리보드로 장면 구도를 준비했다.",
+          "source": {
+            "url": "https://filmmakermagazine.com/95741-managing-rubble-and-the-degradation-of-the-building-ben-wheatley-on-high-rise/",
+            "label": "Ben Wheatley 감독 직접 인터뷰",
+            "anchor": "세트를 활용해 방의 색과 전체 팔레트를 통제하고 스토리보드로 장면을 구성했다고 설명한다."
+          }
+        },
+        "batch": "film-sweep-even.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30656",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 267,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|1998|배가본드",
+        "target": "FILM|2015|하이-라이즈",
+        "tier": "structural",
+        "method": null,
+        "reason": "화면과 지면의 질감 · 〈배가본드〉: 거친 먹선과 비워 둔 흰 종이 표면의 대비. 〈하이-라이즈〉: 반듯한 콘크리트와 점차 어질러지는 실내 표면.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "81da11b478c21e5f",
+    "pairKey": "FILM|2016|컨택트~~MANGA|2020|장송의 프리렌",
+    "a": "FILM|2016|컨택트",
+    "b": "MANGA|2020|장송의 프리렌",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:329865",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "screen-light-contrast",
+          "text": "어두운 우주선 접촉 공간의 끝에 밝은 직사각형 스크린을 두고 외계인의 형체를 부분적으로 가린다.",
+          "source": {
+            "url": "https://time.com/4677598/arrival-oscar-cinematography/",
+            "label": "감독·촬영감독 직접 인터뷰",
+            "anchor": "제임스 터렐의 빛과 공간 작품에서 영감을 얻어 어두운 공간 끝 밝은 직사각형 스크린으로 외계인의 형체를 부분적으로 숨겼다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 355,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|2020|장송의 프리렌",
+        "target": "FILM|2016|컨택트",
+        "tier": "structural",
+        "method": null,
+        "reason": "장면을 이어 붙이는 시간 · 〈장송의 프리렌〉: 현재의 장면에 과거의 소소한 일화가 짧게 삽입. 〈컨택트〉: 서로 다른 시점의 기억 이미지가 현재에 삽입되는 편집.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "edd9634343790376",
+    "pairKey": "FILM|2019|작은 아씨들~~MANGA|2020|장송의 프리렌",
+    "a": "FILM|2019|작은 아씨들",
+    "b": "MANGA|2020|장송의 프리렌",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:331482",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "시간과 서술",
+          "text": "조의 회상을 중심으로 과거와 현재를 오가며 네 자매의 성장을 비선형적으로 펼친다.",
+          "source": {
+            "url": "https://www.sonypictures.com/movies/littlewomen",
+            "label": "Sony Pictures 2019판 소개",
+            "anchor": "Greta Gerwig uses Alcott novel and writings; Jo reflects back and forth; four sisters living on own terms"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 356,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|2020|장송의 프리렌",
+        "target": "FILM|2019|작은 아씨들",
+        "tier": "structural",
+        "method": null,
+        "reason": "장면을 이어 붙이는 시간 · 〈장송의 프리렌〉: 현재의 장면에 과거의 소소한 일화가 짧게 삽입. 〈작은 아씨들〉: 현재의 사건과 과거의 사건을 교차시키는 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "73c7b95c3b2d7f8c",
+    "pairKey": "FILM|2019|타오르는 여인의 초상~~MANGA|1990|슬램덩크",
+    "a": "FILM|2019|타오르는 여인의 초상",
+    "b": "MANGA|1990|슬램덩크",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:531428",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "painted-props",
+          "text": "마리안이 그리는 그림을 실제 화가 엘렌 델메르가 제작해 영화 속 회화 작품으로 사용했다.",
+          "source": {
+            "url": "https://www.criterion.com/current/posts/7084-the-brush-behind-the-film-how-painter-hlne-delmaire-created-our-portrait-of-a-lady-on-fire-cover",
+            "label": "Criterion 실제 그림 제작자 인터뷰",
+            "anchor": "화가 엘렌 델메르가 마리안의 그림으로 등장하는 실제 회화 작품을 제작했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30051",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "embodied-motion",
+          "text": "선수의 움직임과 근육의 형태, 경기 중 흐르는 땀을 그려 코트에서 몸이 겪는 긴장과 운동감을 지면에 전달한다.",
+          "source": {
+            "url": "https://dictionary.sanseido-publ.co.jp/wordpress/wp-content/themes/dictionaryandbeyond/pdf/ssd16248.pdf#page=5",
+            "label": "산세이도 일본판 대영박물관 만화전 도록",
+            "anchor": "SLAM DUNK 만화 발췌 제275화 4페이지(1996), 인물의 움직임·근육 형태·경기 중 땀의 묘사"
+          }
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 129,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|2019|타오르는 여인의 초상",
+        "target": "MANGA|1990|슬램덩크",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈타오르는 여인의 초상〉: 정면과 측면으로 마주보는 인물을 그림처럼 배치. 〈슬램덩크〉: 공과 손과 시선을 크게 잡은 칸의 연쇄.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "8374ac245f3aa1c8",
+    "pairKey": "FILM|2023|퍼펙트 데이즈~~MANGA|1999|20세기 소년",
+    "a": "FILM|2023|퍼펙트 데이즈",
+    "b": "MANGA|1999|20세기 소년",
+    "providerA": [
+      {
+        "providerId": "wikidata:Q117663112",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "compact-frame",
+          "text": "감독 승인 판본은 1.33:1 화면비로 구성되어 있고 나뭇잎 사이 햇살이 반복되는 시각적 소재다.",
+          "source": {
+            "url": "https://www.criterion.com/films/34274-perfect-days",
+            "label": "Criterion 감독 승인 판본",
+            "anchor": "도쿄 공중화장실 청소부의 작은 교류와 나뭇잎 사이 햇살을 강조하며 화면비는 1.33:1이다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30003",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 458,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "FILM|2023|퍼펙트 데이즈",
+        "target": "MANGA|1999|20세기 소년",
+        "tier": "structural",
+        "method": null,
+        "reason": "이미지의 반복 · 〈퍼펙트 데이즈〉: 기상과 출근과 식사라는 같은 일과를 작은 차이 속에 반복. 〈20세기 소년〉: 같은 상징 문양이 여러 시간대의 그림에 반복 등장.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "8c9dd1f77a715070",
+    "pairKey": "MANGA|1982|바람계곡의 나우시카~~TV|2023|더 라스트 오브 어스",
+    "a": "MANGA|1982|바람계곡의 나우시카",
+    "b": "TV|2023|더 라스트 오브 어스",
+    "providerA": [
+      {
+        "providerId": "anilist:30651",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:tv:100088",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "television-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 617,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "TV|2023|더 라스트 오브 어스",
+        "target": "MANGA|1982|바람계곡의 나우시카",
+        "tier": "structural",
+        "method": null,
+        "reason": "화면과 지면의 질감 · 〈더 라스트 오브 어스〉: 낡은 건물 표면 위로 번지는 식물과 곰팡이의 질감. 〈바람계곡의 나우시카〉: 세밀하게 겹쳐 그린 자연물과 기계 표면.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  }
+]

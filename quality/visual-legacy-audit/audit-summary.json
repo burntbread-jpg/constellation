@@ -1,0 +1,1408 @@
+{
+  "schema": "constellation-visual-legacy-502-audit-summary/1",
+  "baseline": "8e397bd58daba730674252ea75138ec99d6038aa",
+  "fixedPairs": 502,
+  "fixedExposures": 536,
+  "auditedPairs": 502,
+  "pendingPairs": 0,
+  "strictPairRateOfFixed": 0.07171314741035857,
+  "strictExposureRateOfFixed": 0.08955223880597014,
+  "grades": {
+    "strict": 36,
+    "partial": 309,
+    "contradiction": 2,
+    "unverified": 155,
+    "pending": 0
+  },
+  "exposures": {
+    "strict": 48,
+    "partial": 324,
+    "contradiction": 3,
+    "unverified": 161,
+    "pending": 0
+  },
+  "firstCard": {
+    "strict": 20,
+    "partial": 90,
+    "contradiction": 1,
+    "unverified": 61,
+    "pending": 0
+  },
+  "cohorts": {
+    "A": {
+      "pairs": 91,
+      "reviewed": 91,
+      "grades": {
+        "strict": 3,
+        "partial": 60,
+        "contradiction": 0,
+        "unverified": 28,
+        "pending": 0
+      },
+      "exposures": {
+        "strict": 3,
+        "partial": 61,
+        "contradiction": 0,
+        "unverified": 30,
+        "pending": 0
+      }
+    },
+    "B": {
+      "pairs": 85,
+      "reviewed": 85,
+      "grades": {
+        "strict": 22,
+        "partial": 39,
+        "contradiction": 2,
+        "unverified": 22,
+        "pending": 0
+      },
+      "exposures": {
+        "strict": 31,
+        "partial": 39,
+        "contradiction": 3,
+        "unverified": 22,
+        "pending": 0
+      }
+    },
+    "C": {
+      "pairs": 89,
+      "reviewed": 89,
+      "grades": {
+        "strict": 4,
+        "partial": 54,
+        "contradiction": 0,
+        "unverified": 31,
+        "pending": 0
+      },
+      "exposures": {
+        "strict": 5,
+        "partial": 58,
+        "contradiction": 0,
+        "unverified": 33,
+        "pending": 0
+      }
+    },
+    "D": {
+      "pairs": 91,
+      "reviewed": 91,
+      "grades": {
+        "strict": 0,
+        "partial": 67,
+        "contradiction": 0,
+        "unverified": 24,
+        "pending": 0
+      },
+      "exposures": {
+        "strict": 0,
+        "partial": 73,
+        "contradiction": 0,
+        "unverified": 25,
+        "pending": 0
+      }
+    },
+    "E": {
+      "pairs": 99,
+      "reviewed": 99,
+      "grades": {
+        "strict": 5,
+        "partial": 74,
+        "contradiction": 0,
+        "unverified": 20,
+        "pending": 0
+      },
+      "exposures": {
+        "strict": 7,
+        "partial": 78,
+        "contradiction": 0,
+        "unverified": 21,
+        "pending": 0
+      }
+    },
+    "F": {
+      "pairs": 47,
+      "reviewed": 47,
+      "grades": {
+        "strict": 2,
+        "partial": 15,
+        "contradiction": 0,
+        "unverified": 30,
+        "pending": 0
+      },
+      "exposures": {
+        "strict": 2,
+        "partial": 15,
+        "contradiction": 0,
+        "unverified": 30,
+        "pending": 0
+      }
+    }
+  },
+  "byMedia": {
+    "ANIME×FILM": {
+      "strict": 3,
+      "partial": 54,
+      "contradiction": 0,
+      "unverified": 27,
+      "pending": 0
+    },
+    "ANIME×TV": {
+      "strict": 0,
+      "partial": 6,
+      "contradiction": 0,
+      "unverified": 1,
+      "pending": 0
+    },
+    "FILM×FILM": {
+      "strict": 21,
+      "partial": 27,
+      "contradiction": 1,
+      "unverified": 20,
+      "pending": 0
+    },
+    "FILM×TV": {
+      "strict": 1,
+      "partial": 8,
+      "contradiction": 1,
+      "unverified": 2,
+      "pending": 0
+    },
+    "FILM×GAME": {
+      "strict": 0,
+      "partial": 3,
+      "contradiction": 0,
+      "unverified": 0,
+      "pending": 0
+    },
+    "GAME×TV": {
+      "strict": 0,
+      "partial": 1,
+      "contradiction": 0,
+      "unverified": 0,
+      "pending": 0
+    },
+    "ANIME×MANGA": {
+      "strict": 3,
+      "partial": 29,
+      "contradiction": 0,
+      "unverified": 20,
+      "pending": 0
+    },
+    "MANGA×MANGA": {
+      "strict": 1,
+      "partial": 25,
+      "contradiction": 0,
+      "unverified": 11,
+      "pending": 0
+    },
+    "BOOK×FILM": {
+      "strict": 0,
+      "partial": 45,
+      "contradiction": 0,
+      "unverified": 19,
+      "pending": 0
+    },
+    "BOOK×BOOK": {
+      "strict": 0,
+      "partial": 17,
+      "contradiction": 0,
+      "unverified": 3,
+      "pending": 0
+    },
+    "BOOK×GAME": {
+      "strict": 0,
+      "partial": 5,
+      "contradiction": 0,
+      "unverified": 2,
+      "pending": 0
+    },
+    "ANIME×ANIME": {
+      "strict": 5,
+      "partial": 13,
+      "contradiction": 0,
+      "unverified": 17,
+      "pending": 0
+    },
+    "ANIME×BOOK": {
+      "strict": 0,
+      "partial": 47,
+      "contradiction": 0,
+      "unverified": 1,
+      "pending": 0
+    },
+    "BOOK×MANGA": {
+      "strict": 0,
+      "partial": 11,
+      "contradiction": 0,
+      "unverified": 2,
+      "pending": 0
+    },
+    "BOOK×TV": {
+      "strict": 0,
+      "partial": 3,
+      "contradiction": 0,
+      "unverified": 0,
+      "pending": 0
+    },
+    "ANIME×GAME": {
+      "strict": 0,
+      "partial": 0,
+      "contradiction": 0,
+      "unverified": 5,
+      "pending": 0
+    },
+    "FILM×MANGA": {
+      "strict": 2,
+      "partial": 15,
+      "contradiction": 0,
+      "unverified": 22,
+      "pending": 0
+    },
+    "GAME×MANGA": {
+      "strict": 0,
+      "partial": 0,
+      "contradiction": 0,
+      "unverified": 1,
+      "pending": 0
+    },
+    "MANGA×TV": {
+      "strict": 0,
+      "partial": 0,
+      "contradiction": 0,
+      "unverified": 2,
+      "pending": 0
+    }
+  },
+  "crossMedia": {
+    "strict": 9,
+    "partial": 227,
+    "contradiction": 1,
+    "unverified": 104,
+    "pending": 0
+  },
+  "sameMedia": {
+    "strict": 27,
+    "partial": 82,
+    "contradiction": 1,
+    "unverified": 51,
+    "pending": 0
+  },
+  "genreNote": "Comparable exact genre metadata not populated for catalog; do not infer genre crossings from media or taste tags. List reviewed genre-contrast cases qualitatively.",
+  "identityGaps": [
+    {
+      "id": "d7549a35294a408a",
+      "a": "ANIME|2001|센과 치히로의 행방불명",
+      "b": "FILM|2013|Her",
+      "grade": "partial"
+    },
+    {
+      "id": "f2be810ef3697a26",
+      "a": "ANIME|2001|센과 치히로의 행방불명",
+      "b": "TV|2021|오징어 게임",
+      "grade": "partial"
+    },
+    {
+      "id": "7f185f295d993918",
+      "a": "ANIME|2001|센과 치히로의 행방불명",
+      "b": "TV|2022|작은 아씨들",
+      "grade": "unverified"
+    },
+    {
+      "id": "1396b3390e9a0c9b",
+      "a": "ANIME|2014|기생수",
+      "b": "MANGA|1996|도박묵시록 카이지",
+      "grade": "partial"
+    },
+    {
+      "id": "f8b5c8850bb88948",
+      "a": "MANGA|1999|20세기 소년",
+      "b": "MANGA|2020|장송의 프리렌",
+      "grade": "unverified"
+    },
+    {
+      "id": "95001b57f3010e30",
+      "a": "ANIME|1995|공각기동대",
+      "b": "MANGA|1994|명탐정 코난",
+      "grade": "partial"
+    },
+    {
+      "id": "27112e3128c3d8b9",
+      "a": "ANIME|1995|신세기 에반게리온",
+      "b": "MANGA|1981|터치",
+      "grade": "partial"
+    },
+    {
+      "id": "bb80acabccd80001",
+      "a": "ANIME|2005|강철의 연금술사: 샴발라를 정복하는 자",
+      "b": "MANGA|2020|장송의 프리렌",
+      "grade": "partial"
+    },
+    {
+      "id": "a33ce8607d10f6b2",
+      "a": "ANIME|2006|데스노트",
+      "b": "MANGA|1990|유유백서",
+      "grade": "unverified"
+    },
+    {
+      "id": "1f94ff2d2e06bad2",
+      "a": "ANIME|2014|기생수",
+      "b": "MANGA|1998|피아노의 숲",
+      "grade": "unverified"
+    },
+    {
+      "id": "02667283ea001e8f",
+      "a": "MANGA|1988|기생수",
+      "b": "MANGA|1994|바람의 검심",
+      "grade": "partial"
+    },
+    {
+      "id": "5785590b2866b416",
+      "a": "MANGA|1988|기생수",
+      "b": "MANGA|1999|나루토",
+      "grade": "unverified"
+    },
+    {
+      "id": "d4a8030f30445c7d",
+      "a": "MANGA|1988|마스터 키튼",
+      "b": "MANGA|2003|플루토",
+      "grade": "partial"
+    },
+    {
+      "id": "9e32b4104dd547d2",
+      "a": "MANGA|1998|배가본드",
+      "b": "MANGA|2008|바쿠만",
+      "grade": "unverified"
+    },
+    {
+      "id": "3cfb4f294a32c589",
+      "a": "MANGA|1998|히카루의 바둑",
+      "b": "MANGA|2003|데스노트",
+      "grade": "partial"
+    },
+    {
+      "id": "cd7bd6e309b554bd",
+      "a": "MANGA|2003|데스노트",
+      "b": "MANGA|2007|3월의 라이온",
+      "grade": "partial"
+    },
+    {
+      "id": "56b9ed35d262b9c7",
+      "a": "MANGA|2003|데스노트",
+      "b": "MANGA|2011|은수저",
+      "grade": "partial"
+    },
+    {
+      "id": "f976b61b36fc1c86",
+      "a": "ANIME|1985|천사의 알",
+      "b": "MANGA|1985|시티헌터",
+      "grade": "unverified"
+    },
+    {
+      "id": "420d7ccd58770950",
+      "a": "ANIME|1995|공각기동대",
+      "b": "MANGA|1998|히카루의 바둑",
+      "grade": "partial"
+    },
+    {
+      "id": "be755866916135e3",
+      "a": "ANIME|1995|공각기동대",
+      "b": "MANGA|2006|바닷마을 다이어리",
+      "grade": "partial"
+    },
+    {
+      "id": "00f87faaba9e5d31",
+      "a": "ANIME|1995|신세기 에반게리온",
+      "b": "MANGA|1996|도박묵시록 카이지",
+      "grade": "unverified"
+    },
+    {
+      "id": "d50af588041d88dd",
+      "a": "ANIME|1995|신세기 에반게리온",
+      "b": "MANGA|1998|히카루의 바둑",
+      "grade": "partial"
+    },
+    {
+      "id": "2d8d8c314fadf5b9",
+      "a": "ANIME|1997|모노노케 히메",
+      "b": "MANGA|1994|바람의 검심",
+      "grade": "partial"
+    },
+    {
+      "id": "e60ea0a88ceb8a52",
+      "a": "ANIME|1998|Serial Experiments Lain",
+      "b": "MANGA|1999|나루토",
+      "grade": "unverified"
+    },
+    {
+      "id": "ce7eed2d84cad2bc",
+      "a": "ANIME|2009|강철의 연금술사 BROTHERHOOD",
+      "b": "MANGA|1996|도박묵시록 카이지",
+      "grade": "unverified"
+    },
+    {
+      "id": "c90c75af2a6f7986",
+      "a": "ANIME|2009|레드라인",
+      "b": "MANGA|1999|플라네테스",
+      "grade": "partial"
+    },
+    {
+      "id": "cb0d886235c92bfe",
+      "a": "ANIME|2014|기생수",
+      "b": "MANGA|1985|시티헌터",
+      "grade": "partial"
+    },
+    {
+      "id": "7114054dca9a1ecc",
+      "a": "ANIME|2014|기생수",
+      "b": "MANGA|1988|마스터 키튼",
+      "grade": "unverified"
+    },
+    {
+      "id": "159aeeed020804cd",
+      "a": "ANIME|2014|기생수",
+      "b": "MANGA|1990|유유백서",
+      "grade": "partial"
+    },
+    {
+      "id": "2ffb3906828a7805",
+      "a": "ANIME|2014|기생수",
+      "b": "MANGA|2011|은수저",
+      "grade": "unverified"
+    },
+    {
+      "id": "82c25244ef3e20e2",
+      "a": "MANGA|1990|유유백서",
+      "b": "MANGA|1996|도박묵시록 카이지",
+      "grade": "unverified"
+    },
+    {
+      "id": "9d0c3b35515e6dda",
+      "a": "MANGA|1994|명탐정 코난",
+      "b": "MANGA|2003|플루토",
+      "grade": "partial"
+    },
+    {
+      "id": "5167da33a807915c",
+      "a": "MANGA|1994|바람의 검심",
+      "b": "MANGA|2003|데스노트",
+      "grade": "partial"
+    },
+    {
+      "id": "a9393be5b7d57d71",
+      "a": "MANGA|1996|도박묵시록 카이지",
+      "b": "MANGA|2003|플루토",
+      "grade": "partial"
+    },
+    {
+      "id": "341655136c55ac9a",
+      "a": "MANGA|1998|피아노의 숲",
+      "b": "MANGA|2003|플루토",
+      "grade": "partial"
+    },
+    {
+      "id": "cb848afdb6514279",
+      "a": "MANGA|1999|나루토",
+      "b": "MANGA|2001|강철의 연금술사",
+      "grade": "unverified"
+    },
+    {
+      "id": "a180da051c933b75",
+      "a": "MANGA|2000|NANA",
+      "b": "MANGA|2008|바쿠만",
+      "grade": "unverified"
+    },
+    {
+      "id": "05af7bb92ff68727",
+      "a": "MANGA|2001|강철의 연금술사",
+      "b": "MANGA|2011|은수저",
+      "grade": "unverified"
+    },
+    {
+      "id": "1b191a7789e9e4e9",
+      "a": "MANGA|2003|플루토",
+      "b": "MANGA|2007|3월의 라이온",
+      "grade": "strict"
+    },
+    {
+      "id": "e08e09c01bc3d1c3",
+      "a": "MANGA|2003|플루토",
+      "b": "MANGA|2012|하이큐!!",
+      "grade": "partial"
+    },
+    {
+      "id": "7ff19732efade557",
+      "a": "MANGA|2005|빈란드 사가",
+      "b": "MANGA|2007|우주형제",
+      "grade": "unverified"
+    },
+    {
+      "id": "72216a4a692865e1",
+      "a": "BOOK|1925|위대한 개츠비",
+      "b": "FILM|2004|이터널 선샤인",
+      "grade": "partial"
+    },
+    {
+      "id": "c46b2dbf8f55cca4",
+      "a": "BOOK|1847|제인 에어",
+      "b": "FILM|2019|어스",
+      "grade": "partial"
+    },
+    {
+      "id": "d43d87f1d287b78f",
+      "a": "BOOK|1851|모비 딕",
+      "b": "GAME|2022|SIGNALIS",
+      "grade": "partial"
+    },
+    {
+      "id": "5590237deeb798d8",
+      "a": "BOOK|1868|작은 아씨들",
+      "b": "BOOK|1952|노인과 바다",
+      "grade": "partial"
+    },
+    {
+      "id": "a7eb9fc025481b6b",
+      "a": "BOOK|1868|작은 아씨들",
+      "b": "FILM|2002|피아니스트",
+      "grade": "unverified"
+    },
+    {
+      "id": "5ca4b8e51da3876f",
+      "a": "BOOK|1897|드라큘라",
+      "b": "FILM|2004|이터널 선샤인",
+      "grade": "partial"
+    },
+    {
+      "id": "fcde65052fcac927",
+      "a": "BOOK|1898|나사의 회전",
+      "b": "GAME|2022|SIGNALIS",
+      "grade": "partial"
+    },
+    {
+      "id": "efdc948a955bffa0",
+      "a": "BOOK|1900|오즈의 마법사",
+      "b": "FILM|2004|이터널 선샤인",
+      "grade": "partial"
+    },
+    {
+      "id": "e9e2f96b72cc23d3",
+      "a": "BOOK|1962|이반 데니소비치의 하루",
+      "b": "FILM|2006|괴물",
+      "grade": "partial"
+    },
+    {
+      "id": "eb7678114482f629",
+      "a": "BOOK|1847|제인 에어",
+      "b": "BOOK|1987|빌러비드",
+      "grade": "partial"
+    },
+    {
+      "id": "5635bb3c1b6a681d",
+      "a": "BOOK|1868|작은 아씨들",
+      "b": "BOOK|1962|이반 데니소비치의 하루",
+      "grade": "partial"
+    },
+    {
+      "id": "b59e7cd1ce215c01",
+      "a": "BOOK|1868|작은 아씨들",
+      "b": "BOOK|1969|어둠의 왼손",
+      "grade": "partial"
+    },
+    {
+      "id": "58d358d99ad7efcd",
+      "a": "BOOK|1868|작은 아씨들",
+      "b": "FILM|2013|Her",
+      "grade": "unverified"
+    },
+    {
+      "id": "8d6684344064a87c",
+      "a": "BOOK|1879|인형의 집",
+      "b": "FILM|2004|이터널 선샤인",
+      "grade": "partial"
+    },
+    {
+      "id": "fe9ad246c76e7550",
+      "a": "BOOK|1890|도리언 그레이의 초상",
+      "b": "FILM|2019|어스",
+      "grade": "partial"
+    },
+    {
+      "id": "8e260acaddf8c146",
+      "a": "BOOK|1897|드라큘라",
+      "b": "FILM|1968|2001 스페이스 오디세이",
+      "grade": "partial"
+    },
+    {
+      "id": "9f41dad4d3e360f2",
+      "a": "BOOK|1898|나사의 회전",
+      "b": "BOOK|1952|노인과 바다",
+      "grade": "partial"
+    },
+    {
+      "id": "d2092fe893b3996a",
+      "a": "BOOK|1900|오즈의 마법사",
+      "b": "BOOK|1969|어둠의 왼손",
+      "grade": "partial"
+    },
+    {
+      "id": "3f2d73580ae600f4",
+      "a": "BOOK|1925|위대한 개츠비",
+      "b": "BOOK|1948|설국",
+      "grade": "partial"
+    },
+    {
+      "id": "5b9affb526bbbd07",
+      "a": "BOOK|1925|위대한 개츠비",
+      "b": "BOOK|1989|남아 있는 나날",
+      "grade": "partial"
+    },
+    {
+      "id": "9f629320f339a6bf",
+      "a": "BOOK|1925|위대한 개츠비",
+      "b": "FILM|2019|타오르는 여인의 초상",
+      "grade": "partial"
+    },
+    {
+      "id": "17b08aa2ebeda07b",
+      "a": "ANIME|2001|센과 치히로의 행방불명",
+      "b": "ANIME|2006|데스노트",
+      "grade": "unverified"
+    },
+    {
+      "id": "83a476e974ae9030",
+      "a": "ANIME|1989|마녀 배달부 키키",
+      "b": "ANIME|2001|센과 치히로의 행방불명",
+      "grade": "unverified"
+    },
+    {
+      "id": "68102dabfea14f3e",
+      "a": "ANIME|1997|소녀혁명 우테나",
+      "b": "BOOK|1890|도리언 그레이의 초상",
+      "grade": "partial"
+    },
+    {
+      "id": "ff8928f95d424ce4",
+      "a": "ANIME|2001|센과 치히로의 행방불명",
+      "b": "ANIME|2003|도쿄 갓파더즈",
+      "grade": "unverified"
+    },
+    {
+      "id": "c1f98cf565c812b0",
+      "a": "ANIME|2001|센과 치히로의 행방불명",
+      "b": "BOOK|1865|이상한 나라의 앨리스",
+      "grade": "partial"
+    },
+    {
+      "id": "795e9e0b554ca42b",
+      "a": "ANIME|2002|하이바네 연맹",
+      "b": "BOOK|1879|인형의 집",
+      "grade": "partial"
+    },
+    {
+      "id": "3da3e7ef7bf86f5c",
+      "a": "BOOK|1878|안나 카레니나",
+      "b": "MANGA|2003|플루토",
+      "grade": "partial"
+    },
+    {
+      "id": "7bb57993c108a483",
+      "a": "BOOK|1961|솔라리스",
+      "b": "MANGA|2007|우주형제",
+      "grade": "partial"
+    },
+    {
+      "id": "841a6eea6bd8ca36",
+      "a": "ANIME|1984|바람계곡의 나우시카",
+      "b": "ANIME|2001|센과 치히로의 행방불명",
+      "grade": "strict"
+    },
+    {
+      "id": "2e4bc3940839a546",
+      "a": "ANIME|1997|소녀혁명 우테나",
+      "b": "BOOK|1962|이반 데니소비치의 하루",
+      "grade": "partial"
+    },
+    {
+      "id": "da693e30d782244a",
+      "a": "ANIME|1997|퍼펙트 블루",
+      "b": "BOOK|1897|드라큘라",
+      "grade": "partial"
+    },
+    {
+      "id": "0e24c1732b8475c3",
+      "a": "ANIME|1998|Serial Experiments Lain",
+      "b": "BOOK|1878|안나 카레니나",
+      "grade": "partial"
+    },
+    {
+      "id": "900144c7375ce749",
+      "a": "ANIME|2001|센과 치히로의 행방불명",
+      "b": "ANIME|2013|공각기동대 ARISE",
+      "grade": "partial"
+    },
+    {
+      "id": "ff8fc84dd5a3b016",
+      "a": "ANIME|2001|센과 치히로의 행방불명",
+      "b": "BOOK|1847|제인 에어",
+      "grade": "partial"
+    },
+    {
+      "id": "c6363045f38a944e",
+      "a": "ANIME|2001|센과 치히로의 행방불명",
+      "b": "BOOK|1879|인형의 집",
+      "grade": "partial"
+    },
+    {
+      "id": "0a9b6ea04b61d4f4",
+      "a": "ANIME|2001|센과 치히로의 행방불명",
+      "b": "BOOK|1967|백년의 고독",
+      "grade": "partial"
+    },
+    {
+      "id": "ef4b654b9a952835",
+      "a": "ANIME|2001|센과 치히로의 행방불명",
+      "b": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+      "grade": "partial"
+    },
+    {
+      "id": "99908f32d41313c5",
+      "a": "ANIME|2001|센과 치히로의 행방불명",
+      "b": "BOOK|1985|시녀 이야기",
+      "grade": "partial"
+    },
+    {
+      "id": "1ff09c85cf952902",
+      "a": "ANIME|2001|센과 치히로의 행방불명",
+      "b": "BOOK|1987|빌러비드",
+      "grade": "partial"
+    },
+    {
+      "id": "0c1a5d3bba5201a5",
+      "a": "ANIME|2001|센과 치히로의 행방불명",
+      "b": "BOOK|1989|남아 있는 나날",
+      "grade": "partial"
+    },
+    {
+      "id": "d51ff5324b8ed682",
+      "a": "ANIME|2001|센과 치히로의 행방불명",
+      "b": "BOOK|2005|나를 보내지 마",
+      "grade": "partial"
+    },
+    {
+      "id": "0fd3dc3792bf7aa0",
+      "a": "ANIME|2001|센과 치히로의 행방불명",
+      "b": "BOOK|2015|앵무새 죽이기",
+      "grade": "partial"
+    },
+    {
+      "id": "ae699c1ff225fcb5",
+      "a": "ANIME|2001|센과 치히로의 행방불명",
+      "b": "BOOK|2017|파친코",
+      "grade": "partial"
+    },
+    {
+      "id": "136d0e893beeb64f",
+      "a": "ANIME|2001|센과 치히로의 행방불명",
+      "b": "BOOK|2020|변신·단식 광대",
+      "grade": "partial"
+    },
+    {
+      "id": "15111bc7bfb30746",
+      "a": "ANIME|2006|시간을 달리는 소녀",
+      "b": "BOOK|1890|도리언 그레이의 초상",
+      "grade": "partial"
+    },
+    {
+      "id": "616557bd7154b65f",
+      "a": "ANIME|2010|다다미 넉 장 반 세계일주",
+      "b": "BOOK|1851|모비 딕",
+      "grade": "partial"
+    },
+    {
+      "id": "abe1a715e3e24199",
+      "a": "ANIME|2021|서니 보이",
+      "b": "BOOK|1900|오즈의 마법사",
+      "grade": "partial"
+    },
+    {
+      "id": "06ac14842c0e7ec9",
+      "a": "BOOK|1818|프랑켄슈타인",
+      "b": "MANGA|1999|플라네테스",
+      "grade": "partial"
+    },
+    {
+      "id": "1905971faefb4656",
+      "a": "BOOK|1851|모비 딕",
+      "b": "MANGA|1954|불새",
+      "grade": "partial"
+    },
+    {
+      "id": "029c73ce8fbbfe7a",
+      "a": "BOOK|1878|안나 카레니나",
+      "b": "MANGA|2003|데스노트",
+      "grade": "partial"
+    },
+    {
+      "id": "5d391db461025ef0",
+      "a": "BOOK|1898|나사의 회전",
+      "b": "TV|2021|오징어 게임",
+      "grade": "partial"
+    },
+    {
+      "id": "28ea063208902f7d",
+      "a": "FILM|2000|화양연화",
+      "b": "MANGA|1985|시티헌터",
+      "grade": "unverified"
+    },
+    {
+      "id": "cda722316eda3543",
+      "a": "FILM|2016|컨택트",
+      "b": "MANGA|1999|플라네테스",
+      "grade": "unverified"
+    },
+    {
+      "id": "f42007ec4314d545",
+      "a": "FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+      "b": "MANGA|2006|바닷마을 다이어리",
+      "grade": "unverified"
+    },
+    {
+      "id": "d2ca326ad0e1d12c",
+      "a": "FILM|1966|퍼소나",
+      "b": "MANGA|2007|3월의 라이온",
+      "grade": "partial"
+    },
+    {
+      "id": "fa6dad657fbe88c1",
+      "a": "FILM|1966|퍼소나",
+      "b": "MANGA|2008|바쿠만",
+      "grade": "unverified"
+    },
+    {
+      "id": "75d6cbcfeea24c89",
+      "a": "FILM|1972|대부",
+      "b": "MANGA|2006|바닷마을 다이어리",
+      "grade": "unverified"
+    },
+    {
+      "id": "6b04c32bce868998",
+      "a": "FILM|1972|솔라리스",
+      "b": "MANGA|1981|터치",
+      "grade": "partial"
+    },
+    {
+      "id": "73f57e150cce1ca8",
+      "a": "FILM|2000|화양연화",
+      "b": "MANGA|1981|터치",
+      "grade": "partial"
+    },
+    {
+      "id": "b35684ddbd114c5b",
+      "a": "FILM|2010|인셉션",
+      "b": "MANGA|2020|장송의 프리렌",
+      "grade": "partial"
+    },
+    {
+      "id": "489b3002c86db3db",
+      "a": "FILM|2011|멜랑콜리아",
+      "b": "MANGA|2007|우주형제",
+      "grade": "unverified"
+    },
+    {
+      "id": "a3abe14da5d32ebb",
+      "a": "FILM|2013|Her",
+      "b": "MANGA|1988|마스터 키튼",
+      "grade": "unverified"
+    },
+    {
+      "id": "25dce5bc7bc398d0",
+      "a": "FILM|2013|Her",
+      "b": "MANGA|1998|피아노의 숲",
+      "grade": "unverified"
+    },
+    {
+      "id": "49b3eebb0b5b6162",
+      "a": "FILM|2014|위플래쉬",
+      "b": "MANGA|1994|명탐정 코난",
+      "grade": "unverified"
+    },
+    {
+      "id": "81da11b478c21e5f",
+      "a": "FILM|2016|컨택트",
+      "b": "MANGA|2020|장송의 프리렌",
+      "grade": "partial"
+    },
+    {
+      "id": "edd9634343790376",
+      "a": "FILM|2019|작은 아씨들",
+      "b": "MANGA|2020|장송의 프리렌",
+      "grade": "partial"
+    }
+  ],
+  "unreviewedPairIds": [],
+  "validationIssues": [],
+  "sourceUrls": [
+    "https://3lion-anime.com/sp/special/interview/vol02/?p=2",
+    "https://about.netflix.com/en/news/behind-the-scenes-inside-the-immersive-universe-of-parasyte-the-grey",
+    "https://about.netflix.com/en/news/little-women-premieres-september",
+    "https://academic.oup.com/liverpool-scholarship-online/book/37940/chapter-abstract/332454508",
+    "https://adpocket.shogakukan.co.jp/mangaplanning/detail/470ece82662f34902283de3bedcaf43b83c8c0168ed532ae386e9f6bf6b48879/",
+    "https://aiptcomics.com/2020/05/05/haikyu-manga-furudate-viz-volleyball/",
+    "https://alanparker.com/film/mississippi-burning/",
+    "https://alanparker.com/film/mississippi-burning/making",
+    "https://anilist.co/manga/30003/20th-Century-Boys",
+    "https://animeanime.jp/article/2016/08/30/30246.html",
+    "https://animestore.docomo.ne.jp/animestore/ci_pc?partId=10693001&workId=10693",
+    "https://animesuperhero.com/toonzone-mcm-london-comic-con-october-2013-interview-wit-studio/",
+    "https://archive.kodansha.us/2016/11/02/creator-interview-hitoshi-iwaaki-parasyte/index.html",
+    "https://archive.kodansha.us/2019/08/06/10-years-kodansha-august-vinland-saga/index.html",
+    "https://ascii.jp/elem/000/000/449/449024/1/",
+    "https://asianbeat.com/en/icon/n09060103.html",
+    "https://assets.scriptslug.com/live/pdf/scripts/when-harry-met-sally-1989.pdf?v=1729115061",
+    "https://bfidatadigipres.github.io/pdf/2022-05-02-princess-mononoke.pdf#page=1",
+    "https://blog.alltheanime.com/blue-giant-yuzuru-tachikawa-interview/",
+    "https://blog.playstation.com/?p=366753",
+    "https://bluecatscreenplay.com/wp-content/uploads/2024/03/Eternal-Sunshine-of-the-Spotless-Mind-Script.pdf",
+    "https://bluegiant-movie.jp/productionnote.html",
+    "https://books.google.com/books/about/%EB%B3%B4%EB%AC%BC%EC%84%AC.html?id=7IAaCgAAQBAJ",
+    "https://books.google.com/books?id=7IAaCgAAQBAJ",
+    "https://books.google.com/books?id=Bo7VDwAAQBAJ",
+    "https://books.google.com/books?id=FG98DwAAQBAJ",
+    "https://books.google.com/books?id=L8rcswEACAAJ",
+    "https://books.google.com/books?id=cleFzgEACAAJ",
+    "https://britishcinematographer.co.uk/emmanuel-lubezki-amc-asc-the-tree-of-life/",
+    "https://britishcinematographer.co.uk/matthew-libatique-asc-black-swan/",
+    "https://catalog.afi.com/Catalog/moviedetails/52788",
+    "https://catalog.afi.com/Catalog/moviedetails/58353",
+    "https://catalog.afi.com/Film/54022-THE-GREATGATSBY",
+    "https://catalog.afi.com/Film/54370-ETERNAL-SUNSHINE-OF-THE-SPOTLESS-MIND",
+    "https://catalog.afi.com/Film/66179-BLACK-SWAN",
+    "https://catalog.afi.com/Film/67647-DUNE?cxt=filmography",
+    "https://catalog.afi.com/Film/712-JANE-EYRE",
+    "https://catalog.coamix.co.jp/cityhunter/",
+    "https://cdn-media.festival-cannes.com/film_film/0002/55/e8d332f4e7f36e27bedfdfe126a0f53278db1800.pdf",
+    "https://cdn-media.festival-cannes.com/film_film/0002/55/e8d332f4e7f36e27bedfdfe126a0f53278db1800.pdf#page=8",
+    "https://cgworld.jp/feature/201710-cgw231T2-houseki-3.html",
+    "https://cinema.eiga.com/news/20160224/20/",
+    "https://cinephiliabeyond.org/mulholland-drive/",
+    "https://comic-days.com/blog/entry/issiki_piano",
+    "https://comicbook.com/marvel/news/avengers-endgame-vfx-interview-matt-aitken-weta-digital/",
+    "https://creativecow.net/extended-family-cinematographer-yasu-tanida-reflects-on-his-time-behind-the-camera-for-all-six-seasons-of-this-is-us/",
+    "https://dictionary.sanseido-publ.co.jp/wordpress/wp-content/themes/dictionaryandbeyond/pdf/ssd16248.pdf#page=5",
+    "https://dora-world.com/sp/tencomi_detective/tencomi_book/tencomi_book_vol001.html",
+    "https://e-comi.shogakukan.co.jp/books/091895850000d0000000",
+    "https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000003083343",
+    "https://emanuellevy.com/interviews/perfect-days/",
+    "https://en.cloverworks.co.jp/works/soraao/",
+    "https://en.friday.news/article/47443",
+    "https://en.wikisource.org/wiki/Lippincott%27s_Monthly_Magazine/Volume_46/July_1890/The_Picture_of_Dorian_Gray/Chapter_5",
+    "https://en.wikisource.org/wiki/The_Turn_of_the_Screw",
+    "https://etc.usf.edu/lit2go/36/little-women/409/part-1-chapter-2-a-merry-christmas/",
+    "https://filmcolors.org/galleries/stalker-1979/",
+    "https://filmmakermagazine.com/107761-theres-something-to-be-said-for-eliminating-bariables-and-keeping-things-simplistic-dp-mike-gioulakis-on-the-doppelgangers-of-us/",
+    "https://filmmakermagazine.com/117831-kept-in-sync-paul-rogers-on-editing-everything-everywhere-all-at-once/",
+    "https://filmmakermagazine.com/1273-milos-forman-goyas-ghosts/",
+    "https://filmmakermagazine.com/95741-managing-rubble-and-the-degradation-of-the-building-ben-wheatley-on-high-rise/",
+    "https://flex.flinders.edu.au/file/da389eab-4231-42d3-84c8-e4c30047c9c6/1/CARTER%20860201%20thesis%20May%202024%20library%20copy.pdf#page=150",
+    "https://flowers.shogakukan.co.jp/work/317/",
+    "https://freshairarchive.org/segments/fresh-air-remembers-cinematographer-gordon-willis",
+    "https://frieren-anime.jp/news/929/",
+    "https://frontrowfeatures.com/features-category-of-interviews-and-spotlights/film-features/anderson-creates-grand-budapest-hotel-7118.html",
+    "https://fullfrontal.moe/2000-lightyears-into-sonny-boy-interview-with-shingo-natsume/",
+    "https://fullfrontal.moe/tetsuro-araki/",
+    "https://future-boy-conan.com/about/",
+    "https://gkids.com/films/5-centimeters-per-second/",
+    "https://gkids.com/films/adolescence-of-utena/",
+    "https://gkids.com/films/angels-egg/",
+    "https://gkids.com/films/perfect-blue/",
+    "https://gkids.com/films/your-name/",
+    "https://gwern.net/doc/anime/eva/tv/1996-newtype-anno-interview",
+    "https://hdproguide.com/melancholia-cinematographer-manuel-alberto-claro-on-available-light-vfx-and-handheld/",
+    "https://iamfilm.org/press/iamchristophernolan",
+    "https://ieas-szeged.hu/downtherabbithole/wp-content/uploads/2018/02/Ursula-K.-Le-Guin-The-Left-Hand-of-Darkness.pdf#page=294",
+    "https://ieas-szeged.hu/downtherabbithole/wp-content/uploads/2020/02/Ishiguro-Kazuo-Never-Let-Me-Go-2012-Vintage.pdf#page=222",
+    "https://ijs.snu.ac.kr/en/publications/seoul_journal_of_japanese_studies?articleidx=558&mode=download#page=6",
+    "https://images.darkhorse.com/common/salestools/catalogs/DH_Manga_Guide.pdf#page=7",
+    "https://imrc.jp/images/upload/lecture/data/08GIESA_MEINRENKEN_Cologne.pdf#page=10",
+    "https://j-mediaarts-festival.bunka.go.jp/en/award/single/the-tatami-galaxy/",
+    "https://jeunepublic.veocinemas.fr/wp-content/uploads/2021/03/BetesSudSauvage.pdf#page=66",
+    "https://jfdb.jp/en/title/651",
+    "https://jinji.shogakukan.co.jp//project/06/",
+    "https://jmaf-promote.soulmatesinteractive.jp/manga2021/images/feature/select_3.jpg",
+    "https://jpellegrino.com/teaching/ENGL5570/Spring2022/The%20English%20Major%27s%20Cheat%20Sheet%20for%20Reading%20Comics%20and%20Graphic%20Novels.pdf#page=66",
+    "https://kadokawa-animation.jp/lineup/steinsgate-movie",
+    "https://kadokawa-animation.jp/lineup/steinsgate0-anime",
+    "https://kirstengroot.com/wp-content/uploads/2023/05/Het-narcisme-van-Light-Yagami_Kirsten-Groot.pdf#page=7",
+    "https://kmanga.kodansha.com/title/10215/episode/323180",
+    "https://kmanga.kodansha.com/title/10498/episode/347760",
+    "https://kodansha.us/series/chihayafuru/volume-12/",
+    "https://kodansha.us/series/forest-of-piano/",
+    "https://kodansha.us/series/parasyte/",
+    "https://kodansha.us/series/space-brothers/",
+    "https://kodansha.us/series/vinland-saga/",
+    "https://kodansha.us/wp-content/uploads/2026/10/60th-Parasyte-01-5-3-1-scaled.png",
+    "https://kodansha.us/wp-content/uploads/2026/10/60th-Parasyte-02-5-3-scaled.png",
+    "https://lettrines.net/dotclear/public/Docs_1ere_M_Danset/Oral_-_Descriptif_-_conseils_-_questions/Descriptif_def/1e-Descriptif-portrait-NB-2014-2015-Textes-eleve.pdf#page=9",
+    "https://logoilibrary.com/wp-content/uploads/2020/05/Dune-Chronicles-volume-1-Frank-Herbert-Dune-40th-Anniversary-Edition-Ace-Trade-2005.pdf#page=366",
+    "https://lup.lub.lu.se/luur/download?fileOId=1604727&func=downloadFile&recordOId=1604700#page=33",
+    "https://m.kukinews.com/article/view/kuk202210200167",
+    "https://m.yes24.com/goods/detail/109763224",
+    "https://m.yes24.com/goods/detail/3934061",
+    "https://madhouse.co.jp/english/works/movie_redline/",
+    "https://madhouse.co.jp/special2/chihayafuru/02.html",
+    "https://madhouse.co.jp/works/tv_masterkeaton/",
+    "https://magazine.jp.square-enix.com/gangan/introduction/hagaren/",
+    "https://mande.net/btl/awards/contender-portfolios/the-heartbeat-of-whiplash/",
+    "https://mande.net/btl/commentary/director-series/director-series-thomas-tykwer-perfume",
+    "https://mantan-web.jp/article/20160430dog00m200027000c.html",
+    "https://maximumfun.org/transcripts/switchblade-sisters/transcript-switchblade-sisters-ep-137-gattaca-with-twilight-and-thirteen-director-catherine-hardwicke/",
+    "https://mediaarts-db.artmuseums.go.jp/id/M212492",
+    "https://mediag.bunka.go.jp/article/article-11898/",
+    "https://milosforman.com/en/movies/amadeus",
+    "https://minumsa.minumsa.com/book/96/?view=reader",
+    "https://morning.kodansha.co.jp/c/uchukyodai.html",
+    "https://morning.kodansha.co.jp/news/5781.html",
+    "https://mubi.com/en/notebook/posts/magical-mystery-tour-tarsem-on-the-fall",
+    "https://nek.istanbul.edu.tr/ekos/TEZ/43372.pdf#page=165",
+    "https://news.mynavi.jp/article/20131208-madoka/3",
+    "https://nofilmschool.com/2014/01/how-cinematographer-hoyte-van-hoytema-made-her-beautiful",
+    "https://nofilmschool.com/2015/11/understanding-value-shooting-celluloid-with-carol-dp-ed-lachman",
+    "https://note.com/logirl/n/n76029beddb25?hl=en",
+    "https://note.com/madoka_magica/n/na9738d2c8ac5?hl=en",
+    "https://ojs.unikom.ac.id/index.php/injuchum/article/download/16143/5073#page=5",
+    "https://online.aniplex.co.jp/itemVaBhWPnG.html",
+    "https://openaccess.city.ac.uk/id/eprint/3082/1/The_Comics_Grid_Year_One_singlePage_.pdf#page=258",
+    "https://opus.bibliothek.uni-augsburg.de/opus4/frontdoor/deliver/index/docId/110484/file/Genck_Diss.pdf#page=105",
+    "https://orca.cardiff.ac.uk/id/eprint/47272/1/PRobertsPhDThesis.pdf#page=49",
+    "https://otonanswer.jp/post/12009/2/",
+    "https://oulurepo.oulu.fi/bitstream/10024/56744/1/nbnfioulu-202506094250.pdf#page=26",
+    "https://penguinrandomhousehighereducation.com/book/?isbn=9780143129400",
+    "https://penguinrandomhousehighereducation.com/book/?isbn=9780345404473",
+    "https://penguinrandomhousehighereducation.com/book/?isbn=9780345444059",
+    "https://penguinrandomhousehighereducation.com/book/?isbn=9780375704024",
+    "https://penguinrandomhousehighereducation.com/book/?isbn=9780679420262",
+    "https://post.tv-asahi.co.jp/post-82543/",
+    "https://prhcomics.com/wp-content/uploads/2026/06/2026_July_PRH-DarkHorse-Catalog.pdf#page=37",
+    "https://production-ig.co.jp/works/kokaku-a",
+    "https://rialtopictures.com/catalogue/the-pianist",
+    "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+    "https://s3.amazonaws.com/cdn.filmtrackonline.com/mongrelmedia/starcm_vault_root/images%2Ffiles%2F44%2F44a22964-f0a2-44f4-a662-ae06a637d2bb.pdf#page=4",
+    "https://s3.amazonaws.com/files.commons.gc.cuny.edu/wp-content/blogs.dir/24122/files/2023/08/Toni-Morrison-Beloved.pdf",
+    "https://screenanarchy.com/2006/07/k-film-spotlight-bong-joon-ho-talks-the-host.html",
+    "https://screenanarchy.com/2006/10/paprika-interview-with-satoshi-kon.html",
+    "https://screencraft.org/wp-content/uploads/2014/11/Magic-In-The-Moonlight-Notes.pdf#page=12",
+    "https://secure.eiga.com/movie/54769/interview/",
+    "https://shingeki.tv/movie_chronicle/introduction/",
+    "https://shinseiki.blog/2024/04/07/saito-hata-interview-frieren/",
+    "https://shogakukan-comic.jp/book?isbn=9784098607785",
+    "https://shogakukan-comic.jp/book?jdcn=091895850000d0000000",
+    "https://shonenjumpplus.com/episode/3269754496638370192",
+    "https://shueisha.online/articles/-/4466?page=1",
+    "https://sites.prh.com/dune/read-an-excerpt",
+    "https://staging.ascmag.com/articles/forget-me-not-eternal-sunshine-of-the-spotless-mind",
+    "https://static.bafta.org/uploads_pre_202411/transcripts/baftaalifeinpictureschristophernolan.pdf#page=8",
+    "https://store.gkids.com/collections/gkids-collection/products/tokyo-godfathers",
+    "https://store.gkids.com/products/princess-mononoke",
+    "https://stories.sydneyoperahouse.com/stage-direction-in-the-mood-for-love/",
+    "https://tezukaosamu.net/en/manga/393.html",
+    "https://thatshelf.com/park-chan-wook-interview-playing-with-perspective-and-genre-in-the-handmaiden/",
+    "https://theasc.com/article/arrival-cinematography-bradford-young/",
+    "https://theasc.com/article/blade-runner-cronenweths-photography/",
+    "https://theasc.com/article/blade-runner-set-design/",
+    "https://theasc.com/article/deakins-blade-runner-2049/",
+    "https://theasc.com/article/dream-thieves-wally-pfister-asc-and-christopher-nolan-on-inception/",
+    "https://theasc.com/article/film-forward/",
+    "https://theasc.com/article/flashback-the-shawshank-redemption/",
+    "https://theasc.com/article/uncanny-valley-blade-runner-2049/",
+    "https://theasc.com/post/historical-2/pans-labyrinth-cinematography-navarro/",
+    "https://theasc.com/post/the-film-book/gordon-willis-tribute-the-godfather/",
+    "https://theasc.com/video/clubhouse-conversations-everything-everywhere-all-at-once/",
+    "https://thebookerprizes.com/the-booker-library/features/the-booker-prize-podcast-episode-2-the-vegetarian-by-han-kang",
+    "https://theghostintheshell.jp/en/feature/interview02_1",
+    "https://theghostintheshell.jp/en/feature/interview02_2",
+    "https://theghostintheshell.jp/en/feature/shirowmasamune-ex-report",
+    "https://theghostintheshell.jp/en/introduction/article/about-ghost-in-the-shell",
+    "https://theghostintheshell.jp/en/introduction/article/ghost-in-the-shell-arise",
+    "https://theghostintheshell.jp/feature/interview02_3",
+    "https://theghostintheshell.jp/feature/interview08_2",
+    "https://theghostintheshell.jp/introduction/article/about-ghost-in-the-shell",
+    "https://theghostintheshell.jp/series/arise",
+    "https://thespaces.com/parasite-set-design-lee-ha-jun/",
+    "https://time.com/4677598/arrival-oscar-cinematography/",
+    "https://tygertale.com/2021/04/15/the-rock-from-the-sky-interview-with-jon-klassen/",
+    "https://undertheradarmag.com/interviews/stoker/",
+    "https://vfxblog.com/2017/04/07/director-interview-rupert-sanders-on-ghost-in-the-shell/",
+    "https://vfxblog.com/2017/10/25/what-happens-in-vegas/",
+    "https://videosalon.jp/report/editor_real_hogaki1/",
+    "https://wolfsonhighvisualarts.weebly.com/uploads/4/7/2/7/4727076/cartooning.pdf#page=7",
+    "https://www.20thcenturystudios.com/movies/when-harry-met-sally",
+    "https://www.4gamer.net/games/999/G999905/20180905022/",
+    "https://www.abc.net.au/news/2019-04-06/us-jordan-peele-film-uses-costume-design-to-telegraph-its-themes/10952464",
+    "https://www.afi.com/news/spotlight-on-everything-everywhere-all-at-once-filmmakers-zoe-mao-and-aashish-dmello/",
+    "https://www.aiccine.com/interview/daniele-massaccesi-aic-imago-interview-on-the-matrix-25th-anniversary/",
+    "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=14233046",
+    "https://www.animatetimes.com/news/details.php?id=1508554306",
+    "https://www.animatetimes.com/news/details.php?id=1774239961",
+    "https://www.anothermag.com/design-living/14529/charlotte-wells-aftersun-interview-paul-mescal",
+    "https://www.aozora.gr.jp/cards/000035/files/301_14912.html",
+    "https://www.architecturaldigest.com/story/bong-joon-ho-parasite-movie-set-design-interview",
+    "https://www.architecturaldigest.com/story/squid-game-production-designer-shares-story-art-references",
+    "https://www.arri.com/news-en/-moonlight-dp-james-laxton-creates-poetic-look-on-alexa",
+    "https://www.arri.com/news-en/arri-behind-the-cinematography-of-drive-my-car",
+    "https://www.arri.com/news-en/emmanuel-lubezki-asc-amc-on-birdman-",
+    "https://www.artdigiland.com/blog/2022/1/31/on-the-hunt-for-beauty-conversation-with-manuel-alberto-claro",
+    "https://www.artofvfx.com/avengers-endgame-matt-aitken-vfx-supervisor-sidney-kombo-kintombo-animation-supervisor-gerardo-aguilera-fx-supervisor-weta-digital/",
+    "https://www.awn.com/animationworld/girl-who-leapt-through-time-interview-director-mamoru-hosoda",
+    "https://www.awn.com/animationworld/udderly-ridiculous-making-barnyard",
+    "https://www.b-ch.com/titles/6111/003",
+    "https://www.beingcharliekaufman.com/documents/Synecdoche%20New%20York_%20The%20Shooting%20Script%20QA.pdf#page=12",
+    "https://www.bfi.org.uk/features/andrei-tarkovsky-stalker-locations",
+    "https://www.bfi.org.uk/features/great-gatsby-robert-redford-mia-farrow",
+    "https://www.bfi.org.uk/film/cefccdb2-b558-5623-9c17-72b4be7bd4c1/2001-a-space-odyssey",
+    "https://www.bfi.org.uk/sight-and-sound/interviews/bong-joon-ho-memories-of-murder-2003-korean-cinema-breakthrough",
+    "https://www.bigakukai.jp/wp-content/uploads/2023/03/2022.pdf#page=31",
+    "https://www.bigakukai.jp/wp-content/uploads/2023/03/2022_03.pdf#page=4",
+    "https://www.bones.co.jp/work/fullmetal-alchemist-shamballa/",
+    "https://www.bramstoker.org/novels/05dracula.html",
+    "https://www.britishlibrary.cn/en/works/charlotte-brontes-jane-eyre/",
+    "https://www.bu.edu/khc/files/2019/01/PACHINKO-excerpt-KHC-1.pdf",
+    "https://www.bunka.go.jp/j-mediaarts-festival/award/single/oddtaxi/index.html",
+    "https://www.cathsfilmforum.com/?page_id=6199",
+    "https://www.cgw.com/Publications/CGW/2003/Volume-26-Issue-12-December-2003-/The-Matrix-Resolution.aspx",
+    "https://www.changbi.com/BookDetail?bookid=1600",
+    "https://www.changbi.com/BookDetail?bookid=3398",
+    "https://www.cineart.nl/download/file/id/547#page=5",
+    "https://www.coamix.co.jp/en/topics/coamix_gallery_2403",
+    "https://www.criterion.com/current/posts/239-solaris-inner-space",
+    "https://www.criterion.com/current/posts/2413",
+    "https://www.criterion.com/current/posts/2413-sight-sound-poll-2012-in-the-mood-for-love",
+    "https://www.criterion.com/current/posts/5917-traveling-across-the-eons-in-the-tree-of-life",
+    "https://www.criterion.com/current/posts/7084-the-brush-behind-the-film-how-painter-h-l-ne-delmaire-created-our-portrait-of-a-lady-on-fire-cover",
+    "https://www.criterion.com/current/posts/7325-world-of-wong-kar-wai-directors-note",
+    "https://www.criterion.com/current/posts/7362-10-things-i-learned-memories-of-murder",
+    "https://www.criterion.com/current/posts/7976-notes-on-in-the-mood-for-love",
+    "https://www.criterion.com/films/226-chungking-express",
+    "https://www.criterion.com/films/28050-mulholland-dr",
+    "https://www.criterion.com/films/284-tokyo-story",
+    "https://www.criterion.com/films/28491-persona",
+    "https://www.crunchyroll.com/ko/series/GR09Z7W7R/blade-runner-black-out-2022",
+    "https://www.cultura.gob.es/dam/jcr%3A0fb719a0-feef-45c8-91b3-1f39f451963c/cien-anos-de-soledad-web.pdf#page=19",
+    "https://www.cunshang.net/book/nor_en/1.html",
+    "https://www.cwfilms.jp/en/products/article/suzume.html",
+    "https://www.dailyscript.com/scripts/Unprocessed/eternal-sunshine-script.pdf#page=34",
+    "https://www.degruyterbrill.com/document/doi/10.1515/9781474437257-013/html",
+    "https://www.denpa.pub/book/march-comes-in-like-a-lion-volume-1",
+    "https://www.dga.org/craft/dgaq/issues/0701-spring-2007/director-profile-guillermo-del-toro",
+    "https://www.dga.org/craft/dgaq/issues/1804-fall-2018/shot-to-remember-little-miss-sunshine",
+    "https://www.dga.org/events/2002/november/solaris",
+    "https://www.fadedpage.com/books/20160545/html.php",
+    "https://www.fdtimes.com/2020/05/17/claire-mathon-afc-portrait-of-a-lady-on-fire/",
+    "https://www.fdtimes.com/wp-content/uploads/2016/01/Ed_Lachman_onCarol-FDTimes.pdf#page=4",
+    "https://www.filmlinc.org/daily/bong-joon-ho-on-family-and-class-in-parasite-collecting-films-and-memories-of-murder/",
+    "https://www.focusfeatures.com/article/a_classic_novel___a_passionate_adaptation__the_production_of__",
+    "https://www.focusfeatures.com/article/a_classic_novel___a_passionate_adaptation__the_production_of__?film=jane_eyre",
+    "https://www.focusfeatures.com/article/eternal-sunshine-of-the-spotless-mind_20th-anniversary",
+    "https://www.focusfeatures.com/article/legacy_eternal-sunshine_13-year-anniversary",
+    "https://www.fondazioneprada.org/project/the-pianist/?lang=en",
+    "https://www.generalistlab.com/wp-content/uploads/2018/07/Milan-Kundera-The-Unbearable-Lightness-of-Being.pdf",
+    "https://www.ghibli.jp/gallery/chihiro003.jpg",
+    "https://www.ghibli.jp/gallery/chihiro008.jpg",
+    "https://www.ghibli.jp/gallery/chihiro011.jpg",
+    "https://www.ghibli.jp/gallery/chihiro042.jpg",
+    "https://www.ghibli.jp/gallery/howl015.jpg",
+    "https://www.ghibli.jp/gallery/laputa015.jpg",
+    "https://www.ghibli.jp/gallery/majo015.jpg",
+    "https://www.ghibli.jp/gallery/mimi030.jpg",
+    "https://www.ghibli.jp/gallery/mononoke015.jpg",
+    "https://www.ghibli.jp/gallery/nausicaa015.jpg",
+    "https://www.ghibli.jp/gallery/totoro015.jpg",
+    "https://www.ghibli.jp/gallery/totoro032.jpg",
+    "https://www.ghibli.jp/works/mononoke/",
+    "https://www.ghibli.jp/works/nausicaa/",
+    "https://www.gigazine.net/gsc_news/en/20231026-pluto-naoki-urasawa-interview",
+    "https://www.gpb.org/news/2021/05/28/legendary-manga-artist-kentaro-miura-creator-of-berserk-has-died",
+    "https://www.grouchoreviews.com/interviews/200",
+    "https://www.gutenberg.org/cache/epub/1260/pg1260-images.html",
+    "https://www.gutenberg.org/cache/epub/1399/pg1399-images.html",
+    "https://www.gutenberg.org/cache/epub/209/pg209-images.html",
+    "https://www.gutenberg.org/cache/epub/2542/pg2542-images.html",
+    "https://www.gutenberg.org/cache/epub/2554/pg2554-images.html",
+    "https://www.gutenberg.org/cache/epub/2701/pg2701-images.html",
+    "https://www.gutenberg.org/cache/epub/345/pg345-images.html",
+    "https://www.gutenberg.org/cache/epub/41445/pg41445-images.html",
+    "https://www.gutenberg.org/cache/epub/514/pg514-images.html",
+    "https://www.gutenberg.org/cache/epub/5200/pg5200-images.html",
+    "https://www.gutenberg.org/cache/epub/55/pg55-images.html",
+    "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
+    "https://www.gutenberg.org/cache/epub/74222/pg74222-images.html",
+    "https://www.gutenberg.org/ebooks/26740",
+    "https://www.gutenberg.org/files/114/114-h/114-h.htm",
+    "https://www.hachettebookgroup.com/titles/min-jin-lee/pachinko/9781455563937/",
+    "https://www.hagaren.jp/about/story.html",
+    "https://www.hagaren.jp/story/01.html",
+    "https://www.hammertonail.com/interviews/wim-wenders/",
+    "https://www.hf.uio.no/is/english/services/virtual-ibsen-centre/on-ibsen-s-work/du/",
+    "https://www.ingmarbergman.se/en/production/persona",
+    "https://www.ingmarbergman.se/verk/persona-jorgen-lindstrom/media/17715",
+    "https://www.inkl.com/news/building-the-parasite-house-how-bong-joon-ho-and-his-team-made-the-year-s-best-set",
+    "https://www.interviewmagazine.com/film/baz-luhrmann",
+    "https://www.intjournal.com/chae-kyoung-sun",
+    "https://www.jef.or.jp/journal/pdf/C-6_0701.pdf#page=1",
+    "https://www.jump-mangasho.com/interview/furudate-sensei-vol5/",
+    "https://www.kadokawa.co.jp/product/312215100000/",
+    "https://www.kadokawa.co.jp/product/video323/",
+    "https://www.khara.co.jp/2019/02/26/karekanobdbox-2/",
+    "https://www.kodak.com/en/motion/blog-post/mother/",
+    "https://www.kodak.com/en/motion/blog-post/past-lives/",
+    "https://www.kodak.com/en/motion/blog-post/ryuto-kondo/",
+    "https://www.kodansha.co.jp/comic/products/0000007603",
+    "https://www.kodansha.co.jp/comic/products/0000046192",
+    "https://www.kpbs.org/news/2018/feb/14/podcast-episode-136-valentine-rapturous-romanticis/",
+    "https://www.latimes.com/archives/la-xpm-2006-dec-29-et-children29-story.html",
+    "https://www.latimes.com/entertainment/movies/moviesnow/la-et-mn-her-spike-jonze-cinematography-20131226-story.html",
+    "https://www.latimes.com/entertainment/movies/moviesnow/la-et-mn-her-spike-jonze-future-costumes-20131223-story.html",
+    "https://www.latimes.com/entertainment/movies/moviesnow/la-et-mn-spike-jonze-her-production-future-johansson-20131224-story.html",
+    "https://www.lawmune.net/o2klain.htm",
+    "https://www.lem.pl/en/works/novels/solaris",
+    "https://www.livedesignonline.com/life-a-fishbowl",
+    "https://www.loc.gov/exhibits/oz/ozsect1",
+    "https://www.loc.gov/item/03032405",
+    "https://www.loc.gov/static/programs/national-film-preservation-board/documents/2001.pdf#page=2",
+    "https://www.lost-in-translation.com/qaPopup.html",
+    "https://www.matrixfans.net/interview-with-bill-pope-director-of-photography-from-the-matrix-1999/",
+    "https://www.matrixfans.net/interview-with-jules-cook-art-director-australia-from-the-matrix-reloaded-and-revolutions-2003/",
+    "https://www.matrixfans.net/interview-with-mark-koivu-special-effects-technician-second-unit-usa-from-the-matrix-reloaded-2003/",
+    "https://www.motionpictures.org/2013/10/one-of-the-greatest-cinematographers-ever-gravitys-emmanuel-lubezki/",
+    "https://www.motionpictures.org/2019/05/how-avengers-endgames-editor-handled-time-traveling-twists-turns/",
+    "https://www.moviemaker.com/the-dark-knight-christopher-nolan-wally-pfister-20080714/",
+    "https://www.mpcvfx.com/en/filmography/ghost-shell-scarlett-johansson/",
+    "https://www.mprnews.org/story/2007/01/04/perfume",
+    "https://www.mzed.com/courses/the-art-technique-of-film-editing",
+    "https://www.nbcuni.co.jp/rondorobe/anime/haibane/about/rakka.html",
+    "https://www.nbcuni.co.jp/rondorobe/anime/lain/data.html",
+    "https://www.ndbooks.com/book/no-longer-human/",
+    "https://www.netflix.com/jp/title/70204970",
+    "https://www.newberry.org/uploads/files/MelvilleExhibitionChecklist.pdf",
+    "https://www.newyorker.com/magazine/1997/03/24/godfatherhood",
+    "https://www.nipponanimation.com/program/1295/",
+    "https://www.nobelprize.org/uploads/2024/12/han-lecture-english.pdf#page=9",
+    "https://www.oricon-group.com/news/3532/",
+    "https://www.orwellfoundation.com/wp-content/uploads/2010/09/Nineteen-Eighty-Four.pdf#page=7",
+    "https://www.oscars.org/sites/oscars/files/complete_visual_effects_activities_guide.pdf#page=6",
+    "https://www.p4a.jp/",
+    "https://www.p4a.jp/news/index.html?p=28",
+    "https://www.paramount.com/movies/barnyard",
+    "https://www.penguin.co.nz/books/the-handmaids-tale-9780224101936/extracts/1605-the-handmaids-tale",
+    "https://www.penguinrandomhouse.com/books/117647/beloved-by-toni-morrison/readers-guide",
+    "https://www.penguinrandomhouse.com/books/158932/midnights-children-by-salman-rushdie/9780307744111/",
+    "https://www.penguinrandomhouse.com/books/299804/demian-by-hermann-hesse-foreword-by-james-franco-introduction-by-ralph-freedman-translated-by-damion-searls/9780143106784/readers-guide/",
+    "https://www.penguinrandomhouse.com/books/301716/one-day-in-the-life-of-ivan-denisovich-by-alexander-solzhenitsyn/9780451228147/",
+    "https://www.penguinrandomhouse.com/books/536652/human-acts-by-han-kang/9781101906736/",
+    "https://www.penguinrandomhouse.com/books/653825/klara-and-the-sun-a-gma-book-club-pick-by-kazuo-ishiguro/9780593311295/",
+    "https://www.penguinrandomhouse.com/books/85609/never-let-me-go-by-kazuo-ishiguro-with-a-new-introduction/9781400078776/",
+    "https://www.penguinrandomhouse.com/books/85611/the-remains-of-the-day-by-kazuo-ishiguro-introduction-by-salman-rushdie/9780679731726/",
+    "https://www.penguinrandomhouse.com/books/865853/cien-anos-de-soledad-edicion-deluxe-limitada-centenario--one-hundred-years-of-solitude-centennial-limited-deluxe-edition-by-gabriel-garcia-marquez/",
+    "https://www.penguinrandomhouse.com/books/90459/snow-country-by-yasunari-kawabata/",
+    "https://www.penguinrandomhouseretail.com/book/?isbn=9780679761044",
+    "https://www.pingpong-anime.tv/img/bddvd/viewer/list/note/pingpong_creative-note.pdf#page=11",
+    "https://www.pixar.com/coco",
+    "https://www.pixar.com/inside-out",
+    "https://www.pixar.com/inside-out-2",
+    "https://www.pixar.com/ratatouille",
+    "https://www.pixar.com/soul",
+    "https://www.pixar.com/wall-e",
+    "https://www.postmagazine.com/publications/2002/december-1-2002/a-photoreal-view-of-solaris/",
+    "https://www.postmagazine.com/publications/2019/november-december-2019/cinematography-little-women/",
+    "https://www.productiondesignerscollective.org/apotheosis-podcast-episode-16-eugenio-caballero/",
+    "https://www.provideocoalition.com/art-of-the-cut-joe-walker-arrival/",
+    "https://www.reddigitalcinema.com/news/claire-mathon-afc",
+    "https://www.rialtopictures.com/catalogue/the-pianist",
+    "https://www.rogerebert.com/interviews/there-is-no-heavy-handed-anymore-ben-wheatley-on-high-rise",
+    "https://www.sciencefriday.com/segments/50-years-ago-the-odyssey-to-craft-2001/",
+    "https://www.screenslate.com/articles/another-little-fleeting-moment-wim-wenders-perfects-days",
+    "https://www.screenslate.com/articles/music-and-film-conversation-shunji-iwai",
+    "https://www.serial-experiments-lain.com/",
+    "https://www.sfgate.com/entertainment/article/Japanese-director-draws-Lily-Chou-Chou-ideas-2755221.php",
+    "https://www.shaft-web.co.jp/portfolio/j42vn39bf/",
+    "https://www.shin-ei-animation.jp/50th/works/1.html",
+    "https://www.shogakukan.co.jp/books/09140001",
+    "https://www.simonandschuster.com/books/Old-Man-and-the-Sea/Ernest-Hemingway/9780743237307",
+    "https://www.slashfilm.com/717267/the-matrix-resurrections-cinematographer-daniele-massaccesi-on-embracing-natural-light-interview/",
+    "https://www.smunson.com/portfolio/projects/gocomm/GoCommunity.pdf#page=29",
+    "https://www.sonyclassics.com/magicinthemoonlight/magicinthemoonlight_presskit.pdf#page=12",
+    "https://www.sonypictures.com/movies/littlewomen",
+    "https://www.sonypictures.com/movies/synecdochenewyork",
+    "https://www.sothebys.com/en/articles/a-guide-to-identifying-the-great-gatsby-first-editions",
+    "https://www.stockholmuniversitypress.se/en/chapters/65/files/be9ebb17-7dd3-4f65-82ef-1ef99cc3d6ca.pdf#page=15",
+    "https://www.sunday-webry.com/episode/3269754496548997918",
+    "https://www.sunday-webry.com/episode/3269754496548998088",
+    "https://www.sunrise-world.net/feature/feature.php?id=9414",
+    "https://www.tbs.co.jp/anime/amagami/goods/disc_1.html",
+    "https://www.tbs.co.jp/anime/takopi_project/news/news20260818.html",
+    "https://www.tbs.co.jp/anime/takopi_project/series/onair/",
+    "https://www.tbs.co.jp/program/amagami.html",
+    "https://www.tcm.com/articles/1281214/in-the-mood-for-love-2000",
+    "https://www.tcm.com/articles/1451982/little-women-1994",
+    "https://www.tcm.com/articles/afi-top-100/140792/the-godfather-part-ii-1974",
+    "https://www.televisionacademy.com/features/news/features/the-last-of-us",
+    "https://www.theavanti.com/gattaca/niccolwindow.html",
+    "https://www.thepopverse.com/comics-manga-berserk-detailed-illness-kentaro-miura-fist-of-the-north-star-akira-influence",
+    "https://www.tms-e.co.jp/alltitles/2000s/587101.html",
+    "https://www.tokuma.jp/book/b504000.html",
+    "https://www.tv-asahi.co.jp/ch/contents/anime/0012/",
+    "https://www.tv-asahi.co.jp/hai/backnumber/0684/",
+    "https://www.tv-tokyo.co.jp/anime/garasunokamen/story.html",
+    "https://www.undertheradarmag.com/interviews/stoker/",
+    "https://www.universalpicturesathome.com/movies/about-time",
+    "https://www.ursulakleguin.com/left-hand-darkness?rq=darkness",
+    "https://www.ursulakleguin.com/map-of-gethen",
+    "https://www.vanityfair.com/hollywood/2023/08/awards-insider-the-last-of-us-infected",
+    "https://www.vanityfair.com/news/2007/12/coppola_qanda200712",
+    "https://www.vanityfair.com/video/watch/notes-on-a-scene-park-chan-wook-breaks-down-oldboy-fight-scenes",
+    "https://www.vap.co.jp/kiseiju/images/chara/migi_img01.png",
+    "https://www.vap.co.jp/kiseiju/sp/chara/migi.html",
+    "https://www.visualhollywood.com/us-2019-production-notes",
+    "https://www.viviennewestwood.com/en-fr/westwood-world/news-and-projects/vivienne-westwood-x-nana---in-conversation-with-ai-yazawa/",
+    "https://www.viz.com/blog/posts/catch-up-bakuman-386",
+    "https://www.viz.com/blog/posts/death-note-all-in-one-edition",
+    "https://www.viz.com/fullmetal-alchemist",
+    "https://www.viz.com/manga-books/manga/20th-century-boys-the-perfect-edition-volume-1/product/5630",
+    "https://www.viz.com/manga-books/manga/bakuman-volume-1-0/product/2527",
+    "https://www.viz.com/manga-books/manga/case-closed-volume-1/product/198",
+    "https://www.viz.com/manga-books/manga/fullmetal-alchemist-volume-1/product/399",
+    "https://www.viz.com/manga-books/manga/master-keaton-volume-1/product/3678",
+    "https://www.viz.com/manga-books/manga/nana-volume-1/product/478",
+    "https://www.viz.com/manga-books/manga/naoki-urasawas-20th-century-boys-volume-1/product/577",
+    "https://www.viz.com/manga-books/manga/naruto-volume-1/product/91",
+    "https://www.viz.com/manga-books/manga/nausicaa-of-the-valley-of-the-wind-volume-2-0/product/177",
+    "https://www.viz.com/manga-books/manga/pluto-urasawa-x-tezuka-volume-1/product/1455/paperback",
+    "https://www.viz.com/manga-books/manga/takopi-s-original-sin/product/7652",
+    "https://www.viz.com/pluto-urasawa-x-tezuka",
+    "https://www.viz.com/shonenjump/hikaru-no-go-chapter-1/chapter/5762",
+    "https://www.viz.com/shonenjump/rurouni-kenshin-chapter-1/chapter/5116",
+    "https://www.viz.com/shonenjump/yuyu-hakusho-chapter-1/chapter/5940",
+    "https://www.wired.com/2010/11/pl-inception-nolan",
+    "https://www.witstudio.co.jp/works/shingeki",
+    "https://www.wowow.co.jp/detail/105730",
+    "https://www.yes24.com/Product/Goods/18757278",
+    "https://www.yes24.com/product/goods/1460712",
+    "https://www.youtube.com/watch?v=5NqKSxAkKjU",
+    "https://www.youtube.com/watch?v=7-mBdSG-0RM",
+    "https://www.youtube.com/watch?v=JFfwgv8b3kY",
+    "https://www.youtube.com/watch?v=MuGeg7xmwGQ",
+    "https://www.youtube.com/watch?v=RT06jhtu3rQ",
+    "https://www.youtube.com/watch?v=S1u68ruXDiE",
+    "https://www.youtube.com/watch?v=iUB-sCiZIUw",
+    "https://www.youtube.com/watch?v=rTNhEje4-2I",
+    "https://yenpress.com/titles/9780316336086-barakamon-vol-1",
+    "https://yenpress.com/titles/9780316416191-silver-spoon-vol-1"
+  ],
+  "auditHashes": {
+    "A": "20894a0c8f2573011a17986166404bd83dd88fc64f6775ee9f7813bf2a72eac3",
+    "B": "c9836371f1dfd0bc59408375fbee9cd8da30dd3e1abf026f86e130749bf281ad",
+    "C": "f773e8e5bd2831ff0bc5af3bec1cc16b3d31453e2f63e38fa4b69bfa990ebc6f",
+    "D": "071288264eb48f8847fb15859177f7772773a74dd4aac9aaf6e87709a8cdbf6a",
+    "E": "eda433a6644e6a9c786a63f43d4dc752eb87c190488a52bf5cb70650ae719fef",
+    "F": "d8c85eca9e44ee1306276c501a1499d54c00a94232cbef8b9b1beaf961895aaa"
+  },
+  "interpretation": "Strict is editorial acceptance of the original displayed reason based on checked bilateral sources. Unverified means inspected but insufficient source; pending means no individual assessment yet. These are not blinded independent scores or user engagement."
+}

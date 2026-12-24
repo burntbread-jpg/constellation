@@ -1,0 +1,5201 @@
+[
+  {
+    "id": "617762bb1b561de8",
+    "pairKey": "ANIME|2009|썸머 워즈~~FILM|2024|인사이드 아웃 2",
+    "a": "ANIME|2009|썸머 워즈",
+    "b": "FILM|2024|인사이드 아웃 2",
+    "providerA": [
+      {
+        "providerId": "anilist:5681",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "contrasting-worlds",
+          "text": "시골의 자연 풍경과 여러 색이 터지는 가상공간 OZ를 대비해 현실과 온라인 세계를 구별한다.",
+          "source": {
+            "url": "https://gkids.com/films/summer-wars/",
+            "label": "GKIDS 공식 배급작 소개",
+            "anchor": "가짜 남자친구로 초대된 켄지와 OZ 재난, 시골 풍경 및 색채가 풍부한 가상 세계"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:1022789",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "mind-made-architecture",
+          "text": "새 감정을 말로 소개하는 대신 전편의 마음속 본부에 철거 인부들이 들어와 조종 공간 자체를 바꾼다.",
+          "source": {
+            "url": "https://www.pixar.com/inside-out-2",
+            "label": "Pixar Animation Studios · 제작진 인물/세계 자료",
+            "anchor": "Riley, Valentina, Joy and Headquarters. Renovation of an existing console set accompanies arrival of new emotions and hockey tryouts."
+          }
+        },
+        "batch": "studios.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 567,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "FILM|2024|인사이드 아웃 2",
+        "target": "ANIME|2009|썸머 워즈",
+        "tier": "sourced-facets",
+        "method": null,
+        "reason": "추상적인 상태의 변화를 공간이나 사물의 색과 형태 변화로 읽게 합니다. 〈인사이드 아웃 2〉: 새 감정을 말로 소개하는 대신 전편의 마음속 본부에 철거 인부들이 들어와 조종 공간 자체를 바꾼다. 〈썸머 워즈〉: 시골의 자연 풍경과 여러 색이 터지는 가상공간 OZ를 대비해 현실과 온라인 세계를 구별한다.",
+        "citations": [
+          {
+            "edition": "FILM|2024|인사이드 아웃 2",
+            "source": "https://www.pixar.com/inside-out-2",
+            "label": "Pixar Animation Studios · 제작진 인물/세계 자료",
+            "kind": "observed"
+          },
+          {
+            "edition": "ANIME|2009|썸머 워즈",
+            "source": "https://gkids.com/films/summer-wars/",
+            "label": "GKIDS 공식 배급작 소개",
+            "kind": "observed"
+          }
+        ],
+        "hasBilateralForm": false
+      },
+      {
+        "row": 739,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2009|썸머 워즈",
+        "target": "FILM|2024|인사이드 아웃 2",
+        "tier": "sourced-facets",
+        "method": null,
+        "reason": "추상적인 상태의 변화를 공간이나 사물의 색과 형태 변화로 읽게 합니다. 〈썸머 워즈〉: 시골의 자연 풍경과 여러 색이 터지는 가상공간 OZ를 대비해 현실과 온라인 세계를 구별한다. 〈인사이드 아웃 2〉: 새 감정을 말로 소개하는 대신 전편의 마음속 본부에 철거 인부들이 들어와 조종 공간 자체를 바꾼다.",
+        "citations": [
+          {
+            "edition": "ANIME|2009|썸머 워즈",
+            "source": "https://gkids.com/films/summer-wars/",
+            "label": "GKIDS 공식 배급작 소개",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|2024|인사이드 아웃 2",
+            "source": "https://www.pixar.com/inside-out-2",
+            "label": "Pixar Animation Studios · 제작진 인물/세계 자료",
+            "kind": "observed"
+          }
+        ],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 2,
+      "noCitation": 0
+    }
+  },
+  {
+    "id": "aa85a6fe62adf902",
+    "pairKey": "ANIME|2013|진격의 거인~~FILM|2006|괴물",
+    "a": "ANIME|2013|진격의 거인",
+    "b": "FILM|2006|괴물",
+    "providerA": [
+      {
+        "providerId": "anime:진격의거인:2013",
+        "formLead": {
+          "status": "grounded-reading",
+          "confidence": "interpretation anchored to source",
+          "axis": "scale-by-familiar-landmark",
+          "text": "초대형 거인의 덩치를 이미 거대하게 설정한 50m 성벽과 견주어 보여 준다. 익숙한 경계의 높이가 인물의 크기를 읽는 기준이다.",
+          "source": {
+            "url": "https://www.witstudio.co.jp/works/shingeki",
+            "label": "WIT STUDIO · 2013년 TV판 작품 기록",
+            "anchor": "거인의 침략을 막는 50m 성벽과 그 너머를 보고 싶어 하는 에렌. 성벽보다 큰 거인이 등장한다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:1255",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-odd.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 214,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2013|진격의 거인",
+        "target": "FILM|2006|괴물",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈진격의 거인〉: 높은 벽과 거대한 형상 앞에 작게 놓인 인물들. 〈괴물〉: 한강의 넓은 공간과 물가의 작은 인물을 맞붙인 크기 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      },
+      {
+        "row": 758,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "FILM|2006|괴물",
+        "target": "ANIME|2013|진격의 거인",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈괴물〉: 한강의 넓은 공간과 물가의 작은 인물을 맞붙인 크기 대비. 〈진격의 거인〉: 높은 벽과 거대한 형상 앞에 작게 놓인 인물들.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 2,
+      "noCitation": 2
+    }
+  },
+  {
+    "id": "e9ce65b3b9e68622",
+    "pairKey": "ANIME|1995|공각기동대~~FILM|2006|향수: 어느 살인자의 이야기",
+    "a": "ANIME|1995|공각기동대",
+    "b": "FILM|2006|향수: 어느 살인자의 이야기",
+    "providerA": [
+      {
+        "providerId": "anime:공각기동대:1995",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "texture",
+          "text": "도시의 빗줄기는 셀 표면에 난 흠집과 필터를 이용해 만들고, 배경 간판의 글자와 디자인을 출력해 붙여 아날로그 화면 안에 합성했다.",
+          "source": {
+            "url": "https://theghostintheshell.jp/feature/interview02_3",
+            "label": "공각기동대 공식 오시이 마모루 감독 인터뷰 #03",
+            "anchor": "제작비와 시간에 관한 문답: 간판은 컴퓨터 출력물을 붙이고 비는 셀 흠집과 필터로 처리했음을 직접 설명."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:1427",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-even.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 603,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "FILM|2006|향수: 어느 살인자의 이야기",
+        "target": "ANIME|1995|공각기동대",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈향수: 어느 살인자의 이야기〉: 시장 장면에서 표면과 사물의 이미지를 짧게 나열하는 몽타주. 〈공각기동대〉: 배를 탄 인물 사이에 도시 풍경을 길게 끼우는 몽타주.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "1031417b903ecbce",
+    "pairKey": "ANIME|1995|공각기동대~~FILM|2013|스토커",
+    "a": "ANIME|1995|공각기동대",
+    "b": "FILM|2013|스토커",
+    "providerA": [
+      {
+        "providerId": "anime:공각기동대:1995",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "texture",
+          "text": "도시의 빗줄기는 셀 표면에 난 흠집과 필터를 이용해 만들고, 배경 간판의 글자와 디자인을 출력해 붙여 아날로그 화면 안에 합성했다.",
+          "source": {
+            "url": "https://theghostintheshell.jp/feature/interview02_3",
+            "label": "공각기동대 공식 오시이 마모루 감독 인터뷰 #03",
+            "anchor": "제작비와 시간에 관한 문답: 간판은 컴퓨터 출력물을 붙이고 비는 셀 흠집과 필터로 처리했음을 직접 설명."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:86825",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "match-dissolve",
+          "text": "머리카락을 빗는 클로즈업에서 풀잎의 이미지로 서서히 디졸브하는 전환을 사용한다.",
+          "source": {
+            "url": "https://undertheradarmag.com/interviews/stoker/",
+            "label": "배우 Nicole Kidman 직접 인터뷰",
+            "anchor": "머리 빗는 장면이 화면에서 풀잎의 이미지로 이어지는 디졸브를 배우가 완성 영화에서 확인했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 920,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "FILM|2013|스토커",
+        "target": "ANIME|1995|공각기동대",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈스토커〉: 사물의 근접 화면과 인물 표정을 연결하는 정교한 몽타주. 〈공각기동대〉: 배를 탄 인물 사이에 도시 풍경을 길게 끼우는 몽타주.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "7192530da7c347f7",
+    "pairKey": "ANIME|1995|공각기동대~~FILM|2018|치하야후루 무스비",
+    "a": "ANIME|1995|공각기동대",
+    "b": "FILM|2018|치하야후루 무스비",
+    "providerA": [
+      {
+        "providerId": "anime:공각기동대:1995",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "texture",
+          "text": "도시의 빗줄기는 셀 표면에 난 흠집과 필터를 이용해 만들고, 배경 간판의 글자와 디자인을 출력해 붙여 아날로그 화면 안에 합성했다.",
+          "source": {
+            "url": "https://theghostintheshell.jp/feature/interview02_3",
+            "label": "공각기동대 공식 오시이 마모루 감독 인터뷰 #03",
+            "anchor": "제작비와 시간에 관한 문답: 간판은 컴퓨터 출력물을 붙이고 비는 셀 흠집과 필터로 처리했음을 직접 설명."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:485114",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 541,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "FILM|2018|치하야후루 무스비",
+        "target": "ANIME|1995|공각기동대",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈치하야후루 무스비〉: 카드를 뻗는 손과 팀원들의 표정을 짧게 교차하는 편집. 〈공각기동대〉: 배를 탄 인물 사이에 도시 풍경을 길게 끼우는 몽타주.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "d46322927551c856",
+    "pairKey": "ANIME|1997|모노노케 히메~~FILM|2006|신나는 동물농장",
+    "a": "ANIME|1997|모노노케 히메",
+    "b": "FILM|2006|신나는 동물농장",
+    "providerA": [
+      {
+        "providerId": "anilist:164",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "color-emphasis",
+          "text": "검고 푸른 숲 배경 한가운데에 붉고 흰 가면과 흰 털 장식을 한 산을 배치해 인물의 몸짓을 강조한다.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/mononoke015.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 15",
+            "anchor": "어두운 숲 배경에서 붉고 흰 가면이 강조된 산"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:9907",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-cinematheque.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 493,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "FILM|2006|신나는 동물농장",
+        "target": "ANIME|1997|모노노케 히메",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈신나는 동물농장〉: 동물 크기에 맞춰 집의 사물과 농장 구조 비율을 표현. 〈모노노케 히메〉: 거대한 신들의 형상과 인간의 움직임을 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "4432210cd07a6591",
+    "pairKey": "ANIME|1997|퍼펙트 블루~~FILM|2019|타오르는 여인의 초상",
+    "a": "ANIME|1997|퍼펙트 블루",
+    "b": "FILM|2019|타오르는 여인의 초상",
+    "providerA": [
+      {
+        "providerId": "anime:퍼펙트블루:1997",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "nested-performance",
+          "text": "극중 드라마 속 역할과 미마의 현실, 환상·사이버 공간을 서로 뒤섞는 극중극 구성으로 두 층위의 경계를 흐린다.",
+          "source": {
+            "url": "https://gkids.com/films/perfect-blue/",
+            "label": "GKIDS 공식 배급작 소개",
+            "anchor": "아이돌 미마의 배우 전향, 스토커와 살인 사건, 극중극과 현실·환상·사이버 공간의 혼합"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:531428",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "painted-props",
+          "text": "마리안이 그리는 그림을 실제 화가 엘렌 델메르가 제작해 영화 속 회화 작품으로 사용했다.",
+          "source": {
+            "url": "https://www.criterion.com/current/posts/7084-the-brush-behind-the-film-how-painter-hlne-delmaire-created-our-portrait-of-a-lady-on-fire-cover",
+            "label": "Criterion 실제 그림 제작자 인터뷰",
+            "anchor": "화가 엘렌 델메르가 마리안의 그림으로 등장하는 실제 회화 작품을 제작했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 127,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "FILM|2019|타오르는 여인의 초상",
+        "target": "ANIME|1997|퍼펙트 블루",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈타오르는 여인의 초상〉: 정면과 측면으로 마주보는 인물을 그림처럼 배치. 〈퍼펙트 블루〉: 창문과 거울의 반사로 인물 형상을 중첩.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "e150bc3de73af6d1",
+    "pairKey": "ANIME|1998|Serial Experiments Lain~~FILM|2015|하이-라이즈",
+    "a": "ANIME|1998|Serial Experiments Lain",
+    "b": "FILM|2015|하이-라이즈",
+    "providerA": [
+      {
+        "providerId": "anime:serialexperimentslain:1998",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:254302",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "controlled-set-palette",
+          "text": "실내 세트마다 방의 색채와 전체적인 팔레트를 통제하며 스토리보드로 장면 구도를 준비했다.",
+          "source": {
+            "url": "https://filmmakermagazine.com/95741-managing-rubble-and-the-degradation-of-the-building-ben-wheatley-on-high-rise/",
+            "label": "Ben Wheatley 감독 직접 인터뷰",
+            "anchor": "세트를 활용해 방의 색과 전체 팔레트를 통제하고 스토리보드로 장면을 구성했다고 설명한다."
+          }
+        },
+        "batch": "film-sweep-even.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 335,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "FILM|2015|하이-라이즈",
+        "target": "ANIME|1998|Serial Experiments Lain",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈하이-라이즈〉: 외벽의 규칙적인 수평층과 수직 기둥의 반복. 〈Serial Experiments Lain〉: 전깃줄이 하늘을 수직·수평으로 가로지르는 이미지.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "e5e6e3aa6478ebfc",
+    "pairKey": "ANIME|1998|Serial Experiments Lain~~FILM|2018|버닝",
+    "a": "ANIME|1998|Serial Experiments Lain",
+    "b": "FILM|2018|버닝",
+    "providerA": [
+      {
+        "providerId": "anime:serialexperimentslain:1998",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:491584",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "sunlight-as-key",
+          "text": "촬영감독은 이 영화의 주요 조명을 햇빛으로 삼아 자연광을 중심으로 화면을 구성했다.",
+          "source": {
+            "url": "https://cdn-media.festival-cannes.com/film_film/0002/55/e8d332f4e7f36e27bedfdfe126a0f53278db1800.pdf#page=8",
+            "label": "칸 공식 프레스킷 홍경표 촬영감독 발언",
+            "anchor": "주요 조명은 햇빛이라고 촬영감독이 설명한다."
+          }
+        },
+        "batch": "film-sweep-even.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 171,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|1998|Serial Experiments Lain",
+        "target": "FILM|2018|버닝",
+        "tier": "structural",
+        "method": null,
+        "reason": "빛과 그림자의 배치 · 〈Serial Experiments Lain〉: 하얗게 날아간 거리와 검붉은 그림자의 대비. 〈버닝〉: 해 질 녘 역광 속 춤추는 인물의 실루엣.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "bf0ceda6dde9388b",
+    "pairKey": "ANIME|2006|파프리카~~FILM|2000|화양연화",
+    "a": "ANIME|2006|파프리카",
+    "b": "FILM|2000|화양연화",
+    "providerA": [
+      {
+        "providerId": "anime:파프리카:2006",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "composition",
+          "text": "버려진 물건들과 잊힌 종교적 상징을 한데 모아 움직이는 꿈속 행렬을 만든다.",
+          "source": {
+            "url": "https://screenanarchy.com/2006/10/paprika-interview-with-satoshi-kon.html",
+            "label": "곤 사토시 감독 직접 인터뷰 번역",
+            "anchor": "꿈의 시각화 문답: 버려진 물건, 잊힌 종교 상징을 행렬로 묶은 선택과 3D 기법 실험 설명."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:843",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "narrow-passage",
+          "text": "좁은 국숫집 계단에서 서로 스쳐 지나는 두 인물의 배치와 반복되는 음악이 함께 등장한다.",
+          "source": {
+            "url": "https://www.criterion.com/current/posts/2413-sight-sound-poll-2012-in-the-mood-for-love",
+            "label": "Criterion 감독 발언 포함",
+            "anchor": "좁은 국숫집 계단에서 두 인물이 시선을 나누며 지나치고 감독은 반복 음악을 두 사람이 느리게 함께 춤추는 것으로 비유했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 186,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|2006|파프리카",
+        "target": "FILM|2000|화양연화",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈파프리카〉: 행진의 강렬한 원색과 현실 실내의 차분한 색조. 〈화양연화〉: 치파오 무늬와 붉은 실내가 겹치는 색채.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "1c537b2242f09ee8",
+    "pairKey": "ANIME|2007|초속 5센티미터~~FILM|2019|기생충",
+    "a": "ANIME|2007|초속 5센티미터",
+    "b": "FILM|2019|기생충",
+    "providerA": [
+      {
+        "providerId": "anilist:1689",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "three-intervals",
+          "text": "한 번의 이별에서 갈라져 나온 시간을 서로 다른 때에 놓인 세 개의 짧은 이야기로 구성한다.",
+          "source": {
+            "url": "https://gkids.com/films/5-centimeters-per-second/",
+            "label": "GKIDS · 신카이 마코토 2007년 애니메이션, 실사 리메이크 제외",
+            "anchor": "어린 다카키와 아카리의 이사와 이별, 말하지 못한 감정을 따라가는 세 편의 짧은 이야기."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:496243",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "vertical-set-design",
+          "text": "반지하의 낮은 주거 공간과 도시를 내려다보는 높은 호화 저택을 대비하도록 제작 디자인을 구성한다.",
+          "source": {
+            "url": "https://www.criterion.com/films/30619-parasite",
+            "label": "Criterion 배급 소개",
+            "anchor": "낮은 동네 반지하의 가난한 가족과 높은 곳의 현대적 부유층 저택 가족이 위험한 관계로 얽힌다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 902,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|2007|초속 5센티미터",
+        "target": "FILM|2019|기생충",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈초속 5센티미터〉: 철도 선로와 건널목을 여러 장면의 배경에 반복. 〈기생충〉: 반지하와 저택을 잇는 계단과 높낮이의 반복.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "bd660922215db990",
+    "pairKey": "ANIME|2009|썸머 워즈~~FILM|2020|소울",
+    "a": "ANIME|2009|썸머 워즈",
+    "b": "FILM|2020|소울",
+    "providerA": [
+      {
+        "providerId": "anilist:5681",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "contrasting-worlds",
+          "text": "시골의 자연 풍경과 여러 색이 터지는 가상공간 OZ를 대비해 현실과 온라인 세계를 구별한다.",
+          "source": {
+            "url": "https://gkids.com/films/summer-wars/",
+            "label": "GKIDS 공식 배급작 소개",
+            "anchor": "가짜 남자친구로 초대된 켄지와 OZ 재난, 시골 풍경 및 색채가 풍부한 가상 세계"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:508442",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "color-as-interaction",
+          "text": "가능한 관심사들이 모인 홀에서 사물의 색을 빼 두었다가 영혼이 그것을 만날 때만 색이 돌아오게 했다.",
+          "source": {
+            "url": "https://www.pixar.com/soul",
+            "label": "Pixar Animation Studios · 제작진 인물/세계 자료",
+            "anchor": "Joe, 22, Moonwind; The Hall of Everything. Joe’s coveted jazz gig is interrupted; 22 resists Earth. Pilcher describes interaction restoring color in the hall."
+          }
+        },
+        "batch": "studios.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 857,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "FILM|2020|소울",
+        "target": "ANIME|2009|썸머 워즈",
+        "tier": "sourced-facets",
+        "method": null,
+        "reason": "추상적인 상태의 변화를 공간이나 사물의 색과 형태 변화로 읽게 합니다. 〈소울〉: 가능한 관심사들이 모인 홀에서 사물의 색을 빼 두었다가 영혼이 그것을 만날 때만 색이 돌아오게 했다. 〈썸머 워즈〉: 시골의 자연 풍경과 여러 색이 터지는 가상공간 OZ를 대비해 현실과 온라인 세계를 구별한다.",
+        "citations": [
+          {
+            "edition": "FILM|2020|소울",
+            "source": "https://www.pixar.com/soul",
+            "label": "Pixar Animation Studios · 제작진 인물/세계 자료",
+            "kind": "observed"
+          },
+          {
+            "edition": "ANIME|2009|썸머 워즈",
+            "source": "https://gkids.com/films/summer-wars/",
+            "label": "GKIDS 공식 배급작 소개",
+            "kind": "observed"
+          }
+        ],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 0
+    }
+  },
+  {
+    "id": "d09c3b1b43fd3da7",
+    "pairKey": "ANIME|2011|Persona 4 the Animation~~FILM|2001|멀홀랜드 드라이브",
+    "a": "ANIME|2011|Persona 4 the Animation",
+    "b": "FILM|2001|멀홀랜드 드라이브",
+    "providerA": [
+      {
+        "providerId": "anilist:10588",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:1018",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "병렬 서사",
+          "text": "베티가 낯선 여성의 정체를 추적하는 사건과 애덤이 영화 배역을 정하는 과정에서 겪는 난관을 병렬로 배치한다.",
+          "source": {
+            "url": "https://www.criterion.com/films/28050-mulholland-dr",
+            "label": "Criterion 정식 배급판 소개",
+            "anchor": "Betty arrives seeking stardom, teams with amnesiac woman, director Adam faces casting difficulties"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 655,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|2011|Persona 4 the Animation",
+        "target": "FILM|2001|멀홀랜드 드라이브",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈Persona 4 the Animation〉: 선명한 노랑과 검정의 전환 화면. 〈멀홀랜드 드라이브〉: 파란 상자와 붉은 무대 커튼의 반복.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "571cd1add5b2ec00",
+    "pairKey": "ANIME|2011|슈타인즈 게이트~~FILM|2013|어바웃 타임",
+    "a": "ANIME|2011|슈타인즈 게이트",
+    "b": "FILM|2013|어바웃 타임",
+    "providerA": [
+      {
+        "providerId": "anime:슈타인즈게이트:2011",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "blown-light-vs-shadowed-profile",
+          "text": "1화의 한 장면에서는 기둥 사이의 빛을 거의 흰색으로 비우고, 옆을 보는 인물의 머리칼과 등은 어둠에 둔다. 얼굴은 밝고 어두운 두 면 사이에 걸린다.",
+          "source": {
+            "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?partId=10693001&workId=10693",
+            "label": "도코모 d애니메이션 스토어 · 2011년 TV판 1화 공식 회차 스틸",
+            "anchor": "1화 배급 대표 이미지에서 기둥 사이로 흰 역광이 들어오고, 옆을 향한 인물의 얼굴 앞쪽과 그늘에 잠긴 머리카락이 뚜렷이 갈린다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:122906",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-odd.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 866,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "FILM|2013|어바웃 타임",
+        "target": "ANIME|2011|슈타인즈 게이트",
+        "tier": "structural",
+        "method": null,
+        "reason": "장면을 이어 붙이는 시간 · 〈어바웃 타임〉: 동일한 날짜의 장면을 세부를 바꿔서 반복 제시. 〈슈타인즈 게이트〉: 반복되는 시간대의 사건을 세부를 달리해 제시.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "fbf09b98bf9e553f",
+    "pairKey": "ANIME|2013|슈타인즈 게이트 극장판 - 부하영역의 데자뷰~~FILM|2019|타오르는 여인의 초상",
+    "a": "ANIME|2013|슈타인즈 게이트 극장판 - 부하영역의 데자뷰",
+    "b": "FILM|2019|타오르는 여인의 초상",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:225745",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:531428",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "painted-props",
+          "text": "마리안이 그리는 그림을 실제 화가 엘렌 델메르가 제작해 영화 속 회화 작품으로 사용했다.",
+          "source": {
+            "url": "https://www.criterion.com/current/posts/7084-the-brush-behind-the-film-how-painter-hlne-delmaire-created-our-portrait-of-a-lady-on-fire-cover",
+            "label": "Criterion 실제 그림 제작자 인터뷰",
+            "anchor": "화가 엘렌 델메르가 마리안의 그림으로 등장하는 실제 회화 작품을 제작했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 408,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|2013|슈타인즈 게이트 극장판 - 부하영역의 데자뷰",
+        "target": "FILM|2019|타오르는 여인의 초상",
+        "tier": "structural",
+        "method": null,
+        "reason": "무엇을 보여 주고 가리는가 · 〈슈타인즈 게이트 극장판 - 부하영역의 데자뷰〉: TV 시리즈와 달리 쿠리스의 시선에 무게를 둔 화면 구성. 〈타오르는 여인의 초상〉: 그리는 사람과 그려지는 사람의 시선을 역으로 배치.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "9e0b744a47276ff2",
+    "pairKey": "ANIME|2018|슈타인즈 게이트 제로~~FILM|2001|멀홀랜드 드라이브",
+    "a": "ANIME|2018|슈타인즈 게이트 제로",
+    "b": "FILM|2001|멀홀랜드 드라이브",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:78102",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-editions.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:1018",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "병렬 서사",
+          "text": "베티가 낯선 여성의 정체를 추적하는 사건과 애덤이 영화 배역을 정하는 과정에서 겪는 난관을 병렬로 배치한다.",
+          "source": {
+            "url": "https://www.criterion.com/films/28050-mulholland-dr",
+            "label": "Criterion 정식 배급판 소개",
+            "anchor": "Betty arrives seeking stardom, teams with amnesiac woman, director Adam faces casting difficulties"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 646,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|2018|슈타인즈 게이트 제로",
+        "target": "FILM|2001|멀홀랜드 드라이브",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈슈타인즈 게이트 제로〉: 회색 겨울 풍경과 청색 디지털 이미지가 반복되는 팔레트. 〈멀홀랜드 드라이브〉: 파란 상자와 붉은 무대 커튼의 반복.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "9929e0ca52f383c1",
+    "pairKey": "ANIME|2019|Sora no Aosa wo Shiru Hito yo~~FILM|2013|Her",
+    "a": "ANIME|2019|Sora no Aosa wo Shiru Hito yo",
+    "b": "FILM|2013|Her",
+    "providerA": [
+      {
+        "providerId": "anilist:108577",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "line",
+          "text": "아오이의 눈썹을 굵게 디자인해 캐릭터의 강한 의지를 얼굴선에 나타낸다.",
+          "source": {
+            "url": "https://soraaoproject.jp/",
+            "label": "영화 공식 감독·각본·캐릭터디자인 대담",
+            "anchor": "캐릭터의 의지 강함을 나타내기 위해 아오이의 눈썹을 굵게 그림."
+          }
+        },
+        "batch": "anime-films-series.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:152601",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "색채와 의상",
+          "text": "미래의 의상을 은색 기계 이미지 대신 따뜻한 색으로 구성하고 파란색을 배제하는 방향을 검토했으며 시어도어에게 붉은 셔츠를 입힌다.",
+          "source": {
+            "url": "https://www.latimes.com/entertainment/movies/moviesnow/la-et-mn-her-spike-jonze-future-costumes-20131223-story.html",
+            "label": "LA Times 의상 제작진 직접 인터뷰",
+            "anchor": "Costume creation; interest in absence of blue; Theodore red shirt; warm colors"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 649,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|2019|Sora no Aosa wo Shiru Hito yo",
+        "target": "FILM|2013|Her",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈Sora no Aosa wo Shiru Hito yo〉: 악기와 연주하는 손의 근접 화면을 인물 얼굴과 연결. 〈Her〉: 군중의 도시에서 주인공 얼굴만 가까이 남기는 구도.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "d4ef939ded290392",
+    "pairKey": "ANIME|2023|블루 자이언트~~FILM|2014|위플래쉬",
+    "a": "ANIME|2023|블루 자이언트",
+    "b": "FILM|2014|위플래쉬",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:887870",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "performed-music",
+          "text": "히로미가 작곡한 음악과 전문 연주자의 색소폰·드럼 연주를 영화 속 재즈 공연 장면의 소리로 사용한다.",
+          "source": {
+            "url": "https://gkids.com/2024/01/29/the-critically-acclaimed-jazz-anime-film-blue-giant-comes-to-blu-ray-and-major-digital-platforms-this-spring/",
+            "label": "GKIDS 배급사 음악 상세",
+            "anchor": "히로미의 음악, 바바 토모아키 색소폰, 이시카와 슌 드럼"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:244786",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "rhythmic-edit",
+          "text": "편집자는 마지막 연주에서 악기 쇼트와 인물의 감정적 반응을 음악에 동기화했다.",
+          "source": {
+            "url": "https://www.mzed.com/courses/the-art-technique-of-film-editing",
+            "label": "편집자 Tom Cross 직접 강의",
+            "anchor": "장편 영화 마지막 공연에서 음악과 드럼 쇼트, 인물의 감정 연기를 동기화하여 장면을 조립한다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 594,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|2023|블루 자이언트",
+        "target": "FILM|2014|위플래쉬",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈블루 자이언트〉: 재즈 음악에 악기와 손과 얼굴 쇼트를 맞추는 편집. 〈위플래쉬〉: 드럼 타격에 악기와 연주자 쇼트를 맞춰 쪼개는 편집.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "8e8500e736988ba4",
+    "pairKey": "ANIME|2023|플루토~~FILM|1984|듄",
+    "a": "ANIME|2023|플루토",
+    "b": "FILM|1984|듄",
+    "providerA": [
+      {
+        "providerId": "anime:플루토:2023",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "character-acting-in-model-sheets",
+          "text": "설정표에서 키를 맞추느라 똑바로 서 있는 인물까지 자세를 다듬었다. 우라사와는 어떤 등은 더 굽히고, 어떤 얼굴은 덜 험하게 해 달라고 주문했다.",
+          "source": {
+            "url": "https://www.gigazine.net/gsc_news/en/20231026-pluto-naoki-urasawa-interview",
+            "label": "GIGAZINE · 애니메이션 감수에 직접 관여한 우라사와 나오키 인터뷰",
+            "anchor": "캐릭터 설정용 신장 비교표에서 곧게 서 있는 자세를 인물에 맞게 굽히거나, 지나치게 굳은 얼굴을 조정해 달라고 한 사례를 말한다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:841",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "공간과 특수효과",
+          "text": "네 행성을 표현하기 위해 약 70개 세트를 지었으며 멕시코시티 스튜디오에 대형 블루스크린을 설치하고 카를로 람발디가 모래벌레를 디자인했다.",
+          "source": {
+            "url": "https://catalog.afi.com/Film/67647-DUNE?cxt=filmography",
+            "label": "AFI 1984년작 제작 기록",
+            "anchor": "70 sets for four planets, Churubusco eight soundstages, large blue screen 35×108 ft, Carlo Rambaldi sandworms"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 360,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "FILM|1984|듄",
+        "target": "ANIME|2023|플루토",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈듄〉: 얼굴을 가까이 잡고 겹쳐지는 내면 독백. 〈플루토〉: 근접한 기계 부품과 인물 얼굴을 맞붙이는 화면.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "e5b047555a35ccb0",
+    "pairKey": "ANIME|2014|기생수~~FILM|1984|듄",
+    "a": "ANIME|2014|기생수",
+    "b": "FILM|1984|듄",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:61459",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "limb-to-face-transformation",
+          "text": "미기의 설정화에서는 가늘게 늘어난 돌기 끝에 눈이 달리고 손바닥 쪽에 이빨 난 입이 벌어진다. 손의 일부가 얼굴의 일부로 바뀐다.",
+          "source": {
+            "url": "https://www.vap.co.jp/kiseiju/sp/chara/migi.html",
+            "label": "VAP · 2014년 애니메이션 미기 캐릭터 설정화",
+            "anchor": "공식 설정화와 변형 예시 그림에서 손가락처럼 가늘게 뻗은 돌기 끝에 눈이 달리고, 손바닥 쪽에 이빨이 난 입이 나타나는 형상을 확인."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:841",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "공간과 특수효과",
+          "text": "네 행성을 표현하기 위해 약 70개 세트를 지었으며 멕시코시티 스튜디오에 대형 블루스크린을 설치하고 카를로 람발디가 모래벌레를 디자인했다.",
+          "source": {
+            "url": "https://catalog.afi.com/Film/67647-DUNE?cxt=filmography",
+            "label": "AFI 1984년작 제작 기록",
+            "anchor": "70 sets for four planets, Churubusco eight soundstages, large blue screen 35×108 ft, Carlo Rambaldi sandworms"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 307,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2014|기생수",
+        "target": "FILM|1984|듄",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈기생수〉: 보통 사람의 얼굴과 일그러진 형상을 근접 이미지로 대비. 〈듄〉: 얼굴을 가까이 잡고 겹쳐지는 내면 독백.",
+        "citations": [],
+        "hasBilateralForm": false
+      },
+      {
+        "row": 362,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|1984|듄",
+        "target": "ANIME|2014|기생수",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈듄〉: 얼굴을 가까이 잡고 겹쳐지는 내면 독백. 〈기생수〉: 보통 사람의 얼굴과 일그러진 형상을 근접 이미지로 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 2,
+      "noCitation": 2
+    }
+  },
+  {
+    "id": "63238752e1f06668",
+    "pairKey": "ANIME|1979|도라에몽~~FILM|2019|기생충",
+    "a": "ANIME|1979|도라에몽",
+    "b": "FILM|2019|기생충",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:57911",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:496243",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "vertical-set-design",
+          "text": "반지하의 낮은 주거 공간과 도시를 내려다보는 높은 호화 저택을 대비하도록 제작 디자인을 구성한다.",
+          "source": {
+            "url": "https://www.criterion.com/films/30619-parasite",
+            "label": "Criterion 배급 소개",
+            "anchor": "낮은 동네 반지하의 가난한 가족과 높은 곳의 현대적 부유층 저택 가족이 위험한 관계로 얽힌다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 427,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|1979|도라에몽",
+        "target": "FILM|2019|기생충",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈도라에몽〉: 반복 등장하는 방과 골목을 간결한 배경으로 그린 구성. 〈기생충〉: 반지하와 저택을 잇는 계단과 높낮이의 반복.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "a46b07ec2e368764",
+    "pairKey": "ANIME|1986|천공의 성 라퓨타~~FILM|2006|더 폴",
+    "a": "ANIME|1986|천공의 성 라퓨타",
+    "b": "FILM|2006|더 폴",
+    "providerA": [
+      {
+        "providerId": "anilist:513",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "object-closeup",
+          "text": "암석 바닥을 뒤로 두고 두 손에 들린 계란 프라이 토스트만 화면 중앙에 크게 잡아 여행의 물질적 감각을 드러낸다.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/laputa015.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 15",
+            "anchor": "두 손 위에 놓인 계란 프라이 토스트와 배경의 돌"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:14784",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "geometric-location",
+          "text": "인도 찬드 바오리의 실제 우물을 로케이션으로 삼아 지그재그로 이어진 계단을 화면 공간으로 사용했다.",
+          "source": {
+            "url": "https://mubi.com/en/notebook/posts/magical-mystery-tour-tarsem-on-the-fall",
+            "label": "감독 Tarsem Singh 직접 인터뷰",
+            "anchor": "입원한 소녀 알렉산드리아가 부상당한 스턴트맨 로이의 모험담을 상상한다. 감독은 인도 찬드 바오리의 실제 지그재그 계단 우물을 로케이션으로 사용했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 926,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|1986|천공의 성 라퓨타",
+        "target": "FILM|2006|더 폴",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈천공의 성 라퓨타〉: 거대한 공중 도시와 작게 배치되는 비행체 및 사람. 〈더 폴〉: 광활한 풍경 속에 작게 놓인 인물들.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "75586e4bdfd2cc8a",
+    "pairKey": "ANIME|1989|마녀 배달부 키키~~FILM|2001|멀홀랜드 드라이브",
+    "a": "ANIME|1989|마녀 배달부 키키",
+    "b": "FILM|2001|멀홀랜드 드라이브",
+    "providerA": [
+      {
+        "providerId": "anilist:512",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "everyday-fantasy",
+          "text": "경찰과 키키를 길거리 벽 앞에 높이 차이를 두고 배치하고 키키의 커다란 빗자루만 비현실적 소품으로 강조한다.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/majo015.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 15",
+            "anchor": "빗자루를 들고 경찰 앞에 선 작은 소녀"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:1018",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "병렬 서사",
+          "text": "베티가 낯선 여성의 정체를 추적하는 사건과 애덤이 영화 배역을 정하는 과정에서 겪는 난관을 병렬로 배치한다.",
+          "source": {
+            "url": "https://www.criterion.com/films/28050-mulholland-dr",
+            "label": "Criterion 정식 배급판 소개",
+            "anchor": "Betty arrives seeking stardom, teams with amnesiac woman, director Adam faces casting difficulties"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 720,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|1989|마녀 배달부 키키",
+        "target": "FILM|2001|멀홀랜드 드라이브",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈마녀 배달부 키키〉: 푸른 바다와 붉은 도시 지붕의 따뜻한 색조. 〈멀홀랜드 드라이브〉: 파란 상자와 붉은 무대 커튼의 반복.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "ac1e49aad3299373",
+    "pairKey": "ANIME|1995|공각기동대~~FILM|1968|2001 스페이스 오디세이",
+    "a": "ANIME|1995|공각기동대",
+    "b": "FILM|1968|2001 스페이스 오디세이",
+    "providerA": [
+      {
+        "providerId": "anime:공각기동대:1995",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "texture",
+          "text": "도시의 빗줄기는 셀 표면에 난 흠집과 필터를 이용해 만들고, 배경 간판의 글자와 디자인을 출력해 붙여 아날로그 화면 안에 합성했다.",
+          "source": {
+            "url": "https://theghostintheshell.jp/feature/interview02_3",
+            "label": "공각기동대 공식 오시이 마모루 감독 인터뷰 #03",
+            "anchor": "제작비와 시간에 관한 문답: 간판은 컴퓨터 출력물을 붙이고 비는 셀 흠집과 필터로 처리했음을 직접 설명."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:62",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "편집과 시간",
+          "text": "선사시대의 이미지에서 우주에 진출한 시대의 이미지로 컷을 연결해 수천 년의 시간을 단번에 압축한다.",
+          "source": {
+            "url": "https://app.powster.com/warnerbros/2001-a-space-odyssey/us/synopsis/",
+            "label": "Warner Bros 재개봉 공식 소개",
+            "anchor": "prehistoric past, millennia-spanning jump cut to space, astronaut Bowman voyage, human vs machine"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 99,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|1968|2001 스페이스 오디세이",
+        "target": "ANIME|1995|공각기동대",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈2001 스페이스 오디세이〉: 우주선의 움직임을 왈츠의 느린 박자와 맞춘 몽타주. 〈공각기동대〉: 배를 탄 인물 사이에 도시 풍경을 길게 끼우는 몽타주.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "d7894c54946ec563",
+    "pairKey": "ANIME|1995|공각기동대~~FILM|1994|중경삼림",
+    "a": "ANIME|1995|공각기동대",
+    "b": "FILM|1994|중경삼림",
+    "providerA": [
+      {
+        "providerId": "anime:공각기동대:1995",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "texture",
+          "text": "도시의 빗줄기는 셀 표면에 난 흠집과 필터를 이용해 만들고, 배경 간판의 글자와 디자인을 출력해 붙여 아날로그 화면 안에 합성했다.",
+          "source": {
+            "url": "https://theghostintheshell.jp/feature/interview02_3",
+            "label": "공각기동대 공식 오시이 마모루 감독 인터뷰 #03",
+            "anchor": "제작비와 시간에 관한 문답: 간판은 컴퓨터 출력물을 붙이고 비는 셀 흠집과 필터로 처리했음을 직접 설명."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:11104",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "original-aspect-ratio",
+          "text": "1994년 개봉 극장판은 1.66:1 화면비로 제작됐으며 이후 영상매체 판본에서 1.85:1로 변환됐다.",
+          "source": {
+            "url": "https://www.criterion.com/current/posts/7325-world-of-wong-kar-wai-directors-note",
+            "label": "왕가위 감독 직접 복원 노트",
+            "anchor": "극장판 중경삼림의 원래 화면비는 1.66:1이었으며 영상매체로 옮기며 1.85:1이 되었다."
+          }
+        },
+        "batch": "film-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 777,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "FILM|1994|중경삼림",
+        "target": "ANIME|1995|공각기동대",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈중경삼림〉: 유리창과 좁은 통로를 사이에 둔 인물 구도. 〈공각기동대〉: 도시의 유리창 반사에 겹쳐지는 사람과 건물.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "a4419d6005829b1f",
+    "pairKey": "ANIME|1995|공각기동대~~FILM|1997|가타카",
+    "a": "ANIME|1995|공각기동대",
+    "b": "FILM|1997|가타카",
+    "providerA": [
+      {
+        "providerId": "anime:공각기동대:1995",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "texture",
+          "text": "도시의 빗줄기는 셀 표면에 난 흠집과 필터를 이용해 만들고, 배경 간판의 글자와 디자인을 출력해 붙여 아날로그 화면 안에 합성했다.",
+          "source": {
+            "url": "https://theghostintheshell.jp/feature/interview02_3",
+            "label": "공각기동대 공식 오시이 마모루 감독 인터뷰 #03",
+            "anchor": "제작비와 시간에 관한 문답: 간판은 컴퓨터 출력물을 붙이고 비는 셀 흠집과 필터로 처리했음을 직접 설명."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:782",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "색채와 필터",
+          "text": "미래 도시를 통째로 새롭게 짓기보다 촬영 필터를 강하게 사용해 많은 야외 화면을 황금색에 가까운 노란빛으로 물들인다.",
+          "source": {
+            "url": "https://www.theavanti.com/gattaca/niccolwindow.html",
+            "label": "감독 Andrew Niccol 제작 인터뷰 인용문",
+            "anchor": "Unable to reconstruct world; cinematographer Slawomir Idziak heavily filters film giving exteriors yellow/golden cast"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 756,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "FILM|1997|가타카",
+        "target": "ANIME|1995|공각기동대",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈가타카〉: 청색과 황색 계열로 달라지는 공간 색조. 〈공각기동대〉: 차가운 푸른빛과 습한 도시의 탁한 색조.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "7cea1a56735ca606",
+    "pairKey": "ANIME|1995|공각기동대~~FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+    "a": "ANIME|1995|공각기동대",
+    "b": "FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+    "providerA": [
+      {
+        "providerId": "anime:공각기동대:1995",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "texture",
+          "text": "도시의 빗줄기는 셀 표면에 난 흠집과 필터를 이용해 만들고, 배경 간판의 글자와 디자인을 출력해 붙여 아날로그 화면 안에 합성했다.",
+          "source": {
+            "url": "https://theghostintheshell.jp/feature/interview02_3",
+            "label": "공각기동대 공식 오시이 마모루 감독 인터뷰 #03",
+            "anchor": "제작비와 시간에 관한 문답: 간판은 컴퓨터 출력물을 붙이고 비는 셀 흠집과 필터로 처리했음을 직접 설명."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:545611",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "프레임 구성",
+          "text": "장면에 따라 화면비를 1.33:1과 1.85:1, 2.00:1, 2.39:1로 달리하면서 프레임의 가로 폭을 바꾼다.",
+          "source": {
+            "url": "https://shop.a24films.com/products/everything-everywhere-all-at-once-collectors-edition",
+            "label": "A24 정식 컬렉터스 에디션 영상 사양",
+            "anchor": "Presentation varies among 1.33:1, 1.85:1, 2.00:1, 2.39:1"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 158,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+        "target": "ANIME|1995|공각기동대",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈에브리씽 에브리웨어 올 앳 원스〉: 여러 세계의 인물과 사물을 짧은 컷으로 교차시키는 편집. 〈공각기동대〉: 배를 탄 인물 사이에 도시 풍경을 길게 끼우는 몽타주.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "136f76ec38d9a4b2",
+    "pairKey": "ANIME|1995|귀를 기울이면~~FILM|2000|화양연화",
+    "a": "ANIME|1995|귀를 기울이면",
+    "b": "FILM|2000|화양연화",
+    "providerA": [
+      {
+        "providerId": "anilist:585",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "domestic-detail",
+          "text": "작은 탁자와 찻잔, 소파의 천 무늬, 인형들이 인물 주변을 빽빽하게 채우는 일상 공간의 정교한 배경 표현.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/mimi030.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 30",
+            "anchor": "생활용품과 인형이 있는 방에서 차를 마시는 두 사람"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:843",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "narrow-passage",
+          "text": "좁은 국숫집 계단에서 서로 스쳐 지나는 두 인물의 배치와 반복되는 음악이 함께 등장한다.",
+          "source": {
+            "url": "https://www.criterion.com/current/posts/2413-sight-sound-poll-2012-in-the-mood-for-love",
+            "label": "Criterion 감독 발언 포함",
+            "anchor": "좁은 국숫집 계단에서 두 인물이 시선을 나누며 지나치고 감독은 반복 음악을 두 사람이 느리게 함께 춤추는 것으로 비유했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 814,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|1995|귀를 기울이면",
+        "target": "FILM|2000|화양연화",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈귀를 기울이면〉: 여름의 녹색과 차분한 실내 목재 색조. 〈화양연화〉: 치파오 무늬와 붉은 실내가 겹치는 색채.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "321218adf74c88b0",
+    "pairKey": "ANIME|1997|모노노케 히메~~FILM|2002|피아니스트",
+    "a": "ANIME|1997|모노노케 히메",
+    "b": "FILM|2002|피아니스트",
+    "providerA": [
+      {
+        "providerId": "anilist:164",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "color-emphasis",
+          "text": "검고 푸른 숲 배경 한가운데에 붉고 흰 가면과 흰 털 장식을 한 산을 배치해 인물의 몸짓을 강조한다.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/mononoke015.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 15",
+            "anchor": "어두운 숲 배경에서 붉고 흰 가면이 강조된 산"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:423",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-odd.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 580,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "FILM|2002|피아니스트",
+        "target": "ANIME|1997|모노노케 히메",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈피아니스트〉: 회색과 탁한 흙빛이 지배하는 도시 외부 팔레트. 〈모노노케 히메〉: 숲의 녹색과 제철 마을의 주황색 불빛을 구분.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "d299d56d05be49c0",
+    "pairKey": "ANIME|1997|모노노케 히메~~FILM|2003|매트릭스 3: 레볼루션",
+    "a": "ANIME|1997|모노노케 히메",
+    "b": "FILM|2003|매트릭스 3: 레볼루션",
+    "providerA": [
+      {
+        "providerId": "anilist:164",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "color-emphasis",
+          "text": "검고 푸른 숲 배경 한가운데에 붉고 흰 가면과 흰 털 장식을 한 산을 배치해 인물의 몸짓을 강조한다.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/mononoke015.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 15",
+            "anchor": "어두운 숲 배경에서 붉고 흰 가면이 강조된 산"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:605",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-even.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 533,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "FILM|2003|매트릭스 3: 레볼루션",
+        "target": "ANIME|1997|모노노케 히메",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈매트릭스 3: 레볼루션〉: 도시의 큰 방어 공간과 수많은 작은 형상을 맞붙인 화면. 〈모노노케 히메〉: 거대한 신들의 형상과 인간의 움직임을 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "25131da46dcf602e",
+    "pairKey": "ANIME|1997|모노노케 히메~~FILM|2017|블레이드 러너 2049",
+    "a": "ANIME|1997|모노노케 히메",
+    "b": "FILM|2017|블레이드 러너 2049",
+    "providerA": [
+      {
+        "providerId": "anilist:164",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "color-emphasis",
+          "text": "검고 푸른 숲 배경 한가운데에 붉고 흰 가면과 흰 털 장식을 한 산을 배치해 인물의 몸짓을 강조한다.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/mononoke015.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 15",
+            "anchor": "어두운 숲 배경에서 붉고 흰 가면이 강조된 산"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:335984",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "moving-light",
+          "text": "창문이나 뚜렷한 광원이 없는 사각형 세트의 벽 위로 움직이는 빛의 무늬를 만들었다.",
+          "source": {
+            "url": "https://theasc.com/article/deakins-blade-runner-2049/",
+            "label": "Roger Deakins 직접 상영 해설",
+            "anchor": "창문 없는 각진 세트 내부에 움직이는 빛의 무늬를 만들었다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 578,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|2017|블레이드 러너 2049",
+        "target": "ANIME|1997|모노노케 히메",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈블레이드 러너 2049〉: 거대한 조각상과 작은 인물을 같은 화면에 배치. 〈모노노케 히메〉: 거대한 신들의 형상과 인간의 움직임을 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "9c80249ae71af8d5",
+    "pairKey": "ANIME|1997|소녀혁명 우테나~~FILM|2019|어스",
+    "a": "ANIME|1997|소녀혁명 우테나",
+    "b": "FILM|2019|어스",
+    "providerA": [
+      {
+        "providerId": "anime:소녀혁명우테나:1997",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "impossible-duelling-stage",
+          "text": "첫 결투장은 하늘에 떠 있는 성 아래 놓인다. 학원의 학생들이 겨루는 자리를 일상의 건물과 다른 공간으로 그린다.",
+          "source": {
+            "url": "https://www.youtube.com/watch?v=bYIeiV6LDs0",
+            "label": "KING AMUSEMENT CREATIVE · 1997년 TV판 1화 공식 공개·본문 소개",
+            "anchor": "왕자가 되고 싶은 우테나, 장미의 신부 안시, 학생회 결투자들의 장미 문장 반지, 결투장 상공에 떠 있는 성."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:458723",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "프레임과 특수효과",
+          "text": "도플갱어 장면은 디지털 얼굴 교체에만 의존하지 않고 카메라 위치와 대역 배우의 배치를 미리 스토리보드로 설계해 같은 인물이 한 공간에 있는 듯 촬영한다.",
+          "source": {
+            "url": "https://filmmakermagazine.com/107761-theres-something-to-be-said-for-eliminating-bariables-and-keeping-things-simplistic-dp-mike-gioulakis-on-the-doppelgangers-of-us/",
+            "label": "촬영감독 Mike Gioulakis 직접 인터뷰",
+            "anchor": "Instead of primarily using face replacements, uses clever camera placement and doubles; storyboards coverage"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 212,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|1997|소녀혁명 우테나",
+        "target": "FILM|2019|어스",
+        "tier": "structural",
+        "method": null,
+        "reason": "이미지의 반복 · 〈소녀혁명 우테나〉: 결투장 계단을 오르는 동일 화면의 반복. 〈어스〉: 거울처럼 반복되는 짝의 움직임.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "36408865be62181a",
+    "pairKey": "ANIME|1997|소녀혁명 우테나~~FILM|2023|퍼펙트 데이즈",
+    "a": "ANIME|1997|소녀혁명 우테나",
+    "b": "FILM|2023|퍼펙트 데이즈",
+    "providerA": [
+      {
+        "providerId": "anime:소녀혁명우테나:1997",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "impossible-duelling-stage",
+          "text": "첫 결투장은 하늘에 떠 있는 성 아래 놓인다. 학원의 학생들이 겨루는 자리를 일상의 건물과 다른 공간으로 그린다.",
+          "source": {
+            "url": "https://www.youtube.com/watch?v=bYIeiV6LDs0",
+            "label": "KING AMUSEMENT CREATIVE · 1997년 TV판 1화 공식 공개·본문 소개",
+            "anchor": "왕자가 되고 싶은 우테나, 장미의 신부 안시, 학생회 결투자들의 장미 문장 반지, 결투장 상공에 떠 있는 성."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "wikidata:Q117663112",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "compact-frame",
+          "text": "감독 승인 판본은 1.33:1 화면비로 구성되어 있고 나뭇잎 사이 햇살이 반복되는 시각적 소재다.",
+          "source": {
+            "url": "https://www.criterion.com/films/34274-perfect-days",
+            "label": "Criterion 감독 승인 판본",
+            "anchor": "도쿄 공중화장실 청소부의 작은 교류와 나뭇잎 사이 햇살을 강조하며 화면비는 1.33:1이다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 459,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|2023|퍼펙트 데이즈",
+        "target": "ANIME|1997|소녀혁명 우테나",
+        "tier": "structural",
+        "method": null,
+        "reason": "이미지의 반복 · 〈퍼펙트 데이즈〉: 기상과 출근과 식사라는 같은 일과를 작은 차이 속에 반복. 〈소녀혁명 우테나〉: 결투장 계단을 오르는 동일 화면의 반복.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "860a24978a3e72e6",
+    "pairKey": "ANIME|1997|퍼펙트 블루~~FILM|1953|동경 이야기",
+    "a": "ANIME|1997|퍼펙트 블루",
+    "b": "FILM|1953|동경 이야기",
+    "providerA": [
+      {
+        "providerId": "anime:퍼펙트블루:1997",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "nested-performance",
+          "text": "극중 드라마 속 역할과 미마의 현실, 환상·사이버 공간을 서로 뒤섞는 극중극 구성으로 두 층위의 경계를 흐린다.",
+          "source": {
+            "url": "https://gkids.com/films/perfect-blue/",
+            "label": "GKIDS 공식 배급작 소개",
+            "anchor": "아이돌 미마의 배우 전향, 스토커와 살인 사건, 극중극과 현실·환상·사이버 공간의 혼합"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:18148",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "low-static-camera",
+          "text": "다다미에 앉은 사람의 낮은 눈높이에서 정적으로 촬영하는 오즈의 구도와 여유로운 장면 전환이 특징이다.",
+          "source": {
+            "url": "https://www.criterion.com/films/284-tokyo-story",
+            "label": "Criterion 배급 소개",
+            "anchor": "노부부가 전후 도쿄의 다 큰 자녀를 찾아가며 오즈의 정적인 낮은 카메라 구도와 느린 리듬이 설명된다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 113,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "FILM|1953|동경 이야기",
+        "target": "ANIME|1997|퍼펙트 블루",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈동경 이야기〉: 방의 기둥과 미닫이문으로 나뉜 사각형 구도. 〈퍼펙트 블루〉: 창문과 거울의 반사로 인물 형상을 중첩.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "011d67526e2d94e6",
+    "pairKey": "ANIME|1997|퍼펙트 블루~~FILM|1989|해리가 샐리를 만났을 때",
+    "a": "ANIME|1997|퍼펙트 블루",
+    "b": "FILM|1989|해리가 샐리를 만났을 때",
+    "providerA": [
+      {
+        "providerId": "anime:퍼펙트블루:1997",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "nested-performance",
+          "text": "극중 드라마 속 역할과 미마의 현실, 환상·사이버 공간을 서로 뒤섞는 극중극 구성으로 두 층위의 경계를 흐린다.",
+          "source": {
+            "url": "https://gkids.com/films/perfect-blue/",
+            "label": "GKIDS 공식 배급작 소개",
+            "anchor": "아이돌 미마의 배우 전향, 스토커와 살인 사건, 극중극과 현실·환상·사이버 공간의 혼합"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:639",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-odd.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 587,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|1989|해리가 샐리를 만났을 때",
+        "target": "ANIME|1997|퍼펙트 블루",
+        "tier": "structural",
+        "method": null,
+        "reason": "장면을 이어 붙이는 시간 · 〈해리가 샐리를 만났을 때〉: 여러 해를 건너뛰며 같은 두 인물이 다시 만나는 구조. 〈퍼펙트 블루〉: 꿈의 장면에서 촬영 중인 장면으로 경계 없이 넘어가는 컷.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "5b5f51729a1a9a79",
+    "pairKey": "ANIME|1997|퍼펙트 블루~~FILM|2013|어바웃 타임",
+    "a": "ANIME|1997|퍼펙트 블루",
+    "b": "FILM|2013|어바웃 타임",
+    "providerA": [
+      {
+        "providerId": "anime:퍼펙트블루:1997",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "nested-performance",
+          "text": "극중 드라마 속 역할과 미마의 현실, 환상·사이버 공간을 서로 뒤섞는 극중극 구성으로 두 층위의 경계를 흐린다.",
+          "source": {
+            "url": "https://gkids.com/films/perfect-blue/",
+            "label": "GKIDS 공식 배급작 소개",
+            "anchor": "아이돌 미마의 배우 전향, 스토커와 살인 사건, 극중극과 현실·환상·사이버 공간의 혼합"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:122906",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-odd.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 868,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|2013|어바웃 타임",
+        "target": "ANIME|1997|퍼펙트 블루",
+        "tier": "structural",
+        "method": null,
+        "reason": "장면을 이어 붙이는 시간 · 〈어바웃 타임〉: 동일한 날짜의 장면을 세부를 바꿔서 반복 제시. 〈퍼펙트 블루〉: 꿈의 장면에서 촬영 중인 장면으로 경계 없이 넘어가는 컷.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "3203a64cb61d87cc",
+    "pairKey": "ANIME|1997|퍼펙트 블루~~FILM|2016|아가씨",
+    "a": "ANIME|1997|퍼펙트 블루",
+    "b": "FILM|2016|아가씨",
+    "providerA": [
+      {
+        "providerId": "anime:퍼펙트블루:1997",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "nested-performance",
+          "text": "극중 드라마 속 역할과 미마의 현실, 환상·사이버 공간을 서로 뒤섞는 극중극 구성으로 두 층위의 경계를 흐린다.",
+          "source": {
+            "url": "https://gkids.com/films/perfect-blue/",
+            "label": "GKIDS 공식 배급작 소개",
+            "anchor": "아이돌 미마의 배우 전향, 스토커와 살인 사건, 극중극과 현실·환상·사이버 공간의 혼합"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:290098",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-odd.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 144,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|2016|아가씨",
+        "target": "ANIME|1997|퍼펙트 블루",
+        "tier": "structural",
+        "method": null,
+        "reason": "무엇을 보여 주고 가리는가 · 〈아가씨〉: 동일한 사건을 다른 인물의 시점에서 다시 제시. 〈퍼펙트 블루〉: 배우가 연기하는 시점과 바라보는 시점의 반복 전환.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "83751fcc1fd6fb3e",
+    "pairKey": "ANIME|1997|퍼펙트 블루~~FILM|2019|어벤져스: 엔드게임",
+    "a": "ANIME|1997|퍼펙트 블루",
+    "b": "FILM|2019|어벤져스: 엔드게임",
+    "providerA": [
+      {
+        "providerId": "anime:퍼펙트블루:1997",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "nested-performance",
+          "text": "극중 드라마 속 역할과 미마의 현실, 환상·사이버 공간을 서로 뒤섞는 극중극 구성으로 두 층위의 경계를 흐린다.",
+          "source": {
+            "url": "https://gkids.com/films/perfect-blue/",
+            "label": "GKIDS 공식 배급작 소개",
+            "anchor": "아이돌 미마의 배우 전향, 스토커와 살인 사건, 극중극과 현실·환상·사이버 공간의 혼합"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:299534",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-even.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 559,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|2019|어벤져스: 엔드게임",
+        "target": "ANIME|1997|퍼펙트 블루",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈어벤져스: 엔드게임〉: 둥근 문 모양의 밝은 테두리를 여러 층으로 펼친 화면. 〈퍼펙트 블루〉: 창문과 거울의 반사로 인물 형상을 중첩.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "19e0f2046234a256",
+    "pairKey": "ANIME|1998|Kareshi Kanojo no Jijou~~FILM|1966|퍼소나",
+    "a": "ANIME|1998|Kareshi Kanojo no Jijou",
+    "b": "FILM|1966|퍼소나",
+    "providerA": [
+      {
+        "providerId": "anilist:145",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:797",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "contrast-light",
+          "text": "스벤 뉘크비스트의 흑백 화면은 강한 명암과 부드러운 빛을 함께 사용한다.",
+          "source": {
+            "url": "https://www.criterion.com/films/28491-persona",
+            "label": "Criterion 배급 소개",
+            "anchor": "말을 멈춘 배우와 수다스러운 간호사가 고립된 섬의 오두막에서 지내며, 뉘크비스트가 강한 명암 및 부드러운 빛으로 촬영했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 653,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|1998|Kareshi Kanojo no Jijou",
+        "target": "FILM|1966|퍼소나",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈Kareshi Kanojo no Jijou〉: 화면에 큼직한 자막과 손그림 만화 칸을 배열. 〈퍼소나〉: 두 얼굴을 겹치거나 반씩 합쳐 한 얼굴처럼 배열.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "e09504d479cf0e01",
+    "pairKey": "ANIME|1998|Kareshi Kanojo no Jijou~~FILM|2000|화양연화",
+    "a": "ANIME|1998|Kareshi Kanojo no Jijou",
+    "b": "FILM|2000|화양연화",
+    "providerA": [
+      {
+        "providerId": "anilist:145",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:843",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "narrow-passage",
+          "text": "좁은 국숫집 계단에서 서로 스쳐 지나는 두 인물의 배치와 반복되는 음악이 함께 등장한다.",
+          "source": {
+            "url": "https://www.criterion.com/current/posts/2413-sight-sound-poll-2012-in-the-mood-for-love",
+            "label": "Criterion 감독 발언 포함",
+            "anchor": "좁은 국숫집 계단에서 두 인물이 시선을 나누며 지나치고 감독은 반복 음악을 두 사람이 느리게 함께 춤추는 것으로 비유했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 654,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|1998|Kareshi Kanojo no Jijou",
+        "target": "FILM|2000|화양연화",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈Kareshi Kanojo no Jijou〉: 화면에 큼직한 자막과 손그림 만화 칸을 배열. 〈화양연화〉: 문틀과 벽 모서리 뒤에 인물을 가두는 구도.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "abd58388c9d2d552",
+    "pairKey": "ANIME|1998|Serial Experiments Lain~~FILM|1943|제인 에어",
+    "a": "ANIME|1998|Serial Experiments Lain",
+    "b": "FILM|1943|제인 에어",
+    "providerA": [
+      {
+        "providerId": "anime:serialexperimentslain:1998",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:22744",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "first-person-voiceover",
+          "text": "조앤 폰테인의 제인 에어가 화면 밖에서 이야기하는 1인칭 내레이션을 영화 전체에 걸쳐 사용했다.",
+          "source": {
+            "url": "https://catalog.afi.com/Film/712-JANE-EYRE",
+            "label": "AFI 영화 카탈로그",
+            "anchor": "조앤 폰테인이 제인의 화면 밖 내레이션을 담당하며 원작의 1인칭 서술을 영화에 옮겼다."
+          }
+        },
+        "batch": "film-archival.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 561,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "FILM|1943|제인 에어",
+        "target": "ANIME|1998|Serial Experiments Lain",
+        "tier": "structural",
+        "method": null,
+        "reason": "빛과 그림자의 배치 · 〈제인 에어〉: 흑백 화면에 깊은 그림자와 촛불 계열의 밝은 점을 대비. 〈Serial Experiments Lain〉: 하얗게 날아간 거리와 검붉은 그림자의 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "ee90ebd97f864e0a",
+    "pairKey": "ANIME|1998|Serial Experiments Lain~~FILM|1994|쇼생크 탈출",
+    "a": "ANIME|1998|Serial Experiments Lain",
+    "b": "FILM|1994|쇼생크 탈출",
+    "providerA": [
+      {
+        "providerId": "anime:serialexperimentslain:1998",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:278",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "조명과 색온도",
+          "text": "텅스텐용 필름에 맞춰 색온도를 보정하지 않고 주광 계열 조명을 그대로 사용해 의도한 색감을 만들고, 벽의 색도 촬영감독이 원하는 색에 맞춰 선택했다.",
+          "source": {
+            "url": "https://theasc.com/article/flashback-the-shawshank-redemption/",
+            "label": "ASC Roger Deakins 촬영 제작 기사·발언",
+            "anchor": "Shot daylight-balanced sources without correction to stock 3200-degree rating; chosen wall paint"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 769,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|1994|쇼생크 탈출",
+        "target": "ANIME|1998|Serial Experiments Lain",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈쇼생크 탈출〉: 감옥의 수직 창살과 반복되는 복도 구조. 〈Serial Experiments Lain〉: 전깃줄이 하늘을 수직·수평으로 가로지르는 이미지.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "57b73c61262d6c79",
+    "pairKey": "ANIME|1998|Serial Experiments Lain~~FILM|2008|다크 나이트",
+    "a": "ANIME|1998|Serial Experiments Lain",
+    "b": "FILM|2008|다크 나이트",
+    "providerA": [
+      {
+        "providerId": "anime:serialexperimentslain:1998",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:155",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "imax-capture",
+          "text": "할리우드 장편 제작에 처음으로 IMAX 필름 카메라 촬영을 도입해 대형 화면을 구성했다.",
+          "source": {
+            "url": "https://theasc.com/article/christopher-nolan-on-oppenheimer/",
+            "label": "Christopher Nolan 감독 직접 인터뷰",
+            "anchor": "다크 나이트는 IMAX 카메라로 촬영한 최초의 할리우드 장편 영화라고 감독이 설명한다."
+          }
+        },
+        "batch": "film-sweep-even.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 825,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "FILM|2008|다크 나이트",
+        "target": "ANIME|1998|Serial Experiments Lain",
+        "tier": "structural",
+        "method": null,
+        "reason": "빛과 그림자의 배치 · 〈다크 나이트〉: 도시의 밤을 밝히는 실제 거리 광원과 깊은 그림자. 〈Serial Experiments Lain〉: 하얗게 날아간 거리와 검붉은 그림자의 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "7138d1e8c5fc8514",
+    "pairKey": "ANIME|1998|마스터 키튼~~FILM|2013|Her",
+    "a": "ANIME|1998|마스터 키튼",
+    "b": "FILM|2013|Her",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:34674",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:152601",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "색채와 의상",
+          "text": "미래의 의상을 은색 기계 이미지 대신 따뜻한 색으로 구성하고 파란색을 배제하는 방향을 검토했으며 시어도어에게 붉은 셔츠를 입힌다.",
+          "source": {
+            "url": "https://www.latimes.com/entertainment/movies/moviesnow/la-et-mn-her-spike-jonze-future-costumes-20131223-story.html",
+            "label": "LA Times 의상 제작진 직접 인터뷰",
+            "anchor": "Costume creation; interest in absence of blue; Theodore red shirt; warm colors"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 417,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|1998|마스터 키튼",
+        "target": "FILM|2013|Her",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈마스터 키튼〉: 사물 단서의 근접 그림과 인물 반응을 교차 제시. 〈Her〉: 군중의 도시에서 주인공 얼굴만 가까이 남기는 구도.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "93079ec1223febf5",
+    "pairKey": "ANIME|1999|소녀혁명 우테나 - Adolescence 묵시록~~TV|2021|오징어 게임",
+    "a": "ANIME|1999|소녀혁명 우테나 - Adolescence 묵시록",
+    "b": "TV|2021|오징어 게임",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:19738",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "surreal-theatrical-form",
+          "text": "장미의 신부를 둘러싼 결투를 동화적 서사와 초현실적 오페라 형식의 결합으로 표현한다.",
+          "source": {
+            "url": "https://gkids.com/films/adolescence-of-utena/",
+            "label": "GKIDS 공식 배급작 소개",
+            "anchor": "왕자가 되려는 우테나와 장미의 신부를 둘러싼 결투, 동화와 초현실주의 오페라 형식"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:tv:93405",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "색채와 미술",
+          "text": "달고나 경기 세트의 벽에 구름을 크레용으로 직접 그려 어린이 놀이터의 분위기를 구현한다.",
+          "source": {
+            "url": "https://www.netflix.com/tudum/articles/squid-game-honeycomb-candy-maker",
+            "label": "Netflix 제작진 인터뷰",
+            "anchor": "Designer Chae describes clouds hand-drawn on wall with crayons"
+          }
+        },
+        "batch": "television-game.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 404,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|1999|소녀혁명 우테나 - Adolescence 묵시록",
+        "target": "TV|2021|오징어 게임",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈소녀혁명 우테나 - Adolescence 묵시록〉: 현실적인 학교 공간 대신 이동하고 재배치되는 건축물로 구성한 배경. 〈오징어 게임〉: 서로 엇갈리게 이어지는 계단 통로의 반복.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "d7549a35294a408a",
+    "pairKey": "ANIME|2001|센과 치히로의 행방불명~~FILM|2013|Her",
+    "a": "ANIME|2001|센과 치히로의 행방불명",
+    "b": "FILM|2013|Her",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-scale",
+          "text": "과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 3",
+            "anchor": "거리의 양쪽 건물과 작은 인물 세 명"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:152601",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "색채와 의상",
+          "text": "미래의 의상을 은색 기계 이미지 대신 따뜻한 색으로 구성하고 파란색을 배제하는 방향을 검토했으며 시어도어에게 붉은 셔츠를 입힌다.",
+          "source": {
+            "url": "https://www.latimes.com/entertainment/movies/moviesnow/la-et-mn-her-spike-jonze-future-costumes-20131223-story.html",
+            "label": "LA Times 의상 제작진 직접 인터뷰",
+            "anchor": "Costume creation; interest in absence of blue; Theodore red shirt; warm colors"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 84,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|2013|Her",
+        "target": "ANIME|2001|센과 치히로의 행방불명",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈Her〉: 살구색과 붉은 옷이 반복되는 따뜻한 도시 팔레트. 〈센과 치히로의 행방불명〉: 붉은 목욕탕과 푸른 물 위의 열차 풍경을 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "f2be810ef3697a26",
+    "pairKey": "ANIME|2001|센과 치히로의 행방불명~~TV|2021|오징어 게임",
+    "a": "ANIME|2001|센과 치히로의 행방불명",
+    "b": "TV|2021|오징어 게임",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-scale",
+          "text": "과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 3",
+            "anchor": "거리의 양쪽 건물과 작은 인물 세 명"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:tv:93405",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "색채와 미술",
+          "text": "달고나 경기 세트의 벽에 구름을 크레용으로 직접 그려 어린이 놀이터의 분위기를 구현한다.",
+          "source": {
+            "url": "https://www.netflix.com/tudum/articles/squid-game-honeycomb-candy-maker",
+            "label": "Netflix 제작진 인터뷰",
+            "anchor": "Designer Chae describes clouds hand-drawn on wall with crayons"
+          }
+        },
+        "batch": "television-game.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 364,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "TV|2021|오징어 게임",
+        "target": "ANIME|2001|센과 치히로의 행방불명",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈오징어 게임〉: 서로 엇갈리게 이어지는 계단 통로의 반복. 〈센과 치히로의 행방불명〉: 터널과 다리와 계단을 지나 공간의 층을 이동하는 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "7f185f295d993918",
+    "pairKey": "ANIME|2001|센과 치히로의 행방불명~~TV|2022|작은 아씨들",
+    "a": "ANIME|2001|센과 치히로의 행방불명",
+    "b": "TV|2022|작은 아씨들",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-scale",
+          "text": "과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 3",
+            "anchor": "거리의 양쪽 건물과 작은 인물 세 명"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:tv:134675",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "television-game.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 464,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "TV|2022|작은 아씨들",
+        "target": "ANIME|2001|센과 치히로의 행방불명",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈작은 아씨들〉: 난초의 푸른빛을 제한된 강조 색으로 반복. 〈센과 치히로의 행방불명〉: 붉은 목욕탕과 푸른 물 위의 열차 풍경을 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "ca041ebd09a14647",
+    "pairKey": "ANIME|2002|공각기동대 STAND ALONE COMPLEX~~FILM|2003|올드보이",
+    "a": "ANIME|2002|공각기동대 STAND ALONE COMPLEX",
+    "b": "FILM|2003|올드보이",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:1095",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "colored-episode-structure",
+          "text": "감독은 일회 완결 편의 제목 배경을 녹색, 웃는 남자와 관련된 장기 사건 편의 제목 배경을 파랑으로 구분했다.",
+          "source": {
+            "url": "https://theghostintheshell.jp/feature/interview08_2",
+            "label": "공식 출판사·배급사 작품 안내",
+            "anchor": "2002 TV 감독 인터뷰: 개별 사건 편·웃는 남자 관련 편의 구분, 타이틀 백 색상 녹색과 파랑"
+          }
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:670",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-odd.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 546,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2002|공각기동대 STAND ALONE COMPLEX",
+        "target": "FILM|2003|올드보이",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈공각기동대 STAND ALONE COMPLEX〉: 도시의 고층 구조물과 실내 작전 공간을 정밀한 직선으로 배열. 〈올드보이〉: 좁고 가로로 긴 복도를 무대처럼 펼친 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "4ec98ebff55207e3",
+    "pairKey": "ANIME|2002|하이바네 연맹~~FILM|1979|스토커",
+    "a": "ANIME|2002|하이바네 연맹",
+    "b": "FILM|1979|스토커",
+    "providerA": [
+      {
+        "providerId": "anime:하이바네연맹:2002",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "halo-and-hair-silhouette",
+          "text": "라카의 머리카락은 둥근 고리에 끌려 올라가는 것처럼 삐쳐 있다. 빛고리가 인물의 윤곽까지 바꾸는 디자인이다.",
+          "source": {
+            "url": "https://www.nbcuni.co.jp/rondorobe/anime/haibane/about/rakka.html",
+            "label": "NBC유니버설 · 공식 캐릭터 사전 라카",
+            "anchor": "라카의 이름은 추락하는 꿈에서 왔으며, 머리카락은 머리 위의 고리에 끌리는 것처럼 위로 뻗쳐 있다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:1398",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "sepia-green-contrast",
+          "text": "세피아의 낮은 밝기와 강한 명암의 인물 근접 화면 외에 녹색과 검정이 대비되는 공간 전신 구도를 사용한다.",
+          "source": {
+            "url": "https://filmcolors.org/galleries/stalker-1979/",
+            "label": "BFI National Film Archive 프린트 사진 기록",
+            "anchor": "1979년 프린트의 기록 사진에서 세피아 저조도 근접 장면, 녹색과 검정 대비 전신 구도, 수면과 질감의 장면이 구분되어 기록되어 있다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 202,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2002|하이바네 연맹",
+        "target": "FILM|1979|스토커",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈하이바네 연맹〉: 세피아에 가까운 차분한 도시 색조. 〈스토커〉: 구역 밖의 세피아 색조와 구역 안의 자연색 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "8285dce700403967",
+    "pairKey": "ANIME|2002|하이바네 연맹~~FILM|2006|판의 미로",
+    "a": "ANIME|2002|하이바네 연맹",
+    "b": "FILM|2006|판의 미로",
+    "providerA": [
+      {
+        "providerId": "anime:하이바네연맹:2002",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "halo-and-hair-silhouette",
+          "text": "라카의 머리카락은 둥근 고리에 끌려 올라가는 것처럼 삐쳐 있다. 빛고리가 인물의 윤곽까지 바꾸는 디자인이다.",
+          "source": {
+            "url": "https://www.nbcuni.co.jp/rondorobe/anime/haibane/about/rakka.html",
+            "label": "NBC유니버설 · 공식 캐릭터 사전 라카",
+            "anchor": "라카의 이름은 추락하는 꿈에서 왔으며, 머리카락은 머리 위의 고리에 끌리는 것처럼 위로 뻗쳐 있다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:1417",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "색채와 조명",
+          "text": "오필리아의 환상에는 짙은 진홍과 황금빛 호박색을 배치하고 다락방 등의 장면에서는 차가운 배경과 따뜻한 조명을 한 화면에 섞는다.",
+          "source": {
+            "url": "https://theasc.com/post/historical-2/pans-labyrinth-cinematography-navarro/",
+            "label": "ASC 감독·촬영감독 제작 인터뷰",
+            "anchor": "Ofelia fantasy mainly warm deep crimsons/ambers; attic cool background mixed with warm light"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 203,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2002|하이바네 연맹",
+        "target": "FILM|2006|판의 미로",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈하이바네 연맹〉: 세피아에 가까운 차분한 도시 색조. 〈판의 미로〉: 차가운 청색의 현실 공간과 따뜻한 황금빛 환상 공간.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "29716c9423dd1f0a",
+    "pairKey": "ANIME|2003|도쿄 갓파더즈~~FILM|1982|블레이드 러너",
+    "a": "ANIME|2003|도쿄 갓파더즈",
+    "b": "FILM|1982|블레이드 러너",
+    "providerA": [
+      {
+        "providerId": "anilist:759",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "score-contrast",
+          "text": "사회에서 소외된 인물들의 부모 찾기 여정에 스즈키 케이이치의 경쾌하고 익살스러운 음악을 결합한다.",
+          "source": {
+            "url": "https://store.gkids.com/collections/gkids-collection/products/tokyo-godfathers",
+            "label": "GKIDS 공식 배급판 소개",
+            "anchor": "2003년작, 버려진 아기를 찾은 세 명이 아기 부모의 행방을 추적, 스즈키 케이이치의 경쾌한 음악"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:78",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "빛과 그림자",
+          "text": "연기 속의 강한 빛줄기와 역광으로 인물과 공간을 나누고, 연기가 적은 장면은 조명 각도에 맞춰 저대비 필터를 사용해 같은 화면 질감을 유지한다.",
+          "source": {
+            "url": "https://theasc.com/article/blade-runner-cronenweths-photography/",
+            "label": "ASC 촬영감독 Jordan Cronenweth 제작 인터뷰",
+            "anchor": "Strong shafts and backlighting; adjusted low-contrast filters to smoke density/light angle"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 349,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2003|도쿄 갓파더즈",
+        "target": "FILM|1982|블레이드 러너",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈도쿄 갓파더즈〉: 상점가와 지하도와 골목을 가로지르는 도시 배경. 〈블레이드 러너〉: 혼잡한 지상 거리와 높은 기업 건물의 수직 배치.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "176060dd0d3128d7",
+    "pairKey": "ANIME|2003|도쿄 갓파더즈~~FILM|1998|트루먼 쇼",
+    "a": "ANIME|2003|도쿄 갓파더즈",
+    "b": "FILM|1998|트루먼 쇼",
+    "providerA": [
+      {
+        "providerId": "anilist:759",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "score-contrast",
+          "text": "사회에서 소외된 인물들의 부모 찾기 여정에 스즈키 케이이치의 경쾌하고 익살스러운 음악을 결합한다.",
+          "source": {
+            "url": "https://store.gkids.com/collections/gkids-collection/products/tokyo-godfathers",
+            "label": "GKIDS 공식 배급판 소개",
+            "anchor": "2003년작, 버려진 아기를 찾은 세 명이 아기 부모의 행방을 추적, 스즈키 케이이치의 경쾌한 음악"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:37165",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "시점과 프레임",
+          "text": "자동차 라디오가 있던 자리의 광각 렌즈 앞에 가림판을 두고 회전문에도 카메라를 배치하는 등 마을 속 숨은 감시 카메라의 시선을 구현한다.",
+          "source": {
+            "url": "https://theasc.com/article/the-truman-show-cinematography/",
+            "label": "ASC 촬영감독 Peter Biziou 제작 인터뷰",
+            "anchor": "Wide-angle lens where car dashboard radio would be, masking gobo in front lens; revolving-door camera"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 781,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|1998|트루먼 쇼",
+        "target": "ANIME|2003|도쿄 갓파더즈",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈트루먼 쇼〉: 인위적으로 정렬된 교외 마을 건물과 높은 수평선. 〈도쿄 갓파더즈〉: 상점가와 지하도와 골목을 가로지르는 도시 배경.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "fdacb2ee44557ade",
+    "pairKey": "ANIME|2003|도쿄 갓파더즈~~FILM|2006|판의 미로",
+    "a": "ANIME|2003|도쿄 갓파더즈",
+    "b": "FILM|2006|판의 미로",
+    "providerA": [
+      {
+        "providerId": "anilist:759",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "score-contrast",
+          "text": "사회에서 소외된 인물들의 부모 찾기 여정에 스즈키 케이이치의 경쾌하고 익살스러운 음악을 결합한다.",
+          "source": {
+            "url": "https://store.gkids.com/collections/gkids-collection/products/tokyo-godfathers",
+            "label": "GKIDS 공식 배급판 소개",
+            "anchor": "2003년작, 버려진 아기를 찾은 세 명이 아기 부모의 행방을 추적, 스즈키 케이이치의 경쾌한 음악"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:1417",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "색채와 조명",
+          "text": "오필리아의 환상에는 짙은 진홍과 황금빛 호박색을 배치하고 다락방 등의 장면에서는 차가운 배경과 따뜻한 조명을 한 화면에 섞는다.",
+          "source": {
+            "url": "https://theasc.com/post/historical-2/pans-labyrinth-cinematography-navarro/",
+            "label": "ASC 감독·촬영감독 제작 인터뷰",
+            "anchor": "Ofelia fantasy mainly warm deep crimsons/ambers; attic cool background mixed with warm light"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 348,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2003|도쿄 갓파더즈",
+        "target": "FILM|2006|판의 미로",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈도쿄 갓파더즈〉: 밤거리의 푸른빛과 따뜻한 크리스마스 조명. 〈판의 미로〉: 차가운 청색의 현실 공간과 따뜻한 황금빛 환상 공간.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "07988fa872cd7f99",
+    "pairKey": "ANIME|2003|텍스놀라이즈~~FILM|2014|매직 인 더 문라이트",
+    "a": "ANIME|2003|텍스놀라이즈",
+    "b": "FILM|2014|매직 인 더 문라이트",
+    "providerA": [
+      {
+        "providerId": "anime:텍스놀라이즈:2003",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "pale-overexposed-figure-contours",
+          "text": "3화의 한 장면은 두 인물과 뒤의 벽을 거의 같은 밝기의 엷은 청회색으로 그린다. 뻗은 팔의 가는 윤곽과 한 인물의 짙은 머리카락만 두드러진다.",
+          "source": {
+            "url": "https://www.b-ch.com/titles/6111/003",
+            "label": "반다이 채널 · 2003년 TV판 3화 TEXHNOPHILE",
+            "anchor": "이치세가 부모에 관한 불행한 기억에서 깨어나자 닥은 자신이 만든 의수와 의족을 조정하기 시작한다. 같은 3화의 공식 스틸은 팔을 뻗은 인물과 그 앞의 다른 인물을 윤곽이 희미해질 만큼 밝은 청회색 공간에 담는다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:229297",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-even.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 556,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|2014|매직 인 더 문라이트",
+        "target": "ANIME|2003|텍스놀라이즈",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈매직 인 더 문라이트〉: 밝은 여름 의상과 정원의 녹색을 반복. 〈텍스놀라이즈〉: 탁한 녹색과 회색의 제한적인 지하 도시 색조.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "3f2f24d09f255e0e",
+    "pairKey": "ANIME|2003|텍스놀라이즈~~TV|2024|기생수: 더 그레이",
+    "a": "ANIME|2003|텍스놀라이즈",
+    "b": "TV|2024|기생수: 더 그레이",
+    "providerA": [
+      {
+        "providerId": "anime:텍스놀라이즈:2003",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "pale-overexposed-figure-contours",
+          "text": "3화의 한 장면은 두 인물과 뒤의 벽을 거의 같은 밝기의 엷은 청회색으로 그린다. 뻗은 팔의 가는 윤곽과 한 인물의 짙은 머리카락만 두드러진다.",
+          "source": {
+            "url": "https://www.b-ch.com/titles/6111/003",
+            "label": "반다이 채널 · 2003년 TV판 3화 TEXHNOPHILE",
+            "anchor": "이치세가 부모에 관한 불행한 기억에서 깨어나자 닥은 자신이 만든 의수와 의족을 조정하기 시작한다. 같은 3화의 공식 스틸은 팔을 뻗은 인물과 그 앞의 다른 인물을 윤곽이 희미해질 만큼 밝은 청회색 공간에 담는다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:tv:208825",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "television-game.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 622,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "TV|2024|기생수: 더 그레이",
+        "target": "ANIME|2003|텍스놀라이즈",
+        "tier": "structural",
+        "method": null,
+        "reason": "화면과 지면의 질감 · 〈기생수: 더 그레이〉: 실사 피부의 질감에 기생 생물의 디지털 표면을 결합. 〈텍스놀라이즈〉: 낡고 부식된 도시 표면을 강조하는 배경 미술.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "3ae6d5398d172f76",
+    "pairKey": "ANIME|2005|강철의 연금술사: 샴발라를 정복하는 자~~FILM|2016|컨택트",
+    "a": "ANIME|2005|강철의 연금술사: 샴발라를 정복하는 자",
+    "b": "FILM|2016|컨택트",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:14003",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-editions.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:329865",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "screen-light-contrast",
+          "text": "어두운 우주선 접촉 공간의 끝에 밝은 직사각형 스크린을 두고 외계인의 형체를 부분적으로 가린다.",
+          "source": {
+            "url": "https://time.com/4677598/arrival-oscar-cinematography/",
+            "label": "감독·촬영감독 직접 인터뷰",
+            "anchor": "제임스 터렐의 빛과 공간 작품에서 영감을 얻어 어두운 공간 끝 밝은 직사각형 스크린으로 외계인의 형체를 부분적으로 숨겼다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 400,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2005|강철의 연금술사: 샴발라를 정복하는 자",
+        "target": "FILM|2016|컨택트",
+        "tier": "structural",
+        "method": null,
+        "reason": "장면을 이어 붙이는 시간 · 〈강철의 연금술사: 샴발라를 정복하는 자〉: 서로 다른 세계의 사건 진행을 교차시키는 편집. 〈컨택트〉: 서로 다른 시점의 기억 이미지가 현재에 삽입되는 편집.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "9fd7f78df128e561",
+    "pairKey": "ANIME|2005|강철의 연금술사: 샴발라를 정복하는 자~~FILM|2019|작은 아씨들",
+    "a": "ANIME|2005|강철의 연금술사: 샴발라를 정복하는 자",
+    "b": "FILM|2019|작은 아씨들",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:14003",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-editions.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:331482",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "시간과 서술",
+          "text": "조의 회상을 중심으로 과거와 현재를 오가며 네 자매의 성장을 비선형적으로 펼친다.",
+          "source": {
+            "url": "https://www.sonypictures.com/movies/littlewomen",
+            "label": "Sony Pictures 2019판 소개",
+            "anchor": "Greta Gerwig uses Alcott novel and writings; Jo reflects back and forth; four sisters living on own terms"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 401,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2005|강철의 연금술사: 샴발라를 정복하는 자",
+        "target": "FILM|2019|작은 아씨들",
+        "tier": "structural",
+        "method": null,
+        "reason": "장면을 이어 붙이는 시간 · 〈강철의 연금술사: 샴발라를 정복하는 자〉: 서로 다른 세계의 사건 진행을 교차시키는 편집. 〈작은 아씨들〉: 현재의 사건과 과거의 사건을 교차시키는 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "92b4c2659b80717f",
+    "pairKey": "ANIME|2005|유리가면~~FILM|2019|기생충",
+    "a": "ANIME|2005|유리가면",
+    "b": "FILM|2019|기생충",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:35175",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:496243",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "vertical-set-design",
+          "text": "반지하의 낮은 주거 공간과 도시를 내려다보는 높은 호화 저택을 대비하도록 제작 디자인을 구성한다.",
+          "source": {
+            "url": "https://www.criterion.com/films/30619-parasite",
+            "label": "Criterion 배급 소개",
+            "anchor": "낮은 동네 반지하의 가난한 가족과 높은 곳의 현대적 부유층 저택 가족이 위험한 관계로 얽힌다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 641,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2005|유리가면",
+        "target": "FILM|2019|기생충",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈유리가면〉: 무대의 객석과 분장실을 반복 배치해 연극의 공간 구성. 〈기생충〉: 반지하와 저택을 잇는 계단과 높낮이의 반복.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "315a71a4059dc18b",
+    "pairKey": "ANIME|2005|유리가면~~TV|2021|오징어 게임",
+    "a": "ANIME|2005|유리가면",
+    "b": "TV|2021|오징어 게임",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:35175",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:tv:93405",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "색채와 미술",
+          "text": "달고나 경기 세트의 벽에 구름을 크레용으로 직접 그려 어린이 놀이터의 분위기를 구현한다.",
+          "source": {
+            "url": "https://www.netflix.com/tudum/articles/squid-game-honeycomb-candy-maker",
+            "label": "Netflix 제작진 인터뷰",
+            "anchor": "Designer Chae describes clouds hand-drawn on wall with crayons"
+          }
+        },
+        "batch": "television-game.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 642,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2005|유리가면",
+        "target": "TV|2021|오징어 게임",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈유리가면〉: 무대의 객석과 분장실을 반복 배치해 연극의 공간 구성. 〈오징어 게임〉: 서로 엇갈리게 이어지는 계단 통로의 반복.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "fea5dd9450097dbd",
+    "pairKey": "ANIME|2006|데스노트~~FILM|1988|미시시피 버닝",
+    "a": "ANIME|2006|데스노트",
+    "b": "FILM|1988|미시시피 버닝",
+    "providerA": [
+      {
+        "providerId": "anime:데스노트:2006",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "foreground-human-background-shinigami",
+          "text": "2화의 대표 장면은 팔을 머리 뒤로 올리고 앉은 라이토를 앞에 두고 그 어깨 너머에 웃는 사신을 둔다. 두 표정이 한 화면 안에서 대비된다.",
+          "source": {
+            "url": "https://www.netflix.com/jp/title/70204970",
+            "label": "넷플릭스 · 2006년 애니메이션 회차 목록과 1·2화 장면 이미지",
+            "anchor": "1화 이미지에서 라이토는 고개를 숙여 손에 기대고 얼굴 상당 부분이 그늘에 잠긴다. 2화 이미지는 머리 뒤로 팔을 든 라이토와 그 뒤에서 웃는 사신을 앞뒤로 배치한다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:1632",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-even.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 552,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "FILM|1988|미시시피 버닝",
+        "target": "ANIME|2006|데스노트",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈미시시피 버닝〉: 메마른 흙길의 따뜻한 색과 깊은 밤의 어두운 화면 대비. 〈데스노트〉: 인물 대립을 붉은색과 푸른색으로 대비시키는 이미지.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "993b7554105e189e",
+    "pairKey": "ANIME|2006|데스노트~~FILM|2000|화양연화",
+    "a": "ANIME|2006|데스노트",
+    "b": "FILM|2000|화양연화",
+    "providerA": [
+      {
+        "providerId": "anime:데스노트:2006",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "foreground-human-background-shinigami",
+          "text": "2화의 대표 장면은 팔을 머리 뒤로 올리고 앉은 라이토를 앞에 두고 그 어깨 너머에 웃는 사신을 둔다. 두 표정이 한 화면 안에서 대비된다.",
+          "source": {
+            "url": "https://www.netflix.com/jp/title/70204970",
+            "label": "넷플릭스 · 2006년 애니메이션 회차 목록과 1·2화 장면 이미지",
+            "anchor": "1화 이미지에서 라이토는 고개를 숙여 손에 기대고 얼굴 상당 부분이 그늘에 잠긴다. 2화 이미지는 머리 뒤로 팔을 든 라이토와 그 뒤에서 웃는 사신을 앞뒤로 배치한다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:843",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "narrow-passage",
+          "text": "좁은 국숫집 계단에서 서로 스쳐 지나는 두 인물의 배치와 반복되는 음악이 함께 등장한다.",
+          "source": {
+            "url": "https://www.criterion.com/current/posts/2413-sight-sound-poll-2012-in-the-mood-for-love",
+            "label": "Criterion 감독 발언 포함",
+            "anchor": "좁은 국숫집 계단에서 두 인물이 시선을 나누며 지나치고 감독은 반복 음악을 두 사람이 느리게 함께 춤추는 것으로 비유했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 242,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2006|데스노트",
+        "target": "FILM|2000|화양연화",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈데스노트〉: 인물 대립을 붉은색과 푸른색으로 대비시키는 이미지. 〈화양연화〉: 치파오 무늬와 붉은 실내가 겹치는 색채.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "18c4f04527d1cadc",
+    "pairKey": "ANIME|2006|데스노트~~FILM|2001|멀홀랜드 드라이브",
+    "a": "ANIME|2006|데스노트",
+    "b": "FILM|2001|멀홀랜드 드라이브",
+    "providerA": [
+      {
+        "providerId": "anime:데스노트:2006",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "foreground-human-background-shinigami",
+          "text": "2화의 대표 장면은 팔을 머리 뒤로 올리고 앉은 라이토를 앞에 두고 그 어깨 너머에 웃는 사신을 둔다. 두 표정이 한 화면 안에서 대비된다.",
+          "source": {
+            "url": "https://www.netflix.com/jp/title/70204970",
+            "label": "넷플릭스 · 2006년 애니메이션 회차 목록과 1·2화 장면 이미지",
+            "anchor": "1화 이미지에서 라이토는 고개를 숙여 손에 기대고 얼굴 상당 부분이 그늘에 잠긴다. 2화 이미지는 머리 뒤로 팔을 든 라이토와 그 뒤에서 웃는 사신을 앞뒤로 배치한다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:1018",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "병렬 서사",
+          "text": "베티가 낯선 여성의 정체를 추적하는 사건과 애덤이 영화 배역을 정하는 과정에서 겪는 난관을 병렬로 배치한다.",
+          "source": {
+            "url": "https://www.criterion.com/films/28050-mulholland-dr",
+            "label": "Criterion 정식 배급판 소개",
+            "anchor": "Betty arrives seeking stardom, teams with amnesiac woman, director Adam faces casting difficulties"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 241,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2006|데스노트",
+        "target": "FILM|2001|멀홀랜드 드라이브",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈데스노트〉: 인물 대립을 붉은색과 푸른색으로 대비시키는 이미지. 〈멀홀랜드 드라이브〉: 파란 상자와 붉은 무대 커튼의 반복.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "488a4ff784f6fe4e",
+    "pairKey": "ANIME|2006|데스노트~~FILM|2018|치하야후루 무스비",
+    "a": "ANIME|2006|데스노트",
+    "b": "FILM|2018|치하야후루 무스비",
+    "providerA": [
+      {
+        "providerId": "anime:데스노트:2006",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "foreground-human-background-shinigami",
+          "text": "2화의 대표 장면은 팔을 머리 뒤로 올리고 앉은 라이토를 앞에 두고 그 어깨 너머에 웃는 사신을 둔다. 두 표정이 한 화면 안에서 대비된다.",
+          "source": {
+            "url": "https://www.netflix.com/jp/title/70204970",
+            "label": "넷플릭스 · 2006년 애니메이션 회차 목록과 1·2화 장면 이미지",
+            "anchor": "1화 이미지에서 라이토는 고개를 숙여 손에 기대고 얼굴 상당 부분이 그늘에 잠긴다. 2화 이미지는 머리 뒤로 팔을 든 라이토와 그 뒤에서 웃는 사신을 앞뒤로 배치한다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:485114",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 543,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|2018|치하야후루 무스비",
+        "target": "ANIME|2006|데스노트",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈치하야후루 무스비〉: 카드를 뻗는 손과 팀원들의 표정을 짧게 교차하는 편집. 〈데스노트〉: 필기 동작과 얼굴을 빠른 컷으로 교차하는 극적인 편집.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "0af9d5ac9891fee8",
+    "pairKey": "ANIME|2006|시간을 달리는 소녀~~FILM|2016|문라이트",
+    "a": "ANIME|2006|시간을 달리는 소녀",
+    "b": "FILM|2016|문라이트",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:14069",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "line",
+          "text": "마코토의 얼굴에 장식적인 선과 복잡한 면을 줄여 어린아이와 어른 사이를 오가는 표정의 미세한 변화를 자유롭게 그릴 수 있도록 했다.",
+          "source": {
+            "url": "https://www.awn.com/animationworld/girl-who-leapt-through-time-interview-director-mamoru-hosoda",
+            "label": "호소다 마모루 감독 직접 인터뷰",
+            "anchor": "마코토 캐릭터 디자인 문답: 17세의 어린 면과 성숙한 면을 표현하기 위해 장식적 얼굴 대신 단순한 설계로 다양한 표정 변화에 집중."
+          }
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:376867",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "location-color-palette",
+          "text": "마이애미의 마젠타·연두·바닷빛 청색을 화면 색채에 반영하고 피부의 따뜻한 색을 살렸다.",
+          "source": {
+            "url": "https://www.arri.com/news-en/-moonlight-dp-james-laxton-creates-poetic-look-on-alexa",
+            "label": "촬영감독 James Laxton 직접 인터뷰",
+            "anchor": "마이애미의 풍경에서 마젠타, 연두, 바닷빛 청색을 채택하고 인물의 피부를 따뜻하고 거칠지 않게 촬영했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 126,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|2016|문라이트",
+        "target": "ANIME|2006|시간을 달리는 소녀",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈문라이트〉: 푸른 밤과 자주빛 실내 조명이 피부에 남는 색채. 〈시간을 달리는 소녀〉: 여름의 푸른 하늘과 선명한 녹색.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "5ca1537da8dfb492",
+    "pairKey": "ANIME|2006|시간을 달리는 소녀~~FILM|2021|매트릭스: 리저렉션",
+    "a": "ANIME|2006|시간을 달리는 소녀",
+    "b": "FILM|2021|매트릭스: 리저렉션",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:14069",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "line",
+          "text": "마코토의 얼굴에 장식적인 선과 복잡한 면을 줄여 어린아이와 어른 사이를 오가는 표정의 미세한 변화를 자유롭게 그릴 수 있도록 했다.",
+          "source": {
+            "url": "https://www.awn.com/animationworld/girl-who-leapt-through-time-interview-director-mamoru-hosoda",
+            "label": "호소다 마모루 감독 직접 인터뷰",
+            "anchor": "마코토 캐릭터 디자인 문답: 17세의 어린 면과 성숙한 면을 표현하기 위해 장식적 얼굴 대신 단순한 설계로 다양한 표정 변화에 집중."
+          }
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:624860",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-odd.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 536,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "FILM|2021|매트릭스: 리저렉션",
+        "target": "ANIME|2006|시간을 달리는 소녀",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈매트릭스: 리저렉션〉: 이전 영화의 녹색보다 자연광에 가까운 따뜻한 색을 사용한 가상 공간. 〈시간을 달리는 소녀〉: 여름의 푸른 하늘과 선명한 녹색.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "b5bbecabeabc438c",
+    "pairKey": "ANIME|2006|파프리카~~FILM|2001|멀홀랜드 드라이브",
+    "a": "ANIME|2006|파프리카",
+    "b": "FILM|2001|멀홀랜드 드라이브",
+    "providerA": [
+      {
+        "providerId": "anime:파프리카:2006",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "composition",
+          "text": "버려진 물건들과 잊힌 종교적 상징을 한데 모아 움직이는 꿈속 행렬을 만든다.",
+          "source": {
+            "url": "https://screenanarchy.com/2006/10/paprika-interview-with-satoshi-kon.html",
+            "label": "곤 사토시 감독 직접 인터뷰 번역",
+            "anchor": "꿈의 시각화 문답: 버려진 물건, 잊힌 종교 상징을 행렬로 묶은 선택과 3D 기법 실험 설명."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:1018",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "병렬 서사",
+          "text": "베티가 낯선 여성의 정체를 추적하는 사건과 애덤이 영화 배역을 정하는 과정에서 겪는 난관을 병렬로 배치한다.",
+          "source": {
+            "url": "https://www.criterion.com/films/28050-mulholland-dr",
+            "label": "Criterion 정식 배급판 소개",
+            "anchor": "Betty arrives seeking stardom, teams with amnesiac woman, director Adam faces casting difficulties"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 187,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2006|파프리카",
+        "target": "FILM|2001|멀홀랜드 드라이브",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈파프리카〉: 서로 다른 꿈 공간의 같은 동작을 맞춰 잇는 컷. 〈멀홀랜드 드라이브〉: 운전석 시야와 도로 너머 먼 도시 불빛을 대비하는 밤 장면.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "afc05a241504580c",
+    "pairKey": "ANIME|2006|파프리카~~FILM|2015|캐롤",
+    "a": "ANIME|2006|파프리카",
+    "b": "FILM|2015|캐롤",
+    "providerA": [
+      {
+        "providerId": "anime:파프리카:2006",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "composition",
+          "text": "버려진 물건들과 잊힌 종교적 상징을 한데 모아 움직이는 꿈속 행렬을 만든다.",
+          "source": {
+            "url": "https://screenanarchy.com/2006/10/paprika-interview-with-satoshi-kon.html",
+            "label": "곤 사토시 감독 직접 인터뷰 번역",
+            "anchor": "꿈의 시각화 문답: 버려진 물건, 잊힌 종교 상징을 행렬로 묶은 선택과 3D 기법 실험 설명."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:258480",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-odd.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 906,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "FILM|2015|캐롤",
+        "target": "ANIME|2006|파프리카",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈캐롤〉: 흐린 녹색과 붉은색이 감도는 실내와 의상. 〈파프리카〉: 행진의 강렬한 원색과 현실 실내의 차분한 색조.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "f894869529667804",
+    "pairKey": "ANIME|2009|강철의 연금술사 BROTHERHOOD~~FILM|1953|동경 이야기",
+    "a": "ANIME|2009|강철의 연금술사 BROTHERHOOD",
+    "b": "FILM|1953|동경 이야기",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:31911",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "blue-uplight-on-childhood-faces",
+          "text": "2화 대표 장면은 어린 형제의 얼굴을 나란히 놓고 아래에서 올라오는 푸른빛으로 비춘다. 닮은 두 표정이 같은 광원에 묶인다.",
+          "source": {
+            "url": "https://www.hagaren.jp/about/story.html",
+            "label": "2009년 FULLMETAL ALCHEMIST 공식 · 1화·2화 소개와 회차 스틸",
+            "anchor": "1화에서 에드와 알은 중앙에서 대총통의 명을 받아 반체제 쪽으로 돌아선 전직 국가연금술사 아이작을 추적한다. 2화 소개 스틸은 어린 형제의 얼굴에 아래서 푸른빛이 번진다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:18148",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "low-static-camera",
+          "text": "다다미에 앉은 사람의 낮은 눈높이에서 정적으로 촬영하는 오즈의 구도와 여유로운 장면 전환이 특징이다.",
+          "source": {
+            "url": "https://www.criterion.com/films/284-tokyo-story",
+            "label": "Criterion 배급 소개",
+            "anchor": "노부부가 전후 도쿄의 다 큰 자녀를 찾아가며 오즈의 정적인 낮은 카메라 구도와 느린 리듬이 설명된다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 632,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2009|강철의 연금술사 BROTHERHOOD",
+        "target": "FILM|1953|동경 이야기",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈강철의 연금술사 BROTHERHOOD〉: 짧게 과장된 인물 개그 그림에서 정교한 움직임으로 전환. 〈동경 이야기〉: 인물 대화 사이에 빈 마을 풍경을 끼우는 편집.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "b2da845a0378d8ce",
+    "pairKey": "ANIME|2010|아마가미 SS~~FILM|2019|어스",
+    "a": "ANIME|2010|아마가미 SS",
+    "b": "FILM|2019|어스",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:52083",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:458723",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "프레임과 특수효과",
+          "text": "도플갱어 장면은 디지털 얼굴 교체에만 의존하지 않고 카메라 위치와 대역 배우의 배치를 미리 스토리보드로 설계해 같은 인물이 한 공간에 있는 듯 촬영한다.",
+          "source": {
+            "url": "https://filmmakermagazine.com/107761-theres-something-to-be-said-for-eliminating-bariables-and-keeping-things-simplistic-dp-mike-gioulakis-on-the-doppelgangers-of-us/",
+            "label": "촬영감독 Mike Gioulakis 직접 인터뷰",
+            "anchor": "Instead of primarily using face replacements, uses clever camera placement and doubles; storyboards coverage"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 421,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2010|아마가미 SS",
+        "target": "FILM|2019|어스",
+        "tier": "structural",
+        "method": null,
+        "reason": "이미지의 반복 · 〈아마가미 SS〉: 학교와 거리의 동일한 장소가 다른 이야기에서 되풀이. 〈어스〉: 거울처럼 반복되는 짝의 움직임.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "e3cb7531a82e9951",
+    "pairKey": "ANIME|2011|Persona 4 the Animation~~FILM|2008|시네도키, 뉴욕",
+    "a": "ANIME|2011|Persona 4 the Animation",
+    "b": "FILM|2008|시네도키, 뉴욕",
+    "providerA": [
+      {
+        "providerId": "anilist:10588",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:4960",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "공간과 재현 구조",
+          "text": "뉴욕의 창고를 반복적으로 확장되는 연극의 공간으로 삼고 배우들의 관계와 실제 관계를 중첩해 연극과 현실의 경계를 흐린다.",
+          "source": {
+            "url": "https://www.sonypictures.com/movies/synecdochenewyork",
+            "label": "Sony Pictures 작품 소개",
+            "anchor": "Caden obsessed with mortality; wife leaves with daughter; gathers cast in warehouse; years fold, dramatic reality blurs"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 657,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2011|Persona 4 the Animation",
+        "target": "FILM|2008|시네도키, 뉴욕",
+        "tier": "structural",
+        "method": null,
+        "reason": "장면을 이어 붙이는 시간 · 〈Persona 4 the Animation〉: 날짜가 표시되는 화면으로 인물의 생활 시간을 분절. 〈시네도키, 뉴욕〉: 하루의 대화 안에서도 달과 해가 건너뛰는 시간 생략.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "a3ddb8775b613459",
+    "pairKey": "ANIME|2011|마법소녀 마도카 마기카~~FILM|2023|패스트 라이브즈",
+    "a": "ANIME|2011|마법소녀 마도카 마기카",
+    "b": "FILM|2023|패스트 라이브즈",
+    "providerA": [
+      {
+        "providerId": "anime:마법소녀마도카마기카:2011",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "contrasting-motion-vocabularies",
+          "text": "이누카레는 마녀와 사역마가 다른 인물들과 확연히 다르게 움직이도록 설계했다. 낯선 존재임을 생김새뿐 아니라 움직임으로도 구분한다.",
+          "source": {
+            "url": "https://note.com/madoka_magica/n/na9738d2c8ac5?hl=en",
+            "label": "공식 TV판 가이드북 · 극단 이누카레 인터뷰 재록",
+            "anchor": "연출진은 마녀와 사역마의 움직임이 다른 등장인물의 움직임과 두드러지게 다르도록 했다고 설명한다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:666277",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "필름과 질감",
+          "text": "촬영감독은 세월의 흐름을 담되 시대에 고정되지 않는 화면을 만들기 위해 35mm 3-perf 필름을 사용했다.",
+          "source": {
+            "url": "https://www.kodak.com/en/motion/blog-post/past-lives/",
+            "label": "Kodak 촬영감독 샤비어 커치너 인터뷰",
+            "anchor": "35mm 3-perf, desire to make time feel timeless; Nora meets Arthur at writers retreat; discusses in-yun"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 208,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2011|마법소녀 마도카 마기카",
+        "target": "FILM|2023|패스트 라이브즈",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈마법소녀 마도카 마기카〉: 평범한 교실에서 원근이 뒤틀린 결계 공간으로 전환. 〈패스트 라이브즈〉: 뉴욕 보도와 창문을 통해 이어지는 도시 공간.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "639cf5b422597882",
+    "pairKey": "ANIME|2012|마법소녀 마도카☆마기카 [후편] 영원의 이야기~~FILM|2006|판의 미로",
+    "a": "ANIME|2012|마법소녀 마도카☆마기카 [후편] 영원의 이야기",
+    "b": "FILM|2006|판의 미로",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:152044",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "viewpoint",
+          "text": "후편에서는 마도카와 다른 길을 걷던 호무라를 또 하나의 중심인물로 삼아 그녀의 사연을 드러낸다.",
+          "source": {
+            "url": "https://www.wowow.co.jp/detail/105730",
+            "label": "WOWOW 방송 작품 소개",
+            "anchor": "마도카는 계약을 고민하고 호무라는 자기 소원을 되짚으며 마도카의 계약을 막으려 한다."
+          }
+        },
+        "batch": "anime-films-series.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:1417",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "색채와 조명",
+          "text": "오필리아의 환상에는 짙은 진홍과 황금빛 호박색을 배치하고 다락방 등의 장면에서는 차가운 배경과 따뜻한 조명을 한 화면에 섞는다.",
+          "source": {
+            "url": "https://theasc.com/post/historical-2/pans-labyrinth-cinematography-navarro/",
+            "label": "ASC 감독·촬영감독 제작 인터뷰",
+            "anchor": "Ofelia fantasy mainly warm deep crimsons/ambers; attic cool background mixed with warm light"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 519,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2012|마법소녀 마도카☆마기카 [후편] 영원의 이야기",
+        "target": "FILM|2006|판의 미로",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈마법소녀 마도카☆마기카 [후편] 영원의 이야기〉: 강렬한 분홍빛 이미지와 어두운 추상 공간의 색 대비. 〈판의 미로〉: 차가운 청색의 현실 공간과 따뜻한 황금빛 환상 공간.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "f6d1174a2c3247e8",
+    "pairKey": "ANIME|2013|마법소녀 마도카☆마기카 [신편] 반역의 이야기~~FILM|2016|아가씨",
+    "a": "ANIME|2013|마법소녀 마도카☆마기카 [신편] 반역의 이야기",
+    "b": "FILM|2016|아가씨",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:212162",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-editions.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:290098",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-odd.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 407,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2013|마법소녀 마도카☆마기카 [신편] 반역의 이야기",
+        "target": "FILM|2016|아가씨",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈마법소녀 마도카☆마기카 [신편] 반역의 이야기〉: 정교하게 배열된 실내 사물과 동화풍 실루엣을 맞붙인 화면. 〈아가씨〉: 문과 창살로 시야를 겹겹이 구획한 실내 구도.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "e85790d11191dd31",
+    "pairKey": "ANIME|2013|진격의 거인~~FILM|2006|칠드런 오브 맨",
+    "a": "ANIME|2013|진격의 거인",
+    "b": "FILM|2006|칠드런 오브 맨",
+    "providerA": [
+      {
+        "providerId": "anime:진격의거인:2013",
+        "formLead": {
+          "status": "grounded-reading",
+          "confidence": "interpretation anchored to source",
+          "axis": "scale-by-familiar-landmark",
+          "text": "초대형 거인의 덩치를 이미 거대하게 설정한 50m 성벽과 견주어 보여 준다. 익숙한 경계의 높이가 인물의 크기를 읽는 기준이다.",
+          "source": {
+            "url": "https://www.witstudio.co.jp/works/shingeki",
+            "label": "WIT STUDIO · 2013년 TV판 작품 기록",
+            "anchor": "거인의 침략을 막는 50m 성벽과 그 너머를 보고 싶어 하는 에렌. 성벽보다 큰 거인이 등장한다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:9693",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "continuous-car-movement",
+          "text": "자동차 안에서 카메라가 앞뒤와 좌우를 자유롭게 이동하며 인물 사이를 연속해서 촬영한다.",
+          "source": {
+            "url": "https://theasc.com/article/children-of-men-humanitys-last-hope/",
+            "label": "촬영감독 Emmanuel Lubezki 직접 인터뷰",
+            "anchor": "자동차 내부의 연속 촬영에서 카메라가 앞뒤와 좌우로 움직이며 인물들 사이에 들어간다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 164,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|2006|칠드런 오브 맨",
+        "target": "ANIME|2013|진격의 거인",
+        "tier": "structural",
+        "method": null,
+        "reason": "움직이는 시점 · 〈칠드런 오브 맨〉: 좁은 자동차 안에서 여러 좌석을 향해 돌아가는 연속 촬영. 〈진격의 거인〉: 건물 사이를 급격히 회전하며 이동하는 가상 시점.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "47207f5bed764cc2",
+    "pairKey": "ANIME|2013|진격의 거인~~FILM|2008|시네도키, 뉴욕",
+    "a": "ANIME|2013|진격의 거인",
+    "b": "FILM|2008|시네도키, 뉴욕",
+    "providerA": [
+      {
+        "providerId": "anime:진격의거인:2013",
+        "formLead": {
+          "status": "grounded-reading",
+          "confidence": "interpretation anchored to source",
+          "axis": "scale-by-familiar-landmark",
+          "text": "초대형 거인의 덩치를 이미 거대하게 설정한 50m 성벽과 견주어 보여 준다. 익숙한 경계의 높이가 인물의 크기를 읽는 기준이다.",
+          "source": {
+            "url": "https://www.witstudio.co.jp/works/shingeki",
+            "label": "WIT STUDIO · 2013년 TV판 작품 기록",
+            "anchor": "거인의 침략을 막는 50m 성벽과 그 너머를 보고 싶어 하는 에렌. 성벽보다 큰 거인이 등장한다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:4960",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "공간과 재현 구조",
+          "text": "뉴욕의 창고를 반복적으로 확장되는 연극의 공간으로 삼고 배우들의 관계와 실제 관계를 중첩해 연극과 현실의 경계를 흐린다.",
+          "source": {
+            "url": "https://www.sonypictures.com/movies/synecdochenewyork",
+            "label": "Sony Pictures 작품 소개",
+            "anchor": "Caden obsessed with mortality; wife leaves with daughter; gathers cast in warehouse; years fold, dramatic reality blurs"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 215,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2013|진격의 거인",
+        "target": "FILM|2008|시네도키, 뉴욕",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈진격의 거인〉: 높은 벽과 거대한 형상 앞에 작게 놓인 인물들. 〈시네도키, 뉴욕〉: 극장 안에 실제 도시 크기의 세트가 자라나는 크기 확장.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "47c658794485caf8",
+    "pairKey": "ANIME|2014|기생수~~FILM|2019|조조 래빗",
+    "a": "ANIME|2014|기생수",
+    "b": "FILM|2019|조조 래빗",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:61459",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "limb-to-face-transformation",
+          "text": "미기의 설정화에서는 가늘게 늘어난 돌기 끝에 눈이 달리고 손바닥 쪽에 이빨 난 입이 벌어진다. 손의 일부가 얼굴의 일부로 바뀐다.",
+          "source": {
+            "url": "https://www.vap.co.jp/kiseiju/sp/chara/migi.html",
+            "label": "VAP · 2014년 애니메이션 미기 캐릭터 설정화",
+            "anchor": "공식 설정화와 변형 예시 그림에서 손가락처럼 가늘게 뻗은 돌기 끝에 눈이 달리고, 손바닥 쪽에 이빨이 난 입이 나타나는 형상을 확인."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:515001",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-even.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 898,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|2019|조조 래빗",
+        "target": "ANIME|2014|기생수",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈조조 래빗〉: 신발 같은 특정 사물을 화면 아래에서 가까이 보여주는 구도. 〈기생수〉: 보통 사람의 얼굴과 일그러진 형상을 근접 이미지로 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "affeca71ea8b23a4",
+    "pairKey": "ANIME|2014|핑퐁~~FILM|1972|대부",
+    "a": "ANIME|2014|핑퐁",
+    "b": "FILM|1972|대부",
+    "providerA": [
+      {
+        "providerId": "anime:핑퐁:2014",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "split-screen-gaze-transfer",
+          "text": "3화의 분할 화면은 동작이 끝난 칸을 지우거나 색을 빼서 아직 움직이는 칸으로 시선을 넘긴다.",
+          "source": {
+            "url": "https://www.pingpong-anime.tv/taaf/",
+            "label": "공식 사이트 · 유아사 마사아키 감독의 회차별 연출 대담",
+            "anchor": "3화의 분할 화면에서 동작을 마친 칸을 지우거나 탈색해 아직 움직이는 칸으로 눈길을 모으는 연출을 설명한다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:238",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "빛과 그림자",
+          "text": "실내 벽을 밝히지 않는 조명으로 인물과 배경 사이의 어둠을 유지한다.",
+          "source": {
+            "url": "https://theasc.com/article/flashback-gordon-willis-asc-interview-at-afi-part-i/",
+            "label": "ASC 고든 윌리스 AFI 직접 인터뷰",
+            "anchor": "First Godfather film had no light on walls; direct interview first/second film"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 221,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2014|핑퐁",
+        "target": "FILM|1972|대부",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈핑퐁〉: 화면을 분할해 라켓과 공과 얼굴을 동시에 제시. 〈대부〉: 어두운 서재와 햇빛 속 결혼식 군중의 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "3508cc0013b74dd3",
+    "pairKey": "ANIME|2016|너의 이름은.~~FILM|1982|블레이드 러너",
+    "a": "ANIME|2016|너의 이름은.",
+    "b": "FILM|1982|블레이드 러너",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:372058",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "city-country-contrast",
+          "text": "세부를 살린 시골 풍경과 움직임이 가득한 도시 거리를 대비해 두 인물의 다른 생활공간을 보여 준다.",
+          "source": {
+            "url": "https://gkids.com/films/your-name/",
+            "label": "GKIDS · 신카이 마코토 애니메이션",
+            "anchor": "도시의 타키와 시골의 미츠하가 서로의 몸에서 깨어나며 두 장소의 서로 다른 일상에 들어간다."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:78",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "빛과 그림자",
+          "text": "연기 속의 강한 빛줄기와 역광으로 인물과 공간을 나누고, 연기가 적은 장면은 조명 각도에 맞춰 저대비 필터를 사용해 같은 화면 질감을 유지한다.",
+          "source": {
+            "url": "https://theasc.com/article/blade-runner-cronenweths-photography/",
+            "label": "ASC 촬영감독 Jordan Cronenweth 제작 인터뷰",
+            "anchor": "Strong shafts and backlighting; adjusted low-contrast filters to smoke density/light angle"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 592,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2016|너의 이름은.",
+        "target": "FILM|1982|블레이드 러너",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈너의 이름은.〉: 도쿄의 수직 건물과 산간 마을의 넓은 호수 풍경 대비. 〈블레이드 러너〉: 혼잡한 지상 거리와 높은 기업 건물의 수직 배치.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "c07f40463383957b",
+    "pairKey": "ANIME|2017|보석의 나라~~FILM|1988|미시시피 버닝",
+    "a": "ANIME|2017|보석의 나라",
+    "b": "FILM|1988|미시시피 버닝",
+    "providerA": [
+      {
+        "providerId": "anime:보석의나라:2017",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "simulated-crystalline-hair",
+          "text": "포스의 머리카락은 완전히 투명한 물체로 두지 않았다. 굴절·반사용 모델과 하이라이트를 조합해 머리 안쪽이 훤히 보이지 않아도 보석처럼 빛나게 했다.",
+          "source": {
+            "url": "https://cgworld.jp/feature/201710-cgw231T2-houseki-3.html",
+            "label": "CGWORLD · 오렌지의 CG 제작진이 제시한 포스 머리카락 제작 자료·발언",
+            "anchor": "속이 전부 비치지 않되 투명해 보이도록 굴절·반사용 모델과 색을 조절하고, 하이라이트 소재를 더했다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:1632",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-even.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 553,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|1988|미시시피 버닝",
+        "target": "ANIME|2017|보석의 나라",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈미시시피 버닝〉: 메마른 흙길의 따뜻한 색과 깊은 밤의 어두운 화면 대비. 〈보석의 나라〉: 밝은 풀밭과 반투명 보석 색의 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "94c080ea327ab784",
+    "pairKey": "ANIME|2017|보석의 나라~~FILM|2011|트리 오브 라이프",
+    "a": "ANIME|2017|보석의 나라",
+    "b": "FILM|2011|트리 오브 라이프",
+    "providerA": [
+      {
+        "providerId": "anime:보석의나라:2017",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "simulated-crystalline-hair",
+          "text": "포스의 머리카락은 완전히 투명한 물체로 두지 않았다. 굴절·반사용 모델과 하이라이트를 조합해 머리 안쪽이 훤히 보이지 않아도 보석처럼 빛나게 했다.",
+          "source": {
+            "url": "https://cgworld.jp/feature/201710-cgw231T2-houseki-3.html",
+            "label": "CGWORLD · 오렌지의 CG 제작진이 제시한 포스 머리카락 제작 자료·발언",
+            "anchor": "속이 전부 비치지 않되 투명해 보이도록 굴절·반사용 모델과 색을 조절하고, 하이라이트 소재를 더했다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:8967",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "자연광과 카메라 움직임",
+          "text": "인물의 움직임을 손으로 든 카메라로 따라가고 조명을 고정하기보다 실제 햇빛과 바람, 비의 변화가 화면에 들어오도록 촬영한다.",
+          "source": {
+            "url": "https://britishcinematographer.co.uk/emmanuel-lubezki-amc-asc-the-tree-of-life/",
+            "label": "British Cinematographer 촬영감독 Emmanuel Lubezki 직접 인터뷰",
+            "anchor": "Real light, sun, wind, rain as part of story; Lubezki operates handheld material personally"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 233,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2017|보석의 나라",
+        "target": "FILM|2011|트리 오브 라이프",
+        "tier": "structural",
+        "method": null,
+        "reason": "빛과 그림자의 배치 · 〈보석의 나라〉: 보석 머리카락과 몸에서 빛을 반사·투과시키는 3D 표현. 〈트리 오브 라이프〉: 사이로 스며드는 자연광과 역광을 강조하는 촬영.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "11da73e0693b50a9",
+    "pairKey": "ANIME|2017|블레이드 러너: 블랙 아웃 2022~~FILM|2006|판의 미로",
+    "a": "ANIME|2017|블레이드 러너: 블랙 아웃 2022",
+    "b": "FILM|2006|판의 미로",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:475946",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "animation-prequel",
+          "text": "실사 장편 블레이드 러너 2049의 이전 사건을 단편 애니메이션으로 구성한다.",
+          "source": {
+            "url": "https://www.crunchyroll.com/ko/series/GR09Z7W7R/blade-runner-black-out-2022",
+            "label": "크런치롤 공식 배급",
+            "anchor": "와타나베 신이치로가 연출한 블레이드 러너 2049의 단편 애니메이션 프롤로그."
+          }
+        },
+        "batch": "anime-films-series.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:1417",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "색채와 조명",
+          "text": "오필리아의 환상에는 짙은 진홍과 황금빛 호박색을 배치하고 다락방 등의 장면에서는 차가운 배경과 따뜻한 조명을 한 화면에 섞는다.",
+          "source": {
+            "url": "https://theasc.com/post/historical-2/pans-labyrinth-cinematography-navarro/",
+            "label": "ASC 감독·촬영감독 제작 인터뷰",
+            "anchor": "Ofelia fantasy mainly warm deep crimsons/ambers; attic cool background mixed with warm light"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 455,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2017|블레이드 러너: 블랙 아웃 2022",
+        "target": "FILM|2006|판의 미로",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈블레이드 러너: 블랙 아웃 2022〉: 밤의 청색 계열과 밝게 번지는 도시 조명. 〈판의 미로〉: 차가운 청색의 현실 공간과 따뜻한 황금빛 환상 공간.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "12db2f1b49863534",
+    "pairKey": "ANIME|2018|슈타인즈 게이트 제로~~FILM|2013|Her",
+    "a": "ANIME|2018|슈타인즈 게이트 제로",
+    "b": "FILM|2013|Her",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:78102",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-editions.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:152601",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "색채와 의상",
+          "text": "미래의 의상을 은색 기계 이미지 대신 따뜻한 색으로 구성하고 파란색을 배제하는 방향을 검토했으며 시어도어에게 붉은 셔츠를 입힌다.",
+          "source": {
+            "url": "https://www.latimes.com/entertainment/movies/moviesnow/la-et-mn-her-spike-jonze-future-costumes-20131223-story.html",
+            "label": "LA Times 의상 제작진 직접 인터뷰",
+            "anchor": "Costume creation; interest in absence of blue; Theodore red shirt; warm colors"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 648,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2018|슈타인즈 게이트 제로",
+        "target": "FILM|2013|Her",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈슈타인즈 게이트 제로〉: 회색 겨울 풍경과 청색 디지털 이미지가 반복되는 팔레트. 〈Her〉: 살구색과 붉은 옷이 반복되는 따뜻한 도시 팔레트.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "d44d9785b7df358d",
+    "pairKey": "ANIME|2019|Sora no Aosa wo Shiru Hito yo~~FILM|1984|듄",
+    "a": "ANIME|2019|Sora no Aosa wo Shiru Hito yo",
+    "b": "FILM|1984|듄",
+    "providerA": [
+      {
+        "providerId": "anilist:108577",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "line",
+          "text": "아오이의 눈썹을 굵게 디자인해 캐릭터의 강한 의지를 얼굴선에 나타낸다.",
+          "source": {
+            "url": "https://soraaoproject.jp/",
+            "label": "영화 공식 감독·각본·캐릭터디자인 대담",
+            "anchor": "캐릭터의 의지 강함을 나타내기 위해 아오이의 눈썹을 굵게 그림."
+          }
+        },
+        "batch": "anime-films-series.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:841",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "공간과 특수효과",
+          "text": "네 행성을 표현하기 위해 약 70개 세트를 지었으며 멕시코시티 스튜디오에 대형 블루스크린을 설치하고 카를로 람발디가 모래벌레를 디자인했다.",
+          "source": {
+            "url": "https://catalog.afi.com/Film/67647-DUNE?cxt=filmography",
+            "label": "AFI 1984년작 제작 기록",
+            "anchor": "70 sets for four planets, Churubusco eight soundstages, large blue screen 35×108 ft, Carlo Rambaldi sandworms"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 651,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2019|Sora no Aosa wo Shiru Hito yo",
+        "target": "FILM|1984|듄",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈Sora no Aosa wo Shiru Hito yo〉: 악기와 연주하는 손의 근접 화면을 인물 얼굴과 연결. 〈듄〉: 얼굴을 가까이 잡고 겹쳐지는 내면 독백.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "9fece8fab5c0d431",
+    "pairKey": "ANIME|2021|오드 택시~~FILM|2019|어스",
+    "a": "ANIME|2021|오드 택시",
+    "b": "FILM|2019|어스",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:116727",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "fragmented-signals",
+          "text": "의인화된 동물 캐릭터들을 비선형으로 연결하며 TV·라디오에서 단편 정보를 흘리는 시청각 구성.",
+          "source": {
+            "url": "https://www.crunchyroll.com/id/news/features/2021/6/11/feature-how-oddtaxis-big-cast-keeps-its-mystery-interesting",
+            "label": "공식 스트리밍 배급사 작품 해설",
+            "anchor": "동물 캐릭터 디자인, 비선형 구성, 라디오·TV 단서"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:458723",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "프레임과 특수효과",
+          "text": "도플갱어 장면은 디지털 얼굴 교체에만 의존하지 않고 카메라 위치와 대역 배우의 배치를 미리 스토리보드로 설계해 같은 인물이 한 공간에 있는 듯 촬영한다.",
+          "source": {
+            "url": "https://filmmakermagazine.com/107761-theres-something-to-be-said-for-eliminating-bariables-and-keeping-things-simplistic-dp-mike-gioulakis-on-the-doppelgangers-of-us/",
+            "label": "촬영감독 Mike Gioulakis 직접 인터뷰",
+            "anchor": "Instead of primarily using face replacements, uses clever camera placement and doubles; storyboards coverage"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 630,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2021|오드 택시",
+        "target": "FILM|2019|어스",
+        "tier": "structural",
+        "method": null,
+        "reason": "이미지의 반복 · 〈오드 택시〉: 같은 차량 내부에서 다른 조합의 인물 대화를 되풀이. 〈어스〉: 거울처럼 반복되는 짝의 움직임.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "c2d86436fa3864cd",
+    "pairKey": "ANIME|2022|스즈메의 문단속~~FILM|1968|2001 스페이스 오디세이",
+    "a": "ANIME|2022|스즈메의 문단속",
+    "b": "FILM|1968|2001 스페이스 오디세이",
+    "providerA": [
+      {
+        "providerId": "anilist:142770",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "threshold-staging",
+          "text": "무너진 장소 한가운데 멀쩡한 문 하나를 세워 현실과 다른 세계의 경계를 구체적인 사물로 보이게 한다.",
+          "source": {
+            "url": "https://www.cwfilms.jp/en/products/article/suzume.html",
+            "label": "CoMix Wave Films · 원 제작사 소개",
+            "anchor": "폐허 가운데 서 있는 오래된 문을 발견한 스즈메가 각지에서 열리는 문을 닫으러 간다."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:62",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "편집과 시간",
+          "text": "선사시대의 이미지에서 우주에 진출한 시대의 이미지로 컷을 연결해 수천 년의 시간을 단번에 압축한다.",
+          "source": {
+            "url": "https://app.powster.com/warnerbros/2001-a-space-odyssey/us/synopsis/",
+            "label": "Warner Bros 재개봉 공식 소개",
+            "anchor": "prehistoric past, millennia-spanning jump cut to space, astronaut Bowman voyage, human vs machine"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 733,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2022|스즈메의 문단속",
+        "target": "FILM|1968|2001 스페이스 오디세이",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈스즈메의 문단속〉: 홀로 서 있는 문을 배경 중앙에 세운 반복 구도. 〈2001 스페이스 오디세이〉: 우주선의 축을 중심에 맞춘 대칭 구도.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "c80ceb3eeb4408f4",
+    "pairKey": "ANIME|2022|스즈메의 문단속~~TV|2021|오징어 게임",
+    "a": "ANIME|2022|스즈메의 문단속",
+    "b": "TV|2021|오징어 게임",
+    "providerA": [
+      {
+        "providerId": "anilist:142770",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "threshold-staging",
+          "text": "무너진 장소 한가운데 멀쩡한 문 하나를 세워 현실과 다른 세계의 경계를 구체적인 사물로 보이게 한다.",
+          "source": {
+            "url": "https://www.cwfilms.jp/en/products/article/suzume.html",
+            "label": "CoMix Wave Films · 원 제작사 소개",
+            "anchor": "폐허 가운데 서 있는 오래된 문을 발견한 스즈메가 각지에서 열리는 문을 닫으러 간다."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:tv:93405",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "색채와 미술",
+          "text": "달고나 경기 세트의 벽에 구름을 크레용으로 직접 그려 어린이 놀이터의 분위기를 구현한다.",
+          "source": {
+            "url": "https://www.netflix.com/tudum/articles/squid-game-honeycomb-candy-maker",
+            "label": "Netflix 제작진 인터뷰",
+            "anchor": "Designer Chae describes clouds hand-drawn on wall with crayons"
+          }
+        },
+        "batch": "television-game.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 732,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2022|스즈메의 문단속",
+        "target": "TV|2021|오징어 게임",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈스즈메의 문단속〉: 홀로 서 있는 문을 배경 중앙에 세운 반복 구도. 〈오징어 게임〉: 대칭으로 정렬된 참가자와 기하학적인 경기장 배치.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "c58f976099870835",
+    "pairKey": "ANIME|2023|블루 자이언트~~FILM|1979|스토커",
+    "a": "ANIME|2023|블루 자이언트",
+    "b": "FILM|1979|스토커",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:887870",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "performed-music",
+          "text": "히로미가 작곡한 음악과 전문 연주자의 색소폰·드럼 연주를 영화 속 재즈 공연 장면의 소리로 사용한다.",
+          "source": {
+            "url": "https://gkids.com/2024/01/29/the-critically-acclaimed-jazz-anime-film-blue-giant-comes-to-blu-ray-and-major-digital-platforms-this-spring/",
+            "label": "GKIDS 배급사 음악 상세",
+            "anchor": "히로미의 음악, 바바 토모아키 색소폰, 이시카와 슌 드럼"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:1398",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "sepia-green-contrast",
+          "text": "세피아의 낮은 밝기와 강한 명암의 인물 근접 화면 외에 녹색과 검정이 대비되는 공간 전신 구도를 사용한다.",
+          "source": {
+            "url": "https://filmcolors.org/galleries/stalker-1979/",
+            "label": "BFI National Film Archive 프린트 사진 기록",
+            "anchor": "1979년 프린트의 기록 사진에서 세피아 저조도 근접 장면, 녹색과 검정 대비 전신 구도, 수면과 질감의 장면이 구분되어 기록되어 있다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 595,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2023|블루 자이언트",
+        "target": "FILM|1979|스토커",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈블루 자이언트〉: 재즈 음악에 악기와 손과 얼굴 쇼트를 맞추는 편집. 〈스토커〉: 인물이 자리를 떠날 때까지 공간에 오래 머무르는 쇼트.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "c54cf2e01a297a0d",
+    "pairKey": "ANIME|2023|장송의 프리렌~~FILM|2004|이터널 선샤인",
+    "a": "ANIME|2023|장송의 프리렌",
+    "b": "FILM|2004|이터널 선샤인",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:209867",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "region-specific-background-boards",
+          "text": "실제 여러 지역의 거리와 풍경을 조사한 뒤, 사람들이 사는 방식과 계절 변화까지 지역별로 나눠 여행지의 미술 보드를 만들었다.",
+          "source": {
+            "url": "https://frieren-anime.jp/news/929/",
+            "label": "애니메이션 공식 · 2023년 콘셉트 아트와 미술 보드 공개",
+            "anchor": "요시오카 세이코가 실제 국가와 지역의 거리를 조사하고 지역별 생활과 계절 변화 자료를 만들었다. 미술팀이 이를 배경 설정과 미술 보드의 토대로 삼았다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:38",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "시점과 특수효과",
+          "text": "기억 속 시공간을 바꾸기 위해 디지털 합성 대신 현장 특수효과와 손으로 흔드는 카메라를 사용해 화면을 변형하는 순간을 담는다.",
+          "source": {
+            "url": "https://www.focusfeatures.com/article/legacy_eternal-sunshine_13-year-anniversary",
+            "label": "Focus Features 촬영감독 Ellen Kuras 발언 인용",
+            "anchor": "Handheld camera shake and practical in-camera effects to alter time and space"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 95,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "FILM|2004|이터널 선샤인",
+        "target": "ANIME|2023|장송의 프리렌",
+        "tier": "structural",
+        "method": null,
+        "reason": "장면을 이어 붙이는 시간 · 〈이터널 선샤인〉: 기억 속 사건들이 시간의 역순으로 엮이는 구성. 〈장송의 프리렌〉: 현재의 여정 사이에 과거의 짧은 장면이 끼어드는 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "f4be90dd6f776a6c",
+    "pairKey": "ANIME|2023|장송의 프리렌~~FILM|2022|애프터썬",
+    "a": "ANIME|2023|장송의 프리렌",
+    "b": "FILM|2022|애프터썬",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:209867",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "region-specific-background-boards",
+          "text": "실제 여러 지역의 거리와 풍경을 조사한 뒤, 사람들이 사는 방식과 계절 변화까지 지역별로 나눠 여행지의 미술 보드를 만들었다.",
+          "source": {
+            "url": "https://frieren-anime.jp/news/929/",
+            "label": "애니메이션 공식 · 2023년 콘셉트 아트와 미술 보드 공개",
+            "anchor": "요시오카 세이코가 실제 국가와 지역의 거리를 조사하고 지역별 생활과 계절 변화 자료를 만들었다. 미술팀이 이를 배경 설정과 미술 보드의 토대로 삼았다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:965150",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "mini-dv-viewpoint",
+          "text": "미니DV 영상으로 등장인물이 직접 다른 인물을 바라보는 관찰 시점을 만들고 그 영상을 영화 안에서 다시 재생한다.",
+          "source": {
+            "url": "https://theplaylist.net/director-charlotte-wells-on-aftersun-and-the-accumulation-artifacts-of-memory-nyff-20221021/2/",
+            "label": "감독 Charlotte Wells 직접 인터뷰",
+            "anchor": "미니DV를 한 인물에서 다른 인물로 향하는 직접적인 주관적 시점 도구로 쓰고 영화 속 재생을 가능하게 했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 152,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|2022|애프터썬",
+        "target": "ANIME|2023|장송의 프리렌",
+        "tier": "structural",
+        "method": null,
+        "reason": "빛과 그림자의 배치 · 〈애프터썬〉: 섬광 조명 속에서 순간적으로 나타나는 인물 형상. 〈장송의 프리렌〉: 아침과 황혼의 자연광 변화로 공간을 채우는 색채.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "8b0121845697d76a",
+    "pairKey": "ANIME|2023|플루토~~TV|2021|오징어 게임",
+    "a": "ANIME|2023|플루토",
+    "b": "TV|2021|오징어 게임",
+    "providerA": [
+      {
+        "providerId": "anime:플루토:2023",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "character-acting-in-model-sheets",
+          "text": "설정표에서 키를 맞추느라 똑바로 서 있는 인물까지 자세를 다듬었다. 우라사와는 어떤 등은 더 굽히고, 어떤 얼굴은 덜 험하게 해 달라고 주문했다.",
+          "source": {
+            "url": "https://www.gigazine.net/gsc_news/en/20231026-pluto-naoki-urasawa-interview",
+            "label": "GIGAZINE · 애니메이션 감수에 직접 관여한 우라사와 나오키 인터뷰",
+            "anchor": "캐릭터 설정용 신장 비교표에서 곧게 서 있는 자세를 인물에 맞게 굽히거나, 지나치게 굳은 얼굴을 조정해 달라고 한 사례를 말한다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:tv:93405",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "색채와 미술",
+          "text": "달고나 경기 세트의 벽에 구름을 크레용으로 직접 그려 어린이 놀이터의 분위기를 구현한다.",
+          "source": {
+            "url": "https://www.netflix.com/tudum/articles/squid-game-honeycomb-candy-maker",
+            "label": "Netflix 제작진 인터뷰",
+            "anchor": "Designer Chae describes clouds hand-drawn on wall with crayons"
+          }
+        },
+        "batch": "television-game.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 365,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "TV|2021|오징어 게임",
+        "target": "ANIME|2023|플루토",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈오징어 게임〉: 서로 엇갈리게 이어지는 계단 통로의 반복. 〈플루토〉: 넓은 미래 도시와 좁은 실내의 교차.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  }
+]

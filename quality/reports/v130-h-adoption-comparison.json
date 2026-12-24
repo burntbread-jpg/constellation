@@ -1,0 +1,344 @@
+{
+  "dateKST": "2026-12-24",
+  "type": "locally-executed; no real account, Vercel or device",
+  "base": "f1464fcd7ca0262037dd8fb611a7f24b4ccbbb28",
+  "paths": 556,
+  "titles": {
+    "G": {
+      "shown": 6885,
+      "possible": 10008,
+      "canonical": 6766,
+      "meanUniquePer18": 12.16906474820144,
+      "discoveryNoNew": 4,
+      "exactTitleRepeats": 119,
+      "identicalRepeatReasons": 0,
+      "modes": {
+        "deep": {
+          "cards": 860,
+          "full": 116,
+          "zero": 56
+        },
+        "story": {
+          "cards": 1186,
+          "full": 361,
+          "zero": 132
+        },
+        "mood": {
+          "cards": 1207,
+          "full": 373,
+          "zero": 133
+        },
+        "idea": {
+          "cards": 1095,
+          "full": 328,
+          "zero": 159
+        },
+        "visual": {
+          "cards": 881,
+          "full": 290,
+          "zero": 259
+        },
+        "discovery": {
+          "cards": 1656,
+          "full": 550,
+          "zero": 2
+        }
+      },
+      "DEEPtransitions": {
+        "opened": [],
+        "lost": [],
+        "original174Served": 174,
+        "allPreviouslyServedRetained": 500
+      }
+    },
+    "H(frozen not recommended)": {
+      "shown": 5792,
+      "possible": 10008,
+      "canonical": 5570,
+      "meanUniquePer18": 10.017985611510792,
+      "discoveryNoNew": 124,
+      "exactTitleRepeats": 214,
+      "identicalRepeatReasons": 0,
+      "modes": {
+        "deep": {
+          "cards": 886,
+          "full": 120,
+          "zero": 39
+        },
+        "story": {
+          "cards": 938,
+          "full": 261,
+          "zero": 204
+        },
+        "mood": {
+          "cards": 1117,
+          "full": 336,
+          "zero": 159
+        },
+        "idea": {
+          "cards": 1110,
+          "full": 332,
+          "zero": 156
+        },
+        "visual": {
+          "cards": 483,
+          "full": 141,
+          "zero": 377
+        },
+        "discovery": {
+          "cards": 1258,
+          "full": 385,
+          "zero": 105
+        }
+      },
+      "DEEPtransitions": {
+        "opened": [
+          "BOOK|2024|가을이 오면 떨어질 말들",
+          "BOOK|2025|초록을 지닌 채 우리는",
+          "BOOK|2017|푸디토리움의 음반가게",
+          "BOOK|2026|AI, 글쓰기, 저작권",
+          "BOOK|2022|페스트(북플라자 클래식 고전 명작)",
+          "BOOK|2019|영화는 두 번 시작된다",
+          "BOOK|2016|나는 향수로 글을 쓴다(Journal d'un parfumeur)",
+          "BOOK|2020|페스트",
+          "BOOK|2017|피아노 앞 에서 아름다운 피아니스트 김 예지",
+          "FILM|2026|킴 노박의 현기증",
+          "FILM|2015|엔드게임",
+          "TV|2010|피아니스트",
+          "TV|1981|더 폴 가이",
+          "FILM|1999|마더",
+          "FILM|2011|Everything, Everywhere, All the Time",
+          "ANIME|2014|바라카몬",
+          "ANIME|1988|은하영웅전설"
+        ],
+        "lost": [],
+        "original174Served": 174,
+        "allPreviouslyServedRetained": 500
+      }
+    },
+    "selective(candidate)": {
+      "shown": 6889,
+      "possible": 10008,
+      "canonical": 6768,
+      "meanUniquePer18": 12.172661870503598,
+      "discoveryNoNew": 4,
+      "exactTitleRepeats": 121,
+      "identicalRepeatReasons": 0,
+      "modes": {
+        "deep": {
+          "cards": 879,
+          "full": 120,
+          "zero": 43
+        },
+        "story": {
+          "cards": 1183,
+          "full": 359,
+          "zero": 132
+        },
+        "mood": {
+          "cards": 1203,
+          "full": 371,
+          "zero": 134
+        },
+        "idea": {
+          "cards": 1087,
+          "full": 324,
+          "zero": 161
+        },
+        "visual": {
+          "cards": 881,
+          "full": 290,
+          "zero": 259
+        },
+        "discovery": {
+          "cards": 1656,
+          "full": 550,
+          "zero": 2
+        }
+      },
+      "DEEPtransitions": {
+        "opened": [
+          "BOOK|2025|초록을 지닌 채 우리는",
+          "BOOK|2026|AI, 글쓰기, 저작권",
+          "BOOK|2022|페스트(북플라자 클래식 고전 명작)",
+          "BOOK|2019|영화는 두 번 시작된다",
+          "BOOK|2016|나는 향수로 글을 쓴다(Journal d'un parfumeur)",
+          "FILM|2026|킴 노박의 현기증",
+          "FILM|2015|엔드게임",
+          "TV|2010|피아니스트",
+          "TV|1981|더 폴 가이",
+          "FILM|1999|마더",
+          "FILM|2011|Everything, Everywhere, All the Time",
+          "ANIME|2014|바라카몬",
+          "ANIME|1988|은하영웅전설"
+        ],
+        "lost": [],
+        "original174Served": 174,
+        "allPreviouslyServedRetained": 500
+      }
+    }
+  },
+  "semanticQualityOfHOnly": {
+    "n": 120,
+    "shown": 79,
+    "empty": 41,
+    "pass": 51,
+    "partial": 21,
+    "fail": 48,
+    "nonemptyFail": 7,
+    "strictPerFixed": 0.425,
+    "strictPerShown": 0.6456,
+    "coverage": 0.6583
+  },
+  "semanticQualityPerModeOfHOnly": {
+    "deep": {
+      "n": 20,
+      "shown": 14,
+      "empty": 6,
+      "pass": 9,
+      "partial": 4,
+      "fail": 7,
+      "nonemptyFail": 1,
+      "strictPerFixed": 0.45,
+      "strictPerShown": 0.6429,
+      "coverage": 0.7
+    },
+    "story": {
+      "n": 20,
+      "shown": 13,
+      "empty": 7,
+      "pass": 8,
+      "partial": 2,
+      "fail": 10,
+      "nonemptyFail": 3,
+      "strictPerFixed": 0.4,
+      "strictPerShown": 0.6154,
+      "coverage": 0.65
+    },
+    "mood": {
+      "n": 20,
+      "shown": 14,
+      "empty": 6,
+      "pass": 11,
+      "partial": 2,
+      "fail": 7,
+      "nonemptyFail": 1,
+      "strictPerFixed": 0.55,
+      "strictPerShown": 0.7857,
+      "coverage": 0.7
+    },
+    "idea": {
+      "n": 20,
+      "shown": 15,
+      "empty": 5,
+      "pass": 8,
+      "partial": 5,
+      "fail": 7,
+      "nonemptyFail": 2,
+      "strictPerFixed": 0.4,
+      "strictPerShown": 0.5333,
+      "coverage": 0.75
+    },
+    "visual": {
+      "n": 20,
+      "shown": 9,
+      "empty": 11,
+      "pass": 8,
+      "partial": 1,
+      "fail": 11,
+      "nonemptyFail": 0,
+      "strictPerFixed": 0.4,
+      "strictPerShown": 0.8889,
+      "coverage": 0.45
+    },
+    "discovery": {
+      "n": 20,
+      "shown": 14,
+      "empty": 6,
+      "pass": 7,
+      "partial": 7,
+      "fail": 6,
+      "nonemptyFail": 0,
+      "strictPerFixed": 0.35,
+      "strictPerShown": 0.5,
+      "coverage": 0.7
+    }
+  },
+  "personalization": {
+    "G": {
+      "orderedChange": 149,
+      "setChange": 57,
+      "meanRankWeightedFitPointChange": 0.1872,
+      "savedExactIdOrEditionLeak": 0,
+      "savedTitleOtherEdition": 6,
+      "hiddenLeak": 0,
+      "duplicates": 0,
+      "eligiblePoolSizeDisagreement": 0,
+      "profiles": {
+        "better": 9,
+        "worse": 7,
+        "tied": 14,
+        "atLeastOneRankChange": 30
+      },
+      "workerSha256": "e7febfc7c9f10af6f8269784cfc64ec90d5ad825f5af2db16c42880e6180dbe6"
+    },
+    "H": {
+      "orderedChange": 185,
+      "setChange": 132,
+      "meanRankWeightedFitPointChange": 1.0583,
+      "savedExactIdOrEditionLeak": 0,
+      "savedTitleOtherEdition": 6,
+      "hiddenLeak": 0,
+      "duplicates": 0,
+      "eligiblePoolSizeDisagreement": 0,
+      "profiles": {
+        "better": 16,
+        "worse": 3,
+        "tied": 11,
+        "atLeastOneRankChange": 30
+      },
+      "workerSha256": "d2b0b3719aa31d840a7c70036a510cd9f639dc10dfc6d776b7bc4ef55cd14747"
+    },
+    "selective": {
+      "orderedChange": 149,
+      "setChange": 57,
+      "meanRankWeightedFitPointChange": 0.1872,
+      "savedExactIdOrEditionLeak": 0,
+      "savedTitleOtherEdition": 6,
+      "hiddenLeak": 0,
+      "duplicates": 0,
+      "eligiblePoolSizeDisagreement": 0,
+      "profiles": {
+        "better": 9,
+        "worse": 7,
+        "tied": 14,
+        "atLeastOneRankChange": 30
+      },
+      "workerSha256": "bd63fa2781946fc2fbcd92db7802874070b2b91ca1ac2e87cb887f5fe9730a16"
+    },
+    "selective+onlyTasteChange(experimental)": {
+      "orderedChange": 170,
+      "setChange": 75,
+      "meanRankWeightedFitPointChange": 0.1231,
+      "savedExactIdOrEditionLeak": 0,
+      "savedTitleOtherEdition": 6,
+      "hiddenLeak": 0,
+      "duplicates": 0,
+      "eligiblePoolSizeDisagreement": 0,
+      "profiles": {
+        "better": 11,
+        "worse": 9,
+        "tied": 10,
+        "atLeastOneRankChange": 30
+      },
+      "workerSha256": "3497397008841276d26b36861b4b3b0f31922a1ca68dd0220929167bdb588c32"
+    }
+  },
+  "sha": {
+    "frozenH": "d2b0b3719aa31d840a7c70036a510cd9f639dc10dfc6d776b7bc4ef55cd14747",
+    "selectedCandidate": "bd63fa2781946fc2fbcd92db7802874070b2b91ca1ac2e87cb887f5fe9730a16",
+    "stableG": "48b89ff4c4fcb97332d968007a0048fed51f5b3f33994a934f2bce0607832398",
+    "stableH": "48b89ff4c4fcb97332d968007a0048fed51f5b3f33994a934f2bce0607832398",
+    "stableSelected": "48b89ff4c4fcb97332d968007a0048fed51f5b3f33994a934f2bce0607832398"
+  }
+}

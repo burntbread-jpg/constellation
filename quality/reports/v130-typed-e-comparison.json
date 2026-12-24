@@ -1,0 +1,1636 @@
+{
+  "scope": "Identical preregistered source/mode/slot. Different independent AI graders, not human behavior, single judge per variant, no statistical or causal conclusion. X=0da0a4a; Y=typed frozen worker.",
+  "runs": [
+    {
+      "version": "x",
+      "sampleSha256": "a1e0ed72752aed767a6fb677d2dc8f9984d58641a55d10326dd601956441cb83",
+      "ratingSha256": "84be39b6597a3b28c497cfb862192122c265c3dc53d7bb9ae919306cadc9edf6",
+      "summary": {
+        "total": 60,
+        "provided": 32,
+        "empty": 28,
+        "strict": 18,
+        "partial": 8,
+        "fail": 34
+      },
+      "byMode": {
+        "story": {
+          "total": 10,
+          "provided": 3,
+          "strict": 1,
+          "partial": 1,
+          "fail": 8
+        },
+        "idea": {
+          "total": 10,
+          "provided": 3,
+          "strict": 3,
+          "partial": 0,
+          "fail": 7
+        },
+        "discovery": {
+          "total": 10,
+          "provided": 10,
+          "strict": 4,
+          "partial": 1,
+          "fail": 5
+        },
+        "visual": {
+          "total": 10,
+          "provided": 7,
+          "strict": 5,
+          "partial": 2,
+          "fail": 3
+        },
+        "deep": {
+          "total": 10,
+          "provided": 3,
+          "strict": 0,
+          "partial": 3,
+          "fail": 7
+        },
+        "mood": {
+          "total": 10,
+          "provided": 6,
+          "strict": 5,
+          "partial": 1,
+          "fail": 4
+        }
+      }
+    },
+    {
+      "version": "y",
+      "sampleSha256": "3f43e36be16c6b0498e630682b944e58b4741dc7fcbf1c79505afbf8cdfe7cac",
+      "ratingSha256": "7e5e77af5e4eede0d3db7e4bbc4375a796cbb688e92127209bd2c553b7604490",
+      "summary": {
+        "total": 60,
+        "provided": 44,
+        "empty": 16,
+        "strict": 22,
+        "partial": 18,
+        "fail": 20
+      },
+      "byMode": {
+        "story": {
+          "total": 10,
+          "provided": 8,
+          "strict": 4,
+          "partial": 3,
+          "fail": 3
+        },
+        "idea": {
+          "total": 10,
+          "provided": 9,
+          "strict": 6,
+          "partial": 3,
+          "fail": 1
+        },
+        "discovery": {
+          "total": 10,
+          "provided": 10,
+          "strict": 3,
+          "partial": 5,
+          "fail": 2
+        },
+        "visual": {
+          "total": 10,
+          "provided": 7,
+          "strict": 5,
+          "partial": 2,
+          "fail": 3
+        },
+        "deep": {
+          "total": 10,
+          "provided": 3,
+          "strict": 0,
+          "partial": 3,
+          "fail": 7
+        },
+        "mood": {
+          "total": 10,
+          "provided": 7,
+          "strict": 4,
+          "partial": 2,
+          "fail": 4
+        }
+      }
+    }
+  ],
+  "paired": {
+    "newlyFilled": 12,
+    "newlyEmpty": 0,
+    "sameEmpty": 16,
+    "sameCardAndReason": 9,
+    "sameShownDifferentlyRated": 1,
+    "changedTargetOrReason": 23,
+    "previousUnfilledNowStrict": 7,
+    "previousNonpassNowStrict": 9,
+    "previousStrictNowNonpass": 5
+  },
+  "rows": [
+    {
+      "id": "0998d653be7a",
+      "mode": "story",
+      "source": [
+        "인형의 집",
+        2018,
+        "TV"
+      ],
+      "slotIndex": 0,
+      "x": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 설명이 모두 없다."
+      },
+      "y": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 근거가 표시되지 않았다."
+      }
+    },
+    {
+      "id": "0d1835aeb309",
+      "mode": "idea",
+      "source": [
+        "기생수: 더 그레이",
+        2024,
+        "TV"
+      ],
+      "slotIndex": 2,
+      "x": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 설명이 모두 없다."
+      },
+      "y": {
+        "target": [
+          "너의 이름은.",
+          2016,
+          "ANIME"
+        ],
+        "grade": "pass",
+        "note": "기생체와의 공생, 내 몸을 타인이 사는 경험이 신체 결정권의 서로 다른 경계를 구체화한다."
+      }
+    },
+    {
+      "id": "0e1a6040c3a3",
+      "mode": "story",
+      "source": [
+        "지. -지구의 운동에 대하여-",
+        2024,
+        "ANIME"
+      ],
+      "slotIndex": 1,
+      "x": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 설명이 모두 없다."
+      },
+      "y": {
+        "target": [
+          "솔라리스",
+          1961,
+          "BOOK"
+        ],
+        "grade": "pass",
+        "note": "후베르트와의 만남과 정거장 도착이라는 발단이 익숙한 세계 설명을 흔든다는 구조가 양쪽에 있다."
+      }
+    },
+    {
+      "id": "15a567962209",
+      "mode": "discovery",
+      "source": [
+        "Scotland, Her Songs and Scenery",
+        1868,
+        "BOOK"
+      ],
+      "slotIndex": 0,
+      "x": {
+        "target": [
+          "장송의 프리렌 2기",
+          2026,
+          "ANIME"
+        ],
+        "grade": "partial",
+        "note": "시와 사진이 풍경을 다시 읽게 한다는 대조는 신선하다. 그러나 십 년 모험은 시리즈의 출발점이고 왜 바로 2기를 권하는지는 나오지 않는다."
+      },
+      "y": {
+        "target": [
+          "장송의 프리렌 2기",
+          2026,
+          "ANIME"
+        ],
+        "grade": "partial",
+        "note": "사진과 시가 같은 풍경을 다시 보게 하는 대목은 신선하다. 십 년 모험은 시리즈 전체의 전제로, 왜 2기를 만나야 하는지는 빠졌다."
+      }
+    },
+    {
+      "id": "18e593d883be",
+      "mode": "visual",
+      "source": [
+        "바라카몬",
+        2023,
+        "TV"
+      ],
+      "slotIndex": 1,
+      "x": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 설명이 모두 없다."
+      },
+      "y": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 근거가 표시되지 않았다."
+      }
+    },
+    {
+      "id": "1a8220a061f5",
+      "mode": "deep",
+      "source": [
+        "시간을 달리는 소녀",
+        2006,
+        "ANIME"
+      ],
+      "slotIndex": 1,
+      "x": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 설명이 모두 없다."
+      },
+      "y": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 근거가 표시되지 않았다."
+      }
+    },
+    {
+      "id": "20e5dca87054",
+      "mode": "idea",
+      "source": [
+        "아키라",
+        1982,
+        "MANGA"
+      ],
+      "slotIndex": 0,
+      "x": {
+        "target": [
+          "미래소년 코난",
+          1978,
+          "ANIME"
+        ],
+        "grade": "pass",
+        "note": "테츠오를 관리하는 군과 재건을 내세워 라나를 이용하려는 인더스트리아를 한 사람의 자유와 집단 안전의 충돌로 읽을 수 있다."
+      },
+      "y": {
+        "target": [
+          "미래소년 코난",
+          1978,
+          "ANIME"
+        ],
+        "grade": "pass",
+        "note": "테츠오의 위험을 통제하려는 조직과 재건을 위해 개인을 이용하는 권력이 공익과 자유라는 같은 충돌을 낳는다."
+      }
+    },
+    {
+      "id": "24b86e28749d",
+      "mode": "deep",
+      "source": [
+        "인형의 집",
+        2009,
+        "TV"
+      ],
+      "slotIndex": 0,
+      "x": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 설명이 모두 없다."
+      },
+      "y": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 근거가 표시되지 않았다."
+      }
+    },
+    {
+      "id": "283a63cacf77",
+      "mode": "discovery",
+      "source": [
+        "위플래쉬",
+        2014,
+        "FILM"
+      ],
+      "slotIndex": 1,
+      "x": {
+        "target": [
+          "빈란드 사가",
+          2005,
+          "MANGA"
+        ],
+        "grade": "pass",
+        "note": "재즈 영화에서 바이킹 만화로 건너갈 이유가 있다. 앤드루가 흘리는 피와 토르핀이 뒤늦게 배우는 아버지의 말은 성장의 증거로 무엇을 인정할지 뒤집는다."
+      },
+      "y": {
+        "target": [
+          "카우보이 비밥",
+          1998,
+          "ANIME"
+        ],
+        "grade": "pass",
+        "note": "악기 연주와 반응 쇼트의 박자를 따라간 사람이 비밥 오프닝의 그래픽 전환에서 다시 귀로 컷을 찾을 수 있다."
+      }
+    },
+    {
+      "id": "2db12779e7d8",
+      "mode": "visual",
+      "source": [
+        "신 도라에몽",
+        2005,
+        "ANIME"
+      ],
+      "slotIndex": 1,
+      "x": {
+        "target": [
+          "레드라인",
+          2009,
+          "ANIME"
+        ],
+        "grade": "pass",
+        "note": "두 애니의 그림을 나란히 볼 기준이 있다. 둥근 비례를 감싸는 매끈한 선과 원근을 과장하는 두꺼운 선은 서로 구별되는 조형 선택이다."
+      },
+      "y": {
+        "target": [
+          "NANA",
+          2000,
+          "MANGA"
+        ],
+        "grade": "pass",
+        "note": "둥근 애니메이션 윤곽과 긴 만화 인체·의상선을 대조해 선만으로 인물을 읽는 구체적인 감상법을 준다."
+      }
+    },
+    {
+      "id": "32240e93e9b5",
+      "mode": "mood",
+      "source": [
+        "The Rock from the Sky",
+        2021,
+        "BOOK"
+      ],
+      "slotIndex": 1,
+      "x": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 설명이 모두 없다."
+      },
+      "y": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 근거가 표시되지 않았다."
+      }
+    },
+    {
+      "id": "3486bd07d17c",
+      "mode": "idea",
+      "source": [
+        "철학은 어떻게 인생의 길이 되는가",
+        2026,
+        "BOOK"
+      ],
+      "slotIndex": 0,
+      "x": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 설명이 모두 없다."
+      },
+      "y": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 근거가 표시되지 않았다."
+      }
+    },
+    {
+      "id": "34a77d8689b8",
+      "mode": "story",
+      "source": [
+        "베르세르크",
+        1989,
+        "MANGA"
+      ],
+      "slotIndex": 2,
+      "x": {
+        "target": [
+          "강철의 연금술사",
+          2001,
+          "MANGA"
+        ],
+        "grade": "pass",
+        "note": "그리피스의 꿈이 동료들을 위험에 밀어 넣고 형제의 인체 연성이 자신들의 신체를 앗아간다. 목표에 이르는 수단이 대가를 낳는 서사가 유효하다."
+      },
+      "y": {
+        "target": [
+          "천년여우",
+          2001,
+          "ANIME"
+        ],
+        "grade": "pass",
+        "note": "전투 뒤 드러나는 구츠의 유년기와 인터뷰·열쇠가 여는 치요코의 과거라는 회상의 발단을 짝지었다."
+      }
+    },
+    {
+      "id": "36bf2c6bb8c8",
+      "mode": "discovery",
+      "source": [
+        "플루토",
+        2003,
+        "MANGA"
+      ],
+      "slotIndex": 0,
+      "x": {
+        "target": [
+          "안드로이드는 전기양의 꿈을 꾸는가?",
+          1968,
+          "BOOK"
+        ],
+        "grade": "pass",
+        "note": "인조인간이 수사하며 자기 감정을 발견하는 만화에서, 인조인간을 가려내던 사람이 도리어 마음이 흔들리는 소설로 관점을 뒤집는 발견이 있다."
+      },
+      "y": {
+        "target": [
+          "몬스터",
+          2004,
+          "ANIME"
+        ],
+        "grade": "partial",
+        "note": "쫓는 자가 표적이 되는 역전은 구체적이다. 같은 원작자의 대표 스릴러로 이어지는 익숙한 경로에서 무엇을 뜻밖에 발견할지는 약하다."
+      }
+    },
+    {
+      "id": "3c0e394e616c",
+      "mode": "discovery",
+      "source": [
+        "미나리",
+        2020,
+        "FILM"
+      ],
+      "slotIndex": 2,
+      "x": {
+        "target": [
+          "하녀",
+          2022,
+          "BOOK"
+        ],
+        "grade": "fail",
+        "note": "피아노 교사와 계단은 김기영의 1960년 영화에 해당하는 단서다. 2022년 책의 저자나 판본을 식별하지 못한 채 그 줄거리로 추천한다."
+      },
+      "y": {
+        "target": [
+          "하녀",
+          2022,
+          "BOOK"
+        ],
+        "grade": "fail",
+        "note": "2022년 책의 다락방 설정에 김기영 영화의 피아노 교사와 계단을 겹쳤다. 해당 판본을 뒷받침할 저자·줄거리도 없다."
+      }
+    },
+    {
+      "id": "40b90f83ce6e",
+      "mode": "mood",
+      "source": [
+        "노르웨이의 숲",
+        1987,
+        "BOOK"
+      ],
+      "slotIndex": 2,
+      "x": {
+        "target": [
+          "동경 이야기",
+          1953,
+          "FILM"
+        ],
+        "grade": "pass",
+        "note": "함께 걷던 사람과 방문을 마치고 돌아간 부모라는 구체적인 부재에서, 시간이 더 있었으면 한다는 뒤늦은 애틋함이 양쪽에 남는다."
+      },
+      "y": {
+        "target": [
+          "건버스터",
+          1988,
+          "ANIME"
+        ],
+        "grade": "pass",
+        "note": "친구의 부재가 남은 두 사람 사이에 끼는 쓸쓸함과 훈련 중 떠올리는 아버지에 대한 그리움을 맞물렸다."
+      }
+    },
+    {
+      "id": "51e1ef3c3a3a",
+      "mode": "story",
+      "source": [
+        "클라라와 태양",
+        2021,
+        "BOOK"
+      ],
+      "slotIndex": 1,
+      "x": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 설명이 모두 없다."
+      },
+      "y": {
+        "target": [
+          "향수: 파리의 조향사",
+          2020,
+          "FILM"
+        ],
+        "grade": "pass",
+        "note": "구매되어 소녀의 일상에 참여하는 클라라와 새 운전기사 때문에 생활을 열어가는 앤에게 만남이 관계 변화를 일으킨다."
+      }
+    },
+    {
+      "id": "59a2f57c04c5",
+      "mode": "idea",
+      "source": [
+        "시로바코",
+        2014,
+        "ANIME"
+      ],
+      "slotIndex": 0,
+      "x": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 설명이 모두 없다."
+      },
+      "y": {
+        "target": [
+          "바라카몬",
+          2023,
+          "TV"
+        ],
+        "grade": "pass",
+        "note": "애니메이션 제작에서 그림을 건네는 일과 섬 생활이 필체에 끼친 영향을 통해 창작을 누구의 몫으로 볼지 묻는다."
+      }
+    },
+    {
+      "id": "612fab4bf12d",
+      "mode": "deep",
+      "source": [
+        "한밤의 아이들",
+        1981,
+        "BOOK"
+      ],
+      "slotIndex": 1,
+      "x": {
+        "target": [
+          "SIGNALIS",
+          2022,
+          "GAME"
+        ],
+        "grade": "partial",
+        "note": "개인사를 국가사로 서술하는 살림과 약속을 붙드는 엘스터의 기억은 흥미롭지만 두 장면 모두에서 관찰자가 누락 정보를 채운다는 결론은 나오지 않는다."
+      },
+      "y": {
+        "target": [
+          "SIGNALIS",
+          2022,
+          "GAME"
+        ],
+        "grade": "partial",
+        "note": "생일과 독립사를 엮는 살림이 무엇을 기대의 힘으로 보충하는지는 밝히지 않았다. 사진과 약속의 관계도 단순화했다."
+      }
+    },
+    {
+      "id": "693b7eeedb4b",
+      "mode": "idea",
+      "source": [
+        "바람의 검심",
+        1994,
+        "MANGA"
+      ],
+      "slotIndex": 2,
+      "x": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 설명이 모두 없다."
+      },
+      "y": {
+        "target": [
+          "강철의 라인배럴",
+          2008,
+          "ANIME"
+        ],
+        "grade": "partial",
+        "note": "힘을 자제할 책임은 양쪽에 있지만 불살의 맹세나 힘을 얻은 코이치의 오판 없이 질문만 바꾸어 반복한다."
+      }
+    },
+    {
+      "id": "6bfc37d5fe4c",
+      "mode": "discovery",
+      "source": [
+        "도라에몽",
+        1970,
+        "MANGA"
+      ],
+      "slotIndex": 2,
+      "x": {
+        "target": [
+          "바람계곡의 나우시카",
+          1984,
+          "ANIME"
+        ],
+        "grade": "fail",
+        "note": "말썽을 일으키는 미래 도구와 바람을 읽는 비행 자세의 공통 발견을 제시하지 못한다. 특히 사람의 정체성이라는 결론을 지지하는 장면이 없다."
+      },
+      "y": {
+        "target": [
+          "저스트 더 투 오브 어스",
+          2017,
+          "BOOK"
+        ],
+        "grade": "partial",
+        "note": "친구를 대신해 해결해 주는 일과 로맨스의 거리두기를 이은 시도는 의외지만, 후자의 인물이나 사건을 모르면 대부분의 연애물에 해당한다."
+      }
+    },
+    {
+      "id": "6d688f4c3992",
+      "mode": "deep",
+      "source": [
+        "페스트 코로나 대공황, 보호무역 고립주의 포퓰리즘",
+        2020,
+        "BOOK"
+      ],
+      "slotIndex": 2,
+      "x": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 설명이 모두 없다."
+      },
+      "y": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 근거가 표시되지 않았다."
+      }
+    },
+    {
+      "id": "6f8f3b60c1b8",
+      "mode": "idea",
+      "source": [
+        "문라이트 마일",
+        2002,
+        "FILM"
+      ],
+      "slotIndex": 1,
+      "x": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 설명이 모두 없다."
+      },
+      "y": {
+        "target": [
+          "해리가 세잘을 만났을 때",
+          2017,
+          "FILM"
+        ],
+        "grade": "partial",
+        "note": "과거 관계와 새 사랑의 긴장은 맞지만 조가 타인의 기대와 자신의 진실 사이에 놓인 문제를 단순한 사별 뒤 배신감처럼 설명한다."
+      }
+    },
+    {
+      "id": "7fc56155561e",
+      "mode": "mood",
+      "source": [
+        "SIGNALIS",
+        2022,
+        "GAME"
+      ],
+      "slotIndex": 0,
+      "x": {
+        "target": [
+          "릴리 슈슈의 모든 것",
+          2001,
+          "FILM"
+        ],
+        "grade": "pass",
+        "note": "사진에 남은 약속과 대면해서 하지 못한 게시판의 말을 나란히 놓아, 공포 게임과 청소년 영화 사이에서 닿지 못한 마음의 그리움을 찾게 한다."
+      },
+      "y": {
+        "target": [
+          "노르웨이의 숲",
+          1987,
+          "BOOK"
+        ],
+        "grade": "pass",
+        "note": "찾아야 할 상대조차 확실치 않은 불안과 친구를 잃은 뒤의 애틋함을 구별하면서 같은 상실감을 들려준다."
+      }
+    },
+    {
+      "id": "82b78e38c34f",
+      "mode": "deep",
+      "source": [
+        "인셉션",
+        2010,
+        "FILM"
+      ],
+      "slotIndex": 1,
+      "x": {
+        "target": [
+          "SIGNALIS",
+          2022,
+          "GAME"
+        ],
+        "grade": "partial",
+        "note": "코브의 투영과 엘스터의 약속은 기억이 현재를 지배한다는 비교를 지지하지만, 약속을 붙드는 행위를 정보의 빈칸을 메우는 관찰과 동일시하지는 못한다."
+      },
+      "y": {
+        "target": [
+          "SIGNALIS",
+          2022,
+          "GAME"
+        ],
+        "grade": "partial",
+        "note": "잃은 이를 꿈이나 사진으로 붙잡는 발상은 좋지만 엘스터에게 사진 속 인물이 안정된 단서인 양 쓰고, 관찰자의 기대라는 결론은 사례보다 넓다."
+      }
+    },
+    {
+      "id": "85892194b026",
+      "mode": "mood",
+      "source": [
+        "천공의 성 라퓨타",
+        1986,
+        "ANIME"
+      ],
+      "slotIndex": 0,
+      "x": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 설명이 모두 없다."
+      },
+      "y": {
+        "target": [
+          "퍼펙트 데이즈",
+          2023,
+          "FILM"
+        ],
+        "grade": "pass",
+        "note": "라퓨타 전체가 고요하다고 하지 않고 식사를 나누는 잠깐의 온기를 햇살을 바라보는 히라야마의 일상과 이었다."
+      }
+    },
+    {
+      "id": "888265372c66",
+      "mode": "deep",
+      "source": [
+        "카우보이 비밥",
+        1998,
+        "ANIME"
+      ],
+      "slotIndex": 1,
+      "x": {
+        "target": [
+          "로스트 인 트랜슬레이션",
+          2003,
+          "FILM"
+        ],
+        "grade": "partial",
+        "note": "과거를 보는 눈과 낯선 두 사람이 나누는 대화에 외로움은 있다. 하지만 후자는 실제로 직접 연결된 관계이므로 매개에 의존한다는 공통 원리는 설득력이 약하다."
+      },
+      "y": {
+        "target": [
+          "노르웨이의 숲",
+          1987,
+          "BOOK"
+        ],
+        "grade": "partial",
+        "note": "스파이크의 한쪽 눈은 과거를 보는 은유이고 와타나베의 편지는 실제로 마음을 보내는 수단이다. 둘을 전달 매체로 묶은 결론이 헐겁다."
+      }
+    },
+    {
+      "id": "89223ad1ecf6",
+      "mode": "discovery",
+      "source": [
+        "보물섬",
+        2025,
+        "TV"
+      ],
+      "slotIndex": 0,
+      "x": {
+        "target": [
+          "센과 치히로의 행방불명",
+          2001,
+          "ANIME"
+        ],
+        "grade": "fail",
+        "note": "비자금의 규모를 아는 것과 계좌를 해킹해 돈의 행방을 좌우하는 것은 다르다. 서동주 몸값을 만드는 핵심 사건을 바꿔 치히로의 계약에 붙였다."
+      },
+      "y": {
+        "target": [
+          "센과 치히로의 행방불명",
+          2001,
+          "ANIME"
+        ],
+        "grade": "fail",
+        "note": "보물섬에서 몸값이 생기는 결정적 계기는 비자금 규모를 단순히 안 것이 아니라 그 돈을 해킹한 일이다. 비교도 사회적 조건 일반에 머문다."
+      }
+    },
+    {
+      "id": "93a8b2ad35d3",
+      "mode": "deep",
+      "source": [
+        "유유백서",
+        1990,
+        "MANGA"
+      ],
+      "slotIndex": 0,
+      "x": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 설명이 모두 없다."
+      },
+      "y": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 근거가 표시되지 않았다."
+      }
+    },
+    {
+      "id": "94fd5ed1ceb4",
+      "mode": "discovery",
+      "source": [
+        "소녀혁명 우테나 - Adolescence 묵시록",
+        1999,
+        "ANIME"
+      ],
+      "slotIndex": 0,
+      "x": {
+        "target": [
+          "시녀 이야기",
+          1985,
+          "BOOK"
+        ],
+        "grade": "pass",
+        "note": "결투의 승자가 바뀌어도 신부의 소유권은 남는 애니에서, 주인 이름이 시녀의 이름 자리를 차지하는 소설로 소유를 표시하는 두 규칙을 비교하게 한다."
+      },
+      "y": {
+        "target": [
+          "문라이트",
+          2016,
+          "FILM"
+        ],
+        "grade": "partial",
+        "note": "왕자와 신부라는 강요된 역할은 선명하다. 문라이트 쪽에는 샤이론이 어떤 기대와 마주하는지 없어 낯선 비교가 반만 완성됐다."
+      }
+    },
+    {
+      "id": "957531d4a03e",
+      "mode": "discovery",
+      "source": [
+        "진격의 거인",
+        2013,
+        "ANIME"
+      ],
+      "slotIndex": 2,
+      "x": {
+        "target": [
+          "매트릭스",
+          1999,
+          "FILM"
+        ],
+        "grade": "fail",
+        "note": "네오는 중력에 도전하기 전부터 직장 규칙을 어겨 질책받는다. 유명한 두 작품을 숨겨진 세계로 묶는 것 외에 이 비교가 주는 새 발견도 약하다."
+      },
+      "y": {
+        "target": [
+          "페스트",
+          2024,
+          "TV"
+        ],
+        "grade": "pass",
+        "note": "거인의 침략을 막는 벽에서 감염과 정보를 함께 가두는 2024년 드라마의 도시로 이동하는 경로가 구체적이고 의외다."
+      }
+    },
+    {
+      "id": "97884b3dc549",
+      "mode": "visual",
+      "source": [
+        "도박묵시록 카이지",
+        1996,
+        "MANGA"
+      ],
+      "slotIndex": 2,
+      "x": {
+        "target": [
+          "마법소녀 마도카 마기카",
+          2011,
+          "ANIME"
+        ],
+        "grade": "pass",
+        "note": "카이지의 길고 뾰족한 얼굴선과 마도카가 일상과 결계의 윤곽을 달리 그리는 방식을 구체적으로 짚어, 형태의 불안감에 주목해 볼 수 있다."
+      },
+      "y": {
+        "target": [
+          "신세기 에반게리온",
+          1995,
+          "ANIME"
+        ],
+        "grade": "partial",
+        "note": "카이지의 뾰족한 얼굴과 에바의 마지막 스케치·자막은 식별되지만, 닮거나 대조되는 시각 효과보다 단순 나열에 가깝다."
+      }
+    },
+    {
+      "id": "97d2628ad55f",
+      "mode": "story",
+      "source": [
+        "오징어 게임",
+        2021,
+        "TV"
+      ],
+      "slotIndex": 2,
+      "x": {
+        "target": [
+          "기생수",
+          1988,
+          "MANGA"
+        ],
+        "grade": "partial",
+        "note": "짝 선택 뒤 규칙을 듣는 사건은 관계의 반전을 예고한다. 반면 신이치의 반문은 포식의 도덕성에 머물고 실제로 어떤 관계나 선택이 뒤집히는지는 빠졌다."
+      },
+      "y": {
+        "target": [
+          "눈먼 자들의 도시",
+          1995,
+          "BOOK"
+        ],
+        "grade": "fail",
+        "note": "격리 중 식량을 얻는 조건은 배급과 식량을 장악한 이들의 요구다. 이를 볼 수 있는 한 사람의 어깨를 믿는 일로 바꿔 이야기의 인과를 왜곡한다."
+      }
+    },
+    {
+      "id": "99a55bfe9d6b",
+      "mode": "idea",
+      "source": [
+        "1984",
+        1949,
+        "BOOK"
+      ],
+      "slotIndex": 2,
+      "x": {
+        "target": [
+          "매트릭스",
+          1999,
+          "FILM"
+        ],
+        "grade": "pass",
+        "note": "산술의 답과 숟가락이라는 고유 사물을 통해 감각과 판단에서 권력의 개입을 어떻게 알아볼지 묻는다. 두 작품에 적용할 수 있는 가치 질문이다."
+      },
+      "y": {
+        "target": [
+          "Ghost in the shell. Stand alone complex",
+          2011,
+          "MANGA"
+        ],
+        "grade": "pass",
+        "note": "국가가 다시 쓰는 기록과 수사에 필요한 정보망 자체의 조작 가능성으로, 판단의 근거마저 관리될 때의 딜레마를 짚는다."
+      }
+    },
+    {
+      "id": "a6f555b633ae",
+      "mode": "deep",
+      "source": [
+        "듄",
+        2021,
+        "FILM"
+      ],
+      "slotIndex": 2,
+      "x": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 설명이 모두 없다."
+      },
+      "y": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 근거가 표시되지 않았다."
+      }
+    },
+    {
+      "id": "af57a0faefa1",
+      "mode": "idea",
+      "source": [
+        "슈타인즈 게이트",
+        2011,
+        "ANIME"
+      ],
+      "slotIndex": 0,
+      "x": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 설명이 모두 없다."
+      },
+      "y": {
+        "target": [
+          "시간을 달리는 소녀",
+          2010,
+          "FILM"
+        ],
+        "grade": "partial",
+        "note": "메시지로 과거를 바꾸는 행위와 어머니의 소원을 위해 과거로 가는 행위는 다르다. 2010년판에서 실제로 과거를 바꾸고 싶어진 선택은 보여 주지 않는다."
+      }
+    },
+    {
+      "id": "b20240bf84cf",
+      "mode": "mood",
+      "source": [
+        "릴리 슈슈의 모든 것",
+        2001,
+        "FILM"
+      ],
+      "slotIndex": 1,
+      "x": {
+        "target": [
+          "SIGNALIS",
+          2022,
+          "GAME"
+        ],
+        "grade": "pass",
+        "note": "유이치의 게시판과 엘스터의 사진이 서로 다른 세계에서 직접 전하지 못하는 마음을 붙든다. 역방향에서도 추천 정서가 성립한다."
+      },
+      "y": {
+        "target": [
+          "드라이브 마이 카",
+          2021,
+          "FILM"
+        ],
+        "grade": "partial",
+        "note": "게시판과 아내의 녹음은 구체적이다. 유이치가 온라인에서 찾는 피난처와 소속감을 가후쿠가 느끼는 사별의 그리움과 곧장 등치한다."
+      }
+    },
+    {
+      "id": "b23c95d45a0e",
+      "mode": "idea",
+      "source": [
+        "칠드런 오브 맨",
+        2006,
+        "FILM"
+      ],
+      "slotIndex": 0,
+      "x": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 설명이 모두 없다."
+      },
+      "y": {
+        "target": [
+          "눈먼 자들의 도시",
+          1995,
+          "BOOK"
+        ],
+        "grade": "pass",
+        "note": "자기 안전을 걸어 타인의 생존을 돕는 일과 혼자 남은 시력을 타인과 나눌 의무를 묶은 위기 윤리 비교다."
+      }
+    },
+    {
+      "id": "b7a41c3b754c",
+      "mode": "deep",
+      "source": [
+        "바라카몬",
+        2014,
+        "ANIME"
+      ],
+      "slotIndex": 0,
+      "x": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 설명이 모두 없다."
+      },
+      "y": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 근거가 표시되지 않았다."
+      }
+    },
+    {
+      "id": "b7fe4f811122",
+      "mode": "mood",
+      "source": [
+        "치하야후루: 메구리",
+        2025,
+        "TV"
+      ],
+      "slotIndex": 2,
+      "x": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 설명이 모두 없다."
+      },
+      "y": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 근거가 표시되지 않았다."
+      }
+    },
+    {
+      "id": "b97d1418d3ea",
+      "mode": "visual",
+      "source": [
+        "화양연화",
+        2000,
+        "FILM"
+      ],
+      "slotIndex": 1,
+      "x": {
+        "target": [
+          "라따뚜이",
+          2007,
+          "FILM"
+        ],
+        "grade": "pass",
+        "note": "인물이 오가는 좁은 계단과 홀·주방 사이의 문이 서로 다른 사회적 공간을 연결한다. 동선과 문턱을 다시 보는 구체적인 연출 추천이다."
+      },
+      "y": {
+        "target": [
+          "The Housemaid's Secret",
+          2023,
+          "BOOK"
+        ],
+        "grade": "pass",
+        "note": "좁은 계단의 배우 배치와 접근할 수 없는 방이 제한하는 서술 정보를 맞물려 공간을 통해 무엇을 보여 주고 감추는지 비교하게 한다."
+      }
+    },
+    {
+      "id": "befe6480d27e",
+      "mode": "discovery",
+      "source": [
+        "로스트 인 트랜슬레이션",
+        2003,
+        "FILM"
+      ],
+      "slotIndex": 2,
+      "x": {
+        "target": [
+          "텍스놀라이즈",
+          2003,
+          "ANIME"
+        ],
+        "grade": "pass",
+        "note": "시차 때문에 겹치는 바의 옆자리에서 세력마다 나뉜 지하도시의 골목으로 넘어간다. 한 공간은 고립된 이들을 잇고 다른 공간은 갈라놓는다는 낯선 도시 비교가 가능하다."
+      },
+      "y": {
+        "target": [
+          "아라비아의 로렌스",
+          1962,
+          "FILM"
+        ],
+        "grade": "pass",
+        "note": "도쿄의 가용광을 담는 민첩한 촬영과 대형 필름으로 사막의 규모를 담는 방식을 대조해 익숙한 두 영화 사이에 의외의 관람 경로를 냈다."
+      }
+    },
+    {
+      "id": "c45b37f682c1",
+      "mode": "story",
+      "source": [
+        "기생수: 이형기생",
+        2024,
+        "FILM"
+      ],
+      "slotIndex": 1,
+      "x": {
+        "target": [
+          "바람계곡의 나우시카",
+          1984,
+          "ANIME"
+        ],
+        "grade": "fail",
+        "note": "한쪽의 새로운 적과 다른 쪽의 포자 공포만으로는 누구를 살리려다 원래의 생활을 떠나는지 알 수 없다. 각 편의 소개를 붙였지만 이야기 인과가 성립하지 않는다."
+      },
+      "y": {
+        "target": [
+          "아키라",
+          1982,
+          "MANGA"
+        ],
+        "grade": "partial",
+        "note": "테츠오의 능력 발현이 추격을 부른다는 인과는 분명하다. 반대쪽은 새 위기가 있다는 데서 그쳐 인류나 주요 인물의 대응이 없다."
+      }
+    },
+    {
+      "id": "c6a2cee10c34",
+      "mode": "visual",
+      "source": [
+        "타오르는 여인의 초상",
+        2019,
+        "FILM"
+      ],
+      "slotIndex": 1,
+      "x": {
+        "target": [
+          "퍼소나",
+          1966,
+          "FILM"
+        ],
+        "grade": "pass",
+        "note": "두 여성을 회화처럼 대면시키는 배치와 두 얼굴을 한 얼굴처럼 합치는 구도가 구체적이다. 각각의 초상에서 둘 사이 경계를 어떻게 그리는지 볼 수 있다."
+      },
+      "y": {
+        "target": [
+          "퍼소나",
+          1966,
+          "FILM"
+        ],
+        "grade": "pass",
+        "note": "두 사람의 정면과 측면을 함께 프레이밍하는 방식과 두 얼굴을 실제 한 얼굴처럼 합치는 방식의 차이를 눈으로 비교할 수 있다."
+      }
+    },
+    {
+      "id": "c85ab8338024",
+      "mode": "discovery",
+      "source": [
+        "안드로이드는 전기양의 꿈을 꾸는가?",
+        1968,
+        "BOOK"
+      ],
+      "slotIndex": 1,
+      "x": {
+        "target": [
+          "퍼펙트 블루",
+          1997,
+          "ANIME"
+        ],
+        "grade": "fail",
+        "note": "소설 첫 장의 전기양은 이웃집 옥상이 아니라 데커드가 사는 건물 옥상 자기 구획에 있다. 발견의 출발점인 장면의 장소를 잘못 짚었다."
+      },
+      "y": {
+        "target": [
+          "공각기동대 (만화)",
+          1989,
+          "MANGA"
+        ],
+        "grade": "partial",
+        "note": "기계와 인간을 가르는 기준은 두 사이버펑크 대표작을 잇는 익숙한 질문이다. 각 작품에서 이 기준을 시험하는 서로 다른 방법을 보여 주지 못했다."
+      }
+    },
+    {
+      "id": "caf804ae5895",
+      "mode": "visual",
+      "source": [
+        "바라카몬",
+        2008,
+        "MANGA"
+      ],
+      "slotIndex": 0,
+      "x": {
+        "target": [
+          "레드라인",
+          2009,
+          "ANIME"
+        ],
+        "grade": "partial",
+        "note": "두 작품에서 선을 의식해 볼 수는 있다. 다만 서예의 붓선과 인물 윤곽을 함께 쓰는 만화에서 레드라인의 과장된 원근을 왜 이어 볼지는 설명이 빠졌다."
+      },
+      "y": {
+        "target": [
+          "NANA",
+          2000,
+          "MANGA"
+        ],
+        "grade": "pass",
+        "note": "서예 붓자국과 만화 윤곽선의 병치, 인체와 의복을 연장하는 섬세한 선이라는 지면상의 차이를 관찰할 수 있다."
+      }
+    },
+    {
+      "id": "d194b6c0cb63",
+      "mode": "mood",
+      "source": [
+        "스토커 : 페르소나",
+        2019,
+        "FILM"
+      ],
+      "slotIndex": 2,
+      "x": {
+        "target": [
+          "채식주의자",
+          2007,
+          "BOOK"
+        ],
+        "grade": "partial",
+        "note": "안전한 집 안의 불안은 성립하지만, 카메라가 식구들 앞에서 일을 재생한다는 장면의 근거는 확인되지 않는다. 영혜의 식탁만큼 상대편 정서가 설득되지 않는다."
+      },
+      "y": {
+        "target": [
+          "채식주의자",
+          2007,
+          "BOOK"
+        ],
+        "grade": "fail",
+        "note": "미정은 지혜와 건수가 나간 사이 건수의 카메라에서 자신의 스토킹 사실을 알아낸다. 식구들 앞에서 재생되는 장면으로 바꾼 것은 근거가 다르다."
+      }
+    },
+    {
+      "id": "d2ffef128c80",
+      "mode": "mood",
+      "source": [
+        "공각기동대 (만화)",
+        1989,
+        "MANGA"
+      ],
+      "slotIndex": 2,
+      "x": {
+        "target": [
+          "기생수",
+          1988,
+          "MANGA"
+        ],
+        "grade": "pass",
+        "note": "개조되거나 조작될 수 있는 의식과 제멋대로 움직이는 오른손이 자기 몸을 신뢰할 수 없게 한다. 관념을 소개하는 데 그치지 않고 그 섬뜩함을 공통 정서로 짚는다."
+      },
+      "y": {
+        "target": [
+          "조조 래빗",
+          2019,
+          "FILM"
+        ],
+        "grade": "partial",
+        "note": "기술이 만든 자기 불신과 타인을 만나며 편견이 흔들리는 감정은 다른 종류다. 조조의 혼란이 전자의 불안과 어떻게 느껴지는지는 빠졌다."
+      }
+    },
+    {
+      "id": "d4e260ab6554",
+      "mode": "story",
+      "source": [
+        "Persona 4 the Animation",
+        2011,
+        "ANIME"
+      ],
+      "slotIndex": 2,
+      "x": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 설명이 모두 없다."
+      },
+      "y": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 근거가 표시되지 않았다."
+      }
+    },
+    {
+      "id": "dd4993c4ebac",
+      "mode": "mood",
+      "source": [
+        "슬램덩크",
+        1990,
+        "MANGA"
+      ],
+      "slotIndex": 0,
+      "x": {
+        "target": [
+          "치하야후루 상편",
+          2016,
+          "FILM"
+        ],
+        "grade": "pass",
+        "note": "경기장에 들어서는 초보 선수의 흥분과 친구들과 전국대회를 준비하는 동아리의 들뜸을 짚었다. 구체적인 팀 스포츠 경험을 원하는 독자에게 맞는다."
+      },
+      "y": {
+        "target": [
+          "레드라인",
+          2009,
+          "ANIME"
+        ],
+        "grade": "pass",
+        "note": "교체로 투입되는 초보의 흥분과 무장 경쟁자를 앞지르는 속도감이라는 서로 다른 경기의 활기를 구체적으로 전한다. 도입의 동료 강조는 불필요하다."
+      }
+    },
+    {
+      "id": "e4da781a2bf4",
+      "mode": "visual",
+      "source": [
+        "장송의 프리렌 2기",
+        2026,
+        "ANIME"
+      ],
+      "slotIndex": 2,
+      "x": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 설명이 모두 없다."
+      },
+      "y": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 근거가 표시되지 않았다."
+      }
+    },
+    {
+      "id": "e98165c987b8",
+      "mode": "deep",
+      "source": [
+        "충사",
+        2005,
+        "ANIME"
+      ],
+      "slotIndex": 1,
+      "x": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 설명이 모두 없다."
+      },
+      "y": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 근거가 표시되지 않았다."
+      }
+    },
+    {
+      "id": "ecdea2c4a83a",
+      "mode": "story",
+      "source": [
+        "블루 자이언트 슈프림",
+        2021,
+        "MANGA"
+      ],
+      "slotIndex": 0,
+      "x": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 설명이 모두 없다."
+      },
+      "y": {
+        "target": [
+          "상점가의 피아니스트",
+          2022,
+          "TV"
+        ],
+        "grade": "pass",
+        "note": "JASS 이후 독일에서 새 동료를 찾는 다이와 우연히 악기점에 온 전기 기술자가 음악을 다시 시작하는 계기를 구체적으로 이었다."
+      }
+    },
+    {
+      "id": "ed451ba11988",
+      "mode": "story",
+      "source": [
+        "The Two Shipmates",
+        1874,
+        "BOOK"
+      ],
+      "slotIndex": 1,
+      "x": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 설명이 모두 없다."
+      },
+      "y": {
+        "target": [
+          "블루 자이언트 모멘텀",
+          2026,
+          "MANGA"
+        ],
+        "grade": "partial",
+        "note": "선원의 승진이 친구의 반발을 부른 인과와 재즈 콩쿠르 참가·팀 호흡 문제는 제시했으나 후자에서 경쟁이 균열의 원인인지는 설명되지 않는다."
+      }
+    },
+    {
+      "id": "eea87a5f40bd",
+      "mode": "visual",
+      "source": [
+        "백년의 고독",
+        1967,
+        "BOOK"
+      ],
+      "slotIndex": 0,
+      "x": {
+        "target": [
+          "파프리카",
+          2006,
+          "ANIME"
+        ],
+        "grade": "partial",
+        "note": "강가와 돌은 구체적인 시각 이미지지만 마콘도의 공간을 어떻게 나누는지 보여 주지 않는다. 꿈과 화면 사이를 통과하는 애니의 전환과 기법상 연결이 약하다."
+      },
+      "y": {
+        "target": [
+          "파프리카",
+          2006,
+          "ANIME"
+        ],
+        "grade": "partial",
+        "note": "마콘도의 돌과 강은 공간의 묘사이고 꿈속을 통과하는 전환은 공간을 잇는 편집이다. 어느 묘사 방식이 경계를 넘거나 나누는지는 소설 쪽에서 빠졌다."
+      }
+    },
+    {
+      "id": "f30328f8d078",
+      "mode": "idea",
+      "source": [
+        "채식주의자",
+        2007,
+        "BOOK"
+      ],
+      "slotIndex": 0,
+      "x": {
+        "target": [
+          "기생수",
+          1988,
+          "MANGA"
+        ],
+        "grade": "pass",
+        "note": "영혜가 거부한 고기와 다른 종의 포식 윤리로 인간을 되묻는 오른손을 같은 식탁에 놓는다. 누가 먹는 자의 기준을 세우는지 묻는 윤리적 연결이 선명하다."
+      },
+      "y": {
+        "target": [
+          "공각기동대: 고스트 인 더 쉘",
+          2017,
+          "FILM"
+        ],
+        "grade": "pass",
+        "note": "가족이 식생활을 강제하는 것과 기업이 의체·기억을 설계하는 것을 몸의 주권이라는 하나의 갈등으로 또렷하게 연결한다."
+      }
+    },
+    {
+      "id": "fa6c9ab28589",
+      "mode": "visual",
+      "source": [
+        "그랜드 부다페스트 호텔",
+        2014,
+        "FILM"
+      ],
+      "slotIndex": 0,
+      "x": {
+        "target": [
+          "메멘토",
+          2000,
+          "FILM"
+        ],
+        "grade": "pass",
+        "note": "시대에 따라 화면비가 달라지는 호텔과 순·역행을 흑백과 컬러로 구별하는 메멘토의 구체적인 형식을 비교해 화면만으로 서사 시간을 읽게 한다."
+      },
+      "y": {
+        "target": [
+          "에브리씽 에브리웨어 올 앳 원스",
+          2022,
+          "FILM"
+        ],
+        "grade": "pass",
+        "note": "시대를 나누는 화면비와 다중우주를 넘나드는 화면비를 비교할 수 있다. 매체 고유의 장치가 가장 선명한 사례다."
+      }
+    },
+    {
+      "id": "fc51cc63f590",
+      "mode": "mood",
+      "source": [
+        "몬스터",
+        2004,
+        "ANIME"
+      ],
+      "slotIndex": 2,
+      "x": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 설명이 모두 없다."
+      },
+      "y": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 근거가 표시되지 않았다."
+      }
+    },
+    {
+      "id": "fd25f2d01916",
+      "mode": "story",
+      "source": [
+        "판의 미로",
+        2006,
+        "FILM"
+      ],
+      "slotIndex": 2,
+      "x": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 설명이 모두 없다."
+      },
+      "y": {
+        "target": [
+          "서니 보이",
+          2021,
+          "ANIME"
+        ],
+        "grade": "partial",
+        "note": "미로에서 판을 만나는 선택과 학교 전체의 차원 표류는 모두 낯선 곳에 가는 발단이지만, 그곳에서 내리는 결정이나 갈등의 연결까지는 없다."
+      }
+    },
+    {
+      "id": "ff59b53329bb",
+      "mode": "visual",
+      "source": [
+        "나눔 한류 를 실천 하는 피아니스트 김 경민",
+        2017,
+        "BOOK"
+      ],
+      "slotIndex": 0,
+      "x": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 설명이 모두 없다."
+      },
+      "y": {
+        "target": null,
+        "grade": "fail",
+        "note": "이 고정 슬롯에는 추천 작품과 근거가 표시되지 않았다."
+      }
+    }
+  ]
+}

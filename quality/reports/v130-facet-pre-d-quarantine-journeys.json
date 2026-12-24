@@ -1,0 +1,271 @@
+{
+  "perMode": {
+    "deep": {
+      "sources": 556,
+      "eligibleCards": 433,
+      "three": 126,
+      "zero": 388,
+      "one": 29,
+      "two": 13,
+      "coreZero": 87,
+      "otherZero": 301,
+      "tiers": {
+        "sourced-facets": 13,
+        "structural": 352,
+        "candidate": 68
+      }
+    },
+    "story": {
+      "sources": 556,
+      "eligibleCards": 827,
+      "three": 247,
+      "zero": 250,
+      "one": 32,
+      "two": 27,
+      "coreZero": 44,
+      "otherZero": 206,
+      "tiers": {
+        "structural": 290,
+        "editorial": 112,
+        "candidate": 326,
+        "sourced-facets": 99
+      }
+    },
+    "mood": {
+      "sources": 556,
+      "eligibleCards": 605,
+      "three": 170,
+      "zero": 329,
+      "one": 19,
+      "two": 38,
+      "coreZero": 62,
+      "otherZero": 267,
+      "tiers": {
+        "structural": 279,
+        "editorial": 52,
+        "candidate": 155,
+        "sourced-facets": 119
+      }
+    },
+    "idea": {
+      "sources": 556,
+      "eligibleCards": 442,
+      "three": 111,
+      "zero": 375,
+      "one": 31,
+      "two": 39,
+      "coreZero": 69,
+      "otherZero": 306,
+      "tiers": {
+        "editorial": 88,
+        "sourced-facets": 188,
+        "structural": 150,
+        "candidate": 16
+      }
+    },
+    "visual": {
+      "sources": 556,
+      "eligibleCards": 826,
+      "three": 275,
+      "zero": 280,
+      "one": 1,
+      "two": 0,
+      "coreZero": 18,
+      "otherZero": 262,
+      "tiers": {
+        "structural": 752,
+        "sourced-facets": 70,
+        "editorial": 4
+      }
+    },
+    "discovery": {
+      "sources": 556,
+      "eligibleCards": 1654,
+      "three": 551,
+      "zero": 4,
+      "one": 1,
+      "two": 0,
+      "coreZero": 3,
+      "otherZero": 1,
+      "tiers": {
+        "candidate": 1652,
+        "sourced-facets": 2
+      }
+    }
+  },
+  "sources": 556,
+  "decks": 3336,
+  "slots": 4787,
+  "distinct": 4724,
+  "canonicalDistinct": 4724,
+  "repeat": 63,
+  "lastReasonIdentical": 0,
+  "discoveryNoNew": 4,
+  "shortDecks": 1856,
+  "noSharedTags": 0,
+  "belowFloor": 0,
+  "missingExplanation": 0,
+  "basis": {
+    "mode": 4546,
+    "scene": 237,
+    "pair": 4
+  },
+  "detailedTraces": [
+    {
+      "title": "신세기 에반게리온",
+      "year": 1995,
+      "trace": [
+        {
+          "tab": "deep",
+          "titles": [],
+          "newCount": 0
+        },
+        {
+          "tab": "story",
+          "titles": [
+            "데미안",
+            "모브 사이코 100",
+            "소녀혁명 우테나"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "mood",
+          "titles": [
+            "인간 실격",
+            "문라이트",
+            "인사이드 아웃 2"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "idea",
+          "titles": [
+            "2001 스페이스 오디세이",
+            "더 폴",
+            "나를 보내지 마"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "visual",
+          "titles": [
+            "Serial Experiments Lain",
+            "멜랑콜리아",
+            "공각기동대"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "discovery",
+          "titles": [
+            "아마데우스",
+            "트리 오브 라이프",
+            "유년기의 끝"
+          ],
+          "newCount": 3
+        }
+      ]
+    },
+    {
+      "title": "위플래쉬",
+      "year": 2014,
+      "trace": [
+        {
+          "tab": "deep",
+          "titles": [],
+          "newCount": 0
+        },
+        {
+          "tab": "story",
+          "titles": [
+            "핑퐁",
+            "블루 자이언트",
+            "치하야후루 상편"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "mood",
+          "titles": [
+            "블루 자이언트 모멘텀",
+            "유리가면",
+            "인사이드 아웃 2"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "idea",
+          "titles": [
+            "배가본드",
+            "슬램덩크",
+            "아마데우스"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "visual",
+          "titles": [
+            "레드라인",
+            "블랙 스완",
+            "버드맨"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "discovery",
+          "titles": [
+            "소녀혁명 우테나",
+            "빈란드 사가",
+            "데미안"
+          ],
+          "newCount": 3
+        }
+      ]
+    },
+    {
+      "title": "인터스텔라",
+      "year": 2014,
+      "trace": [
+        {
+          "tab": "deep",
+          "titles": [],
+          "newCount": 0
+        },
+        {
+          "tab": "story",
+          "titles": [],
+          "newCount": 0
+        },
+        {
+          "tab": "mood",
+          "titles": [],
+          "newCount": 0
+        },
+        {
+          "tab": "idea",
+          "titles": [],
+          "newCount": 0
+        },
+        {
+          "tab": "visual",
+          "titles": [],
+          "newCount": 0
+        },
+        {
+          "tab": "discovery",
+          "titles": [],
+          "newCount": 0
+        }
+      ]
+    }
+  ],
+  "averageUnique": 8.496402877697841,
+  "discoveryNoNewRate": 0.007194244604316547,
+  "gates": {
+    "unique": false,
+    "discovery": true,
+    "fullTrio": false,
+    "grounded": true
+  }
+}

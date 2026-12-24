@@ -1,0 +1,1330 @@
+[
+  {
+    "id": "469cd22ddd8ac7b6",
+    "a": "ANIME|1978|미래소년 코난",
+    "b": "ANIME|1997|모노노케 히메",
+    "providerA": [
+      "anilist:302"
+    ],
+    "providerB": [
+      "anilist:164"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.nipponanimation.com/program/1295/",
+        "label": "Nippon Animation",
+        "anchor": "FUTURE BOY CONAN 1978 프로그램 소개",
+        "verifiedClaim": "원작 애니 시리즈를 특정. 산업시설과 코난을 한 프레임에 배치한 앵글은 소개만으로 확정 불가."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.ghibli.jp/works/mononoke/",
+        "label": "Studio Ghibli",
+        "anchor": "1997 작품 및 공식 스틸 목록",
+        "verifiedClaim": "해당 판본만 확인. 특정 가면 샷을 따로 보지 않고 색 배치를 확정하지 않았다."
+      },
+      {
+        "url": "https://www.ghibli.jp/gallery/mononoke015.jpg",
+        "label": "Studio Ghibli",
+        "anchor": "공식 스틸 mononoke015 원 이미지 실견",
+        "verifiedClaim": "검푸른 나무 사이에서 산의 붉은 가면과 밝은 털가죽·팔이 어두운 몸체보다 먼저 읽힌다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 853,
+        "source": "ANIME|1978|미래소년 코난",
+        "target": "ANIME|1997|모노노케 히메",
+        "reason": "인물과 배경의 크기 차이 · 〈미래소년 코난〉: 거대한 산업 시설과 작게 그린 아이의 몸동작 대비. 〈모노노케 히메〉: 거대한 신들의 형상과 인간의 움직임을 대비."
+      }
+    ]
+  },
+  {
+    "id": "2874a7c3be0d9fc5",
+    "a": "ANIME|2007|초속 5센티미터",
+    "b": "GAME|2022|SIGNALIS",
+    "providerA": [
+      "anilist:1689"
+    ],
+    "providerB": [
+      "static:game:SIGNALIS"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://gkids.com/films/5-centimeters-per-second/",
+        "label": "GKIDS 2007 신카이 작품 페이지",
+        "anchor": "세 이야기 구성과 멀어지는 관계",
+        "verifiedClaim": "3부 구성 확인; 여러 철도/건널목 쇼트 반복을 본문에서 확인 못함",
+        "scope": "identity"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+        "label": "rose-engine 공식 보도자료",
+        "anchor": "게임 설명과 공식 페이지의 인용 리뷰",
+        "verifiedClaim": "저폴리·픽셀 미학과 반복 탐색; 페이지에 화면 텍스트와 붉고 검은 공간, 폐쇄 복도에 대한 리뷰가 있으나 정확한 프레임·지도 반복 경로는 미확인",
+        "scope": "form-partial"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 903,
+        "source": "ANIME|2007|초속 5센티미터",
+        "target": "GAME|2022|SIGNALIS",
+        "reason": "공간을 나누는 방식 · 〈초속 5센티미터〉: 철도 선로와 건널목을 여러 장면의 배경에 반복. 〈SIGNALIS〉: 반복해 오가는 방을 좁은 복도로 연결한 지도 구조."
+      }
+    ]
+  },
+  {
+    "id": "b7ad5c8c5bb4c151",
+    "a": "ANIME|2014|기생수",
+    "b": "MANGA|2003|플루토",
+    "providerA": [
+      "tmdb:tv:61459"
+    ],
+    "providerB": [
+      "anilist:30745"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.vap.co.jp/kiseiju/images/chara/migi_img01.png",
+        "label": "VAP · 2014 TV 미기 설정화",
+        "anchor": "미기 전신 설정 이미지",
+        "verifiedClaim": "둥근 눈을 받은 두 개의 늘어난 살 줄기와 치아가 드러난 입이 한 몸에 붙는다. 움직이는 컷 순서는 설정화에서 알 수 없다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.jef.or.jp/journal/pdf/C-6_0701.pdf#page=1",
+        "label": "원작 표지 도판 · Japan Spotlight",
+        "anchor": "p.18, ©Urasawa/Studio Nuts·Tezuka·Nagasaki, 001 표지",
+        "verifiedClaim": "게지히트의 사람 같은 얼굴 클로즈업. 눈·손의 연속 칸이나 침묵의 지속은 표지가 증명하지 않는다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 272,
+        "source": "MANGA|2003|플루토",
+        "target": "ANIME|2014|기생수",
+        "reason": "선과 형태의 움직임 · 〈플루토〉: 기계 부품의 정밀한 윤곽과 사실적인 얼굴 묘사. 〈기생수〉: 인체 윤곽이 늘어나고 갈라지는 형상 변화."
+      },
+      {
+        "row": 305,
+        "source": "ANIME|2014|기생수",
+        "target": "MANGA|2003|플루토",
+        "reason": "선과 형태의 움직임 · 〈기생수〉: 인체 윤곽이 늘어나고 갈라지는 형상 변화. 〈플루토〉: 기계 부품의 정밀한 윤곽과 사실적인 얼굴 묘사."
+      }
+    ]
+  },
+  {
+    "id": "ce1ee3f44e4e3dcf",
+    "a": "BOOK|2015|앵무새 죽이기",
+    "b": "FILM|2019|기생충",
+    "providerA": [
+      "googlebooks:ZTqNCgAAQBAJ"
+    ],
+    "providerB": [
+      "tmdb:movie:496243"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.yes24.com/Product/Goods/18757278",
+        "label": "열린책들 2015판 유통 서지 및 미리보기",
+        "anchor": "2015 하퍼 리 작품 판본",
+        "verifiedClaim": "2015년 국내 번역판 식별. 골목·법정 이동을 잇는 독립 삽화나 지도 판면은 확인되지 않는다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.architecturaldigest.com/story/bong-joon-ho-parasite-movie-set-design-interview",
+        "label": "이하준 미술감독·봉준호, 세트 제작 취재",
+        "anchor": "박 사장 집의 계단·식탁 시선과 반지하 세트 설계",
+        "verifiedClaim": "숨은 인물이 계단을 내려갈 때 식탁에서 보이는지 등 렌즈 시야를 기준으로 설계한 세트이다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 663,
+        "source": "BOOK|2015|앵무새 죽이기",
+        "target": "FILM|2019|기생충",
+        "reason": "공간을 나누는 방식 · 〈앵무새 죽이기〉: 동네 골목과 집 앞 계단과 법정의 이동을 중심으로 장면을 배치. 〈기생충〉: 반지하와 저택을 잇는 계단과 높낮이의 반복."
+      }
+    ]
+  },
+  {
+    "id": "f2bad7c31715860b",
+    "a": "FILM|1974|위대한 개츠비",
+    "b": "FILM|2019|어스",
+    "providerA": [
+      "tmdb:movie:11034"
+    ],
+    "providerB": [
+      "tmdb:movie:458723"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://catalog.afi.com/Film/54022-THE-GREATGATSBY",
+        "label": "AFI 1974판 기록",
+        "anchor": "Redford의 첫 장면·저택 부두",
+        "verifiedClaim": "멀리서 본 개츠비와 건너편 녹색 불빛, 저택 부두의 부유한 손님들을 특정한다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.abc.net.au/news/2019-04-06/us-jordan-peele-film-uses-costume-design-to-telegraph-its-themes/10952464",
+        "label": "ABC / 의상감독 Kym Barrett",
+        "anchor": "Tethered의 붉은 의상",
+        "verifiedClaim": "또 다른 가족의 붉은 점프수트를 상징적 단체복으로 설계했다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 438,
+        "source": "FILM|1974|위대한 개츠비",
+        "target": "FILM|2019|어스",
+        "reason": "프레임 안의 배치 · 〈위대한 개츠비〉: 정원과 대저택을 깊고 넓은 배경으로 배치. 〈어스〉: 두 인물 집단을 대칭으로 대응시키는 구도."
+      }
+    ]
+  },
+  {
+    "id": "2e4bc3940839a546",
+    "a": "ANIME|1997|소녀혁명 우테나",
+    "b": "BOOK|1962|이반 데니소비치의 하루",
+    "providerA": [
+      "anime:소녀혁명우테나:1997"
+    ],
+    "providerB": [
+      null
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.bigakukai.jp/wp-content/uploads/2023/03/2022_03.pdf#page=4",
+        "label": "일본미학회 연구발표",
+        "anchor": "幾原邦彦『少女革命ウテナ』におけるバンクの役割, 계단 장면 분석",
+        "verifiedClaim": "1997년 TV판에서 계단 오르는 작화와 음악을 반복 재사용하는 방식을 분석한 해당 작품 대상 연구."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.penguinrandomhouse.com/books/301716/one-day-in-the-life-of-ivan-denisovich-by-alexander-solzhenitsyn/9780451228147/",
+        "label": "Penguin",
+        "anchor": "One Day in the Life of Ivan Denisovich 출판 정보",
+        "verifiedClaim": "수용소 하루의 일과가 소설로 기술됨. 동선 도면/평면도 식의 시각 설계는 미확인."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 750,
+        "source": "BOOK|1962|이반 데니소비치의 하루",
+        "target": "ANIME|1997|소녀혁명 우테나",
+        "reason": "공간을 나누는 방식 · 〈이반 데니소비치의 하루〉: 수용소의 이동 경로와 공간의 경계를 행동 순서에 맞춰 묘사. 〈소녀혁명 우테나〉: 결투장의 넓은 빈 공간과 작은 인물의 대비."
+      }
+    ]
+  },
+  {
+    "id": "67c8b8295fc0150c",
+    "a": "MANGA|2000|NANA",
+    "b": "MANGA|2008|바라카몬",
+    "providerA": [
+      "anilist:30028"
+    ],
+    "providerB": [
+      "wikidata:Q6579725"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.viviennewestwood.com/en-fr/westwood-world/news-and-projects/vivienne-westwood-x-nana---in-conversation-with-ai-yazawa/",
+        "label": "작가 야자와 아이 인터뷰",
+        "anchor": "NANA 원작에서 사용한 의상과 무음 매체에 관한 답변",
+        "verifiedClaim": "자기 옷을 원작의 참조로 삼아 패션으로 음악을 표현했다. 새 협업 일러스트의 구도를 연재 원고의 칸 구성과 혼동하지 않았다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://yenpress.com/titles/9780316336086-barakamon-vol-1",
+        "label": "Yen Press · 바라카몬",
+        "anchor": "요시노 사츠키 원작 1권",
+        "verifiedClaim": "서예가가 섬에 오는 설정을 확인. 섬에 서예가가 있다는 사실은 붓선과 인물선 대조 자체의 증거가 아니다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 707,
+        "source": "MANGA|2008|바라카몬",
+        "target": "MANGA|2000|NANA",
+        "reason": "선과 형태의 움직임 · 〈바라카몬〉: 서예 붓선과 만화의 매끈한 인물 윤곽이 함께 등장. 〈NANA〉: 가늘고 긴 인체 비례와 세밀한 의상 외곽선."
+      }
+    ]
+  },
+  {
+    "id": "aa9425dd060e2c2a",
+    "a": "FILM|1994|중경삼림",
+    "b": "FILM|2010|블랙 스완",
+    "providerA": [
+      "tmdb:movie:11104"
+    ],
+    "providerB": [
+      "tmdb:movie:44214"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.criterion.com/films/226-chungking-express",
+        "label": "Criterion 영화 판본 안내",
+        "anchor": "Midnight Express 테이크아웃 가게",
+        "verifiedClaim": "인물들이 테이크아웃 가게에서 만나는 영화임은 확인. 유리 반사로 동일 인물을 겹친다는 증거는 아니다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://catalog.afi.com/Film/66179-BLACK-SWAN",
+        "label": "AFI에 수록된 Aronofsky 제작노트",
+        "anchor": "연습실 거울/반사",
+        "verifiedClaim": "발레 세계의 거울과 반사를 써서 니나의 또 다른 모습을 시각화했다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 778,
+        "source": "FILM|1994|중경삼림",
+        "target": "FILM|2010|블랙 스완",
+        "reason": "프레임 안의 배치 · 〈중경삼림〉: 유리창과 좁은 통로를 사이에 둔 인물 구도. 〈블랙 스완〉: 연습실 거울로 동일 인물을 화면에 겹치는 구도."
+      }
+    ]
+  },
+  {
+    "id": "75586e4bdfd2cc8a",
+    "a": "ANIME|1989|마녀 배달부 키키",
+    "b": "FILM|2001|멀홀랜드 드라이브",
+    "providerA": [
+      "anilist:512"
+    ],
+    "providerB": [
+      "tmdb:movie:1018"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.ghibli.jp/gallery/majo015.jpg",
+        "label": "스튜디오 지브리",
+        "anchor": "공식 스틸 majo015",
+        "verifiedClaim": "짙은 벽과 제복의 경찰 앞에 키키와 빗자루가 보인다. 바다와 도시 지붕의 대비를 보여 주는 스틸이 아니다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://cinephiliabeyond.org/mulholland-drive/",
+        "label": "제작진 대담 재록, Cinephilia & Beyond",
+        "anchor": "Club Silencio 세트 회고, red drapes",
+        "verifiedClaim": "제작자가 실렌시오의 붉은 드레이프와 패턴 바닥을 설명했다. 파란 소품의 반복과 도로의 구도는 별도의 문제다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 720,
+        "source": "ANIME|1989|마녀 배달부 키키",
+        "target": "FILM|2001|멀홀랜드 드라이브",
+        "reason": "색의 대비 · 〈마녀 배달부 키키〉: 푸른 바다와 붉은 도시 지붕의 따뜻한 색조. 〈멀홀랜드 드라이브〉: 파란 상자와 붉은 무대 커튼의 반복."
+      }
+    ]
+  },
+  {
+    "id": "239eaf660667353b",
+    "a": "FILM|2015|하이-라이즈",
+    "b": "MANGA|1988|기생수",
+    "providerA": [
+      "tmdb:movie:254302"
+    ],
+    "providerB": [
+      "anilist:30401"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://filmmakermagazine.com/95741-managing-rubble-and-the-degradation-of-the-building-ben-wheatley-on-high-rise/",
+        "label": "Ben Wheatley 감독 인터뷰",
+        "anchor": "브루탈리즘의 큰 콘크리트 골조, 색채 통제 가능한 실내 세트, 물질적 붕괴",
+        "verifiedClaim": "실내 구조와 쇠락의 미술 연출 확인",
+        "scope": "form"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://archive.kodansha.us/2016/11/02/creator-interview-hitoshi-iwaaki-parasyte/index.html",
+        "label": "Kodansha 이와아키 작가 인터뷰",
+        "anchor": "1988~1995 원작·오른손 얼굴/눈의 생물 디자인",
+        "verifiedClaim": "신체 변형 형상 창작 근거; 일상 인체와 유기체 표면의 그림 질감 차이 자체는 확인 못함",
+        "scope": "form-partial"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 336,
+        "source": "FILM|2015|하이-라이즈",
+        "target": "MANGA|1988|기생수",
+        "reason": "화면과 지면의 질감 · 〈하이-라이즈〉: 반듯한 콘크리트와 점차 어질러지는 실내 표면. 〈기생수〉: 일상적 인체와 유기체 표면의 그림 차이."
+      }
+    ]
+  },
+  {
+    "id": "da693e30d782244a",
+    "a": "ANIME|1997|퍼펙트 블루",
+    "b": "BOOK|1897|드라큘라",
+    "providerA": [
+      "anime:퍼펙트블루:1997"
+    ],
+    "providerB": [
+      null
+    ],
+    "aEvidence": [
+      {
+        "url": "https://gkids.com/films/perfect-blue/",
+        "label": "GKIDS",
+        "anchor": "Perfect Blue 작품 소개",
+        "verifiedClaim": "미마가 출연하는 극과 배우 자신의 현실을 혼동하는 구성을 확인. 거울의 특정 숏을 플롯만으로 입증할 수 없음."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.gutenberg.org/cache/epub/345/pg345-images.html",
+        "label": "Project Gutenberg",
+        "anchor": "Dracula, Jonathan Harker의 일지/날짜 항목",
+        "verifiedClaim": "편지·일지를 날짜 단위로 이어 붙이는 문서적 서술 형식을 확인. 영상 사이 매치컷이 아님."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 832,
+        "source": "BOOK|1897|드라큘라",
+        "target": "ANIME|1997|퍼펙트 블루",
+        "reason": "장면을 이어 붙이는 시간 · 〈드라큘라〉: 여러 날짜에 쓰인 기록을 나란히 배치해 사건을 구성. 〈퍼펙트 블루〉: 꿈의 장면에서 촬영 중인 장면으로 경계 없이 넘어가는 컷."
+      }
+    ]
+  },
+  {
+    "id": "93464d6dff4b01f2",
+    "a": "FILM|2000|화양연화",
+    "b": "FILM|2006|더 폴",
+    "providerA": [
+      "tmdb:movie:843"
+    ],
+    "providerB": [
+      "tmdb:movie:14784"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.criterion.com/current/posts/2413-sight-sound-poll-2012-in-the-mood-for-love",
+        "label": "Criterion 감독 인용·공식 장면",
+        "anchor": "L24, 국숫집 계단",
+        "verifiedClaim": "좁은 계단에서 스치는 두 사람의 느린 동작·시선이 대사를 대신한다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://mubi.com/en/notebook/posts/magical-mystery-tour-tarsem-on-the-fall",
+        "label": "MUBI / 감독 Tarsem",
+        "anchor": "찬드 바오리 L69",
+        "verifiedClaim": "다윈의 죽음 장면에 인도 찬드 바오리의 지그재그 계단 우물을 사용했다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 329,
+        "source": "FILM|2006|더 폴",
+        "target": "FILM|2000|화양연화",
+        "reason": "계단의 기울기나 높이를 통해 인물이 어디로 갈 수 있는지 공간 자체가 먼저 말하도록 합니다. 〈더 폴〉: 인도 찬드 바오리의 실제 우물을 로케이션으로 삼아 지그재그로 이어진 계단을 화면 공간으로 사용했다. 〈화양연화〉: 좁은 국숫집 계단에서 서로 스쳐 지나는 두 인물의 배치와 반복되는 음악이 함께 등장한다."
+      }
+    ]
+  },
+  {
+    "id": "011d67526e2d94e6",
+    "a": "ANIME|1997|퍼펙트 블루",
+    "b": "FILM|1989|해리가 샐리를 만났을 때",
+    "providerA": [
+      "anime:퍼펙트블루:1997"
+    ],
+    "providerB": [
+      "tmdb:movie:639"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://gkids.com/films/perfect-blue/",
+        "label": "GKIDS 배급사",
+        "anchor": "Perfect Blue, About",
+        "verifiedClaim": "극중극·꿈·현실이 뒤섞이는 설계를 명시한다. 특정 창과 거울의 중첩 쇼트나 개별 컷 연결까지 설명하지 않는다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.20thcenturystudios.com/movies/when-harry-met-sally",
+        "label": "20th Century Studios",
+        "anchor": "When Harry Met Sally 작품 소개",
+        "verifiedClaim": "오랜 세월에 걸친 만남은 확인되나, 연도 생략의 컷 경계나 매치컷까지 특정하지 않는다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 587,
+        "source": "FILM|1989|해리가 샐리를 만났을 때",
+        "target": "ANIME|1997|퍼펙트 블루",
+        "reason": "장면을 이어 붙이는 시간 · 〈해리가 샐리를 만났을 때〉: 여러 해를 건너뛰며 같은 두 인물이 다시 만나는 구조. 〈퍼펙트 블루〉: 꿈의 장면에서 촬영 중인 장면으로 경계 없이 넘어가는 컷."
+      }
+    ]
+  },
+  {
+    "id": "a4419d6005829b1f",
+    "a": "ANIME|1995|공각기동대",
+    "b": "FILM|1997|가타카",
+    "providerA": [
+      "anime:공각기동대:1995"
+    ],
+    "providerB": [
+      "tmdb:movie:782"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://theghostintheshell.jp/en/feature/interview02_1",
+        "label": "오시이 마모루 공식 인터뷰",
+        "anchor": "#01, ‘Hong Kong’ 배경 디자인 문답",
+        "verifiedClaim": "감독이 간판·군중·상공의 비행기·아래 물길의 배를 층으로 겹친 홍콩형 도시를 설명한다. 배 사이 도시 몽타주의 컷 길이와 반사 프레임은 이 증언에 없다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.theavanti.com/gattaca/niccolwindow.html",
+        "label": "앤드루 니콜 인터뷰",
+        "anchor": "Gattaca 감독 문답",
+        "verifiedClaim": "니콜의 해당 영화와 유전 선별 구상은 확인된다. 확보된 인터뷰 대목으로 청색·황색이 공간마다 어떻게 달라지는지 확인할 수 없다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 756,
+        "source": "FILM|1997|가타카",
+        "target": "ANIME|1995|공각기동대",
+        "reason": "색의 대비 · 〈가타카〉: 청색과 황색 계열로 달라지는 공간 색조. 〈공각기동대〉: 차가운 푸른빛과 습한 도시의 탁한 색조."
+      }
+    ]
+  },
+  {
+    "id": "d25827c1bb585e29",
+    "a": "FILM|2006|신나는 동물농장",
+    "b": "MANGA|1982|바람계곡의 나우시카",
+    "providerA": [
+      "tmdb:movie:9907"
+    ],
+    "providerB": [
+      "anilist:30651"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.paramount.com/movies/barnyard",
+        "label": "Paramount 공식 2006 Barnyard",
+        "anchor": "2006 애니메이션 코미디, 농장 동물",
+        "verifiedClaim": "농장 소품의 동물 크기 조정 미확인",
+        "scope": "identity"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.viz.com/manga-books/manga/nausicaa-of-the-valley-of-the-wind-volume-2-0/product/177",
+        "label": "VIZ 미야자키 만화 2권",
+        "anchor": "거대 오무와 여주인공",
+        "verifiedClaim": "거대 생물 존재 확인; 구체 칸의 비율/선 표현 미확인",
+        "scope": "identity"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 495,
+        "source": "FILM|2006|신나는 동물농장",
+        "target": "MANGA|1982|바람계곡의 나우시카",
+        "reason": "인물과 배경의 크기 차이 · 〈신나는 동물농장〉: 동물 크기에 맞춰 집의 사물과 농장 구조 비율을 표현. 〈바람계곡의 나우시카〉: 거대한 생물의 몸과 작은 인물이 한 그림에 놓이는 대비."
+      }
+    ]
+  },
+  {
+    "id": "bdda5ce37a310586",
+    "a": "FILM|2013|Her",
+    "b": "FILM|2019|조조 래빗",
+    "providerA": [
+      "tmdb:movie:152601"
+    ],
+    "providerB": [
+      "tmdb:movie:515001"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.latimes.com/entertainment/movies/moviesnow/la-et-mn-her-spike-jonze-future-costumes-20131223-story.html",
+        "label": "의상감독 Casey Storm 인터뷰",
+        "anchor": "미래의 의상과 색조",
+        "verifiedClaim": "의상과 도시의 따뜻한 팔레트를 통일하는 제작 방식을 설명한다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.cathsfilmforum.com/?page_id=6199",
+        "label": "촬영감독 Mihai Mălaimare Jr. 인터뷰",
+        "anchor": "신발을 보여 주는 카메라·후반 겨울",
+        "verifiedClaim": "신발 숏의 카메라 위치를 설계했고 마지막 겨울의 색을 단색에 가깝게 바꿨다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 897,
+        "source": "FILM|2019|조조 래빗",
+        "target": "FILM|2013|Her",
+        "reason": "색의 대비 · 〈조조 래빗〉: 아이의 방과 의상에 밝은 파스텔색을 반복. 〈Her〉: 살구색과 붉은 옷이 반복되는 따뜻한 도시 팔레트."
+      }
+    ]
+  },
+  {
+    "id": "d7894c54946ec563",
+    "a": "ANIME|1995|공각기동대",
+    "b": "FILM|1994|중경삼림",
+    "providerA": [
+      "anime:공각기동대:1995"
+    ],
+    "providerB": [
+      "tmdb:movie:11104"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://theghostintheshell.jp/en/feature/interview02_1",
+        "label": "오시이 마모루 공식 인터뷰",
+        "anchor": "#01, ‘Hong Kong’ 배경 디자인 문답",
+        "verifiedClaim": "감독이 간판·군중·상공의 비행기·아래 물길의 배를 층으로 겹친 홍콩형 도시를 설명한다. 배 사이 도시 몽타주의 컷 길이와 반사 프레임은 이 증언에 없다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.criterion.com/current/posts/7325-world-of-wong-kar-wai-directors-note",
+        "label": "Criterion, 왕가위 감독 노트",
+        "anchor": "Chungking Express 원래 프레임비",
+        "verifiedClaim": "감독은 1.66:1 복원 의도를 설명한다. 특정 유리창 이중 반사나 복도의 인물 배치는 이 노트에서 확인되지 않는다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 777,
+        "source": "FILM|1994|중경삼림",
+        "target": "ANIME|1995|공각기동대",
+        "reason": "프레임 안의 배치 · 〈중경삼림〉: 유리창과 좁은 통로를 사이에 둔 인물 구도. 〈공각기동대〉: 도시의 유리창 반사에 겹쳐지는 사람과 건물."
+      }
+    ]
+  },
+  {
+    "id": "b507503c9fd7b663",
+    "a": "FILM|2003|매트릭스 2: 리로디드",
+    "b": "FILM|2023|패스트 라이브즈",
+    "providerA": [
+      "tmdb:movie:604"
+    ],
+    "providerB": [
+      "tmdb:movie:666277"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.matrixfans.net/interview-with-mark-koivu-special-effects-technician-second-unit-usa-from-the-matrix-reloaded-2003/",
+        "label": "2편 특수효과 Mark Koivu 인터뷰",
+        "anchor": "Alameda 고속도로·별도 배경 플레이트",
+        "verifiedClaim": "배경과 인물·차량 요소를 따로 찍어 합성했다. 이것만으로 카드의 특정 불가능한 카메라 궤적을 확정할 수 없다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.kodak.com/en/motion/blog-post/past-lives/",
+        "label": "Kodak / 촬영감독 Shabier Kirchner",
+        "anchor": "L57·70 카메라 이동과 거리",
+        "verifiedClaim": "거리에 따라 인물 관계가 다르게 보이도록 구성했으며 상당수 장면은 정적이거나 이동이 거의 느껴지지 않는다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 530,
+        "source": "FILM|2003|매트릭스 2: 리로디드",
+        "target": "FILM|2023|패스트 라이브즈",
+        "reason": "움직이는 시점 · 〈매트릭스 2: 리로디드〉: 고속도로에서 이동하는 인물과 차량 주위를 불가능한 각도로 따라가는 가상 시점. 〈패스트 라이브즈〉: 거리의 두 인물을 일정 거리를 두고 따라가는 긴 이동."
+      }
+    ]
+  },
+  {
+    "id": "3472f6eb364e08f1",
+    "a": "ANIME|1995|공각기동대",
+    "b": "ANIME|1998|Serial Experiments Lain",
+    "providerA": [
+      "anime:공각기동대:1995"
+    ],
+    "providerB": [
+      "anime:serialexperimentslain:1998"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://theghostintheshell.jp/feature/interview02_3",
+        "label": "공각기동대 공식 / 오시이 마모루",
+        "anchor": "1995 극장판 인터뷰 3부",
+        "verifiedClaim": "제작·사이보그의 표현과 배역에 대한 설명. 개별 유리 반사 및 도시 몽타주 시간은 여기서 확인되지 않는다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.nbcuni.co.jp/rondorobe/anime/lain/data.html",
+        "label": "NBCUniversal Japan",
+        "anchor": "serial experiments lain, 정식 TV판 DATA",
+        "verifiedClaim": "1998년 TV 작품 신원을 특정한다. 에피소드별 홀드 시간은 별도 검증이 필요하다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 172,
+        "source": "ANIME|1998|Serial Experiments Lain",
+        "target": "ANIME|1995|공각기동대",
+        "reason": "편집과 움직임의 박자 · 〈Serial Experiments Lain〉: 움직임이 거의 없는 화면에 전자음과 침묵을 길게 남기는 구성. 〈공각기동대〉: 배를 탄 인물 사이에 도시 풍경을 길게 끼우는 몽타주."
+      }
+    ]
+  },
+  {
+    "id": "d9ae7072f06374d2",
+    "a": "FILM|1966|퍼소나",
+    "b": "MANGA|1988|기생수",
+    "providerA": [
+      "tmdb:movie:797"
+    ],
+    "providerB": [
+      "anilist:30401"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.ingmarbergman.se/en/production/persona",
+        "label": "Ingmar Bergman 공식 작품 아카이브",
+        "anchor": "소년, 분할 얼굴, 영사기·불타는 필름 이미지의 자기반영적 프롤로그",
+        "verifiedClaim": "필름 장치와 맺어지는 메타 시각 연출 확인",
+        "scope": "form"
+      },
+      {
+        "url": "https://www.ingmarbergman.se/verk/persona-jorgen-lindstrom/media/17715",
+        "label": "공식 아카이브, Bergman 대본",
+        "anchor": "투명 필름이 영사기를 통과하는 프롤로그 원고",
+        "verifiedClaim": "영사 장치 노출 확인",
+        "scope": "form"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://archive.kodansha.us/2016/11/02/creator-interview-hitoshi-iwaaki-parasyte/index.html",
+        "label": "Kodansha 이와아키 작가 인터뷰",
+        "anchor": "1988~1995 원작·오른손 얼굴/눈의 생물 디자인",
+        "verifiedClaim": "신체 변형 형상 창작 근거; 일상 인체와 유기체 표면의 그림 질감 차이 자체는 확인 못함",
+        "scope": "form-partial"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 247,
+        "source": "MANGA|1988|기생수",
+        "target": "FILM|1966|퍼소나",
+        "reason": "화면과 지면의 질감 · 〈기생수〉: 일상적 인체와 유기체 표면의 그림 차이. 〈퍼소나〉: 흑백 필름과 영사기 이미지가 영화 표면을 드러내는 서막."
+      }
+    ]
+  },
+  {
+    "id": "5b5f51729a1a9a79",
+    "a": "ANIME|1997|퍼펙트 블루",
+    "b": "FILM|2013|어바웃 타임",
+    "providerA": [
+      "anime:퍼펙트블루:1997"
+    ],
+    "providerB": [
+      "tmdb:movie:122906"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://gkids.com/films/perfect-blue/",
+        "label": "GKIDS 배급사",
+        "anchor": "Perfect Blue, About",
+        "verifiedClaim": "극중극·꿈·현실이 뒤섞이는 설계를 명시한다. 특정 창과 거울의 중첩 쇼트나 개별 컷 연결까지 설명하지 않는다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.universalpicturesathome.com/movies/about-time",
+        "label": "Universal Pictures Home Entertainment",
+        "anchor": "About Time, Synopsis",
+        "verifiedClaim": "팀이 시간을 되돌려 자기 삶의 일을 바꾸는 설정을 확인한다. 반복된 한 장면의 매칭 방식·카메라 배치는 명시되지 않는다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 868,
+        "source": "FILM|2013|어바웃 타임",
+        "target": "ANIME|1997|퍼펙트 블루",
+        "reason": "장면을 이어 붙이는 시간 · 〈어바웃 타임〉: 동일한 날짜의 장면을 세부를 바꿔서 반복 제시. 〈퍼펙트 블루〉: 꿈의 장면에서 촬영 중인 장면으로 경계 없이 넘어가는 컷."
+      }
+    ]
+  },
+  {
+    "id": "a3abe14da5d32ebb",
+    "a": "FILM|2013|Her",
+    "b": "MANGA|1988|마스터 키튼",
+    "providerA": [
+      "tmdb:movie:152601"
+    ],
+    "providerB": [
+      null
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.latimes.com/entertainment/movies/moviesnow/la-et-mn-her-spike-jonze-cinematography-20131226-story.html",
+        "label": "Hoyte van Hoytema 직접 인터뷰",
+        "anchor": "보이지 않는 상대의 음성 때문에 피닉스 얼굴 극근접 촬영에 의존",
+        "verifiedClaim": "얼굴의 극근접 근거 확인; 군중 속 구체 장면은 명시되지 않음",
+        "scope": "form-partial"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.viz.com/manga-books/manga/master-keaton-volume-1/product/3678",
+        "label": "VIZ 마스터 키튼 원작",
+        "anchor": "우라사와/카츠시카/나가사키의 만화",
+        "verifiedClaim": "사물 단서 연속 칸 미확인",
+        "scope": "identity"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 784,
+        "source": "MANGA|1988|마스터 키튼",
+        "target": "FILM|2013|Her",
+        "reason": "프레임 안의 배치 · 〈마스터 키튼〉: 사물의 근접 그림들을 순서대로 연결하는 칸 배치. 〈Her〉: 군중의 도시에서 주인공 얼굴만 가까이 남기는 구도."
+      }
+    ]
+  },
+  {
+    "id": "7f760ad0207bc723",
+    "a": "BOOK|1948|설국",
+    "b": "FILM|1994|작은 아씨들",
+    "providerA": [
+      "googlebooks:FG98DwAAQBAJ"
+    ],
+    "providerB": [
+      "tmdb:movie:9587"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780679761044",
+        "label": "PRH 원작 번역 발췌",
+        "anchor": "첫 장 열차 창문이 거울이 되는 단락",
+        "verifiedClaim": "실내 조명이 켜진 뒤 유리에 인물 얼굴이 반사되며 밖 풍경과 겹쳐 보인다고 서술한다. 1948년 내지에 필름이나 별도 사진을 합성한 것은 아니다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.tcm.com/articles/1451982/little-women-1994",
+        "label": "TCM: 제작 경위 및 1994판 식별",
+        "anchor": "Columbia / 크리스마스 장면을 강조한 기획",
+        "verifiedClaim": "크리스마스 가족의 실내 장면이 중요한 판본임을 확인한다. 특정 벽난로·창가의 따뜻한 광원은 이 자료로 증명되지 않는다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 588,
+        "source": "FILM|1994|작은 아씨들",
+        "target": "BOOK|1948|설국",
+        "reason": "빛과 그림자의 배치 · 〈작은 아씨들〉: 벽난로와 창문 주변의 따뜻한 실내 빛. 〈설국〉: 차창에 비친 얼굴과 저녁 풍경을 빛의 변화로 묘사."
+      }
+    ]
+  },
+  {
+    "id": "b0658b7e58176dfe",
+    "a": "ANIME|1979|도라에몽",
+    "b": "MANGA|2003|플루토",
+    "providerA": [
+      "tmdb:tv:57911"
+    ],
+    "providerB": [
+      "anilist:30745"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.shin-ei-animation.jp/50th/works/1.html",
+        "label": "신에이 동화 · 제작사",
+        "anchor": "1979 TV 도라에몽",
+        "verifiedClaim": "1979년판 제작 기록. 이 기록만으로 도구의 단순 기하 형태가 반복된다고 확정하지 않았다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.jef.or.jp/journal/pdf/C-6_0701.pdf#page=1",
+        "label": "원작 표지 도판 · Japan Spotlight",
+        "anchor": "p.18, ©Urasawa/Studio Nuts·Tezuka·Nagasaki, 001 표지",
+        "verifiedClaim": "게지히트의 사람 같은 얼굴 클로즈업. 눈·손의 연속 칸이나 침묵의 지속은 표지가 증명하지 않는다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 426,
+        "source": "ANIME|1979|도라에몽",
+        "target": "MANGA|2003|플루토",
+        "reason": "선과 형태의 움직임 · 〈도라에몽〉: 둥근 인물 윤곽과 단순한 기하학적 도구 형태. 〈플루토〉: 기계 부품의 정밀한 윤곽과 사실적인 얼굴 묘사."
+      }
+    ]
+  },
+  {
+    "id": "d2092fe893b3996a",
+    "a": "BOOK|1900|오즈의 마법사",
+    "b": "BOOK|1969|어둠의 왼손",
+    "providerA": [
+      null
+    ],
+    "providerB": [
+      "googlebooks:r1_PEAAAQBAJ"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.gutenberg.org/cache/epub/55/pg55-images.html",
+        "label": "L. Frank Baum 소설 원문",
+        "anchor": "동쪽 마녀 사후, 노란 벽돌길을 따라감",
+        "verifiedClaim": "도로의 노란색을 방향 찾기 표식으로 사용한다. 초기 삽화가 Denslow이지만 노출 문구에는 내지의 화면 구성 분석이 없다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.ursulakleguin.com/map-of-gethen",
+        "label": "Le Guin Literary Trust",
+        "anchor": "Maps of Gethen, Land Hemisphere / Sea Hemisphere",
+        "verifiedClaim": "이 소설의 행성 반구 지도가 아카이브에 있다. 지도는 작은 썰매와 사람의 크기 연출, 특정 1969년 내지의 페이지를 입증하지 않는다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 870,
+        "source": "BOOK|1900|오즈의 마법사",
+        "target": "BOOK|1969|어둠의 왼손",
+        "reason": "공간을 나누는 방식 · 〈오즈의 마법사〉: 노란 벽돌길을 따라 이어지는 장소마다 공간 규칙이 달라짐. 〈어둠의 왼손〉: 광활한 빙원을 건너는 동선을 상세히 이어가는 문장."
+      }
+    ]
+  },
+  {
+    "id": "69456121c3ec0e60",
+    "a": "ANIME|1998|Serial Experiments Lain",
+    "b": "BOOK|1932|멋진 신세계",
+    "providerA": [
+      "anime:serialexperimentslain:1998"
+    ],
+    "providerB": [
+      "openlibrary:/works/OL64365W"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.nbcuni.co.jp/rondorobe/anime/lain/data.html",
+        "label": "NBCUniversal Japan",
+        "anchor": "serial experiments lain, 정식 TV판 DATA",
+        "verifiedClaim": "1998년 TV 작품 신원을 특정한다. 에피소드별 홀드 시간은 별도 검증이 필요하다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.fadedpage.com/books/20160545/html.php",
+        "label": "Faded Page 원문",
+        "anchor": "멋진 신세계 제1장",
+        "verifiedClaim": "부화장 내부의 빛·설비가 서술된다. 촬영·조명도가 실린 도판은 아니다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 49,
+        "source": "BOOK|1932|멋진 신세계",
+        "target": "ANIME|1998|Serial Experiments Lain",
+        "reason": "빛과 그림자의 배치 · 〈멋진 신세계〉: 인공 부화 설비의 차갑고 밝은 작업실과 붉은 빛의 보존실 묘사. 〈Serial Experiments Lain〉: 하얗게 날아간 거리와 검붉은 그림자의 대비."
+      }
+    ]
+  },
+  {
+    "id": "58d358d99ad7efcd",
+    "a": "BOOK|1868|작은 아씨들",
+    "b": "FILM|2013|Her",
+    "providerA": [
+      null
+    ],
+    "providerB": [
+      "tmdb:movie:152601"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.gutenberg.org/cache/epub/514/pg514-images.html",
+        "label": "Louisa May Alcott 소설 원문",
+        "anchor": "I장: Beth, hearth, lamp",
+        "verifiedClaim": "벽난로에 슬리퍼를 데우고 램프를 밝히는 가족의 실내 행동이 이어진다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://nofilmschool.com/2014/01/how-cinematographer-hoyte-van-hoytema-made-her-beautiful",
+        "label": "Hoyte van Hoytema 촬영 인터뷰 인용",
+        "anchor": "인물과 빛의 질감 및 렌즈 선택",
+        "verifiedClaim": "제작진의 촬영 의도는 확인하되 유리창 사이 작은 인물이라는 특정 프레임의 직접 지표는 없다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 309,
+        "source": "BOOK|1868|작은 아씨들",
+        "target": "FILM|2013|Her",
+        "reason": "공간을 나누는 방식 · 〈작은 아씨들〉: 온 가족이 모여 앉는 작은 거실과 벽난로 주변을 묘사. 〈Her〉: 유리창과 높은 빌딩 사이에 놓인 작은 인물."
+      }
+    ]
+  },
+  {
+    "id": "5263441f384928e1",
+    "a": "ANIME|2014|기생수",
+    "b": "MANGA|2000|NANA",
+    "providerA": [
+      "tmdb:tv:61459"
+    ],
+    "providerB": [
+      "anilist:30028"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.vap.co.jp/kiseiju/images/chara/migi_img01.png",
+        "label": "VAP · 2014 TV 미기 설정화",
+        "anchor": "미기 전신 설정 이미지",
+        "verifiedClaim": "둥근 눈을 받은 두 개의 늘어난 살 줄기와 치아가 드러난 입이 한 몸에 붙는다. 움직이는 컷 순서는 설정화에서 알 수 없다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.viviennewestwood.com/en-fr/westwood-world/news-and-projects/vivienne-westwood-x-nana---in-conversation-with-ai-yazawa/",
+        "label": "작가 야자와 아이 인터뷰",
+        "anchor": "NANA 원작에서 사용한 의상과 무음 매체에 관한 답변",
+        "verifiedClaim": "자기 옷을 원작의 참조로 삼아 패션으로 음악을 표현했다. 새 협업 일러스트의 구도를 연재 원고의 칸 구성과 혼동하지 않았다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 278,
+        "source": "MANGA|2000|NANA",
+        "target": "ANIME|2014|기생수",
+        "reason": "선과 형태의 움직임 · 〈NANA〉: 가늘고 긴 인체 비례와 세밀한 의상 외곽선. 〈기생수〉: 인체 윤곽이 늘어나고 갈라지는 형상 변화."
+      }
+    ]
+  },
+  {
+    "id": "c837067932638161",
+    "a": "FILM|2008|다크 나이트",
+    "b": "FILM|2011|트리 오브 라이프",
+    "providerA": [
+      "tmdb:movie:155"
+    ],
+    "providerB": [
+      "tmdb:movie:8967"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://static.bafta.org/uploads_pre_202411/transcripts/baftaalifeinpictureschristophernolan.pdf#page=8",
+        "label": "BAFTA / Christopher Nolan",
+        "anchor": "다크 나이트 IMAX 야간 조명",
+        "verifiedClaim": "IMAX의 사용이 야간 조명 방식을 바꿨다. 실제 가로등만으로 비췄다는 자료는 아니다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://britishcinematographer.co.uk/emmanuel-lubezki-amc-asc-the-tree-of-life/",
+        "label": "Emmanuel Lubezki 촬영감독 인터뷰",
+        "anchor": "태양과 변화하는 자연광",
+        "verifiedClaim": "자연광과 날씨를 통제하려 하지 않고 받아들였다고 설명한다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 826,
+        "source": "FILM|2008|다크 나이트",
+        "target": "FILM|2011|트리 오브 라이프",
+        "reason": "빛과 그림자의 배치 · 〈다크 나이트〉: 도시의 밤을 밝히는 실제 거리 광원과 깊은 그림자. 〈트리 오브 라이프〉: 사이로 스며드는 자연광과 역광을 강조하는 촬영."
+      }
+    ]
+  },
+  {
+    "id": "6839fdf180c5eed6",
+    "a": "BOOK|2013|보물섬",
+    "b": "FILM|2004|이터널 선샤인",
+    "providerA": [
+      "googlebooks:7IAaCgAAQBAJ"
+    ],
+    "providerB": [
+      "tmdb:movie:38"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://books.google.com/books/about/%EB%B3%B4%EB%AC%BC%EC%84%AC.html?id=7IAaCgAAQBAJ",
+        "label": "열린책들 제공 Google Books 판본 정보",
+        "anchor": "열린책들 세계문학 135 / 2013 / ISBN 9788932962238",
+        "verifiedClaim": "정확한 2013년 열린책들판과 보물지도 때문에 출항하는 줄거리 확인. 다른 영어판에 나오는 지도를 이 한국판의 판면으로 간주하지 않았다."
+      },
+      {
+        "url": "https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000003083343",
+        "label": "교보ebook, 판본 정보 및 목차",
+        "anchor": "열린책들 세계문학 135; 2013 전자책; 그림 머빈 피크; 6장 선장의 지도",
+        "verifiedClaim": "같은 ISBN, 머빈 피크 그림과 최용준 번역을 독립 확인했다. 6장 제목은 선장의 지도지만 실제 지도 도판의 포함·배치는 미확인이다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.focusfeatures.com/article/legacy_eternal-sunshine_13-year-anniversary",
+        "label": "배급사 Focus Features, 제작진 회고",
+        "anchor": "Practical visual effects / in-camera (anniversary essay)",
+        "verifiedClaim": "기억 장면을 변형하는 현장 효과·카메라 흔들기는 확인된다. 이 자료로 특정 문 연결 및 인물 스포트의 구체적 위치는 확정하지 않았다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 666,
+        "source": "BOOK|2013|보물섬",
+        "target": "FILM|2004|이터널 선샤인",
+        "reason": "공간을 나누는 방식 · 〈보물섬〉: 섬의 장소와 이동을 항해 경로 및 육지 지형으로 상세하게 묘사. 〈이터널 선샤인〉: 서로 다른 기억의 장소가 문 하나로 바로 이어지는 전환."
+      }
+    ]
+  },
+  {
+    "id": "aff731842b7e32d4",
+    "a": "FILM|1966|퍼소나",
+    "b": "MANGA|1998|배가본드",
+    "providerA": [
+      "tmdb:movie:797"
+    ],
+    "providerB": [
+      "anilist:30656"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.ingmarbergman.se/en/production/persona",
+        "label": "Ingmar Bergman 공식 작품 아카이브",
+        "anchor": "소년, 분할 얼굴, 영사기·불타는 필름 이미지의 자기반영적 프롤로그",
+        "verifiedClaim": "필름 장치와 맺어지는 메타 시각 연출 확인",
+        "scope": "form"
+      },
+      {
+        "url": "https://www.ingmarbergman.se/verk/persona-jorgen-lindstrom/media/17715",
+        "label": "공식 아카이브, Bergman 대본",
+        "anchor": "투명 필름이 영사기를 통과하는 프롤로그 원고",
+        "verifiedClaim": "영사 장치 노출 확인",
+        "scope": "form"
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://morning.kodansha.co.jp/news/5781.html",
+        "label": "Kodansha 모닝 편집부 화집 소개",
+        "anchor": "원작 본문 원고의 붓과 펜 그림을 재구성한 墨",
+        "verifiedClaim": "검은 선과 붓의 물질성 확인, 흰 지면 여백 대비의 특정 원작 장면은 미확인",
+        "scope": "form-partial"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 268,
+        "source": "MANGA|1998|배가본드",
+        "target": "FILM|1966|퍼소나",
+        "reason": "화면과 지면의 질감 · 〈배가본드〉: 거친 먹선과 비워 둔 흰 종이 표면의 대비. 〈퍼소나〉: 흑백 필름과 영사기 이미지가 영화 표면을 드러내는 서막."
+      }
+    ]
+  },
+  {
+    "id": "4b5092f4b2fff13c",
+    "a": "BOOK|1981|한밤의 아이들",
+    "b": "FILM|2001|멀홀랜드 드라이브",
+    "providerA": [
+      "openlibrary:/works/OL457179W"
+    ],
+    "providerB": [
+      "tmdb:movie:1018"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.penguinrandomhouse.com/books/158932/midnights-children-by-salman-rushdie/9780307744111/",
+        "label": "Penguin Random House, 원작 판본·줄거리",
+        "anchor": "Midnight’s Children, Saleem의 서술",
+        "verifiedClaim": "러시디의 1981년 소설과 서술자를 확인했다. 이 자료에서 라벨이 붙은 병의 실물 지면 레이아웃은 찾지 못했다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.criterion.com/films/28050-mulholland-dr",
+        "label": "Criterion, 영화 정식 판본",
+        "anchor": "Mulholland Dr. (2001) / 감독 승인 판본",
+        "verifiedClaim": "2001년 린치의 영화임을 확인한다. 소개만으로 파란 상자와 빨간 커튼이 반복 등장하는 횟수·배치 또는 운전석 숏을 확인한 것은 아니다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 368,
+        "source": "BOOK|1981|한밤의 아이들",
+        "target": "FILM|2001|멀홀랜드 드라이브",
+        "reason": "프레임 안의 배치 · 〈한밤의 아이들〉: 구술 화자가 사용하는 피클 병과 그 병에 붙은 표지를 이미지로 배치. 〈멀홀랜드 드라이브〉: 운전석 시야와 도로 너머 먼 도시 불빛을 대비하는 밤 장면."
+      }
+    ]
+  },
+  {
+    "id": "1c537b2242f09ee8",
+    "a": "ANIME|2007|초속 5센티미터",
+    "b": "FILM|2019|기생충",
+    "providerA": [
+      "anilist:1689"
+    ],
+    "providerB": [
+      "tmdb:movie:496243"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.oricon-group.com/news/3532/",
+        "label": "신카이 감독 게시물 인용, Oricon",
+        "anchor": "2025년 감독이 공개한 건널목 사진과 직접 언급",
+        "verifiedClaim": "2007년 애니메이션의 건널목 장소를 감독이 다시 찾아 확인했다. 특정 장면은 특정되나 여러 장면의 정확한 반복 횟수는 제시하지 않는다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.inkl.com/news/building-the-parasite-house-how-bong-joon-ho-and-his-team-made-the-year-s-best-set",
+        "label": "봉준호·이하준 인터뷰, IndieWire 재게재",
+        "anchor": "박 사장 집과 김 가족 반지하의 설계",
+        "verifiedClaim": "계층 관계가 다른 두 집의 세트 설계에 반영된다는 증언. 연속 계단 동선의 증거는 별도 판별해야 한다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 902,
+        "source": "ANIME|2007|초속 5센티미터",
+        "target": "FILM|2019|기생충",
+        "reason": "공간을 나누는 방식 · 〈초속 5센티미터〉: 철도 선로와 건널목을 여러 장면의 배경에 반복. 〈기생충〉: 반지하와 저택을 잇는 계단과 높낮이의 반복."
+      }
+    ]
+  },
+  {
+    "id": "83a476e974ae9030",
+    "a": "ANIME|1989|마녀 배달부 키키",
+    "b": "ANIME|2001|센과 치히로의 행방불명",
+    "providerA": [
+      "anilist:512"
+    ],
+    "providerB": [
+      null
+    ],
+    "aEvidence": [
+      {
+        "url": "https://www.ghibli.jp/gallery/majo015.jpg",
+        "label": "Studio Ghibli",
+        "anchor": "공식 스틸 015 실견",
+        "verifiedClaim": "키키와 제복 입은 남자가 어두운 벽 앞에 있다. 바다·빨간 지붕이 아니다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+        "label": "Studio Ghibli",
+        "anchor": "배급 스틸 003 실견",
+        "verifiedClaim": "화려한 2층 상점들에 둘러싸인 세 인물이 하단에 작게 놓인다. 온천·기차 스틸은 아니다."
+      },
+      {
+        "url": "https://www.ghibli.jp/gallery/chihiro042.jpg",
+        "label": "Studio Ghibli",
+        "anchor": "배급 스틸 042 실견",
+        "verifiedClaim": "전철 객실의 창 뒤로 하늘과 수면의 청색이 연결된다."
+      },
+      {
+        "url": "https://www.ghibli.jp/gallery/chihiro008.jpg",
+        "label": "Studio Ghibli",
+        "anchor": "배급 스틸 008 실견",
+        "verifiedClaim": "치히로가 붉은 램프와 그림자, 계단 및 골목이 이어지는 거리로 진입한다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 719,
+        "source": "ANIME|1989|마녀 배달부 키키",
+        "target": "ANIME|2001|센과 치히로의 행방불명",
+        "reason": "색의 대비 · 〈마녀 배달부 키키〉: 푸른 바다와 붉은 도시 지붕의 따뜻한 색조. 〈센과 치히로의 행방불명〉: 붉은 목욕탕과 푸른 물 위의 열차 풍경을 대비."
+      }
+    ]
+  },
+  {
+    "id": "f8b5c8850bb88948",
+    "a": "MANGA|1999|20세기 소년",
+    "b": "MANGA|2020|장송의 프리렌",
+    "providerA": [
+      "anilist:30003"
+    ],
+    "providerB": [
+      null
+    ],
+    "aEvidence": [
+      {
+        "url": "https://imrc.jp/images/upload/lecture/data/08GIESA_MEINRENKEN_Cologne.pdf#page=10",
+        "label": "국제만화연구센터 · Giesa/Meinrenken 원연구",
+        "anchor": "그림 7 친구 표지·손과 눈의 근접 묘사, 단행본 9권 사례",
+        "verifiedClaim": "어린 시절 만든 손·눈 문양이 이후 여러 매체에 재등장하며 9권에는 눈·손 근접의 상호작용이 있다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://www.sunday-webry.com/episode/3269754496548997918",
+        "label": "쇼가쿠칸 · 장송의 프리렌",
+        "anchor": "2020-05-20 원작 제3화 蒼月草",
+        "verifiedClaim": "야마다·아베 원작 제3화와 원정 이후라는 설정 확인. 페이지 뷰어가 반환한 본문에는 현재→회상 접합 칸이 없어 정확한 전환은 보류."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 262,
+        "source": "MANGA|1999|20세기 소년",
+        "target": "MANGA|2020|장송의 프리렌",
+        "reason": "장면을 이어 붙이는 시간 · 〈20세기 소년〉: 유년기의 장면과 성인기의 장면을 교차 배열. 〈장송의 프리렌〉: 현재의 장면에 과거의 소소한 일화가 짧게 삽입."
+      },
+      {
+        "row": 354,
+        "source": "MANGA|2020|장송의 프리렌",
+        "target": "MANGA|1999|20세기 소년",
+        "reason": "장면을 이어 붙이는 시간 · 〈장송의 프리렌〉: 현재의 장면에 과거의 소소한 일화가 짧게 삽입. 〈20세기 소년〉: 유년기의 장면과 성인기의 장면을 교차 배열."
+      }
+    ]
+  },
+  {
+    "id": "ea7d324078cc93b5",
+    "a": "MANGA|1988|기생수",
+    "b": "MANGA|1998|배가본드",
+    "providerA": [
+      "anilist:30401"
+    ],
+    "providerB": [
+      "anilist:30656"
+    ],
+    "aEvidence": [
+      {
+        "url": "https://kodansha.us/wp-content/uploads/2026/10/60th-Parasyte-01-5-3-1-scaled.png",
+        "label": "고단샤 · 이와아키 원작 도판",
+        "anchor": "첫 장면, 잠든 남성과 기생체의 접근",
+        "verifiedClaim": "잠든 남성을 크게 보인 뒤 좁은 칸들에서 기생체의 머리 방향이 바뀐다."
+      },
+      {
+        "url": "https://kodansha.us/wp-content/uploads/2026/10/60th-Parasyte-02-5-3-scaled.png",
+        "label": "고단샤 · 이와아키 원작 도판",
+        "anchor": "원작 22–23쪽 벤치와 손",
+        "verifiedClaim": "평범한 몸에서 눈과 입이 열린 손으로 시선이 옮겨 간다. 변형된 손과 소년의 반응은 작게 나눈 칸에 담긴다."
+      }
+    ],
+    "bEvidence": [
+      {
+        "url": "https://asianbeat.com/en/icon/n09060103.html",
+        "label": "asianbeat · 이노우에 다케히코 전시",
+        "anchor": "The LAST Manga Exhibition, Kumamoto",
+        "verifiedClaim": "전시용 그림과 연재 지면은 구분해야 한다. 연재판에서 동작 사이에 특정 눈·풍경 칸을 끼웠음을 이 자료에서 확인할 수 없다."
+      }
+    ],
+    "exposures": [
+      {
+        "row": 266,
+        "source": "MANGA|1998|배가본드",
+        "target": "MANGA|1988|기생수",
+        "reason": "화면과 지면의 질감 · 〈배가본드〉: 거친 먹선과 비워 둔 흰 종이 표면의 대비. 〈기생수〉: 일상적 인체와 유기체 표면의 그림 차이."
+      }
+    ]
+  }
+]

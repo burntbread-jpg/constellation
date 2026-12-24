@@ -1,0 +1,320 @@
+{
+  "rule": "Strict source review only. Partial, fail, missing and unverified pairs excluded.",
+  "entries": [
+    {
+      "file": "i-a.json",
+      "a": "TV|2025|에이리언: 어스",
+      "b": "FILM|2017|블레이드 러너 2049",
+      "sha256": "a998b1d35d48fbff87bde001dd4c78fd00a77ad83ca03865cfef2e627eff2b18",
+      "review": "v130-i-a-editorial-ratings.json"
+    },
+    {
+      "file": "i-a.json",
+      "a": "FILM|2009|마더",
+      "b": "FILM|2016|문라이트",
+      "sha256": "26fe2f0577e8c4f2f3d0d1044cd3c85519bbc2565f24ecd073df182d22a24d2d",
+      "review": "v130-i-a-editorial-ratings.json"
+    },
+    {
+      "file": "i-a.json",
+      "a": "FILM|2025|브링 허 백",
+      "b": "TV|2025|올 허 폴트: 그날의 책임",
+      "sha256": "d8cbbb70c93b7ff8a3cf657608558f710a0874dfaccdfb7b0fe8425c36bc34ab",
+      "review": "v130-i-a-editorial-ratings.json"
+    },
+    {
+      "file": "i-a.json",
+      "a": "FILM|2018|헬 페스트",
+      "b": "FILM|1966|퍼소나",
+      "sha256": "fce39a09e28a1358fd74a857430dc25d4b9c1eef6375118b910b49025c35ccd6",
+      "review": "v130-i-a-editorial-ratings.json"
+    },
+    {
+      "file": "i-a.json",
+      "a": "FILM|2017|강철의 연금술사",
+      "b": "TV|2024|기생수: 더 그레이",
+      "sha256": "63972a24839dc235a41b00e714e1eaff2723218e0f252bb8f58a678f7d1e7c94",
+      "review": "v130-i-a-editorial-ratings.json"
+    },
+    {
+      "file": "i-a.json",
+      "a": "FILM|2017|강철의 연금술사",
+      "b": "FILM|2017|블레이드 러너 2049",
+      "sha256": "3a4c9f4a56e1621d0fc628471d5715aa8fbf5fbe4db6eb37b797f75acecc4b12",
+      "review": "v130-i-a-editorial-ratings.json"
+    },
+    {
+      "file": "i-a.json",
+      "a": "FILM|1950|보물섬",
+      "b": "FILM|1968|2001 스페이스 오디세이",
+      "sha256": "b97a2de487aa1b9f69176a8fc4c9b1851c8e24a8e6e983f65aa1897e464487ec",
+      "review": "v130-i-a-editorial-ratings.json"
+    },
+    {
+      "file": "i-a.json",
+      "a": "TV|2021|비하인드 허 아이즈",
+      "b": "TV|2025|올 허 폴트: 그날의 책임",
+      "sha256": "9d9d53ed7dccfa94fe2bd61fc9fc3445a38d6c805f816c95c13f0813d10585b6",
+      "review": "v130-i-a-editorial-ratings.json"
+    },
+    {
+      "file": "i-final-copy-remedies.json",
+      "a": "TV|2025|에이리언: 어스",
+      "b": "FILM|2013|그래비티",
+      "sha256": "22a517b9bd0b50da3703fbd716aa3598ce79d52e00ddd95e55369aab56ad68b2",
+      "review": "v130-i-final-copy-remedy-ratings.json"
+    },
+    {
+      "file": "i-final-copy-remedies.json",
+      "a": "FILM|2009|마더",
+      "b": "FILM|2018|버닝",
+      "sha256": "8c59b13170a6cb87e40b5a9888d50e826c318cefcdf40f9815d31e103e746388",
+      "review": "v130-i-final-copy-remedy-ratings.json"
+    },
+    {
+      "file": "i-final-copy-remedies.json",
+      "a": "ANIME|2020|극장판 도라에몽: 진구의 신공룡",
+      "b": "ANIME|2014|도라에몽: 스탠바이미",
+      "sha256": "a3a02b6be92250cd8c571d72cbdb05820ce3b2d216a941ee028bbc63316a2865",
+      "review": "v130-i-final-copy-remedy-ratings.json"
+    },
+    {
+      "file": "i-target2-copy-remedies.json",
+      "a": "MANGA|2020|카츠라 아키라",
+      "b": "ANIME|2016|3학년 D반 유리가면",
+      "sha256": "fdce1e9576539672881131f2565e9ec524c118152301e4e26031cedf9b557c0c",
+      "review": "v130-i-target2-copy-remedy-ratings.json"
+    },
+    {
+      "file": "i-target2-copy-remedies.json",
+      "a": "TV|2010|피아니스트",
+      "b": "FILM|2014|위플래쉬",
+      "sha256": "b17984c031a0001140186bde47c6109d770676f9fb5d962ee02a2c722382c937",
+      "review": "v130-i-target2-copy-remedy-ratings.json"
+    },
+    {
+      "file": "i-target2-copy-remedies.json",
+      "a": "MANGA|2017|[고화질] 미드나이트 불새",
+      "b": "FILM|2014|위플래쉬",
+      "sha256": "584e76657310059a411327383cf22a7e6a3da4ea0732d7b58566841b1ef66fe1",
+      "review": "v130-i-target2-copy-remedy-ratings.json"
+    },
+    {
+      "file": "i-b.json",
+      "a": "TV|2019|더 폴리티션",
+      "b": "FILM|1958|현기증",
+      "sha256": "1c9e6c032ef9c6e434d1f4507988cedd3e8bef0a5597cef603b296921fc48b32",
+      "review": "v130-i-b-editorial-ratings.json"
+    },
+    {
+      "file": "i-b.json",
+      "a": "TV|2019|더 폴리티션",
+      "b": "FILM|2020|소울",
+      "sha256": "acc6725293f930ec348bb552ccf8f269440091f58b87fd5c59aac6abe8bd8278",
+      "review": "v130-i-b-editorial-ratings.json"
+    },
+    {
+      "file": "i-b.json",
+      "a": "FILM|2017|해리가 세잘을 만났을 때",
+      "b": "FILM|2003|로스트 인 트랜슬레이션",
+      "sha256": "cdc68ecb579aa098e473c02fb63ef3613671f05191fc29eda9f6a10b2a965a78",
+      "review": "v130-i-b-editorial-ratings.json"
+    },
+    {
+      "file": "i-b.json",
+      "a": "FILM|2017|해리가 세잘을 만났을 때",
+      "b": "FILM|2011|트리 오브 라이프",
+      "sha256": "def19a57cd9116e348f420222dabe4a8b386c7ecc27b92f875302b7608d20dbe",
+      "review": "v130-i-b-editorial-ratings.json"
+    },
+    {
+      "file": "i-b.json",
+      "a": "ANIME|2011|강철의 연금술사: 미로스의 성스러운 별",
+      "b": "ANIME|2012|늑대아이",
+      "sha256": "66d6dc59cd41e55227fac984014b6da43e54101f31f64d1ce4aa43cf8df8729d",
+      "review": "v130-i-b-editorial-ratings.json"
+    },
+    {
+      "file": "i-b.json",
+      "a": "ANIME|2020|극장판 도라에몽: 진구의 신공룡",
+      "b": "ANIME|2017|보석의 나라",
+      "sha256": "3e300387c622b59f54585172714afaf2cc2bb31d78a6397ff82ee7d027479d30",
+      "review": "v130-i-b-editorial-ratings.json"
+    },
+    {
+      "file": "i-b.json",
+      "a": "ANIME|2026|극장판 도라에몽: 신 진구의 해저비밀성",
+      "b": "FILM|2007|라따뚜이",
+      "sha256": "c2248078ca023b6fcc4e5afed563bc3f0057e443f628242fa09720933c6e6df4",
+      "review": "v130-i-b-editorial-ratings.json"
+    },
+    {
+      "file": "i-b.json",
+      "a": "ANIME|2026|공각기동대 THE GHOST IN THE SHELL",
+      "b": "FILM|1982|블레이드 러너",
+      "sha256": "282e472aa283ee6bd9c319ad1b39699f0c2e2bf7a352aa0e15b5e8bddcf43c76",
+      "review": "v130-i-b-editorial-ratings.json"
+    },
+    {
+      "file": "i-b.json",
+      "a": "ANIME|2026|공각기동대 THE GHOST IN THE SHELL",
+      "b": "FILM|2002|솔라리스",
+      "sha256": "821316244dfce7b0b2edf87ddc347b0a380d57c1fa723736960c254cc31862d8",
+      "review": "v130-i-b-editorial-ratings.json"
+    },
+    {
+      "file": "i-b.json",
+      "a": "FILM|2017|빌로우 허",
+      "b": "FILM|2019|타오르는 여인의 초상",
+      "sha256": "8f73742888cd5084dbd0ac7e40d8ef078c0d1e4b8da9b5fec880b41f52726931",
+      "review": "v130-i-b-editorial-ratings.json"
+    },
+    {
+      "file": "i-b.json",
+      "a": "FILM|2017|빌로우 허",
+      "b": "FILM|2006|판의 미로",
+      "sha256": "84daa103daedae047c176212d7826d349db65a8c86c54cb54b123fe02a43cab2",
+      "review": "v130-i-b-editorial-ratings.json"
+    },
+    {
+      "file": "i-b.json",
+      "a": "FILM|2019|마더",
+      "b": "FILM|1953|동경 이야기",
+      "sha256": "25528e53526978893d5ed3d0b85a84dae49df5d7a36fbe4bf21aa5da24c7928a",
+      "review": "v130-i-b-editorial-ratings.json"
+    },
+    {
+      "file": "i-c.json",
+      "a": "ANIME|2025|극장판 도라에몽: 진구의 그림이야기",
+      "b": "ANIME|2016|모브 사이코 100",
+      "sha256": "6e6df649cc6cf86ebd94c52c4a5d721105d4d6d9224151c91a3454879dce55e9",
+      "review": "v130-i-c-editorial-ratings.json"
+    },
+    {
+      "file": "i-c.json",
+      "a": "FILM|2022|제로 컨택트",
+      "b": "FILM|1998|트루먼 쇼",
+      "sha256": "875858dc4e97111da6e83649ca1661dd4612f81433eae5a8374e903203c7841c",
+      "review": "v130-i-c-editorial-ratings.json"
+    },
+    {
+      "file": "i-c.json",
+      "a": "ANIME|2024|지. -지구의 운동에 대하여-",
+      "b": "FILM|2014|인터스텔라",
+      "sha256": "da71250383978789153dbb612a9707ffb4ad8c745dc8f2a4eaa04a7396064ca4",
+      "review": "v130-i-c-editorial-ratings.json"
+    },
+    {
+      "file": "i-c.json",
+      "a": "FILM|1981|아가씨 참으세요",
+      "b": "FILM|1999|매트릭스",
+      "sha256": "fdd96ba26977d861349149096bb693962ab661cacefdc76aa993dfb6cd9fe272",
+      "review": "v130-i-c-editorial-ratings.json"
+    },
+    {
+      "file": "i-c.json",
+      "a": "FILM|2010|더 폴링",
+      "b": "FILM|2019|기생충",
+      "sha256": "f8773c39f49753bf0605560960b00c5121b61868308a9003476fcfa283564435",
+      "review": "v130-i-c-editorial-ratings.json"
+    },
+    {
+      "file": "i-c-extra.json",
+      "a": "TV|1956|제인 에어",
+      "b": "FILM|2014|버드맨",
+      "sha256": "b24e3216da79607d05d626f7d2c5aa2e860e6477d608841740f5c7175443f356",
+      "review": "v130-i-c-editorial-ratings.json"
+    },
+    {
+      "file": "i-d.json",
+      "a": "FILM|2017|더 하우스 - 인형의 집",
+      "b": "FILM|2021|드라이브 마이 카",
+      "sha256": "308cc7f1406e60c448146c38ecc050ac42e6190ef3b8497de4a1d1a9403ba690",
+      "review": "v130-i-d-editorial-ratings.json"
+    },
+    {
+      "file": "i-d.json",
+      "a": "FILM|2026|킴 노박의 현기증",
+      "b": "FILM|1958|현기증",
+      "sha256": "5461b22a59da5d86cd8104ffa004f75c2f7d40b4a6d38ee8cf5066b0491d7c3d",
+      "review": "v130-i-d-editorial-ratings.json"
+    },
+    {
+      "file": "i-d.json",
+      "a": "ANIME|2015|충사 -방울 물방울-",
+      "b": "ANIME|2021|서니 보이",
+      "sha256": "3c4f6997347187fc8df7731f94b44108273f8ca33c5599af480a60469d53a015",
+      "review": "v130-i-d-editorial-ratings.json"
+    },
+    {
+      "file": "i-d.json",
+      "a": "TV|2010|강철의 여자",
+      "b": "ANIME|2019|Sora no Aosa wo Shiru Hito yo",
+      "sha256": "9e4bb4da16eb9a3eafe9c4ea341b2c66972b3f5ccdc7ca16cfaf7f875db6f066",
+      "review": "v130-i-d-editorial-ratings.json"
+    },
+    {
+      "file": "i-d.json",
+      "a": "TV|2012|From the Sky",
+      "b": "TV|2014|Secrets from the Sky",
+      "sha256": "4763d943af2d219157d1c98f9eb79ef67a73269d7f3db20eff0bad67ee501d19",
+      "review": "v130-i-d-editorial-ratings.json"
+    },
+    {
+      "file": "i-c-remedy-proposals.json",
+      "a": "FILM|2018|인형의 집",
+      "b": "ANIME|2001|센과 치히로의 행방불명",
+      "sha256": "1e5259552701a92cf245dc9fe504c2bfeb517805ec218ebceb817f611944aa6b",
+      "review": "v130-i-c-remedy-ratings.json"
+    },
+    {
+      "file": "i-a-remedy-proposals.json",
+      "a": "MANGA|2024|파리대왕: 그래픽 노블",
+      "b": "ANIME|1997|모노노케 히메",
+      "sha256": "172fef44e6e8cbe6ae5e1a48b7229ddb966d569ad47f58057615d3c81bd21508",
+      "review": "v130-i-a-date-only-ratings.json"
+    },
+    {
+      "file": "i-b-remedy-proposals.json",
+      "a": "FILM|2015|어 퍼펙트 데이",
+      "b": "FILM|2006|더 폴",
+      "sha256": "52b593e7ed4247c7e24f459a38a498ff15306250d046a32973c06ab1ccb31b20",
+      "review": "v130-i-b-remedy-ratings.json"
+    },
+    {
+      "file": "i-b-remedy-proposals.json",
+      "a": "ANIME|2011|강철의 연금술사: 미로스의 성스러운 별",
+      "b": "ANIME|2009|레드라인",
+      "sha256": "d8e6e77049b50cff0ef2631d35c8106682482fd097bc54ccffe863c52235f464",
+      "review": "v130-i-b-remedy-ratings.json"
+    },
+    {
+      "file": "i-b-remedy-proposals.json",
+      "a": "FILM|2019|마더",
+      "b": "FILM|2006|칠드런 오브 맨",
+      "sha256": "522e14e38fedc4aaaf314db3d76c9054663b91a4e205be8e259de0eb42efb901",
+      "review": "v130-i-b-remedy-ratings.json"
+    },
+    {
+      "file": "i-a-extra.json",
+      "a": "ANIME|2019|인간 실격",
+      "b": "ANIME|2020|공각기동대 SAC_2045",
+      "sha256": "176426501acfbe160b8ff791817b8008089b6ac7055eef50bdc58d600d8132a1",
+      "review": "v130-i-a-extra-remedy-ratings.json"
+    },
+    {
+      "file": "i-a-extra.json",
+      "a": "FILM|2018|헬 페스트",
+      "b": "FILM|2019|어스",
+      "sha256": "d757b0879559c5bfd27dfb90b4d025c6b08c02e787a249a711d2ec5186763f60",
+      "review": "v130-i-a-extra-remedy-ratings.json"
+    },
+    {
+      "file": "i-a-remedy-proposals.json",
+      "a": "TV|2025|올 허 폴트: 그날의 책임",
+      "b": "FILM|2016|문라이트",
+      "sha256": "7dfdb0e6fcdf5277438441539cd74db1cc1149e10495552a8714219b1b1a8951",
+      "review": "v130-i-a-extra-remedy-ratings.json"
+    }
+  ]
+}

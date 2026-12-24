@@ -1,0 +1,819 @@
+[
+  {
+    "title": "눈길",
+    "year": 2015,
+    "mediaType": "FILM",
+    "sources": [
+      {
+        "url": "https://archive.jeonjufest.kr/db/movieView.asp?idx=F6EA18F8168449BEA&listGubun=movieList&reUrl=%2Fdb%2FfestivalList.asp%3FEP_NUM%3D16&sEP_NUM=0&sText=&sType=",
+        "label": "전주국제영화제 2015 영화판 아카이브",
+        "anchor": "종분과 영애는 전쟁으로 인해 삶이 바뀌며 2015 영화적 버전은 과거와 현재를 교차해 사건을 다룬다."
+      },
+      {
+        "url": "https://www.koreafilm.or.kr/movie/PM_006997",
+        "label": "한국영상자료원 2015 영화판",
+        "anchor": "고향에서 서로 다른 처지였던 두 소녀가 일본군에 끌려간 열차에서 만나고 종분은 집에 돌아갈 것을 다짐한다."
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "wartime-friendship",
+        "text": "고향에서 서로 다른 삶을 살던 종분과 영애는 전쟁으로 강제로 끌려간 뒤 같은 상황에 놓이고 종분은 집에 돌아가겠다고 다짐한다.",
+        "src": 1,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "shared-fear-and-solidarity",
+        "text": "두 소녀가 자신들의 의지와 관계없이 전쟁 상황으로 끌려가 서로를 만나는 장면에서 슬픔과 연대를 느낄 수 있다.",
+        "src": 1,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "dignity-vs-war",
+        "text": "폭력적인 전쟁 상황 속에서도 강제로 삶을 빼앗긴 개인의 존엄을 기억하고 서로를 지탱하는 일은 무엇을 의미하는가?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "past-present-intercut",
+        "text": "2015년 전주국제영화제 영화적 판본은 과거와 현재를 교차하는 편집으로 일제강점기의 사건을 다룬다.",
+        "src": 0,
+        "kind": "observed"
+      }
+    },
+    "missing": []
+  },
+  {
+    "title": "피아니스트",
+    "year": 2021,
+    "mediaType": "FILM",
+    "sources": [
+      {
+        "url": "https://siff.kr/films/%ED%94%BC%EC%95%84%EB%8B%88%EC%8A%A4%ED%8A%B8/",
+        "label": "서울독립영화제 2021 공식 프로그램",
+        "anchor": "피아노 학원 선생 소희가 연주자로 활동하는 동기 여진을 만나 무대를 꿈꾸며 음대를 준비하는 학생 은하를 여진에게 소개한다."
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "artistic-aspiration",
+        "text": "피아노 학원에서 가르치는 소희는 연주자로 활동하는 여진의 공연을 보며 무대를 꿈꾸고 학생 은하를 여진에게 연결해 준다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "unfulfilled-longing",
+        "text": "친구의 무대와 학생의 새 목표를 바라보며 자신이 서고 싶은 무대를 생각하는 사람에게서 동경과 좌절을 함께 읽을 수 있다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "ambition-vs-mentorship",
+        "text": "자신의 예술적 꿈이 실현되지 않은 상황에서도 다른 사람이 그 같은 길을 걸을 수 있도록 도울 수 있는가?",
+        "src": 0,
+        "kind": "inference"
+      }
+    },
+    "missing": [
+      "form"
+    ]
+  },
+  {
+    "title": "왼손 피아니스트",
+    "year": 2026,
+    "mediaType": "FILM",
+    "sources": [
+      {
+        "url": "https://www.sangsangmadang.com/movie/detail/M000122099",
+        "label": "KT&G 상상마당 영화 상영 소개",
+        "anchor": "피아니스트 이훈은 뇌졸중으로 오른손이 마비된 뒤 스승에게서 왼손 연주 가능성을 알게 되고 어머니의 도움으로 다시 연주한다."
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "artistic-resilience",
+        "text": "오른손의 마비로 연주를 포기할 위기에 놓인 이훈은 스승에게 왼손 연주를 배울 수 있음을 알고 가족의 도움으로 다시 건반 앞에 선다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "despair-hope",
+        "text": "소중한 일을 잃었다고 느낀 사람에게 다른 방식으로 다시 시작할 수 있다는 가능성이 찾아오는 데서 막막함과 희망을 읽을 수 있다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "ability-vs-identity",
+        "text": "이전과 같은 능력을 사용할 수 없게 되어도 예술가로서의 삶과 자기 정체성을 다른 방식으로 이어갈 수 있는가?",
+        "src": 0,
+        "kind": "inference"
+      }
+    },
+    "missing": [
+      "form"
+    ]
+  },
+  {
+    "title": "유어 마더 유어 마더 유어 마더",
+    "year": 2026,
+    "mediaType": "FILM",
+    "sources": [
+      {
+        "url": "https://www.dga.org/events/2026/nov2026/yourmother_qna_1026",
+        "label": "미국 감독조합 DGA 공식 감독 행사",
+        "anchor": "아내를 잃은 세 자녀의 아버지 라티프가 가족과 신앙, 직업의 충돌 속에서 자녀를 보호하려 한다."
+      },
+      {
+        "url": "https://www.mfah.org/events/your-mother-your-mother-your-mother",
+        "label": "휴스턴 미술관 상영 소개",
+        "anchor": "신앙심 깊은 라티프가 아내를 잃은 뒤 휴스턴을 가로질러 자녀를 보호하려 한다."
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "bereaved-parenthood",
+        "text": "아내를 잃은 라티프는 홀로 세 아이를 돌보게 되며 신앙과 직업, 가족을 지키려는 책임 사이에서 선택을 마주한다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "grief-and-protectiveness",
+        "text": "준비 없이 배우자를 잃고 세 아이를 보호해야 하는 아버지의 처지에서는 슬픔과 보호 본능이 함께 느껴진다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "faith-vs-duty",
+        "text": "삶의 서로 모순되는 역할들 사이에서도 신앙과 부모로서의 책임을 양립시킬 수 있는가?",
+        "src": 1,
+        "kind": "inference"
+      }
+    },
+    "missing": [
+      "form"
+    ]
+  },
+  {
+    "title": "릴리 슈슈의 모든 것",
+    "year": 2001,
+    "mediaType": "FILM",
+    "sources": [
+      {
+        "url": "https://www.filmmovementplus.com/packages/all-about-lily-chou-chou/videos/all-about-lily-chou-chou",
+        "label": "Film Movement 공식 배급",
+        "anchor": "유이치는 괴로운 현실에서 가수 릴리 슈슈의 온라인 채팅방 운영과 음악으로 위안을 얻으려 한다."
+      },
+      {
+        "url": "https://2021.fantasiafestival.com/en/film/all-about-lily-chou-chou",
+        "label": "Fantasia 영화제 공식 프로그램",
+        "anchor": "온라인 채팅창의 문자 및 디지털 촬영 질감이 작품의 형식에 포함된다."
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "music-and-alienation",
+        "text": "괴로운 학교 생활을 견디는 유이치는 릴리 슈슈 음악을 듣고 가수의 온라인 채팅방을 운영하며 고립에서 벗어나려 한다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "alienation-and-solace",
+        "text": "현실이 힘들어 온라인과 음악 속에만 안식처를 찾는 유이치의 모습에는 외로움과 위안에 대한 갈망이 느껴진다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "escapism-vs-belonging",
+        "text": "현실의 관계에서 배척되는 사람이 음악과 온라인 공동체를 통해 얻는 위안은 실제 삶의 소속감을 얼마나 되돌려 줄 수 있는가?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "digital-chat-texture",
+        "text": "디지털 촬영 화면에 온라인 채팅창의 문자들을 결합하여 인물의 가상 공간과 일상 공간을 구분한다.",
+        "src": 1,
+        "kind": "observed"
+      }
+    },
+    "missing": []
+  },
+  {
+    "title": "문라이트",
+    "year": 2002,
+    "mediaType": "FILM",
+    "sources": [
+      {
+        "url": "https://www.filmfestival.nl/en/film/moonlight-2",
+        "label": "네덜란드 영화제 아카이브",
+        "anchor": "소녀가 창고에서 자신과 또래인 부상당한 아프가니스탄 출신 소년을 발견한다."
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "unexpected-vulnerable-stranger",
+        "text": "한 소녀가 창고에서 자신과 비슷한 나이의 부상당한 아프가니스탄 소년을 발견하면서 자신의 일상이 달라진다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "fear-and-empathy",
+        "text": "위험에 처한 낯선 또래를 갑자기 발견하는 사건은 두려움과 연민을 동시에 자극한다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "safety-vs-compassion",
+        "text": "자신과 다른 처지에 놓인 낯선 사람을 발견했을 때 자기의 안전과 그 사람을 도와야 한다는 마음은 어떻게 충돌하는가?",
+        "src": 0,
+        "kind": "inference"
+      }
+    },
+    "missing": [
+      "form"
+    ]
+  },
+  {
+    "title": "뽀로로 극장판 보물섬 대모험",
+    "year": 2019,
+    "mediaType": "FILM",
+    "sources": [
+      {
+        "url": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20198183&play=Y",
+        "label": "영화진흥위원회 2019 정보",
+        "anchor": "뽀로로와 친구들이 우연히 보물 지도를 얻어 보물섬을 찾아가다가 다른 해적들과 섬의 위험을 마주한다."
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "treasure-quest",
+        "text": "뽀로로와 친구들은 우연히 얻은 보물 지도를 따라 새로운 섬을 탐험하다 예상치 못한 위험에 직면한다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "curiosity-and-adventure",
+        "text": "친구들과 함께 처음 보는 보물섬을 탐험하는 상황은 호기심과 모험의 설렘을 일으킨다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "treasure-vs-teamwork",
+        "text": "보물을 찾는 개인적인 기쁨과 친구들이 모두 안전하게 돌아가는 공동의 목표 중 무엇을 먼저 생각해야 하는가?",
+        "src": 0,
+        "kind": "inference"
+      }
+    },
+    "missing": [
+      "form"
+    ]
+  },
+  {
+    "title": "U2: From the Sky Down",
+    "year": 2011,
+    "mediaType": "FILM",
+    "sources": [
+      {
+        "url": "https://www.u2.com/blogs/news/from-the-sky-down",
+        "label": "U2 공식 발표",
+        "anchor": "앨범 Achtung Baby 발매 20년 뒤 구겐하임 감독이 베를린·더블린의 미공개 영상과 인터뷰로 제작을 되짚는다."
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "album-creation-revisited",
+        "text": "구겐하임은 U2의 Achtung Baby 발매 20년 뒤에 밴드의 지난 제작 과정과 변화의 기억을 되짚는다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "creative-nostalgia",
+        "text": "오래전에 발표한 음악을 당시 영상과 당사자의 이야기를 통해 다시 돌아보는 경험은 추억과 창작에 대한 애정을 불러일으킨다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "innovation-vs-continuity",
+        "text": "유명한 음악가 집단은 이전의 성공적인 창작 방식과 새로운 음악을 만들기 위한 변화를 어떻게 함께 추구할 수 있는가?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "archive-interview-montage",
+        "text": "베를린과 더블린에서 기록한 당시 미공개 영상에 새 인터뷰를 결합해 앨범 제작의 과거를 구성한다.",
+        "src": 0,
+        "kind": "observed"
+      }
+    },
+    "missing": []
+  },
+  {
+    "title": "90년대생: 멜랑콜리아",
+    "year": 2020,
+    "mediaType": "FILM",
+    "sources": [
+      {
+        "url": "https://www.netflix.com/id/title/81362656",
+        "label": "Netflix 인도네시아 공식 소개",
+        "anchor": "소중한 사람을 잃은 애비가 그 사람의 친구와 유대를 쌓으며 슬픔을 극복하려 한다."
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "grief-through-friendship",
+        "text": "소중한 사람을 잃은 애비는 그 사람과 가까웠던 친구와 관계를 맺고 자신의 슬픔을 감당하려 한다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "mourning-and-comfort",
+        "text": "상실을 경험한 사람이 사랑하던 사람의 친구에게서 위로를 받는 상황에서 슬픔과 따뜻함을 읽을 수 있다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "remembrance-vs-moving-on",
+        "text": "잃어버린 사람을 잊지 않으면서도 새로운 사람과 관계를 맺고 다시 자신의 삶을 살아갈 수 있는가?",
+        "src": 0,
+        "kind": "inference"
+      }
+    },
+    "missing": [
+      "form"
+    ]
+  },
+  {
+    "title": "컨택트",
+    "year": 1970,
+    "mediaType": "FILM",
+    "sources": [
+      {
+        "url": "https://filmotecadegalicia.xunta.gal/es/contactos",
+        "label": "갈리시아 영화자료원 공식 상영 기록",
+        "anchor": "새로 온 젊은 여성과 비밀 조직의 두 남자가 숙소에서 만나 여성도 일부 활동에 관여하게 된다."
+      },
+      {
+        "url": "https://www.museoreinasofia.es/en/collections/artwork/contactos-mayo-de-1970-contacts-may-1970/",
+        "label": "레이나 소피아 미술관 소장품 설명",
+        "anchor": "공간과 사람의 위치를 특별하게 읽도록 구성하며 비밀 활동과 일상의 양립 실패를 다룬다."
+      },
+      {
+        "url": "https://www.viennale.at/en/films/contactos",
+        "label": "비엔나 영화제 감독 인용",
+        "anchor": "감독은 프랑코 체제 아래 삶의 숨막히는 침묵을 표현했으며 비중앙화된 시선으로 화면을 구성한다고 소개한다."
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "political-secrecy-and-daily-life",
+        "text": "도시에 갓 도착한 젊은 여성은 비밀 조직의 두 남자와 같은 숙소에 머물며 그들의 활동에 일부 관여하게 된다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "claustrophobic-tension",
+        "text": "비밀 활동을 하는 사람들과 일상을 공유하는 숙소에 불확실성이 더해지면서 압박감과 불안을 느끼게 한다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "activism-vs-ordinary-life",
+        "text": "억압된 사회에서 정치적 실천을 위해 일상적인 인간관계와 삶의 안전을 얼마나 포기할 수 있는가?",
+        "src": 1,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "off-centre-space",
+        "text": "인물 위치를 화면의 단일 중심에 고정하지 않는 구성과 공간의 특별한 배치, 억압적인 침묵을 사용한다.",
+        "src": 2,
+        "kind": "observed"
+      }
+    },
+    "missing": []
+  },
+  {
+    "title": "Everything Everywhere Again Alive",
+    "year": 1975,
+    "mediaType": "FILM",
+    "sources": [
+      {
+        "url": "https://www.blackzero.ca/products/everything-everywhere-again-alive",
+        "label": "Black Zero 감독 승인 복원판 배급",
+        "anchor": "키스 록이 벅 레이크의 공동체 생활 실험에 참여한 시기를 영화 일기 형식으로 기록했다."
+      },
+      {
+        "url": "https://www.tenk.ca/en/documentaires/the-films-of-keith-lock/everything-everywhere-again-alive",
+        "label": "Tënk 공식 다큐멘터리 상영 소개",
+        "anchor": "필름 스트립에 직접 새긴 기호를 악보 같은 구성으로 배열하고 순환하는 리듬으로 영상 일기를 구성했다."
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "communal-experiment",
+        "text": "토론토의 키스 록은 벅 레이크로 옮겨 공동체 생활 실험에 참여하면서 그 시간을 영화 일기로 남긴다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "contemplative-freedom",
+        "text": "사회로부터 떨어져 자연 속 공동생활을 실험하는 기록은 자유에 대한 기대와 사색의 감정을 불러일으킨다.",
+        "src": 1,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "individual-vs-community",
+        "text": "기존 사회의 관계를 벗어나 공동체를 만드는 사람에게 개인의 자유는 공동체의 규칙과 어떻게 연결되는가?",
+        "src": 1,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "direct-film-glyphs",
+        "text": "필름 스트립에 기호를 직접 새겨 악보처럼 배열하고 순환하는 리듬의 영상 일기로 구성한다.",
+        "src": 1,
+        "kind": "observed"
+      }
+    },
+    "missing": []
+  },
+  {
+    "title": "Everything, Everywhere, All the Time",
+    "year": 2011,
+    "mediaType": "FILM",
+    "sources": [
+      {
+        "url": "https://bedroomcommunity.bandcamp.com/album/everything-everywhere-all-the-time-the-whale-watching-tour",
+        "label": "제작 음악 레이블 Bedroom Community 공식 발매 정보",
+        "anchor": "Sam Amidon, Ben Frost, Nico Muhly, Valgeir Sigurðsson 네 음악가의 공동 투어와 각자의 음악을 담은 다큐멘터리이다."
+      },
+      {
+        "url": "https://vimeo.com/31375662",
+        "label": "공식 영상 소개",
+        "anchor": "네 음악가의 아이슬란드 녹음실과 유럽 투어를 기록하며 음악 예술가의 협업 과정과 어려움을 보여준다."
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "collaborative-music-making",
+        "text": "서로 다른 음악 배경의 네 예술가는 아이슬란드와 유럽의 공동 투어에서 자신의 음악과 서로의 음악을 함께 만든다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "creative-camaraderie",
+        "text": "개성이 다른 예술가들이 함께 작업하면서 차이를 조정하고 음악을 완성하는 모습에서 협업의 즐거움과 긴장을 읽을 수 있다.",
+        "src": 1,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "individuality-vs-collaboration",
+        "text": "예술가가 자신만의 개성을 지키는 일과 다른 사람과 함께 새로운 음악을 만드는 일은 어떻게 조화를 이룰 수 있는가?",
+        "src": 1,
+        "kind": "inference"
+      }
+    },
+    "missing": [
+      "form"
+    ]
+  },
+  {
+    "title": "엔드게임",
+    "year": 2015,
+    "mediaType": "FILM",
+    "sources": [
+      {
+        "url": "https://www.hidalgocounty.us/Archive/ViewFile/Item/890#page=1",
+        "label": "미국 히달고 카운티 공식 영화 제작 결의문",
+        "anchor": "브라운즈빌 학교 체스팀에 들어가는 소년의 성장 이야기이며 2015년 카르멘 마론 감독의 영화다."
+      },
+      {
+        "url": "https://www.dolby.com/es/experiencia/endgame/",
+        "label": "Dolby 영화 소개",
+        "anchor": "코치의 도움을 받아 소년이 학교 체스팀의 텍사스 주 결승 진출을 돕는다."
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "school-chess-growth",
+        "text": "소년은 학교 체스팀에 합류해 코치의 도움을 받아 친구들과 주 결승 진출에 도전한다.",
+        "src": 1,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "achievement-and-belonging",
+        "text": "혼자가 아니라 학교 팀의 구성원이 되어 실력과 공동의 성과를 키워 가는 과정에서 기대와 성취감을 느낄 수 있다.",
+        "src": 1,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "talent-vs-support",
+        "text": "소년의 개인적 능력이 성장으로 이어지기 위해 학교 공동체와 교사의 지원은 어떤 역할을 해야 하는가?",
+        "src": 0,
+        "kind": "inference"
+      }
+    },
+    "missing": [
+      "form"
+    ]
+  },
+  {
+    "title": "제로 컨택트",
+    "year": 2022,
+    "mediaType": "FILM",
+    "sources": [
+      {
+        "url": "https://www.lionsgate.com/movies/zero-contact",
+        "label": "Lionsgate 공식 영화 소개",
+        "anchor": "17개 국가에서 원격으로 제작되었고 세계 곳곳의 다섯 인물이 고인이 된 창업자의 비밀 발명품을 멈추기 위해 협력한다."
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "remote-collaboration-threat",
+        "text": "세계 곳곳에 있는 다섯 사람은 고인이 된 창업자의 발명품이 인류에게 위협이 될 수 있음을 알고 이를 멈추기 위해 협력한다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "global-uncertainty",
+        "text": "서로 떨어진 사람들이 발명품의 결과를 알지 못한 채 중요한 결정을 해야 하는 상황에서 불확실성과 긴장이 느껴진다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "innovation-vs-responsibility",
+        "text": "인류 문제를 해결할 수 있는 발명품이 동시에 치명적인 위험을 품고 있을 때 개발자 주변 사람들은 무엇을 우선해야 하는가?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "remote-production",
+        "text": "코로나19 시기 17개 국가에 분산된 제작 인력이 원격 방식으로 영화 촬영과 제작을 진행했다.",
+        "src": 0,
+        "kind": "observed"
+      }
+    },
+    "missing": []
+  },
+  {
+    "title": "동물농장",
+    "year": 1954,
+    "mediaType": "FILM",
+    "sources": [
+      {
+        "url": "https://www.bfi.org.uk/bfi-film-releases/animal-farm-4k-restoration",
+        "label": "BFI 복원판 배급",
+        "anchor": "농장의 동물들이 농장주를 몰아내고 더 공평한 체제를 꿈꾸지만 새 체제는 권위주의로 변한다."
+      },
+      {
+        "url": "https://shop.bfi.org.uk/animal-farm-4k-uhd/",
+        "label": "BFI 원본 선 테스트 부록 기록",
+        "anchor": "동물 캐릭터의 그림 움직임과 타이밍을 완성 제작 전에 점검하는 원본 선 테스트가 남아 있다."
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "rebellion-and-power",
+        "text": "농장주를 몰아내고 더 공평한 사회를 만들려던 동물들은 그 새로운 체제가 권위주의로 바뀌는 상황에 직면한다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "betrayed-hope",
+        "text": "공평한 사회의 약속이 점차 억압과 기만으로 변하는 과정은 실망과 분노를 일으킨다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "equality-vs-power",
+        "text": "공평함을 위해 권력을 전복한 구성원들이 새 권력을 독점하지 않으려면 어떤 원칙을 유지해야 하는가?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "drawn-animation-line-test",
+        "text": "손으로 그린 애니메이션의 움직임과 타이밍을 완성 전 선 테스트로 점검하며 연속 동작을 구성했다.",
+        "src": 1,
+        "kind": "observed"
+      }
+    },
+    "missing": []
+  },
+  {
+    "title": "신나는 동물농장",
+    "year": 2006,
+    "mediaType": "FILM",
+    "sources": [
+      {
+        "url": "https://www.paramount.com/movies/barnyard",
+        "label": "Paramount 공식 영화 소개",
+        "anchor": "걱정 없는 소 오티스가 노래하고 춤추고 인간에게 장난을 치는 행동을 아버지 벤이 못마땅하게 생각한다."
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "play-vs-parental-expectation",
+        "text": "자유롭게 노래하고 춤추며 장난치는 오티스의 생활 방식은 그를 못마땅하게 보는 아버지 벤의 기대와 충돌한다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "playful-cheer",
+        "text": "농장 동물들이 인간의 눈을 피해 장난과 춤을 즐기는 모습에서 가벼운 즐거움과 해방감을 읽을 수 있다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "freedom-vs-responsibility",
+        "text": "하고 싶은 일을 즐기며 살아가는 자유가 가족과 공동체에 대한 책임과 충돌할 때 무엇을 기준으로 행동할 수 있는가?",
+        "src": 0,
+        "kind": "inference"
+      }
+    },
+    "missing": [
+      "form"
+    ]
+  },
+  {
+    "title": "해리가 샘을 만났을 때",
+    "year": 2020,
+    "mediaType": "FILM",
+    "sources": [
+      {
+        "url": "https://www.detpress.com/storage/uploads/07/BE/07BEFE48-D5FD-5B7D-982C-236996A602C3/press-release-6-1136776.pdf#page=1",
+        "label": "Freeform 공식 편성 보도자료",
+        "anchor": "과거 앙숙이던 해리와 샘이 고향으로 가는 자동차에서 다시 만나 해리의 커밍아웃과 새로운 우정의 가능성을 마주한다."
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "former-rivals-reconnection",
+        "text": "학창 시절 사이가 좋지 않았던 해리와 샘은 고향까지 함께 이동하며 서로의 변화된 모습을 알고 새로운 우정을 쌓기 시작한다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "awkward-romantic-hope",
+        "text": "과거에 서로를 좋게 생각하지 않았던 두 인물이 어른이 되어 만나면서 새 감정이 싹틀 가능성은 어색함과 설렘을 함께 준다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "past-vs-present-identity",
+        "text": "학창 시절 상대에 대해 가졌던 인식이 달라질 수 있음을 인정하고 지금의 상대를 새롭게 만날 수 있는가?",
+        "src": 0,
+        "kind": "inference"
+      }
+    },
+    "missing": [
+      "form"
+    ]
+  },
+  {
+    "title": "문라이트 마일",
+    "year": 2002,
+    "mediaType": "FILM",
+    "sources": [
+      {
+        "url": "https://d23.com/a-to-z/moonlight-mile-film/",
+        "label": "Disney D23 공식 영화 아카이브",
+        "anchor": "조는 약혼자의 죽음 이후 그 부모에게 모범적인 미래 사위로 남으려 하면서 다른 여자에게 사랑을 느낀다."
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "loss-and-new-love",
+        "text": "약혼자를 잃은 조는 약혼자의 부모에게 좋은 사위의 역할을 계속하려 하지만 새롭게 만난 사람에게 마음이 움직인다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "conflicted-grief",
+        "text": "죽은 약혼자에게 충실해야 한다는 부담과 새로운 사랑의 가능성을 동시에 느끼는 조에게서 슬픔과 갈등을 읽을 수 있다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "loyalty-vs-new-love",
+        "text": "사랑하는 사람을 잃은 뒤 다시 사랑을 시작하는 일이 이전 관계에 대한 배신으로 받아들여져야 하는가?",
+        "src": 0,
+        "kind": "inference"
+      }
+    },
+    "missing": [
+      "form"
+    ]
+  },
+  {
+    "title": "재즈 페스트: 어 뉴올리언스 스토리",
+    "year": 2022,
+    "mediaType": "FILM",
+    "sources": [
+      {
+        "url": "https://www.sonyclassics.com/film/jazzfest/",
+        "label": "Sony Pictures Classics 공식 배급 소개",
+        "anchor": "뉴올리언스 음악 문화 축제 50주년의 공연·인터뷰와 지난 반세기 동안의 기록 영상을 엮는다."
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "cultural-festival-history",
+        "text": "제작진은 뉴올리언스 재즈 축제 50주년 공연과 관계자 인터뷰를 기록하며 축제가 지역 문화에서 갖는 의미를 되짚는다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "collective-joy",
+        "text": "여러 음악가와 지역 주민이 오랜 음악 축제에서 공연을 나누는 모습은 공동체의 즐거움과 활기를 떠올리게 한다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "heritage-vs-change",
+        "text": "지역의 음악적 전통을 유지하면서 새로운 음악과 세계의 관객을 함께 맞이할 수 있는가?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "archive-performance-montage",
+        "text": "축제 50주년의 현장 공연과 인터뷰를 이전 반세기의 기록 영상과 교차해 편집한다.",
+        "src": 0,
+        "kind": "observed"
+      }
+    },
+    "missing": []
+  },
+  {
+    "title": "버닝",
+    "year": 2019,
+    "mediaType": "FILM",
+    "sources": [
+      {
+        "url": "https://watch.afi.com/movie/burn-1",
+        "label": "AFI 공식 2019 Mike Gan 영화 소개",
+        "anchor": "외로운 주유소 직원 멀린다가 자신감 있는 동료의 그늘에 있다고 느끼며 위기 상황에서 낯선 사람과 관계를 맺으려 한다."
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "isolated-person-connection",
+        "text": "외로운 주유소 직원 멀린다는 동료에게 가려져 있다고 느끼던 중 주유소에서 벌어진 위험한 일에 자신이 바라던 관계의 가능성을 찾으려 한다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "isolated-desperation",
+        "text": "평소 자신에게 아무도 주목하지 않는다고 여기는 사람이 위험한 상황에서까지 연결감을 추구하는 모습에는 외로움과 절박함이 담긴다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "need-vs-other-safety",
+        "text": "외로움을 해결하기 위해 타인과 연결되고 싶은 마음이 주변 사람의 안전을 위협해도 정당화될 수 있는가?",
+        "src": 0,
+        "kind": "inference"
+      }
+    },
+    "missing": [
+      "form"
+    ]
+  },
+  {
+    "title": "2001 스페이스 오디세이",
+    "year": 2000,
+    "mediaType": "FILM",
+    "sources": [
+      {
+        "url": "https://www.sonypictures.com/movies/2001aspacetravesty",
+        "label": "Sony Pictures 공식 영화 소개",
+        "anchor": "외계인에게 납치된 대통령이 복제인간으로 바뀌자 국제보안군의 딕 딕스가 구조 임무를 맡는다."
+      },
+      {
+        "url": "https://blueriderpictures.com/2001-a-space-travesty/",
+        "label": "Blue Rider Pictures 2000년 판본 공식 페이지",
+        "anchor": "앨런 골드스타인의 우주 코미디 2001: A Space Travesty는 2000년 도쿄 국제 판타스틱 영화제에서 상영되었다."
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "absurd-space-rescue",
+        "text": "대통령이 복제 존재로 바뀌자 딕 딕스는 우주에서 대통령을 찾아내라는 임무를 맡는다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "comic-absurdity",
+        "text": "세계 지도자가 복제되었다는 과장된 상황 속에 뛰어드는 인물의 임무에서 황당하고 가벼운 코미디 감각을 읽을 수 있다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "appearance-vs-authenticity",
+        "text": "외형이 같은 존재가 한 사람의 역할을 대신할 수 있다는 상황에서 우리는 진짜 정체성을 어떻게 구분할 수 있는가?",
+        "src": 0,
+        "kind": "inference"
+      }
+    },
+    "missing": [
+      "form"
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "workerSha256": "333fbb0b12f0280a4c9979da7a7eb9e86a12b678534b2cc56899e2deab67f6b1",
+  "unitTests": {
+    "command": "npm test",
+    "passed": 234,
+    "failed": 0
+  },
+  "browser": {
+    "command": "playwright test --config=v129-browser.local.config.mjs tests/e2e/visual-legacy-j.spec.mjs tests/e2e/visual-repair-i.spec.mjs",
+    "desktopPassed": 3,
+    "mobileEmulatedPassed": 3,
+    "failed": 0,
+    "physicalMobile": false
+  },
+  "stableReplaySHA256": "48b89ff4c4fcb97332d968007a0048fed51f5b3f33994a934f2bce0607832398",
+  "stableExactEqual": true,
+  "heldoutExactAfterAliasExpansion": true,
+  "newHoldoutSHA256": "73af3bfb948e3b6fe112db79c7381b19927ad8a320b2294a191dce506d1a1a7c",
+  "newHoldoutRatingsSHA256": "1a078b4bd8343bc3623eecd57fe17bbdead38e76e74656ef9c8e221587f8cf72",
+  "productionDeployment": false,
+  "paid": false
+}

@@ -1,0 +1,167 @@
+{
+  "fixedPairs": 502,
+  "fixedExposures": 536,
+  "firstRound": {
+    "strict": 36,
+    "partial": 309,
+    "contradiction": 2,
+    "unverified": 155,
+    "pending": 0
+  },
+  "firstExposure": {
+    "strict": 48,
+    "partial": 324,
+    "contradiction": 3,
+    "unverified": 161,
+    "pending": 0
+  },
+  "independentFixedPairs": 80,
+  "independentExposures": 97,
+  "independentPairGrades": {
+    "partial": 33,
+    "strict": 30,
+    "contradiction": 9,
+    "unverified": 8
+  },
+  "independentExposureGrades": {
+    "strict": 38,
+    "partial": 37,
+    "contradiction": 14,
+    "unverified": 8
+  },
+  "doubleStrictPairs": 24,
+  "providerHeldPairs": [
+    {
+      "id": "1b191a7789e9e4e9",
+      "why": "missing stable provider identity"
+    },
+    {
+      "id": "841a6eea6bd8ca36",
+      "why": "missing stable provider identity"
+    }
+  ],
+  "sourceAttachedPairs": 22,
+  "sourceAttachedExposures": 29,
+  "crossTable": {
+    "partial→NOT_RECHECKED": 284,
+    "unverified→NOT_RECHECKED": 138,
+    "partial→strict": 2,
+    "unverified→partial": 9,
+    "unverified→strict": 4,
+    "strict→strict": 24,
+    "partial→partial": 15,
+    "strict→contradiction": 3,
+    "contradiction→contradiction": 2,
+    "strict→partial": 9,
+    "unverified→unverified": 4,
+    "partial→unverified": 4,
+    "partial→contradiction": 4
+  },
+  "sourceURLsFirstAndRechecks": 495,
+  "originalContradictionRecheckRows": [
+    [
+      "e85790d11191dd31",
+      164
+    ],
+    [
+      "a6171a2cd9e9ecd9",
+      162
+    ],
+    [
+      "a6171a2cd9e9ecd9",
+      761
+    ],
+    [
+      "36ce9b3ae0706dc3",
+      97
+    ],
+    [
+      "36ce9b3ae0706dc3",
+      564
+    ],
+    [
+      "7120df1c6f4c4d2e",
+      163
+    ],
+    [
+      "7120df1c6f4c4d2e",
+      890
+    ],
+    [
+      "17ab3828acfbb71f",
+      98
+    ],
+    [
+      "238c7cd45179183e",
+      516
+    ],
+    [
+      "238c7cd45179183e",
+      682
+    ],
+    [
+      "b28f4205f1e9b3c6",
+      813
+    ],
+    [
+      "b28f4205f1e9b3c6",
+      885
+    ],
+    [
+      "6780bf05af86499a",
+      684
+    ],
+    [
+      "bc70d4b513b2d1e0",
+      683
+    ]
+  ],
+  "correctionRules": 10,
+  "factCorrectedRows": [
+    31,
+    32,
+    86,
+    91,
+    92,
+    93,
+    97,
+    98,
+    160,
+    162,
+    163,
+    164,
+    167,
+    330,
+    380,
+    448,
+    516,
+    538,
+    539,
+    540,
+    564,
+    678,
+    682,
+    683,
+    684,
+    755,
+    761,
+    765,
+    812,
+    813,
+    884,
+    885,
+    890
+  ],
+  "factCorrectedInTargetRows": 22,
+  "allIndependentlyContradictoryRowsCorrected": true,
+  "beforeBilateral": 393,
+  "afterBilateral": 422,
+  "afterVisualCards": 929,
+  "afterUniqueAverage": 12.257194244604317,
+  "afterDiscoveryNoNew": 4,
+  "otherTabsExact": 2780,
+  "rankChanges": [],
+  "nonFactNonAuditChanges": [],
+  "baselineWorkerSha": "4cc97c8e08ec70d1102a984aa0bfc637b70f8ce3c4b72615f59853b57a86bed2",
+  "localWorkerSha": "333fbb0b12f0280a4c9979da7a7eb9e86a12b678534b2cc56899e2deab67f6b1"
+}

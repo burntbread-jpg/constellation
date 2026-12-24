@@ -1,0 +1,608 @@
+{
+  "schema": "visual-I-final-evidence/1",
+  "base": "f78755c64f8499641791b6139bfd8039f39af004",
+  "semantics": "preview only; no login, external APIs or physical phone tested",
+  "cohort": {
+    "fixed": 40,
+    "beforeServed": 0,
+    "afterServed": 34,
+    "fixedSlots": 120,
+    "beforeSlots": 0,
+    "afterSlots": 48,
+    "remaining": [
+      "FILM|2018|블러드 페스트",
+      "FILM|2019|스토커 : 페르소나",
+      "TV|1956|제인 에어",
+      "FILM|1989|꼬마 대부",
+      "TV|1997|유리가면",
+      "MANGA|2015|From the Sky"
+    ],
+    "rows": [
+      {
+        "edition": "TV|2025|에이리언: 어스",
+        "visualBefore": 0,
+        "visualAfter": 2,
+        "uniqueBefore": 15,
+        "uniqueAfter": 17
+      },
+      {
+        "edition": "FILM|2009|마더",
+        "visualBefore": 0,
+        "visualAfter": 2,
+        "uniqueBefore": 9,
+        "uniqueAfter": 11
+      },
+      {
+        "edition": "FILM|2025|브링 허 백",
+        "visualBefore": 0,
+        "visualAfter": 1,
+        "uniqueBefore": 10,
+        "uniqueAfter": 11
+      },
+      {
+        "edition": "FILM|2018|헬 페스트",
+        "visualBefore": 0,
+        "visualAfter": 2,
+        "uniqueBefore": 11,
+        "uniqueAfter": 13
+      },
+      {
+        "edition": "FILM|2017|강철의 연금술사",
+        "visualBefore": 0,
+        "visualAfter": 2,
+        "uniqueBefore": 14,
+        "uniqueAfter": 16
+      },
+      {
+        "edition": "ANIME|2019|인간 실격",
+        "visualBefore": 0,
+        "visualAfter": 1,
+        "uniqueBefore": 11,
+        "uniqueAfter": 12
+      },
+      {
+        "edition": "FILM|1950|보물섬",
+        "visualBefore": 0,
+        "visualAfter": 1,
+        "uniqueBefore": 13,
+        "uniqueAfter": 14
+      },
+      {
+        "edition": "MANGA|2024|파리대왕: 그래픽 노블",
+        "visualBefore": 0,
+        "visualAfter": 1,
+        "uniqueBefore": 13,
+        "uniqueAfter": 14
+      },
+      {
+        "edition": "TV|2021|비하인드 허 아이즈",
+        "visualBefore": 0,
+        "visualAfter": 1,
+        "uniqueBefore": 13,
+        "uniqueAfter": 14
+      },
+      {
+        "edition": "TV|2025|올 허 폴트: 그날의 책임",
+        "visualBefore": 0,
+        "visualAfter": 3,
+        "uniqueBefore": 10,
+        "uniqueAfter": 13
+      },
+      {
+        "edition": "TV|2019|더 폴리티션",
+        "visualBefore": 0,
+        "visualAfter": 2,
+        "uniqueBefore": 9,
+        "uniqueAfter": 11
+      },
+      {
+        "edition": "FILM|2017|해리가 세잘을 만났을 때",
+        "visualBefore": 0,
+        "visualAfter": 2,
+        "uniqueBefore": 14,
+        "uniqueAfter": 16
+      },
+      {
+        "edition": "FILM|2015|어 퍼펙트 데이",
+        "visualBefore": 0,
+        "visualAfter": 2,
+        "uniqueBefore": 13,
+        "uniqueAfter": 15
+      },
+      {
+        "edition": "ANIME|2011|강철의 연금술사: 미로스의 성스러운 별",
+        "visualBefore": 0,
+        "visualAfter": 2,
+        "uniqueBefore": 8,
+        "uniqueAfter": 10
+      },
+      {
+        "edition": "ANIME|2020|극장판 도라에몽: 진구의 신공룡",
+        "visualBefore": 0,
+        "visualAfter": 2,
+        "uniqueBefore": 12,
+        "uniqueAfter": 13
+      },
+      {
+        "edition": "ANIME|2026|극장판 도라에몽: 신 진구의 해저비밀성",
+        "visualBefore": 0,
+        "visualAfter": 1,
+        "uniqueBefore": 12,
+        "uniqueAfter": 13
+      },
+      {
+        "edition": "ANIME|2026|공각기동대 THE GHOST IN THE SHELL",
+        "visualBefore": 0,
+        "visualAfter": 2,
+        "uniqueBefore": 10,
+        "uniqueAfter": 12
+      },
+      {
+        "edition": "FILM|2017|빌로우 허",
+        "visualBefore": 0,
+        "visualAfter": 2,
+        "uniqueBefore": 13,
+        "uniqueAfter": 15
+      },
+      {
+        "edition": "FILM|2018|블러드 페스트",
+        "visualBefore": 0,
+        "visualAfter": 0,
+        "uniqueBefore": 10,
+        "uniqueAfter": 10
+      },
+      {
+        "edition": "FILM|2019|마더",
+        "visualBefore": 0,
+        "visualAfter": 2,
+        "uniqueBefore": 12,
+        "uniqueAfter": 14
+      },
+      {
+        "edition": "ANIME|2025|극장판 도라에몽: 진구의 그림이야기",
+        "visualBefore": 0,
+        "visualAfter": 1,
+        "uniqueBefore": 12,
+        "uniqueAfter": 13
+      },
+      {
+        "edition": "FILM|2022|제로 컨택트",
+        "visualBefore": 0,
+        "visualAfter": 1,
+        "uniqueBefore": 13,
+        "uniqueAfter": 14
+      },
+      {
+        "edition": "ANIME|2024|지. -지구의 운동에 대하여-",
+        "visualBefore": 0,
+        "visualAfter": 1,
+        "uniqueBefore": 14,
+        "uniqueAfter": 15
+      },
+      {
+        "edition": "FILM|2019|스토커 : 페르소나",
+        "visualBefore": 0,
+        "visualAfter": 0,
+        "uniqueBefore": 0,
+        "uniqueAfter": 0
+      },
+      {
+        "edition": "FILM|2018|인형의 집",
+        "visualBefore": 0,
+        "visualAfter": 1,
+        "uniqueBefore": 3,
+        "uniqueAfter": 4
+      },
+      {
+        "edition": "MANGA|2020|카츠라 아키라",
+        "visualBefore": 0,
+        "visualAfter": 1,
+        "uniqueBefore": 3,
+        "uniqueAfter": 4
+      },
+      {
+        "edition": "TV|1956|제인 에어",
+        "visualBefore": 0,
+        "visualAfter": 0,
+        "uniqueBefore": 3,
+        "uniqueAfter": 3
+      },
+      {
+        "edition": "FILM|1981|아가씨 참으세요",
+        "visualBefore": 0,
+        "visualAfter": 1,
+        "uniqueBefore": 4,
+        "uniqueAfter": 5
+      },
+      {
+        "edition": "FILM|1989|꼬마 대부",
+        "visualBefore": 0,
+        "visualAfter": 0,
+        "uniqueBefore": 4,
+        "uniqueAfter": 4
+      },
+      {
+        "edition": "FILM|2010|더 폴링",
+        "visualBefore": 0,
+        "visualAfter": 1,
+        "uniqueBefore": 4,
+        "uniqueAfter": 5
+      },
+      {
+        "edition": "FILM|2017|더 하우스 - 인형의 집",
+        "visualBefore": 0,
+        "visualAfter": 1,
+        "uniqueBefore": 4,
+        "uniqueAfter": 5
+      },
+      {
+        "edition": "FILM|2026|킴 노박의 현기증",
+        "visualBefore": 0,
+        "visualAfter": 1,
+        "uniqueBefore": 4,
+        "uniqueAfter": 5
+      },
+      {
+        "edition": "TV|1997|유리가면",
+        "visualBefore": 0,
+        "visualAfter": 0,
+        "uniqueBefore": 4,
+        "uniqueAfter": 4
+      },
+      {
+        "edition": "TV|2010|피아니스트",
+        "visualBefore": 0,
+        "visualAfter": 1,
+        "uniqueBefore": 4,
+        "uniqueAfter": 5
+      },
+      {
+        "edition": "ANIME|2015|충사 -방울 물방울-",
+        "visualBefore": 0,
+        "visualAfter": 1,
+        "uniqueBefore": 6,
+        "uniqueAfter": 7
+      },
+      {
+        "edition": "MANGA|2015|From the Sky",
+        "visualBefore": 0,
+        "visualAfter": 0,
+        "uniqueBefore": 6,
+        "uniqueAfter": 6
+      },
+      {
+        "edition": "MANGA|2017|[고화질] 미드나이트 불새",
+        "visualBefore": 0,
+        "visualAfter": 1,
+        "uniqueBefore": 6,
+        "uniqueAfter": 7
+      },
+      {
+        "edition": "TV|2010|강철의 여자",
+        "visualBefore": 0,
+        "visualAfter": 1,
+        "uniqueBefore": 6,
+        "uniqueAfter": 7
+      },
+      {
+        "edition": "TV|2012|From the Sky",
+        "visualBefore": 0,
+        "visualAfter": 1,
+        "uniqueBefore": 6,
+        "uniqueAfter": 7
+      },
+      {
+        "edition": "TV|2014|인형의 집",
+        "visualBefore": 0,
+        "visualAfter": 1,
+        "uniqueBefore": 6,
+        "uniqueAfter": 6
+      }
+    ]
+  },
+  "catalog": {
+    "seeds": 556,
+    "eligibleCardsBefore": 6889,
+    "eligibleCardsAfter": 6938,
+    "uniqueBefore": 12.172661870503598,
+    "uniqueAfter": 12.257194244604317,
+    "discoveryNoNewBefore": 4,
+    "discoveryNoNewAfter": 4,
+    "duplicateBefore": 121,
+    "duplicateAfter": 123,
+    "identicalReasonBefore": 0,
+    "identicalReasonAfter": 0,
+    "perMode": {
+      "deep": {
+        "base": {
+          "cards": 879,
+          "zero": 43,
+          "full": 120
+        },
+        "after": {
+          "cards": 879,
+          "zero": 43,
+          "full": 120
+        }
+      },
+      "story": {
+        "base": {
+          "cards": 1183,
+          "zero": 132,
+          "full": 359
+        },
+        "after": {
+          "cards": 1183,
+          "zero": 132,
+          "full": 359
+        }
+      },
+      "mood": {
+        "base": {
+          "cards": 1203,
+          "zero": 134,
+          "full": 371
+        },
+        "after": {
+          "cards": 1203,
+          "zero": 134,
+          "full": 371
+        }
+      },
+      "idea": {
+        "base": {
+          "cards": 1087,
+          "zero": 161,
+          "full": 324
+        },
+        "after": {
+          "cards": 1087,
+          "zero": 161,
+          "full": 324
+        }
+      },
+      "visual": {
+        "base": {
+          "cards": 881,
+          "zero": 259,
+          "full": 290
+        },
+        "after": {
+          "cards": 930,
+          "zero": 224,
+          "full": 291
+        }
+      },
+      "discovery": {
+        "base": {
+          "cards": 1656,
+          "zero": 2,
+          "full": 550
+        },
+        "after": {
+          "cards": 1656,
+          "zero": 2,
+          "full": 550
+        }
+      }
+    },
+    "visualLost": [],
+    "newVisualStarts": [
+      "FILM|2009|마더",
+      "ANIME|2024|지. -지구의 운동에 대하여-",
+      "ANIME|2015|충사 -방울 물방울-",
+      "FILM|1981|아가씨 참으세요",
+      "FILM|2017|해리가 세잘을 만났을 때",
+      "FILM|2022|제로 컨택트",
+      "ANIME|2025|극장판 도라에몽: 진구의 그림이야기",
+      "ANIME|2019|인간 실격",
+      "ANIME|2020|극장판 도라에몽: 진구의 신공룡",
+      "ANIME|2011|강철의 연금술사: 미로스의 성스러운 별",
+      "FILM|2017|강철의 연금술사",
+      "TV|2025|에이리언: 어스",
+      "TV|2025|올 허 폴트: 그날의 책임",
+      "MANGA|2017|[고화질] 미드나이트 불새",
+      "FILM|2018|헬 페스트",
+      "ANIME|2026|극장판 도라에몽: 신 진구의 해저비밀성",
+      "FILM|2017|빌로우 허",
+      "FILM|2017|더 하우스 - 인형의 집",
+      "MANGA|2020|카츠라 아키라",
+      "MANGA|2024|파리대왕: 그래픽 노블",
+      "FILM|1950|보물섬",
+      "FILM|2025|브링 허 백",
+      "TV|2021|비하인드 허 아이즈",
+      "FILM|2026|킴 노박의 현기증",
+      "FILM|2018|인형의 집",
+      "TV|2010|강철의 여자",
+      "TV|2014|Secrets from the Sky",
+      "TV|2010|피아니스트",
+      "TV|2014|인형의 집",
+      "FILM|2010|더 폴링",
+      "TV|2019|더 폴리티션",
+      "FILM|2019|마더",
+      "FILM|2015|어 퍼펙트 데이",
+      "ANIME|2026|공각기동대 THE GHOST IN THE SHELL",
+      "TV|2012|From the Sky"
+    ]
+  },
+  "ledger": {
+    "input": 63,
+    "admitted": 46,
+    "holds": [
+      {
+        "file": "i-a.json",
+        "a": "FILM|2025|브링 허 백",
+        "b": "TV|2021|비하인드 허 아이즈",
+        "reason": "independent strict editorial pass missing"
+      },
+      {
+        "file": "i-a.json",
+        "a": "ANIME|2019|인간 실격",
+        "b": "ANIME|2017|보석의 나라",
+        "reason": "independent strict editorial pass missing"
+      },
+      {
+        "file": "i-a.json",
+        "a": "MANGA|2024|파리대왕: 그래픽 노블",
+        "b": "ANIME|1997|모노노케 히메",
+        "reason": "independent strict editorial pass missing"
+      },
+      {
+        "file": "i-a.json",
+        "a": "TV|2025|올 허 폴트: 그날의 책임",
+        "b": "FILM|2016|문라이트",
+        "reason": "independent strict editorial pass missing"
+      },
+      {
+        "file": "i-b.json",
+        "a": "FILM|2015|어 퍼펙트 데이",
+        "b": "FILM|2006|더 폴",
+        "reason": "independent strict editorial pass missing"
+      },
+      {
+        "file": "i-b.json",
+        "a": "FILM|2015|어 퍼펙트 데이",
+        "b": "ANIME|2001|카우보이 비밥: 천국의 문",
+        "reason": "independent strict editorial pass missing"
+      },
+      {
+        "file": "i-b.json",
+        "a": "ANIME|2011|강철의 연금술사: 미로스의 성스러운 별",
+        "b": "ANIME|2009|레드라인",
+        "reason": "independent strict editorial pass missing"
+      },
+      {
+        "file": "i-b.json",
+        "a": "FILM|2018|블러드 페스트",
+        "b": "FILM|2006|판의 미로",
+        "reason": "independent strict editorial pass missing"
+      },
+      {
+        "file": "i-b.json",
+        "a": "FILM|2018|블러드 페스트",
+        "b": "FILM|2018|헬 페스트",
+        "reason": "independent strict editorial pass missing"
+      },
+      {
+        "file": "i-b.json",
+        "a": "FILM|2019|마더",
+        "b": "FILM|2006|칠드런 오브 맨",
+        "reason": "independent strict editorial pass missing"
+      },
+      {
+        "file": "i-c-extra.json",
+        "a": "TV|1956|제인 에어",
+        "b": "FILM|2014|버드맨",
+        "reason": "missing or ambiguous exact edition"
+      },
+      {
+        "file": "i-c.json",
+        "a": "FILM|2018|인형의 집",
+        "b": "ANIME|2001|센과 치히로의 행방불명",
+        "reason": "independent strict editorial pass missing"
+      },
+      {
+        "file": "i-c.json",
+        "a": "MANGA|2020|카츠라 아키라",
+        "b": "ANIME|2016|3학년 D반 유리가면",
+        "reason": "independent strict editorial pass missing"
+      },
+      {
+        "file": "i-c.json",
+        "a": "TV|1956|제인 에어",
+        "b": "FILM|2011|제인 에어",
+        "reason": "independent strict editorial pass missing"
+      },
+      {
+        "file": "i-d.json",
+        "a": "FILM|2026|킴 노박의 현기증",
+        "b": "FILM|2011|U2: From the Sky Down",
+        "reason": "independent strict editorial pass missing"
+      },
+      {
+        "file": "i-d.json",
+        "a": "TV|2010|피아니스트",
+        "b": "FILM|2014|위플래쉬",
+        "reason": "independent strict editorial pass missing"
+      },
+      {
+        "file": "i-d.json",
+        "a": "MANGA|2017|[고화질] 미드나이트 불새",
+        "b": "FILM|2014|위플래쉬",
+        "reason": "independent strict editorial pass missing"
+      }
+    ]
+  },
+  "fixedPanels": {
+    "target": {
+      "fixed": 120,
+      "beforeShown": 0,
+      "afterShown": 48,
+      "identicalRows": 72
+    },
+    "heldout": {
+      "fixed": 39,
+      "beforeShown": 25,
+      "afterShown": 25,
+      "identicalRows": 39
+    }
+  },
+  "ratings": {
+    "v130-i-a-date-only-ratings.json": {
+      "pass": 1,
+      "partial": 0,
+      "fail": 0
+    },
+    "v130-i-a-editorial-ratings.json": {
+      "pass": 10,
+      "partial": 2,
+      "fail": 2
+    },
+    "v130-i-a-extra-remedy-ratings.json": {
+      "pass": 3,
+      "partial": 1,
+      "fail": 0
+    },
+    "v130-i-b-editorial-ratings.json": {
+      "pass": 13,
+      "partial": 6,
+      "fail": 0
+    },
+    "v130-i-b-remedy-ratings.json": {
+      "pass": 4,
+      "partial": 0,
+      "fail": 0
+    },
+    "v130-i-c-editorial-ratings.json": {
+      "pass": 6,
+      "partial": 1,
+      "fail": 2
+    },
+    "v130-i-c-remedy-ratings.json": {
+      "pass": 2,
+      "partial": 0,
+      "fail": 0
+    },
+    "v130-i-d-editorial-ratings.json": {
+      "pass": 5,
+      "partial": 3,
+      "fail": 0
+    },
+    "v130-i-d-extra-ratings.json": {
+      "pass": 1,
+      "partial": 0,
+      "fail": 0
+    },
+    "v130-i-d-firebird-ratings.json": {
+      "pass": 1,
+      "partial": 0,
+      "fail": 0
+    },
+    "v130-i-d-remedy-ratings.json": {
+      "pass": 1,
+      "partial": 0,
+      "fail": 0
+    }
+  },
+  "workerSha256": "dbafefe3b0fb1602dcc88a39129972c370168c9650610f8b33cc78afbecdec4b"
+}

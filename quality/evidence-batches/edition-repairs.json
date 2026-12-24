@@ -1,0 +1,88 @@
+[
+  {
+    "title": "아키라",
+    "year": 1982,
+    "mediaType": "MANGA",
+    "sources": [
+      {
+        "url": "https://kodansha.us/series/akira/",
+        "label": "고단샤 미국 지사 · 만화 연재 및 줄거리",
+        "anchor": "1982년 일본 첫 연재, 폐허 위의 네오도쿄, 초능력을 연구하는 엘리트 집단과 폭주족의 거리."
+      },
+      {
+        "url": "https://kodansha.us/series/akira/volume-1/",
+        "label": "고단샤 · 만화 1권 줄거리",
+        "anchor": "테츠오에게 능력이 생기자 비밀 기관이 그를 추적하고 카네다와의 관계가 달라진다."
+      },
+      {
+        "url": "https://kodansha.us/book/akira-hardcover-collection/akira-hardcover-collection-volume-1/",
+        "label": "고단샤 · 원래 독서 방향을 복원한 만화 단행본",
+        "anchor": "오른쪽에서 왼쪽으로 읽는 일본 원작 판면과 오토모가 손으로 그린 일본어 효과음 lettering."
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "new-ability-exposes-friends",
+        "text": "테츠오에게 초능력이 나타나자 비밀 기관이 그를 쫓으며, 카네다와 오토바이를 타던 일상이 깨진다.",
+        "src": 1,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "escalation-beyond-control",
+        "text": "익숙한 거리에서 깨어난 힘을 소년 자신도 도시의 권력자도 통제하지 못한다는 불안이 커진다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "control-and-risk",
+        "text": "도시를 지키겠다는 조직이 위험을 막기 위해 한 소년을 통제해도 될까?",
+        "src": 1,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "hand-lettered-effects",
+        "text": "오토모가 손으로 그린 효과음 글자가 원작의 오른쪽에서 왼쪽으로 읽는 판면에 그림과 함께 놓인다. 영화판의 움직임을 이 만화에 옮겨 적지 않는다.",
+        "src": 2,
+        "kind": "observed"
+      }
+    }
+  },
+  {
+    "title": "어스탐 경의 임사전언",
+    "year": 2025,
+    "mediaType": "BOOK",
+    "sources": [
+      {
+        "url": "https://goldenbough.minumsa.com/book/3900/",
+        "label": "황금가지 · 원 출판사 책소개와 장별 형식",
+        "anchor": "피습 후 기묘하게 죽지 않은 작가가 용의자를 담은 긴 작품을 쓴다. 재현의 윤리와 검열을 다루며 장 끝에 희곡을 싣는다."
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "witness-through-writing",
+        "text": "살해당하고도 죽지 않은 작가가 용의자를 알리기 위해 장대한 소설 형식의 임사전언을 쓴다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "humour-meets-mystery",
+        "text": "작가의 기이한 처지가 우스꽝스럽게 느껴지는 동안 누가 그를 죽이려 했는지에 대한 의심도 자란다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "representation-and-censorship",
+        "text": "사람을 소설 속에 옮기는 작가의 권한과, 그 작품을 통제하려는 이들의 권한은 어디까지일까?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "play-after-prose",
+        "text": "각 장 끝에 짧은 희곡을 두어 소설 속 사건을 다른 형식으로 다시 보게 한다.",
+        "src": 0,
+        "kind": "observed"
+      }
+    }
+  }
+]

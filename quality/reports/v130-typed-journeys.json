@@ -1,0 +1,294 @@
+{
+  "perMode": {
+    "deep": {
+      "sources": 556,
+      "eligibleCards": 639,
+      "three": 152,
+      "zero": 264,
+      "one": 97,
+      "two": 43,
+      "coreZero": 47,
+      "otherZero": 217,
+      "tiers": {
+        "sourced-facets": 298,
+        "structural": 284,
+        "candidate": 57
+      }
+    },
+    "story": {
+      "sources": 556,
+      "eligibleCards": 1161,
+      "three": 345,
+      "zero": 136,
+      "one": 24,
+      "two": 51,
+      "coreZero": 23,
+      "otherZero": 113,
+      "tiers": {
+        "sourced-facets": 758,
+        "structural": 178,
+        "editorial": 55,
+        "candidate": 170
+      }
+    },
+    "mood": {
+      "sources": 556,
+      "eligibleCards": 1191,
+      "three": 360,
+      "zero": 132,
+      "one": 17,
+      "two": 47,
+      "coreZero": 15,
+      "otherZero": 117,
+      "tiers": {
+        "sourced-facets": 946,
+        "editorial": 20,
+        "structural": 150,
+        "candidate": 75
+      }
+    },
+    "idea": {
+      "sources": 556,
+      "eligibleCards": 1070,
+      "three": 313,
+      "zero": 159,
+      "one": 37,
+      "two": 47,
+      "coreZero": 27,
+      "otherZero": 132,
+      "tiers": {
+        "sourced-facets": 960,
+        "editorial": 24,
+        "structural": 77,
+        "candidate": 9
+      }
+    },
+    "visual": {
+      "sources": 556,
+      "eligibleCards": 884,
+      "three": 291,
+      "zero": 258,
+      "one": 3,
+      "two": 4,
+      "coreZero": 16,
+      "otherZero": 242,
+      "tiers": {
+        "structural": 494,
+        "sourced-facets": 387,
+        "editorial": 3
+      }
+    },
+    "discovery": {
+      "sources": 556,
+      "eligibleCards": 1659,
+      "three": 551,
+      "zero": 1,
+      "one": 2,
+      "two": 2,
+      "coreZero": 0,
+      "otherZero": 1,
+      "tiers": {
+        "sourced-facets": 1043,
+        "candidate": 616
+      }
+    }
+  },
+  "sources": 556,
+  "decks": 3336,
+  "slots": 6604,
+  "distinct": 6532,
+  "canonicalDistinct": 6531,
+  "repeat": 72,
+  "lastReasonIdentical": 0,
+  "discoveryNoNew": 1,
+  "shortDecks": 1324,
+  "noSharedTags": 0,
+  "belowFloor": 0,
+  "missingExplanation": 0,
+  "basis": {
+    "mode": 6507,
+    "scene": 94,
+    "pair": 3
+  },
+  "detailedTraces": [
+    {
+      "title": "신세기 에반게리온",
+      "year": 1995,
+      "trace": [
+        {
+          "tab": "deep",
+          "titles": [
+            "월-E"
+          ],
+          "newCount": 1
+        },
+        {
+          "tab": "story",
+          "titles": [
+            "모브 사이코 100",
+            "소녀혁명 우테나",
+            "핑퐁"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "mood",
+          "titles": [
+            "인간 실격",
+            "문라이트",
+            "인사이드 아웃 2"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "idea",
+          "titles": [
+            "2001 스페이스 오디세이",
+            "남아 있는 나날",
+            "더 폴"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "visual",
+          "titles": [
+            "공각기동대",
+            "천사의 알",
+            "동물농장"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "discovery",
+          "titles": [
+            "Ramona and Her Mother",
+            "Ramona and Her Father",
+            "Everything Everywhere Again Alive"
+          ],
+          "newCount": 3
+        }
+      ]
+    },
+    {
+      "title": "위플래쉬",
+      "year": 2014,
+      "trace": [
+        {
+          "tab": "deep",
+          "titles": [],
+          "newCount": 0
+        },
+        {
+          "tab": "story",
+          "titles": [
+            "블루 자이언트",
+            "치하야후루 상편",
+            "핑퐁"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "mood",
+          "titles": [
+            "유리가면",
+            "인사이드 아웃 2",
+            "치하야후루 하편"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "idea",
+          "titles": [
+            "Doctor Coach and Her Players",
+            "개미지옥에 빠진 크리에이터를 위한 회사생활 안내서",
+            "향수: 파리의 조향사"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "visual",
+          "titles": [
+            "레드라인",
+            "블랙 스완",
+            "버드맨"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "discovery",
+          "titles": [
+            "치하야후루",
+            "카우보이 비밥",
+            "아마데우스"
+          ],
+          "newCount": 3
+        }
+      ]
+    },
+    {
+      "title": "인터스텔라",
+      "year": 2014,
+      "trace": [
+        {
+          "tab": "deep",
+          "titles": [
+            "건버스터"
+          ],
+          "newCount": 1
+        },
+        {
+          "tab": "story",
+          "titles": [
+            "장송의 프리렌",
+            "시간을 달리는 소녀"
+          ],
+          "newCount": 2
+        },
+        {
+          "tab": "mood",
+          "titles": [
+            "빌러비드",
+            "SIGNALIS",
+            "강철의 연금술사: 샴발라를 정복하는 자"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "idea",
+          "titles": [
+            "에브리씽 에브리웨어 올 앳 원스",
+            "어벤져스: 엔드게임",
+            "매트릭스 3: 레볼루션"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "visual",
+          "titles": [
+            "인사이드 아웃",
+            "Kanojo ga Flag wo Oraretara",
+            "인사이드 아웃 2"
+          ],
+          "newCount": 3
+        },
+        {
+          "tab": "discovery",
+          "titles": [
+            "톱을 노려라! 건버스터 극장판",
+            "노르웨이의 숲",
+            "슈타인즈 게이트 극장판 - 부하영역의 데자뷰"
+          ],
+          "newCount": 3
+        }
+      ]
+    }
+  ],
+  "averageUnique": 11.746402877697841,
+  "discoveryNoNewRate": 0.0017985611510791368,
+  "gates": {
+    "unique": false,
+    "discovery": true,
+    "fullTrio": false,
+    "grounded": true
+  }
+}

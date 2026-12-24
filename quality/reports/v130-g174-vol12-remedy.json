@@ -1,0 +1,79 @@
+{
+  "pair": {
+    "a": "MANGA|2011|치하야후루",
+    "b": "FILM|2006|리틀 미스 선샤인",
+    "factA": "도쿄 예선을 통과한 미즈사와 고교 카루타부는 오미 신궁에서 일본 제일을 목표로 강호들의 낯선 전술과 맞닥뜨린다.",
+    "factB": "후버 가족 여섯 명은 일곱 살 올리브의 미인 대회 출전을 돕기 위해 앨버커키에서 캘리포니아까지 함께 이동한다.",
+    "bridge": "개인별 실력이 평가받는 경쟁에 한 사람 이상의 노력이 필요해진다. 치하야의 학교 팀은 각자의 경기로 함께 전국 제패를 노리지만, 올리브의 가족은 직접 참가하는 선수가 아니라 아이의 출전 자체를 가능하게 하는 지원자들이다. 승리를 위해 쌓은 동료에 대한 신뢰와 승패를 넘어 타인의 꿈을 지지하는 관계가 대비된다.",
+    "refsA": [
+      "story",
+      "idea"
+    ],
+    "refsB": [
+      "story",
+      "idea"
+    ],
+    "extraSourcesA": [
+      {
+        "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=14233046",
+        "label": "알라딘 한국어 인쇄 12권 유통 정보",
+        "anchor": "학산문화사 2011-12-12, ISBN 9788925870564"
+      },
+      {
+        "url": "https://kodansha.us/series/chihayafuru/volume-12/",
+        "label": "Kodansha US 12권 출판사 소개",
+        "anchor": "도쿄 예선 통과, 전국대회 오미 신궁, 미즈사와의 목표와 상대의 기존 틀을 깨는 전술"
+      }
+    ]
+  },
+  "overrides": [
+    {
+      "edition": "MANGA|2011|치하야후루",
+      "facet": "story",
+      "kind": "observed",
+      "text": "도쿄 지역 예선을 통과한 미즈사와 고교 카루타부와 호쿠오 학원은 오미 신궁으로 전국대회의 무대를 옮긴다. 치하야 일행은 낯선 전술과 뛰어난 선수층을 갖춘 강호들을 상대로 일본 제일을 목표로 싸우기 시작한다.",
+      "url": "https://www.kodansha.co.jp/comic/products/0000046192",
+      "label": "고단샤 일본 12권 출판사 소개",
+      "anchor": "2011-03-11 출간한 12권 소개. 도쿄 예선을 통과한 두 학교, 오미 신궁, 강호들의 전술과 선수층, 전국 제패의 목표",
+      "supersedesSource": "https://kodansha.us/series/Chihayafuru/volume-1/"
+    },
+    {
+      "edition": "MANGA|2011|치하야후루",
+      "facet": "idea",
+      "kind": "inference",
+      "text": "전국대회에서 강호들의 전술과 압도적인 선수층에 맞서는 치하야의 팀은 자기 자신과 동료를 믿어야 한다. 개인이 상대를 이기는 경기에서 팀 전체의 승리를 만들어 내려면 어떤 책임을 나누어야 할까?",
+      "url": "https://kodansha.us/series/chihayafuru/volume-12/",
+      "label": "Kodansha US 12권 공식 소개",
+      "anchor": "Mizusawa aims to be best in Japan; tenacious team puts in effort; Chihaya and others believe in themselves and friends",
+      "supersedesSource": "https://kodansha.us/series/Chihayafuru/volume-1/"
+    },
+    {
+      "edition": "MANGA|2011|치하야후루",
+      "facet": "mood",
+      "kind": "inference",
+      "text": "도쿄 예선 통과 뒤 전국의 강호들과 낯선 전술을 마주하는 치하야 팀에게는 더 높은 벽에 대한 긴장과 동료를 믿고 싸우는 결연함이 함께 다가온다.",
+      "url": "https://www.kodansha.co.jp/comic/products/0000046192",
+      "label": "고단샤 일본 12권 출판사 소개",
+      "anchor": "전국의 높은 벽과 상대의 전술, 스스로와 동료를 믿고 시작하는 싸움",
+      "supersedesSource": "https://kodansha.us/series/Chihayafuru/volume-1/"
+    }
+  ],
+  "identity": {
+    "catalogId": "googlebooks:oMIDqAAACAAJ",
+    "editionLabel": "12권",
+    "isbn10": "8925870568",
+    "isbn13": "9788925870564",
+    "publisher": "학산문화사",
+    "date": "2011-12-12",
+    "links": [
+      "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=14233046",
+      "https://www.kodansha.co.jp/comic/products/0000046192",
+      "https://kodansha.us/series/chihayafuru/volume-12/"
+    ]
+  },
+  "retirePair": {
+    "a": "MANGA|2011|치하야후루",
+    "b": "FILM|1984|아마데우스",
+    "reason": "1권 초등학교의 재능 발견에 근거한 비교로 정확판 12권의 서술과 맞지 않는다."
+  }
+}

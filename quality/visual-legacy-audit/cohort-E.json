@@ -1,0 +1,5968 @@
+[
+  {
+    "id": "9a2908b6d75840bb",
+    "pairKey": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE~~ANIME|2020|진격의 거인 ~크로니클~",
+    "a": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+    "b": "ANIME|2020|진격의 거인 ~크로니클~",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:62070",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "recut",
+          "text": "기존 극장 공개 4편을 각각 두 편의 TV 에피소드로 나누고 후속 극장판과 연결되는 새 에피소드 두 편을 더한다.",
+          "source": {
+            "url": "https://production-ig.co.jp/works/kokaku-a",
+            "label": "Production I.G 공식 작품 소개",
+            "anchor": "기존 ARISE 4편을 각 전후편으로 재편집하고 신극장판에 이어지는 완전 신작 2화를 추가. 젊은 모토코의 부대 창설 과정."
+          }
+        },
+        "batch": "anime-films-series.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:714194",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "recut",
+          "text": "TV 시즌 1~3의 59개 에피소드를 한 편의 영화로 압축해 재배열한다.",
+          "source": {
+            "url": "https://aot-portal.com/animation/movie-chronicle/",
+            "label": "진격의 거인 공식 포털",
+            "anchor": "2020년 7월 개봉, 시즌 1~3 총 59화를 단일 영화로 재편집."
+          }
+        },
+        "batch": "anime-films-series.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 388,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|2020|진격의 거인 ~크로니클~",
+        "target": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+        "tier": "sourced-facets",
+        "method": null,
+        "reason": "이미 만들어진 에피소드나 영상 조각을 다시 골라 이어 붙여 시간과 관람 리듬을 재구성합니다. 〈진격의 거인 ~크로니클~〉: TV 시즌 1~3의 59개 에피소드를 한 편의 영화로 압축해 재배열한다. 〈공각기동대 ARISE ALTERNATIVE ARCHITECTURE〉: 기존 극장 공개 4편을 각각 두 편의 TV 에피소드로 나누고 후속 극장판과 연결되는 새 에피소드 두 편을 더한다.",
+        "citations": [
+          {
+            "edition": "ANIME|2020|진격의 거인 ~크로니클~",
+            "source": "https://aot-portal.com/animation/movie-chronicle/",
+            "label": "진격의 거인 공식 포털",
+            "kind": "observed"
+          },
+          {
+            "edition": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+            "source": "https://production-ig.co.jp/works/kokaku-a",
+            "label": "Production I.G 공식 작품 소개",
+            "kind": "observed"
+          }
+        ],
+        "hasBilateralForm": false
+      },
+      {
+        "row": 392,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+        "target": "ANIME|2020|진격의 거인 ~크로니클~",
+        "tier": "sourced-facets",
+        "method": null,
+        "reason": "이미 만들어진 에피소드나 영상 조각을 다시 골라 이어 붙여 시간과 관람 리듬을 재구성합니다. 〈공각기동대 ARISE ALTERNATIVE ARCHITECTURE〉: 기존 극장 공개 4편을 각각 두 편의 TV 에피소드로 나누고 후속 극장판과 연결되는 새 에피소드 두 편을 더한다. 〈진격의 거인 ~크로니클~〉: TV 시즌 1~3의 59개 에피소드를 한 편의 영화로 압축해 재배열한다.",
+        "citations": [
+          {
+            "edition": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+            "source": "https://production-ig.co.jp/works/kokaku-a",
+            "label": "Production I.G 공식 작품 소개",
+            "kind": "observed"
+          },
+          {
+            "edition": "ANIME|2020|진격의 거인 ~크로니클~",
+            "source": "https://aot-portal.com/animation/movie-chronicle/",
+            "label": "진격의 거인 공식 포털",
+            "kind": "observed"
+          }
+        ],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 2,
+      "total": 2,
+      "noCitation": 0
+    }
+  },
+  {
+    "id": "17b08aa2ebeda07b",
+    "pairKey": "ANIME|2001|센과 치히로의 행방불명~~ANIME|2006|데스노트",
+    "a": "ANIME|2001|센과 치히로의 행방불명",
+    "b": "ANIME|2006|데스노트",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-scale",
+          "text": "과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 3",
+            "anchor": "거리의 양쪽 건물과 작은 인물 세 명"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anime:데스노트:2006",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "foreground-human-background-shinigami",
+          "text": "2화의 대표 장면은 팔을 머리 뒤로 올리고 앉은 라이토를 앞에 두고 그 어깨 너머에 웃는 사신을 둔다. 두 표정이 한 화면 안에서 대비된다.",
+          "source": {
+            "url": "https://www.netflix.com/jp/title/70204970",
+            "label": "넷플릭스 · 2006년 애니메이션 회차 목록과 1·2화 장면 이미지",
+            "anchor": "1화 이미지에서 라이토는 고개를 숙여 손에 기대고 얼굴 상당 부분이 그늘에 잠긴다. 2화 이미지는 머리 뒤로 팔을 든 라이토와 그 뒤에서 웃는 사신을 앞뒤로 배치한다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 240,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|2006|데스노트",
+        "target": "ANIME|2001|센과 치히로의 행방불명",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈데스노트〉: 인물 대립을 붉은색과 푸른색으로 대비시키는 이미지. 〈센과 치히로의 행방불명〉: 붉은 목욕탕과 푸른 물 위의 열차 풍경을 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      },
+      {
+        "row": 730,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2001|센과 치히로의 행방불명",
+        "target": "ANIME|2006|데스노트",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈센과 치히로의 행방불명〉: 붉은 목욕탕과 푸른 물 위의 열차 풍경을 대비. 〈데스노트〉: 인물 대립을 붉은색과 푸른색으로 대비시키는 이미지.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 2,
+      "noCitation": 2
+    }
+  },
+  {
+    "id": "7995e431c6fadde8",
+    "pairKey": "ANIME|2006|파프리카~~BOOK|1967|백년의 고독",
+    "a": "ANIME|2006|파프리카",
+    "b": "BOOK|1967|백년의 고독",
+    "providerA": [
+      {
+        "providerId": "anime:파프리카:2006",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "composition",
+          "text": "버려진 물건들과 잊힌 종교적 상징을 한데 모아 움직이는 꿈속 행렬을 만든다.",
+          "source": {
+            "url": "https://screenanarchy.com/2006/10/paprika-interview-with-satoshi-kon.html",
+            "label": "곤 사토시 감독 직접 인터뷰 번역",
+            "anchor": "꿈의 시각화 문답: 버려진 물건, 잊힌 종교 상징을 행렬로 묶은 선택과 3D 기법 실험 설명."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:L8rcswEACAAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "nonlinear-chronicle",
+          "text": "아우렐리아노 대령이 먼 훗날 겪을 순간에서 어린 시절의 기억으로 바로 옮겨 가는 도입으로 서로 다른 시간대를 겹쳐 놓는다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/865853/cien-anos-de-soledad-edicion-deluxe-limitada-centenario--one-hundred-years-of-solitude-centennial-limited-deluxe-edition-by-gabriel-garcia-marquez/",
+            "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+            "anchor": "공식 원작 개시 문장: 아우렐리아노 대령의 먼 과거 회상"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 22,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1967|백년의 고독",
+        "target": "ANIME|2006|파프리카",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈백년의 고독〉: 맑은 강과 희고 큰 돌이 놓인 마콘도 초입의 공간 묘사. 〈파프리카〉: 영화 화면과 꿈속의 공간을 경계 없이 통과하는 전환.",
+        "citations": [],
+        "hasBilateralForm": false
+      },
+      {
+        "row": 188,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2006|파프리카",
+        "target": "BOOK|1967|백년의 고독",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈파프리카〉: 행진의 강렬한 원색과 현실 실내의 차분한 색조. 〈백년의 고독〉: 공중을 가득 채우는 노란 꽃의 문장 이미지.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 2,
+      "noCitation": 2
+    }
+  },
+  {
+    "id": "238c7cd45179183e",
+    "pairKey": "ANIME|2012|마법소녀 마도카☆마기카 [전편] 시작의 이야기~~ANIME|2026|타코피의 원죄 -고마워, 또 만나-",
+    "a": "ANIME|2012|마법소녀 마도카☆마기카 [전편] 시작의 이야기",
+    "b": "ANIME|2026|타코피의 원죄 -고마워, 또 만나-",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:152042",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "recut",
+          "text": "TV판 초반부를 장편으로 재구성하고 새로 제작한 컷을 포함한 전후편의 첫 작품이다.",
+          "source": {
+            "url": "https://online.aniplex.co.jp/itemVaBhWPnG.html",
+            "label": "애니플렉스 공식 판매",
+            "anchor": "TV 전 12화를 재편집하고 새 컷을 더한 극장판 전후편."
+          }
+        },
+        "batch": "anime-films-series.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:1700953",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "recut",
+          "text": "TV 애니메이션 전 6화를 극장용으로 다시 편집하고 새 장면을 추가한다.",
+          "source": {
+            "url": "https://www.tbs.co.jp/anime/takopi_project/news/news20260818.html",
+            "label": "TBS 영화 개봉 발표",
+            "anchor": "전 6화의 재편집과 새로운 장면 추가, 2026년 11월 27일 개봉."
+          }
+        },
+        "batch": "anime-films-series.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 516,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2012|마법소녀 마도카☆마기카 [전편] 시작의 이야기",
+        "target": "ANIME|2026|타코피의 원죄 -고마워, 또 만나-",
+        "tier": "sourced-facets",
+        "method": null,
+        "reason": "이미 만들어진 에피소드나 영상 조각을 다시 골라 이어 붙여 시간과 관람 리듬을 재구성합니다. 〈마법소녀 마도카☆마기카 [전편] 시작의 이야기〉: TV판 초반부를 장편으로 재구성하고 새로 제작한 컷을 포함한 전후편의 첫 작품이다. 〈타코피의 원죄 -고마워, 또 만나-〉: TV 애니메이션 전 6화를 극장용으로 다시 편집하고 새 장면을 추가한다.",
+        "citations": [
+          {
+            "edition": "ANIME|2012|마법소녀 마도카☆마기카 [전편] 시작의 이야기",
+            "source": "https://online.aniplex.co.jp/itemVaBhWPnG.html",
+            "label": "애니플렉스 공식 판매",
+            "kind": "observed"
+          },
+          {
+            "edition": "ANIME|2026|타코피의 원죄 -고마워, 또 만나-",
+            "source": "https://www.tbs.co.jp/anime/takopi_project/news/news20260818.html",
+            "label": "TBS 영화 개봉 발표",
+            "kind": "observed"
+          }
+        ],
+        "hasBilateralForm": false
+      },
+      {
+        "row": 682,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|2026|타코피의 원죄 -고마워, 또 만나-",
+        "target": "ANIME|2012|마법소녀 마도카☆마기카 [전편] 시작의 이야기",
+        "tier": "sourced-facets",
+        "method": null,
+        "reason": "이미 만들어진 에피소드나 영상 조각을 다시 골라 이어 붙여 시간과 관람 리듬을 재구성합니다. 〈타코피의 원죄 -고마워, 또 만나-〉: TV 애니메이션 전 6화를 극장용으로 다시 편집하고 새 장면을 추가한다. 〈마법소녀 마도카☆마기카 [전편] 시작의 이야기〉: TV판 초반부를 장편으로 재구성하고 새로 제작한 컷을 포함한 전후편의 첫 작품이다.",
+        "citations": [
+          {
+            "edition": "ANIME|2026|타코피의 원죄 -고마워, 또 만나-",
+            "source": "https://www.tbs.co.jp/anime/takopi_project/news/news20260818.html",
+            "label": "TBS 영화 개봉 발표",
+            "kind": "observed"
+          },
+          {
+            "edition": "ANIME|2012|마법소녀 마도카☆마기카 [전편] 시작의 이야기",
+            "source": "https://online.aniplex.co.jp/itemVaBhWPnG.html",
+            "label": "애니플렉스 공식 판매",
+            "kind": "observed"
+          }
+        ],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 2,
+      "noCitation": 0
+    }
+  },
+  {
+    "id": "4c26701172385f58",
+    "pairKey": "ANIME|1979|도라에몽~~ANIME|2011|마법소녀 마도카 마기카",
+    "a": "ANIME|1979|도라에몽",
+    "b": "ANIME|2011|마법소녀 마도카 마기카",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:57911",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anime:마법소녀마도카마기카:2011",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "contrasting-motion-vocabularies",
+          "text": "이누카레는 마녀와 사역마가 다른 인물들과 확연히 다르게 움직이도록 설계했다. 낯선 존재임을 생김새뿐 아니라 움직임으로도 구분한다.",
+          "source": {
+            "url": "https://note.com/madoka_magica/n/na9738d2c8ac5?hl=en",
+            "label": "공식 TV판 가이드북 · 극단 이누카레 인터뷰 재록",
+            "anchor": "연출진은 마녀와 사역마의 움직임이 다른 등장인물의 움직임과 두드러지게 다르도록 했다고 설명한다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 425,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|1979|도라에몽",
+        "target": "ANIME|2011|마법소녀 마도카 마기카",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈도라에몽〉: 둥근 인물 윤곽과 단순한 기하학적 도구 형태. 〈마법소녀 마도카 마기카〉: 일상 캐릭터의 매끈한 선과 결계의 불규칙한 윤곽 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "9d4ef91acb03681e",
+    "pairKey": "ANIME|1986|천공의 성 라퓨타~~ANIME|2006|시간을 달리는 소녀",
+    "a": "ANIME|1986|천공의 성 라퓨타",
+    "b": "ANIME|2006|시간을 달리는 소녀",
+    "providerA": [
+      {
+        "providerId": "anilist:513",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "object-closeup",
+          "text": "암석 바닥을 뒤로 두고 두 손에 들린 계란 프라이 토스트만 화면 중앙에 크게 잡아 여행의 물질적 감각을 드러낸다.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/laputa015.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 15",
+            "anchor": "두 손 위에 놓인 계란 프라이 토스트와 배경의 돌"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:14069",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "line",
+          "text": "마코토의 얼굴에 장식적인 선과 복잡한 면을 줄여 어린아이와 어른 사이를 오가는 표정의 미세한 변화를 자유롭게 그릴 수 있도록 했다.",
+          "source": {
+            "url": "https://www.awn.com/animationworld/girl-who-leapt-through-time-interview-director-mamoru-hosoda",
+            "label": "호소다 마모루 감독 직접 인터뷰",
+            "anchor": "마코토 캐릭터 디자인 문답: 17세의 어린 면과 성숙한 면을 표현하기 위해 장식적 얼굴 대신 단순한 설계로 다양한 표정 변화에 집중."
+          }
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 924,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|1986|천공의 성 라퓨타",
+        "target": "ANIME|2006|시간을 달리는 소녀",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈천공의 성 라퓨타〉: 푸른 하늘색과 녹색 폐허의 대조. 〈시간을 달리는 소녀〉: 여름의 푸른 하늘과 선명한 녹색.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "83a476e974ae9030",
+    "pairKey": "ANIME|1989|마녀 배달부 키키~~ANIME|2001|센과 치히로의 행방불명",
+    "a": "ANIME|1989|마녀 배달부 키키",
+    "b": "ANIME|2001|센과 치히로의 행방불명",
+    "providerA": [
+      {
+        "providerId": "anilist:512",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "everyday-fantasy",
+          "text": "경찰과 키키를 길거리 벽 앞에 높이 차이를 두고 배치하고 키키의 커다란 빗자루만 비현실적 소품으로 강조한다.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/majo015.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 15",
+            "anchor": "빗자루를 들고 경찰 앞에 선 작은 소녀"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-scale",
+          "text": "과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 3",
+            "anchor": "거리의 양쪽 건물과 작은 인물 세 명"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 719,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|1989|마녀 배달부 키키",
+        "target": "ANIME|2001|센과 치히로의 행방불명",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈마녀 배달부 키키〉: 푸른 바다와 붉은 도시 지붕의 따뜻한 색조. 〈센과 치히로의 행방불명〉: 붉은 목욕탕과 푸른 물 위의 열차 풍경을 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "3737a8e7adf88d09",
+    "pairKey": "ANIME|1995|공각기동대~~ANIME|2017|보석의 나라",
+    "a": "ANIME|1995|공각기동대",
+    "b": "ANIME|2017|보석의 나라",
+    "providerA": [
+      {
+        "providerId": "anime:공각기동대:1995",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "texture",
+          "text": "도시의 빗줄기는 셀 표면에 난 흠집과 필터를 이용해 만들고, 배경 간판의 글자와 디자인을 출력해 붙여 아날로그 화면 안에 합성했다.",
+          "source": {
+            "url": "https://theghostintheshell.jp/feature/interview02_3",
+            "label": "공각기동대 공식 오시이 마모루 감독 인터뷰 #03",
+            "anchor": "제작비와 시간에 관한 문답: 간판은 컴퓨터 출력물을 붙이고 비는 셀 흠집과 필터로 처리했음을 직접 설명."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anime:보석의나라:2017",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "simulated-crystalline-hair",
+          "text": "포스의 머리카락은 완전히 투명한 물체로 두지 않았다. 굴절·반사용 모델과 하이라이트를 조합해 머리 안쪽이 훤히 보이지 않아도 보석처럼 빛나게 했다.",
+          "source": {
+            "url": "https://cgworld.jp/feature/201710-cgw231T2-houseki-3.html",
+            "label": "CGWORLD · 오렌지의 CG 제작진이 제시한 포스 머리카락 제작 자료·발언",
+            "anchor": "속이 전부 비치지 않되 투명해 보이도록 굴절·반사용 모델과 색을 조절하고, 하이라이트 소재를 더했다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 231,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|2017|보석의 나라",
+        "target": "ANIME|1995|공각기동대",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈보석의 나라〉: 밝은 풀밭과 반투명 보석 색의 대비. 〈공각기동대〉: 차가운 푸른빛과 습한 도시의 탁한 색조.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "d67a2739732f930d",
+    "pairKey": "ANIME|1995|신세기 에반게리온~~ANIME|1998|Kareshi Kanojo no Jijou",
+    "a": "ANIME|1995|신세기 에반게리온",
+    "b": "ANIME|1998|Kareshi Kanojo no Jijou",
+    "providerA": [
+      {
+        "providerId": "anime:신세기에반게리온:1995",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "sketch-instead-of-painted-cels",
+          "text": "1995년 시작한 TV판은 후반부 인물을 매끈하게 채색한 셀로만 보여 주지 않는다. 선과 미완성처럼 보이는 스케치 자체도 인물의 상태를 표현하는 화면으로 쓴다.",
+          "source": {
+            "url": "https://gwern.net/doc/anime/eva/tv/1996-newtype-anno-interview",
+            "label": "Newtype 1996년 6월 안노 히데아키 인터뷰 (영문 번역 보관본)",
+            "anchor": "1995년 시작한 TV판에 관한 직접 인터뷰. 완성된 셀 이외에 스케치로도 인물을 표현할 수 있다는 연출 의도와 16화의 선에 관한 발언. 극장판이나 리빌드에 대한 주장이 아님."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:145",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 652,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|1998|Kareshi Kanojo no Jijou",
+        "target": "ANIME|1995|신세기 에반게리온",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈Kareshi Kanojo no Jijou〉: 정지 화면과 빠른 독백을 맞물려 편집. 〈신세기 에반게리온〉: 정지 화면의 시간을 과감하게 길게 유지하는 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "e5240f3de9f56447",
+    "pairKey": "ANIME|1995|신세기 에반게리온~~BOOK|1919|데미안",
+    "a": "ANIME|1995|신세기 에반게리온",
+    "b": "BOOK|1919|데미안",
+    "providerA": [
+      {
+        "providerId": "anime:신세기에반게리온:1995",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "sketch-instead-of-painted-cels",
+          "text": "1995년 시작한 TV판은 후반부 인물을 매끈하게 채색한 셀로만 보여 주지 않는다. 선과 미완성처럼 보이는 스케치 자체도 인물의 상태를 표현하는 화면으로 쓴다.",
+          "source": {
+            "url": "https://gwern.net/doc/anime/eva/tv/1996-newtype-anno-interview",
+            "label": "Newtype 1996년 6월 안노 히데아키 인터뷰 (영문 번역 보관본)",
+            "anchor": "1995년 시작한 TV판에 관한 직접 인터뷰. 완성된 셀 이외에 스케치로도 인물을 표현할 수 있다는 연출 의도와 16화의 선에 관한 발언. 극장판이나 리빌드에 대한 주장이 아님."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "openlibrary:/works/OL30457295W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "first-person-voice",
+          "text": "싱클레어 자신의 교육과 성장을 그의 시점으로 이야기하면서도 그에게 새로운 질문을 던지는 또래 데미안을 제목에 내세운다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/299804/demian-by-hermann-hesse-foreword-by-james-franco-introduction-by-ralph-freedman-translated-by-damion-searls/9780143106784/readers-guide/",
+            "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+            "anchor": "크로머의 협박, 데미안과 싱클레어의 만남, 싱클레어의 시점과 교육에 관한 독서 가이드"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 61,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1919|데미안",
+        "target": "ANIME|1995|신세기 에반게리온",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈데미안〉: 알에서 나오는 새의 그림을 편지와 문장 속 이미지로 서술. 〈신세기 에반게리온〉: 인물을 엘리베이터 양끝에 놓는 고정 구도.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "530f558221cd7c01",
+    "pairKey": "ANIME|1997|모노노케 히메~~ANIME|2002|하이바네 연맹",
+    "a": "ANIME|1997|모노노케 히메",
+    "b": "ANIME|2002|하이바네 연맹",
+    "providerA": [
+      {
+        "providerId": "anilist:164",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "color-emphasis",
+          "text": "검고 푸른 숲 배경 한가운데에 붉고 흰 가면과 흰 털 장식을 한 산을 배치해 인물의 몸짓을 강조한다.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/mononoke015.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 15",
+            "anchor": "어두운 숲 배경에서 붉고 흰 가면이 강조된 산"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anime:하이바네연맹:2002",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "halo-and-hair-silhouette",
+          "text": "라카의 머리카락은 둥근 고리에 끌려 올라가는 것처럼 삐쳐 있다. 빛고리가 인물의 윤곽까지 바꾸는 디자인이다.",
+          "source": {
+            "url": "https://www.nbcuni.co.jp/rondorobe/anime/haibane/about/rakka.html",
+            "label": "NBC유니버설 · 공식 캐릭터 사전 라카",
+            "anchor": "라카의 이름은 추락하는 꿈에서 왔으며, 머리카락은 머리 위의 고리에 끌리는 것처럼 위로 뻗쳐 있다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 201,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|2002|하이바네 연맹",
+        "target": "ANIME|1997|모노노케 히메",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈하이바네 연맹〉: 세피아에 가까운 차분한 도시 색조. 〈모노노케 히메〉: 숲의 녹색과 제철 마을의 주황색 불빛을 구분.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "95722e353af2e809",
+    "pairKey": "ANIME|1997|모노노케 히메~~ANIME|2004|하울의 움직이는 성",
+    "a": "ANIME|1997|모노노케 히메",
+    "b": "ANIME|2004|하울의 움직이는 성",
+    "providerA": [
+      {
+        "providerId": "anilist:164",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "color-emphasis",
+          "text": "검고 푸른 숲 배경 한가운데에 붉고 흰 가면과 흰 털 장식을 한 산을 배치해 인물의 몸짓을 강조한다.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/mononoke015.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 15",
+            "anchor": "어두운 숲 배경에서 붉고 흰 가면이 강조된 산"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:431",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "color-emphasis",
+          "text": "어두운 벽난로와 갈색 실내를 배경으로 하울의 분홍색 마름모 옷과 주황색 불꽃 얼굴을 두드러지게 배치한 화면.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/howl015.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 15",
+            "anchor": "노인이 된 소피와 분홍 마름모 무늬 옷을 입은 하울, 불꽃 얼굴"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 743,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|2004|하울의 움직이는 성",
+        "target": "ANIME|1997|모노노케 히메",
+        "tier": "sourced-facets",
+        "method": null,
+        "reason": "어두운 배경 가운데에 특정 색의 옷이나 소품을 둬 인물이 어디에 있는지 먼저 보이게 합니다. 〈하울의 움직이는 성〉: 어두운 벽난로와 갈색 실내를 배경으로 하울의 분홍색 마름모 옷과 주황색 불꽃 얼굴을 두드러지게 배치한 화면. 〈모노노케 히메〉: 검고 푸른 숲 배경 한가운데에 붉고 흰 가면과 흰 털 장식을 한 산을 배치해 인물의 몸짓을 강조한다.",
+        "citations": [
+          {
+            "edition": "ANIME|2004|하울의 움직이는 성",
+            "source": "https://www.ghibli.jp/gallery/howl015.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 15",
+            "kind": "observed"
+          },
+          {
+            "edition": "ANIME|1997|모노노케 히메",
+            "source": "https://www.ghibli.jp/gallery/mononoke015.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 15",
+            "kind": "observed"
+          }
+        ],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 0
+    }
+  },
+  {
+    "id": "68102dabfea14f3e",
+    "pairKey": "ANIME|1997|소녀혁명 우테나~~BOOK|1890|도리언 그레이의 초상",
+    "a": "ANIME|1997|소녀혁명 우테나",
+    "b": "BOOK|1890|도리언 그레이의 초상",
+    "providerA": [
+      {
+        "providerId": "anime:소녀혁명우테나:1997",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "impossible-duelling-stage",
+          "text": "첫 결투장은 하늘에 떠 있는 성 아래 놓인다. 학원의 학생들이 겨루는 자리를 일상의 건물과 다른 공간으로 그린다.",
+          "source": {
+            "url": "https://www.youtube.com/watch?v=bYIeiV6LDs0",
+            "label": "KING AMUSEMENT CREATIVE · 1997년 TV판 1화 공식 공개·본문 소개",
+            "anchor": "왕자가 되고 싶은 우테나, 장미의 신부 안시, 학생회 결투자들의 장미 문장 반지, 결투장 상공에 떠 있는 성."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "symbolic-portrait",
+          "text": "바질이 그린 초상화가 도리언의 외적 아름다움과 내면의 변화를 대비시키는 중심 사물이다.",
+          "source": {
+            "url": "https://minumsa.minumsa.com/book/21973/?view=reader",
+            "label": "민음사 1890 리핀콧 판본 계열 소개",
+            "anchor": "1891년 결정판과 1890년 월간 리핀콧 판본을 구분. 바질의 초상화, 아름다움과 덧없는 젊음을 깨닫는 도리언, 해리 경의 쾌락주의."
+          }
+        },
+        "batch": "books-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 827,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1890|도리언 그레이의 초상",
+        "target": "ANIME|1997|소녀혁명 우테나",
+        "tier": "structural",
+        "method": null,
+        "reason": "이미지의 반복 · 〈도리언 그레이의 초상〉: 동일한 초상화의 표면 변화를 반복 묘사. 〈소녀혁명 우테나〉: 결투장 계단을 오르는 동일 화면의 반복.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "6a409ef81e502111",
+    "pairKey": "ANIME|1997|퍼펙트 블루~~BOOK|1948|설국",
+    "a": "ANIME|1997|퍼펙트 블루",
+    "b": "BOOK|1948|설국",
+    "providerA": [
+      {
+        "providerId": "anime:퍼펙트블루:1997",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "nested-performance",
+          "text": "극중 드라마 속 역할과 미마의 현실, 환상·사이버 공간을 서로 뒤섞는 극중극 구성으로 두 층위의 경계를 흐린다.",
+          "source": {
+            "url": "https://gkids.com/films/perfect-blue/",
+            "label": "GKIDS 공식 배급작 소개",
+            "anchor": "아이돌 미마의 배우 전향, 스토커와 살인 사건, 극중극과 현실·환상·사이버 공간의 혼합"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:FG98DwAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-image",
+          "text": "눈이 모든 표면을 덮는 외진 산간 온천 마을이 인물들의 관계를 감싸는 구체적이고 지속적인 공간 이미지로 제시된다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/90459/snow-country-by-yasunari-kawabata/",
+            "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+            "anchor": "눈으로 덮인 온천 마을의 시마무라와 고마코, desolate beauty와 wasted love라는 소개"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 37,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1948|설국",
+        "target": "ANIME|1997|퍼펙트 블루",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈설국〉: 열차 차창의 반사와 바깥 풍경을 하나의 문장 이미지에 겹침. 〈퍼펙트 블루〉: 창문과 거울의 반사로 인물 형상을 중첩.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "69456121c3ec0e60",
+    "pairKey": "ANIME|1998|Serial Experiments Lain~~BOOK|1932|멋진 신세계",
+    "a": "ANIME|1998|Serial Experiments Lain",
+    "b": "BOOK|1932|멋진 신세계",
+    "providerA": [
+      {
+        "providerId": "anime:serialexperimentslain:1998",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "openlibrary:/works/OL64365W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "institutional-worldbuilding",
+          "text": "첫 장에서 학생들이 배양·조건화 센터를 견학하는 과정으로 독자에게 세계국의 질서를 한 단계씩 보여 준다.",
+          "source": {
+            "url": "https://www.fadedpage.com/books/20160545/html.php",
+            "label": "Faded Page 1932 초판 원문",
+            "anchor": "Chatto & Windus 1932 판. 제1장 배양 및 조건화 센터, 국가의 구호, 학생의 견학을 통한 사회 관습 학습. 뒤이어 세계국과 보호구역의 충돌."
+          }
+        },
+        "batch": "books-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 49,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1932|멋진 신세계",
+        "target": "ANIME|1998|Serial Experiments Lain",
+        "tier": "structural",
+        "method": null,
+        "reason": "빛과 그림자의 배치 · 〈멋진 신세계〉: 인공 부화 설비의 차갑고 밝은 작업실과 붉은 빛의 보존실 묘사. 〈Serial Experiments Lain〉: 하얗게 날아간 거리와 검붉은 그림자의 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "cf7b8016f1ddc21e",
+    "pairKey": "ANIME|1998|Serial Experiments Lain~~BOOK|2021|클라라와 태양",
+    "a": "ANIME|1998|Serial Experiments Lain",
+    "b": "BOOK|2021|클라라와 태양",
+    "providerA": [
+      {
+        "providerId": "anime:serialexperimentslain:1998",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:SFgmEAAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "nonhuman-viewpoint",
+          "text": "인공 친구인 클라라의 관찰을 서술의 출발점으로 삼아 매장과 거리의 인간 행동을 비인간 화자의 시각에서 제한적으로 제시한다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/653825/klara-and-the-sun-a-gma-book-club-pick-by-kazuo-ishiguro/9780593311295/",
+            "label": "출판사 원작 소개",
+            "anchor": "출판사 원작 책 소개 220–224행: 매장의 관찰자 클라라가 선택되기를 희망하며 인간의 약속을 과신하지 말라는 경고를 받음"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 7,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|2021|클라라와 태양",
+        "target": "ANIME|1998|Serial Experiments Lain",
+        "tier": "structural",
+        "method": null,
+        "reason": "빛과 그림자의 배치 · 〈클라라와 태양〉: 진열창 안쪽에 드는 햇빛의 위치와 밝기 변화를 관찰하는 묘사. 〈Serial Experiments Lain〉: 하얗게 날아간 거리와 검붉은 그림자의 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "532feb56603515ef",
+    "pairKey": "ANIME|1998|마스터 키튼~~ANIME|2023|플루토",
+    "a": "ANIME|1998|마스터 키튼",
+    "b": "ANIME|2023|플루토",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:34674",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anime:플루토:2023",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "character-acting-in-model-sheets",
+          "text": "설정표에서 키를 맞추느라 똑바로 서 있는 인물까지 자세를 다듬었다. 우라사와는 어떤 등은 더 굽히고, 어떤 얼굴은 덜 험하게 해 달라고 주문했다.",
+          "source": {
+            "url": "https://www.gigazine.net/gsc_news/en/20231026-pluto-naoki-urasawa-interview",
+            "label": "GIGAZINE · 애니메이션 감수에 직접 관여한 우라사와 나오키 인터뷰",
+            "anchor": "캐릭터 설정용 신장 비교표에서 곧게 서 있는 자세를 인물에 맞게 굽히거나, 지나치게 굳은 얼굴을 조정해 달라고 한 사례를 말한다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 416,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|1998|마스터 키튼",
+        "target": "ANIME|2023|플루토",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈마스터 키튼〉: 사물 단서의 근접 그림과 인물 반응을 교차 제시. 〈플루토〉: 근접한 기계 부품과 인물 얼굴을 맞붙이는 화면.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "ff8928f95d424ce4",
+    "pairKey": "ANIME|2001|센과 치히로의 행방불명~~ANIME|2003|도쿄 갓파더즈",
+    "a": "ANIME|2001|센과 치히로의 행방불명",
+    "b": "ANIME|2003|도쿄 갓파더즈",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-scale",
+          "text": "과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 3",
+            "anchor": "거리의 양쪽 건물과 작은 인물 세 명"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:759",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "score-contrast",
+          "text": "사회에서 소외된 인물들의 부모 찾기 여정에 스즈키 케이이치의 경쾌하고 익살스러운 음악을 결합한다.",
+          "source": {
+            "url": "https://store.gkids.com/collections/gkids-collection/products/tokyo-godfathers",
+            "label": "GKIDS 공식 배급판 소개",
+            "anchor": "2003년작, 버려진 아기를 찾은 세 명이 아기 부모의 행방을 추적, 스즈키 케이이치의 경쾌한 음악"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 347,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|2003|도쿄 갓파더즈",
+        "target": "ANIME|2001|센과 치히로의 행방불명",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈도쿄 갓파더즈〉: 밤거리의 푸른빛과 따뜻한 크리스마스 조명. 〈센과 치히로의 행방불명〉: 붉은 목욕탕과 푸른 물 위의 열차 풍경을 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "c1f98cf565c812b0",
+    "pairKey": "ANIME|2001|센과 치히로의 행방불명~~BOOK|1865|이상한 나라의 앨리스",
+    "a": "ANIME|2001|센과 치히로의 행방불명",
+    "b": "BOOK|1865|이상한 나라의 앨리스",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-scale",
+          "text": "과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 3",
+            "anchor": "거리의 양쪽 건물과 작은 인물 세 명"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "scale-reversal",
+          "text": "작은 문과 높은 탁자, 좁은 방에 비해 몸의 크기가 반복해서 변한다. 글로 기술된 크기의 대비가 새로운 장애물을 번갈아 만들어 낸다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/11/pg11-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Chapter I, 61–77행: 작은 문, 병, 몸의 크기, 열쇠; Chapter IV, 265–268행: 다른 병과 반대의 크기 변화"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 881,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1865|이상한 나라의 앨리스",
+        "target": "ANIME|2001|센과 치히로의 행방불명",
+        "tier": "sourced-facets",
+        "method": null,
+        "reason": "인물과 환경의 크기를 한 화면에서 대비해, 장소를 장식이 아닌 행동의 조건으로 만듭니다. 〈이상한 나라의 앨리스〉: 작은 문과 높은 탁자, 좁은 방에 비해 몸의 크기가 반복해서 변한다. 글로 기술된 크기의 대비가 새로운 장애물을 번갈아 만들어 낸다. 〈센과 치히로의 행방불명〉: 과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.",
+        "citations": [
+          {
+            "edition": "BOOK|1865|이상한 나라의 앨리스",
+            "source": "https://www.gutenberg.org/cache/epub/11/pg11-images.html",
+            "label": "Project Gutenberg 원문",
+            "kind": "observed"
+          },
+          {
+            "edition": "ANIME|2001|센과 치히로의 행방불명",
+            "source": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 3",
+            "kind": "observed"
+          }
+        ],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 0
+    }
+  },
+  {
+    "id": "795e9e0b554ca42b",
+    "pairKey": "ANIME|2002|하이바네 연맹~~BOOK|1879|인형의 집",
+    "a": "ANIME|2002|하이바네 연맹",
+    "b": "BOOK|1879|인형의 집",
+    "providerA": [
+      {
+        "providerId": "anime:하이바네연맹:2002",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "halo-and-hair-silhouette",
+          "text": "라카의 머리카락은 둥근 고리에 끌려 올라가는 것처럼 삐쳐 있다. 빛고리가 인물의 윤곽까지 바꾸는 디자인이다.",
+          "source": {
+            "url": "https://www.nbcuni.co.jp/rondorobe/anime/haibane/about/rakka.html",
+            "label": "NBC유니버설 · 공식 캐릭터 사전 라카",
+            "anchor": "라카의 이름은 추락하는 꿈에서 왔으며, 머리카락은 머리 위의 고리에 끌리는 것처럼 위로 뻗쳐 있다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "extended-metaphor",
+          "text": "노라는 자신의 어린 시절부터 현재의 혼인, 그리고 자녀와의 관계까지 인형 놀이의 비유를 이어 붙여 집 안의 권력관계를 설명한다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/2542/pg2542-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Act III, 3313–3333행: 채권 반환과 헬메르의 반응; 3404–3495행: 노라의 집과 의무에 관한 대화"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 752,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1879|인형의 집",
+        "target": "ANIME|2002|하이바네 연맹",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈인형의 집〉: 주요 사건을 거실 중심의 한 무대 배치에서 전개. 〈하이바네 연맹〉: 높은 벽으로 둘러싸인 마을의 넓은 풍경.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "45b81ff26eb5ca4a",
+    "pairKey": "ANIME|2003|텍스놀라이즈~~ANIME|2009|강철의 연금술사 BROTHERHOOD",
+    "a": "ANIME|2003|텍스놀라이즈",
+    "b": "ANIME|2009|강철의 연금술사 BROTHERHOOD",
+    "providerA": [
+      {
+        "providerId": "anime:텍스놀라이즈:2003",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "pale-overexposed-figure-contours",
+          "text": "3화의 한 장면은 두 인물과 뒤의 벽을 거의 같은 밝기의 엷은 청회색으로 그린다. 뻗은 팔의 가는 윤곽과 한 인물의 짙은 머리카락만 두드러진다.",
+          "source": {
+            "url": "https://www.b-ch.com/titles/6111/003",
+            "label": "반다이 채널 · 2003년 TV판 3화 TEXHNOPHILE",
+            "anchor": "이치세가 부모에 관한 불행한 기억에서 깨어나자 닥은 자신이 만든 의수와 의족을 조정하기 시작한다. 같은 3화의 공식 스틸은 팔을 뻗은 인물과 그 앞의 다른 인물을 윤곽이 희미해질 만큼 밝은 청회색 공간에 담는다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:tv:31911",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "blue-uplight-on-childhood-faces",
+          "text": "2화 대표 장면은 어린 형제의 얼굴을 나란히 놓고 아래에서 올라오는 푸른빛으로 비춘다. 닮은 두 표정이 같은 광원에 묶인다.",
+          "source": {
+            "url": "https://www.hagaren.jp/about/story.html",
+            "label": "2009년 FULLMETAL ALCHEMIST 공식 · 1화·2화 소개와 회차 스틸",
+            "anchor": "1화에서 에드와 알은 중앙에서 대총통의 명을 받아 반체제 쪽으로 돌아선 전직 국가연금술사 아이작을 추적한다. 2화 소개 스틸은 어린 형제의 얼굴에 아래서 푸른빛이 번진다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 631,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|2009|강철의 연금술사 BROTHERHOOD",
+        "target": "ANIME|2003|텍스놀라이즈",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈강철의 연금술사 BROTHERHOOD〉: 짧게 과장된 인물 개그 그림에서 정교한 움직임으로 전환. 〈텍스놀라이즈〉: 도입부에서 대사를 억제하고 동작과 침묵을 길게 배치.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "b5f7547de7922161",
+    "pairKey": "ANIME|2003|텍스놀라이즈~~BOOK|2007|채식주의자",
+    "a": "ANIME|2003|텍스놀라이즈",
+    "b": "BOOK|2007|채식주의자",
+    "providerA": [
+      {
+        "providerId": "anime:텍스놀라이즈:2003",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "pale-overexposed-figure-contours",
+          "text": "3화의 한 장면은 두 인물과 뒤의 벽을 거의 같은 밝기의 엷은 청회색으로 그린다. 뻗은 팔의 가는 윤곽과 한 인물의 짙은 머리카락만 두드러진다.",
+          "source": {
+            "url": "https://www.b-ch.com/titles/6111/003",
+            "label": "반다이 채널 · 2003년 TV판 3화 TEXHNOPHILE",
+            "anchor": "이치세가 부모에 관한 불행한 기억에서 깨어나자 닥은 자신이 만든 의수와 의족을 조정하기 시작한다. 같은 3화의 공식 스틸은 팔을 뻗은 인물과 그 앞의 다른 인물을 윤곽이 희미해질 만큼 밝은 청회색 공간에 담는다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "book:채식주의자:2007",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "multiple-testimonies",
+          "text": "세 편의 연작에서 남편, 형부, 언니의 시점이 번갈아 영혜를 바라본다. 중심 인물의 삶을 다른 사람의 목소리로 접하는 구성이다.",
+          "source": {
+            "url": "https://www.changbi.com/BookDetail?bookid=3777",
+            "label": "창비 개정판 공식 소개",
+            "anchor": "영혜를 둘러싼 남편·형부·언니 시점과 식물적 상상력의 관계"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 25,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|2007|채식주의자",
+        "target": "ANIME|2003|텍스놀라이즈",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈채식주의자〉: 몸 위의 꽃무늬와 물감의 색을 가까이 묘사하는 장면. 〈텍스놀라이즈〉: 탁한 녹색과 회색의 제한적인 지하 도시 색조.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "f94f46ed18bf4a4d",
+    "pairKey": "ANIME|2006|시간을 달리는 소녀~~ANIME|2012|마법소녀 마도카☆마기카 [후편] 영원의 이야기",
+    "a": "ANIME|2006|시간을 달리는 소녀",
+    "b": "ANIME|2012|마법소녀 마도카☆마기카 [후편] 영원의 이야기",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:14069",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "line",
+          "text": "마코토의 얼굴에 장식적인 선과 복잡한 면을 줄여 어린아이와 어른 사이를 오가는 표정의 미세한 변화를 자유롭게 그릴 수 있도록 했다.",
+          "source": {
+            "url": "https://www.awn.com/animationworld/girl-who-leapt-through-time-interview-director-mamoru-hosoda",
+            "label": "호소다 마모루 감독 직접 인터뷰",
+            "anchor": "마코토 캐릭터 디자인 문답: 17세의 어린 면과 성숙한 면을 표현하기 위해 장식적 얼굴 대신 단순한 설계로 다양한 표정 변화에 집중."
+          }
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:152044",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "viewpoint",
+          "text": "후편에서는 마도카와 다른 길을 걷던 호무라를 또 하나의 중심인물로 삼아 그녀의 사연을 드러낸다.",
+          "source": {
+            "url": "https://www.wowow.co.jp/detail/105730",
+            "label": "WOWOW 방송 작품 소개",
+            "anchor": "마도카는 계약을 고민하고 호무라는 자기 소원을 되짚으며 마도카의 계약을 막으려 한다."
+          }
+        },
+        "batch": "anime-films-series.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 517,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|2012|마법소녀 마도카☆마기카 [후편] 영원의 이야기",
+        "target": "ANIME|2006|시간을 달리는 소녀",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈마법소녀 마도카☆마기카 [후편] 영원의 이야기〉: 강렬한 분홍빛 이미지와 어두운 추상 공간의 색 대비. 〈시간을 달리는 소녀〉: 여름의 푸른 하늘과 선명한 녹색.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "c2a0faee410536f0",
+    "pairKey": "ANIME|2010|아마가미 SS~~ANIME|2011|슈타인즈 게이트",
+    "a": "ANIME|2010|아마가미 SS",
+    "b": "ANIME|2011|슈타인즈 게이트",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:52083",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anime:슈타인즈게이트:2011",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "blown-light-vs-shadowed-profile",
+          "text": "1화의 한 장면에서는 기둥 사이의 빛을 거의 흰색으로 비우고, 옆을 보는 인물의 머리칼과 등은 어둠에 둔다. 얼굴은 밝고 어두운 두 면 사이에 걸린다.",
+          "source": {
+            "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?partId=10693001&workId=10693",
+            "label": "도코모 d애니메이션 스토어 · 2011년 TV판 1화 공식 회차 스틸",
+            "anchor": "1화 배급 대표 이미지에서 기둥 사이로 흰 역광이 들어오고, 옆을 향한 인물의 얼굴 앞쪽과 그늘에 잠긴 머리카락이 뚜렷이 갈린다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 419,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|2010|아마가미 SS",
+        "target": "ANIME|2011|슈타인즈 게이트",
+        "tier": "structural",
+        "method": null,
+        "reason": "이미지의 반복 · 〈아마가미 SS〉: 학교와 거리의 동일한 장소가 다른 이야기에서 되풀이. 〈슈타인즈 게이트〉: 같은 실험실 배치와 거리 풍경이 여러 번 되풀이됨.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "ac95bf0b9b9ed6f6",
+    "pairKey": "ANIME|2013|마법소녀 마도카☆마기카 [신편] 반역의 이야기~~BOOK|1949|1984",
+    "a": "ANIME|2013|마법소녀 마도카☆마기카 [신편] 반역의 이야기",
+    "b": "BOOK|1949|1984",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:212162",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-editions.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "book:1984:1949",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "embedded-diary",
+          "text": "윈스턴이 공식 기록을 고치는 직업을 맡으면서 별도로 종이 일기에 자기 생각을 적는 장면이 등장한다. 공적 기록과 사적 기록이 나란히 놓인다.",
+          "source": {
+            "url": "https://www.orwellfoundation.com/wp-content/uploads/2010/09/Nineteen-Eighty-Four.pdf#page=7",
+            "label": "재단 공식 원작 제1장 발췌",
+            "anchor": "잉크 펜으로 몰래 일기를 쓰며 연도를 확신하지 못하는 윈스턴"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 405,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "ANIME|2013|마법소녀 마도카☆마기카 [신편] 반역의 이야기",
+        "target": "BOOK|1949|1984",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈마법소녀 마도카☆마기카 [신편] 반역의 이야기〉: 정교하게 배열된 실내 사물과 동화풍 실루엣을 맞붙인 화면. 〈1984〉: 계단 벽의 커다란 얼굴 포스터와 방에 놓인 텔레스크린을 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "f8572a27e5bf558e",
+    "pairKey": "ANIME|2021|서니 보이~~BOOK|2013|보물섬",
+    "a": "ANIME|2021|서니 보이",
+    "b": "BOOK|2013|보물섬",
+    "providerA": [
+      {
+        "providerId": "anime:서니보이:2021",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "color",
+          "text": "파랑과 회색을 번짐이나 그라데이션이 거의 없는 단색 면으로 쓰고, 배경 나무와 사물의 윤곽에 집중해 색면 사이의 대비를 강조한다.",
+          "source": {
+            "url": "https://fullfrontal.moe/2000-lightyears-into-sonny-boy-interview-with-shingo-natsume/",
+            "label": "나츠메 신고 감독·후지노 마리 미술감독 공동 인터뷰",
+            "anchor": "색채 문답: 감독은 파랑과 회색을 단색으로 쓰며 대비를 강조; 미술감독은 나무와 사물의 형태에 집중, 그러데이션을 최소화했다고 설명."
+          }
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:7IAaCgAAQBAJ",
+        "formLead": {
+          "status": "searched-no-sufficient-source"
+        },
+        "batch": null
+      }
+    ],
+    "exposures": [
+      {
+        "row": 664,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|2013|보물섬",
+        "target": "ANIME|2021|서니 보이",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈보물섬〉: 섬의 장소와 이동을 항해 경로 및 육지 지형으로 상세하게 묘사. 〈서니 보이〉: 텅 빈 배경과 떠 있는 섬으로 비현실적인 공간 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "4bbd65a52d493cd8",
+    "pairKey": "BOOK|1818|프랑켄슈타인~~MANGA|2001|강철의 연금술사",
+    "a": "BOOK|1818|프랑켄슈타인",
+    "b": "MANGA|2001|강철의 연금술사",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL26860869W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "nested-testimony",
+          "text": "월턴이 누이에게 보내는 편지로 시작하고, 그 안에서 빅터와 피조물이 각자 자신의 이야기를 전하는 액자식 서술이 사용된다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/41445/pg41445-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Letter I, 78–84행 및 피조물의 1인칭 발화 732행 이하"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30025",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 52,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1818|프랑켄슈타인",
+        "target": "MANGA|2001|강철의 연금술사",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈프랑켄슈타인〉: 북극의 넓은 얼음 지형과 멀리 보이는 썰매의 크기 대비. 〈강철의 연금술사〉: 갑옷의 큰 실루엣과 상대적으로 작은 인물의 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "3da3e7ef7bf86f5c",
+    "pairKey": "BOOK|1878|안나 카레니나~~MANGA|2003|플루토",
+    "a": "BOOK|1878|안나 카레니나",
+    "b": "MANGA|2003|플루토",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "maxim-and-scene",
+          "text": "행복한 가족과 불행한 가족에 관한 대구형 첫 문장 뒤에 오블론스키 집안의 구체적인 혼란을 바로 이어 배치한다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/1399/pg1399-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Part One Chapter 1, 43–47행: 오블론스키의 부정이 드러난 뒤 가족과 가정생활 전반의 혼란"
+          }
+        },
+        "batch": "books-more.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30745",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 863,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1878|안나 카레니나",
+        "target": "MANGA|2003|플루토",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈안나 카레니나〉: 무도회와 기차역의 작은 동작을 여러 감각 묘사로 늘리는 서술. 〈플루토〉: 행동 전후의 표정과 침묵을 작은 칸으로 느리게 분절.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "81e4b0361c08649f",
+    "pairKey": "BOOK|1954|파리대왕~~TV|2021|오징어 게임",
+    "a": "BOOK|1954|파리대왕",
+    "b": "TV|2021|오징어 게임",
+    "providerA": [
+      {
+        "providerId": "book:파리대왕:1954",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "symbolic-object",
+          "text": "첫 장에서 소라의 소리를 숲과 바위에 울리는 물리적 현상으로 묘사한 뒤 그 소라를 아이들의 모임과 지도력의 표지로 사용한다.",
+          "source": {
+            "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780143129400",
+            "label": "PRH Higher Education 본문 샘플",
+            "anchor": "1장, 랠프와 피기가 소라를 불어 모임을 소집. 소리의 크기와 반향을 세밀하게 묘사하고, 이후 모인 아이들의 지도자 선택에 소라가 작용함."
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:tv:93405",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "색채와 미술",
+          "text": "달고나 경기 세트의 벽에 구름을 크레용으로 직접 그려 어린이 놀이터의 분위기를 구현한다.",
+          "source": {
+            "url": "https://www.netflix.com/tudum/articles/squid-game-honeycomb-candy-maker",
+            "label": "Netflix 제작진 인터뷰",
+            "anchor": "Designer Chae describes clouds hand-drawn on wall with crayons"
+          }
+        },
+        "batch": "television-game.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 58,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1954|파리대왕",
+        "target": "TV|2021|오징어 게임",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈파리대왕〉: 해변에 놓인 집회용 장소와 숲 너머의 산의 위치를 반복적으로 묘사. 〈오징어 게임〉: 서로 엇갈리게 이어지는 계단 통로의 반복.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "7bb57993c108a483",
+    "pairKey": "BOOK|1961|솔라리스~~MANGA|2007|우주형제",
+    "a": "BOOK|1961|솔라리스",
+    "b": "MANGA|2007|우주형제",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL109524W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "embedded-scientific-discourse",
+          "text": "솔라리스 연구자들의 과학적 논의와 기존 연구 기록을 인물들이 직접 겪는 이야기와 결합하여 외계 지성에 대한 인간의 설명 방식을 드러낸다.",
+          "source": {
+            "url": "https://www.lem.pl/en/works/novels/solaris",
+            "label": "스타니스와프 렘 공식 작품 해설",
+            "anchor": "우주 정거장 도착, 외계 바다 연구, 인지의 드라마와 과학적 담론 및 서사"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 872,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "MANGA|2007|우주형제",
+        "target": "BOOK|1961|솔라리스",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈우주형제〉: 우주 시설의 큰 구조와 내부 좁은 작업 공간 대비. 〈솔라리스〉: 바다 위의 거대한 형상과 작은 관측자 사이의 크기 차를 문장으로 서술.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "76ac938b1a48dae5",
+    "pairKey": "BOOK|2021|The Rock from the Sky~~MANGA|1988|기생수",
+    "a": "BOOK|2021|The Rock from the Sky",
+    "b": "MANGA|1988|기생수",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL24327822W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "dramatic-irony",
+          "text": "그림책의 반복되는 위치와 그 위에 있다는 바위의 정보가 등장인물의 확신과 독자의 앎을 분리하여 시각적 긴장과 유머를 만든다.",
+          "source": {
+            "url": "https://www.candlewick.com/9781536222692/the-rock-from-the-sky/",
+            "label": "Candlewick Press 공식 책 소개",
+            "anchor": "2021-04-13 출간, 가장 좋은 자리에 머물고 싶어 하는 등장인물과 그 위에 있는 바위, 불길한 예감과 우정"
+          }
+        },
+        "batch": "books-more.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30401",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "anatomical-metamorphosis",
+          "text": "눈이 붙은 손이나 말을 하는 종양 같은 요괴 조형을 연상하며 신이치의 오른손에 다른 생명의 얼굴을 만들어 낸 만화적 신체 변형.",
+          "source": {
+            "url": "https://archive.kodansha.us/2016/11/02/creator-interview-hitoshi-iwaaki-parasyte/index.html",
+            "label": "코단샤 작가 인터뷰",
+            "anchor": "오른손 기생체 미기, 일본 요괴의 눈 달린 손과 말하는 종양"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 482,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|2021|The Rock from the Sky",
+        "target": "MANGA|1988|기생수",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈The Rock from the Sky〉: 거의 비어 있는 풍경과 작은 캐릭터를 넓은 페이지에 배치. 〈기생수〉: 작은 표정 칸에서 변형된 형태가 칸을 채우는 전환.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "b28f4205f1e9b3c6",
+    "pairKey": "ANIME|1988|이웃집 토토로~~ANIME|1995|귀를 기울이면",
+    "a": "ANIME|1988|이웃집 토토로",
+    "b": "ANIME|1995|귀를 기울이면",
+    "providerA": [
+      {
+        "providerId": "anilist:523",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "domestic-detail",
+          "text": "다다미 위 도시락 통과 식기, 찜통을 화면 아래에 놓고 그 사이에서 음식을 준비하는 소녀를 배치한 생활 밀착형 화면.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/totoro015.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 15",
+            "anchor": "다다미 위 소녀와 여러 개 도시락, 찜통·식기"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:585",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "domestic-detail",
+          "text": "작은 탁자와 찻잔, 소파의 천 무늬, 인형들이 인물 주변을 빽빽하게 채우는 일상 공간의 정교한 배경 표현.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/mimi030.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 30",
+            "anchor": "생활용품과 인형이 있는 방에서 차를 마시는 두 사람"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 813,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|1995|귀를 기울이면",
+        "target": "ANIME|1988|이웃집 토토로",
+        "tier": "sourced-facets",
+        "method": null,
+        "reason": "소품을 지운 얼굴 클로즈업 대신, 그릇·가구·생활 도구를 인물 주변에 놓아 그 사람이 사는 방을 읽게 합니다. 〈귀를 기울이면〉: 작은 탁자와 찻잔, 소파의 천 무늬, 인형들이 인물 주변을 빽빽하게 채우는 일상 공간의 정교한 배경 표현. 〈이웃집 토토로〉: 다다미 위 도시락 통과 식기, 찜통을 화면 아래에 놓고 그 사이에서 음식을 준비하는 소녀를 배치한 생활 밀착형 화면.",
+        "citations": [
+          {
+            "edition": "ANIME|1995|귀를 기울이면",
+            "source": "https://www.ghibli.jp/gallery/mimi030.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 30",
+            "kind": "observed"
+          },
+          {
+            "edition": "ANIME|1988|이웃집 토토로",
+            "source": "https://www.ghibli.jp/gallery/totoro015.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 15",
+            "kind": "observed"
+          }
+        ],
+        "hasBilateralForm": false
+      },
+      {
+        "row": 885,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|1988|이웃집 토토로",
+        "target": "ANIME|1995|귀를 기울이면",
+        "tier": "sourced-facets",
+        "method": null,
+        "reason": "소품을 지운 얼굴 클로즈업 대신, 그릇·가구·생활 도구를 인물 주변에 놓아 그 사람이 사는 방을 읽게 합니다. 〈이웃집 토토로〉: 다다미 위 도시락 통과 식기, 찜통을 화면 아래에 놓고 그 사이에서 음식을 준비하는 소녀를 배치한 생활 밀착형 화면. 〈귀를 기울이면〉: 작은 탁자와 찻잔, 소파의 천 무늬, 인형들이 인물 주변을 빽빽하게 채우는 일상 공간의 정교한 배경 표현.",
+        "citations": [
+          {
+            "edition": "ANIME|1988|이웃집 토토로",
+            "source": "https://www.ghibli.jp/gallery/totoro015.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 15",
+            "kind": "observed"
+          },
+          {
+            "edition": "ANIME|1995|귀를 기울이면",
+            "source": "https://www.ghibli.jp/gallery/mimi030.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 30",
+            "kind": "observed"
+          }
+        ],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 2,
+      "noCitation": 0
+    }
+  },
+  {
+    "id": "047565b168d517f2",
+    "pairKey": "ANIME|2012|마법소녀 마도카☆마기카 [전편] 시작의 이야기~~ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+    "a": "ANIME|2012|마법소녀 마도카☆마기카 [전편] 시작의 이야기",
+    "b": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:152042",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "recut",
+          "text": "TV판 초반부를 장편으로 재구성하고 새로 제작한 컷을 포함한 전후편의 첫 작품이다.",
+          "source": {
+            "url": "https://online.aniplex.co.jp/itemVaBhWPnG.html",
+            "label": "애니플렉스 공식 판매",
+            "anchor": "TV 전 12화를 재편집하고 새 컷을 더한 극장판 전후편."
+          }
+        },
+        "batch": "anime-films-series.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:tv:62070",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "recut",
+          "text": "기존 극장 공개 4편을 각각 두 편의 TV 에피소드로 나누고 후속 극장판과 연결되는 새 에피소드 두 편을 더한다.",
+          "source": {
+            "url": "https://production-ig.co.jp/works/kokaku-a",
+            "label": "Production I.G 공식 작품 소개",
+            "anchor": "기존 ARISE 4편을 각 전후편으로 재편집하고 신극장판에 이어지는 완전 신작 2화를 추가. 젊은 모토코의 부대 창설 과정."
+          }
+        },
+        "batch": "anime-films-series.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 394,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+        "target": "ANIME|2012|마법소녀 마도카☆마기카 [전편] 시작의 이야기",
+        "tier": "sourced-facets",
+        "method": null,
+        "reason": "이미 만들어진 에피소드나 영상 조각을 다시 골라 이어 붙여 시간과 관람 리듬을 재구성합니다. 〈공각기동대 ARISE ALTERNATIVE ARCHITECTURE〉: 기존 극장 공개 4편을 각각 두 편의 TV 에피소드로 나누고 후속 극장판과 연결되는 새 에피소드 두 편을 더한다. 〈마법소녀 마도카☆마기카 [전편] 시작의 이야기〉: TV판 초반부를 장편으로 재구성하고 새로 제작한 컷을 포함한 전후편의 첫 작품이다.",
+        "citations": [
+          {
+            "edition": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+            "source": "https://production-ig.co.jp/works/kokaku-a",
+            "label": "Production I.G 공식 작품 소개",
+            "kind": "observed"
+          },
+          {
+            "edition": "ANIME|2012|마법소녀 마도카☆마기카 [전편] 시작의 이야기",
+            "source": "https://online.aniplex.co.jp/itemVaBhWPnG.html",
+            "label": "애니플렉스 공식 판매",
+            "kind": "observed"
+          }
+        ],
+        "hasBilateralForm": false
+      },
+      {
+        "row": 515,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2012|마법소녀 마도카☆마기카 [전편] 시작의 이야기",
+        "target": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+        "tier": "sourced-facets",
+        "method": null,
+        "reason": "이미 만들어진 에피소드나 영상 조각을 다시 골라 이어 붙여 시간과 관람 리듬을 재구성합니다. 〈마법소녀 마도카☆마기카 [전편] 시작의 이야기〉: TV판 초반부를 장편으로 재구성하고 새로 제작한 컷을 포함한 전후편의 첫 작품이다. 〈공각기동대 ARISE ALTERNATIVE ARCHITECTURE〉: 기존 극장 공개 4편을 각각 두 편의 TV 에피소드로 나누고 후속 극장판과 연결되는 새 에피소드 두 편을 더한다.",
+        "citations": [
+          {
+            "edition": "ANIME|2012|마법소녀 마도카☆마기카 [전편] 시작의 이야기",
+            "source": "https://online.aniplex.co.jp/itemVaBhWPnG.html",
+            "label": "애니플렉스 공식 판매",
+            "kind": "observed"
+          },
+          {
+            "edition": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+            "source": "https://production-ig.co.jp/works/kokaku-a",
+            "label": "Production I.G 공식 작품 소개",
+            "kind": "observed"
+          }
+        ],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 2,
+      "noCitation": 0
+    }
+  },
+  {
+    "id": "be5bab90cf52402e",
+    "pairKey": "BOOK|1961|솔라리스~~MANGA|1982|바람계곡의 나우시카",
+    "a": "BOOK|1961|솔라리스",
+    "b": "MANGA|1982|바람계곡의 나우시카",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL109524W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "embedded-scientific-discourse",
+          "text": "솔라리스 연구자들의 과학적 논의와 기존 연구 기록을 인물들이 직접 겪는 이야기와 결합하여 외계 지성에 대한 인간의 설명 방식을 드러낸다.",
+          "source": {
+            "url": "https://www.lem.pl/en/works/novels/solaris",
+            "label": "스타니스와프 렘 공식 작품 해설",
+            "anchor": "우주 정거장 도착, 외계 바다 연구, 인지의 드라마와 과학적 담론 및 서사"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30651",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 78,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1961|솔라리스",
+        "target": "MANGA|1982|바람계곡의 나우시카",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈솔라리스〉: 바다 위의 거대한 형상과 작은 관측자 사이의 크기 차를 문장으로 서술. 〈바람계곡의 나우시카〉: 거대한 생물의 몸과 작은 인물이 한 그림에 놓이는 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      },
+      {
+        "row": 258,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|1982|바람계곡의 나우시카",
+        "target": "BOOK|1961|솔라리스",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈바람계곡의 나우시카〉: 거대한 생물의 몸과 작은 인물이 한 그림에 놓이는 대비. 〈솔라리스〉: 바다 위의 거대한 형상과 작은 관측자 사이의 크기 차를 문장으로 서술.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 2,
+      "noCitation": 2
+    }
+  },
+  {
+    "id": "469cd22ddd8ac7b6",
+    "pairKey": "ANIME|1978|미래소년 코난~~ANIME|1997|모노노케 히메",
+    "a": "ANIME|1978|미래소년 코난",
+    "b": "ANIME|1997|모노노케 히메",
+    "providerA": [
+      {
+        "providerId": "anilist:302",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:164",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "color-emphasis",
+          "text": "검고 푸른 숲 배경 한가운데에 붉고 흰 가면과 흰 털 장식을 한 산을 배치해 인물의 몸짓을 강조한다.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/mononoke015.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 15",
+            "anchor": "어두운 숲 배경에서 붉고 흰 가면이 강조된 산"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 853,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|1978|미래소년 코난",
+        "target": "ANIME|1997|모노노케 히메",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈미래소년 코난〉: 거대한 산업 시설과 작게 그린 아이의 몸동작 대비. 〈모노노케 히메〉: 거대한 신들의 형상과 인간의 움직임을 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "841a6eea6bd8ca36",
+    "pairKey": "ANIME|1984|바람계곡의 나우시카~~ANIME|2001|센과 치히로의 행방불명",
+    "a": "ANIME|1984|바람계곡의 나우시카",
+    "b": "ANIME|2001|센과 치히로의 행방불명",
+    "providerA": [
+      {
+        "providerId": "anime:바람계곡의나우시카:1984",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-scale",
+          "text": "거대한 곤충의 붉은 눈과 옆의 작은 나우시카를 한 화면에 겹쳐 생명체의 압도적인 크기를 보여 준다.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/nausicaa015.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 15",
+            "anchor": "거대한 붉은 눈의 곤충과 그 가까이 있는 나우시카"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-scale",
+          "text": "과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 3",
+            "anchor": "거리의 양쪽 건물과 작은 인물 세 명"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 244,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|1984|바람계곡의 나우시카",
+        "target": "ANIME|2001|센과 치히로의 행방불명",
+        "tier": "sourced-facets",
+        "method": null,
+        "reason": "인물과 환경의 크기를 한 화면에서 대비해, 장소를 장식이 아닌 행동의 조건으로 만듭니다. 〈바람계곡의 나우시카〉: 거대한 곤충의 붉은 눈과 옆의 작은 나우시카를 한 화면에 겹쳐 생명체의 압도적인 크기를 보여 준다. 〈센과 치히로의 행방불명〉: 과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.",
+        "citations": [
+          {
+            "edition": "ANIME|1984|바람계곡의 나우시카",
+            "source": "https://www.ghibli.jp/gallery/nausicaa015.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 15",
+            "kind": "observed"
+          },
+          {
+            "edition": "ANIME|2001|센과 치히로의 행방불명",
+            "source": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 3",
+            "kind": "observed"
+          }
+        ],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 0
+    }
+  },
+  {
+    "id": "b0d15036028639f8",
+    "pairKey": "ANIME|1984|바람계곡의 나우시카~~BOOK|1818|프랑켄슈타인",
+    "a": "ANIME|1984|바람계곡의 나우시카",
+    "b": "BOOK|1818|프랑켄슈타인",
+    "providerA": [
+      {
+        "providerId": "anime:바람계곡의나우시카:1984",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-scale",
+          "text": "거대한 곤충의 붉은 눈과 옆의 작은 나우시카를 한 화면에 겹쳐 생명체의 압도적인 크기를 보여 준다.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/nausicaa015.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 15",
+            "anchor": "거대한 붉은 눈의 곤충과 그 가까이 있는 나우시카"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "openlibrary:/works/OL26860869W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "nested-testimony",
+          "text": "월턴이 누이에게 보내는 편지로 시작하고, 그 안에서 빅터와 피조물이 각자 자신의 이야기를 전하는 액자식 서술이 사용된다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/41445/pg41445-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Letter I, 78–84행 및 피조물의 1인칭 발화 732행 이하"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 54,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1818|프랑켄슈타인",
+        "target": "ANIME|1984|바람계곡의 나우시카",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈프랑켄슈타인〉: 북극의 넓은 얼음 지형과 멀리 보이는 썰매의 크기 대비. 〈바람계곡의 나우시카〉: 거대한 오무와 작은 글라이더의 크기 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "382e71fca4f7bc23",
+    "pairKey": "ANIME|1986|천공의 성 라퓨타~~BOOK|1969|어둠의 왼손",
+    "a": "ANIME|1986|천공의 성 라퓨타",
+    "b": "BOOK|1969|어둠의 왼손",
+    "providerA": [
+      {
+        "providerId": "anilist:513",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "object-closeup",
+          "text": "암석 바닥을 뒤로 두고 두 손에 들린 계란 프라이 토스트만 화면 중앙에 크게 잡아 여행의 물질적 감각을 드러낸다.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/laputa015.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 15",
+            "anchor": "두 손 위에 놓인 계란 프라이 토스트와 배경의 돌"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:r1_PEAAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "multiple-testimonies",
+          "text": "작가는 겐리 아이가 본국에 전하는 보고에 게센인의 서술과 그 세계의 신화·전설을 교차하여 하나의 시점으로 낯선 문화를 단정하지 않는다.",
+          "source": {
+            "url": "https://www.ursulakleguin.com/foreword-the-birthday-of-the-world",
+            "label": "작가 직접 쓴 서문",
+            "anchor": "1969년 소설에서 Genly Ai의 보고와 게센인의 목소리 및 신화·전설의 교차"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 925,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|1986|천공의 성 라퓨타",
+        "target": "BOOK|1969|어둠의 왼손",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈천공의 성 라퓨타〉: 거대한 공중 도시와 작게 배치되는 비행체 및 사람. 〈어둠의 왼손〉: 얼어붙은 평원의 넓은 지형 속 작은 썰매와 여행자의 움직임을 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "6f8f3cc38e7b8217",
+    "pairKey": "ANIME|1989|마녀 배달부 키키~~ANIME|2006|데스노트",
+    "a": "ANIME|1989|마녀 배달부 키키",
+    "b": "ANIME|2006|데스노트",
+    "providerA": [
+      {
+        "providerId": "anilist:512",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "everyday-fantasy",
+          "text": "경찰과 키키를 길거리 벽 앞에 높이 차이를 두고 배치하고 키키의 커다란 빗자루만 비현실적 소품으로 강조한다.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/majo015.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 15",
+            "anchor": "빗자루를 들고 경찰 앞에 선 작은 소녀"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anime:데스노트:2006",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "foreground-human-background-shinigami",
+          "text": "2화의 대표 장면은 팔을 머리 뒤로 올리고 앉은 라이토를 앞에 두고 그 어깨 너머에 웃는 사신을 둔다. 두 표정이 한 화면 안에서 대비된다.",
+          "source": {
+            "url": "https://www.netflix.com/jp/title/70204970",
+            "label": "넷플릭스 · 2006년 애니메이션 회차 목록과 1·2화 장면 이미지",
+            "anchor": "1화 이미지에서 라이토는 고개를 숙여 손에 기대고 얼굴 상당 부분이 그늘에 잠긴다. 2화 이미지는 머리 뒤로 팔을 든 라이토와 그 뒤에서 웃는 사신을 앞뒤로 배치한다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 721,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|1989|마녀 배달부 키키",
+        "target": "ANIME|2006|데스노트",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈마녀 배달부 키키〉: 푸른 바다와 붉은 도시 지붕의 따뜻한 색조. 〈데스노트〉: 인물 대립을 붉은색과 푸른색으로 대비시키는 이미지.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "3472f6eb364e08f1",
+    "pairKey": "ANIME|1995|공각기동대~~ANIME|1998|Serial Experiments Lain",
+    "a": "ANIME|1995|공각기동대",
+    "b": "ANIME|1998|Serial Experiments Lain",
+    "providerA": [
+      {
+        "providerId": "anime:공각기동대:1995",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "texture",
+          "text": "도시의 빗줄기는 셀 표면에 난 흠집과 필터를 이용해 만들고, 배경 간판의 글자와 디자인을 출력해 붙여 아날로그 화면 안에 합성했다.",
+          "source": {
+            "url": "https://theghostintheshell.jp/feature/interview02_3",
+            "label": "공각기동대 공식 오시이 마모루 감독 인터뷰 #03",
+            "anchor": "제작비와 시간에 관한 문답: 간판은 컴퓨터 출력물을 붙이고 비는 셀 흠집과 필터로 처리했음을 직접 설명."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anime:serialexperimentslain:1998",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 172,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|1998|Serial Experiments Lain",
+        "target": "ANIME|1995|공각기동대",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈Serial Experiments Lain〉: 움직임이 거의 없는 화면에 전자음과 침묵을 길게 남기는 구성. 〈공각기동대〉: 배를 탄 인물 사이에 도시 풍경을 길게 끼우는 몽타주.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "b422595142c9f15d",
+    "pairKey": "ANIME|1995|공각기동대~~ANIME|2011|치하야후루",
+    "a": "ANIME|1995|공각기동대",
+    "b": "ANIME|2011|치하야후루",
+    "providerA": [
+      {
+        "providerId": "anime:공각기동대:1995",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "texture",
+          "text": "도시의 빗줄기는 셀 표면에 난 흠집과 필터를 이용해 만들고, 배경 간판의 글자와 디자인을 출력해 붙여 아날로그 화면 안에 합성했다.",
+          "source": {
+            "url": "https://theghostintheshell.jp/feature/interview02_3",
+            "label": "공각기동대 공식 오시이 마모루 감독 인터뷰 #03",
+            "anchor": "제작비와 시간에 관한 문답: 간판은 컴퓨터 출력물을 붙이고 비는 셀 흠집과 필터로 처리했음을 직접 설명."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:tv:45247",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "cuts-timed-to-live-recitation",
+          "text": "2화의 콘티는 패를 치는 순간만 좇지 않는다. 시 한 수를 낭독하는 시간을 확보하고, 소리가 이어지는 동안 분위기를 담는 컷을 쌓는다.",
+          "source": {
+            "url": "https://madhouse.co.jp/special2/chihayafuru/02.html",
+            "label": "매드하우스 · 1기 2화 콘티 담당 이시즈카 아쓰코 인터뷰",
+            "anchor": "서가와 시 낭독을 담을 시간을 확보하기 위해 소리가 이어지는 동안 분위기를 담은 숏을 쌓는 방법을 설명한다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 639,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2011|치하야후루",
+        "target": "ANIME|1995|공각기동대",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈치하야후루〉: 낭송의 순간과 카드 쪽 손 동작을 빠르게 교차. 〈공각기동대〉: 배를 탄 인물 사이에 도시 풍경을 길게 끼우는 몽타주.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "9b16b79e56836644",
+    "pairKey": "ANIME|1995|공각기동대~~BOOK|1948|설국",
+    "a": "ANIME|1995|공각기동대",
+    "b": "BOOK|1948|설국",
+    "providerA": [
+      {
+        "providerId": "anime:공각기동대:1995",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "texture",
+          "text": "도시의 빗줄기는 셀 표면에 난 흠집과 필터를 이용해 만들고, 배경 간판의 글자와 디자인을 출력해 붙여 아날로그 화면 안에 합성했다.",
+          "source": {
+            "url": "https://theghostintheshell.jp/feature/interview02_3",
+            "label": "공각기동대 공식 오시이 마모루 감독 인터뷰 #03",
+            "anchor": "제작비와 시간에 관한 문답: 간판은 컴퓨터 출력물을 붙이고 비는 셀 흠집과 필터로 처리했음을 직접 설명."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:FG98DwAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-image",
+          "text": "눈이 모든 표면을 덮는 외진 산간 온천 마을이 인물들의 관계를 감싸는 구체적이고 지속적인 공간 이미지로 제시된다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/90459/snow-country-by-yasunari-kawabata/",
+            "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+            "anchor": "눈으로 덮인 온천 마을의 시마무라와 고마코, desolate beauty와 wasted love라는 소개"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 39,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1948|설국",
+        "target": "ANIME|1995|공각기동대",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈설국〉: 열차 차창의 반사와 바깥 풍경을 하나의 문장 이미지에 겹침. 〈공각기동대〉: 도시의 유리창 반사에 겹쳐지는 사람과 건물.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "ad66aa3068418f3b",
+    "pairKey": "ANIME|1995|신세기 에반게리온~~ANIME|1998|Serial Experiments Lain",
+    "a": "ANIME|1995|신세기 에반게리온",
+    "b": "ANIME|1998|Serial Experiments Lain",
+    "providerA": [
+      {
+        "providerId": "anime:신세기에반게리온:1995",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "sketch-instead-of-painted-cels",
+          "text": "1995년 시작한 TV판은 후반부 인물을 매끈하게 채색한 셀로만 보여 주지 않는다. 선과 미완성처럼 보이는 스케치 자체도 인물의 상태를 표현하는 화면으로 쓴다.",
+          "source": {
+            "url": "https://gwern.net/doc/anime/eva/tv/1996-newtype-anno-interview",
+            "label": "Newtype 1996년 6월 안노 히데아키 인터뷰 (영문 번역 보관본)",
+            "anchor": "1995년 시작한 TV판에 관한 직접 인터뷰. 완성된 셀 이외에 스케치로도 인물을 표현할 수 있다는 연출 의도와 16화의 선에 관한 발언. 극장판이나 리빌드에 대한 주장이 아님."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anime:serialexperimentslain:1998",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 173,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|1998|Serial Experiments Lain",
+        "target": "ANIME|1995|신세기 에반게리온",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈Serial Experiments Lain〉: 움직임이 거의 없는 화면에 전자음과 침묵을 길게 남기는 구성. 〈신세기 에반게리온〉: 정지 화면의 시간을 과감하게 길게 유지하는 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "1f29c698e17e8761",
+    "pairKey": "ANIME|1997|소녀혁명 우테나~~ANIME|2013|마법소녀 마도카☆마기카 [신편] 반역의 이야기",
+    "a": "ANIME|1997|소녀혁명 우테나",
+    "b": "ANIME|2013|마법소녀 마도카☆마기카 [신편] 반역의 이야기",
+    "providerA": [
+      {
+        "providerId": "anime:소녀혁명우테나:1997",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "impossible-duelling-stage",
+          "text": "첫 결투장은 하늘에 떠 있는 성 아래 놓인다. 학원의 학생들이 겨루는 자리를 일상의 건물과 다른 공간으로 그린다.",
+          "source": {
+            "url": "https://www.youtube.com/watch?v=bYIeiV6LDs0",
+            "label": "KING AMUSEMENT CREATIVE · 1997년 TV판 1화 공식 공개·본문 소개",
+            "anchor": "왕자가 되고 싶은 우테나, 장미의 신부 안시, 학생회 결투자들의 장미 문장 반지, 결투장 상공에 떠 있는 성."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:212162",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-editions.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 406,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2013|마법소녀 마도카☆마기카 [신편] 반역의 이야기",
+        "target": "ANIME|1997|소녀혁명 우테나",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈마법소녀 마도카☆마기카 [신편] 반역의 이야기〉: 정교하게 배열된 실내 사물과 동화풍 실루엣을 맞붙인 화면. 〈소녀혁명 우테나〉: 장미 테두리와 인물 실루엣으로 무대처럼 둘러싼 이미지.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "05a0fba000de1b22",
+    "pairKey": "ANIME|1997|소녀혁명 우테나~~BOOK|1949|1984",
+    "a": "ANIME|1997|소녀혁명 우테나",
+    "b": "BOOK|1949|1984",
+    "providerA": [
+      {
+        "providerId": "anime:소녀혁명우테나:1997",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "impossible-duelling-stage",
+          "text": "첫 결투장은 하늘에 떠 있는 성 아래 놓인다. 학원의 학생들이 겨루는 자리를 일상의 건물과 다른 공간으로 그린다.",
+          "source": {
+            "url": "https://www.youtube.com/watch?v=bYIeiV6LDs0",
+            "label": "KING AMUSEMENT CREATIVE · 1997년 TV판 1화 공식 공개·본문 소개",
+            "anchor": "왕자가 되고 싶은 우테나, 장미의 신부 안시, 학생회 결투자들의 장미 문장 반지, 결투장 상공에 떠 있는 성."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "book:1984:1949",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "embedded-diary",
+          "text": "윈스턴이 공식 기록을 고치는 직업을 맡으면서 별도로 종이 일기에 자기 생각을 적는 장면이 등장한다. 공적 기록과 사적 기록이 나란히 놓인다.",
+          "source": {
+            "url": "https://www.orwellfoundation.com/wp-content/uploads/2010/09/Nineteen-Eighty-Four.pdf#page=7",
+            "label": "재단 공식 원작 제1장 발췌",
+            "anchor": "잉크 펜으로 몰래 일기를 쓰며 연도를 확신하지 못하는 윈스턴"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 48,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1949|1984",
+        "target": "ANIME|1997|소녀혁명 우테나",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈1984〉: 계단 벽의 커다란 얼굴 포스터와 방에 놓인 텔레스크린을 묘사. 〈소녀혁명 우테나〉: 장미 테두리와 인물 실루엣으로 무대처럼 둘러싼 이미지.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "2e4bc3940839a546",
+    "pairKey": "ANIME|1997|소녀혁명 우테나~~BOOK|1962|이반 데니소비치의 하루",
+    "a": "ANIME|1997|소녀혁명 우테나",
+    "b": "BOOK|1962|이반 데니소비치의 하루",
+    "providerA": [
+      {
+        "providerId": "anime:소녀혁명우테나:1997",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "impossible-duelling-stage",
+          "text": "첫 결투장은 하늘에 떠 있는 성 아래 놓인다. 학원의 학생들이 겨루는 자리를 일상의 건물과 다른 공간으로 그린다.",
+          "source": {
+            "url": "https://www.youtube.com/watch?v=bYIeiV6LDs0",
+            "label": "KING AMUSEMENT CREATIVE · 1997년 TV판 1화 공식 공개·본문 소개",
+            "anchor": "왕자가 되고 싶은 우테나, 장미의 신부 안시, 학생회 결투자들의 장미 문장 반지, 결투장 상공에 떠 있는 성."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "single-day-narrative",
+          "text": "수용소 전체의 역사를 설명하는 대신 한 사람의 단 하루로 억압의 일상을 압축한다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/301716/one-day-in-the-life-of-ivan-denisovich-by-alexander-solzhenitsyn/9780451228147/",
+            "label": "PRH 원작 소개",
+            "anchor": "1962 최초 출간, 반역으로 억울하게 유죄 판결을 받고 시베리아 노동수용소 생활을 하는 이반의 하루."
+          }
+        },
+        "batch": "books-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 750,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1962|이반 데니소비치의 하루",
+        "target": "ANIME|1997|소녀혁명 우테나",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈이반 데니소비치의 하루〉: 수용소의 이동 경로와 공간의 경계를 행동 순서에 맞춰 묘사. 〈소녀혁명 우테나〉: 결투장의 넓은 빈 공간과 작은 인물의 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "b9922479dd560062",
+    "pairKey": "ANIME|1997|소녀혁명 우테나~~BOOK|1969|어둠의 왼손",
+    "a": "ANIME|1997|소녀혁명 우테나",
+    "b": "BOOK|1969|어둠의 왼손",
+    "providerA": [
+      {
+        "providerId": "anime:소녀혁명우테나:1997",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "impossible-duelling-stage",
+          "text": "첫 결투장은 하늘에 떠 있는 성 아래 놓인다. 학원의 학생들이 겨루는 자리를 일상의 건물과 다른 공간으로 그린다.",
+          "source": {
+            "url": "https://www.youtube.com/watch?v=bYIeiV6LDs0",
+            "label": "KING AMUSEMENT CREATIVE · 1997년 TV판 1화 공식 공개·본문 소개",
+            "anchor": "왕자가 되고 싶은 우테나, 장미의 신부 안시, 학생회 결투자들의 장미 문장 반지, 결투장 상공에 떠 있는 성."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:r1_PEAAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "multiple-testimonies",
+          "text": "작가는 겐리 아이가 본국에 전하는 보고에 게센인의 서술과 그 세계의 신화·전설을 교차하여 하나의 시점으로 낯선 문화를 단정하지 않는다.",
+          "source": {
+            "url": "https://www.ursulakleguin.com/foreword-the-birthday-of-the-world",
+            "label": "작가 직접 쓴 서문",
+            "anchor": "1969년 소설에서 Genly Ai의 보고와 게센인의 목소리 및 신화·전설의 교차"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 211,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|1997|소녀혁명 우테나",
+        "target": "BOOK|1969|어둠의 왼손",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈소녀혁명 우테나〉: 결투장의 넓은 빈 공간과 작은 인물의 대비. 〈어둠의 왼손〉: 광활한 빙원을 건너는 동선을 상세히 이어가는 문장.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "da693e30d782244a",
+    "pairKey": "ANIME|1997|퍼펙트 블루~~BOOK|1897|드라큘라",
+    "a": "ANIME|1997|퍼펙트 블루",
+    "b": "BOOK|1897|드라큘라",
+    "providerA": [
+      {
+        "providerId": "anime:퍼펙트블루:1997",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "nested-performance",
+          "text": "극중 드라마 속 역할과 미마의 현실, 환상·사이버 공간을 서로 뒤섞는 극중극 구성으로 두 층위의 경계를 흐린다.",
+          "source": {
+            "url": "https://gkids.com/films/perfect-blue/",
+            "label": "GKIDS 공식 배급작 소개",
+            "anchor": "아이돌 미마의 배우 전향, 스토커와 살인 사건, 극중극과 현실·환상·사이버 공간의 혼합"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "documentary-montage",
+          "text": "하커와 미나의 일기, 편지, 신문 스크랩, 녹음 일지를 서로의 날짜 순서에 맞춰 배열하는 문서 서술로 여러 사람이 본 사실을 조합한다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/345/pg345-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "목차 및 편집자 서문 45–79행: 일기·편지·신문·녹음 일지의 배열"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 832,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1897|드라큘라",
+        "target": "ANIME|1997|퍼펙트 블루",
+        "tier": "structural",
+        "method": null,
+        "reason": "장면을 이어 붙이는 시간 · 〈드라큘라〉: 여러 날짜에 쓰인 기록을 나란히 배치해 사건을 구성. 〈퍼펙트 블루〉: 꿈의 장면에서 촬영 중인 장면으로 경계 없이 넘어가는 컷.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "5151a59376c79aa3",
+    "pairKey": "ANIME|1997|퍼펙트 블루~~BOOK|1948|인간 실격",
+    "a": "ANIME|1997|퍼펙트 블루",
+    "b": "BOOK|1948|인간 실격",
+    "providerA": [
+      {
+        "providerId": "anime:퍼펙트블루:1997",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "nested-performance",
+          "text": "극중 드라마 속 역할과 미마의 현실, 환상·사이버 공간을 서로 뒤섞는 극중극 구성으로 두 층위의 경계를 흐린다.",
+          "source": {
+            "url": "https://gkids.com/films/perfect-blue/",
+            "label": "GKIDS 공식 배급작 소개",
+            "anchor": "아이돌 미마의 배우 전향, 스토커와 살인 사건, 극중극과 현실·환상·사이버 공간의 혼합"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:8DW4EAAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "first-person-voice",
+          "text": "요조는 겉으로 정상적으로 보이는 자신의 삶을 1인칭으로 서술하면서 그 이면에서 느끼는 실패와 소외를 드러낸다.",
+          "source": {
+            "url": "https://www.ndbooks.com/book/no-longer-human/",
+            "label": "New Directions 원작 소개",
+            "anchor": "요조의 1인칭 서술, 학창 시절 익살꾼 역할과 인간을 이해하기 어렵다는 소외"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 3,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1948|인간 실격",
+        "target": "ANIME|1997|퍼펙트 블루",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈인간 실격〉: 서문 속 세 사진에 나타난 요조의 얼굴과 옷차림을 나란히 묘사. 〈퍼펙트 블루〉: 창문과 거울의 반사로 인물 형상을 중첩.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "6728a6a4dad11669",
+    "pairKey": "ANIME|1997|퍼펙트 블루~~BOOK|1981|한밤의 아이들",
+    "a": "ANIME|1997|퍼펙트 블루",
+    "b": "BOOK|1981|한밤의 아이들",
+    "providerA": [
+      {
+        "providerId": "anime:퍼펙트블루:1997",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "nested-performance",
+          "text": "극중 드라마 속 역할과 미마의 현실, 환상·사이버 공간을 서로 뒤섞는 극중극 구성으로 두 층위의 경계를 흐린다.",
+          "source": {
+            "url": "https://gkids.com/films/perfect-blue/",
+            "label": "GKIDS 공식 배급작 소개",
+            "anchor": "아이돌 미마의 배우 전향, 스토커와 살인 사건, 극중극과 현실·환상·사이버 공간의 혼합"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "openlibrary:/works/OL457179W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "history-personal-parallel",
+          "text": "한 사람의 생애와 독립 이후 인도의 역사를 나란히 엮는 정치적 우화.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/158932/midnights-children-by-salman-rushdie/9780307744111/",
+            "label": "PRH 원작 소개",
+            "anchor": "인도 독립 자정에 태어난 살림이 다른 자정의 아이들과 정신적으로 연결되며, 개인의 역사가 국가의 역사와 얽힌다."
+          }
+        },
+        "batch": "books-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 367,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1981|한밤의 아이들",
+        "target": "ANIME|1997|퍼펙트 블루",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈한밤의 아이들〉: 구술 화자가 사용하는 피클 병과 그 병에 붙은 표지를 이미지로 배치. 〈퍼펙트 블루〉: 창문과 거울의 반사로 인물 형상을 중첩.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "2b60cf1cd805fb47",
+    "pairKey": "ANIME|1997|퍼펙트 블루~~BOOK|1984|참을 수 없는 존재의 가벼움",
+    "a": "ANIME|1997|퍼펙트 블루",
+    "b": "BOOK|1984|참을 수 없는 존재의 가벼움",
+    "providerA": [
+      {
+        "providerId": "anime:퍼펙트블루:1997",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "nested-performance",
+          "text": "극중 드라마 속 역할과 미마의 현실, 환상·사이버 공간을 서로 뒤섞는 극중극 구성으로 두 층위의 경계를 흐린다.",
+          "source": {
+            "url": "https://gkids.com/films/perfect-blue/",
+            "label": "GKIDS 공식 배급작 소개",
+            "anchor": "아이돌 미마의 배우 전향, 스토커와 살인 사건, 극중극과 현실·환상·사이버 공간의 혼합"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "book:참을수없는존재의가벼움:1984",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "philosophical-narration",
+          "text": "영원회귀에 관한 철학적 물음으로 시작해 등장인물의 선택을 가벼움과 무거움이라는 대립으로 다시 읽는다.",
+          "source": {
+            "url": "https://minumsa.minumsa.com/book/96/?view=print",
+            "label": "민음사 작품 소개",
+            "anchor": "토마시와 테레자의 관계, 가벼움과 무거움이라는 대립, 니체의 영원회귀를 시발점으로 개인 선택을 묻는 소설."
+          }
+        },
+        "batch": "books-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 69,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1984|참을 수 없는 존재의 가벼움",
+        "target": "ANIME|1997|퍼펙트 블루",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈참을 수 없는 존재의 가벼움〉: 거울 앞에서 중절모를 쓴 인물의 몸과 반사 모습을 묘사. 〈퍼펙트 블루〉: 창문과 거울의 반사로 인물 형상을 중첩.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "0e24c1732b8475c3",
+    "pairKey": "ANIME|1998|Serial Experiments Lain~~BOOK|1878|안나 카레니나",
+    "a": "ANIME|1998|Serial Experiments Lain",
+    "b": "BOOK|1878|안나 카레니나",
+    "providerA": [
+      {
+        "providerId": "anime:serialexperimentslain:1998",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "maxim-and-scene",
+          "text": "행복한 가족과 불행한 가족에 관한 대구형 첫 문장 뒤에 오블론스키 집안의 구체적인 혼란을 바로 이어 배치한다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/1399/pg1399-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Part One Chapter 1, 43–47행: 오블론스키의 부정이 드러난 뒤 가족과 가정생활 전반의 혼란"
+          }
+        },
+        "batch": "books-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 865,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1878|안나 카레니나",
+        "target": "ANIME|1998|Serial Experiments Lain",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈안나 카레니나〉: 무도회와 기차역의 작은 동작을 여러 감각 묘사로 늘리는 서술. 〈Serial Experiments Lain〉: 움직임이 거의 없는 화면에 전자음과 침묵을 길게 남기는 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "4fee7a58bd3f23ce",
+    "pairKey": "ANIME|1998|Serial Experiments Lain~~BOOK|1942|이방인",
+    "a": "ANIME|1998|Serial Experiments Lain",
+    "b": "BOOK|1942|이방인",
+    "providerA": [
+      {
+        "providerId": "anime:serialexperimentslain:1998",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "book:이방인:1942",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "laconic-first-person",
+          "text": "첫 문단에서 짧고 건조한 1인칭 문장 사이로 어머니의 부고 전보를 끼워 넣고, 화자는 슬픔의 설명보다 장례식에 갈 버스 시각을 계산한다.",
+          "source": {
+            "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780679420262",
+            "label": "PRH Higher Education 영문 본문 샘플",
+            "anchor": "1장 첫 단락 어머니의 죽음, 날짜가 불확실한 화자의 짧은 1인칭 문장, 관공서식 전보 텍스트가 삽입되고 버스 시각을 계산하는 문장이 이어짐."
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 71,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1942|이방인",
+        "target": "ANIME|1998|Serial Experiments Lain",
+        "tier": "structural",
+        "method": null,
+        "reason": "빛과 그림자의 배치 · 〈이방인〉: 해변에서 눈부신 햇빛이 눈과 이마에 닿는 감각을 반복 묘사. 〈Serial Experiments Lain〉: 하얗게 날아간 거리와 검붉은 그림자의 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "900144c7375ce749",
+    "pairKey": "ANIME|2001|센과 치히로의 행방불명~~ANIME|2013|공각기동대 ARISE",
+    "a": "ANIME|2001|센과 치히로의 행방불명",
+    "b": "ANIME|2013|공각기동대 ARISE",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-scale",
+          "text": "과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 3",
+            "anchor": "거리의 양쪽 건물과 작은 인물 세 명"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "wikidata:Q13511909",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-editions.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 700,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2013|공각기동대 ARISE",
+        "target": "ANIME|2001|센과 치히로의 행방불명",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈공각기동대 ARISE〉: 붉은 재킷이 회색 도시 배경에서 두드러지는 색 디자인. 〈센과 치히로의 행방불명〉: 붉은 목욕탕과 푸른 물 위의 열차 풍경을 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "ff8fc84dd5a3b016",
+    "pairKey": "ANIME|2001|센과 치히로의 행방불명~~BOOK|1847|제인 에어",
+    "a": "ANIME|2001|센과 치히로의 행방불명",
+    "b": "BOOK|1847|제인 에어",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-scale",
+          "text": "과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 3",
+            "anchor": "거리의 양쪽 건물과 작은 인물 세 명"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "recurring-natural-image",
+          "text": "손필드의 벼락 맞은 밤나무처럼 구체적인 자연의 이미지에 인물의 관계와 감정을 연결하는 비유가 사용된다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/1260/pg1260-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Chapter XXVII 4949–4981행: 제인의 원칙과 떠남; 5465–5469행: 손리스필드를 떠난 행로; 7015–7017행: 벼락 맞은 밤나무에 빗댄 대화"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 312,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1847|제인 에어",
+        "target": "ANIME|2001|센과 치히로의 행방불명",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈제인 에어〉: 붉은색 커튼과 가구로 둘러싸인 방을 강렬한 색 이미지로 묘사. 〈센과 치히로의 행방불명〉: 붉은 목욕탕과 푸른 물 위의 열차 풍경을 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "c6363045f38a944e",
+    "pairKey": "ANIME|2001|센과 치히로의 행방불명~~BOOK|1879|인형의 집",
+    "a": "ANIME|2001|센과 치히로의 행방불명",
+    "b": "BOOK|1879|인형의 집",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-scale",
+          "text": "과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 3",
+            "anchor": "거리의 양쪽 건물과 작은 인물 세 명"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "extended-metaphor",
+          "text": "노라는 자신의 어린 시절부터 현재의 혼인, 그리고 자녀와의 관계까지 인형 놀이의 비유를 이어 붙여 집 안의 권력관계를 설명한다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/2542/pg2542-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Act III, 3313–3333행: 채권 반환과 헬메르의 반응; 3404–3495행: 노라의 집과 의무에 관한 대화"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 753,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1879|인형의 집",
+        "target": "ANIME|2001|센과 치히로의 행방불명",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈인형의 집〉: 주요 사건을 거실 중심의 한 무대 배치에서 전개. 〈센과 치히로의 행방불명〉: 터널과 다리와 계단을 지나 공간의 층을 이동하는 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "0a9b6ea04b61d4f4",
+    "pairKey": "ANIME|2001|센과 치히로의 행방불명~~BOOK|1967|백년의 고독",
+    "a": "ANIME|2001|센과 치히로의 행방불명",
+    "b": "BOOK|1967|백년의 고독",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-scale",
+          "text": "과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 3",
+            "anchor": "거리의 양쪽 건물과 작은 인물 세 명"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:L8rcswEACAAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "nonlinear-chronicle",
+          "text": "아우렐리아노 대령이 먼 훗날 겪을 순간에서 어린 시절의 기억으로 바로 옮겨 가는 도입으로 서로 다른 시간대를 겹쳐 놓는다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/865853/cien-anos-de-soledad-edicion-deluxe-limitada-centenario--one-hundred-years-of-solitude-centennial-limited-deluxe-edition-by-gabriel-garcia-marquez/",
+            "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+            "anchor": "공식 원작 개시 문장: 아우렐리아노 대령의 먼 과거 회상"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 24,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1967|백년의 고독",
+        "target": "ANIME|2001|센과 치히로의 행방불명",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈백년의 고독〉: 맑은 강과 희고 큰 돌이 놓인 마콘도 초입의 공간 묘사. 〈센과 치히로의 행방불명〉: 터널과 다리와 계단을 지나 공간의 층을 이동하는 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "ef4b654b9a952835",
+    "pairKey": "ANIME|2001|센과 치히로의 행방불명~~BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+    "a": "ANIME|2001|센과 치히로의 행방불명",
+    "b": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-scale",
+          "text": "과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 3",
+            "anchor": "거리의 양쪽 건물과 작은 인물 세 명"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "openlibrary:/works/OL2172356W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "domestic-sf-exposition",
+          "text": "첫 장의 부부 싸움에서 감정 조절기의 다이얼이 대화와 행동에 개입하게 해, 기술이 지배하는 세계를 집안의 일상으로 먼저 보여 준다.",
+          "source": {
+            "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780345404473",
+            "label": "PRH Higher Education 원작 본문 샘플",
+            "anchor": "1장 아침 침실에서 릭과 이란이 감정 조절기 Penfield의 설정을 두고 대화, 릭의 실제 감정이 다이얼 설정과 어긋나는 서술이 중간에 끼어듦."
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 74,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+        "target": "ANIME|2001|센과 치히로의 행방불명",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈안드로이드는 전기양의 꿈을 꾸는가?〉: 황폐해진 아파트 건물과 텅 빈 실내에 남은 사물 배치 묘사. 〈센과 치히로의 행방불명〉: 터널과 다리와 계단을 지나 공간의 층을 이동하는 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "99908f32d41313c5",
+    "pairKey": "ANIME|2001|센과 치히로의 행방불명~~BOOK|1985|시녀 이야기",
+    "a": "ANIME|2001|센과 치히로의 행방불명",
+    "b": "BOOK|1985|시녀 이야기",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-scale",
+          "text": "과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 3",
+            "anchor": "거리의 양쪽 건물과 작은 인물 세 명"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "openlibrary:/works/OL675783W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "first-person-memory-layering",
+          "text": "제1장 체육관에서 잠드는 화자의 1인칭 서술은 남아 있는 농구 골대와 나무 바닥을 통해 그 공간의 과거를 현재 위에 겹친다.",
+          "source": {
+            "url": "https://catdir.loc.gov/catdir/enhancements/fy0665/2006042618-s.html",
+            "label": "미국 의회도서관 출판사 제공 원문 샘플",
+            "anchor": "1부 Night, 1장. 여성들이 감시하에 잠자는 체육관의 현재와 옛 농구·춤·껌 냄새 등 과거의 흔적을 I/we 서술로 교차."
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 57,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1985|시녀 이야기",
+        "target": "ANIME|2001|센과 치히로의 행방불명",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈시녀 이야기〉: 붉은 옷과 흰 날개형 모자가 차지하는 시각적 배치 묘사. 〈센과 치히로의 행방불명〉: 붉은 목욕탕과 푸른 물 위의 열차 풍경을 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "1ff09c85cf952902",
+    "pairKey": "ANIME|2001|센과 치히로의 행방불명~~BOOK|1987|빌러비드",
+    "a": "ANIME|2001|센과 치히로의 행방불명",
+    "b": "BOOK|1987|빌러비드",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-scale",
+          "text": "과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 3",
+            "anchor": "거리의 양쪽 건물과 작은 인물 세 명"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "book:빌러비드:1987",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "sensory-memory",
+          "text": "나무 수액의 냄새와 노동요, 가족 이야기가 현재의 장면을 스위트 홈 농장과 과거의 인물들로 이어 주는 감각적 회상 장치로 쓰인다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/117647/beloved-by-toni-morrison/readers-guide",
+            "label": "출판사 독서 가이드",
+            "anchor": "출판사 독서 가이드 159–186행: 124번지와 빌러비드, 용서받으려는 세서, 감각 자극과 회상, 모성·노예제 갈등"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 17,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1987|빌러비드",
+        "target": "ANIME|2001|센과 치히로의 행방불명",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈빌러비드〉: 124번지 집에 들어온 인물을 감싸는 붉은 빛의 문장 이미지. 〈센과 치히로의 행방불명〉: 붉은 목욕탕과 푸른 물 위의 열차 풍경을 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "0c1a5d3bba5201a5",
+    "pairKey": "ANIME|2001|센과 치히로의 행방불명~~BOOK|1989|남아 있는 나날",
+    "a": "ANIME|2001|센과 치히로의 행방불명",
+    "b": "BOOK|1989|남아 있는 나날",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-scale",
+          "text": "과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 3",
+            "anchor": "거리의 양쪽 건물과 작은 인물 세 명"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "openlibrary:/works/OL59048W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "journey-as-frame",
+          "text": "현재의 자동차 여행을 시간적 틀로 삼아 수십 년에 걸친 집사의 기억을 교차해 들려주는 회고 서술이 사용된다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/85611/the-remains-of-the-day-by-kazuo-ishiguro-introduction-by-salman-rushdie/9780679731726/",
+            "label": "출판사 원작 소개",
+            "anchor": "달링턴 홀 30년 근무, 자동차 여행, 주인의 위대함과 자신의 삶에 관한 회의"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 42,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1989|남아 있는 나날",
+        "target": "ANIME|2001|센과 치히로의 행방불명",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈남아 있는 나날〉: 손님이 머무는 방과 집사가 이동하는 저택의 업무 공간을 구분해 묘사. 〈센과 치히로의 행방불명〉: 터널과 다리와 계단을 지나 공간의 층을 이동하는 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "d51ff5324b8ed682",
+    "pairKey": "ANIME|2001|센과 치히로의 행방불명~~BOOK|2005|나를 보내지 마",
+    "a": "ANIME|2001|센과 치히로의 행방불명",
+    "b": "BOOK|2005|나를 보내지 마",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-scale",
+          "text": "과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 3",
+            "anchor": "거리의 양쪽 건물과 작은 인물 세 명"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:CAFDEAAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "delayed-revelation",
+          "text": "캐시가 현재에서 학교 시절을 되짚고, 학생들이 어른 세계에 관한 정보를 조금씩 알게 하여 독자도 그 세계의 전제를 늦게 이해한다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/85609/never-let-me-go-by-kazuo-ishiguro-with-a-new-introduction/9781400078776/",
+            "label": "출판사 소개·이시구로 인터뷰",
+            "anchor": "출판사 소개·이시구로 인터뷰 265–282행: 캐시의 서술, 위안으로서의 기억 및 어린 학생들에게 조금씩 제공되는 정보"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 11,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|2005|나를 보내지 마",
+        "target": "ANIME|2001|센과 치히로의 행방불명",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈나를 보내지 마〉: 철조망에 붙은 쓰레기와 그 너머 펼쳐진 빈 노퍽 들판의 묘사. 〈센과 치히로의 행방불명〉: 터널과 다리와 계단을 지나 공간의 층을 이동하는 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "0fd3dc3792bf7aa0",
+    "pairKey": "ANIME|2001|센과 치히로의 행방불명~~BOOK|2015|앵무새 죽이기",
+    "a": "ANIME|2001|센과 치히로의 행방불명",
+    "b": "BOOK|2015|앵무새 죽이기",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-scale",
+          "text": "과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 3",
+            "anchor": "거리의 양쪽 건물과 작은 인물 세 명"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:ZTqNCgAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "child-narrator",
+          "text": "스카웃의 어린 시선을 통해 어른들이 정상이라 여기는 인종 및 계층 차별을 낯설게 바라보게 한다.",
+          "source": {
+            "url": "https://www.yes24.com/Product/Goods/18757278",
+            "label": "해당 판본 출판사 제공 소개",
+            "anchor": "스카웃, 젬, 딜, 변호사 애티커스, 은둔하는 이웃, 1930년대 미국 인종차별 재판. 1·2부."
+          }
+        },
+        "batch": "books-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 662,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|2015|앵무새 죽이기",
+        "target": "ANIME|2001|센과 치히로의 행방불명",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈앵무새 죽이기〉: 동네 골목과 집 앞 계단과 법정의 이동을 중심으로 장면을 배치. 〈센과 치히로의 행방불명〉: 터널과 다리와 계단을 지나 공간의 층을 이동하는 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "ae699c1ff225fcb5",
+    "pairKey": "ANIME|2001|센과 치히로의 행방불명~~BOOK|2017|파친코",
+    "a": "ANIME|2001|센과 치히로의 행방불명",
+    "b": "BOOK|2017|파친코",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-scale",
+          "text": "과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 3",
+            "anchor": "거리의 양쪽 건물과 작은 인물 세 명"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "openlibrary:/works/OL17762217W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "multi-generation-chronicle",
+          "text": "한국에서 일본으로 건너가는 선자의 시대에서 출발해 한 이주 가족의 네 세대를 이어서 서술하며 시대마다 변화하는 가족과 사회의 관계를 따라간다.",
+          "source": {
+            "url": "https://www.hachettebookgroup.com/titles/min-jin-lee/pachinko/9781455563937/",
+            "label": "Hachette 원작 소개",
+            "anchor": "선자의 임신과 연인의 기혼 사실, 일본으로 떠나는 혼인 제안, 재일 한인 가족 네 세대"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 44,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|2017|파친코",
+        "target": "ANIME|2001|센과 치히로의 행방불명",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈파친코〉: 영도의 좁은 하숙집과 어시장의 통로를 오가는 일상 동선 묘사. 〈센과 치히로의 행방불명〉: 터널과 다리와 계단을 지나 공간의 층을 이동하는 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "136d0e893beeb64f",
+    "pairKey": "ANIME|2001|센과 치히로의 행방불명~~BOOK|2020|변신·단식 광대",
+    "a": "ANIME|2001|센과 치히로의 행방불명",
+    "b": "BOOK|2020|변신·단식 광대",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-scale",
+          "text": "과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.",
+          "source": {
+            "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+            "label": "Studio Ghibli 공식 작품 스틸 3",
+            "anchor": "거리의 양쪽 건물과 작은 인물 세 명"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:Bo7VDwAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "paradox-allegory",
+          "text": "일상의 규범과 상식에서 벗어난 사건으로 역설을 만들고, 인간과 비인간의 경계를 흔드는 단편들을 함께 묶는다.",
+          "source": {
+            "url": "https://www.changbi.com/BookDetail?bookid=3398",
+            "label": "창비 판본 소개",
+            "anchor": "창비세계문학 78, 변신·단식 광대·법 앞에서 등 22편. 인간과 사물의 경계, 권력, 역설을 중심으로 해설."
+          }
+        },
+        "batch": "books-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 500,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|2020|변신·단식 광대",
+        "target": "ANIME|2001|센과 치히로의 행방불명",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈변신·단식 광대〉: 방 안 인물과 닫힌 문 밖 가족의 위치를 묘사하는 문장. 〈센과 치히로의 행방불명〉: 터널과 다리와 계단을 지나 공간의 층을 이동하는 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "d2c9a7509056ab43",
+    "pairKey": "ANIME|2002|하이바네 연맹~~BOOK|1866|죄와 벌",
+    "a": "ANIME|2002|하이바네 연맹",
+    "b": "BOOK|1866|죄와 벌",
+    "providerA": [
+      {
+        "providerId": "anime:하이바네연맹:2002",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "halo-and-hair-silhouette",
+          "text": "라카의 머리카락은 둥근 고리에 끌려 올라가는 것처럼 삐쳐 있다. 빛고리가 인물의 윤곽까지 바꾸는 디자인이다.",
+          "source": {
+            "url": "https://www.nbcuni.co.jp/rondorobe/anime/haibane/about/rakka.html",
+            "label": "NBC유니버설 · 공식 캐릭터 사전 라카",
+            "anchor": "라카의 이름은 추락하는 꿈에서 왔으며, 머리카락은 머리 위의 고리에 끌리는 것처럼 위로 뻗쳐 있다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "openlibrary:/works/OL45018229W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "ideological-dialogue",
+          "text": "라스콜니코프의 논문 내용을 포르피리와 라주미힌이 대화로 반박하게 하여 이론의 타당성과 실제 범죄의 관련성을 동시에 드러낸다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/2554/pg2554-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Part III Chapter V, 3600–3608, 3684–3707행: 포르피리와 라스콜니코프의 범죄·예외적 인간 논쟁"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 66,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1866|죄와 벌",
+        "target": "ANIME|2002|하이바네 연맹",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈죄와 벌〉: 낮은 천장의 비좁은 하숙방과 복잡한 거리의 공간 대비. 〈하이바네 연맹〉: 높은 벽으로 둘러싸인 마을의 넓은 풍경.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "20fafb754ace88ea",
+    "pairKey": "ANIME|2003|강철의 연금술사~~BOOK|2007|채식주의자",
+    "a": "ANIME|2003|강철의 연금술사",
+    "b": "BOOK|2007|채식주의자",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:37863",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "low-angle-cult-iconography",
+          "text": "1화에서 교주를 담은 장면은 낮은 위치에서 그의 검은 옷을 올려다보게 하고, 뒤편 높은 곳에서 들어오는 빛줄기를 그 위에 얹는다.",
+          "source": {
+            "url": "https://www.hagaren.jp/story/01.html",
+            "label": "2003년 TV판 공식 · 1화 〈태양에 도전하는 자〉 소개 및 장면 사진",
+            "anchor": "현자의 돌을 찾는 형제가 리올에서 코넬로 교주의 기적을 목격한다. 1화 두 번째 공식 스틸은 빛줄기를 받는 교주를 아래에서 올려다본다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "book:채식주의자:2007",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "multiple-testimonies",
+          "text": "세 편의 연작에서 남편, 형부, 언니의 시점이 번갈아 영혜를 바라본다. 중심 인물의 삶을 다른 사람의 목소리로 접하는 구성이다.",
+          "source": {
+            "url": "https://www.changbi.com/BookDetail?bookid=3777",
+            "label": "창비 개정판 공식 소개",
+            "anchor": "영혜를 둘러싼 남편·형부·언니 시점과 식물적 상상력의 관계"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 26,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|2007|채식주의자",
+        "target": "ANIME|2003|강철의 연금술사",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈채식주의자〉: 몸 위의 꽃무늬와 물감의 색을 가까이 묘사하는 장면. 〈강철의 연금술사〉: 차분한 도시색과 선명한 연금술 빛의 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "59dfb4ba70167882",
+    "pairKey": "ANIME|2003|강철의 연금술사~~BOOK|2021|The Rock from the Sky",
+    "a": "ANIME|2003|강철의 연금술사",
+    "b": "BOOK|2021|The Rock from the Sky",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:37863",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "low-angle-cult-iconography",
+          "text": "1화에서 교주를 담은 장면은 낮은 위치에서 그의 검은 옷을 올려다보게 하고, 뒤편 높은 곳에서 들어오는 빛줄기를 그 위에 얹는다.",
+          "source": {
+            "url": "https://www.hagaren.jp/story/01.html",
+            "label": "2003년 TV판 공식 · 1화 〈태양에 도전하는 자〉 소개 및 장면 사진",
+            "anchor": "현자의 돌을 찾는 형제가 리올에서 코넬로 교주의 기적을 목격한다. 1화 두 번째 공식 스틸은 빛줄기를 받는 교주를 아래에서 올려다본다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "openlibrary:/works/OL24327822W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "dramatic-irony",
+          "text": "그림책의 반복되는 위치와 그 위에 있다는 바위의 정보가 등장인물의 확신과 독자의 앎을 분리하여 시각적 긴장과 유머를 만든다.",
+          "source": {
+            "url": "https://www.candlewick.com/9781536222692/the-rock-from-the-sky/",
+            "label": "Candlewick Press 공식 책 소개",
+            "anchor": "2021-04-13 출간, 가장 좋은 자리에 머물고 싶어 하는 등장인물과 그 위에 있는 바위, 불길한 예감과 우정"
+          }
+        },
+        "batch": "books-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 483,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|2021|The Rock from the Sky",
+        "target": "ANIME|2003|강철의 연금술사",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈The Rock from the Sky〉: 거의 비어 있는 풍경과 작은 캐릭터를 넓은 페이지에 배치. 〈강철의 연금술사〉: 금속 갑옷의 큰 형상과 작은 인물을 한 화면에 배치.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "752d8d3465a1c30e",
+    "pairKey": "ANIME|2005|신 도라에몽~~ANIME|2009|레드라인",
+    "a": "ANIME|2005|신 도라에몽",
+    "b": "ANIME|2009|레드라인",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:65733",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:6675",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "hand-drawn-movement",
+          "text": "약 십만 장의 손그림을 사용해 차가 달리는 동작을 애니메이션으로 구현했다.",
+          "source": {
+            "url": "https://madhouse.co.jp/english/works/movie_redline/",
+            "label": "MADHOUSE · 제작사 / 카탈로그 2009 영화제판, 일본 극장 2010",
+            "anchor": "군사 행성을 달리는 레이스에서 JP는 차와 운전술로 승부. 제작사는 7년, 약 십만 장의 손그림을 기록. 일본 개봉 연도는 카탈로그 키와 별개."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 429,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2005|신 도라에몽",
+        "target": "ANIME|2009|레드라인",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈신 도라에몽〉: 원작의 둥근 인물 비례를 매끈한 윤곽선으로 그린 화면. 〈레드라인〉: 손으로 그린 굵은 외곽선과 과장된 원근감.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "f2770be8a1273c2a",
+    "pairKey": "ANIME|2006|데스노트~~BOOK|1985|시녀 이야기",
+    "a": "ANIME|2006|데스노트",
+    "b": "BOOK|1985|시녀 이야기",
+    "providerA": [
+      {
+        "providerId": "anime:데스노트:2006",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "foreground-human-background-shinigami",
+          "text": "2화의 대표 장면은 팔을 머리 뒤로 올리고 앉은 라이토를 앞에 두고 그 어깨 너머에 웃는 사신을 둔다. 두 표정이 한 화면 안에서 대비된다.",
+          "source": {
+            "url": "https://www.netflix.com/jp/title/70204970",
+            "label": "넷플릭스 · 2006년 애니메이션 회차 목록과 1·2화 장면 이미지",
+            "anchor": "1화 이미지에서 라이토는 고개를 숙여 손에 기대고 얼굴 상당 부분이 그늘에 잠긴다. 2화 이미지는 머리 뒤로 팔을 든 라이토와 그 뒤에서 웃는 사신을 앞뒤로 배치한다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "openlibrary:/works/OL675783W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "first-person-memory-layering",
+          "text": "제1장 체육관에서 잠드는 화자의 1인칭 서술은 남아 있는 농구 골대와 나무 바닥을 통해 그 공간의 과거를 현재 위에 겹친다.",
+          "source": {
+            "url": "https://catdir.loc.gov/catdir/enhancements/fy0665/2006042618-s.html",
+            "label": "미국 의회도서관 출판사 제공 원문 샘플",
+            "anchor": "1부 Night, 1장. 여성들이 감시하에 잠자는 체육관의 현재와 옛 농구·춤·껌 냄새 등 과거의 흔적을 I/we 서술로 교차."
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 56,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1985|시녀 이야기",
+        "target": "ANIME|2006|데스노트",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈시녀 이야기〉: 붉은 옷과 흰 날개형 모자가 차지하는 시각적 배치 묘사. 〈데스노트〉: 인물 대립을 붉은색과 푸른색으로 대비시키는 이미지.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "15111bc7bfb30746",
+    "pairKey": "ANIME|2006|시간을 달리는 소녀~~BOOK|1890|도리언 그레이의 초상",
+    "a": "ANIME|2006|시간을 달리는 소녀",
+    "b": "BOOK|1890|도리언 그레이의 초상",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:14069",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "line",
+          "text": "마코토의 얼굴에 장식적인 선과 복잡한 면을 줄여 어린아이와 어른 사이를 오가는 표정의 미세한 변화를 자유롭게 그릴 수 있도록 했다.",
+          "source": {
+            "url": "https://www.awn.com/animationworld/girl-who-leapt-through-time-interview-director-mamoru-hosoda",
+            "label": "호소다 마모루 감독 직접 인터뷰",
+            "anchor": "마코토 캐릭터 디자인 문답: 17세의 어린 면과 성숙한 면을 표현하기 위해 장식적 얼굴 대신 단순한 설계로 다양한 표정 변화에 집중."
+          }
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "symbolic-portrait",
+          "text": "바질이 그린 초상화가 도리언의 외적 아름다움과 내면의 변화를 대비시키는 중심 사물이다.",
+          "source": {
+            "url": "https://minumsa.minumsa.com/book/21973/?view=reader",
+            "label": "민음사 1890 리핀콧 판본 계열 소개",
+            "anchor": "1891년 결정판과 1890년 월간 리핀콧 판본을 구분. 바질의 초상화, 아름다움과 덧없는 젊음을 깨닫는 도리언, 해리 경의 쾌락주의."
+          }
+        },
+        "batch": "books-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 829,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1890|도리언 그레이의 초상",
+        "target": "ANIME|2006|시간을 달리는 소녀",
+        "tier": "structural",
+        "method": null,
+        "reason": "이미지의 반복 · 〈도리언 그레이의 초상〉: 동일한 초상화의 표면 변화를 반복 묘사. 〈시간을 달리는 소녀〉: 교실과 골목의 같은 시간대를 다른 움직임으로 반복.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "62628c8d242e2bbc",
+    "pairKey": "ANIME|2007|초속 5센티미터~~BOOK|1952|노인과 바다",
+    "a": "ANIME|2007|초속 5센티미터",
+    "b": "BOOK|1952|노인과 바다",
+    "providerA": [
+      {
+        "providerId": "anilist:1689",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "three-intervals",
+          "text": "한 번의 이별에서 갈라져 나온 시간을 서로 다른 때에 놓인 세 개의 짧은 이야기로 구성한다.",
+          "source": {
+            "url": "https://gkids.com/films/5-centimeters-per-second/",
+            "label": "GKIDS · 신카이 마코토 2007년 애니메이션, 실사 리메이크 제외",
+            "anchor": "어린 다카키와 아카리의 이사와 이별, 말하지 못한 감정을 따라가는 세 편의 짧은 이야기."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "book:노인과바다:1952",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "symbolic-image",
+          "text": "고기잡이에서 돌아온 산티아고가 젊은 시절 보았던 아프리카 해변의 사자를 꿈꾸며 오래된 생기와 기억을 불러오는 구체적인 이미지가 나타난다.",
+          "source": {
+            "url": "https://www.simonandschuster.com/books/Old-Man-and-the-Sea/Ernest-Hemingway/9780743237307",
+            "label": "출판사 공식 원작 소개·독서 자료",
+            "anchor": "84일 동안 고기 잡지 못한 어부, 혼자 출항, 꿈에 나오는 아프리카 해변의 사자"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 904,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2007|초속 5센티미터",
+        "target": "BOOK|1952|노인과 바다",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈초속 5센티미터〉: 철도 선로와 건널목을 여러 장면의 배경에 반복. 〈노인과 바다〉: 작은 배의 가장자리와 수평선 사이 넓은 물을 반복적으로 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "7d77dd840c387eab",
+    "pairKey": "ANIME|2009|레드라인~~ANIME|2017|블레이드 러너: 블랙 아웃 2022",
+    "a": "ANIME|2009|레드라인",
+    "b": "ANIME|2017|블레이드 러너: 블랙 아웃 2022",
+    "providerA": [
+      {
+        "providerId": "anilist:6675",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "hand-drawn-movement",
+          "text": "약 십만 장의 손그림을 사용해 차가 달리는 동작을 애니메이션으로 구현했다.",
+          "source": {
+            "url": "https://madhouse.co.jp/english/works/movie_redline/",
+            "label": "MADHOUSE · 제작사 / 카탈로그 2009 영화제판, 일본 극장 2010",
+            "anchor": "군사 행성을 달리는 레이스에서 JP는 차와 운전술로 승부. 제작사는 7년, 약 십만 장의 손그림을 기록. 일본 개봉 연도는 카탈로그 키와 별개."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:475946",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "animation-prequel",
+          "text": "실사 장편 블레이드 러너 2049의 이전 사건을 단편 애니메이션으로 구성한다.",
+          "source": {
+            "url": "https://www.crunchyroll.com/ko/series/GR09Z7W7R/blade-runner-black-out-2022",
+            "label": "크런치롤 공식 배급",
+            "anchor": "와타나베 신이치로가 연출한 블레이드 러너 2049의 단편 애니메이션 프롤로그."
+          }
+        },
+        "batch": "anime-films-series.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 456,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2017|블레이드 러너: 블랙 아웃 2022",
+        "target": "ANIME|2009|레드라인",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈블레이드 러너: 블랙 아웃 2022〉: 검은 윤곽과 과장된 움직임이 두드러지는 손그림 애니메이션. 〈레드라인〉: 손으로 그린 굵은 외곽선과 과장된 원근감.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "b76621b44bc575bd",
+    "pairKey": "ANIME|2009|레드라인~~ANIME|2023|블루 자이언트",
+    "a": "ANIME|2009|레드라인",
+    "b": "ANIME|2023|블루 자이언트",
+    "providerA": [
+      {
+        "providerId": "anilist:6675",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "hand-drawn-movement",
+          "text": "약 십만 장의 손그림을 사용해 차가 달리는 동작을 애니메이션으로 구현했다.",
+          "source": {
+            "url": "https://madhouse.co.jp/english/works/movie_redline/",
+            "label": "MADHOUSE · 제작사 / 카탈로그 2009 영화제판, 일본 극장 2010",
+            "anchor": "군사 행성을 달리는 레이스에서 JP는 차와 운전술로 승부. 제작사는 7년, 약 십만 장의 손그림을 기록. 일본 개봉 연도는 카탈로그 키와 별개."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:887870",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "performed-music",
+          "text": "히로미가 작곡한 음악과 전문 연주자의 색소폰·드럼 연주를 영화 속 재즈 공연 장면의 소리로 사용한다.",
+          "source": {
+            "url": "https://gkids.com/2024/01/29/the-critically-acclaimed-jazz-anime-film-blue-giant-comes-to-blu-ray-and-major-digital-platforms-this-spring/",
+            "label": "GKIDS 배급사 음악 상세",
+            "anchor": "히로미의 음악, 바바 토모아키 색소폰, 이시카와 슌 드럼"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 596,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2023|블루 자이언트",
+        "target": "ANIME|2009|레드라인",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈블루 자이언트〉: 손그림 일상 장면에 3D 연주 동작과 그래픽 효과를 결합. 〈레드라인〉: 손으로 그린 굵은 외곽선과 과장된 원근감.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "3d862ba3500f230c",
+    "pairKey": "ANIME|2010|다다미 넉 장 반 세계일주~~ANIME|2013|슈타인즈 게이트 극장판 - 부하영역의 데자뷰",
+    "a": "ANIME|2010|다다미 넉 장 반 세계일주",
+    "b": "ANIME|2013|슈타인즈 게이트 극장판 - 부하영역의 데자뷰",
+    "providerA": [
+      {
+        "providerId": "anime:다다미넉장반세계일주:2010",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "live-location-photo-collage",
+          "text": "감독은 교토의 실제 장소를 찍은 사진을 계속 배경으로 쓰지 않고, 애니메이션 그림 사이에 콜라주처럼 끼웠다.",
+          "source": {
+            "url": "https://news.mynavi.jp/article/20100421-yojouhan/2",
+            "label": "마이나비 · 방영 당시 유아사 마사아키 감독 인터뷰",
+            "anchor": "실제 교토 장소를 찍은 사진을 애니메이션 그림 사이에 콜라주처럼 끼운다고 설명한다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:225745",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 410,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2013|슈타인즈 게이트 극장판 - 부하영역의 데자뷰",
+        "target": "ANIME|2010|다다미 넉 장 반 세계일주",
+        "tier": "structural",
+        "method": null,
+        "reason": "이미지의 반복 · 〈슈타인즈 게이트 극장판 - 부하영역의 데자뷰〉: 같은 실험실과 아키하바라 거리의 순간이 되돌아오는 편집. 〈다다미 넉 장 반 세계일주〉: 같은 캠퍼스 풍경과 사건을 매회 다르게 배열.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "616557bd7154b65f",
+    "pairKey": "ANIME|2010|다다미 넉 장 반 세계일주~~BOOK|1851|모비 딕",
+    "a": "ANIME|2010|다다미 넉 장 반 세계일주",
+    "b": "BOOK|1851|모비 딕",
+    "providerA": [
+      {
+        "providerId": "anime:다다미넉장반세계일주:2010",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "live-location-photo-collage",
+          "text": "감독은 교토의 실제 장소를 찍은 사진을 계속 배경으로 쓰지 않고, 애니메이션 그림 사이에 콜라주처럼 끼웠다.",
+          "source": {
+            "url": "https://news.mynavi.jp/article/20100421-yojouhan/2",
+            "label": "마이나비 · 방영 당시 유아사 마사아키 감독 인터뷰",
+            "anchor": "실제 교토 장소를 찍은 사진을 애니메이션 그림 사이에 콜라주처럼 끼운다고 설명한다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "symbolic-object",
+          "text": "돛대에 박아 놓은 금화가 흰 고래 추적의 보상이자 에이해브가 끊임없이 바라보는 상징적 사물로 되풀이된다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/2701/pg2701-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Chapter 99, 4029–4037행: 돛대에 고정된 금화의 상징과 에이해브의 시선"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 748,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1851|모비 딕",
+        "target": "ANIME|2010|다다미 넉 장 반 세계일주",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈모비 딕〉: 선박 이야기 사이에 고래의 분류와 묘사를 독립된 장으로 삽입. 〈다다미 넉 장 반 세계일주〉: 단순한 색면 위에 평면적으로 배열된 인물.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "73f6cf2813bb44c8",
+    "pairKey": "ANIME|2011|Persona 4 the Animation~~BOOK|1967|백년의 고독",
+    "a": "ANIME|2011|Persona 4 the Animation",
+    "b": "BOOK|1967|백년의 고독",
+    "providerA": [
+      {
+        "providerId": "anilist:10588",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:L8rcswEACAAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "nonlinear-chronicle",
+          "text": "아우렐리아노 대령이 먼 훗날 겪을 순간에서 어린 시절의 기억으로 바로 옮겨 가는 도입으로 서로 다른 시간대를 겹쳐 놓는다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/865853/cien-anos-de-soledad-edicion-deluxe-limitada-centenario--one-hundred-years-of-solitude-centennial-limited-deluxe-edition-by-gabriel-garcia-marquez/",
+            "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+            "anchor": "공식 원작 개시 문장: 아우렐리아노 대령의 먼 과거 회상"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 656,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2011|Persona 4 the Animation",
+        "target": "BOOK|1967|백년의 고독",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈Persona 4 the Animation〉: 선명한 노랑과 검정의 전환 화면. 〈백년의 고독〉: 공중을 가득 채우는 노란 꽃의 문장 이미지.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "c5c68d10787d2438",
+    "pairKey": "ANIME|2011|마법소녀 마도카 마기카~~ANIME|2014|기생수",
+    "a": "ANIME|2011|마법소녀 마도카 마기카",
+    "b": "ANIME|2014|기생수",
+    "providerA": [
+      {
+        "providerId": "anime:마법소녀마도카마기카:2011",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "contrasting-motion-vocabularies",
+          "text": "이누카레는 마녀와 사역마가 다른 인물들과 확연히 다르게 움직이도록 설계했다. 낯선 존재임을 생김새뿐 아니라 움직임으로도 구분한다.",
+          "source": {
+            "url": "https://note.com/madoka_magica/n/na9738d2c8ac5?hl=en",
+            "label": "공식 TV판 가이드북 · 극단 이누카레 인터뷰 재록",
+            "anchor": "연출진은 마녀와 사역마의 움직임이 다른 등장인물의 움직임과 두드러지게 다르도록 했다고 설명한다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:tv:61459",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "limb-to-face-transformation",
+          "text": "미기의 설정화에서는 가늘게 늘어난 돌기 끝에 눈이 달리고 손바닥 쪽에 이빨 난 입이 벌어진다. 손의 일부가 얼굴의 일부로 바뀐다.",
+          "source": {
+            "url": "https://www.vap.co.jp/kiseiju/sp/chara/migi.html",
+            "label": "VAP · 2014년 애니메이션 미기 캐릭터 설정화",
+            "anchor": "공식 설정화와 변형 예시 그림에서 손가락처럼 가늘게 뻗은 돌기 끝에 눈이 달리고, 손바닥 쪽에 이빨이 난 입이 나타나는 형상을 확인."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 209,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2011|마법소녀 마도카 마기카",
+        "target": "ANIME|2014|기생수",
+        "tier": "structural",
+        "method": null,
+        "reason": "선과 형태의 움직임 · 〈마법소녀 마도카 마기카〉: 일상 캐릭터의 매끈한 선과 결계의 불규칙한 윤곽 대비. 〈기생수〉: 인체 윤곽이 늘어나고 갈라지는 형상 변화.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "2cb23ff470428bf7",
+    "pairKey": "ANIME|2011|슈타인즈 게이트~~ANIME|2013|슈타인즈 게이트 극장판 - 부하영역의 데자뷰",
+    "a": "ANIME|2011|슈타인즈 게이트",
+    "b": "ANIME|2013|슈타인즈 게이트 극장판 - 부하영역의 데자뷰",
+    "providerA": [
+      {
+        "providerId": "anime:슈타인즈게이트:2011",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "blown-light-vs-shadowed-profile",
+          "text": "1화의 한 장면에서는 기둥 사이의 빛을 거의 흰색으로 비우고, 옆을 보는 인물의 머리칼과 등은 어둠에 둔다. 얼굴은 밝고 어두운 두 면 사이에 걸린다.",
+          "source": {
+            "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?partId=10693001&workId=10693",
+            "label": "도코모 d애니메이션 스토어 · 2011년 TV판 1화 공식 회차 스틸",
+            "anchor": "1화 배급 대표 이미지에서 기둥 사이로 흰 역광이 들어오고, 옆을 향한 인물의 얼굴 앞쪽과 그늘에 잠긴 머리카락이 뚜렷이 갈린다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:225745",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 409,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2013|슈타인즈 게이트 극장판 - 부하영역의 데자뷰",
+        "target": "ANIME|2011|슈타인즈 게이트",
+        "tier": "structural",
+        "method": null,
+        "reason": "이미지의 반복 · 〈슈타인즈 게이트 극장판 - 부하영역의 데자뷰〉: 같은 실험실과 아키하바라 거리의 순간이 되돌아오는 편집. 〈슈타인즈 게이트〉: 같은 실험실 배치와 거리 풍경이 여러 번 되풀이됨.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "7bc90abfbade6827",
+    "pairKey": "ANIME|2012|마법소녀 마도카☆마기카 [전편] 시작의 이야기~~ANIME|2020|진격의 거인 ~크로니클~",
+    "a": "ANIME|2012|마법소녀 마도카☆마기카 [전편] 시작의 이야기",
+    "b": "ANIME|2020|진격의 거인 ~크로니클~",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:152042",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "recut",
+          "text": "TV판 초반부를 장편으로 재구성하고 새로 제작한 컷을 포함한 전후편의 첫 작품이다.",
+          "source": {
+            "url": "https://online.aniplex.co.jp/itemVaBhWPnG.html",
+            "label": "애니플렉스 공식 판매",
+            "anchor": "TV 전 12화를 재편집하고 새 컷을 더한 극장판 전후편."
+          }
+        },
+        "batch": "anime-films-series.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:714194",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "recut",
+          "text": "TV 시즌 1~3의 59개 에피소드를 한 편의 영화로 압축해 재배열한다.",
+          "source": {
+            "url": "https://aot-portal.com/animation/movie-chronicle/",
+            "label": "진격의 거인 공식 포털",
+            "anchor": "2020년 7월 개봉, 시즌 1~3 총 59화를 단일 영화로 재편집."
+          }
+        },
+        "batch": "anime-films-series.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 389,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2020|진격의 거인 ~크로니클~",
+        "target": "ANIME|2012|마법소녀 마도카☆마기카 [전편] 시작의 이야기",
+        "tier": "sourced-facets",
+        "method": null,
+        "reason": "이미 만들어진 에피소드나 영상 조각을 다시 골라 이어 붙여 시간과 관람 리듬을 재구성합니다. 〈진격의 거인 ~크로니클~〉: TV 시즌 1~3의 59개 에피소드를 한 편의 영화로 압축해 재배열한다. 〈마법소녀 마도카☆마기카 [전편] 시작의 이야기〉: TV판 초반부를 장편으로 재구성하고 새로 제작한 컷을 포함한 전후편의 첫 작품이다.",
+        "citations": [
+          {
+            "edition": "ANIME|2020|진격의 거인 ~크로니클~",
+            "source": "https://aot-portal.com/animation/movie-chronicle/",
+            "label": "진격의 거인 공식 포털",
+            "kind": "observed"
+          },
+          {
+            "edition": "ANIME|2012|마법소녀 마도카☆마기카 [전편] 시작의 이야기",
+            "source": "https://online.aniplex.co.jp/itemVaBhWPnG.html",
+            "label": "애니플렉스 공식 판매",
+            "kind": "observed"
+          }
+        ],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 0
+    }
+  },
+  {
+    "id": "a1a63204baae1b9c",
+    "pairKey": "ANIME|2013|진격의 거인~~BOOK|1965|듄",
+    "a": "ANIME|2013|진격의 거인",
+    "b": "BOOK|1965|듄",
+    "providerA": [
+      {
+        "providerId": "anime:진격의거인:2013",
+        "formLead": {
+          "status": "grounded-reading",
+          "confidence": "interpretation anchored to source",
+          "axis": "scale-by-familiar-landmark",
+          "text": "초대형 거인의 덩치를 이미 거대하게 설정한 50m 성벽과 견주어 보여 준다. 익숙한 경계의 높이가 인물의 크기를 읽는 기준이다.",
+          "source": {
+            "url": "https://www.witstudio.co.jp/works/shingeki",
+            "label": "WIT STUDIO · 2013년 TV판 작품 기록",
+            "anchor": "거인의 침략을 막는 50m 성벽과 그 너머를 보고 싶어 하는 에렌. 성벽보다 큰 거인이 등장한다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "openlibrary:/works/OL893414W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "fictional-document-epigraph",
+          "text": "첫 장은 이룰란 공주의 가상 역사 기록을 제사로 앞세운 뒤 소년 폴의 현재로 돌아가, 아직 벌어지지 않은 일을 이미 기록된 역사처럼 비춘다.",
+          "source": {
+            "url": "https://sites.prh.com/dune/read-an-excerpt",
+            "label": "PRH 공식 원작 발췌",
+            "anchor": "1장 서두에 이룰란 공주가 작성한 무앗딥 관련 가상의 기록을 인용한 뒤 아라키스로 떠나기 전 소년 폴 아트레이데스의 장면으로 전환."
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 81,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1965|듄",
+        "target": "ANIME|2013|진격의 거인",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈듄〉: 거대한 모래벌레와 사막 위 인간의 크기 차를 문장으로 서술. 〈진격의 거인〉: 높은 벽과 거대한 형상 앞에 작게 놓인 인물들.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "9195582a9c0752de",
+    "pairKey": "ANIME|2013|진격의 거인~~BOOK|2014|소년이 온다",
+    "a": "ANIME|2013|진격의 거인",
+    "b": "BOOK|2014|소년이 온다",
+    "providerA": [
+      {
+        "providerId": "anime:진격의거인:2013",
+        "formLead": {
+          "status": "grounded-reading",
+          "confidence": "interpretation anchored to source",
+          "axis": "scale-by-familiar-landmark",
+          "text": "초대형 거인의 덩치를 이미 거대하게 설정한 50m 성벽과 견주어 보여 준다. 익숙한 경계의 높이가 인물의 크기를 읽는 기준이다.",
+          "source": {
+            "url": "https://www.witstudio.co.jp/works/shingeki",
+            "label": "WIT STUDIO · 2013년 TV판 작품 기록",
+            "anchor": "거인의 침략을 막는 50m 성벽과 그 너머를 보고 싶어 하는 에렌. 성벽보다 큰 거인이 등장한다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "book:소년이온다:2014",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "multiple-testimonies",
+          "text": "동호를 둘러싼 사람들과 이후 세월을 살아가는 편집자, 노동자, 수감자, 어머니의 목소리를 나누어 들려줌으로써 한 사건이 여러 사람에게 남긴 기억을 이어 붙인다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/536652/human-acts-by-han-kang/9781101906736/",
+            "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+            "anchor": "편집자·공장 노동자·수감자·어머니 등 여러 인물의 목소리"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 30,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|2014|소년이 온다",
+        "target": "ANIME|2013|진격의 거인",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈소년이 온다〉: 상무관에 놓인 관과 그 사이를 이동하는 인물의 거리 묘사. 〈진격의 거인〉: 격자로 배열된 도시 지붕과 높은 성벽.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "6780bf05af86499a",
+    "pairKey": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE~~ANIME|2026|타코피의 원죄 -고마워, 또 만나-",
+    "a": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+    "b": "ANIME|2026|타코피의 원죄 -고마워, 또 만나-",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:62070",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "recut",
+          "text": "기존 극장 공개 4편을 각각 두 편의 TV 에피소드로 나누고 후속 극장판과 연결되는 새 에피소드 두 편을 더한다.",
+          "source": {
+            "url": "https://production-ig.co.jp/works/kokaku-a",
+            "label": "Production I.G 공식 작품 소개",
+            "anchor": "기존 ARISE 4편을 각 전후편으로 재편집하고 신극장판에 이어지는 완전 신작 2화를 추가. 젊은 모토코의 부대 창설 과정."
+          }
+        },
+        "batch": "anime-films-series.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:1700953",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "recut",
+          "text": "TV 애니메이션 전 6화를 극장용으로 다시 편집하고 새 장면을 추가한다.",
+          "source": {
+            "url": "https://www.tbs.co.jp/anime/takopi_project/news/news20260818.html",
+            "label": "TBS 영화 개봉 발표",
+            "anchor": "전 6화의 재편집과 새로운 장면 추가, 2026년 11월 27일 개봉."
+          }
+        },
+        "batch": "anime-films-series.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 684,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2026|타코피의 원죄 -고마워, 또 만나-",
+        "target": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+        "tier": "sourced-facets",
+        "method": null,
+        "reason": "이미 만들어진 에피소드나 영상 조각을 다시 골라 이어 붙여 시간과 관람 리듬을 재구성합니다. 〈타코피의 원죄 -고마워, 또 만나-〉: TV 애니메이션 전 6화를 극장용으로 다시 편집하고 새 장면을 추가한다. 〈공각기동대 ARISE ALTERNATIVE ARCHITECTURE〉: 기존 극장 공개 4편을 각각 두 편의 TV 에피소드로 나누고 후속 극장판과 연결되는 새 에피소드 두 편을 더한다.",
+        "citations": [
+          {
+            "edition": "ANIME|2026|타코피의 원죄 -고마워, 또 만나-",
+            "source": "https://www.tbs.co.jp/anime/takopi_project/news/news20260818.html",
+            "label": "TBS 영화 개봉 발표",
+            "kind": "observed"
+          },
+          {
+            "edition": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+            "source": "https://production-ig.co.jp/works/kokaku-a",
+            "label": "Production I.G 공식 작품 소개",
+            "kind": "observed"
+          }
+        ],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 0
+    }
+  },
+  {
+    "id": "46a28e721331e861",
+    "pairKey": "ANIME|2016|너의 이름은.~~BOOK|1952|노인과 바다",
+    "a": "ANIME|2016|너의 이름은.",
+    "b": "BOOK|1952|노인과 바다",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:372058",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "city-country-contrast",
+          "text": "세부를 살린 시골 풍경과 움직임이 가득한 도시 거리를 대비해 두 인물의 다른 생활공간을 보여 준다.",
+          "source": {
+            "url": "https://gkids.com/films/your-name/",
+            "label": "GKIDS · 신카이 마코토 애니메이션",
+            "anchor": "도시의 타키와 시골의 미츠하가 서로의 몸에서 깨어나며 두 장소의 서로 다른 일상에 들어간다."
+          }
+        },
+        "batch": "japan-studio.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "book:노인과바다:1952",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "symbolic-image",
+          "text": "고기잡이에서 돌아온 산티아고가 젊은 시절 보았던 아프리카 해변의 사자를 꿈꾸며 오래된 생기와 기억을 불러오는 구체적인 이미지가 나타난다.",
+          "source": {
+            "url": "https://www.simonandschuster.com/books/Old-Man-and-the-Sea/Ernest-Hemingway/9780743237307",
+            "label": "출판사 공식 원작 소개·독서 자료",
+            "anchor": "84일 동안 고기 잡지 못한 어부, 혼자 출항, 꿈에 나오는 아프리카 해변의 사자"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 593,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "ANIME|2016|너의 이름은.",
+        "target": "BOOK|1952|노인과 바다",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈너의 이름은.〉: 도쿄의 수직 건물과 산간 마을의 넓은 호수 풍경 대비. 〈노인과 바다〉: 작은 배의 가장자리와 수평선 사이 넓은 물을 반복적으로 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "ad792f88664d8385",
+    "pairKey": "ANIME|2017|보석의 나라~~BOOK|2007|채식주의자",
+    "a": "ANIME|2017|보석의 나라",
+    "b": "BOOK|2007|채식주의자",
+    "providerA": [
+      {
+        "providerId": "anime:보석의나라:2017",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "simulated-crystalline-hair",
+          "text": "포스의 머리카락은 완전히 투명한 물체로 두지 않았다. 굴절·반사용 모델과 하이라이트를 조합해 머리 안쪽이 훤히 보이지 않아도 보석처럼 빛나게 했다.",
+          "source": {
+            "url": "https://cgworld.jp/feature/201710-cgw231T2-houseki-3.html",
+            "label": "CGWORLD · 오렌지의 CG 제작진이 제시한 포스 머리카락 제작 자료·발언",
+            "anchor": "속이 전부 비치지 않되 투명해 보이도록 굴절·반사용 모델과 색을 조절하고, 하이라이트 소재를 더했다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "book:채식주의자:2007",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "multiple-testimonies",
+          "text": "세 편의 연작에서 남편, 형부, 언니의 시점이 번갈아 영혜를 바라본다. 중심 인물의 삶을 다른 사람의 목소리로 접하는 구성이다.",
+          "source": {
+            "url": "https://www.changbi.com/BookDetail?bookid=3777",
+            "label": "창비 개정판 공식 소개",
+            "anchor": "영혜를 둘러싼 남편·형부·언니 시점과 식물적 상상력의 관계"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 232,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2017|보석의 나라",
+        "target": "BOOK|2007|채식주의자",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈보석의 나라〉: 밝은 풀밭과 반투명 보석 색의 대비. 〈채식주의자〉: 몸 위의 꽃무늬와 물감의 색을 가까이 묘사하는 장면.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "21c1f06098be0e91",
+    "pairKey": "ANIME|2018|슈타인즈 게이트 제로~~BOOK|1965|듄",
+    "a": "ANIME|2018|슈타인즈 게이트 제로",
+    "b": "BOOK|1965|듄",
+    "providerA": [
+      {
+        "providerId": "tmdb:tv:78102",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-editions.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "openlibrary:/works/OL893414W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "fictional-document-epigraph",
+          "text": "첫 장은 이룰란 공주의 가상 역사 기록을 제사로 앞세운 뒤 소년 폴의 현재로 돌아가, 아직 벌어지지 않은 일을 이미 기록된 역사처럼 비춘다.",
+          "source": {
+            "url": "https://sites.prh.com/dune/read-an-excerpt",
+            "label": "PRH 공식 원작 발췌",
+            "anchor": "1장 서두에 이룰란 공주가 작성한 무앗딥 관련 가상의 기록을 인용한 뒤 아라키스로 떠나기 전 소년 폴 아트레이데스의 장면으로 전환."
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 647,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2018|슈타인즈 게이트 제로",
+        "target": "BOOK|1965|듄",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈슈타인즈 게이트 제로〉: 회색 겨울 풍경과 청색 디지털 이미지가 반복되는 팔레트. 〈듄〉: 홍채와 흰자 전체가 푸른 눈을 반복해서 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "30c0da5b6f4ee3f6",
+    "pairKey": "ANIME|2019|Sora no Aosa wo Shiru Hito yo~~ANIME|2023|플루토",
+    "a": "ANIME|2019|Sora no Aosa wo Shiru Hito yo",
+    "b": "ANIME|2023|플루토",
+    "providerA": [
+      {
+        "providerId": "anilist:108577",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "line",
+          "text": "아오이의 눈썹을 굵게 디자인해 캐릭터의 강한 의지를 얼굴선에 나타낸다.",
+          "source": {
+            "url": "https://soraaoproject.jp/",
+            "label": "영화 공식 감독·각본·캐릭터디자인 대담",
+            "anchor": "캐릭터의 의지 강함을 나타내기 위해 아오이의 눈썹을 굵게 그림."
+          }
+        },
+        "batch": "anime-films-series.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anime:플루토:2023",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "character-acting-in-model-sheets",
+          "text": "설정표에서 키를 맞추느라 똑바로 서 있는 인물까지 자세를 다듬었다. 우라사와는 어떤 등은 더 굽히고, 어떤 얼굴은 덜 험하게 해 달라고 주문했다.",
+          "source": {
+            "url": "https://www.gigazine.net/gsc_news/en/20231026-pluto-naoki-urasawa-interview",
+            "label": "GIGAZINE · 애니메이션 감수에 직접 관여한 우라사와 나오키 인터뷰",
+            "anchor": "캐릭터 설정용 신장 비교표에서 곧게 서 있는 자세를 인물에 맞게 굽히거나, 지나치게 굳은 얼굴을 조정해 달라고 한 사례를 말한다."
+          }
+        },
+        "batch": "anime-television-independent.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 650,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2019|Sora no Aosa wo Shiru Hito yo",
+        "target": "ANIME|2023|플루토",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈Sora no Aosa wo Shiru Hito yo〉: 산간 마을의 넓은 풍경과 오래된 연습실을 교차. 〈플루토〉: 넓은 미래 도시와 좁은 실내의 교차.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "bc70d4b513b2d1e0",
+    "pairKey": "ANIME|2020|진격의 거인 ~크로니클~~~ANIME|2026|타코피의 원죄 -고마워, 또 만나-",
+    "a": "ANIME|2020|진격의 거인 ~크로니클~",
+    "b": "ANIME|2026|타코피의 원죄 -고마워, 또 만나-",
+    "providerA": [
+      {
+        "providerId": "tmdb:movie:714194",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "recut",
+          "text": "TV 시즌 1~3의 59개 에피소드를 한 편의 영화로 압축해 재배열한다.",
+          "source": {
+            "url": "https://aot-portal.com/animation/movie-chronicle/",
+            "label": "진격의 거인 공식 포털",
+            "anchor": "2020년 7월 개봉, 시즌 1~3 총 59화를 단일 영화로 재편집."
+          }
+        },
+        "batch": "anime-films-series.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:1700953",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "recut",
+          "text": "TV 애니메이션 전 6화를 극장용으로 다시 편집하고 새 장면을 추가한다.",
+          "source": {
+            "url": "https://www.tbs.co.jp/anime/takopi_project/news/news20260818.html",
+            "label": "TBS 영화 개봉 발표",
+            "anchor": "전 6화의 재편집과 새로운 장면 추가, 2026년 11월 27일 개봉."
+          }
+        },
+        "batch": "anime-films-series.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 683,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "ANIME|2026|타코피의 원죄 -고마워, 또 만나-",
+        "target": "ANIME|2020|진격의 거인 ~크로니클~",
+        "tier": "sourced-facets",
+        "method": null,
+        "reason": "이미 만들어진 에피소드나 영상 조각을 다시 골라 이어 붙여 시간과 관람 리듬을 재구성합니다. 〈타코피의 원죄 -고마워, 또 만나-〉: TV 애니메이션 전 6화를 극장용으로 다시 편집하고 새 장면을 추가한다. 〈진격의 거인 ~크로니클~〉: TV 시즌 1~3의 59개 에피소드를 한 편의 영화로 압축해 재배열한다.",
+        "citations": [
+          {
+            "edition": "ANIME|2026|타코피의 원죄 -고마워, 또 만나-",
+            "source": "https://www.tbs.co.jp/anime/takopi_project/news/news20260818.html",
+            "label": "TBS 영화 개봉 발표",
+            "kind": "observed"
+          },
+          {
+            "edition": "ANIME|2020|진격의 거인 ~크로니클~",
+            "source": "https://aot-portal.com/animation/movie-chronicle/",
+            "label": "진격의 거인 공식 포털",
+            "kind": "observed"
+          }
+        ],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 0
+    }
+  },
+  {
+    "id": "abe1a715e3e24199",
+    "pairKey": "ANIME|2021|서니 보이~~BOOK|1900|오즈의 마법사",
+    "a": "ANIME|2021|서니 보이",
+    "b": "BOOK|1900|오즈의 마법사",
+    "providerA": [
+      {
+        "providerId": "anime:서니보이:2021",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "color",
+          "text": "파랑과 회색을 번짐이나 그라데이션이 거의 없는 단색 면으로 쓰고, 배경 나무와 사물의 윤곽에 집중해 색면 사이의 대비를 강조한다.",
+          "source": {
+            "url": "https://fullfrontal.moe/2000-lightyears-into-sonny-boy-interview-with-shingo-natsume/",
+            "label": "나츠메 신고 감독·후지노 마리 미술감독 공동 인터뷰",
+            "anchor": "색채 문답: 감독은 파랑과 회색을 단색으로 쓰며 대비를 강조; 미술감독은 나무와 사물의 형태에 집중, 그러데이션을 최소화했다고 설명."
+          }
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "recurring-road-image",
+          "text": "노란 벽돌길이 여정의 방향을 반복해서 알려 주며, 숲이나 강으로 인해 길을 벗어나게 될 때 목표를 다시 찾는 공간적 기준으로 쓰인다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/55/pg55-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "186·233–274행: 노란 벽돌길과 허수아비의 동행; 325–398행: 양철 나무꾼; 573–611행: 강물에 길을 잃은 일행"
+          }
+        },
+        "batch": "books-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 871,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1900|오즈의 마법사",
+        "target": "ANIME|2021|서니 보이",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈오즈의 마법사〉: 노란 벽돌길을 따라 이어지는 장소마다 공간 규칙이 달라짐. 〈서니 보이〉: 텅 빈 배경과 떠 있는 섬으로 비현실적인 공간 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "06ac14842c0e7ec9",
+    "pairKey": "BOOK|1818|프랑켄슈타인~~MANGA|1999|플라네테스",
+    "a": "BOOK|1818|프랑켄슈타인",
+    "b": "MANGA|1999|플라네테스",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL26860869W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "nested-testimony",
+          "text": "월턴이 누이에게 보내는 편지로 시작하고, 그 안에서 빅터와 피조물이 각자 자신의 이야기를 전하는 액자식 서술이 사용된다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/41445/pg41445-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Letter I, 78–84행 및 피조물의 1인칭 발화 732행 이하"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 805,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|1999|플라네테스",
+        "target": "BOOK|1818|프랑켄슈타인",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈플라네테스〉: 지구와 넓은 우주 공간 속의 작은 우주인 형상. 〈프랑켄슈타인〉: 북극의 넓은 얼음 지형과 멀리 보이는 썰매의 크기 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "1905971faefb4656",
+    "pairKey": "BOOK|1851|모비 딕~~MANGA|1954|불새",
+    "a": "BOOK|1851|모비 딕",
+    "b": "MANGA|1954|불새",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "symbolic-object",
+          "text": "돛대에 박아 놓은 금화가 흰 고래 추적의 보상이자 에이해브가 끊임없이 바라보는 상징적 사물로 되풀이된다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/2701/pg2701-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Chapter 99, 4029–4037행: 돛대에 고정된 금화의 상징과 에이해브의 시선"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:31325",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "parallel-panel-layout",
+          "text": "연작의 「우주」편에는 네 구명정의 대화를 네 가로 칸에 동시에 배열하고 출발 전 장면으로 돌아가는 실험적 칸 구성이 등장한다.",
+          "source": {
+            "url": "https://tezukaosamu.net/en/manga/393.html",
+            "label": "데즈카 오사무 공식 아카이브",
+            "anchor": "Phoenix: Space, DESCRIPTIONS: conversations between four lifeboats in four horizontal strips"
+          }
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 747,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1851|모비 딕",
+        "target": "MANGA|1954|불새",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈모비 딕〉: 선박 이야기 사이에 고래의 분류와 묘사를 독립된 장으로 삽입. 〈불새〉: 칸의 크기 변화로 작은 개인과 광대한 공간을 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "029c73ce8fbbfe7a",
+    "pairKey": "BOOK|1878|안나 카레니나~~MANGA|2003|데스노트",
+    "a": "BOOK|1878|안나 카레니나",
+    "b": "MANGA|2003|데스노트",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "maxim-and-scene",
+          "text": "행복한 가족과 불행한 가족에 관한 대구형 첫 문장 뒤에 오블론스키 집안의 구체적인 혼란을 바로 이어 배치한다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/1399/pg1399-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Part One Chapter 1, 43–47행: 오블론스키의 부정이 드러난 뒤 가족과 가정생활 전반의 혼란"
+          }
+        },
+        "batch": "books-more.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30021",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "restrained-linework",
+          "text": "오바타 다케시가 깨끗한 선과 제한적인 질감 표현으로 차갑고 절제된 인물 그림을 만든다.",
+          "source": {
+            "url": "https://www.viz.com/blog/posts/death-note-all-in-one-edition",
+            "label": "VIZ 원작 만화 편집부 해설",
+            "anchor": "오바타의 깨끗한 선과 억제된 질감, 차갑고 날카로운 그림"
+          }
+        },
+        "batch": "anime-manga.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 864,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1878|안나 카레니나",
+        "target": "MANGA|2003|데스노트",
+        "tier": "structural",
+        "method": null,
+        "reason": "편집과 움직임의 박자 · 〈안나 카레니나〉: 무도회와 기차역의 작은 동작을 여러 감각 묘사로 늘리는 서술. 〈데스노트〉: 필기하는 손과 관찰하는 눈을 작은 연속 컷으로 분절.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "5d391db461025ef0",
+    "pairKey": "BOOK|1898|나사의 회전~~TV|2021|오징어 게임",
+    "a": "BOOK|1898|나사의 회전",
+    "b": "TV|2021|오징어 게임",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "nested-testimony",
+          "text": "크리스마스 모임에서 더글러스가 읽는 가정교사의 원고를 이야기의 액자로 삼는다. 독자는 원고 속 1인칭 목격자의 인식에 의존하게 된다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/209/pg209-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "도입부 50–56·116행: 크리스마스 괴담과 더글러스가 읽는 원고; 309–317행: 성벽 위에 있는 낯선 남성을 보는 가정교사"
+          }
+        },
+        "batch": "books-more.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:tv:93405",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "색채와 미술",
+          "text": "달고나 경기 세트의 벽에 구름을 크레용으로 직접 그려 어린이 놀이터의 분위기를 구현한다.",
+          "source": {
+            "url": "https://www.netflix.com/tudum/articles/squid-game-honeycomb-candy-maker",
+            "label": "Netflix 제작진 인터뷰",
+            "anchor": "Designer Chae describes clouds hand-drawn on wall with crayons"
+          }
+        },
+        "batch": "television-game.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 822,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1898|나사의 회전",
+        "target": "TV|2021|오징어 게임",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈나사의 회전〉: 저택의 창과 탑의 형상을 멀리 바라보는 문장 이미지의 반복. 〈오징어 게임〉: 서로 엇갈리게 이어지는 계단 통로의 반복.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "c7b4495d6065a51e",
+    "pairKey": "BOOK|1919|데미안~~MANGA|1991|유리 가면",
+    "a": "BOOK|1919|데미안",
+    "b": "MANGA|1991|유리 가면",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL30457295W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "first-person-voice",
+          "text": "싱클레어 자신의 교육과 성장을 그의 시점으로 이야기하면서도 그에게 새로운 질문을 던지는 또래 데미안을 제목에 내세운다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/299804/demian-by-hermann-hesse-foreword-by-james-franco-introduction-by-ralph-freedman-translated-by-damion-searls/9780143106784/readers-guide/",
+            "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+            "anchor": "크로머의 협박, 데미안과 싱클레어의 만남, 싱클레어의 시점과 교육에 관한 독서 가이드"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:cleFzgEACAAJ",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 475,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "MANGA|1991|유리 가면",
+        "target": "BOOK|1919|데미안",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈유리 가면〉: 무대 위 연기 장면과 관객들의 얼굴을 교대로 배치. 〈데미안〉: 알에서 나오는 새의 그림을 편지와 문장 속 이미지로 서술.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "1704c15d55af5abd",
+    "pairKey": "BOOK|1919|데미안~~MANGA|2000|NANA",
+    "a": "BOOK|1919|데미안",
+    "b": "MANGA|2000|NANA",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL30457295W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "first-person-voice",
+          "text": "싱클레어 자신의 교육과 성장을 그의 시점으로 이야기하면서도 그에게 새로운 질문을 던지는 또래 데미안을 제목에 내세운다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/299804/demian-by-hermann-hesse-foreword-by-james-franco-introduction-by-ralph-freedman-translated-by-damion-searls/9780143106784/readers-guide/",
+            "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+            "anchor": "크로머의 협박, 데미안과 싱클레어의 만남, 싱클레어의 시점과 교육에 관한 독서 가이드"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30028",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "japan-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 62,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1919|데미안",
+        "target": "MANGA|2000|NANA",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈데미안〉: 알에서 나오는 새의 그림을 편지와 문장 속 이미지로 서술. 〈NANA〉: 인물의 독백을 그림 여백에 배치하는 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "ef4a1574eb768fbe",
+    "pairKey": "BOOK|1965|듄~~TV|2022|작은 아씨들",
+    "a": "BOOK|1965|듄",
+    "b": "TV|2022|작은 아씨들",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL893414W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "fictional-document-epigraph",
+          "text": "첫 장은 이룰란 공주의 가상 역사 기록을 제사로 앞세운 뒤 소년 폴의 현재로 돌아가, 아직 벌어지지 않은 일을 이미 기록된 역사처럼 비춘다.",
+          "source": {
+            "url": "https://sites.prh.com/dune/read-an-excerpt",
+            "label": "PRH 공식 원작 발췌",
+            "anchor": "1장 서두에 이룰란 공주가 작성한 무앗딥 관련 가상의 기록을 인용한 뒤 아라키스로 떠나기 전 소년 폴 아트레이데스의 장면으로 전환."
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:tv:134675",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "television-game.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 463,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "TV|2022|작은 아씨들",
+        "target": "BOOK|1965|듄",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈작은 아씨들〉: 난초의 푸른빛을 제한된 강조 색으로 반복. 〈듄〉: 홍채와 흰자 전체가 푸른 눈을 반복해서 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "ac53b971cb828dcc",
+    "pairKey": "BOOK|1969|어둠의 왼손~~MANGA|2005|빈란드 사가",
+    "a": "BOOK|1969|어둠의 왼손",
+    "b": "MANGA|2005|빈란드 사가",
+    "providerA": [
+      {
+        "providerId": "googlebooks:r1_PEAAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "multiple-testimonies",
+          "text": "작가는 겐리 아이가 본국에 전하는 보고에 게센인의 서술과 그 세계의 신화·전설을 교차하여 하나의 시점으로 낯선 문화를 단정하지 않는다.",
+          "source": {
+            "url": "https://www.ursulakleguin.com/foreword-the-birthday-of-the-world",
+            "label": "작가 직접 쓴 서문",
+            "anchor": "1969년 소설에서 Genly Ai의 보고와 게센인의 목소리 및 신화·전설의 교차"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30642",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "key-moment-composition",
+          "text": "검술 장면을 연속된 동작으로 구상하되 지면에 남기는 개별 정지 이미지의 인상과 완성도를 중시한다.",
+          "source": {
+            "url": "https://archive.kodansha.us/2019/08/06/10-years-kodansha-august-vinland-saga/index.html",
+            "label": "고단샤 작가·감독 대담",
+            "anchor": "유키무라의 대담: In the manga ... sword fighting as an entire scene ... still images"
+          }
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 270,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "MANGA|2005|빈란드 사가",
+        "target": "BOOK|1969|어둠의 왼손",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈빈란드 사가〉: 거대한 자연 풍경 속 작은 인물들. 〈어둠의 왼손〉: 얼어붙은 평원의 넓은 지형 속 작은 썰매와 여행자의 움직임을 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "685c53c1c6c23123",
+    "pairKey": "BOOK|2021|The Rock from the Sky~~MANGA|1999|20세기 소년",
+    "a": "BOOK|2021|The Rock from the Sky",
+    "b": "MANGA|1999|20세기 소년",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL24327822W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "dramatic-irony",
+          "text": "그림책의 반복되는 위치와 그 위에 있다는 바위의 정보가 등장인물의 확신과 독자의 앎을 분리하여 시각적 긴장과 유머를 만든다.",
+          "source": {
+            "url": "https://www.candlewick.com/9781536222692/the-rock-from-the-sky/",
+            "label": "Candlewick Press 공식 책 소개",
+            "anchor": "2021-04-13 출간, 가장 좋은 자리에 머물고 싶어 하는 등장인물과 그 위에 있는 바위, 불길한 예감과 우정"
+          }
+        },
+        "batch": "books-more.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30003",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 484,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|2021|The Rock from the Sky",
+        "target": "MANGA|1999|20세기 소년",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈The Rock from the Sky〉: 거의 비어 있는 풍경과 작은 캐릭터를 넓은 페이지에 배치. 〈20세기 소년〉: 인물의 눈과 표정에 집중한 작은 연속 칸.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "a220392f3830c71c",
+    "pairKey": "BOOK|2021|클라라와 태양~~MANGA|2003|플루토",
+    "a": "BOOK|2021|클라라와 태양",
+    "b": "MANGA|2003|플루토",
+    "providerA": [
+      {
+        "providerId": "googlebooks:SFgmEAAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "nonhuman-viewpoint",
+          "text": "인공 친구인 클라라의 관찰을 서술의 출발점으로 삼아 매장과 거리의 인간 행동을 비인간 화자의 시각에서 제한적으로 제시한다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/653825/klara-and-the-sun-a-gma-book-club-pick-by-kazuo-ishiguro/9780593311295/",
+            "label": "출판사 원작 소개",
+            "anchor": "출판사 원작 책 소개 220–224행: 매장의 관찰자 클라라가 선택되기를 희망하며 인간의 약속을 과신하지 말라는 경고를 받음"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "anilist:30745",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "manga-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 9,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|2021|클라라와 태양",
+        "target": "MANGA|2003|플루토",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈클라라와 태양〉: 클라라의 시야가 여러 상자로 분할되는 장면을 문장으로 묘사. 〈플루토〉: 눈과 손의 근접 그림을 연속 칸으로 배열.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  }
+]

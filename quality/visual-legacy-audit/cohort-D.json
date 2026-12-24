@@ -1,0 +1,5414 @@
+[
+  {
+    "id": "72216a4a692865e1",
+    "pairKey": "BOOK|1925|위대한 개츠비~~FILM|2004|이터널 선샤인",
+    "a": "BOOK|1925|위대한 개츠비",
+    "b": "FILM|2004|이터널 선샤인",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "recurring-symbolic-light",
+          "text": "만 건너 부두 끝에서 보이는 초록색 불빛이 다른 장면에도 등장한다. 거리와 욕망을 한 가지 작고 구체적인 빛으로 반복해 나타내는 이미지이다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Chapter I 309–310행: 만 너머 초록 불빛을 향한 개츠비, Chapter V 1334–1343행: 옷가지와 초록 불빛"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:38",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "시점과 특수효과",
+          "text": "기억 속 시공간을 바꾸기 위해 디지털 합성 대신 현장 특수효과와 손으로 흔드는 카메라를 사용해 화면을 변형하는 순간을 담는다.",
+          "source": {
+            "url": "https://www.focusfeatures.com/article/legacy_eternal-sunshine_13-year-anniversary",
+            "label": "Focus Features 촬영감독 Ellen Kuras 발언 인용",
+            "anchor": "Handheld camera shake and practical in-camera effects to alter time and space"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 94,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "FILM|2004|이터널 선샤인",
+        "target": "BOOK|1925|위대한 개츠비",
+        "tier": "structural",
+        "method": null,
+        "reason": "빛과 그림자의 배치 · 〈이터널 선샤인〉: 기억 공간에서 스포트라이트처럼 인물 주변만 남는 조명. 〈위대한 개츠비〉: 만 건너편의 초록빛을 여러 차례 문장 이미지로 배치.",
+        "citations": [],
+        "hasBilateralForm": false
+      },
+      {
+        "row": 332,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1925|위대한 개츠비",
+        "target": "FILM|2004|이터널 선샤인",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈위대한 개츠비〉: 만 건너 부두 끝의 초록 불빛과 이를 바라보는 인물의 거리 묘사. 〈이터널 선샤인〉: 서로 다른 기억의 장소가 문 하나로 바로 이어지는 전환.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 2,
+      "total": 2,
+      "noCitation": 2
+    }
+  },
+  {
+    "id": "a962dfe41edb8dc6",
+    "pairKey": "BOOK|1949|1984~~FILM|2016|아가씨",
+    "a": "BOOK|1949|1984",
+    "b": "FILM|2016|아가씨",
+    "providerA": [
+      {
+        "providerId": "book:1984:1949",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "embedded-diary",
+          "text": "윈스턴이 공식 기록을 고치는 직업을 맡으면서 별도로 종이 일기에 자기 생각을 적는 장면이 등장한다. 공적 기록과 사적 기록이 나란히 놓인다.",
+          "source": {
+            "url": "https://www.orwellfoundation.com/wp-content/uploads/2010/09/Nineteen-Eighty-Four.pdf#page=7",
+            "label": "재단 공식 원작 제1장 발췌",
+            "anchor": "잉크 펜으로 몰래 일기를 쓰며 연도를 확신하지 못하는 윈스턴"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:290098",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-odd.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 46,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1949|1984",
+        "target": "FILM|2016|아가씨",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈1984〉: 계단 벽의 커다란 얼굴 포스터와 방에 놓인 텔레스크린을 묘사. 〈아가씨〉: 문과 창살로 시야를 겹겹이 구획한 실내 구도.",
+        "citations": [],
+        "hasBilateralForm": false
+      },
+      {
+        "row": 142,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "FILM|2016|아가씨",
+        "target": "BOOK|1949|1984",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈아가씨〉: 문과 창살로 시야를 겹겹이 구획한 실내 구도. 〈1984〉: 계단 벽의 커다란 얼굴 포스터와 방에 놓인 텔레스크린을 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 2,
+      "total": 2,
+      "noCitation": 2
+    }
+  },
+  {
+    "id": "61a9c4c40c311912",
+    "pairKey": "BOOK|1942|이방인~~FILM|1984|아마데우스",
+    "a": "BOOK|1942|이방인",
+    "b": "FILM|1984|아마데우스",
+    "providerA": [
+      {
+        "providerId": "book:이방인:1942",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "laconic-first-person",
+          "text": "첫 문단에서 짧고 건조한 1인칭 문장 사이로 어머니의 부고 전보를 끼워 넣고, 화자는 슬픔의 설명보다 장례식에 갈 버스 시각을 계산한다.",
+          "source": {
+            "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780679420262",
+            "label": "PRH Higher Education 영문 본문 샘플",
+            "anchor": "1장 첫 단락 어머니의 죽음, 날짜가 불확실한 화자의 짧은 1인칭 문장, 관공서식 전보 텍스트가 삽입되고 버스 시각을 계산하는 문장이 이어짐."
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:279",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "공간과 조명",
+          "text": "실제로 남아 있던 18세기 유럽 극장에서 시대 의상을 입은 관객을 배치하고 샹들리에와 실제 촛불을 켜 오페라 공연을 촬영했다.",
+          "source": {
+            "url": "https://filmmakermagazine.com/1273-milos-forman-goyas-ghosts/",
+            "label": "Filmmaker Magazine 감독 Miloš Forman 직접 회고 인터뷰",
+            "anchor": "Actual surviving 18th century theatre, chandeliers and many real burning candles, rehearsals without candles"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 70,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1942|이방인",
+        "target": "FILM|1984|아마데우스",
+        "tier": "structural",
+        "method": null,
+        "reason": "빛과 그림자의 배치 · 〈이방인〉: 해변에서 눈부신 햇빛이 눈과 이마에 닿는 감각을 반복 묘사. 〈아마데우스〉: 촛불 색조가 감도는 실내와 무대 조명.",
+        "citations": [],
+        "hasBilateralForm": false
+      },
+      {
+        "row": 288,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "FILM|1984|아마데우스",
+        "target": "BOOK|1942|이방인",
+        "tier": "structural",
+        "method": null,
+        "reason": "빛과 그림자의 배치 · 〈아마데우스〉: 촛불 색조가 감도는 실내와 무대 조명. 〈이방인〉: 해변에서 눈부신 햇빛이 눈과 이마에 닿는 감각을 반복 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 2,
+      "noCitation": 2
+    }
+  },
+  {
+    "id": "21e502bbba014c8c",
+    "pairKey": "BOOK|1961|솔라리스~~BOOK|1969|어둠의 왼손",
+    "a": "BOOK|1961|솔라리스",
+    "b": "BOOK|1969|어둠의 왼손",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL109524W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "embedded-scientific-discourse",
+          "text": "솔라리스 연구자들의 과학적 논의와 기존 연구 기록을 인물들이 직접 겪는 이야기와 결합하여 외계 지성에 대한 인간의 설명 방식을 드러낸다.",
+          "source": {
+            "url": "https://www.lem.pl/en/works/novels/solaris",
+            "label": "스타니스와프 렘 공식 작품 해설",
+            "anchor": "우주 정거장 도착, 외계 바다 연구, 인지의 드라마와 과학적 담론 및 서사"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:r1_PEAAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "multiple-testimonies",
+          "text": "작가는 겐리 아이가 본국에 전하는 보고에 게센인의 서술과 그 세계의 신화·전설을 교차하여 하나의 시점으로 낯선 문화를 단정하지 않는다.",
+          "source": {
+            "url": "https://www.ursulakleguin.com/foreword-the-birthday-of-the-world",
+            "label": "작가 직접 쓴 서문",
+            "anchor": "1969년 소설에서 Genly Ai의 보고와 게센인의 목소리 및 신화·전설의 교차"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 15,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1969|어둠의 왼손",
+        "target": "BOOK|1961|솔라리스",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈어둠의 왼손〉: 얼어붙은 평원의 넓은 지형 속 작은 썰매와 여행자의 움직임을 묘사. 〈솔라리스〉: 바다 위의 거대한 형상과 작은 관측자 사이의 크기 차를 문장으로 서술.",
+        "citations": [],
+        "hasBilateralForm": false
+      },
+      {
+        "row": 76,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1961|솔라리스",
+        "target": "BOOK|1969|어둠의 왼손",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈솔라리스〉: 해양에서 솟은 거대한 대칭 구조물이 형성되고 변하는 과정을 묘사. 〈어둠의 왼손〉: 광활한 빙원을 건너는 동선을 상세히 이어가는 문장.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 2,
+      "noCitation": 2
+    }
+  },
+  {
+    "id": "507208f839b525f4",
+    "pairKey": "BOOK|1987|빌러비드~~FILM|2019|어스",
+    "a": "BOOK|1987|빌러비드",
+    "b": "FILM|2019|어스",
+    "providerA": [
+      {
+        "providerId": "book:빌러비드:1987",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "sensory-memory",
+          "text": "나무 수액의 냄새와 노동요, 가족 이야기가 현재의 장면을 스위트 홈 농장과 과거의 인물들로 이어 주는 감각적 회상 장치로 쓰인다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/117647/beloved-by-toni-morrison/readers-guide",
+            "label": "출판사 독서 가이드",
+            "anchor": "출판사 독서 가이드 159–186행: 124번지와 빌러비드, 용서받으려는 세서, 감각 자극과 회상, 모성·노예제 갈등"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:458723",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "프레임과 특수효과",
+          "text": "도플갱어 장면은 디지털 얼굴 교체에만 의존하지 않고 카메라 위치와 대역 배우의 배치를 미리 스토리보드로 설계해 같은 인물이 한 공간에 있는 듯 촬영한다.",
+          "source": {
+            "url": "https://filmmakermagazine.com/107761-theres-something-to-be-said-for-eliminating-bariables-and-keeping-things-simplistic-dp-mike-gioulakis-on-the-doppelgangers-of-us/",
+            "label": "촬영감독 Mike Gioulakis 직접 인터뷰",
+            "anchor": "Instead of primarily using face replacements, uses clever camera placement and doubles; storyboards coverage"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 16,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1987|빌러비드",
+        "target": "FILM|2019|어스",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈빌러비드〉: 124번지 집에 들어온 인물을 감싸는 붉은 빛의 문장 이미지. 〈어스〉: 붉은 의상과 어두운 배경의 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      },
+      {
+        "row": 343,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|2019|어스",
+        "target": "BOOK|1987|빌러비드",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈어스〉: 붉은 의상과 어두운 배경의 대비. 〈빌러비드〉: 124번지 집에 들어온 인물을 감싸는 붉은 빛의 문장 이미지.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 2,
+      "noCitation": 2
+    }
+  },
+  {
+    "id": "a4e6237b85cc3138",
+    "pairKey": "BOOK|2014|소년이 온다~~FILM|1984|아마데우스",
+    "a": "BOOK|2014|소년이 온다",
+    "b": "FILM|1984|아마데우스",
+    "providerA": [
+      {
+        "providerId": "book:소년이온다:2014",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "multiple-testimonies",
+          "text": "동호를 둘러싼 사람들과 이후 세월을 살아가는 편집자, 노동자, 수감자, 어머니의 목소리를 나누어 들려줌으로써 한 사건이 여러 사람에게 남긴 기억을 이어 붙인다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/536652/human-acts-by-han-kang/9781101906736/",
+            "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+            "anchor": "편집자·공장 노동자·수감자·어머니 등 여러 인물의 목소리"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:279",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "공간과 조명",
+          "text": "실제로 남아 있던 18세기 유럽 극장에서 시대 의상을 입은 관객을 배치하고 샹들리에와 실제 촛불을 켜 오페라 공연을 촬영했다.",
+          "source": {
+            "url": "https://filmmakermagazine.com/1273-milos-forman-goyas-ghosts/",
+            "label": "Filmmaker Magazine 감독 Miloš Forman 직접 회고 인터뷰",
+            "anchor": "Actual surviving 18th century theatre, chandeliers and many real burning candles, rehearsals without candles"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 29,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|2014|소년이 온다",
+        "target": "FILM|1984|아마데우스",
+        "tier": "structural",
+        "method": null,
+        "reason": "빛과 그림자의 배치 · 〈소년이 온다〉: 관 주변의 촛불과 어두운 실내를 대비하는 문장 이미지. 〈아마데우스〉: 촛불 색조가 감도는 실내와 무대 조명.",
+        "citations": [],
+        "hasBilateralForm": false
+      },
+      {
+        "row": 287,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "FILM|1984|아마데우스",
+        "target": "BOOK|2014|소년이 온다",
+        "tier": "structural",
+        "method": null,
+        "reason": "빛과 그림자의 배치 · 〈아마데우스〉: 촛불 색조가 감도는 실내와 무대 조명. 〈소년이 온다〉: 관 주변의 촛불과 어두운 실내를 대비하는 문장 이미지.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 2,
+      "noCitation": 2
+    }
+  },
+  {
+    "id": "cad52f99bba12111",
+    "pairKey": "BOOK|1818|프랑켄슈타인~~FILM|2017|공각기동대: 고스트 인 더 쉘",
+    "a": "BOOK|1818|프랑켄슈타인",
+    "b": "FILM|2017|공각기동대: 고스트 인 더 쉘",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL26860869W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "nested-testimony",
+          "text": "월턴이 누이에게 보내는 편지로 시작하고, 그 안에서 빅터와 피조물이 각자 자신의 이야기를 전하는 액자식 서술이 사용된다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/41445/pg41445-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Letter I, 78–84행 및 피조물의 1인칭 발화 732행 이하"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:315837",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "underwater-cg-light",
+          "text": "메이저의 수중 명상을 거의 전부 CG로 제작하면서 수중 렌즈 효과와 노출 및 색채를 장면 전반에 맞춰 설계했다.",
+          "source": {
+            "url": "https://www.framestore.com/work/ghost-shell",
+            "label": "제작 VFX사 Framestore 작업 기록",
+            "anchor": "메이저의 수중 명상 장면 대부분을 CG로 만들고 노출과 수중 렌즈 효과, 색 팔레트를 설계했다."
+          }
+        },
+        "batch": "film-sweep-even.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 612,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "FILM|2017|공각기동대: 고스트 인 더 쉘",
+        "target": "BOOK|1818|프랑켄슈타인",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈공각기동대: 고스트 인 더 쉘〉: 도시 건물 사이의 거대한 홀로그램 광고와 작은 사람 대비. 〈프랑켄슈타인〉: 북극의 넓은 얼음 지형과 멀리 보이는 썰매의 크기 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "c46b2dbf8f55cca4",
+    "pairKey": "BOOK|1847|제인 에어~~FILM|2019|어스",
+    "a": "BOOK|1847|제인 에어",
+    "b": "FILM|2019|어스",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "recurring-natural-image",
+          "text": "손필드의 벼락 맞은 밤나무처럼 구체적인 자연의 이미지에 인물의 관계와 감정을 연결하는 비유가 사용된다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/1260/pg1260-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Chapter XXVII 4949–4981행: 제인의 원칙과 떠남; 5465–5469행: 손리스필드를 떠난 행로; 7015–7017행: 벼락 맞은 밤나무에 빗댄 대화"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:458723",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "프레임과 특수효과",
+          "text": "도플갱어 장면은 디지털 얼굴 교체에만 의존하지 않고 카메라 위치와 대역 배우의 배치를 미리 스토리보드로 설계해 같은 인물이 한 공간에 있는 듯 촬영한다.",
+          "source": {
+            "url": "https://filmmakermagazine.com/107761-theres-something-to-be-said-for-eliminating-bariables-and-keeping-things-simplistic-dp-mike-gioulakis-on-the-doppelgangers-of-us/",
+            "label": "촬영감독 Mike Gioulakis 직접 인터뷰",
+            "anchor": "Instead of primarily using face replacements, uses clever camera placement and doubles; storyboards coverage"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 311,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1847|제인 에어",
+        "target": "FILM|2019|어스",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈제인 에어〉: 붉은색 커튼과 가구로 둘러싸인 방을 강렬한 색 이미지로 묘사. 〈어스〉: 붉은 의상과 어두운 배경의 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "d43d87f1d287b78f",
+    "pairKey": "BOOK|1851|모비 딕~~GAME|2022|SIGNALIS",
+    "a": "BOOK|1851|모비 딕",
+    "b": "GAME|2022|SIGNALIS",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "symbolic-object",
+          "text": "돛대에 박아 놓은 금화가 흰 고래 추적의 보상이자 에이해브가 끊임없이 바라보는 상징적 사물로 되풀이된다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/2701/pg2701-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Chapter 99, 4029–4037행: 돛대에 고정된 금화의 상징과 에이해브의 시선"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "static:game:SIGNALIS",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "시점과 화면 구성",
+          "text": "위에서 내려다보는 탐색과 세밀한 1인칭 퍼즐 화면을 교차하고 저폴리곤 모델과 2D 스프라이트로 픽셀 애니메이션을 만든다.",
+          "source": {
+            "url": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+            "label": "rose-engine 개발사 프레스킷",
+            "anchor": "Description, Features, History: Elster searches for missing crew; alien memories; top-down, first-person and pixel art"
+          }
+        },
+        "batch": "television-game.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 746,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1851|모비 딕",
+        "target": "GAME|2022|SIGNALIS",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈모비 딕〉: 선박 이야기 사이에 고래의 분류와 묘사를 독립된 장으로 삽입. 〈SIGNALIS〉: 강렬한 단색 바탕 위에 굵은 문자를 배치한 삽입 화면.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "6ca5839824fbeffc",
+    "pairKey": "BOOK|1866|죄와 벌~~FILM|2003|살인의 추억",
+    "a": "BOOK|1866|죄와 벌",
+    "b": "FILM|2003|살인의 추억",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL45018229W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "ideological-dialogue",
+          "text": "라스콜니코프의 논문 내용을 포르피리와 라주미힌이 대화로 반박하게 하여 이론의 타당성과 실제 범죄의 관련성을 동시에 드러낸다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/2554/pg2554-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Part III Chapter V, 3600–3608, 3684–3707행: 포르피리와 라스콜니코프의 범죄·예외적 인간 논쟁"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:11423",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "steep-set",
+          "text": "감독의 요청으로 지하 보일러실에 비정상적으로 가파른 세트 계단을 설계했다.",
+          "source": {
+            "url": "https://www.criterion.com/current/posts/7362-10-things-i-learned-memories-of-murder",
+            "label": "Criterion 제작 과정 해설",
+            "anchor": "봉 감독이 지하 보일러실 세트에 유난히 가파른 계단을 요청했으며 떨어지는 인물의 화면 효과를 강조한다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 64,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1866|죄와 벌",
+        "target": "FILM|2003|살인의 추억",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈죄와 벌〉: 낮은 천장의 비좁은 하숙방과 복잡한 거리의 공간 대비. 〈살인의 추억〉: 넓은 논밭과 비좁은 경찰서 내부의 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "5590237deeb798d8",
+    "pairKey": "BOOK|1868|작은 아씨들~~BOOK|1952|노인과 바다",
+    "a": "BOOK|1868|작은 아씨들",
+    "b": "BOOK|1952|노인과 바다",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "allusive-chapter-structure",
+          "text": "제1부 여러 장의 제목은 순례, 짐, 아폴리온, 허영의 시장처럼 《천로역정》에서 가져온 표현으로 자매들의 일상적 성장을 구성한다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/514/pg514-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Part 1 Chapter I–XIII 제목, 21–34행; Chapter I, 74–80행"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "book:노인과바다:1952",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "symbolic-image",
+          "text": "고기잡이에서 돌아온 산티아고가 젊은 시절 보았던 아프리카 해변의 사자를 꿈꾸며 오래된 생기와 기억을 불러오는 구체적인 이미지가 나타난다.",
+          "source": {
+            "url": "https://www.simonandschuster.com/books/Old-Man-and-the-Sea/Ernest-Hemingway/9780743237307",
+            "label": "출판사 공식 원작 소개·독서 자료",
+            "anchor": "84일 동안 고기 잡지 못한 어부, 혼자 출항, 꿈에 나오는 아프리카 해변의 사자"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 308,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1868|작은 아씨들",
+        "target": "BOOK|1952|노인과 바다",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈작은 아씨들〉: 온 가족이 모여 앉는 작은 거실과 벽난로 주변을 묘사. 〈노인과 바다〉: 작은 배의 가장자리와 수평선 사이 넓은 물을 반복적으로 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "a7eb9fc025481b6b",
+    "pairKey": "BOOK|1868|작은 아씨들~~FILM|2002|피아니스트",
+    "a": "BOOK|1868|작은 아씨들",
+    "b": "FILM|2002|피아니스트",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "allusive-chapter-structure",
+          "text": "제1부 여러 장의 제목은 순례, 짐, 아폴리온, 허영의 시장처럼 《천로역정》에서 가져온 표현으로 자매들의 일상적 성장을 구성한다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/514/pg514-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Part 1 Chapter I–XIII 제목, 21–34행; Chapter I, 74–80행"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:423",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-odd.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 579,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "FILM|2002|피아니스트",
+        "target": "BOOK|1868|작은 아씨들",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈피아니스트〉: 폐허가 된 도시의 넓은 거리와 작게 놓인 사람의 대비. 〈작은 아씨들〉: 온 가족이 모여 앉는 작은 거실과 벽난로 주변을 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "5ca4b8e51da3876f",
+    "pairKey": "BOOK|1897|드라큘라~~FILM|2004|이터널 선샤인",
+    "a": "BOOK|1897|드라큘라",
+    "b": "FILM|2004|이터널 선샤인",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "documentary-montage",
+          "text": "하커와 미나의 일기, 편지, 신문 스크랩, 녹음 일지를 서로의 날짜 순서에 맞춰 배열하는 문서 서술로 여러 사람이 본 사실을 조합한다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/345/pg345-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "목차 및 편집자 서문 45–79행: 일기·편지·신문·녹음 일지의 배열"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:38",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "시점과 특수효과",
+          "text": "기억 속 시공간을 바꾸기 위해 디지털 합성 대신 현장 특수효과와 손으로 흔드는 카메라를 사용해 화면을 변형하는 순간을 담는다.",
+          "source": {
+            "url": "https://www.focusfeatures.com/article/legacy_eternal-sunshine_13-year-anniversary",
+            "label": "Focus Features 촬영감독 Ellen Kuras 발언 인용",
+            "anchor": "Handheld camera shake and practical in-camera effects to alter time and space"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 830,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1897|드라큘라",
+        "target": "FILM|2004|이터널 선샤인",
+        "tier": "structural",
+        "method": null,
+        "reason": "장면을 이어 붙이는 시간 · 〈드라큘라〉: 여러 날짜에 쓰인 기록을 나란히 배치해 사건을 구성. 〈이터널 선샤인〉: 기억 속 사건들이 시간의 역순으로 엮이는 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "fcde65052fcac927",
+    "pairKey": "BOOK|1898|나사의 회전~~GAME|2022|SIGNALIS",
+    "a": "BOOK|1898|나사의 회전",
+    "b": "GAME|2022|SIGNALIS",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "nested-testimony",
+          "text": "크리스마스 모임에서 더글러스가 읽는 가정교사의 원고를 이야기의 액자로 삼는다. 독자는 원고 속 1인칭 목격자의 인식에 의존하게 된다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/209/pg209-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "도입부 50–56·116행: 크리스마스 괴담과 더글러스가 읽는 원고; 309–317행: 성벽 위에 있는 낯선 남성을 보는 가정교사"
+          }
+        },
+        "batch": "books-more.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "static:game:SIGNALIS",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "시점과 화면 구성",
+          "text": "위에서 내려다보는 탐색과 세밀한 1인칭 퍼즐 화면을 교차하고 저폴리곤 모델과 2D 스프라이트로 픽셀 애니메이션을 만든다.",
+          "source": {
+            "url": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+            "label": "rose-engine 개발사 프레스킷",
+            "anchor": "Description, Features, History: Elster searches for missing crew; alien memories; top-down, first-person and pixel art"
+          }
+        },
+        "batch": "television-game.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 821,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1898|나사의 회전",
+        "target": "GAME|2022|SIGNALIS",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈나사의 회전〉: 저택의 창과 탑의 형상을 멀리 바라보는 문장 이미지의 반복. 〈SIGNALIS〉: 반복해 오가는 방을 좁은 복도로 연결한 지도 구조.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "efdc948a955bffa0",
+    "pairKey": "BOOK|1900|오즈의 마법사~~FILM|2004|이터널 선샤인",
+    "a": "BOOK|1900|오즈의 마법사",
+    "b": "FILM|2004|이터널 선샤인",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "recurring-road-image",
+          "text": "노란 벽돌길이 여정의 방향을 반복해서 알려 주며, 숲이나 강으로 인해 길을 벗어나게 될 때 목표를 다시 찾는 공간적 기준으로 쓰인다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/55/pg55-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "186·233–274행: 노란 벽돌길과 허수아비의 동행; 325–398행: 양철 나무꾼; 573–611행: 강물에 길을 잃은 일행"
+          }
+        },
+        "batch": "books-more.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:38",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "시점과 특수효과",
+          "text": "기억 속 시공간을 바꾸기 위해 디지털 합성 대신 현장 특수효과와 손으로 흔드는 카메라를 사용해 화면을 변형하는 순간을 담는다.",
+          "source": {
+            "url": "https://www.focusfeatures.com/article/legacy_eternal-sunshine_13-year-anniversary",
+            "label": "Focus Features 촬영감독 Ellen Kuras 발언 인용",
+            "anchor": "Handheld camera shake and practical in-camera effects to alter time and space"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 869,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1900|오즈의 마법사",
+        "target": "FILM|2004|이터널 선샤인",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈오즈의 마법사〉: 노란 벽돌길을 따라 이어지는 장소마다 공간 규칙이 달라짐. 〈이터널 선샤인〉: 서로 다른 기억의 장소가 문 하나로 바로 이어지는 전환.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "698947fa19e9764e",
+    "pairKey": "BOOK|1948|설국~~FILM|1974|위대한 개츠비",
+    "a": "BOOK|1948|설국",
+    "b": "FILM|1974|위대한 개츠비",
+    "providerA": [
+      {
+        "providerId": "googlebooks:FG98DwAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-image",
+          "text": "눈이 모든 표면을 덮는 외진 산간 온천 마을이 인물들의 관계를 감싸는 구체적이고 지속적인 공간 이미지로 제시된다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/90459/snow-country-by-yasunari-kawabata/",
+            "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+            "anchor": "눈으로 덮인 온천 마을의 시마무라와 고마코, desolate beauty와 wasted love라는 소개"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:11034",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "distant-green-light",
+          "text": "개츠비의 첫 등장을 롱쇼트로 배치해 물 건너 데이지 집 부두의 초록 불빛을 바라보도록 촬영했다.",
+          "source": {
+            "url": "https://catalog.afi.com/Film/54022-THE-GREATGATSBY",
+            "label": "AFI 1974 영화 카탈로그",
+            "anchor": "닉이 개츠비 저택 옆으로 이사하며 그의 화려한 파티와 데이지, 톰의 숨겨진 관계를 목격한다. 첫 장면에서 개츠비가 건너편 초록 불빛을 바라보는 롱쇼트를 사용한다."
+          }
+        },
+        "batch": "film-archival.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 437,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "FILM|1974|위대한 개츠비",
+        "target": "BOOK|1948|설국",
+        "tier": "structural",
+        "method": null,
+        "reason": "빛과 그림자의 배치 · 〈위대한 개츠비〉: 강한 여름빛과 흰 옷의 밝은 톤을 살린 저택 장면. 〈설국〉: 차창에 비친 얼굴과 저녁 풍경을 빛의 변화로 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "7f760ad0207bc723",
+    "pairKey": "BOOK|1948|설국~~FILM|1994|작은 아씨들",
+    "a": "BOOK|1948|설국",
+    "b": "FILM|1994|작은 아씨들",
+    "providerA": [
+      {
+        "providerId": "googlebooks:FG98DwAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-image",
+          "text": "눈이 모든 표면을 덮는 외진 산간 온천 마을이 인물들의 관계를 감싸는 구체적이고 지속적인 공간 이미지로 제시된다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/90459/snow-country-by-yasunari-kawabata/",
+            "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+            "anchor": "눈으로 덮인 온천 마을의 시마무라와 고마코, desolate beauty와 wasted love라는 소개"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:9587",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-even.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 588,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "FILM|1994|작은 아씨들",
+        "target": "BOOK|1948|설국",
+        "tier": "structural",
+        "method": null,
+        "reason": "빛과 그림자의 배치 · 〈작은 아씨들〉: 벽난로와 창문 주변의 따뜻한 실내 빛. 〈설국〉: 차창에 비친 얼굴과 저녁 풍경을 빛의 변화로 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "0debe9e2be029f38",
+    "pairKey": "BOOK|1948|설국~~FILM|1994|중경삼림",
+    "a": "BOOK|1948|설국",
+    "b": "FILM|1994|중경삼림",
+    "providerA": [
+      {
+        "providerId": "googlebooks:FG98DwAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-image",
+          "text": "눈이 모든 표면을 덮는 외진 산간 온천 마을이 인물들의 관계를 감싸는 구체적이고 지속적인 공간 이미지로 제시된다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/90459/snow-country-by-yasunari-kawabata/",
+            "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+            "anchor": "눈으로 덮인 온천 마을의 시마무라와 고마코, desolate beauty와 wasted love라는 소개"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:11104",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "original-aspect-ratio",
+          "text": "1994년 개봉 극장판은 1.66:1 화면비로 제작됐으며 이후 영상매체 판본에서 1.85:1로 변환됐다.",
+          "source": {
+            "url": "https://www.criterion.com/current/posts/7325-world-of-wong-kar-wai-directors-note",
+            "label": "왕가위 감독 직접 복원 노트",
+            "anchor": "극장판 중경삼림의 원래 화면비는 1.66:1이었으며 영상매체로 옮기며 1.85:1이 되었다."
+          }
+        },
+        "batch": "film-more.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 776,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "FILM|1994|중경삼림",
+        "target": "BOOK|1948|설국",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈중경삼림〉: 유리창과 좁은 통로를 사이에 둔 인물 구도. 〈설국〉: 열차 차창의 반사와 바깥 풍경을 하나의 문장 이미지에 겹침.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "7fcace9f10283f04",
+    "pairKey": "BOOK|1948|설국~~FILM|2011|제인 에어",
+    "a": "BOOK|1948|설국",
+    "b": "FILM|2011|제인 에어",
+    "providerA": [
+      {
+        "providerId": "googlebooks:FG98DwAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-image",
+          "text": "눈이 모든 표면을 덮는 외진 산간 온천 마을이 인물들의 관계를 감싸는 구체적이고 지속적인 공간 이미지로 제시된다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/90459/snow-country-by-yasunari-kawabata/",
+            "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+            "anchor": "눈으로 덮인 온천 마을의 시마무라와 고마코, desolate beauty와 wasted love라는 소개"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:38684",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-odd.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 606,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "FILM|2011|제인 에어",
+        "target": "BOOK|1948|설국",
+        "tier": "structural",
+        "method": null,
+        "reason": "빛과 그림자의 배치 · 〈제인 에어〉: 창문으로 들어오는 흐린 낮빛과 어두운 촛불 실내의 대비. 〈설국〉: 차창에 비친 얼굴과 저녁 풍경을 빛의 변화로 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "822c7a3be262dfe7",
+    "pairKey": "BOOK|1948|인간 실격~~FILM|1966|퍼소나",
+    "a": "BOOK|1948|인간 실격",
+    "b": "FILM|1966|퍼소나",
+    "providerA": [
+      {
+        "providerId": "googlebooks:8DW4EAAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "first-person-voice",
+          "text": "요조는 겉으로 정상적으로 보이는 자신의 삶을 1인칭으로 서술하면서 그 이면에서 느끼는 실패와 소외를 드러낸다.",
+          "source": {
+            "url": "https://www.ndbooks.com/book/no-longer-human/",
+            "label": "New Directions 원작 소개",
+            "anchor": "요조의 1인칭 서술, 학창 시절 익살꾼 역할과 인간을 이해하기 어렵다는 소외"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:797",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "contrast-light",
+          "text": "스벤 뉘크비스트의 흑백 화면은 강한 명암과 부드러운 빛을 함께 사용한다.",
+          "source": {
+            "url": "https://www.criterion.com/films/28491-persona",
+            "label": "Criterion 배급 소개",
+            "anchor": "말을 멈춘 배우와 수다스러운 간호사가 고립된 섬의 오두막에서 지내며, 뉘크비스트가 강한 명암 및 부드러운 빛으로 촬영했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 1,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1948|인간 실격",
+        "target": "FILM|1966|퍼소나",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈인간 실격〉: 서문 속 세 사진에 나타난 요조의 얼굴과 옷차림을 나란히 묘사. 〈퍼소나〉: 두 얼굴을 겹치거나 반씩 합쳐 한 얼굴처럼 배열.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "4887c1aea64ba825",
+    "pairKey": "BOOK|1952|노인과 바다~~BOOK|1969|어둠의 왼손",
+    "a": "BOOK|1952|노인과 바다",
+    "b": "BOOK|1969|어둠의 왼손",
+    "providerA": [
+      {
+        "providerId": "book:노인과바다:1952",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "symbolic-image",
+          "text": "고기잡이에서 돌아온 산티아고가 젊은 시절 보았던 아프리카 해변의 사자를 꿈꾸며 오래된 생기와 기억을 불러오는 구체적인 이미지가 나타난다.",
+          "source": {
+            "url": "https://www.simonandschuster.com/books/Old-Man-and-the-Sea/Ernest-Hemingway/9780743237307",
+            "label": "출판사 공식 원작 소개·독서 자료",
+            "anchor": "84일 동안 고기 잡지 못한 어부, 혼자 출항, 꿈에 나오는 아프리카 해변의 사자"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:r1_PEAAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "multiple-testimonies",
+          "text": "작가는 겐리 아이가 본국에 전하는 보고에 게센인의 서술과 그 세계의 신화·전설을 교차하여 하나의 시점으로 낯선 문화를 단정하지 않는다.",
+          "source": {
+            "url": "https://www.ursulakleguin.com/foreword-the-birthday-of-the-world",
+            "label": "작가 직접 쓴 서문",
+            "anchor": "1969년 소설에서 Genly Ai의 보고와 게센인의 목소리 및 신화·전설의 교차"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 34,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1952|노인과 바다",
+        "target": "BOOK|1969|어둠의 왼손",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈노인과 바다〉: 작은 배의 가장자리와 수평선 사이 넓은 물을 반복적으로 묘사. 〈어둠의 왼손〉: 광활한 빙원을 건너는 동선을 상세히 이어가는 문장.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "e9e2f96b72cc23d3",
+    "pairKey": "BOOK|1962|이반 데니소비치의 하루~~FILM|2006|괴물",
+    "a": "BOOK|1962|이반 데니소비치의 하루",
+    "b": "FILM|2006|괴물",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "single-day-narrative",
+          "text": "수용소 전체의 역사를 설명하는 대신 한 사람의 단 하루로 억압의 일상을 압축한다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/301716/one-day-in-the-life-of-ivan-denisovich-by-alexander-solzhenitsyn/9780451228147/",
+            "label": "PRH 원작 소개",
+            "anchor": "1962 최초 출간, 반역으로 억울하게 유죄 판결을 받고 시베리아 노동수용소 생활을 하는 이반의 하루."
+          }
+        },
+        "batch": "books-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:1255",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-odd.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 749,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1962|이반 데니소비치의 하루",
+        "target": "FILM|2006|괴물",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈이반 데니소비치의 하루〉: 수용소의 이동 경로와 공간의 경계를 행동 순서에 맞춰 묘사. 〈괴물〉: 일상의 한강 둔치와 지하 배수로를 대비한 공간.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "5f856c1ab01f6ae4",
+    "pairKey": "BOOK|1965|듄~~FILM|2001|멀홀랜드 드라이브",
+    "a": "BOOK|1965|듄",
+    "b": "FILM|2001|멀홀랜드 드라이브",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL893414W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "fictional-document-epigraph",
+          "text": "첫 장은 이룰란 공주의 가상 역사 기록을 제사로 앞세운 뒤 소년 폴의 현재로 돌아가, 아직 벌어지지 않은 일을 이미 기록된 역사처럼 비춘다.",
+          "source": {
+            "url": "https://sites.prh.com/dune/read-an-excerpt",
+            "label": "PRH 공식 원작 발췌",
+            "anchor": "1장 서두에 이룰란 공주가 작성한 무앗딥 관련 가상의 기록을 인용한 뒤 아라키스로 떠나기 전 소년 폴 아트레이데스의 장면으로 전환."
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:1018",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "병렬 서사",
+          "text": "베티가 낯선 여성의 정체를 추적하는 사건과 애덤이 영화 배역을 정하는 과정에서 겪는 난관을 병렬로 배치한다.",
+          "source": {
+            "url": "https://www.criterion.com/films/28050-mulholland-dr",
+            "label": "Criterion 정식 배급판 소개",
+            "anchor": "Betty arrives seeking stardom, teams with amnesiac woman, director Adam faces casting difficulties"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 79,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1965|듄",
+        "target": "FILM|2001|멀홀랜드 드라이브",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈듄〉: 홍채와 흰자 전체가 푸른 눈을 반복해서 묘사. 〈멀홀랜드 드라이브〉: 파란 상자와 붉은 무대 커튼의 반복.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "0144de149fb5a97e",
+    "pairKey": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?~~GAME|2022|SIGNALIS",
+    "a": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+    "b": "GAME|2022|SIGNALIS",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL2172356W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "domestic-sf-exposition",
+          "text": "첫 장의 부부 싸움에서 감정 조절기의 다이얼이 대화와 행동에 개입하게 해, 기술이 지배하는 세계를 집안의 일상으로 먼저 보여 준다.",
+          "source": {
+            "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780345404473",
+            "label": "PRH Higher Education 원작 본문 샘플",
+            "anchor": "1장 아침 침실에서 릭과 이란이 감정 조절기 Penfield의 설정을 두고 대화, 릭의 실제 감정이 다이얼 설정과 어긋나는 서술이 중간에 끼어듦."
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "static:game:SIGNALIS",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "시점과 화면 구성",
+          "text": "위에서 내려다보는 탐색과 세밀한 1인칭 퍼즐 화면을 교차하고 저폴리곤 모델과 2D 스프라이트로 픽셀 애니메이션을 만든다.",
+          "source": {
+            "url": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+            "label": "rose-engine 개발사 프레스킷",
+            "anchor": "Description, Features, History: Elster searches for missing crew; alien memories; top-down, first-person and pixel art"
+          }
+        },
+        "batch": "television-game.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 73,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+        "target": "GAME|2022|SIGNALIS",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈안드로이드는 전기양의 꿈을 꾸는가?〉: 황폐해진 아파트 건물과 텅 빈 실내에 남은 사물 배치 묘사. 〈SIGNALIS〉: 반복해 오가는 방을 좁은 복도로 연결한 지도 구조.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "49557e7ad2fcda12",
+    "pairKey": "BOOK|1969|어둠의 왼손~~FILM|2008|시네도키, 뉴욕",
+    "a": "BOOK|1969|어둠의 왼손",
+    "b": "FILM|2008|시네도키, 뉴욕",
+    "providerA": [
+      {
+        "providerId": "googlebooks:r1_PEAAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "multiple-testimonies",
+          "text": "작가는 겐리 아이가 본국에 전하는 보고에 게센인의 서술과 그 세계의 신화·전설을 교차하여 하나의 시점으로 낯선 문화를 단정하지 않는다.",
+          "source": {
+            "url": "https://www.ursulakleguin.com/foreword-the-birthday-of-the-world",
+            "label": "작가 직접 쓴 서문",
+            "anchor": "1969년 소설에서 Genly Ai의 보고와 게센인의 목소리 및 신화·전설의 교차"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:4960",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "공간과 재현 구조",
+          "text": "뉴욕의 창고를 반복적으로 확장되는 연극의 공간으로 삼고 배우들의 관계와 실제 관계를 중첩해 연극과 현실의 경계를 흐린다.",
+          "source": {
+            "url": "https://www.sonypictures.com/movies/synecdochenewyork",
+            "label": "Sony Pictures 작품 소개",
+            "anchor": "Caden obsessed with mortality; wife leaves with daughter; gathers cast in warehouse; years fold, dramatic reality blurs"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 13,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1969|어둠의 왼손",
+        "target": "FILM|2008|시네도키, 뉴욕",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈어둠의 왼손〉: 얼어붙은 평원의 넓은 지형 속 작은 썰매와 여행자의 움직임을 묘사. 〈시네도키, 뉴욕〉: 극장 안에 실제 도시 크기의 세트가 자라나는 크기 확장.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "4fadd9f03747cf8d",
+    "pairKey": "BOOK|1981|한밤의 아이들~~FILM|2006|더 폴",
+    "a": "BOOK|1981|한밤의 아이들",
+    "b": "FILM|2006|더 폴",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL457179W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "history-personal-parallel",
+          "text": "한 사람의 생애와 독립 이후 인도의 역사를 나란히 엮는 정치적 우화.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/158932/midnights-children-by-salman-rushdie/9780307744111/",
+            "label": "PRH 원작 소개",
+            "anchor": "인도 독립 자정에 태어난 살림이 다른 자정의 아이들과 정신적으로 연결되며, 개인의 역사가 국가의 역사와 얽힌다."
+          }
+        },
+        "batch": "books-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:14784",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "geometric-location",
+          "text": "인도 찬드 바오리의 실제 우물을 로케이션으로 삼아 지그재그로 이어진 계단을 화면 공간으로 사용했다.",
+          "source": {
+            "url": "https://mubi.com/en/notebook/posts/magical-mystery-tour-tarsem-on-the-fall",
+            "label": "감독 Tarsem Singh 직접 인터뷰",
+            "anchor": "입원한 소녀 알렉산드리아가 부상당한 스턴트맨 로이의 모험담을 상상한다. 감독은 인도 찬드 바오리의 실제 지그재그 계단 우물을 로케이션으로 사용했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 366,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1981|한밤의 아이들",
+        "target": "FILM|2006|더 폴",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈한밤의 아이들〉: 구술 화자가 사용하는 피클 병과 그 병에 붙은 표지를 이미지로 배치. 〈더 폴〉: 건축물의 기하학적 형태를 중심으로 맞춘 구도.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "4db767f89f90ec7d",
+    "pairKey": "BOOK|1984|참을 수 없는 존재의 가벼움~~FILM|2003|로스트 인 트랜슬레이션",
+    "a": "BOOK|1984|참을 수 없는 존재의 가벼움",
+    "b": "FILM|2003|로스트 인 트랜슬레이션",
+    "providerA": [
+      {
+        "providerId": "book:참을수없는존재의가벼움:1984",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "philosophical-narration",
+          "text": "영원회귀에 관한 철학적 물음으로 시작해 등장인물의 선택을 가벼움과 무거움이라는 대립으로 다시 읽는다.",
+          "source": {
+            "url": "https://minumsa.minumsa.com/book/96/?view=print",
+            "label": "민음사 작품 소개",
+            "anchor": "토마시와 테레자의 관계, 가벼움과 무거움이라는 대립, 니체의 영원회귀를 시발점으로 개인 선택을 묻는 소설."
+          }
+        },
+        "batch": "books-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:153",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "촬영과 자연광",
+          "text": "도쿄 현지의 조명 아래에서 고감도 Kodak 5263 필름을 사용하고, 지하철 등에서는 소수의 촬영 인원으로 주변 풍경의 움직임을 담는다.",
+          "source": {
+            "url": "https://www.lost-in-translation.com/qaPopup.html",
+            "label": "영화 공식 Q&A Sofia Coppola / Lance Acord 제작 발언",
+            "anchor": "Use Kodak 5263 high-speed stock, little added light, small crew on location subway"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 67,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1984|참을 수 없는 존재의 가벼움",
+        "target": "FILM|2003|로스트 인 트랜슬레이션",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈참을 수 없는 존재의 가벼움〉: 거울 앞에서 중절모를 쓴 인물의 몸과 반사 모습을 묘사. 〈로스트 인 트랜슬레이션〉: 호텔 유리창에 기대어 도시를 내려다보는 인물.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "46a874eee4e08c14",
+    "pairKey": "BOOK|1985|시녀 이야기~~FILM|1988|미시시피 버닝",
+    "a": "BOOK|1985|시녀 이야기",
+    "b": "FILM|1988|미시시피 버닝",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL675783W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "first-person-memory-layering",
+          "text": "제1장 체육관에서 잠드는 화자의 1인칭 서술은 남아 있는 농구 골대와 나무 바닥을 통해 그 공간의 과거를 현재 위에 겹친다.",
+          "source": {
+            "url": "https://catdir.loc.gov/catdir/enhancements/fy0665/2006042618-s.html",
+            "label": "미국 의회도서관 출판사 제공 원문 샘플",
+            "anchor": "1부 Night, 1장. 여성들이 감시하에 잠자는 체육관의 현재와 옛 농구·춤·껌 냄새 등 과거의 흔적을 I/we 서술로 교차."
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:1632",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-even.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 551,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "FILM|1988|미시시피 버닝",
+        "target": "BOOK|1985|시녀 이야기",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈미시시피 버닝〉: 메마른 흙길의 따뜻한 색과 깊은 밤의 어두운 화면 대비. 〈시녀 이야기〉: 붉은 옷과 흰 날개형 모자가 차지하는 시각적 배치 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "98603be64c1d0a72",
+    "pairKey": "BOOK|1985|시녀 이야기~~FILM|2000|화양연화",
+    "a": "BOOK|1985|시녀 이야기",
+    "b": "FILM|2000|화양연화",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL675783W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "first-person-memory-layering",
+          "text": "제1장 체육관에서 잠드는 화자의 1인칭 서술은 남아 있는 농구 골대와 나무 바닥을 통해 그 공간의 과거를 현재 위에 겹친다.",
+          "source": {
+            "url": "https://catdir.loc.gov/catdir/enhancements/fy0665/2006042618-s.html",
+            "label": "미국 의회도서관 출판사 제공 원문 샘플",
+            "anchor": "1부 Night, 1장. 여성들이 감시하에 잠자는 체육관의 현재와 옛 농구·춤·껌 냄새 등 과거의 흔적을 I/we 서술로 교차."
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:843",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "narrow-passage",
+          "text": "좁은 국숫집 계단에서 서로 스쳐 지나는 두 인물의 배치와 반복되는 음악이 함께 등장한다.",
+          "source": {
+            "url": "https://www.criterion.com/current/posts/2413-sight-sound-poll-2012-in-the-mood-for-love",
+            "label": "Criterion 감독 발언 포함",
+            "anchor": "좁은 국숫집 계단에서 두 인물이 시선을 나누며 지나치고 감독은 반복 음악을 두 사람이 느리게 함께 춤추는 것으로 비유했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 55,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1985|시녀 이야기",
+        "target": "FILM|2000|화양연화",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈시녀 이야기〉: 붉은 옷과 흰 날개형 모자가 차지하는 시각적 배치 묘사. 〈화양연화〉: 치파오 무늬와 붉은 실내가 겹치는 색채.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "9311e96ff1524d3d",
+    "pairKey": "BOOK|1987|노르웨이의 숲~~FILM|2004|이터널 선샤인",
+    "a": "BOOK|1987|노르웨이의 숲",
+    "b": "FILM|2004|이터널 선샤인",
+    "providerA": [
+      {
+        "providerId": "book:노르웨이의숲:1987",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "music-triggered-retrospection",
+          "text": "서른일곱 살 와타나베가 비행기에서 듣는 비틀스의 음악을 서두에 놓아, 현재의 1인칭 서술을 청춘의 기억으로 옮겨 간다.",
+          "source": {
+            "url": "https://catdir.loc.gov/catdir/samples/random043/99053821.html",
+            "label": "미국 의회도서관 출판사 제공 원문 샘플",
+            "anchor": "1장, 37세 와타나베가 함부르크 공항에 착륙한 비행기 안에서 비틀스 곡의 연주를 듣고 과거를 떠올림."
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:38",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "시점과 특수효과",
+          "text": "기억 속 시공간을 바꾸기 위해 디지털 합성 대신 현장 특수효과와 손으로 흔드는 카메라를 사용해 화면을 변형하는 순간을 담는다.",
+          "source": {
+            "url": "https://www.focusfeatures.com/article/legacy_eternal-sunshine_13-year-anniversary",
+            "label": "Focus Features 촬영감독 Ellen Kuras 발언 인용",
+            "anchor": "Handheld camera shake and practical in-camera effects to alter time and space"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 19,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1987|노르웨이의 숲",
+        "target": "FILM|2004|이터널 선샤인",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈노르웨이의 숲〉: 나오코와 나란히 걷는 들판과 찾을 수 없는 우물 위치를 묘사. 〈이터널 선샤인〉: 서로 다른 기억의 장소가 문 하나로 바로 이어지는 전환.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "7b9735bd4b7edf79",
+    "pairKey": "BOOK|1989|남아 있는 나날~~FILM|2023|패스트 라이브즈",
+    "a": "BOOK|1989|남아 있는 나날",
+    "b": "FILM|2023|패스트 라이브즈",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL59048W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "journey-as-frame",
+          "text": "현재의 자동차 여행을 시간적 틀로 삼아 수십 년에 걸친 집사의 기억을 교차해 들려주는 회고 서술이 사용된다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/85611/the-remains-of-the-day-by-kazuo-ishiguro-introduction-by-salman-rushdie/9780679731726/",
+            "label": "출판사 원작 소개",
+            "anchor": "달링턴 홀 30년 근무, 자동차 여행, 주인의 위대함과 자신의 삶에 관한 회의"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:666277",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "필름과 질감",
+          "text": "촬영감독은 세월의 흐름을 담되 시대에 고정되지 않는 화면을 만들기 위해 35mm 3-perf 필름을 사용했다.",
+          "source": {
+            "url": "https://www.kodak.com/en/motion/blog-post/past-lives/",
+            "label": "Kodak 촬영감독 샤비어 커치너 인터뷰",
+            "anchor": "35mm 3-perf, desire to make time feel timeless; Nora meets Arthur at writers retreat; discusses in-yun"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 40,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|1989|남아 있는 나날",
+        "target": "FILM|2023|패스트 라이브즈",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈남아 있는 나날〉: 손님이 머무는 방과 집사가 이동하는 저택의 업무 공간을 구분해 묘사. 〈패스트 라이브즈〉: 뉴욕 보도와 창문을 통해 이어지는 도시 공간.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "d870a0492a16780f",
+    "pairKey": "BOOK|2005|나를 보내지 마~~GAME|2022|SIGNALIS",
+    "a": "BOOK|2005|나를 보내지 마",
+    "b": "GAME|2022|SIGNALIS",
+    "providerA": [
+      {
+        "providerId": "googlebooks:CAFDEAAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "delayed-revelation",
+          "text": "캐시가 현재에서 학교 시절을 되짚고, 학생들이 어른 세계에 관한 정보를 조금씩 알게 하여 독자도 그 세계의 전제를 늦게 이해한다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/85609/never-let-me-go-by-kazuo-ishiguro-with-a-new-introduction/9781400078776/",
+            "label": "출판사 소개·이시구로 인터뷰",
+            "anchor": "출판사 소개·이시구로 인터뷰 265–282행: 캐시의 서술, 위안으로서의 기억 및 어린 학생들에게 조금씩 제공되는 정보"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "static:game:SIGNALIS",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "시점과 화면 구성",
+          "text": "위에서 내려다보는 탐색과 세밀한 1인칭 퍼즐 화면을 교차하고 저폴리곤 모델과 2D 스프라이트로 픽셀 애니메이션을 만든다.",
+          "source": {
+            "url": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+            "label": "rose-engine 개발사 프레스킷",
+            "anchor": "Description, Features, History: Elster searches for missing crew; alien memories; top-down, first-person and pixel art"
+          }
+        },
+        "batch": "television-game.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 10,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|2005|나를 보내지 마",
+        "target": "GAME|2022|SIGNALIS",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈나를 보내지 마〉: 철조망에 붙은 쓰레기와 그 너머 펼쳐진 빈 노퍽 들판의 묘사. 〈SIGNALIS〉: 반복해 오가는 방을 좁은 복도로 연결한 지도 구조.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "b1712a30cff0b939",
+    "pairKey": "BOOK|2014|소년이 온다~~FILM|1972|대부",
+    "a": "BOOK|2014|소년이 온다",
+    "b": "FILM|1972|대부",
+    "providerA": [
+      {
+        "providerId": "book:소년이온다:2014",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "multiple-testimonies",
+          "text": "동호를 둘러싼 사람들과 이후 세월을 살아가는 편집자, 노동자, 수감자, 어머니의 목소리를 나누어 들려줌으로써 한 사건이 여러 사람에게 남긴 기억을 이어 붙인다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/536652/human-acts-by-han-kang/9781101906736/",
+            "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+            "anchor": "편집자·공장 노동자·수감자·어머니 등 여러 인물의 목소리"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:238",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "빛과 그림자",
+          "text": "실내 벽을 밝히지 않는 조명으로 인물과 배경 사이의 어둠을 유지한다.",
+          "source": {
+            "url": "https://theasc.com/article/flashback-gordon-willis-asc-interview-at-afi-part-i/",
+            "label": "ASC 고든 윌리스 AFI 직접 인터뷰",
+            "anchor": "First Godfather film had no light on walls; direct interview first/second film"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 28,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|2014|소년이 온다",
+        "target": "FILM|1972|대부",
+        "tier": "structural",
+        "method": null,
+        "reason": "빛과 그림자의 배치 · 〈소년이 온다〉: 관 주변의 촛불과 어두운 실내를 대비하는 문장 이미지. 〈대부〉: 실내 인물의 눈 주위에 깊은 그림자를 남기는 조명.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "8b2e85c8498d8712",
+    "pairKey": "BOOK|2015|앵무새 죽이기~~FILM|2003|올드보이",
+    "a": "BOOK|2015|앵무새 죽이기",
+    "b": "FILM|2003|올드보이",
+    "providerA": [
+      {
+        "providerId": "googlebooks:ZTqNCgAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "child-narrator",
+          "text": "스카웃의 어린 시선을 통해 어른들이 정상이라 여기는 인종 및 계층 차별을 낯설게 바라보게 한다.",
+          "source": {
+            "url": "https://www.yes24.com/Product/Goods/18757278",
+            "label": "해당 판본 출판사 제공 소개",
+            "anchor": "스카웃, 젬, 딜, 변호사 애티커스, 은둔하는 이웃, 1930년대 미국 인종차별 재판. 1·2부."
+          }
+        },
+        "batch": "books-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:670",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-odd.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 661,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|2015|앵무새 죽이기",
+        "target": "FILM|2003|올드보이",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈앵무새 죽이기〉: 동네 골목과 집 앞 계단과 법정의 이동을 중심으로 장면을 배치. 〈올드보이〉: 좁고 가로로 긴 복도를 무대처럼 펼친 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "78ebf5162b53d681",
+    "pairKey": "BOOK|2017|파친코~~FILM|2018|어느 가족",
+    "a": "BOOK|2017|파친코",
+    "b": "FILM|2018|어느 가족",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL17762217W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "multi-generation-chronicle",
+          "text": "한국에서 일본으로 건너가는 선자의 시대에서 출발해 한 이주 가족의 네 세대를 이어서 서술하며 시대마다 변화하는 가족과 사회의 관계를 따라간다.",
+          "source": {
+            "url": "https://www.hachettebookgroup.com/titles/min-jin-lee/pachinko/9781455563937/",
+            "label": "Hachette 원작 소개",
+            "anchor": "선자의 임신과 연인의 기혼 사실, 일본으로 떠나는 혼인 제안, 재일 한인 가족 네 세대"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:505192",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "single-camera-film",
+          "text": "35mm 필름을 사용하고 한 대의 카메라로 촬영했으며 매일 촬영분 편집 결과를 다음 날 촬영에 반영했다.",
+          "source": {
+            "url": "https://www.kodak.com/en/motion/blog-post/ryuto-kondo/",
+            "label": "촬영감독 Ryuto Kondo 직접 인터뷰",
+            "anchor": "35mm 필름과 한 대 카메라를 사용해 제작하고 매일 촬영한 영상을 감독이 편집하여 다음 날 촬영을 준비했다."
+          }
+        },
+        "batch": "film-sweep-even.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 43,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|2017|파친코",
+        "target": "FILM|2018|어느 가족",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈파친코〉: 영도의 좁은 하숙집과 어시장의 통로를 오가는 일상 동선 묘사. 〈어느 가족〉: 여러 사람이 이불과 가구 사이를 채우는 좁은 주거 공간.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "806ad4104ff75c17",
+    "pairKey": "BOOK|2020|변신·단식 광대~~FILM|2019|기생충",
+    "a": "BOOK|2020|변신·단식 광대",
+    "b": "FILM|2019|기생충",
+    "providerA": [
+      {
+        "providerId": "googlebooks:Bo7VDwAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "paradox-allegory",
+          "text": "일상의 규범과 상식에서 벗어난 사건으로 역설을 만들고, 인간과 비인간의 경계를 흔드는 단편들을 함께 묶는다.",
+          "source": {
+            "url": "https://www.changbi.com/BookDetail?bookid=3398",
+            "label": "창비 판본 소개",
+            "anchor": "창비세계문학 78, 변신·단식 광대·법 앞에서 등 22편. 인간과 사물의 경계, 권력, 역설을 중심으로 해설."
+          }
+        },
+        "batch": "books-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:496243",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "vertical-set-design",
+          "text": "반지하의 낮은 주거 공간과 도시를 내려다보는 높은 호화 저택을 대비하도록 제작 디자인을 구성한다.",
+          "source": {
+            "url": "https://www.criterion.com/films/30619-parasite",
+            "label": "Criterion 배급 소개",
+            "anchor": "낮은 동네 반지하의 가난한 가족과 높은 곳의 현대적 부유층 저택 가족이 위험한 관계로 얽힌다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 499,
+        "rank": 1,
+        "deckSize": 3,
+        "source": "BOOK|2020|변신·단식 광대",
+        "target": "FILM|2019|기생충",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈변신·단식 광대〉: 방 안 인물과 닫힌 문 밖 가족의 위치를 묘사하는 문장. 〈기생충〉: 반지하와 저택을 잇는 계단과 높낮이의 반복.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 1,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "5b123408bedebd0b",
+    "pairKey": "BOOK|1969|어둠의 왼손~~FILM|2006|괴물",
+    "a": "BOOK|1969|어둠의 왼손",
+    "b": "FILM|2006|괴물",
+    "providerA": [
+      {
+        "providerId": "googlebooks:r1_PEAAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "multiple-testimonies",
+          "text": "작가는 겐리 아이가 본국에 전하는 보고에 게센인의 서술과 그 세계의 신화·전설을 교차하여 하나의 시점으로 낯선 문화를 단정하지 않는다.",
+          "source": {
+            "url": "https://www.ursulakleguin.com/foreword-the-birthday-of-the-world",
+            "label": "작가 직접 쓴 서문",
+            "anchor": "1969년 소설에서 Genly Ai의 보고와 게센인의 목소리 및 신화·전설의 교차"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:1255",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-odd.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 14,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1969|어둠의 왼손",
+        "target": "FILM|2006|괴물",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈어둠의 왼손〉: 얼어붙은 평원의 넓은 지형 속 작은 썰매와 여행자의 움직임을 묘사. 〈괴물〉: 한강의 넓은 공간과 물가의 작은 인물을 맞붙인 크기 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      },
+      {
+        "row": 759,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "FILM|2006|괴물",
+        "target": "BOOK|1969|어둠의 왼손",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈괴물〉: 한강의 넓은 공간과 물가의 작은 인물을 맞붙인 크기 대비. 〈어둠의 왼손〉: 얼어붙은 평원의 넓은 지형 속 작은 썰매와 여행자의 움직임을 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 2,
+      "noCitation": 2
+    }
+  },
+  {
+    "id": "9718756ba605655f",
+    "pairKey": "BOOK|1818|프랑켄슈타인~~FILM|2003|매트릭스 3: 레볼루션",
+    "a": "BOOK|1818|프랑켄슈타인",
+    "b": "FILM|2003|매트릭스 3: 레볼루션",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL26860869W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "nested-testimony",
+          "text": "월턴이 누이에게 보내는 편지로 시작하고, 그 안에서 빅터와 피조물이 각자 자신의 이야기를 전하는 액자식 서술이 사용된다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/41445/pg41445-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Letter I, 78–84행 및 피조물의 1인칭 발화 732행 이하"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:605",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-even.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 534,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|2003|매트릭스 3: 레볼루션",
+        "target": "BOOK|1818|프랑켄슈타인",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈매트릭스 3: 레볼루션〉: 도시의 큰 방어 공간과 수많은 작은 형상을 맞붙인 화면. 〈프랑켄슈타인〉: 북극의 넓은 얼음 지형과 멀리 보이는 썰매의 크기 대비.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "4aa7d06b27074cf1",
+    "pairKey": "BOOK|1818|프랑켄슈타인~~FILM|2008|시네도키, 뉴욕",
+    "a": "BOOK|1818|프랑켄슈타인",
+    "b": "FILM|2008|시네도키, 뉴욕",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL26860869W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "nested-testimony",
+          "text": "월턴이 누이에게 보내는 편지로 시작하고, 그 안에서 빅터와 피조물이 각자 자신의 이야기를 전하는 액자식 서술이 사용된다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/41445/pg41445-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Letter I, 78–84행 및 피조물의 1인칭 발화 732행 이하"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:4960",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "공간과 재현 구조",
+          "text": "뉴욕의 창고를 반복적으로 확장되는 연극의 공간으로 삼고 배우들의 관계와 실제 관계를 중첩해 연극과 현실의 경계를 흐린다.",
+          "source": {
+            "url": "https://www.sonypictures.com/movies/synecdochenewyork",
+            "label": "Sony Pictures 작품 소개",
+            "anchor": "Caden obsessed with mortality; wife leaves with daughter; gathers cast in warehouse; years fold, dramatic reality blurs"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 53,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1818|프랑켄슈타인",
+        "target": "FILM|2008|시네도키, 뉴욕",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈프랑켄슈타인〉: 북극의 넓은 얼음 지형과 멀리 보이는 썰매의 크기 대비. 〈시네도키, 뉴욕〉: 극장 안에 실제 도시 크기의 세트가 자라나는 크기 확장.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "eb7678114482f629",
+    "pairKey": "BOOK|1847|제인 에어~~BOOK|1987|빌러비드",
+    "a": "BOOK|1847|제인 에어",
+    "b": "BOOK|1987|빌러비드",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "recurring-natural-image",
+          "text": "손필드의 벼락 맞은 밤나무처럼 구체적인 자연의 이미지에 인물의 관계와 감정을 연결하는 비유가 사용된다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/1260/pg1260-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Chapter XXVII 4949–4981행: 제인의 원칙과 떠남; 5465–5469행: 손리스필드를 떠난 행로; 7015–7017행: 벼락 맞은 밤나무에 빗댄 대화"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "book:빌러비드:1987",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "sensory-memory",
+          "text": "나무 수액의 냄새와 노동요, 가족 이야기가 현재의 장면을 스위트 홈 농장과 과거의 인물들로 이어 주는 감각적 회상 장치로 쓰인다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/117647/beloved-by-toni-morrison/readers-guide",
+            "label": "출판사 독서 가이드",
+            "anchor": "출판사 독서 가이드 159–186행: 124번지와 빌러비드, 용서받으려는 세서, 감각 자극과 회상, 모성·노예제 갈등"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 313,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1847|제인 에어",
+        "target": "BOOK|1987|빌러비드",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈제인 에어〉: 붉은색 커튼과 가구로 둘러싸인 방을 강렬한 색 이미지로 묘사. 〈빌러비드〉: 124번지 집에 들어온 인물을 감싸는 붉은 빛의 문장 이미지.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "442c1c2b3768eb00",
+    "pairKey": "BOOK|1866|죄와 벌~~FILM|2003|올드보이",
+    "a": "BOOK|1866|죄와 벌",
+    "b": "FILM|2003|올드보이",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL45018229W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "ideological-dialogue",
+          "text": "라스콜니코프의 논문 내용을 포르피리와 라주미힌이 대화로 반박하게 하여 이론의 타당성과 실제 범죄의 관련성을 동시에 드러낸다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/2554/pg2554-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Part III Chapter V, 3600–3608, 3684–3707행: 포르피리와 라스콜니코프의 범죄·예외적 인간 논쟁"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:670",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-odd.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 65,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1866|죄와 벌",
+        "target": "FILM|2003|올드보이",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈죄와 벌〉: 낮은 천장의 비좁은 하숙방과 복잡한 거리의 공간 대비. 〈올드보이〉: 좁고 가로로 긴 복도를 무대처럼 펼친 구성.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "5635bb3c1b6a681d",
+    "pairKey": "BOOK|1868|작은 아씨들~~BOOK|1962|이반 데니소비치의 하루",
+    "a": "BOOK|1868|작은 아씨들",
+    "b": "BOOK|1962|이반 데니소비치의 하루",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "allusive-chapter-structure",
+          "text": "제1부 여러 장의 제목은 순례, 짐, 아폴리온, 허영의 시장처럼 《천로역정》에서 가져온 표현으로 자매들의 일상적 성장을 구성한다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/514/pg514-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Part 1 Chapter I–XIII 제목, 21–34행; Chapter I, 74–80행"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "single-day-narrative",
+          "text": "수용소 전체의 역사를 설명하는 대신 한 사람의 단 하루로 억압의 일상을 압축한다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/301716/one-day-in-the-life-of-ivan-denisovich-by-alexander-solzhenitsyn/9780451228147/",
+            "label": "PRH 원작 소개",
+            "anchor": "1962 최초 출간, 반역으로 억울하게 유죄 판결을 받고 시베리아 노동수용소 생활을 하는 이반의 하루."
+          }
+        },
+        "batch": "books-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 751,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1962|이반 데니소비치의 하루",
+        "target": "BOOK|1868|작은 아씨들",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈이반 데니소비치의 하루〉: 수용소의 이동 경로와 공간의 경계를 행동 순서에 맞춰 묘사. 〈작은 아씨들〉: 온 가족이 모여 앉는 작은 거실과 벽난로 주변을 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "b59e7cd1ce215c01",
+    "pairKey": "BOOK|1868|작은 아씨들~~BOOK|1969|어둠의 왼손",
+    "a": "BOOK|1868|작은 아씨들",
+    "b": "BOOK|1969|어둠의 왼손",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "allusive-chapter-structure",
+          "text": "제1부 여러 장의 제목은 순례, 짐, 아폴리온, 허영의 시장처럼 《천로역정》에서 가져온 표현으로 자매들의 일상적 성장을 구성한다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/514/pg514-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Part 1 Chapter I–XIII 제목, 21–34행; Chapter I, 74–80행"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:r1_PEAAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "multiple-testimonies",
+          "text": "작가는 겐리 아이가 본국에 전하는 보고에 게센인의 서술과 그 세계의 신화·전설을 교차하여 하나의 시점으로 낯선 문화를 단정하지 않는다.",
+          "source": {
+            "url": "https://www.ursulakleguin.com/foreword-the-birthday-of-the-world",
+            "label": "작가 직접 쓴 서문",
+            "anchor": "1969년 소설에서 Genly Ai의 보고와 게센인의 목소리 및 신화·전설의 교차"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 310,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1868|작은 아씨들",
+        "target": "BOOK|1969|어둠의 왼손",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈작은 아씨들〉: 온 가족이 모여 앉는 작은 거실과 벽난로 주변을 묘사. 〈어둠의 왼손〉: 광활한 빙원을 건너는 동선을 상세히 이어가는 문장.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "58d358d99ad7efcd",
+    "pairKey": "BOOK|1868|작은 아씨들~~FILM|2013|Her",
+    "a": "BOOK|1868|작은 아씨들",
+    "b": "FILM|2013|Her",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "allusive-chapter-structure",
+          "text": "제1부 여러 장의 제목은 순례, 짐, 아폴리온, 허영의 시장처럼 《천로역정》에서 가져온 표현으로 자매들의 일상적 성장을 구성한다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/514/pg514-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Part 1 Chapter I–XIII 제목, 21–34행; Chapter I, 74–80행"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:152601",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "색채와 의상",
+          "text": "미래의 의상을 은색 기계 이미지 대신 따뜻한 색으로 구성하고 파란색을 배제하는 방향을 검토했으며 시어도어에게 붉은 셔츠를 입힌다.",
+          "source": {
+            "url": "https://www.latimes.com/entertainment/movies/moviesnow/la-et-mn-her-spike-jonze-future-costumes-20131223-story.html",
+            "label": "LA Times 의상 제작진 직접 인터뷰",
+            "anchor": "Costume creation; interest in absence of blue; Theodore red shirt; warm colors"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 309,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1868|작은 아씨들",
+        "target": "FILM|2013|Her",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈작은 아씨들〉: 온 가족이 모여 앉는 작은 거실과 벽난로 주변을 묘사. 〈Her〉: 유리창과 높은 빌딩 사이에 놓인 작은 인물.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "8d6684344064a87c",
+    "pairKey": "BOOK|1879|인형의 집~~FILM|2004|이터널 선샤인",
+    "a": "BOOK|1879|인형의 집",
+    "b": "FILM|2004|이터널 선샤인",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "extended-metaphor",
+          "text": "노라는 자신의 어린 시절부터 현재의 혼인, 그리고 자녀와의 관계까지 인형 놀이의 비유를 이어 붙여 집 안의 권력관계를 설명한다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/2542/pg2542-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Act III, 3313–3333행: 채권 반환과 헬메르의 반응; 3404–3495행: 노라의 집과 의무에 관한 대화"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:38",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "시점과 특수효과",
+          "text": "기억 속 시공간을 바꾸기 위해 디지털 합성 대신 현장 특수효과와 손으로 흔드는 카메라를 사용해 화면을 변형하는 순간을 담는다.",
+          "source": {
+            "url": "https://www.focusfeatures.com/article/legacy_eternal-sunshine_13-year-anniversary",
+            "label": "Focus Features 촬영감독 Ellen Kuras 발언 인용",
+            "anchor": "Handheld camera shake and practical in-camera effects to alter time and space"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 754,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1879|인형의 집",
+        "target": "FILM|2004|이터널 선샤인",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈인형의 집〉: 주요 사건을 거실 중심의 한 무대 배치에서 전개. 〈이터널 선샤인〉: 서로 다른 기억의 장소가 문 하나로 바로 이어지는 전환.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "fe9ad246c76e7550",
+    "pairKey": "BOOK|1890|도리언 그레이의 초상~~FILM|2019|어스",
+    "a": "BOOK|1890|도리언 그레이의 초상",
+    "b": "FILM|2019|어스",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "symbolic-portrait",
+          "text": "바질이 그린 초상화가 도리언의 외적 아름다움과 내면의 변화를 대비시키는 중심 사물이다.",
+          "source": {
+            "url": "https://minumsa.minumsa.com/book/21973/?view=reader",
+            "label": "민음사 1890 리핀콧 판본 계열 소개",
+            "anchor": "1891년 결정판과 1890년 월간 리핀콧 판본을 구분. 바질의 초상화, 아름다움과 덧없는 젊음을 깨닫는 도리언, 해리 경의 쾌락주의."
+          }
+        },
+        "batch": "books-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:458723",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "프레임과 특수효과",
+          "text": "도플갱어 장면은 디지털 얼굴 교체에만 의존하지 않고 카메라 위치와 대역 배우의 배치를 미리 스토리보드로 설계해 같은 인물이 한 공간에 있는 듯 촬영한다.",
+          "source": {
+            "url": "https://filmmakermagazine.com/107761-theres-something-to-be-said-for-eliminating-bariables-and-keeping-things-simplistic-dp-mike-gioulakis-on-the-doppelgangers-of-us/",
+            "label": "촬영감독 Mike Gioulakis 직접 인터뷰",
+            "anchor": "Instead of primarily using face replacements, uses clever camera placement and doubles; storyboards coverage"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 828,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1890|도리언 그레이의 초상",
+        "target": "FILM|2019|어스",
+        "tier": "structural",
+        "method": null,
+        "reason": "이미지의 반복 · 〈도리언 그레이의 초상〉: 동일한 초상화의 표면 변화를 반복 묘사. 〈어스〉: 거울처럼 반복되는 짝의 움직임.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "8e260acaddf8c146",
+    "pairKey": "BOOK|1897|드라큘라~~FILM|1968|2001 스페이스 오디세이",
+    "a": "BOOK|1897|드라큘라",
+    "b": "FILM|1968|2001 스페이스 오디세이",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "documentary-montage",
+          "text": "하커와 미나의 일기, 편지, 신문 스크랩, 녹음 일지를 서로의 날짜 순서에 맞춰 배열하는 문서 서술로 여러 사람이 본 사실을 조합한다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/345/pg345-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "목차 및 편집자 서문 45–79행: 일기·편지·신문·녹음 일지의 배열"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:62",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "편집과 시간",
+          "text": "선사시대의 이미지에서 우주에 진출한 시대의 이미지로 컷을 연결해 수천 년의 시간을 단번에 압축한다.",
+          "source": {
+            "url": "https://app.powster.com/warnerbros/2001-a-space-odyssey/us/synopsis/",
+            "label": "Warner Bros 재개봉 공식 소개",
+            "anchor": "prehistoric past, millennia-spanning jump cut to space, astronaut Bowman voyage, human vs machine"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 831,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1897|드라큘라",
+        "target": "FILM|1968|2001 스페이스 오디세이",
+        "tier": "structural",
+        "method": null,
+        "reason": "장면을 이어 붙이는 시간 · 〈드라큘라〉: 여러 날짜에 쓰인 기록을 나란히 배치해 사건을 구성. 〈2001 스페이스 오디세이〉: 뼈와 우주 물체를 연결하는 시간 도약의 매치 컷.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "9f41dad4d3e360f2",
+    "pairKey": "BOOK|1898|나사의 회전~~BOOK|1952|노인과 바다",
+    "a": "BOOK|1898|나사의 회전",
+    "b": "BOOK|1952|노인과 바다",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "nested-testimony",
+          "text": "크리스마스 모임에서 더글러스가 읽는 가정교사의 원고를 이야기의 액자로 삼는다. 독자는 원고 속 1인칭 목격자의 인식에 의존하게 된다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/209/pg209-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "도입부 50–56·116행: 크리스마스 괴담과 더글러스가 읽는 원고; 309–317행: 성벽 위에 있는 낯선 남성을 보는 가정교사"
+          }
+        },
+        "batch": "books-more.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "book:노인과바다:1952",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "symbolic-image",
+          "text": "고기잡이에서 돌아온 산티아고가 젊은 시절 보았던 아프리카 해변의 사자를 꿈꾸며 오래된 생기와 기억을 불러오는 구체적인 이미지가 나타난다.",
+          "source": {
+            "url": "https://www.simonandschuster.com/books/Old-Man-and-the-Sea/Ernest-Hemingway/9780743237307",
+            "label": "출판사 공식 원작 소개·독서 자료",
+            "anchor": "84일 동안 고기 잡지 못한 어부, 혼자 출항, 꿈에 나오는 아프리카 해변의 사자"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 823,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1898|나사의 회전",
+        "target": "BOOK|1952|노인과 바다",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈나사의 회전〉: 저택의 창과 탑의 형상을 멀리 바라보는 문장 이미지의 반복. 〈노인과 바다〉: 작은 배의 가장자리와 수평선 사이 넓은 물을 반복적으로 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "d2092fe893b3996a",
+    "pairKey": "BOOK|1900|오즈의 마법사~~BOOK|1969|어둠의 왼손",
+    "a": "BOOK|1900|오즈의 마법사",
+    "b": "BOOK|1969|어둠의 왼손",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "recurring-road-image",
+          "text": "노란 벽돌길이 여정의 방향을 반복해서 알려 주며, 숲이나 강으로 인해 길을 벗어나게 될 때 목표를 다시 찾는 공간적 기준으로 쓰인다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/55/pg55-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "186·233–274행: 노란 벽돌길과 허수아비의 동행; 325–398행: 양철 나무꾼; 573–611행: 강물에 길을 잃은 일행"
+          }
+        },
+        "batch": "books-more.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:r1_PEAAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "multiple-testimonies",
+          "text": "작가는 겐리 아이가 본국에 전하는 보고에 게센인의 서술과 그 세계의 신화·전설을 교차하여 하나의 시점으로 낯선 문화를 단정하지 않는다.",
+          "source": {
+            "url": "https://www.ursulakleguin.com/foreword-the-birthday-of-the-world",
+            "label": "작가 직접 쓴 서문",
+            "anchor": "1969년 소설에서 Genly Ai의 보고와 게센인의 목소리 및 신화·전설의 교차"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 870,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1900|오즈의 마법사",
+        "target": "BOOK|1969|어둠의 왼손",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈오즈의 마법사〉: 노란 벽돌길을 따라 이어지는 장소마다 공간 규칙이 달라짐. 〈어둠의 왼손〉: 광활한 빙원을 건너는 동선을 상세히 이어가는 문장.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "bafc60c803c859da",
+    "pairKey": "BOOK|1915|변신~~GAME|2022|SIGNALIS",
+    "a": "BOOK|1915|변신",
+    "b": "GAME|2022|SIGNALIS",
+    "providerA": [
+      {
+        "providerId": "googlebooks:Bo7VDwAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "ordinary-extraordinary-contrast",
+          "text": "서술은 그레고르의 비현실적인 신체 변화를 평범한 방의 벽, 직물 견본과 액자 같은 익숙한 사물의 묘사와 나란히 제시한다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/5200/pg5200-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "I, 30–36행: 그레고르의 갑작스러운 변화, 평범한 방의 사물과 직업상 고단함"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "static:game:SIGNALIS",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "시점과 화면 구성",
+          "text": "위에서 내려다보는 탐색과 세밀한 1인칭 퍼즐 화면을 교차하고 저폴리곤 모델과 2D 스프라이트로 픽셀 애니메이션을 만든다.",
+          "source": {
+            "url": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+            "label": "rose-engine 개발사 프레스킷",
+            "anchor": "Description, Features, History: Elster searches for missing crew; alien memories; top-down, first-person and pixel art"
+          }
+        },
+        "batch": "television-game.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 33,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1915|변신",
+        "target": "GAME|2022|SIGNALIS",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈변신〉: 그레고르의 방과 문을 경계로 시야를 제한하는 서술. 〈SIGNALIS〉: 반복해 오가는 방을 좁은 복도로 연결한 지도 구조.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "d595e0790cfbcafd",
+    "pairKey": "BOOK|1919|데미안~~BOOK|1981|한밤의 아이들",
+    "a": "BOOK|1919|데미안",
+    "b": "BOOK|1981|한밤의 아이들",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL30457295W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "first-person-voice",
+          "text": "싱클레어 자신의 교육과 성장을 그의 시점으로 이야기하면서도 그에게 새로운 질문을 던지는 또래 데미안을 제목에 내세운다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/299804/demian-by-hermann-hesse-foreword-by-james-franco-introduction-by-ralph-freedman-translated-by-damion-searls/9780143106784/readers-guide/",
+            "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+            "anchor": "크로머의 협박, 데미안과 싱클레어의 만남, 싱클레어의 시점과 교육에 관한 독서 가이드"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "openlibrary:/works/OL457179W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "history-personal-parallel",
+          "text": "한 사람의 생애와 독립 이후 인도의 역사를 나란히 엮는 정치적 우화.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/158932/midnights-children-by-salman-rushdie/9780307744111/",
+            "label": "PRH 원작 소개",
+            "anchor": "인도 독립 자정에 태어난 살림이 다른 자정의 아이들과 정신적으로 연결되며, 개인의 역사가 국가의 역사와 얽힌다."
+          }
+        },
+        "batch": "books-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 63,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1919|데미안",
+        "target": "BOOK|1981|한밤의 아이들",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈데미안〉: 알에서 나오는 새의 그림을 편지와 문장 속 이미지로 서술. 〈한밤의 아이들〉: 구술 화자가 사용하는 피클 병과 그 병에 붙은 표지를 이미지로 배치.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "3f2d73580ae600f4",
+    "pairKey": "BOOK|1925|위대한 개츠비~~BOOK|1948|설국",
+    "a": "BOOK|1925|위대한 개츠비",
+    "b": "BOOK|1948|설국",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "recurring-symbolic-light",
+          "text": "만 건너 부두 끝에서 보이는 초록색 불빛이 다른 장면에도 등장한다. 거리와 욕망을 한 가지 작고 구체적인 빛으로 반복해 나타내는 이미지이다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Chapter I 309–310행: 만 너머 초록 불빛을 향한 개츠비, Chapter V 1334–1343행: 옷가지와 초록 불빛"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:FG98DwAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-image",
+          "text": "눈이 모든 표면을 덮는 외진 산간 온천 마을이 인물들의 관계를 감싸는 구체적이고 지속적인 공간 이미지로 제시된다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/90459/snow-country-by-yasunari-kawabata/",
+            "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+            "anchor": "눈으로 덮인 온천 마을의 시마무라와 고마코, desolate beauty와 wasted love라는 소개"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 334,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1925|위대한 개츠비",
+        "target": "BOOK|1948|설국",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈위대한 개츠비〉: 만 건너 부두 끝의 초록 불빛과 이를 바라보는 인물의 거리 묘사. 〈설국〉: 긴 터널을 빠져나온 뒤 창밖에 펼쳐지는 설경의 거리 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "5b9affb526bbbd07",
+    "pairKey": "BOOK|1925|위대한 개츠비~~BOOK|1989|남아 있는 나날",
+    "a": "BOOK|1925|위대한 개츠비",
+    "b": "BOOK|1989|남아 있는 나날",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "recurring-symbolic-light",
+          "text": "만 건너 부두 끝에서 보이는 초록색 불빛이 다른 장면에도 등장한다. 거리와 욕망을 한 가지 작고 구체적인 빛으로 반복해 나타내는 이미지이다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Chapter I 309–310행: 만 너머 초록 불빛을 향한 개츠비, Chapter V 1334–1343행: 옷가지와 초록 불빛"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "openlibrary:/works/OL59048W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "journey-as-frame",
+          "text": "현재의 자동차 여행을 시간적 틀로 삼아 수십 년에 걸친 집사의 기억을 교차해 들려주는 회고 서술이 사용된다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/85611/the-remains-of-the-day-by-kazuo-ishiguro-introduction-by-salman-rushdie/9780679731726/",
+            "label": "출판사 원작 소개",
+            "anchor": "달링턴 홀 30년 근무, 자동차 여행, 주인의 위대함과 자신의 삶에 관한 회의"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 41,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1989|남아 있는 나날",
+        "target": "BOOK|1925|위대한 개츠비",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈남아 있는 나날〉: 손님이 머무는 방과 집사가 이동하는 저택의 업무 공간을 구분해 묘사. 〈위대한 개츠비〉: 만 건너 부두 끝의 초록 불빛과 이를 바라보는 인물의 거리 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "9f629320f339a6bf",
+    "pairKey": "BOOK|1925|위대한 개츠비~~FILM|2019|타오르는 여인의 초상",
+    "a": "BOOK|1925|위대한 개츠비",
+    "b": "FILM|2019|타오르는 여인의 초상",
+    "providerA": [
+      {
+        "providerId": null,
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "recurring-symbolic-light",
+          "text": "만 건너 부두 끝에서 보이는 초록색 불빛이 다른 장면에도 등장한다. 거리와 욕망을 한 가지 작고 구체적인 빛으로 반복해 나타내는 이미지이다.",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
+            "label": "Project Gutenberg 원문",
+            "anchor": "Chapter I 309–310행: 만 너머 초록 불빛을 향한 개츠비, Chapter V 1334–1343행: 옷가지와 초록 불빛"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:531428",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "painted-props",
+          "text": "마리안이 그리는 그림을 실제 화가 엘렌 델메르가 제작해 영화 속 회화 작품으로 사용했다.",
+          "source": {
+            "url": "https://www.criterion.com/current/posts/7084-the-brush-behind-the-film-how-painter-hlne-delmaire-created-our-portrait-of-a-lady-on-fire-cover",
+            "label": "Criterion 실제 그림 제작자 인터뷰",
+            "anchor": "화가 엘렌 델메르가 마리안의 그림으로 등장하는 실제 회화 작품을 제작했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 333,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1925|위대한 개츠비",
+        "target": "FILM|2019|타오르는 여인의 초상",
+        "tier": "structural",
+        "method": null,
+        "reason": "빛과 그림자의 배치 · 〈위대한 개츠비〉: 만 건너편의 초록빛을 여러 차례 문장 이미지로 배치. 〈타오르는 여인의 초상〉: 벽난로의 불빛과 자연광이 가까운 얼굴에 드는 조명.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "ef0f9a4b88cfb09c",
+    "pairKey": "BOOK|1932|멋진 신세계~~BOOK|2014|소년이 온다",
+    "a": "BOOK|1932|멋진 신세계",
+    "b": "BOOK|2014|소년이 온다",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL64365W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "institutional-worldbuilding",
+          "text": "첫 장에서 학생들이 배양·조건화 센터를 견학하는 과정으로 독자에게 세계국의 질서를 한 단계씩 보여 준다.",
+          "source": {
+            "url": "https://www.fadedpage.com/books/20160545/html.php",
+            "label": "Faded Page 1932 초판 원문",
+            "anchor": "Chatto & Windus 1932 판. 제1장 배양 및 조건화 센터, 국가의 구호, 학생의 견학을 통한 사회 관습 학습. 뒤이어 세계국과 보호구역의 충돌."
+          }
+        },
+        "batch": "books-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "book:소년이온다:2014",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "multiple-testimonies",
+          "text": "동호를 둘러싼 사람들과 이후 세월을 살아가는 편집자, 노동자, 수감자, 어머니의 목소리를 나누어 들려줌으로써 한 사건이 여러 사람에게 남긴 기억을 이어 붙인다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/536652/human-acts-by-han-kang/9781101906736/",
+            "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+            "anchor": "편집자·공장 노동자·수감자·어머니 등 여러 인물의 목소리"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 51,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1932|멋진 신세계",
+        "target": "BOOK|2014|소년이 온다",
+        "tier": "structural",
+        "method": null,
+        "reason": "빛과 그림자의 배치 · 〈멋진 신세계〉: 인공 부화 설비의 차갑고 밝은 작업실과 붉은 빛의 보존실 묘사. 〈소년이 온다〉: 관 주변의 촛불과 어두운 실내를 대비하는 문장 이미지.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "1f651edfc8c519a0",
+    "pairKey": "BOOK|1932|멋진 신세계~~FILM|1982|블레이드 러너",
+    "a": "BOOK|1932|멋진 신세계",
+    "b": "FILM|1982|블레이드 러너",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL64365W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "institutional-worldbuilding",
+          "text": "첫 장에서 학생들이 배양·조건화 센터를 견학하는 과정으로 독자에게 세계국의 질서를 한 단계씩 보여 준다.",
+          "source": {
+            "url": "https://www.fadedpage.com/books/20160545/html.php",
+            "label": "Faded Page 1932 초판 원문",
+            "anchor": "Chatto & Windus 1932 판. 제1장 배양 및 조건화 센터, 국가의 구호, 학생의 견학을 통한 사회 관습 학습. 뒤이어 세계국과 보호구역의 충돌."
+          }
+        },
+        "batch": "books-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:78",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "빛과 그림자",
+          "text": "연기 속의 강한 빛줄기와 역광으로 인물과 공간을 나누고, 연기가 적은 장면은 조명 각도에 맞춰 저대비 필터를 사용해 같은 화면 질감을 유지한다.",
+          "source": {
+            "url": "https://theasc.com/article/blade-runner-cronenweths-photography/",
+            "label": "ASC 촬영감독 Jordan Cronenweth 제작 인터뷰",
+            "anchor": "Strong shafts and backlighting; adjusted low-contrast filters to smoke density/light angle"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 50,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1932|멋진 신세계",
+        "target": "FILM|1982|블레이드 러너",
+        "tier": "structural",
+        "method": null,
+        "reason": "빛과 그림자의 배치 · 〈멋진 신세계〉: 인공 부화 설비의 차갑고 밝은 작업실과 붉은 빛의 보존실 묘사. 〈블레이드 러너〉: 연기와 빗속을 비추는 역광과 네온 조명.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "c012cae8bd50c4bb",
+    "pairKey": "BOOK|1942|이방인~~BOOK|2014|소년이 온다",
+    "a": "BOOK|1942|이방인",
+    "b": "BOOK|2014|소년이 온다",
+    "providerA": [
+      {
+        "providerId": "book:이방인:1942",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "laconic-first-person",
+          "text": "첫 문단에서 짧고 건조한 1인칭 문장 사이로 어머니의 부고 전보를 끼워 넣고, 화자는 슬픔의 설명보다 장례식에 갈 버스 시각을 계산한다.",
+          "source": {
+            "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780679420262",
+            "label": "PRH Higher Education 영문 본문 샘플",
+            "anchor": "1장 첫 단락 어머니의 죽음, 날짜가 불확실한 화자의 짧은 1인칭 문장, 관공서식 전보 텍스트가 삽입되고 버스 시각을 계산하는 문장이 이어짐."
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "book:소년이온다:2014",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "multiple-testimonies",
+          "text": "동호를 둘러싼 사람들과 이후 세월을 살아가는 편집자, 노동자, 수감자, 어머니의 목소리를 나누어 들려줌으로써 한 사건이 여러 사람에게 남긴 기억을 이어 붙인다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/536652/human-acts-by-han-kang/9781101906736/",
+            "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+            "anchor": "편집자·공장 노동자·수감자·어머니 등 여러 인물의 목소리"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 72,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1942|이방인",
+        "target": "BOOK|2014|소년이 온다",
+        "tier": "structural",
+        "method": null,
+        "reason": "빛과 그림자의 배치 · 〈이방인〉: 해변에서 눈부신 햇빛이 눈과 이마에 닿는 감각을 반복 묘사. 〈소년이 온다〉: 관 주변의 촛불과 어두운 실내를 대비하는 문장 이미지.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "1d9471876e9ca9e2",
+    "pairKey": "BOOK|1948|설국~~BOOK|1984|참을 수 없는 존재의 가벼움",
+    "a": "BOOK|1948|설국",
+    "b": "BOOK|1984|참을 수 없는 존재의 가벼움",
+    "providerA": [
+      {
+        "providerId": "googlebooks:FG98DwAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-image",
+          "text": "눈이 모든 표면을 덮는 외진 산간 온천 마을이 인물들의 관계를 감싸는 구체적이고 지속적인 공간 이미지로 제시된다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/90459/snow-country-by-yasunari-kawabata/",
+            "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+            "anchor": "눈으로 덮인 온천 마을의 시마무라와 고마코, desolate beauty와 wasted love라는 소개"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "book:참을수없는존재의가벼움:1984",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "philosophical-narration",
+          "text": "영원회귀에 관한 철학적 물음으로 시작해 등장인물의 선택을 가벼움과 무거움이라는 대립으로 다시 읽는다.",
+          "source": {
+            "url": "https://minumsa.minumsa.com/book/96/?view=print",
+            "label": "민음사 작품 소개",
+            "anchor": "토마시와 테레자의 관계, 가벼움과 무거움이라는 대립, 니체의 영원회귀를 시발점으로 개인 선택을 묻는 소설."
+          }
+        },
+        "batch": "books-sweep.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 68,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1984|참을 수 없는 존재의 가벼움",
+        "target": "BOOK|1948|설국",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈참을 수 없는 존재의 가벼움〉: 거울 앞에서 중절모를 쓴 인물의 몸과 반사 모습을 묘사. 〈설국〉: 열차 차창의 반사와 바깥 풍경을 하나의 문장 이미지에 겹침.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "98d6e1a6e8103034",
+    "pairKey": "BOOK|1948|설국~~BOOK|1987|노르웨이의 숲",
+    "a": "BOOK|1948|설국",
+    "b": "BOOK|1987|노르웨이의 숲",
+    "providerA": [
+      {
+        "providerId": "googlebooks:FG98DwAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-image",
+          "text": "눈이 모든 표면을 덮는 외진 산간 온천 마을이 인물들의 관계를 감싸는 구체적이고 지속적인 공간 이미지로 제시된다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/90459/snow-country-by-yasunari-kawabata/",
+            "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+            "anchor": "눈으로 덮인 온천 마을의 시마무라와 고마코, desolate beauty와 wasted love라는 소개"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "book:노르웨이의숲:1987",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "music-triggered-retrospection",
+          "text": "서른일곱 살 와타나베가 비행기에서 듣는 비틀스의 음악을 서두에 놓아, 현재의 1인칭 서술을 청춘의 기억으로 옮겨 간다.",
+          "source": {
+            "url": "https://catdir.loc.gov/catdir/samples/random043/99053821.html",
+            "label": "미국 의회도서관 출판사 제공 원문 샘플",
+            "anchor": "1장, 37세 와타나베가 함부르크 공항에 착륙한 비행기 안에서 비틀스 곡의 연주를 듣고 과거를 떠올림."
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 20,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1987|노르웨이의 숲",
+        "target": "BOOK|1948|설국",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈노르웨이의 숲〉: 나오코와 나란히 걷는 들판과 찾을 수 없는 우물 위치를 묘사. 〈설국〉: 긴 터널을 빠져나온 뒤 창밖에 펼쳐지는 설경의 거리 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "9a12a71da586eb0f",
+    "pairKey": "BOOK|1948|설국~~FILM|1953|동경 이야기",
+    "a": "BOOK|1948|설국",
+    "b": "FILM|1953|동경 이야기",
+    "providerA": [
+      {
+        "providerId": "googlebooks:FG98DwAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-image",
+          "text": "눈이 모든 표면을 덮는 외진 산간 온천 마을이 인물들의 관계를 감싸는 구체적이고 지속적인 공간 이미지로 제시된다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/90459/snow-country-by-yasunari-kawabata/",
+            "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+            "anchor": "눈으로 덮인 온천 마을의 시마무라와 고마코, desolate beauty와 wasted love라는 소개"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:18148",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "low-static-camera",
+          "text": "다다미에 앉은 사람의 낮은 눈높이에서 정적으로 촬영하는 오즈의 구도와 여유로운 장면 전환이 특징이다.",
+          "source": {
+            "url": "https://www.criterion.com/films/284-tokyo-story",
+            "label": "Criterion 배급 소개",
+            "anchor": "노부부가 전후 도쿄의 다 큰 자녀를 찾아가며 오즈의 정적인 낮은 카메라 구도와 느린 리듬이 설명된다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 114,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|1953|동경 이야기",
+        "target": "BOOK|1948|설국",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈동경 이야기〉: 방의 기둥과 미닫이문으로 나뉜 사각형 구도. 〈설국〉: 열차 차창의 반사와 바깥 풍경을 하나의 문장 이미지에 겹침.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "3f0f716e1e4af178",
+    "pairKey": "BOOK|1948|설국~~FILM|1989|해리가 샐리를 만났을 때",
+    "a": "BOOK|1948|설국",
+    "b": "FILM|1989|해리가 샐리를 만났을 때",
+    "providerA": [
+      {
+        "providerId": "googlebooks:FG98DwAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-image",
+          "text": "눈이 모든 표면을 덮는 외진 산간 온천 마을이 인물들의 관계를 감싸는 구체적이고 지속적인 공간 이미지로 제시된다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/90459/snow-country-by-yasunari-kawabata/",
+            "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+            "anchor": "눈으로 덮인 온천 마을의 시마무라와 고마코, desolate beauty와 wasted love라는 소개"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:639",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-odd.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 586,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "FILM|1989|해리가 샐리를 만났을 때",
+        "target": "BOOK|1948|설국",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈해리가 샐리를 만났을 때〉: 전화 통화를 나란히 나눈 분할 화면. 〈설국〉: 열차 차창의 반사와 바깥 풍경을 하나의 문장 이미지에 겹침.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "96a5016a4004f708",
+    "pairKey": "BOOK|1948|설국~~FILM|2019|기생충",
+    "a": "BOOK|1948|설국",
+    "b": "FILM|2019|기생충",
+    "providerA": [
+      {
+        "providerId": "googlebooks:FG98DwAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "environmental-image",
+          "text": "눈이 모든 표면을 덮는 외진 산간 온천 마을이 인물들의 관계를 감싸는 구체적이고 지속적인 공간 이미지로 제시된다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/90459/snow-country-by-yasunari-kawabata/",
+            "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+            "anchor": "눈으로 덮인 온천 마을의 시마무라와 고마코, desolate beauty와 wasted love라는 소개"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:496243",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "vertical-set-design",
+          "text": "반지하의 낮은 주거 공간과 도시를 내려다보는 높은 호화 저택을 대비하도록 제작 디자인을 구성한다.",
+          "source": {
+            "url": "https://www.criterion.com/films/30619-parasite",
+            "label": "Criterion 배급 소개",
+            "anchor": "낮은 동네 반지하의 가난한 가족과 높은 곳의 현대적 부유층 저택 가족이 위험한 관계로 얽힌다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 38,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1948|설국",
+        "target": "FILM|2019|기생충",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈설국〉: 열차 차창의 반사와 바깥 풍경을 하나의 문장 이미지에 겹침. 〈기생충〉: 창문 너머의 정원과 반지하 도로를 각기 액자처럼 배치.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "f7a63516b3b112ff",
+    "pairKey": "BOOK|1948|인간 실격~~FILM|2001|릴리 슈슈의 모든 것",
+    "a": "BOOK|1948|인간 실격",
+    "b": "FILM|2001|릴리 슈슈의 모든 것",
+    "providerA": [
+      {
+        "providerId": "googlebooks:8DW4EAAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "first-person-voice",
+          "text": "요조는 겉으로 정상적으로 보이는 자신의 삶을 1인칭으로 서술하면서 그 이면에서 느끼는 실패와 소외를 드러낸다.",
+          "source": {
+            "url": "https://www.ndbooks.com/book/no-longer-human/",
+            "label": "New Directions 원작 소개",
+            "anchor": "요조의 1인칭 서술, 학창 시절 익살꾼 역할과 인간을 이해하기 어렵다는 소외"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:16664",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "digital-chat-texture",
+          "text": "디지털 촬영 화면에 온라인 채팅창의 문자들을 결합하여 인물의 가상 공간과 일상 공간을 구분한다.",
+          "source": {
+            "url": "https://2021.fantasiafestival.com/en/film/all-about-lily-chou-chou",
+            "label": "Fantasia 영화제 공식 프로그램",
+            "anchor": "온라인 채팅창의 문자 및 디지털 촬영 질감이 작품의 형식에 포함된다."
+          }
+        },
+        "batch": "film-cinematheque.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 2,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1948|인간 실격",
+        "target": "FILM|2001|릴리 슈슈의 모든 것",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈인간 실격〉: 서문 속 세 사진에 나타난 요조의 얼굴과 옷차림을 나란히 묘사. 〈릴리 슈슈의 모든 것〉: 화면 위에 겹쳐지는 인터넷 게시판 문자.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "8dc57fbcc9ea94b0",
+    "pairKey": "BOOK|1949|1984~~GAME|2022|SIGNALIS",
+    "a": "BOOK|1949|1984",
+    "b": "GAME|2022|SIGNALIS",
+    "providerA": [
+      {
+        "providerId": "book:1984:1949",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "embedded-diary",
+          "text": "윈스턴이 공식 기록을 고치는 직업을 맡으면서 별도로 종이 일기에 자기 생각을 적는 장면이 등장한다. 공적 기록과 사적 기록이 나란히 놓인다.",
+          "source": {
+            "url": "https://www.orwellfoundation.com/wp-content/uploads/2010/09/Nineteen-Eighty-Four.pdf#page=7",
+            "label": "재단 공식 원작 제1장 발췌",
+            "anchor": "잉크 펜으로 몰래 일기를 쓰며 연도를 확신하지 못하는 윈스턴"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "static:game:SIGNALIS",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "시점과 화면 구성",
+          "text": "위에서 내려다보는 탐색과 세밀한 1인칭 퍼즐 화면을 교차하고 저폴리곤 모델과 2D 스프라이트로 픽셀 애니메이션을 만든다.",
+          "source": {
+            "url": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+            "label": "rose-engine 개발사 프레스킷",
+            "anchor": "Description, Features, History: Elster searches for missing crew; alien memories; top-down, first-person and pixel art"
+          }
+        },
+        "batch": "television-game.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 47,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1949|1984",
+        "target": "GAME|2022|SIGNALIS",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈1984〉: 계단 벽의 커다란 얼굴 포스터와 방에 놓인 텔레스크린을 묘사. 〈SIGNALIS〉: 강렬한 단색 바탕 위에 굵은 문자를 배치한 삽입 화면.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "af53c26ba9ea29e8",
+    "pairKey": "BOOK|1952|노인과 바다~~BOOK|1961|솔라리스",
+    "a": "BOOK|1952|노인과 바다",
+    "b": "BOOK|1961|솔라리스",
+    "providerA": [
+      {
+        "providerId": "book:노인과바다:1952",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "symbolic-image",
+          "text": "고기잡이에서 돌아온 산티아고가 젊은 시절 보았던 아프리카 해변의 사자를 꿈꾸며 오래된 생기와 기억을 불러오는 구체적인 이미지가 나타난다.",
+          "source": {
+            "url": "https://www.simonandschuster.com/books/Old-Man-and-the-Sea/Ernest-Hemingway/9780743237307",
+            "label": "출판사 공식 원작 소개·독서 자료",
+            "anchor": "84일 동안 고기 잡지 못한 어부, 혼자 출항, 꿈에 나오는 아프리카 해변의 사자"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "openlibrary:/works/OL109524W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "embedded-scientific-discourse",
+          "text": "솔라리스 연구자들의 과학적 논의와 기존 연구 기록을 인물들이 직접 겪는 이야기와 결합하여 외계 지성에 대한 인간의 설명 방식을 드러낸다.",
+          "source": {
+            "url": "https://www.lem.pl/en/works/novels/solaris",
+            "label": "스타니스와프 렘 공식 작품 해설",
+            "anchor": "우주 정거장 도착, 외계 바다 연구, 인지의 드라마와 과학적 담론 및 서사"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 36,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1952|노인과 바다",
+        "target": "BOOK|1961|솔라리스",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈노인과 바다〉: 작은 배의 가장자리와 수평선 사이 넓은 물을 반복적으로 묘사. 〈솔라리스〉: 해양에서 솟은 거대한 대칭 구조물이 형성되고 변하는 과정을 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "4ae1fdcad1f394b1",
+    "pairKey": "BOOK|1952|노인과 바다~~FILM|2006|괴물",
+    "a": "BOOK|1952|노인과 바다",
+    "b": "FILM|2006|괴물",
+    "providerA": [
+      {
+        "providerId": "book:노인과바다:1952",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "symbolic-image",
+          "text": "고기잡이에서 돌아온 산티아고가 젊은 시절 보았던 아프리카 해변의 사자를 꿈꾸며 오래된 생기와 기억을 불러오는 구체적인 이미지가 나타난다.",
+          "source": {
+            "url": "https://www.simonandschuster.com/books/Old-Man-and-the-Sea/Ernest-Hemingway/9780743237307",
+            "label": "출판사 공식 원작 소개·독서 자료",
+            "anchor": "84일 동안 고기 잡지 못한 어부, 혼자 출항, 꿈에 나오는 아프리카 해변의 사자"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:1255",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-odd.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 760,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|2006|괴물",
+        "target": "BOOK|1952|노인과 바다",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈괴물〉: 한강의 넓은 공간과 물가의 작은 인물을 맞붙인 크기 대비. 〈노인과 바다〉: 손과 낚싯줄의 작은 감각에서 넓은 바다로 시야가 이동하는 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "b779ae94ee847246",
+    "pairKey": "BOOK|1952|노인과 바다~~FILM|2008|시네도키, 뉴욕",
+    "a": "BOOK|1952|노인과 바다",
+    "b": "FILM|2008|시네도키, 뉴욕",
+    "providerA": [
+      {
+        "providerId": "book:노인과바다:1952",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "symbolic-image",
+          "text": "고기잡이에서 돌아온 산티아고가 젊은 시절 보았던 아프리카 해변의 사자를 꿈꾸며 오래된 생기와 기억을 불러오는 구체적인 이미지가 나타난다.",
+          "source": {
+            "url": "https://www.simonandschuster.com/books/Old-Man-and-the-Sea/Ernest-Hemingway/9780743237307",
+            "label": "출판사 공식 원작 소개·독서 자료",
+            "anchor": "84일 동안 고기 잡지 못한 어부, 혼자 출항, 꿈에 나오는 아프리카 해변의 사자"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:4960",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "공간과 재현 구조",
+          "text": "뉴욕의 창고를 반복적으로 확장되는 연극의 공간으로 삼고 배우들의 관계와 실제 관계를 중첩해 연극과 현실의 경계를 흐린다.",
+          "source": {
+            "url": "https://www.sonypictures.com/movies/synecdochenewyork",
+            "label": "Sony Pictures 작품 소개",
+            "anchor": "Caden obsessed with mortality; wife leaves with daughter; gathers cast in warehouse; years fold, dramatic reality blurs"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 35,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1952|노인과 바다",
+        "target": "FILM|2008|시네도키, 뉴욕",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈노인과 바다〉: 손과 낚싯줄의 작은 감각에서 넓은 바다로 시야가 이동하는 묘사. 〈시네도키, 뉴욕〉: 극장 안에 실제 도시 크기의 세트가 자라나는 크기 확장.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "83a7c51782da197f",
+    "pairKey": "BOOK|1953|유년기의 끝~~FILM|2008|월-E",
+    "a": "BOOK|1953|유년기의 끝",
+    "b": "FILM|2008|월-E",
+    "providerA": [
+      {
+        "providerId": "googlebooks:uQKKDwAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "historical-scale-contrast",
+          "text": "첫 장은 우주 발사를 준비하는 라인홀트의 시점에서 냉전기의 경쟁을 먼저 서술한 뒤, 밤하늘을 뒤덮는 낯선 우주선으로 그 경쟁의 규모를 뒤집는다.",
+          "source": {
+            "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780345444059",
+            "label": "PRH Higher Education 원작 첫 장 샘플",
+            "anchor": "Del Rey 2001 판의 첫 장, 미국 측 우주 개발 책임자 라인홀트가 과거 동료 콘라트와 1945년의 이별을 회상한다. 인류의 우주 경쟁과 거대한 우주선의 출현을 대비."
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:10681",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "light-as-emotional-cue",
+          "text": "월-E의 트럭에 달린 전구들을 이브가 들어온 뒤에 켜서, 같은 좁은 공간을 데이트 장소로 바꾼다.",
+          "source": {
+            "url": "https://www.pixar.com/wall-e",
+            "label": "Pixar Animation Studios · 제작진 인물/세계 자료",
+            "anchor": "Story, WALL•E and Auto; Truck and Earth. A lone compactor follows EVE, while the autopilot follows a secret mandate. The truck lights shape an intimate space."
+          }
+        },
+        "batch": "studios.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 775,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|2008|월-E",
+        "target": "BOOK|1953|유년기의 끝",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈월-E〉: 황량한 도시의 거대한 쓰레기 구조물과 작은 로봇의 대비. 〈유년기의 끝〉: 도시 상공에 떠 있는 거대한 외계 함선과 그 아래 지상을 대비하는 문장 이미지.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "6c17869e0caf3c71",
+    "pairKey": "BOOK|1953|유년기의 끝~~FILM|2011|멜랑콜리아",
+    "a": "BOOK|1953|유년기의 끝",
+    "b": "FILM|2011|멜랑콜리아",
+    "providerA": [
+      {
+        "providerId": "googlebooks:uQKKDwAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "historical-scale-contrast",
+          "text": "첫 장은 우주 발사를 준비하는 라인홀트의 시점에서 냉전기의 경쟁을 먼저 서술한 뒤, 밤하늘을 뒤덮는 낯선 우주선으로 그 경쟁의 규모를 뒤집는다.",
+          "source": {
+            "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780345444059",
+            "label": "PRH Higher Education 원작 첫 장 샘플",
+            "anchor": "Del Rey 2001 판의 첫 장, 미국 측 우주 개발 책임자 라인홀트가 과거 동료 콘라트와 1945년의 이별을 회상한다. 인류의 우주 경쟁과 거대한 우주선의 출현을 대비."
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:62215",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "촬영과 시간감각",
+          "text": "본편은 ARRI Alexa로 촬영하고 도입부의 느린 움직임은 Phantom 고속 카메라로 기록해 인물과 세계의 움직임을 길게 늘어뜨린다.",
+          "source": {
+            "url": "https://hdproguide.com/melancholia-cinematographer-manuel-alberto-claro-on-available-light-vfx-and-handheld/",
+            "label": "촬영감독 Manuel Alberto Claro 직접 인터뷰",
+            "anchor": "Alexa for main film; Phantom high-speed camera for slow-motion opening; fantastic elements planned with VFX"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 6,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1953|유년기의 끝",
+        "target": "FILM|2011|멜랑콜리아",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈유년기의 끝〉: 도시 상공에 떠 있는 거대한 외계 함선과 그 아래 지상을 대비하는 문장 이미지. 〈멜랑콜리아〉: 인물 가까이의 정원과 거대한 행성을 번갈아 보여주는 크기 차.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "e6b6faa07fb99e86",
+    "pairKey": "BOOK|1954|파리대왕~~FILM|2019|기생충",
+    "a": "BOOK|1954|파리대왕",
+    "b": "FILM|2019|기생충",
+    "providerA": [
+      {
+        "providerId": "book:파리대왕:1954",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "symbolic-object",
+          "text": "첫 장에서 소라의 소리를 숲과 바위에 울리는 물리적 현상으로 묘사한 뒤 그 소라를 아이들의 모임과 지도력의 표지로 사용한다.",
+          "source": {
+            "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780143129400",
+            "label": "PRH Higher Education 본문 샘플",
+            "anchor": "1장, 랠프와 피기가 소라를 불어 모임을 소집. 소리의 크기와 반향을 세밀하게 묘사하고, 이후 모인 아이들의 지도자 선택에 소라가 작용함."
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:496243",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "vertical-set-design",
+          "text": "반지하의 낮은 주거 공간과 도시를 내려다보는 높은 호화 저택을 대비하도록 제작 디자인을 구성한다.",
+          "source": {
+            "url": "https://www.criterion.com/films/30619-parasite",
+            "label": "Criterion 배급 소개",
+            "anchor": "낮은 동네 반지하의 가난한 가족과 높은 곳의 현대적 부유층 저택 가족이 위험한 관계로 얽힌다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 60,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1954|파리대왕",
+        "target": "FILM|2019|기생충",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈파리대왕〉: 해변에 놓인 집회용 장소와 숲 너머의 산의 위치를 반복적으로 묘사. 〈기생충〉: 반지하와 저택을 잇는 계단과 높낮이의 반복.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "c6dbdca862875471",
+    "pairKey": "BOOK|1954|파리대왕~~GAME|2022|SIGNALIS",
+    "a": "BOOK|1954|파리대왕",
+    "b": "GAME|2022|SIGNALIS",
+    "providerA": [
+      {
+        "providerId": "book:파리대왕:1954",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "symbolic-object",
+          "text": "첫 장에서 소라의 소리를 숲과 바위에 울리는 물리적 현상으로 묘사한 뒤 그 소라를 아이들의 모임과 지도력의 표지로 사용한다.",
+          "source": {
+            "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780143129400",
+            "label": "PRH Higher Education 본문 샘플",
+            "anchor": "1장, 랠프와 피기가 소라를 불어 모임을 소집. 소리의 크기와 반향을 세밀하게 묘사하고, 이후 모인 아이들의 지도자 선택에 소라가 작용함."
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "static:game:SIGNALIS",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "시점과 화면 구성",
+          "text": "위에서 내려다보는 탐색과 세밀한 1인칭 퍼즐 화면을 교차하고 저폴리곤 모델과 2D 스프라이트로 픽셀 애니메이션을 만든다.",
+          "source": {
+            "url": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+            "label": "rose-engine 개발사 프레스킷",
+            "anchor": "Description, Features, History: Elster searches for missing crew; alien memories; top-down, first-person and pixel art"
+          }
+        },
+        "batch": "television-game.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 59,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1954|파리대왕",
+        "target": "GAME|2022|SIGNALIS",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈파리대왕〉: 해변에 놓인 집회용 장소와 숲 너머의 산의 위치를 반복적으로 묘사. 〈SIGNALIS〉: 반복해 오가는 방을 좁은 복도로 연결한 지도 구조.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "ba9f069078e62d4c",
+    "pairKey": "BOOK|1961|솔라리스~~FILM|2008|시네도키, 뉴욕",
+    "a": "BOOK|1961|솔라리스",
+    "b": "FILM|2008|시네도키, 뉴욕",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL109524W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "embedded-scientific-discourse",
+          "text": "솔라리스 연구자들의 과학적 논의와 기존 연구 기록을 인물들이 직접 겪는 이야기와 결합하여 외계 지성에 대한 인간의 설명 방식을 드러낸다.",
+          "source": {
+            "url": "https://www.lem.pl/en/works/novels/solaris",
+            "label": "스타니스와프 렘 공식 작품 해설",
+            "anchor": "우주 정거장 도착, 외계 바다 연구, 인지의 드라마와 과학적 담론 및 서사"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:4960",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "공간과 재현 구조",
+          "text": "뉴욕의 창고를 반복적으로 확장되는 연극의 공간으로 삼고 배우들의 관계와 실제 관계를 중첩해 연극과 현실의 경계를 흐린다.",
+          "source": {
+            "url": "https://www.sonypictures.com/movies/synecdochenewyork",
+            "label": "Sony Pictures 작품 소개",
+            "anchor": "Caden obsessed with mortality; wife leaves with daughter; gathers cast in warehouse; years fold, dramatic reality blurs"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 77,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1961|솔라리스",
+        "target": "FILM|2008|시네도키, 뉴욕",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈솔라리스〉: 바다 위의 거대한 형상과 작은 관측자 사이의 크기 차를 문장으로 서술. 〈시네도키, 뉴욕〉: 극장 안에 실제 도시 크기의 세트가 자라나는 크기 확장.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "5a753cb2c3e080cd",
+    "pairKey": "BOOK|1961|솔라리스~~FILM|2017|공각기동대: 고스트 인 더 쉘",
+    "a": "BOOK|1961|솔라리스",
+    "b": "FILM|2017|공각기동대: 고스트 인 더 쉘",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL109524W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "embedded-scientific-discourse",
+          "text": "솔라리스 연구자들의 과학적 논의와 기존 연구 기록을 인물들이 직접 겪는 이야기와 결합하여 외계 지성에 대한 인간의 설명 방식을 드러낸다.",
+          "source": {
+            "url": "https://www.lem.pl/en/works/novels/solaris",
+            "label": "스타니스와프 렘 공식 작품 해설",
+            "anchor": "우주 정거장 도착, 외계 바다 연구, 인지의 드라마와 과학적 담론 및 서사"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:315837",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "underwater-cg-light",
+          "text": "메이저의 수중 명상을 거의 전부 CG로 제작하면서 수중 렌즈 효과와 노출 및 색채를 장면 전반에 맞춰 설계했다.",
+          "source": {
+            "url": "https://www.framestore.com/work/ghost-shell",
+            "label": "제작 VFX사 Framestore 작업 기록",
+            "anchor": "메이저의 수중 명상 장면 대부분을 CG로 만들고 노출과 수중 렌즈 효과, 색 팔레트를 설계했다."
+          }
+        },
+        "batch": "film-sweep-even.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 614,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|2017|공각기동대: 고스트 인 더 쉘",
+        "target": "BOOK|1961|솔라리스",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈공각기동대: 고스트 인 더 쉘〉: 도시 건물 사이의 거대한 홀로그램 광고와 작은 사람 대비. 〈솔라리스〉: 바다 위의 거대한 형상과 작은 관측자 사이의 크기 차를 문장으로 서술.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "15df8163362cbb26",
+    "pairKey": "BOOK|1961|솔라리스~~FILM|2017|코코",
+    "a": "BOOK|1961|솔라리스",
+    "b": "FILM|2017|코코",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL109524W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "embedded-scientific-discourse",
+          "text": "솔라리스 연구자들의 과학적 논의와 기존 연구 기록을 인물들이 직접 겪는 이야기와 결합하여 외계 지성에 대한 인간의 설명 방식을 드러낸다.",
+          "source": {
+            "url": "https://www.lem.pl/en/works/novels/solaris",
+            "label": "스타니스와프 렘 공식 작품 해설",
+            "anchor": "우주 정거장 도착, 외계 바다 연구, 인지의 드라마와 과학적 담론 및 서사"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:354912",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "light-as-emotional-cue",
+          "text": "묘지를 서늘하게 비추지 않고 주황빛 촛불과 금잔화로 채워, 죽은 이를 맞는 장소의 온도를 바꾼다.",
+          "source": {
+            "url": "https://www.pixar.com/coco",
+            "label": "Pixar Animation Studios · 제작진 인물/세계 자료",
+            "anchor": "Miguel, Héctor, Imelda; Santa Cecilia Cemetery. The family’s ban begins when music and bringing up a family diverge. The crew lights the cemetery with marigolds and orange candlelight."
+          }
+        },
+        "batch": "studios.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 910,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|2017|코코",
+        "target": "BOOK|1961|솔라리스",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈코코〉: 꽃잎 다리 위의 작은 인물과 거대한 도시 풍경. 〈솔라리스〉: 바다 위의 거대한 형상과 작은 관측자 사이의 크기 차를 문장으로 서술.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "5db380c093b24ca1",
+    "pairKey": "BOOK|1965|듄~~BOOK|1969|어둠의 왼손",
+    "a": "BOOK|1965|듄",
+    "b": "BOOK|1969|어둠의 왼손",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL893414W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "fictional-document-epigraph",
+          "text": "첫 장은 이룰란 공주의 가상 역사 기록을 제사로 앞세운 뒤 소년 폴의 현재로 돌아가, 아직 벌어지지 않은 일을 이미 기록된 역사처럼 비춘다.",
+          "source": {
+            "url": "https://sites.prh.com/dune/read-an-excerpt",
+            "label": "PRH 공식 원작 발췌",
+            "anchor": "1장 서두에 이룰란 공주가 작성한 무앗딥 관련 가상의 기록을 인용한 뒤 아라키스로 떠나기 전 소년 폴 아트레이데스의 장면으로 전환."
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:r1_PEAAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "multiple-testimonies",
+          "text": "작가는 겐리 아이가 본국에 전하는 보고에 게센인의 서술과 그 세계의 신화·전설을 교차하여 하나의 시점으로 낯선 문화를 단정하지 않는다.",
+          "source": {
+            "url": "https://www.ursulakleguin.com/foreword-the-birthday-of-the-world",
+            "label": "작가 직접 쓴 서문",
+            "anchor": "1969년 소설에서 Genly Ai의 보고와 게센인의 목소리 및 신화·전설의 교차"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 80,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1965|듄",
+        "target": "BOOK|1969|어둠의 왼손",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈듄〉: 거대한 모래벌레와 사막 위 인간의 크기 차를 문장으로 서술. 〈어둠의 왼손〉: 얼어붙은 평원의 넓은 지형 속 작은 썰매와 여행자의 움직임을 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "68f4c20d256ee0fb",
+    "pairKey": "BOOK|1965|듄~~FILM|2006|리틀 미스 선샤인",
+    "a": "BOOK|1965|듄",
+    "b": "FILM|2006|리틀 미스 선샤인",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL893414W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "fictional-document-epigraph",
+          "text": "첫 장은 이룰란 공주의 가상 역사 기록을 제사로 앞세운 뒤 소년 폴의 현재로 돌아가, 아직 벌어지지 않은 일을 이미 기록된 역사처럼 비춘다.",
+          "source": {
+            "url": "https://sites.prh.com/dune/read-an-excerpt",
+            "label": "PRH 공식 원작 발췌",
+            "anchor": "1장 서두에 이룰란 공주가 작성한 무앗딥 관련 가상의 기록을 인용한 뒤 아라키스로 떠나기 전 소년 폴 아트레이데스의 장면으로 전환."
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:773",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-odd.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 841,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|2006|리틀 미스 선샤인",
+        "target": "BOOK|1965|듄",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈리틀 미스 선샤인〉: 노란 밴과 사막의 따뜻한 흙빛을 반복. 〈듄〉: 홍채와 흰자 전체가 푸른 눈을 반복해서 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "d289f8e639b3ef0a",
+    "pairKey": "BOOK|1967|백년의 고독~~BOOK|2017|파친코",
+    "a": "BOOK|1967|백년의 고독",
+    "b": "BOOK|2017|파친코",
+    "providerA": [
+      {
+        "providerId": "googlebooks:L8rcswEACAAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "nonlinear-chronicle",
+          "text": "아우렐리아노 대령이 먼 훗날 겪을 순간에서 어린 시절의 기억으로 바로 옮겨 가는 도입으로 서로 다른 시간대를 겹쳐 놓는다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/865853/cien-anos-de-soledad-edicion-deluxe-limitada-centenario--one-hundred-years-of-solitude-centennial-limited-deluxe-edition-by-gabriel-garcia-marquez/",
+            "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+            "anchor": "공식 원작 개시 문장: 아우렐리아노 대령의 먼 과거 회상"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "openlibrary:/works/OL17762217W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "multi-generation-chronicle",
+          "text": "한국에서 일본으로 건너가는 선자의 시대에서 출발해 한 이주 가족의 네 세대를 이어서 서술하며 시대마다 변화하는 가족과 사회의 관계를 따라간다.",
+          "source": {
+            "url": "https://www.hachettebookgroup.com/titles/min-jin-lee/pachinko/9781455563937/",
+            "label": "Hachette 원작 소개",
+            "anchor": "선자의 임신과 연인의 기혼 사실, 일본으로 떠나는 혼인 제안, 재일 한인 가족 네 세대"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 45,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|2017|파친코",
+        "target": "BOOK|1967|백년의 고독",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈파친코〉: 영도의 좁은 하숙집과 어시장의 통로를 오가는 일상 동선 묘사. 〈백년의 고독〉: 맑은 강과 희고 큰 돌이 놓인 마콘도 초입의 공간 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "630632c2fe7b5177",
+    "pairKey": "BOOK|1967|백년의 고독~~FILM|2006|판의 미로",
+    "a": "BOOK|1967|백년의 고독",
+    "b": "FILM|2006|판의 미로",
+    "providerA": [
+      {
+        "providerId": "googlebooks:L8rcswEACAAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "nonlinear-chronicle",
+          "text": "아우렐리아노 대령이 먼 훗날 겪을 순간에서 어린 시절의 기억으로 바로 옮겨 가는 도입으로 서로 다른 시간대를 겹쳐 놓는다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/865853/cien-anos-de-soledad-edicion-deluxe-limitada-centenario--one-hundred-years-of-solitude-centennial-limited-deluxe-edition-by-gabriel-garcia-marquez/",
+            "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+            "anchor": "공식 원작 개시 문장: 아우렐리아노 대령의 먼 과거 회상"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:1417",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "색채와 조명",
+          "text": "오필리아의 환상에는 짙은 진홍과 황금빛 호박색을 배치하고 다락방 등의 장면에서는 차가운 배경과 따뜻한 조명을 한 화면에 섞는다.",
+          "source": {
+            "url": "https://theasc.com/post/historical-2/pans-labyrinth-cinematography-navarro/",
+            "label": "ASC 감독·촬영감독 제작 인터뷰",
+            "anchor": "Ofelia fantasy mainly warm deep crimsons/ambers; attic cool background mixed with warm light"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 23,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|1967|백년의 고독",
+        "target": "FILM|2006|판의 미로",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈백년의 고독〉: 맑은 강과 희고 큰 돌이 놓인 마콘도 초입의 공간 묘사. 〈판의 미로〉: 둥근 구멍과 계단을 통해 아래로 진입하는 공간.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "ecb1ec3106398742",
+    "pairKey": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?~~FILM|2019|기생충",
+    "a": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+    "b": "FILM|2019|기생충",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL2172356W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "domestic-sf-exposition",
+          "text": "첫 장의 부부 싸움에서 감정 조절기의 다이얼이 대화와 행동에 개입하게 해, 기술이 지배하는 세계를 집안의 일상으로 먼저 보여 준다.",
+          "source": {
+            "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780345404473",
+            "label": "PRH Higher Education 원작 본문 샘플",
+            "anchor": "1장 아침 침실에서 릭과 이란이 감정 조절기 Penfield의 설정을 두고 대화, 릭의 실제 감정이 다이얼 설정과 어긋나는 서술이 중간에 끼어듦."
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:496243",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "vertical-set-design",
+          "text": "반지하의 낮은 주거 공간과 도시를 내려다보는 높은 호화 저택을 대비하도록 제작 디자인을 구성한다.",
+          "source": {
+            "url": "https://www.criterion.com/films/30619-parasite",
+            "label": "Criterion 배급 소개",
+            "anchor": "낮은 동네 반지하의 가난한 가족과 높은 곳의 현대적 부유층 저택 가족이 위험한 관계로 얽힌다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 75,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+        "target": "FILM|2019|기생충",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈안드로이드는 전기양의 꿈을 꾸는가?〉: 황폐해진 아파트 건물과 텅 빈 실내에 남은 사물 배치 묘사. 〈기생충〉: 반지하와 저택을 잇는 계단과 높낮이의 반복.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "58294ece52d4f26e",
+    "pairKey": "BOOK|1969|어둠의 왼손~~BOOK|2013|보물섬",
+    "a": "BOOK|1969|어둠의 왼손",
+    "b": "BOOK|2013|보물섬",
+    "providerA": [
+      {
+        "providerId": "googlebooks:r1_PEAAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "multiple-testimonies",
+          "text": "작가는 겐리 아이가 본국에 전하는 보고에 게센인의 서술과 그 세계의 신화·전설을 교차하여 하나의 시점으로 낯선 문화를 단정하지 않는다.",
+          "source": {
+            "url": "https://www.ursulakleguin.com/foreword-the-birthday-of-the-world",
+            "label": "작가 직접 쓴 서문",
+            "anchor": "1969년 소설에서 Genly Ai의 보고와 게센인의 목소리 및 신화·전설의 교차"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "googlebooks:7IAaCgAAQBAJ",
+        "formLead": {
+          "status": "searched-no-sufficient-source"
+        },
+        "batch": null
+      }
+    ],
+    "exposures": [
+      {
+        "row": 665,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|2013|보물섬",
+        "target": "BOOK|1969|어둠의 왼손",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈보물섬〉: 섬의 장소와 이동을 항해 경로 및 육지 지형으로 상세하게 묘사. 〈어둠의 왼손〉: 광활한 빙원을 건너는 동선을 상세히 이어가는 문장.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "3be1f503f52bf043",
+    "pairKey": "BOOK|1969|어둠의 왼손~~FILM|2013|그래비티",
+    "a": "BOOK|1969|어둠의 왼손",
+    "b": "FILM|2013|그래비티",
+    "providerA": [
+      {
+        "providerId": "googlebooks:r1_PEAAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "multiple-testimonies",
+          "text": "작가는 겐리 아이가 본국에 전하는 보고에 게센인의 서술과 그 세계의 신화·전설을 교차하여 하나의 시점으로 낯선 문화를 단정하지 않는다.",
+          "source": {
+            "url": "https://www.ursulakleguin.com/foreword-the-birthday-of-the-world",
+            "label": "작가 직접 쓴 서문",
+            "anchor": "1969년 소설에서 Genly Ai의 보고와 게센인의 목소리 및 신화·전설의 교차"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:49047",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "virtual-light-long-take",
+          "text": "LED 광원을 배열한 상자 안쪽에서 디지털 카메라를 움직이도록 설계하여 배우 가까이에서 길게 이어지는 쇼트를 구현했다.",
+          "source": {
+            "url": "https://www.motionpictures.org/2013/10/one-of-the-greatest-cinematographers-ever-gravitys-emmanuel-lubezki/",
+            "label": "MPA 촬영감독 Emmanuel Lubezki 직접 인터뷰",
+            "anchor": "LED 상자 틈으로 카메라가 들어가는 디지털 촬영을 채택하고 길면서 복잡한 쇼트를 구현했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 763,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "FILM|2013|그래비티",
+        "target": "BOOK|1969|어둠의 왼손",
+        "tier": "structural",
+        "method": null,
+        "reason": "인물과 배경의 크기 차이 · 〈그래비티〉: 넓게 펼쳐진 지구와 작게 보이는 우주인의 크기 차. 〈어둠의 왼손〉: 얼어붙은 평원의 넓은 지형 속 작은 썰매와 여행자의 움직임을 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "4b5092f4b2fff13c",
+    "pairKey": "BOOK|1981|한밤의 아이들~~FILM|2001|멀홀랜드 드라이브",
+    "a": "BOOK|1981|한밤의 아이들",
+    "b": "FILM|2001|멀홀랜드 드라이브",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL457179W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "history-personal-parallel",
+          "text": "한 사람의 생애와 독립 이후 인도의 역사를 나란히 엮는 정치적 우화.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/158932/midnights-children-by-salman-rushdie/9780307744111/",
+            "label": "PRH 원작 소개",
+            "anchor": "인도 독립 자정에 태어난 살림이 다른 자정의 아이들과 정신적으로 연결되며, 개인의 역사가 국가의 역사와 얽힌다."
+          }
+        },
+        "batch": "books-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:1018",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "병렬 서사",
+          "text": "베티가 낯선 여성의 정체를 추적하는 사건과 애덤이 영화 배역을 정하는 과정에서 겪는 난관을 병렬로 배치한다.",
+          "source": {
+            "url": "https://www.criterion.com/films/28050-mulholland-dr",
+            "label": "Criterion 정식 배급판 소개",
+            "anchor": "Betty arrives seeking stardom, teams with amnesiac woman, director Adam faces casting difficulties"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 368,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1981|한밤의 아이들",
+        "target": "FILM|2001|멀홀랜드 드라이브",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈한밤의 아이들〉: 구술 화자가 사용하는 피클 병과 그 병에 붙은 표지를 이미지로 배치. 〈멀홀랜드 드라이브〉: 운전석 시야와 도로 너머 먼 도시 불빛을 대비하는 밤 장면.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "184983f881cffe97",
+    "pairKey": "BOOK|1985|시녀 이야기~~BOOK|1987|빌러비드",
+    "a": "BOOK|1985|시녀 이야기",
+    "b": "BOOK|1987|빌러비드",
+    "providerA": [
+      {
+        "providerId": "openlibrary:/works/OL675783W",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "first-person-memory-layering",
+          "text": "제1장 체육관에서 잠드는 화자의 1인칭 서술은 남아 있는 농구 골대와 나무 바닥을 통해 그 공간의 과거를 현재 위에 겹친다.",
+          "source": {
+            "url": "https://catdir.loc.gov/catdir/enhancements/fy0665/2006042618-s.html",
+            "label": "미국 의회도서관 출판사 제공 원문 샘플",
+            "anchor": "1부 Night, 1장. 여성들이 감시하에 잠자는 체육관의 현재와 옛 농구·춤·껌 냄새 등 과거의 흔적을 I/we 서술로 교차."
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "book:빌러비드:1987",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "sensory-memory",
+          "text": "나무 수액의 냄새와 노동요, 가족 이야기가 현재의 장면을 스위트 홈 농장과 과거의 인물들로 이어 주는 감각적 회상 장치로 쓰인다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/117647/beloved-by-toni-morrison/readers-guide",
+            "label": "출판사 독서 가이드",
+            "anchor": "출판사 독서 가이드 159–186행: 124번지와 빌러비드, 용서받으려는 세서, 감각 자극과 회상, 모성·노예제 갈등"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 18,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1987|빌러비드",
+        "target": "BOOK|1985|시녀 이야기",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈빌러비드〉: 124번지 집에 들어온 인물을 감싸는 붉은 빛의 문장 이미지. 〈시녀 이야기〉: 붉은 옷과 흰 날개형 모자가 차지하는 시각적 배치 묘사.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "e8267adcdb1913cf",
+    "pairKey": "BOOK|1987|노르웨이의 숲~~FILM|2015|하이-라이즈",
+    "a": "BOOK|1987|노르웨이의 숲",
+    "b": "FILM|2015|하이-라이즈",
+    "providerA": [
+      {
+        "providerId": "book:노르웨이의숲:1987",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "music-triggered-retrospection",
+          "text": "서른일곱 살 와타나베가 비행기에서 듣는 비틀스의 음악을 서두에 놓아, 현재의 1인칭 서술을 청춘의 기억으로 옮겨 간다.",
+          "source": {
+            "url": "https://catdir.loc.gov/catdir/samples/random043/99053821.html",
+            "label": "미국 의회도서관 출판사 제공 원문 샘플",
+            "anchor": "1장, 37세 와타나베가 함부르크 공항에 착륙한 비행기 안에서 비틀스 곡의 연주를 듣고 과거를 떠올림."
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:254302",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "controlled-set-palette",
+          "text": "실내 세트마다 방의 색채와 전체적인 팔레트를 통제하며 스토리보드로 장면 구도를 준비했다.",
+          "source": {
+            "url": "https://filmmakermagazine.com/95741-managing-rubble-and-the-degradation-of-the-building-ben-wheatley-on-high-rise/",
+            "label": "Ben Wheatley 감독 직접 인터뷰",
+            "anchor": "세트를 활용해 방의 색과 전체 팔레트를 통제하고 스토리보드로 장면을 구성했다고 설명한다."
+          }
+        },
+        "batch": "film-sweep-even.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 21,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|1987|노르웨이의 숲",
+        "target": "FILM|2015|하이-라이즈",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈노르웨이의 숲〉: 나오코와 나란히 걷는 들판과 찾을 수 없는 우물 위치를 묘사. 〈하이-라이즈〉: 건물 층마다 배치되는 서로 다른 내부 생활 공간.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "c58d8afd179e24e4",
+    "pairKey": "BOOK|2005|나를 보내지 마~~FILM|2019|기생충",
+    "a": "BOOK|2005|나를 보내지 마",
+    "b": "FILM|2019|기생충",
+    "providerA": [
+      {
+        "providerId": "googlebooks:CAFDEAAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "delayed-revelation",
+          "text": "캐시가 현재에서 학교 시절을 되짚고, 학생들이 어른 세계에 관한 정보를 조금씩 알게 하여 독자도 그 세계의 전제를 늦게 이해한다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/85609/never-let-me-go-by-kazuo-ishiguro-with-a-new-introduction/9781400078776/",
+            "label": "출판사 소개·이시구로 인터뷰",
+            "anchor": "출판사 소개·이시구로 인터뷰 265–282행: 캐시의 서술, 위안으로서의 기억 및 어린 학생들에게 조금씩 제공되는 정보"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:496243",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "vertical-set-design",
+          "text": "반지하의 낮은 주거 공간과 도시를 내려다보는 높은 호화 저택을 대비하도록 제작 디자인을 구성한다.",
+          "source": {
+            "url": "https://www.criterion.com/films/30619-parasite",
+            "label": "Criterion 배급 소개",
+            "anchor": "낮은 동네 반지하의 가난한 가족과 높은 곳의 현대적 부유층 저택 가족이 위험한 관계로 얽힌다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 12,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|2005|나를 보내지 마",
+        "target": "FILM|2019|기생충",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈나를 보내지 마〉: 철조망에 붙은 쓰레기와 그 너머 펼쳐진 빈 노퍽 들판의 묘사. 〈기생충〉: 반지하와 저택을 잇는 계단과 높낮이의 반복.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "763c1ab6d4d0d4b2",
+    "pairKey": "BOOK|2007|채식주의자~~FILM|2000|화양연화",
+    "a": "BOOK|2007|채식주의자",
+    "b": "FILM|2000|화양연화",
+    "providerA": [
+      {
+        "providerId": "book:채식주의자:2007",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "multiple-testimonies",
+          "text": "세 편의 연작에서 남편, 형부, 언니의 시점이 번갈아 영혜를 바라본다. 중심 인물의 삶을 다른 사람의 목소리로 접하는 구성이다.",
+          "source": {
+            "url": "https://www.changbi.com/BookDetail?bookid=3777",
+            "label": "창비 개정판 공식 소개",
+            "anchor": "영혜를 둘러싼 남편·형부·언니 시점과 식물적 상상력의 관계"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:843",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "narrow-passage",
+          "text": "좁은 국숫집 계단에서 서로 스쳐 지나는 두 인물의 배치와 반복되는 음악이 함께 등장한다.",
+          "source": {
+            "url": "https://www.criterion.com/current/posts/2413-sight-sound-poll-2012-in-the-mood-for-love",
+            "label": "Criterion 감독 발언 포함",
+            "anchor": "좁은 국숫집 계단에서 두 인물이 시선을 나누며 지나치고 감독은 반복 음악을 두 사람이 느리게 함께 춤추는 것으로 비유했다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 27,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|2007|채식주의자",
+        "target": "FILM|2000|화양연화",
+        "tier": "structural",
+        "method": null,
+        "reason": "색의 대비 · 〈채식주의자〉: 몸 위의 꽃무늬와 물감의 색을 가까이 묘사하는 장면. 〈화양연화〉: 치파오 무늬와 붉은 실내가 겹치는 색채.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "6839fdf180c5eed6",
+    "pairKey": "BOOK|2013|보물섬~~FILM|2004|이터널 선샤인",
+    "a": "BOOK|2013|보물섬",
+    "b": "FILM|2004|이터널 선샤인",
+    "providerA": [
+      {
+        "providerId": "googlebooks:7IAaCgAAQBAJ",
+        "formLead": {
+          "status": "searched-no-sufficient-source"
+        },
+        "batch": null
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:38",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "시점과 특수효과",
+          "text": "기억 속 시공간을 바꾸기 위해 디지털 합성 대신 현장 특수효과와 손으로 흔드는 카메라를 사용해 화면을 변형하는 순간을 담는다.",
+          "source": {
+            "url": "https://www.focusfeatures.com/article/legacy_eternal-sunshine_13-year-anniversary",
+            "label": "Focus Features 촬영감독 Ellen Kuras 발언 인용",
+            "anchor": "Handheld camera shake and practical in-camera effects to alter time and space"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 666,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|2013|보물섬",
+        "target": "FILM|2004|이터널 선샤인",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈보물섬〉: 섬의 장소와 이동을 항해 경로 및 육지 지형으로 상세하게 묘사. 〈이터널 선샤인〉: 서로 다른 기억의 장소가 문 하나로 바로 이어지는 전환.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "4752d6b1ce655315",
+    "pairKey": "BOOK|2014|소년이 온다~~FILM|2011|제인 에어",
+    "a": "BOOK|2014|소년이 온다",
+    "b": "FILM|2011|제인 에어",
+    "providerA": [
+      {
+        "providerId": "book:소년이온다:2014",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "multiple-testimonies",
+          "text": "동호를 둘러싼 사람들과 이후 세월을 살아가는 편집자, 노동자, 수감자, 어머니의 목소리를 나누어 들려줌으로써 한 사건이 여러 사람에게 남긴 기억을 이어 붙인다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/536652/human-acts-by-han-kang/9781101906736/",
+            "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+            "anchor": "편집자·공장 노동자·수감자·어머니 등 여러 인물의 목소리"
+          }
+        },
+        "batch": "books-final.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:38684",
+        "formLead": {
+          "status": "unverified"
+        },
+        "batch": "film-sweep-odd.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 607,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "FILM|2011|제인 에어",
+        "target": "BOOK|2014|소년이 온다",
+        "tier": "structural",
+        "method": null,
+        "reason": "빛과 그림자의 배치 · 〈제인 에어〉: 창문으로 들어오는 흐린 낮빛과 어두운 촛불 실내의 대비. 〈소년이 온다〉: 관 주변의 촛불과 어두운 실내를 대비하는 문장 이미지.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "ce1ee3f44e4e3dcf",
+    "pairKey": "BOOK|2015|앵무새 죽이기~~FILM|2019|기생충",
+    "a": "BOOK|2015|앵무새 죽이기",
+    "b": "FILM|2019|기생충",
+    "providerA": [
+      {
+        "providerId": "googlebooks:ZTqNCgAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "child-narrator",
+          "text": "스카웃의 어린 시선을 통해 어른들이 정상이라 여기는 인종 및 계층 차별을 낯설게 바라보게 한다.",
+          "source": {
+            "url": "https://www.yes24.com/Product/Goods/18757278",
+            "label": "해당 판본 출판사 제공 소개",
+            "anchor": "스카웃, 젬, 딜, 변호사 애티커스, 은둔하는 이웃, 1930년대 미국 인종차별 재판. 1·2부."
+          }
+        },
+        "batch": "books-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:496243",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "vertical-set-design",
+          "text": "반지하의 낮은 주거 공간과 도시를 내려다보는 높은 호화 저택을 대비하도록 제작 디자인을 구성한다.",
+          "source": {
+            "url": "https://www.criterion.com/films/30619-parasite",
+            "label": "Criterion 배급 소개",
+            "anchor": "낮은 동네 반지하의 가난한 가족과 높은 곳의 현대적 부유층 저택 가족이 위험한 관계로 얽힌다."
+          }
+        },
+        "batch": "film.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 663,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|2015|앵무새 죽이기",
+        "target": "FILM|2019|기생충",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈앵무새 죽이기〉: 동네 골목과 집 앞 계단과 법정의 이동을 중심으로 장면을 배치. 〈기생충〉: 반지하와 저택을 잇는 계단과 높낮이의 반복.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "d204d69df62ebdc1",
+    "pairKey": "BOOK|2020|변신·단식 광대~~FILM|2014|버드맨",
+    "a": "BOOK|2020|변신·단식 광대",
+    "b": "FILM|2014|버드맨",
+    "providerA": [
+      {
+        "providerId": "googlebooks:Bo7VDwAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "paradox-allegory",
+          "text": "일상의 규범과 상식에서 벗어난 사건으로 역설을 만들고, 인간과 비인간의 경계를 흔드는 단편들을 함께 묶는다.",
+          "source": {
+            "url": "https://www.changbi.com/BookDetail?bookid=3398",
+            "label": "창비 판본 소개",
+            "anchor": "창비세계문학 78, 변신·단식 광대·법 앞에서 등 22편. 인간과 사물의 경계, 권력, 역설을 중심으로 해설."
+          }
+        },
+        "batch": "books-sweep.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:194662",
+        "formLead": {
+          "status": "source-lead",
+          "source": {
+            "url": "https://www.arri.com/news-en/emmanuel-lubezki-asc-amc-on-birdman-",
+            "label": "DP interview"
+          },
+          "text": "Apparent continuous sequence, camera movement determined by actor timing and entry."
+        }
+      }
+    ],
+    "exposures": [
+      {
+        "row": 501,
+        "rank": 3,
+        "deckSize": 3,
+        "source": "BOOK|2020|변신·단식 광대",
+        "target": "FILM|2014|버드맨",
+        "tier": "structural",
+        "method": null,
+        "reason": "공간을 나누는 방식 · 〈변신·단식 광대〉: 방 안 인물과 닫힌 문 밖 가족의 위치를 묘사하는 문장. 〈버드맨〉: 무대와 무대 뒤 복도를 끊지 않고 연결하는 동선.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  },
+  {
+    "id": "b7f6443fdf8a81ba",
+    "pairKey": "BOOK|2021|클라라와 태양~~FILM|1968|2001 스페이스 오디세이",
+    "a": "BOOK|2021|클라라와 태양",
+    "b": "FILM|1968|2001 스페이스 오디세이",
+    "providerA": [
+      {
+        "providerId": "googlebooks:SFgmEAAAQBAJ",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "nonhuman-viewpoint",
+          "text": "인공 친구인 클라라의 관찰을 서술의 출발점으로 삼아 매장과 거리의 인간 행동을 비인간 화자의 시각에서 제한적으로 제시한다.",
+          "source": {
+            "url": "https://www.penguinrandomhouse.com/books/653825/klara-and-the-sun-a-gma-book-club-pick-by-kazuo-ishiguro/9780593311295/",
+            "label": "출판사 원작 소개",
+            "anchor": "출판사 원작 책 소개 220–224행: 매장의 관찰자 클라라가 선택되기를 희망하며 인간의 약속을 과신하지 말라는 경고를 받음"
+          }
+        },
+        "batch": "books.json"
+      }
+    ],
+    "providerB": [
+      {
+        "providerId": "tmdb:movie:62",
+        "formLead": {
+          "status": "source-supported",
+          "confidence": "direct support",
+          "axis": "편집과 시간",
+          "text": "선사시대의 이미지에서 우주에 진출한 시대의 이미지로 컷을 연결해 수천 년의 시간을 단번에 압축한다.",
+          "source": {
+            "url": "https://app.powster.com/warnerbros/2001-a-space-odyssey/us/synopsis/",
+            "label": "Warner Bros 재개봉 공식 소개",
+            "anchor": "prehistoric past, millennia-spanning jump cut to space, astronaut Bowman voyage, human vs machine"
+          }
+        },
+        "batch": "feature-international.json"
+      }
+    ],
+    "exposures": [
+      {
+        "row": 8,
+        "rank": 2,
+        "deckSize": 3,
+        "source": "BOOK|2021|클라라와 태양",
+        "target": "FILM|1968|2001 스페이스 오디세이",
+        "tier": "structural",
+        "method": null,
+        "reason": "프레임 안의 배치 · 〈클라라와 태양〉: 클라라의 시야가 여러 상자로 분할되는 장면을 문장으로 묘사. 〈2001 스페이스 오디세이〉: 우주선의 축을 중심에 맞춘 대칭 구도.",
+        "citations": [],
+        "hasBilateralForm": false
+      }
+    ],
+    "priority": {
+      "sole": 0,
+      "first": 0,
+      "total": 1,
+      "noCitation": 1
+    }
+  }
+]

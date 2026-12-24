@@ -1,0 +1,113 @@
+{
+  "schema": "visual-I-isolation/1",
+  "seeds": 556,
+  "otherInitialTabs": 2780,
+  "otherChanges": [],
+  "visualInitialTabs": 556,
+  "visualAdded": 48,
+  "visualDisplacedOrChanged": [
+    {
+      "edition": "FILM|1968|2001 스페이스 오디세이",
+      "old": [
+        "디스 이즈 어스",
+        "대부 2",
+        "메멘토"
+      ],
+      "next": [
+        "디스 이즈 어스",
+        "대부 2",
+        "공각기동대"
+      ],
+      "removed": [
+        "FILM|2000|메멘토"
+      ],
+      "allowedQuarantine": true
+    },
+    {
+      "edition": "ANIME|1997|소녀혁명 우테나",
+      "old": [
+        "작은 아씨들",
+        "20세기 소년",
+        "어스"
+      ],
+      "next": [
+        "20세기 소년",
+        "어둠의 왼손",
+        "어스"
+      ],
+      "removed": [
+        "BOOK|1868|작은 아씨들"
+      ],
+      "allowedQuarantine": true
+    },
+    {
+      "edition": "BOOK|1868|작은 아씨들",
+      "old": [
+        "노인과 바다",
+        "소녀혁명 우테나",
+        "Her"
+      ],
+      "next": [
+        "노인과 바다",
+        "Her",
+        "어둠의 왼손"
+      ],
+      "removed": [
+        "ANIME|1997|소녀혁명 우테나"
+      ],
+      "allowedQuarantine": true
+    },
+    {
+      "edition": "ANIME|1999|소녀혁명 우테나 - Adolescence 묵시록",
+      "old": [
+        "배가본드",
+        "작은 아씨들",
+        "오징어 게임"
+      ],
+      "next": [
+        "배가본드",
+        "NANA",
+        "오징어 게임"
+      ],
+      "removed": [
+        "BOOK|1868|작은 아씨들"
+      ],
+      "allowedQuarantine": true
+    },
+    {
+      "edition": "TV|2013|더 폴",
+      "old": [
+        "멀홀랜드 드라이브",
+        "Ghost in the shell. Stand alone complex",
+        "디스 이즈 어스"
+      ],
+      "next": [
+        "멀홀랜드 드라이브",
+        "대부 2",
+        "Ghost in the shell. Stand alone complex"
+      ],
+      "removed": [
+        "TV|2016|디스 이즈 어스"
+      ],
+      "allowedQuarantine": true
+    },
+    {
+      "edition": "FILM|1976|맨발의 눈길",
+      "old": [
+        "눈길",
+        "디스 이즈 어스",
+        "천년여우"
+      ],
+      "next": [
+        "눈길",
+        "천년여우",
+        "대부 2"
+      ],
+      "removed": [
+        "TV|2016|디스 이즈 어스"
+      ],
+      "allowedQuarantine": true
+    }
+  ],
+  "unexpectedVisualChanges": []
+}

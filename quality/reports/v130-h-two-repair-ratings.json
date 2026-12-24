@@ -1,0 +1,33 @@
+{
+  "schema": "v130-h-two-repair-ratings/1",
+  "scope": "targeted post-correction source and editorial recheck of the two proposals only; not blind; not a full-system score, deployment test, or global acceptance",
+  "verifiedProviderIdentities": [
+    "googlebooks:cLwNEgAAQBAJ = Korean Vol. 1",
+    "anilist:30001 = Naoki Urasawa MONSTER"
+  ],
+  "runtimeMapping": "Not credited on source evidence alone; verify returned candidate metadata in separate integration QA.",
+  "ratings": [
+    {
+      "a": "FILM|2011|Everything, Everywhere, All the Time",
+      "b": "MANGA|2026|블루 자이언트 모멘텀",
+      "grade": "pass",
+      "reason": "한국 전자판 구글 ID cLwNEgAAQBAJ와 쇼가쿠칸 ISBN 9784098627509는 모두 『모멘텀』 1권이다. 맨해튼에 막 온 네 명이 생활과 공연 기회를 확보하지 못한 출발점과, 이미 공동 투어를 마련한 레이블 음악가 네 명이 서로 작업해 개별 명의로 발표했던 레퍼토리를 무대에 올리는 출발점을 대조한다. 같은 인원수보다 ‘합주할 사람이 모이는 것’과 ‘그 합주가 가능한 무대가 마련되는 것’의 차이가 핵심이라 판본과 연결 둘 다 통과한다. 후속 권의 콩쿠르·녹음 주장은 삭제됐다.",
+      "urls": [
+        "https://www.bedroomcommunity.net/releases/everything-everywhere-all-the-time",
+        "https://play.google.com/store/books/details?id=cLwNEgAAQBAJ",
+        "https://shogakukan-comic.jp/book?isbn=9784098627509"
+      ]
+    },
+    {
+      "a": "BOOK|2022|페스트(북플라자 클래식 고전 명작)",
+      "b": "MANGA|1994|몬스터",
+      "grade": "pass",
+      "reason": "수정안이 명시한 anilist:30001은 우라사와 나오키와 겐조 텐마의 원작 만화다. VIZ 1권 및 북플라자 2022년판의 내용이 맞는다. 의사 둘의 선한 마음이 아니라, 행정의 늦은 대응을 메우려고 시민 방역 조직을 만드는 리외와 병원에서 출세에 유리한 행동보다 한 환자의 치료를 먼저 택하는 텐마를 비교한다. 압력이 나오는 곳과 행동의 규모가 다른 점도 구별했다. 이 통과는 #30001을 가리키는 수정 후보에만 해당하며 기존 #139395 행을 승인하지 않는다.",
+      "urls": [
+        "https://www.yes24.com/product/goods/107510013",
+        "https://anilist.co/manga/30001/Monster/",
+        "https://www.viz.com/manga-books/manga/monster-volume-1/product/3451"
+      ]
+    }
+  ]
+}

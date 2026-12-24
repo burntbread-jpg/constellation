@@ -1,0 +1,45 @@
+{
+  "review": "Targeted supplementary source check; not fully blind because this reviewer assessed the earlier I-A remedy candidates.",
+  "results": [
+    {
+      "a": "ANIME|2019|인간 실격",
+      "b": "ANIME|2020|공각기동대 SAC_2045",
+      "grade": "pass",
+      "reason": "2019년 영화의 감독은 모션캡처 없이 1코마마다 CG 모델을 변형하거나 부품을 더한 작업을 확인했다. 2020년 시리즈의 두 감독은 실제 배우의 움직임을 기록한 뒤 애니메이터가 수정·보완했으며, 특히 포스트 휴먼의 인간으로서 불가능한 동작은 더했다고 명시했다(집영사 인터뷰 L84–104). 순수 손작업과 실제 연기를 출발점으로 하는 방식의 대비가 구체적이고 적절하다.",
+      "urls": [
+        "https://www.animatetimes.com/news/details.php?id=1573539217&p=2",
+        "https://wpb.shueisha.co.jp/news/entertainment/20200516-111288/"
+      ]
+    },
+    {
+      "a": "FILM|2018|헬 페스트",
+      "b": "FILM|2019|어스",
+      "grade": "pass",
+      "reason": "2018년 제작 노트 9쪽에서 감독의 빛에 반응하는 가면 설계가 확인된다. 2019년 영화의 촬영감독은 가로등 역광으로 집 앞 네 사람의 실루엣을 만들었고 실내의 얼굴은 LED 및 외부 텅스텐 조명으로 표정만 읽히게 조절했다고 설명한다(인터뷰 L21–27). 동일한 얼굴 또는 가면이 빛에 의해 얼마나 읽히게 되는지라는 시각적 연결이다.",
+      "urls": [
+        "https://media.fetch.fm/media/uploads/production-notes/2018/11/09/11/30/HELLFEST_ProductionNotes_Intl_FINAL.pdf",
+        "https://www.motionpictures.org/2019/12/how-us-cinematographer-michael-gioulakis-captured-doppelgangers-in-the-dark-2/"
+      ]
+    },
+    {
+      "a": "MANGA|2024|파리대왕: 그래픽 노블",
+      "b": "ANIME|1997|모노노케 히메",
+      "grade": "partial",
+      "reason": "드 용의 2024년 그래픽노블 작업 순서와 지브리의 1997년 영화 제작일지에서 부패 전 컷·동화 재작업·스캐너가 색연필 그림자 선을 읽는 문제를 모두 확인했다. 본문과 연결 문구는 이제 정확하나 visualB.anchor의 일지 날짜가 1996년 2월 7일로 잘못 기재됐다. 해당 문장은 1996년 2월 20일 항목(L28–29)에 있다. 출처 메타데이터를 고치면 본문은 통과 가능하다.",
+      "urls": [
+        "https://www.unitedbypop.com/books/author-interviews/aimee-de-jongh-lord-of-the-flies-graphic-novel/",
+        "https://www.ghibli.jp/diary_m/962.html"
+      ]
+    },
+    {
+      "a": "TV|2025|올 허 폴트: 그날의 책임",
+      "b": "FILM|2016|문라이트",
+      "grade": "pass",
+      "reason": "델가도와 스파이로는 실제로 벽을 다시 칠하지 않고 벽 색상 및 조명 색온도로 같은 집을 달리 보이게 했다고 설명한다. 랙스턴의 2016년 인터뷰는 거의 같은 구도로 찍은 십대 샤이론의 화장실에는 녹색, 성인 블랙의 화장실에는 푸른색 및 두 숏의 점멸을 구체적으로 언급한다. 수정본은 서로 닮은 구도의 반복과 조명 색의 차이를 분명히 하므로 통과한다.",
+      "urls": [
+        "https://britishcinematographer.co.uk/sergio-delgado-bsc-all-her-fault/",
+        "https://filmmakermagazine.com/100603-a-one-camera-show-dp-james-laxton-on-moonlight/"
+      ]
+    }
+  ]
+}

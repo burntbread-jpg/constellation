@@ -1,0 +1,124 @@
+{
+  "starts": 556,
+  "authored": 346,
+  "admitted": 338,
+  "endpointEditions": 333,
+  "duplicate": [
+    {
+      "key": "BOOK|1961|솔라리스~~FILM|2016|컨택트",
+      "retained": "books.json",
+      "omitted": "commissioned.json"
+    },
+    {
+      "key": "ANIME|1988|은하영웅전설~~BOOK|1851|모비 딕",
+      "retained": "animation-more.json",
+      "omitted": "commissioned.json"
+    },
+    {
+      "key": "ANIME|2014|시로바코~~BOOK|2022|AnA Axt & ARKO vol.02 우리는 서로를 보살피며",
+      "retained": "books.json",
+      "omitted": "commissioned.json"
+    },
+    {
+      "key": "FILM|2008|월-E~~MANGA|1999|플라네테스",
+      "retained": "animation-more.json",
+      "omitted": "commissioned.json"
+    },
+    {
+      "key": "ANIME|2025|극장판 도라에몽: 진구의 그림이야기~~FILM|2006|더 폴",
+      "retained": "animation-more.json",
+      "omitted": "films.json"
+    },
+    {
+      "key": "BOOK|1950|고독한 군중~~TV|2019|더 폴리티션",
+      "retained": "commissioned.json",
+      "omitted": "other.json"
+    },
+    {
+      "key": "BOOK|2026|생각이 크는 인문학 31 - 인구~~FILM|2006|칠드런 오브 맨",
+      "retained": "commissioned.json",
+      "omitted": "other.json"
+    },
+    {
+      "key": "BOOK|2022|우리는 아름답게 어긋나지~~FILM|2016|컨택트",
+      "retained": "books.json",
+      "omitted": "other.json"
+    }
+  ],
+  "cross": {
+    "ANIME ↔ FILM": 76,
+    "ANIME ↔ BOOK": 43,
+    "MANGA ↔ TV": 12,
+    "FILM ↔ MANGA": 38,
+    "ANIME ↔ MANGA": 11,
+    "ANIME ↔ TV": 12,
+    "BOOK ↔ MANGA": 17,
+    "ANIME ↔ GAME": 1,
+    "BOOK ↔ TV": 20,
+    "BOOK ↔ FILM": 87,
+    "FILM ↔ TV": 19,
+    "GAME ↔ TV": 1,
+    "GAME ↔ MANGA": 1
+  },
+  "split": {
+    "BOOK": {
+      "n": 161,
+      "before0": 88,
+      "after0": 70,
+      "before3": 44,
+      "after3": 17,
+      "served": 156
+    },
+    "FILM": {
+      "n": 183,
+      "before0": 95,
+      "after0": 91,
+      "before3": 42,
+      "after3": 21,
+      "served": 173
+    },
+    "ANIME": {
+      "n": 109,
+      "before0": 38,
+      "after0": 39,
+      "before3": 32,
+      "after3": 15,
+      "served": 128
+    },
+    "MANGA": {
+      "n": 59,
+      "before0": 25,
+      "after0": 20,
+      "before3": 18,
+      "after3": 9,
+      "served": 73
+    },
+    "GAME": {
+      "n": 1,
+      "before0": 0,
+      "after0": 0,
+      "before3": 1,
+      "after3": 1,
+      "served": 3
+    },
+    "TV": {
+      "n": 43,
+      "before0": 22,
+      "after0": 16,
+      "before3": 14,
+      "after3": 10,
+      "served": 53
+    }
+  },
+  "change": {
+    "unchangedPositive": 151,
+    "stayedZero": 99,
+    "opened": 169,
+    "lost": 137
+  },
+  "emptyReasons": {
+    "no admitted cross-medium pair": 174,
+    "pair exists but no eligible target passes public card filters": 13,
+    "no verified edition sheet": 49
+  }
+}

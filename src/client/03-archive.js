@@ -13,7 +13,7 @@ function clearArchiveSession(){
   archive=[];archiveReady=false;archiveError='로그인이 필요합니다.';
   tasteProfile={tags:[],statement:''};similarityEdges=[];connectionGraph=[];constellationGraph=null;
   dismissUndo();archiveRestoreInFlight=false;
-  arrival=null;recentTitles=[];hiddenRecommendations.clear();invalidateRecommendations();
+  arrival=null;recentTitles=[];recTrail.length=0;hiddenTitles.clear();invalidateRecommendations();
   observer?.disconnect();clearTimeout(toastTimer);
   $('#toast').textContent='';$('#toast').classList.remove('show');
   $('#archiveCount').textContent='0';$('#archiveSearch').value='';archiveQuery='';

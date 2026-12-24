@@ -1,0 +1,758 @@
+[
+  {
+    "title": "프랑켄슈타인",
+    "year": 1818,
+    "mediaType": "BOOK",
+    "sources": [
+      {
+        "url": "https://www.gutenberg.org/cache/epub/41445/pg41445-images.html",
+        "label": "Project Gutenberg 원문",
+        "anchor": "1818 초판 원문 Vol. II: 732, 944–960, 1039–1045행; Vol. III 1223–1233행"
+      },
+      {
+        "url": "https://www.gutenberg.org/cache/epub/41445/pg41445-images.html",
+        "label": "Project Gutenberg 원문",
+        "anchor": "Letter I, 78–84행 및 피조물의 1인칭 발화 732행 이하"
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "creation-responsibility",
+        "text": "창조된 피조물은 홀로 남겨진 삶을 견디지 못해 빅터에게 동반자를 만들어 달라고 요구한다. 그 선택은 창조자와 피조물의 갈등을 더 어렵게 만든다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "social-isolation",
+        "text": "인간과 친해지고 싶다는 피조물의 말을 눈먼 노인은 들어 주지만, 빅터에게는 외면당한다. 받아들여지지 못한다는 외로움이 선명하다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "creation-responsibility",
+        "text": "생명을 창조한 빅터가 그 존재의 삶을 책임져야 한다는 요구와 또 다른 피조물이 초래할 위험 사이에서 무엇을 택해야 하는가?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "nested-testimony",
+        "text": "월턴이 누이에게 보내는 편지로 시작하고, 그 안에서 빅터와 피조물이 각자 자신의 이야기를 전하는 액자식 서술이 사용된다.",
+        "src": 1,
+        "kind": "observed"
+      }
+    }
+  },
+  {
+    "title": "오만과 편견",
+    "year": 1813,
+    "mediaType": "BOOK",
+    "sources": [
+      {
+        "url": "https://www.gutenberg.org/cache/epub/1342/pg1342-images.html",
+        "label": "Project Gutenberg 원문",
+        "anchor": "Chapter 35–36, 2334행: 다아시의 편지를 읽고 엘리자베스가 자기 오판을 인정"
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "judgment-reversal",
+        "text": "엘리자베스는 다아시에게 받은 편지에서 자신의 첫인상과 어긋나는 이야기를 만난다. 이제 누구의 말을 믿을지 다시 판단해야 한다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "self-reproach",
+        "text": "다른 사람의 설명을 담은 편지를 읽으며 자신의 확신이 어긋날 가능성을 느끼는 순간, 부끄러움과 당혹감이 교차한다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "judgment-and-evidence",
+        "text": "타인에게서 받은 첫인상과 자기 감정은 새로운 증거 앞에서 얼마나 수정될 수 있어야 하는가?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "embedded-letter",
+        "text": "다아시의 긴 편지와 이를 읽는 엘리자베스의 내적 독백을 연이어 배치하여 같은 사건을 다른 관점에서 볼 여지를 만든다.",
+        "src": 0,
+        "kind": "observed"
+      }
+    }
+  },
+  {
+    "title": "제인 에어",
+    "year": 1847,
+    "mediaType": "BOOK",
+    "sources": [
+      {
+        "url": "https://www.gutenberg.org/cache/epub/1260/pg1260-images.html",
+        "label": "Project Gutenberg 원문",
+        "anchor": "Chapter XXIII, 3937–3975행: 제인의 평등과 독립 선언"
+      },
+      {
+        "url": "https://www.gutenberg.org/cache/epub/1260/pg1260-images.html",
+        "label": "Project Gutenberg 원문",
+        "anchor": "Chapter XXVII 4949–4981행: 제인의 원칙과 떠남; 5465–5469행: 손리스필드를 떠난 행로; 7015–7017행: 벼락 맞은 밤나무에 빗댄 대화"
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "autonomy-versus-duty",
+        "text": "제인은 손필드의 가정교사로 지내면서 로체스터와 가까워진다. 그 관계는 사랑과 자신의 독립적 판단을 함께 지킬 수 있는지 시험한다.",
+        "src": 1,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "fear-of-exclusion",
+        "text": "가난하고 평범하다는 이유로 자신의 감정이 무시될까 두려워하는 제인이 로체스터에게 동등한 존재로 대우하라고 항변한다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "love-and-autonomy",
+        "text": "사랑하는 사람과 함께하고 싶은 마음은 동등한 인격과 자기 결정을 지키려는 원칙보다 앞설 수 있는가?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "recurring-natural-image",
+        "text": "손필드의 벼락 맞은 밤나무처럼 구체적인 자연의 이미지에 인물의 관계와 감정을 연결하는 비유가 사용된다.",
+        "src": 1,
+        "kind": "observed"
+      }
+    }
+  },
+  {
+    "title": "작은 아씨들",
+    "year": 1868,
+    "mediaType": "BOOK",
+    "sources": [
+      {
+        "url": "https://www.gutenberg.org/cache/epub/514/pg514-images.html",
+        "label": "Project Gutenberg 원문",
+        "anchor": "Part 1 Chapter VIII, 1132–1148행: 에이미가 조의 원고를 불태우고 사과"
+      },
+      {
+        "url": "https://www.gutenberg.org/cache/epub/514/pg514-images.html",
+        "label": "Project Gutenberg 원문",
+        "anchor": "Part 1 Chapter I–XIII 제목, 21–34행; Chapter I, 74–80행"
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "injury-and-reconciliation",
+        "text": "에이미는 조의 원고를 두고 다툼을 일으킨다. 창작을 소중히 여기는 조에게 자매 사이의 갈등은 단순한 말다툼 이상의 상처가 된다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "anger-and-regret",
+        "text": "조는 수년간 공들인 작품이 사라진 데서 분노와 슬픔을 느끼고, 에이미는 상처를 돌이킬 수 없음을 깨닫고 후회한다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "idea": {
+        "axis": "justice-and-forgiveness",
+        "text": "가까운 사람이 자신의 소중한 노력을 망가뜨렸을 때, 잘못에 책임을 묻는 것과 관계의 회복은 어떻게 함께 이루어질 수 있을까?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "allusive-chapter-structure",
+        "text": "제1부 여러 장의 제목은 순례, 짐, 아폴리온, 허영의 시장처럼 《천로역정》에서 가져온 표현으로 자매들의 일상적 성장을 구성한다.",
+        "src": 1,
+        "kind": "observed"
+      }
+    }
+  },
+  {
+    "title": "모비 딕",
+    "year": 1851,
+    "mediaType": "BOOK",
+    "sources": [
+      {
+        "url": "https://www.gutenberg.org/cache/epub/2701/pg2701-images.html",
+        "label": "Project Gutenberg 원문",
+        "anchor": "Chapter 36, 1906행: 에이해브가 흰 고래에 대한 복수를 선언"
+      },
+      {
+        "url": "https://www.gutenberg.org/cache/epub/2701/pg2701-images.html",
+        "label": "Project Gutenberg 원문",
+        "anchor": "Chapter 99, 4029–4037행: 돛대에 고정된 금화의 상징과 에이해브의 시선"
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "obsession-and-cost",
+        "text": "에이해브는 흰 고래에게 느끼는 적의를 항해의 목표로 삼는다. 평범한 포경 항해였던 선원들의 여정이 선장의 개인적 복수에 종속된다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "obsessive-dread",
+        "text": "에이해브가 흰 고래에 인간의 악의를 투사하고 복수를 다짐하는 태도에서 선원들의 생명보다 강한 집착의 불안감이 드러난다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "personal-purpose-and-duty",
+        "text": "선장은 자신의 상처에 복수하기 위해 공동의 노동과 승무원의 안전을 희생할 권리가 있는가?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "symbolic-object",
+        "text": "돛대에 박아 놓은 금화가 흰 고래 추적의 보상이자 에이해브가 끊임없이 바라보는 상징적 사물로 되풀이된다.",
+        "src": 1,
+        "kind": "observed"
+      }
+    }
+  },
+  {
+    "title": "폭풍의 언덕",
+    "year": 1847,
+    "mediaType": "BOOK",
+    "sources": [
+      {
+        "url": "https://www.gutenberg.org/cache/epub/768/pg768-images.html",
+        "label": "Project Gutenberg 원문",
+        "anchor": "Chapter IX, 845–857, 871, 910행: 캐서린의 혼인 발언을 일부만 들은 히스클리프의 떠남"
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "partial-information",
+        "text": "캐서린이 혼인에 관한 자신의 생각을 넬리에게 털어놓는 동안 히스클리프는 그 말의 일부를 듣는다. 같은 순간에도 세 사람이 받아들인 의미가 엇갈린다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "separation-longing",
+        "text": "캐서린이 히스클리프에 대한 마음을 이야기하지만 말을 듣는 사람들 사이에는 오해의 여지가 생긴다. 닿지 못한 마음의 불안과 그리움이 깔린다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "love-and-status",
+        "text": "사회적 지위가 보장되는 혼인과 자신의 정체성에 깊이 결부된 사랑 가운데 무엇을 선택해야 하는가?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "natural-metaphor",
+        "text": "캐서린은 린턴을 향한 사랑을 계절 따라 달라지는 잎에, 히스클리프를 향한 사랑을 변하지 않는 바위에 비유한다.",
+        "src": 0,
+        "kind": "observed"
+      }
+    }
+  },
+  {
+    "title": "드라큘라",
+    "year": 1897,
+    "mediaType": "BOOK",
+    "sources": [
+      {
+        "url": "https://www.gutenberg.org/cache/epub/345/pg345-images.html",
+        "label": "Project Gutenberg 원문",
+        "anchor": "Chapter II–III, 275–282행: 하커가 모든 문이 잠긴 성에서 자신이 갇힌 것을 깨달음"
+      },
+      {
+        "url": "https://www.gutenberg.org/cache/epub/345/pg345-images.html",
+        "label": "Project Gutenberg 원문",
+        "anchor": "목차 및 편집자 서문 45–79행: 일기·편지·신문·녹음 일지의 배열"
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "confinement-and-discovery",
+        "text": "하커는 성을 돌아다니며 출입구를 찾다가 문이 모두 잠긴 사실을 알아낸다. 손님으로 머물던 생활이 탈출해야 할 감금 상태로 바뀐다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "confinement-dread",
+        "text": "뛰어난 전망을 볼 수 있는 창밖과 잠긴 문만 있는 실내가 맞물려 도망칠 수 없다는 공포와 무력감을 키운다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "form": {
+        "axis": "documentary-montage",
+        "text": "하커와 미나의 일기, 편지, 신문 스크랩, 녹음 일지를 서로의 날짜 순서에 맞춰 배열하는 문서 서술로 여러 사람이 본 사실을 조합한다.",
+        "src": 1,
+        "kind": "observed"
+      }
+    }
+  },
+  {
+    "title": "타임 머신",
+    "year": 1895,
+    "mediaType": "BOOK",
+    "sources": [
+      {
+        "url": "https://www.gutenberg.org/cache/epub/35/pg35-images.html",
+        "label": "Project Gutenberg 원문",
+        "anchor": "Chapter IX, 424–467행: 몰록과 엘로이에 대한 탐색과 계급 가설의 수정"
+      },
+      {
+        "url": "https://www.gutenberg.org/cache/epub/35/pg35-images.html",
+        "label": "Project Gutenberg 원문",
+        "anchor": "Chapter II, 130–145행: 모형 시연; Chapter III, 217–220행: 시간여행자의 구술"
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "investigation-reversal",
+        "text": "시간여행자는 미래 세계에 도착한 뒤 여행 기계를 잃어버리고, 서로 다른 두 부류의 존재와 낯선 환경을 조사하며 돌아갈 길을 찾는다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "night-dread",
+        "text": "지하 통로에서 성냥불이 꺼지자 몰록이 다가오는 소리는 들리고 몸은 잘 보이지 않는다. 어둠 속 위험에 대한 공포가 강해진다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "idea": {
+        "axis": "inequality-and-evolution",
+        "text": "계급에 따라 생활 공간과 노동이 분리되는 사회가 지속된다면, 그것이 후대 인간의 신체와 관계까지 바꾸지 않을까?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "nested-testimony",
+        "text": "이름 없는 화자가 모형의 시연과 만찬을 기록한 뒤, 시간여행자의 경험담을 긴 구술로 옮겨 믿기 어려운 사건을 증언 형식에 담는다.",
+        "src": 1,
+        "kind": "observed"
+      }
+    }
+  },
+  {
+    "title": "지킬 박사와 하이드 씨",
+    "year": 1886,
+    "mediaType": "BOOK",
+    "sources": [
+      {
+        "url": "https://www.gutenberg.org/cache/epub/43/pg43-images.html",
+        "label": "Project Gutenberg 원문",
+        "anchor": "Search for Mr. Hyde, 98–143행: 어터슨의 유언장 의문과 탐문"
+      },
+      {
+        "url": "https://www.gutenberg.org/cache/epub/43/pg43-images.html",
+        "label": "Project Gutenberg 원문",
+        "anchor": "Dr. Lanyon’s Narrative, 597–599행; Henry Jekyll’s Full Statement, 601–606행"
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "investigation-reversal",
+        "text": "어터슨은 하이드가 지킬의 재산을 상속한다는 기묘한 유언장을 보고 의심을 품는다. 하이드의 얼굴을 직접 확인하기 위해 그가 출입하는 문을 지켜본다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "uncanny-dread",
+        "text": "변호사 어터슨은 하이드의 정체를 확인하기 위해 그가 드나드는 문을 지켜본다. 평범한 도시의 밤이 설명할 수 없는 불길함으로 바뀐다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "idea": {
+        "axis": "public-self-and-private-desire",
+        "text": "존경받고 싶은 지킬의 욕구와 숨겨야 한다고 느낀 사적 욕망은 왜 두 개의 삶으로 갈라지며, 분리된 욕망의 행동에도 책임을 져야 할까?",
+        "src": 1,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "multiple-testimonies",
+        "text": "변호사 어터슨을 따라가는 사건 탐문에 다른 인물의 기록과 1인칭 진술을 결합하여 독자가 제한된 정보로 수수께끼를 풀어 나가게 한다.",
+        "src": 1,
+        "kind": "observed"
+      }
+    }
+  },
+  {
+    "title": "인형의 집",
+    "year": 1879,
+    "mediaType": "BOOK",
+    "sources": [
+      {
+        "url": "https://www.gutenberg.org/cache/epub/2542/pg2542-images.html",
+        "label": "Project Gutenberg 원문",
+        "anchor": "Act III, 3313–3333행: 채권 반환과 헬메르의 반응; 3404–3495행: 노라의 집과 의무에 관한 대화"
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "autonomy-versus-duty",
+        "text": "노라는 남편과 가족을 위한 선택이 자신의 결혼 생활에도 영향을 준다는 사실을 마주한다. 비밀을 둘러싼 대화가 가족의 기대와 실제 상황을 충돌시킨다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "disillusionment",
+        "text": "겉으로는 평온해 보이는 집 안에서 노라의 선택과 남편의 기대가 맞지 않으며 익숙했던 관계에 불안과 실망이 스민다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "autonomy-versus-duty",
+        "text": "아내와 어머니로서의 의무를 앞세운 헬메르와 자신에 대한 의무를 주장하는 노라 가운데, 가족과 개인의 책임은 어떻게 균형을 이뤄야 할까?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "extended-metaphor",
+        "text": "노라는 자신의 어린 시절부터 현재의 혼인, 그리고 자녀와의 관계까지 인형 놀이의 비유를 이어 붙여 집 안의 권력관계를 설명한다.",
+        "src": 0,
+        "kind": "observed"
+      }
+    }
+  },
+  {
+    "title": "죄와 벌",
+    "year": 1866,
+    "mediaType": "BOOK",
+    "sources": [
+      {
+        "url": "https://www.gutenberg.org/cache/epub/2554/pg2554-images.html",
+        "label": "Project Gutenberg 원문",
+        "anchor": "Part III Chapter V, 3600–3608, 3684–3707행: 포르피리와 라스콜니코프의 범죄·예외적 인간 논쟁"
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "investigation-reversal",
+        "text": "수사관 포르피리는 라스콜니코프가 쓴 논문을 거론하며 그의 범죄관을 질문한다. 추상적인 이론의 논쟁이 수사의 압박으로 바뀐다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "interrogation-anxiety",
+        "text": "논문에 대한 지적 대화가 실제 살인에 관한 의심으로 옮겨가면서 라스콜니코프는 상대의 말뜻을 경계한다. 정체가 드러날지도 모른다는 긴장감이 쌓인다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "ends-and-means",
+        "text": "인류에게 도움이 될 목적을 달성한다는 신념이 개인에게 타인의 생명을 희생시킬 예외적 권리를 부여할 수 있는가?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "ideological-dialogue",
+        "text": "라스콜니코프의 논문 내용을 포르피리와 라주미힌이 대화로 반박하게 하여 이론의 타당성과 실제 범죄의 관련성을 동시에 드러낸다.",
+        "src": 0,
+        "kind": "observed"
+      }
+    }
+  },
+  {
+    "title": "이상한 나라의 앨리스",
+    "year": 1865,
+    "mediaType": "BOOK",
+    "sources": [
+      {
+        "url": "https://www.gutenberg.org/cache/epub/11/pg11-images.html",
+        "label": "Project Gutenberg 원문",
+        "anchor": "Chapter I, 61–77행: 작은 문, 병, 몸의 크기, 열쇠; Chapter IV, 265–268행: 다른 병과 반대의 크기 변화"
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "embodied-constraint",
+        "text": "앨리스는 좁은 문을 통과하려 병의 음료를 마셔 몸을 작게 만든다. 이제 문에는 맞지만 높은 탁자 위 열쇠를 꺼낼 수 없어 또 다른 장애물을 만난다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "curiosity-and-uncertainty",
+        "text": "몸이 작아지는 것이 신기하지만 완전히 사라지지는 않을지 걱정하고, 반대로 몸이 커져 문에 갇히게 된다. 호기심과 불안이 교차한다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "idea": {
+        "axis": "knowledge-and-experiment",
+        "text": "익숙한 규칙이 통하지 않는 곳에서 어린 앨리스는 배운 경고를 따를지 직접 경험해 새로운 규칙을 알아낼지 어떻게 판단해야 할까?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "scale-reversal",
+        "text": "작은 문과 높은 탁자, 좁은 방에 비해 몸의 크기가 반복해서 변한다. 글로 기술된 크기의 대비가 새로운 장애물을 번갈아 만들어 낸다.",
+        "src": 0,
+        "kind": "observed"
+      }
+    }
+  },
+  {
+    "title": "나를 보내지 마",
+    "year": 2005,
+    "mediaType": "BOOK",
+    "sources": [
+      {
+        "url": "https://www.penguinrandomhouse.com/books/85609/never-let-me-go-by-kazuo-ishiguro-with-a-new-introduction/9781400078776/",
+        "label": "출판사 소개·이시구로 인터뷰",
+        "anchor": "출판사 소개·이시구로 인터뷰 265–282행: 캐시의 서술, 위안으로서의 기억 및 어린 학생들에게 조금씩 제공되는 정보"
+      },
+      {
+        "url": "https://www.penguinrandomhouse.com/books/85609/never-let-me-go-by-kazuo-ishiguro/readers-guide/",
+        "label": "출판사 독서 가이드",
+        "anchor": "놓쳐 버린 어린 시절의 향수, 가려진 사실과 미스 에밀리의 보호 논리"
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "recalled-past",
+        "text": "캐시는 헤일셤 친구들이 다시 삶에 들어오자 어린 시절의 기억을 돌아본다. 당시 이해하지 못했던 일들이 새로운 의미를 얻기 시작한다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "nostalgic-consolation",
+        "text": "소중한 것들이 하나씩 사라지는 현재의 캐시는 친구들과 보냈던 학교 시절의 기억을 되돌아보며 위안을 얻는다. 젊은 날을 돌아보는 애틋한 그리움이 남는다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "truth-versus-protection",
+        "text": "아이들을 지켜 준다는 이유로 그들의 미래에 관한 사실을 숨겨도 될까, 아니면 불편한 사실도 스스로 알고 선택하게 해야 할까?",
+        "src": 1,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "delayed-revelation",
+        "text": "캐시가 현재에서 학교 시절을 되짚고, 학생들이 어른 세계에 관한 정보를 조금씩 알게 하여 독자도 그 세계의 전제를 늦게 이해한다.",
+        "src": 0,
+        "kind": "observed"
+      }
+    }
+  },
+  {
+    "title": "남아 있는 나날",
+    "year": 1989,
+    "mediaType": "BOOK",
+    "sources": [
+      {
+        "url": "https://www.penguinrandomhouse.com/books/85611/the-remains-of-the-day-by-kazuo-ishiguro-introduction-by-salman-rushdie/9780679731726/",
+        "label": "출판사 원작 소개",
+        "anchor": "달링턴 홀 30년 근무, 자동차 여행, 주인의 위대함과 자신의 삶에 관한 회의"
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "recalled-past",
+        "text": "집사 스티븐스는 달링턴 홀에서 일한 시간을 증명하고 싶어 자동차 여행 중 과거를 돌아본다. 그 과정에서 주인과 자신의 삶을 대하는 판단이 흔들린다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "retrospective-regret",
+        "text": "평생 헌신해 온 일이 훌륭했다는 확신을 얻으려는 여정이 오히려 지나간 삶에 대한 의구심을 열어 놓는다. 돌이키기 어려운 시간에 대한 후회가 남는다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "duty-and-judgment",
+        "text": "존경하는 주인을 충실히 섬겼다는 직업적 자부심이 그 주인의 행동에 대한 자신의 도덕적 판단을 대신할 수 있는가?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "journey-as-frame",
+        "text": "현재의 자동차 여행을 시간적 틀로 삼아 수십 년에 걸친 집사의 기억을 교차해 들려주는 회고 서술이 사용된다.",
+        "src": 0,
+        "kind": "observed"
+      }
+    }
+  },
+  {
+    "title": "클라라와 태양",
+    "year": 2021,
+    "mediaType": "BOOK",
+    "sources": [
+      {
+        "url": "https://www.penguinrandomhouse.com/books/653825/klara-and-the-sun-a-gma-book-club-pick-by-kazuo-ishiguro/9780593311295/",
+        "label": "출판사 원작 소개",
+        "anchor": "출판사 원작 책 소개 220–224행: 매장의 관찰자 클라라가 선택되기를 희망하며 인간의 약속을 과신하지 말라는 경고를 받음"
+      },
+      {
+        "url": "https://global.penguinrandomhouse.com/announcements/our-41-nytbr-notable-books-of-2021-2/",
+        "label": "출판사 원작 소개",
+        "anchor": "태양광을 이용하는 휴머노이드 클라라가 병약한 소녀의 동반자로 구매됨"
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "created-companion",
+        "text": "매장에서 사람들을 유심히 관찰하던 인공 친구 클라라는 병약한 소녀의 동반자로 구매되면서 관찰하는 존재에서 누군가의 일상에 참여하는 존재가 된다.",
+        "src": 1,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "quiet-hope",
+        "text": "매장 안에서 밖의 사람을 관찰하고 선택되기를 기다리는 인공 친구의 시선에서 연결될 누군가를 기다리는 희망과 애틋함이 느껴진다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "personhood-and-care",
+        "text": "동반자 역할을 하도록 만들어진 클라라의 배려가 인간의 사랑처럼 작동할 때, 사랑을 인간의 고유한 능력으로만 봐야 할까?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "nonhuman-viewpoint",
+        "text": "인공 친구인 클라라의 관찰을 서술의 출발점으로 삼아 매장과 거리의 인간 행동을 비인간 화자의 시각에서 제한적으로 제시한다.",
+        "src": 0,
+        "kind": "observed"
+      }
+    }
+  },
+  {
+    "title": "빌러비드",
+    "year": 1987,
+    "mediaType": "BOOK",
+    "sources": [
+      {
+        "url": "https://www.penguinrandomhouse.com/books/117647/beloved-by-toni-morrison/readers-guide",
+        "label": "출판사 독서 가이드",
+        "anchor": "출판사 독서 가이드 159–186행: 124번지와 빌러비드, 용서받으려는 세서, 감각 자극과 회상, 모성·노예제 갈등"
+      },
+      {
+        "url": "https://assets.penguinrandomhouse.com/book-resumes/MorrisonToni_Beloved.pdf#page=1",
+        "label": "출판사 작품 소개",
+        "anchor": "안착한 집에 죽은 아이의 유령, 이름 없는 아이의 묘비에 남은 단어"
+      }
+    ],
+    "facets": {
+      "story": {
+        "axis": "past-returning",
+        "text": "세서는 과거의 노예 생활을 떠올리게 하는 낯선 젊은 여성 빌러비드와 마주한다. 어렵게 이어 오던 현재의 가족 생활과 오래된 기억이 충돌한다.",
+        "src": 0,
+        "kind": "observed"
+      },
+      "mood": {
+        "axis": "grief-and-guilt",
+        "text": "새 집에서도 죽은 아이의 존재를 떨쳐 내지 못하고 용서를 얻으려 하는 세서에게 과거의 죄책감과 상실이 현재의 감정으로 남는다.",
+        "src": 0,
+        "kind": "inference"
+      },
+      "idea": {
+        "axis": "memory-and-recovery",
+        "text": "세서에게 과거는 자신의 가족을 지키려 했던 선택과 깊이 결부되어 있다. 과거에 대한 책임을 다하는 일과 살아남은 자신과 가족의 삶을 이어 가는 일은 어떻게 양립할 수 있을까?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "sensory-memory",
+        "text": "나무 수액의 냄새와 노동요, 가족 이야기가 현재의 장면을 스위트 홈 농장과 과거의 인물들로 이어 주는 감각적 회상 장치로 쓰인다.",
+        "src": 0,
+        "kind": "observed"
+      }
+    }
+  },
+  {
+    "title": "고독한 군중",
+    "year": 1950,
+    "mediaType": "BOOK",
+    "sources": [
+      {
+        "url": "https://yalebooks.yale.edu/book/9780300174144/the-lonely-crowd/",
+        "label": "Yale University Press 원저 소개",
+        "anchor": "신중산층의 내적 지향과 타인지향이라는 사회적 성격 분석"
+      }
+    ],
+    "facets": {
+      "idea": {
+        "axis": "conformity-and-autonomy",
+        "text": "자신에게 내면화된 기준에 따르는 성격과 타인의 반응에 맞춰 행동하는 성격을 비교할 때, 사회적 적응과 자기 판단은 어디서 갈리는가?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "comparative-typology",
+        "text": "신중산층을 내적 지향과 타인지향이라는 사회적 성격 범주로 나누어 개인의 처지와 사회 변화를 대비하는 분석 구성이 사용된다.",
+        "src": 0,
+        "kind": "observed"
+      }
+    }
+  },
+  {
+    "title": "Tokyo cyberpunk",
+    "year": 2010,
+    "mediaType": "BOOK",
+    "sources": [
+      {
+        "url": "https://link.springer.com/book/10.1057/9780230110069",
+        "label": "Palgrave Macmillan 원저 소개·목차",
+        "anchor": "Machinic Desires, Desiring Machines, Kairo와 Avalon의 전자적 존재, Software in a Body 장"
+      }
+    ],
+    "facets": {
+      "idea": {
+        "axis": "technology-and-personhood",
+        "text": "기술과 인간의 신체가 결합하는 일본 시청각 문화에서 기계적 욕망과 전자적 존재가 인간다움의 근거를 어떻게 재검토하게 하는가?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "comparative-case-structure",
+        "text": "기계적 욕망과 욕망하는 기계라는 대응 장을 두고, 《회로》와 《아발론》의 전자적 존재를 별도로 분석한 뒤 몸과 소프트웨어에 관한 결론으로 연결한다.",
+        "src": 0,
+        "kind": "observed"
+      }
+    }
+  },
+  {
+    "title": "Sexual Personae",
+    "year": 1990,
+    "mediaType": "BOOK",
+    "sources": [
+      {
+        "url": "https://yalebooks.yale.edu/book/9780300182132/sexual-personae/",
+        "label": "Yale University Press 원저 소개",
+        "anchor": "메두사/로런 버콜의 여성 뱀파이어 유형, 안티노우스/도리언 그레이의 아름다운 청년 유형 및 자연·성·이성 논의"
+      }
+    ],
+    "facets": {
+      "idea": {
+        "axis": "nature-and-representation",
+        "text": "파글리아가 묘사하는 성과 자연의 힘, 이를 다스리려는 이성 및 문화적 표상 사이의 관계는 인간이 만든 정체성의 해석을 어떻게 바꾸는가?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "comparative-typology",
+        "text": "메두사와 로런 버콜, 안티노우스와 도리언 그레이처럼 시대와 매체가 다른 사례를 반복되는 인물 유형 아래 병치하는 비교 분석 형식이다.",
+        "src": 0,
+        "kind": "observed"
+      }
+    }
+  },
+  {
+    "title": "Anime, Religion, and Theology",
+    "year": 2025,
+    "mediaType": "BOOK",
+    "sources": [
+      {
+        "url": "https://www.bloomsbury.com/uk/anime-religion-and-theology-9781978714915/",
+        "label": "Bloomsbury/Fortress Academic 원저 소개·목차",
+        "anchor": "애니메이션의 종교적 모티프와 전통을 다룬 연구 논문집; 데스노트의 기호학 분석과 에반게리온의 주권/제국주의 분석"
+      }
+    ],
+    "facets": {
+      "idea": {
+        "axis": "sovereignty-and-divinity",
+        "text": "《데스노트》의 스스로 신이 되려는 주인공과 《에반게리온》의 주권에 관한 종교적 해석은 초월적 권력을 자처하는 인간의 정당성을 어떻게 묻는가?",
+        "src": 0,
+        "kind": "inference"
+      },
+      "form": {
+        "axis": "comparative-case-structure",
+        "text": "여러 연구자의 개별 장을 통해 《데스노트》 라이토의 신적 이미지에 대한 기호학적 분석과 《에반게리온》의 주권·제국주의처럼 각 작품의 종교적 표상을 서로 다른 관점에서 분석한다.",
+        "src": 0,
+        "kind": "observed"
+      }
+    }
+  }
+]
