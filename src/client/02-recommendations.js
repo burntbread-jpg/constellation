@@ -1,5 +1,5 @@
 const modePreview=new URLSearchParams(location.search).get('modePreview')==='130'?'v130':undefined;
-modePreview&&import('/e.js');
+modePreview&&import('/e.js?v=130.1');
 const instantJob=fetch('/search-catalog.json?v=3')
   .then(r=>r.ok?r.json():Promise.reject())
   .then(refs=>instantReferences=Array.isArray(refs)&&refs.length?refs:instantReferences)

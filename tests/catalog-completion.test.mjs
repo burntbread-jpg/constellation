@@ -11,7 +11,7 @@ const baseline=await workReferences({includeCompletion:false});
 const current=await workReferences();
 const identity=w=>JSON.stringify([w.id||null,w.title,w.mediaType,w.year]);
 const keySource=await read('src/work-reference.js');
-const navSource=(await read('src/client/navigation.js')).split('// A title lookup')[0];
+const navSource=(await read('src/client/navigation.js')).split(/\/\/ (?:@internal )?A title lookup/)[0];
 const {localReference,withWorkReference}=await import('data:text/javascript;base64,'+
   Buffer.from(keySource+'\n'+navSource+'\nexport {localReference,withWorkReference}').toString('base64'));
 const request=(path,index=0)=>new Request('https://catalog.test/api/'+path,{

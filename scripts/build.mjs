@@ -1,6 +1,7 @@
 import {visualLegacyAttestations} from './visual-legacy-attestation.mjs';
 import {visualLegacyFacts,expandVisualLegacyKeys} from './visual-legacy-facts.mjs';
 import {visualPairLedger} from './visual-pair-ledger.mjs';
+import {visualReplacementLedgerK} from './visual-replacement-ledger-k.mjs';
 import {deepBridgeLedger} from './deep-pair-ledger.mjs';
 import {assembleEvidence,catalogCases,kinds,tuple} from './edition-evidence-ledger.mjs';
 import {mkdir, readFile, readdir, copyFile, writeFile} from 'node:fs/promises';
@@ -232,7 +233,8 @@ export async function composeServer(references = null) {
   const visualI=await visualPairLedger(cases,excludedIds);
   const legacyVisualJ=expandVisualLegacyKeys(visualLegacyAttestations(),data);
   const legacyFactsJ=expandVisualLegacyKeys(visualLegacyFacts(),data);
-  return `const VISUAL_LEGACY_J=new Map(${JSON.stringify(legacyVisualJ)});\nconst VISUAL_FACTS_J=new Map(${JSON.stringify(legacyFactsJ)});\nconst VISUAL_PAIRS_I=${JSON.stringify(visualI.pairs)};\nconst VISUAL_IDENTITIES_I=new Map(${JSON.stringify(visualI.sources)});\nconst DEEP_ONLY_H=new Map(${JSON.stringify(deepOnly)});\nconst VERIFIED_PUBLIC_DEEP_IDS_V130=new Map(${JSON.stringify([...verifiedIds])});\nconst DEEP_PAIRS_V130 = ${JSON.stringify(deepPairs.entries)};\nconst INDEPENDENT_V130 = new Map(${JSON.stringify(compact)});\nconst WORK_REFERENCES = ${JSON.stringify(data)};\nconst EDITORIAL_EDITIONS = new Map(${JSON.stringify(editions)});\nconst CATALOG_NON_WORK_IDS = new Set(${JSON.stringify(excludedIds)});\n${await compose(bundles.server)}`;
+  const replacementsK=await visualReplacementLedgerK(data,excludedIds);
+  return `const VISUAL_LEGACY_J=new Map(${JSON.stringify(legacyVisualJ)});\nconst VISUAL_REPLACEMENTS_K=new Map(${JSON.stringify(replacementsK.edges)});\nconst VISUAL_HOLDS_K=new Map(${JSON.stringify(replacementsK.holds)});\nconst VISUAL_RETAINED_K=new Map(${JSON.stringify(replacementsK.legacy)});\nconst VISUAL_FACTS_J=new Map(${JSON.stringify(legacyFactsJ)});\nconst VISUAL_PAIRS_I=${JSON.stringify(visualI.pairs)};\nconst VISUAL_IDENTITIES_I=new Map(${JSON.stringify(visualI.sources)});\nconst DEEP_ONLY_H=new Map(${JSON.stringify(deepOnly)});\nconst VERIFIED_PUBLIC_DEEP_IDS_V130=new Map(${JSON.stringify([...verifiedIds])});\nconst DEEP_PAIRS_V130 = ${JSON.stringify(deepPairs.entries)};\nconst INDEPENDENT_V130 = new Map(${JSON.stringify(compact)});\nconst WORK_REFERENCES = ${JSON.stringify(data)};\nconst EDITORIAL_EDITIONS = new Map(${JSON.stringify(editions)});\nconst CATALOG_NON_WORK_IDS = new Set(${JSON.stringify(excludedIds)});\n${await compose(bundles.server)}`;
 }
 
 async function build() {

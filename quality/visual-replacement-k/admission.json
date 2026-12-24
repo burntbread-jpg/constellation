@@ -1,0 +1,115 @@
+{
+  "schema": "constellation-k-independent-admission/1",
+  "queueSha": "078fcfa44a98e5d90de2b46d234f96eb2061bcb60b935be9712c614781fe5250",
+  "panels": [
+    {
+      "panel": "panel-A.json",
+      "panelSha": "ac3c12c227f513c96e8fcd2a7abb5aaae858733bd24fdf1ba24d8f226cdafffc",
+      "map": "panel-map-A.json",
+      "mapSha": "b4fd3d45c410e5658935a79e28438ee26a801faf7612931ff9c0741386a99323",
+      "ratings": "ratings-A.json",
+      "ratingsSha": "e763a01dda5bb0e6d35648e18f2aad92096551300a23899206e1c37af697c131",
+      "counts": {
+        "unverified": 2,
+        "strict": 30,
+        "partial": 6,
+        "fail": 5,
+        "contradiction": 1
+      }
+    },
+    {
+      "panel": "panel-A2.json",
+      "panelSha": "b25657a5a04ba7713402856eb7ec86c4dc68f30b006f7a5cf8abf30114576bd8",
+      "map": "panel-map-A2.json",
+      "mapSha": "b3b387f950ff619566f39ffb6f922f5bfecb6952f9565e46b2bb24b317ed850e",
+      "ratings": "ratings-A2.json",
+      "ratingsSha": "d76a7354b51a48824b8d3c68b5bb487e338c91653217e7002af6f7202089c914",
+      "counts": {
+        "strict": 2,
+        "partial": 2
+      }
+    },
+    {
+      "panel": "panel-A3.json",
+      "panelSha": "eeed7542382526674be1670c803905db049682ed2b4ffd799dfc3c44b5b89473",
+      "map": "panel-map-A3.json",
+      "mapSha": "8b56a37372c19917873d37b59a71b9250f31cea855c8f011d294fdd19e2e2baa",
+      "ratings": "ratings-A3.json",
+      "ratingsSha": "365ca7abab750ae9d40633b686d4e4fccfe3092d3a7b14ad123897c5bcad63f4",
+      "counts": {
+        "partial": 1
+      }
+    },
+    {
+      "panel": "panel-B.json",
+      "panelSha": "1b89834830a387f831d307ae7f7ceed43fe7903ff7d60e6d0523f4e4b045cae0",
+      "map": "panel-map-B.json",
+      "mapSha": "7e97bdaf63334c59fcd3dbe68d04a1e74bf0ec13c13e6b9d3aaf83c95aeaa7e7",
+      "ratings": "ratings-B.json",
+      "ratingsSha": "6b8249d0402b4124e1405453c32a0ed6cb6c07daf6674c8010e60820f6ccb572",
+      "counts": {
+        "partial": 16,
+        "strict": 29,
+        "contradiction": 3,
+        "fail": 7,
+        "unverified": 1
+      }
+    },
+    {
+      "panel": "panel-B2.json",
+      "panelSha": "47910ba36bd65a623a753f745f83d7047d6906f56e6f9c6c1bd29d870f56238c",
+      "map": "panel-map-B2.json",
+      "mapSha": "eea4f6a7f6a277237f619c065abd90b4abd66f079e3b5f8be9d131d68c8574ec",
+      "ratings": "ratings-B2.json",
+      "ratingsSha": "cb1fb1e4ae9671a3e5ac557aa0d7ef5654c3b28f584c206c43609eddeac36365",
+      "counts": {
+        "strict": 3,
+        "partial": 1
+      }
+    },
+    {
+      "panel": "panel-C.json",
+      "panelSha": "ee310bf367379da8ed103a0942e194d7fdc11f13cf4f3708ad9a45f69a203e11",
+      "map": "panel-map-C.json",
+      "mapSha": "4dd31456967f58a0fbe4f948f628836b7cf3cbb4a86b3a26987fd00b3509bd28",
+      "ratings": "ratings-C.json",
+      "ratingsSha": "d3f03c3229a35e41f1bef4f0e6b59d3001f817791010825c02decab6b6b2c1e1",
+      "counts": {
+        "partial": 33,
+        "strict": 30,
+        "fail": 2,
+        "unverified": 3
+      }
+    },
+    {
+      "panel": "panel-D.json",
+      "panelSha": "f2de52a786b069d66980c88fe283279fc73ecfd3280b6e621e20b47b550c455f",
+      "map": "panel-map-D.json",
+      "mapSha": "2f5a96ee69d82f0b013fb461808671d87c478b0b7618f976ed30ebb4d0532cde",
+      "ratings": "ratings-D.json",
+      "ratingsSha": "8566c99a9f7bd5bc361345f8fd1677aa0fed0dfcb3d5eeb583d9c4dd2f00b30a",
+      "counts": {
+        "strict": 30,
+        "partial": 28,
+        "unverified": 6,
+        "contradiction": 2,
+        "fail": 1
+      }
+    },
+    {
+      "panel": "panel-E.json",
+      "panelSha": "87d4713997107ea37e161b9995c1e7ed2eb6a236bfcd0390681d8c4746f5311f",
+      "map": "panel-map-E.json",
+      "mapSha": "4ea702f2a6572d5b8e0735b5b51acf6d04f788389ec46b12af1c6cc042241257",
+      "ratings": "ratings-E.json",
+      "ratingsSha": "ff2371cbc408f5034c4cea1ca798a4354c0f3f0d307303a4b7f5dfdf93229417",
+      "counts": {
+        "fail": 43,
+        "strict": 14,
+        "partial": 1,
+        "contradiction": 1
+      }
+    }
+  ],
+  "pending": []
+}

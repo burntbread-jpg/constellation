@@ -1,0 +1,5273 @@
+[
+  {
+    "edition": "ANIME|1998|Serial Experiments Lain",
+    "providerId": "catalog:anime:serialexperimentslain:1998",
+    "seedIndex": 60,
+    "rows": [
+      {
+        "row": 171,
+        "source": "ANIME|1998|Serial Experiments Lain",
+        "sourceId": "catalog:anime:serialexperimentslain:1998",
+        "oldTarget": "FILM|2018|버닝",
+        "oldTargetId": "catalog:film:버닝:2018",
+        "oldReason": "빛과 그림자의 배치 · 〈Serial Experiments Lain〉: 하얗게 날아간 거리와 검붉은 그림자의 대비. 〈버닝〉: 해 질 녘 역광 속 춤추는 인물의 실루엣.",
+        "firstGrade": "unverified",
+        "independentGrade": null,
+        "oldPairId": "e5e6e3aa6478ebfc",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 3,
+            "digest": "8d6c5b8e0f65957d0e98359ded62d5c94f35aa4bb2be0ff0318962897ad20a95",
+            "ids": [
+              [
+                "catalog:film:매트릭스:1999",
+                "FILM|1999|매트릭스"
+              ],
+              [
+                "tmdb:movie:16664",
+                "FILM|2001|릴리 슈슈의 모든 것"
+              ],
+              [
+                "tmdb:movie:656353",
+                "FILM|2020|존의 컨택트"
+              ]
+            ]
+          },
+          "story": {
+            "count": 0,
+            "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "ids": []
+          },
+          "mood": {
+            "count": 3,
+            "digest": "669b31bb29a797d33b2c1f348f887f78d690be4be3aef6521626890bb4774256",
+            "ids": [
+              [
+                "fallback:film:her",
+                "FILM|2013|Her"
+              ],
+              [
+                "fallback:film:melancholia",
+                "FILM|2011|멜랑콜리아"
+              ],
+              [
+                "static:game:SIGNALIS",
+                "GAME|2022|SIGNALIS"
+              ]
+            ]
+          },
+          "idea": {
+            "count": 0,
+            "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "ids": []
+          },
+          "visual": {
+            "count": 3,
+            "digest": "2640a1f74e86f0029cfdd8baba1e389f744cfecaa84de2a3edb11baeda296214",
+            "ids": [
+              [
+                "catalog:film:버닝:2018",
+                "FILM|2018|버닝"
+              ],
+              [
+                "fallback:anime:ghost-in-the-shell",
+                "ANIME|1995|공각기동대"
+              ],
+              [
+                "catalog:anime:신세기에반게리온:1995",
+                "ANIME|1995|신세기 에반게리온"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "4252ba18376c4cf12ec27a61b714b0ae23725a1c82bff6eccbf080a83c26e8aa",
+            "ids": [
+              [
+                "catalog:book:안드로이드는전기양의꿈을꾸는가:series",
+                "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?"
+              ],
+              [
+                "catalog:book:고독한군중:series",
+                "BOOK|1950|고독한 군중"
+              ],
+              [
+                "catalog:film:드라이브마이카:2021",
+                "FILM|2021|드라이브 마이 카"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "FILM|2018|버닝",
+            "catalog:film:버닝:2018",
+            "빛과 그림자의 배치 · 〈Serial Experiments Lain〉: 하얗게 날아간 거리와 검붉은 그림자의 대비. 〈버닝〉: 해 질 녘 역광 속 춤추는 인물의 실루엣.",
+            null
+          ],
+          [
+            "ANIME|1995|공각기동대",
+            "fallback:anime:ghost-in-the-shell",
+            "편집과 움직임의 박자 · 〈Serial Experiments Lain〉: 움직임이 거의 없는 화면에 전자음과 침묵을 길게 남기는 구성. 〈공각기동대〉: 배를 탄 인물 사이에 도시 풍경을 길게 끼우는 몽타주.",
+            null
+          ],
+          [
+            "ANIME|1995|신세기 에반게리온",
+            "catalog:anime:신세기에반게리온:1995",
+            "편집과 움직임의 박자 · 〈Serial Experiments Lain〉: 움직임이 거의 없는 화면에 전자음과 침묵을 길게 남기는 구성. 〈신세기 에반게리온〉: 정지 화면의 시간을 과감하게 길게 유지하는 구성.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://www.serial-experiments-lain.com/",
+            "label": "serial experiments lain 공식",
+            "anchor": "Layer 01~13, 작품 소개",
+            "verifiedClaim": "1998년 TV판과 레인의 시점을 확인. 공식 텍스트는 전선 교차 구도나 하얀 길/적색 그림자의 반복 횟수를 입증하지 않는다."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://cdn-media.festival-cannes.com/film_film/0002/55/e8d332f4e7f36e27bedfdfe126a0f53278db1800.pdf#page=8",
+            "label": "칸 영화제 공식 프레스킷",
+            "anchor": "Burning, A Dance That Seeks",
+            "verifiedClaim": "이창동이 해미의 춤의 의미를 설명한다. 춤에 대한 해설과 해질녘 역광 노출·실루엣의 촬영 증언은 다르다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|2006|파프리카",
+    "providerId": "catalog:anime:파프리카:2006",
+    "seedIndex": 65,
+    "rows": [
+      {
+        "row": 186,
+        "source": "ANIME|2006|파프리카",
+        "sourceId": "catalog:anime:파프리카:2006",
+        "oldTarget": "FILM|2000|화양연화",
+        "oldTargetId": "fallback:film:in-the-mood",
+        "oldReason": "색의 대비 · 〈파프리카〉: 행진의 강렬한 원색과 현실 실내의 차분한 색조. 〈화양연화〉: 치파오 무늬와 붉은 실내가 겹치는 색채.",
+        "firstGrade": "partial",
+        "independentGrade": null,
+        "oldPairId": "bf0ceda6dde9388b",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 2,
+            "digest": "3a51949af93e2590b134e1b5d24ec7c429668e33557343c3c972664fdbf102e4",
+            "ids": [
+              [
+                "tmdb:movie:481866",
+                "FILM|2017|더 하우스 - 인형의 집"
+              ],
+              [
+                "tmdb:movie:532653",
+                "FILM|2018|프라잇 페스트"
+              ]
+            ]
+          },
+          "story": {
+            "count": 0,
+            "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "ids": []
+          },
+          "mood": {
+            "count": 3,
+            "digest": "b46e3dccff8804587a5ec6ef783bffa17b5bb0e85e94e13967b52ce896991378",
+            "ids": [
+              [
+                "catalog:manga:플루토:series",
+                "MANGA|2003|플루토"
+              ],
+              [
+                "catalog:anime:다다미넉장반세계일주:2010",
+                "ANIME|2010|다다미 넉 장 반 세계일주"
+              ],
+              [
+                "catalog:film:버닝:2018",
+                "FILM|2018|버닝"
+              ]
+            ]
+          },
+          "idea": {
+            "count": 3,
+            "digest": "43c0698c146693a7a603319ba30c3290b35a9755ffda1a8f32b200847cd38f98",
+            "ids": [
+              [
+                "anilist:19685",
+                "ANIME|2014|Kanojo ga Flag wo Oraretara"
+              ],
+              [
+                "tmdb:movie:265712",
+                "ANIME|2014|도라에몽: 스탠바이미"
+              ],
+              [
+                "catalog:film:동경이야기:1953",
+                "FILM|1953|동경 이야기"
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "557a7fe3883a06310ea884bf3f04c10aceadec656eb8591a0a1fdc91152b54c2",
+            "ids": [
+              [
+                "fallback:film:in-the-mood",
+                "FILM|2000|화양연화"
+              ],
+              [
+                "catalog:film:멀홀랜드드라이브:2001",
+                "FILM|2001|멀홀랜드 드라이브"
+              ],
+              [
+                "catalog:book:백년의고독:series",
+                "BOOK|1967|백년의 고독"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "7cbe4ced748d27cbfed4caf98ddc227ecaafa624e30c8df6066e144d1ad3ce7e",
+            "ids": [
+              [
+                "wikipedia:358135",
+                "MANGA|1970|도라에몽"
+              ],
+              [
+                "googlebooks:pCJEDwAAQBAJ",
+                "BOOK|2017|저스트 더 투 오브 어스"
+              ],
+              [
+                "tmdb:movie:83666",
+                "FILM|2012|문라이즈 킹덤"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "FILM|2000|화양연화",
+            "fallback:film:in-the-mood",
+            "색의 대비 · 〈파프리카〉: 행진의 강렬한 원색과 현실 실내의 차분한 색조. 〈화양연화〉: 치파오 무늬와 붉은 실내가 겹치는 색채.",
+            null
+          ],
+          [
+            "FILM|2001|멀홀랜드 드라이브",
+            "catalog:film:멀홀랜드드라이브:2001",
+            "프레임 안의 배치 · 〈파프리카〉: 서로 다른 꿈 공간의 같은 동작을 맞춰 잇는 컷. 〈멀홀랜드 드라이브〉: 운전석 시야와 도로 너머 먼 도시 불빛을 대비하는 밤 장면.",
+            null
+          ],
+          [
+            "BOOK|1967|백년의 고독",
+            "catalog:book:백년의고독:series",
+            "색의 대비 · 〈파프리카〉: 행진의 강렬한 원색과 현실 실내의 차분한 색조. 〈백년의 고독〉: 공중을 가득 채우는 노란 꽃의 문장 이미지.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://screenanarchy.com/2006/10/paprika-interview-with-satoshi-kon.html",
+            "label": "곤 사토시 인터뷰",
+            "anchor": "ScreenAnarchy, parade/characters",
+            "verifiedClaim": "감독은 잊힌 물건과 상징들의 행렬을 집단 꿈의 이미지로 정했다. 원색 팔레트·매치컷이라는 주장까지 이 문답이 보증하지 않는다."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://stories.sydneyoperahouse.com/stage-direction-in-the-mood-for-love/",
+            "label": "시드니 오페라하우스 상영 프로그램",
+            "anchor": "Stage Direction, 의상 및 촬영 스틸",
+            "verifiedClaim": "다양한 무늬의 치파오로 시간 경과를 표시한다고 설명한다. 각 치파오가 붉은 실내와 반드시 한 숏에 배치된다는 자료는 아니다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|2002|하이바네 연맹",
+    "providerId": "catalog:anime:하이바네연맹:2002",
+    "seedIndex": 70,
+    "rows": [
+      {
+        "row": 201,
+        "source": "ANIME|2002|하이바네 연맹",
+        "sourceId": "catalog:anime:하이바네연맹:2002",
+        "oldTarget": "ANIME|1997|모노노케 히메",
+        "oldTargetId": "anilist:164",
+        "oldReason": "색의 대비 · 〈하이바네 연맹〉: 세피아에 가까운 차분한 도시 색조. 〈모노노케 히메〉: 숲의 녹색과 제철 마을의 주황색 불빛을 구분.",
+        "firstGrade": "unverified",
+        "independentGrade": null,
+        "oldPairId": "530f558221cd7c01",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 2,
+            "digest": "7270f01bb3ad41754f290184e319a3b8a7ab755ec51e4065f3a44e975124ca94",
+            "ids": [
+              [
+                "tmdb:movie:106760",
+                "FILM|1988|천사의 창자: 붉은 현기증"
+              ],
+              [
+                "tmdb:tv:219133",
+                "TV|2024|페스트"
+              ]
+            ]
+          },
+          "story": {
+            "count": 3,
+            "digest": "77182eb8c4adc69d9c438c1de4b927363bb40b2782f7802e96adb667886eb4e0",
+            "ids": [
+              [
+                "catalog:anime:센과치히로의행방불명:2001",
+                "ANIME|2001|센과 치히로의 행방불명"
+              ],
+              [
+                "catalog:anime:서니보이:2021",
+                "ANIME|2021|서니 보이"
+              ],
+              [
+                "tmdb:movie:1542261",
+                "ANIME|2026|극장판 도라에몽: 신 진구의 해저비밀성"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 3,
+            "digest": "c2c03f57edf0b9a6db2ba77e529f639560a271d39a0ac4683b0a45b0023dc3ea",
+            "ids": [
+              [
+                "tmdb:movie:153",
+                "FILM|2003|로스트 인 트랜슬레이션"
+              ],
+              [
+                "fallback:film:melancholia",
+                "FILM|2011|멜랑콜리아"
+              ],
+              [
+                "catalog:book:어둠의왼손:series",
+                "BOOK|1969|어둠의 왼손"
+              ]
+            ]
+          },
+          "idea": {
+            "count": 3,
+            "digest": "3ebea5c4bcf7b37babdf71210c2f4f44278cd97d8dbaf44fd48768bd8841e69b",
+            "ids": [
+              [
+                "fallback:book:childhoods-end",
+                "BOOK|1953|유년기의 끝"
+              ],
+              [
+                "catalog:manga:아키라:series",
+                "MANGA|1982|아키라"
+              ],
+              [
+                "catalog:book:파리대왕:series",
+                "BOOK|1954|파리대왕"
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "c6285bd66dc5772f85407cead6e17d4b358b3acd1f1fa649c6e7020006ab396f",
+            "ids": [
+              [
+                "anilist:164",
+                "ANIME|1997|모노노케 히메"
+              ],
+              [
+                "catalog:film:스토커:1979",
+                "FILM|1979|스토커"
+              ],
+              [
+                "catalog:film:판의미로:2006",
+                "FILM|2006|판의 미로"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "e721ce8f49ba5e162259ecce576edbb1daf88b98996e9ca62ab510fec747aa36",
+            "ids": [
+              [
+                "catalog:film:에브리씽에브리웨어올앳원스:2022",
+                "FILM|2022|에브리씽 에브리웨어 올 앳 원스"
+              ],
+              [
+                "googlebooks:uEslEQAAQBAJ",
+                "MANGA|2024|파리대왕: 그래픽 노블"
+              ],
+              [
+                "catalog:book:멋진신세계:series",
+                "BOOK|1932|멋진 신세계"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "ANIME|1997|모노노케 히메",
+            "anilist:164",
+            "색의 대비 · 〈하이바네 연맹〉: 세피아에 가까운 차분한 도시 색조. 〈모노노케 히메〉: 숲의 녹색과 제철 마을의 주황색 불빛을 구분.",
+            null
+          ],
+          [
+            "FILM|1979|스토커",
+            "catalog:film:스토커:1979",
+            "색의 대비 · 〈하이바네 연맹〉: 세피아에 가까운 차분한 도시 색조. 〈스토커〉: 구역 밖의 세피아 색조와 구역 안의 자연색 대비.",
+            null
+          ],
+          [
+            "FILM|2006|판의 미로",
+            "catalog:film:판의미로:2006",
+            "색의 대비 · 〈하이바네 연맹〉: 세피아에 가까운 차분한 도시 색조. 〈판의 미로〉: 차가운 청색의 현실 공간과 따뜻한 황금빛 환상 공간.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://www.nbcuni.co.jp/rondorobe/anime/haibane/about/rakka.html",
+            "label": "NBCUniversal Japan",
+            "anchor": "라카 캐릭터 소개",
+            "verifiedClaim": "머리 위 고리 때문에 뻗는 머리카락과 마을에 적응하는 라카에 관한 소개로, 도시의 색보정표가 아니다."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://www.ghibli.jp/works/mononoke/",
+            "label": "Studio Ghibli",
+            "anchor": "1997 작품 및 공식 스틸 목록",
+            "verifiedClaim": "해당 판본만 확인. 특정 가면 샷을 따로 보지 않고 색 배치를 확정하지 않았다."
+          },
+          {
+            "url": "https://www.ghibli.jp/gallery/mononoke015.jpg",
+            "label": "Studio Ghibli",
+            "anchor": "공식 스틸 mononoke015 원 이미지 실견",
+            "verifiedClaim": "검푸른 나무 사이에서 산의 붉은 가면과 밝은 털가죽·팔이 어두운 몸체보다 먼저 읽힌다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|2011|마법소녀 마도카 마기카",
+    "providerId": "catalog:anime:마법소녀마도카마기카:2011",
+    "seedIndex": 72,
+    "rows": [
+      {
+        "row": 207,
+        "source": "ANIME|2011|마법소녀 마도카 마기카",
+        "sourceId": "catalog:anime:마법소녀마도카마기카:2011",
+        "oldTarget": "MANGA|2000|NANA",
+        "oldTargetId": "catalog:manga:nana:series",
+        "oldReason": "선과 형태의 움직임 · 〈마법소녀 마도카 마기카〉: 일상 캐릭터의 매끈한 선과 결계의 불규칙한 윤곽 대비. 〈NANA〉: 가늘고 긴 인체 비례와 세밀한 의상 외곽선.",
+        "firstGrade": "partial",
+        "independentGrade": null,
+        "oldPairId": "757a02ef77e6295f",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 3,
+            "digest": "461609ac7807493a55e85f77a888c0063f5f4711229777897ad4f451555eabeb",
+            "ids": [
+              [
+                "catalog:manga:도박묵시록카이지:series",
+                "MANGA|1996|도박묵시록 카이지"
+              ],
+              [
+                "catalog:film:스토커:1979",
+                "FILM|1979|스토커"
+              ],
+              [
+                "anilist:30042",
+                "MANGA|1984|드래곤볼"
+              ]
+            ]
+          },
+          "story": {
+            "count": 3,
+            "digest": "4c961c469a4c1f24b7b8133da164221b3611e411db5037b0e89499783133e3a4",
+            "ids": [
+              [
+                "tmdb:movie:14069",
+                "ANIME|2006|시간을 달리는 소녀"
+              ],
+              [
+                "tmdb:movie:152042",
+                "ANIME|2012|마법소녀 마도카☆마기카 [전편] 시작의 이야기"
+              ],
+              [
+                "tmdb:movie:4960",
+                "FILM|2008|시네도키, 뉴욕"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 3,
+            "digest": "420a25369605375a49c81dfb1ac6b932f3729578f91add74924184247b2c7104",
+            "ids": [
+              [
+                "tmdb:movie:27205",
+                "FILM|2010|인셉션"
+              ],
+              [
+                "tmdb:movie:426285",
+                "FILM|2017|강철의 연금술사"
+              ],
+              [
+                "catalog:manga:도박묵시록카이지:series",
+                "MANGA|1996|도박묵시록 카이지"
+              ]
+            ]
+          },
+          "idea": {
+            "count": 3,
+            "digest": "1a908f0320dba2956689a6e27f654395f68aa7abb8272e027608b6d0bdeed730",
+            "ids": [
+              [
+                "catalog:manga:베르세르크:series",
+                "MANGA|1989|베르세르크"
+              ],
+              [
+                "catalog:manga:빈란드사가:series",
+                "MANGA|2005|빈란드 사가"
+              ],
+              [
+                "catalog:book:소년이온다:series",
+                "BOOK|2014|소년이 온다"
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "0ca5f56b643e2734e9a9faa80ecc718c7f8d251596815724d0878fbfd62a449b",
+            "ids": [
+              [
+                "catalog:manga:nana:series",
+                "MANGA|2000|NANA"
+              ],
+              [
+                "catalog:film:패스트라이브즈:2023",
+                "FILM|2023|패스트 라이브즈"
+              ],
+              [
+                "tmdb:tv:61459",
+                "ANIME|2014|기생수"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "0844c1644ca96f7558b3feb84c61d8c17aa2ba986ccc5801d038502044a44898",
+            "ids": [
+              [
+                "fallback:book:never-let-me-go",
+                "BOOK|2005|나를 보내지 마"
+              ],
+              [
+                "catalog:book:데미안:series",
+                "BOOK|1919|데미안"
+              ],
+              [
+                "catalog:film:에브리씽에브리웨어올앳원스:2022",
+                "FILM|2022|에브리씽 에브리웨어 올 앳 원스"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "MANGA|2000|NANA",
+            "catalog:manga:nana:series",
+            "선과 형태의 움직임 · 〈마법소녀 마도카 마기카〉: 일상 캐릭터의 매끈한 선과 결계의 불규칙한 윤곽 대비. 〈NANA〉: 가늘고 긴 인체 비례와 세밀한 의상 외곽선.",
+            null
+          ],
+          [
+            "FILM|2023|패스트 라이브즈",
+            "catalog:film:패스트라이브즈:2023",
+            "공간을 나누는 방식 · 〈마법소녀 마도카 마기카〉: 평범한 교실에서 원근이 뒤틀린 결계 공간으로 전환. 〈패스트 라이브즈〉: 뉴욕 보도와 창문을 통해 이어지는 도시 공간.",
+            null
+          ],
+          [
+            "ANIME|2014|기생수",
+            "tmdb:tv:61459",
+            "선과 형태의 움직임 · 〈마법소녀 마도카 마기카〉: 일상 캐릭터의 매끈한 선과 결계의 불규칙한 윤곽 대비. 〈기생수〉: 인체 윤곽이 늘어나고 갈라지는 형상 변화.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://note.com/madoka_magica/n/na9738d2c8ac5?hl=en",
+            "label": "TV 시리즈 공식 가이드북 · 극단 이누카레 인터뷰",
+            "anchor": "마녀·사역마와 일반 등장인물의 다른 움직임",
+            "verifiedClaim": "제작진은 마녀 영역의 움직임을 일상 인물과 구별했다. 개별 캐릭터의 선 두께 분석은 별도다."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://www.viviennewestwood.com/en-fr/westwood-world/news-and-projects/vivienne-westwood-x-nana---in-conversation-with-ai-yazawa/",
+            "label": "작가 야자와 아이 인터뷰",
+            "anchor": "NANA 원작에서 사용한 의상과 무음 매체에 관한 답변",
+            "verifiedClaim": "자기 옷을 원작의 참조로 삼아 패션으로 음악을 표현했다. 새 협업 일러스트의 구도를 연재 원고의 칸 구성과 혼동하지 않았다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|1997|소녀혁명 우테나",
+    "providerId": "catalog:anime:소녀혁명우테나:1997",
+    "seedIndex": 73,
+    "rows": [
+      {
+        "row": 210,
+        "source": "ANIME|1997|소녀혁명 우테나",
+        "sourceId": "catalog:anime:소녀혁명우테나:1997",
+        "oldTarget": "MANGA|1999|20세기 소년",
+        "oldTargetId": "catalog:manga:20세기소년:series",
+        "oldReason": "이미지의 반복 · 〈소녀혁명 우테나〉: 결투장 계단을 오르는 동일 화면의 반복. 〈20세기 소년〉: 같은 상징 문양이 여러 시간대의 그림에 반복 등장.",
+        "firstGrade": "strict",
+        "independentGrade": "partial",
+        "oldPairId": "c8f90d8c85c19014",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 2,
+            "digest": "e443c817e3e8c51a42dad719e176caf2d5627854102e7b7b99506a0db45ea070",
+            "ids": [
+              [
+                "catalog:book:시녀이야기:series",
+                "BOOK|1985|시녀 이야기"
+              ],
+              [
+                "tmdb:movie:106760",
+                "FILM|1988|천사의 창자: 붉은 현기증"
+              ]
+            ]
+          },
+          "story": {
+            "count": 3,
+            "digest": "0149230be0024d5d3510405d574bef47e88b2e5320a5a2d2fb0d9decff803362",
+            "ids": [
+              [
+                "catalog:anime:모브사이코100:2016",
+                "ANIME|2016|모브 사이코 100"
+              ],
+              [
+                "catalog:anime:신세기에반게리온:1995",
+                "ANIME|1995|신세기 에반게리온"
+              ],
+              [
+                "catalog:anime:다다미넉장반세계일주:2010",
+                "ANIME|2010|다다미 넉 장 반 세계일주"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 0,
+            "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "ids": []
+          },
+          "idea": {
+            "count": 3,
+            "digest": "2e5785a2564e8d7416b792d4b4213e4c6dc2add570cc459619ac6fc5388ddf4b",
+            "ids": [
+              [
+                "googlebooks:CV2WEQAAQBAJ",
+                "BOOK|2025|AI 돌봄 윤리"
+              ],
+              [
+                "wikipedia:358135",
+                "MANGA|1970|도라에몽"
+              ],
+              [
+                "catalog:film:동경이야기:1953",
+                "FILM|1953|동경 이야기"
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "16fe6c7c50610fe633b8bd791beea7cf5d115de07679a1b2b387669ad08c3c6a",
+            "ids": [
+              [
+                "catalog:manga:20세기소년:series",
+                "MANGA|1999|20세기 소년"
+              ],
+              [
+                "catalog:book:어둠의왼손:series",
+                "BOOK|1969|어둠의 왼손"
+              ],
+              [
+                "tmdb:movie:458723",
+                "FILM|2019|어스"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "e5932887a9c81ffc443085a1100276a6c53920d0d218bbc59cf53e391635fe73",
+            "ids": [
+              [
+                "tmdb:movie:83666",
+                "FILM|2012|문라이즈 킹덤"
+              ],
+              [
+                "googlebooks:pCJEDwAAQBAJ",
+                "BOOK|2017|저스트 더 투 오브 어스"
+              ],
+              [
+                "tmdb:movie:152044",
+                "ANIME|2012|마법소녀 마도카☆마기카 [후편] 영원의 이야기"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "MANGA|1999|20세기 소년",
+            "catalog:manga:20세기소년:series",
+            "이미지의 반복 · 〈소녀혁명 우테나〉: 결투장 계단을 오르는 동일 화면의 반복. 〈20세기 소년〉: 같은 상징 문양이 여러 시간대의 그림에 반복 등장.",
+            null
+          ],
+          [
+            "BOOK|1969|어둠의 왼손",
+            "catalog:book:어둠의왼손:series",
+            "공간을 나누는 방식 · 〈소녀혁명 우테나〉: 결투장의 넓은 빈 공간과 작은 인물의 대비. 〈어둠의 왼손〉: 광활한 빙원을 건너는 동선을 상세히 이어가는 문장.",
+            null
+          ],
+          [
+            "FILM|2019|어스",
+            "tmdb:movie:458723",
+            "이미지의 반복 · 〈소녀혁명 우테나〉: 결투장 계단을 오르는 동일 화면의 반복. 〈어스〉: 거울처럼 반복되는 짝의 움직임.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://www.bigakukai.jp/wp-content/uploads/2023/03/2022_03.pdf#page=4",
+            "label": "일본 미학회 · TV판 장면 원연구",
+            "anchor": "결투 계단 뱅크 분석, 감독의 회전계단 작화 발언",
+            "verifiedClaim": "1997년 TV판의 같은 계단 상승 영상 재사용과 실루엣 연출이 구체적으로 분석된다. 1999년 영화판 아님."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://imrc.jp/images/upload/lecture/data/08GIESA_MEINRENKEN_Cologne.pdf#page=10",
+            "label": "국제만화연구센터 · Giesa/Meinrenken 원연구",
+            "anchor": "그림 7 친구 표지·손과 눈의 근접 묘사, 단행본 9권 사례",
+            "verifiedClaim": "어린 시절 만든 손·눈 문양이 이후 여러 매체에 재등장하며 9권에는 눈·손 근접의 상호작용이 있다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|2017|보석의 나라",
+    "providerId": "catalog:anime:보석의나라:2017",
+    "seedIndex": 80,
+    "rows": [
+      {
+        "row": 231,
+        "source": "ANIME|2017|보석의 나라",
+        "sourceId": "catalog:anime:보석의나라:2017",
+        "oldTarget": "ANIME|1995|공각기동대",
+        "oldTargetId": "fallback:anime:ghost-in-the-shell",
+        "oldReason": "색의 대비 · 〈보석의 나라〉: 밝은 풀밭과 반투명 보석 색의 대비. 〈공각기동대〉: 차가운 푸른빛과 습한 도시의 탁한 색조.",
+        "firstGrade": "partial",
+        "independentGrade": null,
+        "oldPairId": "3737a8e7adf88d09",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 2,
+            "digest": "2ea1245af82f45b33d706f5c9dac32058a816310baf9da81f871ddb12fb83199",
+            "ids": [
+              [
+                "catalog:book:변신:series",
+                "BOOK|1915|변신"
+              ],
+              [
+                "tmdb:movie:1743604",
+                "FILM|2026|왼손 피아니스트"
+              ]
+            ]
+          },
+          "story": {
+            "count": 3,
+            "digest": "d48779727ad5303cd26128e430bd98e3dba47bcd24ecb7b02009980d393ea409",
+            "ids": [
+              [
+                "tmdb:movie:2062",
+                "FILM|2007|라따뚜이"
+              ],
+              [
+                "fallback:manga:fullmetal-alchemist",
+                "MANGA|2001|강철의 연금술사"
+              ],
+              [
+                "fallback:manga:parasite",
+                "MANGA|1988|기생수"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 3,
+            "digest": "47679ab05d86610516c9f9a160d569d7c4a4c5f34b00c0792710fc430ac7159a",
+            "ids": [
+              [
+                "catalog:anime:텍스놀라이즈:2003",
+                "ANIME|2003|텍스놀라이즈"
+              ],
+              [
+                "catalog:anime:장송의프리렌2기:2026",
+                "ANIME|2026|장송의 프리렌 2기"
+              ],
+              [
+                "anilist:512",
+                "ANIME|1989|마녀 배달부 키키"
+              ]
+            ]
+          },
+          "idea": {
+            "count": 0,
+            "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "ids": []
+          },
+          "visual": {
+            "count": 3,
+            "digest": "4f5b2845f626b8dd9337ca96cb730ebb204f919ae2bc4678267de8fde3b6a9ba",
+            "ids": [
+              [
+                "fallback:anime:ghost-in-the-shell",
+                "ANIME|1995|공각기동대"
+              ],
+              [
+                "catalog:book:채식주의자:series",
+                "BOOK|2007|채식주의자"
+              ],
+              [
+                "catalog:film:트리오브라이프:2011",
+                "FILM|2011|트리 오브 라이프"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "cb8f9f694f5e4dca1aa130b30aa0613743fc4ac2794b42e1c75f404f8179d38a",
+            "ids": [
+              [
+                "catalog:film:블레이드러너:1982",
+                "FILM|1982|블레이드 러너"
+              ],
+              [
+                "catalog:book:안드로이드는전기양의꿈을꾸는가:series",
+                "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?"
+              ],
+              [
+                "catalog:manga:바람계곡의나우시카:series",
+                "MANGA|1982|바람계곡의 나우시카"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "ANIME|1995|공각기동대",
+            "fallback:anime:ghost-in-the-shell",
+            "색의 대비 · 〈보석의 나라〉: 밝은 풀밭과 반투명 보석 색의 대비. 〈공각기동대〉: 차가운 푸른빛과 습한 도시의 탁한 색조.",
+            null
+          ],
+          [
+            "BOOK|2007|채식주의자",
+            "catalog:book:채식주의자:series",
+            "색의 대비 · 〈보석의 나라〉: 밝은 풀밭과 반투명 보석 색의 대비. 〈채식주의자〉: 몸 위의 꽃무늬와 물감의 색을 가까이 묘사하는 장면.",
+            null
+          ],
+          [
+            "FILM|2011|트리 오브 라이프",
+            "catalog:film:트리오브라이프:2011",
+            "빛과 그림자의 배치 · 〈보석의 나라〉: 보석 머리카락과 몸에서 빛을 반사·투과시키는 3D 표현. 〈트리 오브 라이프〉: 사이로 스며드는 자연광과 역광을 강조하는 촬영.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://cgworld.jp/feature/201710-cgw231T2-houseki-3.html",
+            "label": "Orange 제작진 / CGWORLD",
+            "anchor": "포스의 머리 재질 과정, 23행",
+            "verifiedClaim": "머리 안쪽 반사·굴절용 모델과 불투명도 조절로 투명해 보이는 단단한 보석을 표현했다."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://theghostintheshell.jp/feature/interview02_3",
+            "label": "공각기동대 공식 / 오시이 마모루",
+            "anchor": "1995 극장판 인터뷰 3부",
+            "verifiedClaim": "제작·사이보그의 표현과 배역에 대한 설명. 개별 유리 반사 및 도시 몽타주 시간은 여기서 확인되지 않는다."
+          },
+          {
+            "url": "https://theghostintheshell.jp/en/feature/interview02_1",
+            "label": "오시이 마모루",
+            "anchor": "공식 인터뷰 1부 83–84행",
+            "verifiedClaim": "홍콩의 광고판과 밀집한 사물 등 도시 배경의 정보량을 높여 세계의 혼란을 담았다고 설명."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|2006|데스노트",
+    "providerId": "catalog:anime:데스노트:2006",
+    "seedIndex": 83,
+    "rows": [
+      {
+        "row": 240,
+        "source": "ANIME|2006|데스노트",
+        "sourceId": "catalog:anime:데스노트:2006",
+        "oldTarget": "ANIME|2001|센과 치히로의 행방불명",
+        "oldTargetId": "catalog:anime:센과치히로의행방불명:2001",
+        "oldReason": "색의 대비 · 〈데스노트〉: 인물 대립을 붉은색과 푸른색으로 대비시키는 이미지. 〈센과 치히로의 행방불명〉: 붉은 목욕탕과 푸른 물 위의 열차 풍경을 대비.",
+        "firstGrade": "unverified",
+        "independentGrade": null,
+        "oldPairId": "17b08aa2ebeda07b",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 2,
+            "digest": "1b85fea8b6afa9f59b1b2143103b2a7fed80813b8cfb5b068b6eb308229f5eed",
+            "ids": [
+              [
+                "catalog:book:죄와벌:series",
+                "BOOK|1866|죄와 벌"
+              ],
+              [
+                "tmdb:movie:394684",
+                "FILM|2016|살인자의 스토커"
+              ]
+            ]
+          },
+          "story": {
+            "count": 3,
+            "digest": "b56fe2199080a07689e3abd8f77f7c0b488cf699e33d63f33e03b2d4d00b6dd7",
+            "ids": [
+              [
+                "catalog:book:죄와벌:series",
+                "BOOK|1866|죄와 벌"
+              ],
+              [
+                "tmdb:tv:93405",
+                "TV|2021|오징어 게임"
+              ],
+              [
+                "catalog:manga:도박묵시록카이지:series",
+                "MANGA|1996|도박묵시록 카이지"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 2,
+            "digest": "193fdfabec4f4a13253826d031f4bbcf60450d804ce37feb331ba6ae345fd610",
+            "ids": [
+              [
+                "catalog:book:데미안:series",
+                "BOOK|1919|데미안"
+              ],
+              [
+                "catalog:book:죄와벌:series",
+                "BOOK|1866|죄와 벌"
+              ]
+            ]
+          },
+          "idea": {
+            "count": 3,
+            "digest": "e0616f684fdef5b33ab9e676d454540286ef345261ddbf8e2737995c8008e8a7",
+            "ids": [
+              [
+                "tmdb:movie:947",
+                "FILM|1962|아라비아의 로렌스"
+              ],
+              [
+                "tmdb:tv:36248",
+                "ANIME|2008|강철의 라인배럴"
+              ],
+              [
+                "tmdb:movie:106760",
+                "FILM|1988|천사의 창자: 붉은 현기증"
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "2805ae50f585eb6726e861fdb0761e3e3cf5a820f1a7d54b2323658b16b1c9e1",
+            "ids": [
+              [
+                "catalog:anime:센과치히로의행방불명:2001",
+                "ANIME|2001|센과 치히로의 행방불명"
+              ],
+              [
+                "catalog:film:멀홀랜드드라이브:2001",
+                "FILM|2001|멀홀랜드 드라이브"
+              ],
+              [
+                "fallback:film:in-the-mood",
+                "FILM|2000|화양연화"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "523df311176b05d22459cc6d33d70efb58ee9aafc92371144c7d6fb22226533f",
+            "ids": [
+              [
+                "tmdb:movie:155",
+                "FILM|2008|다크 나이트"
+              ],
+              [
+                "googlebooks:i07SEAAAQBAJ",
+                "MANGA|2019|마블 스튜디오 어벤저스: 엔드게임 프렐류드"
+              ],
+              [
+                "tmdb:movie:426285",
+                "FILM|2017|강철의 연금술사"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "ANIME|2001|센과 치히로의 행방불명",
+            "catalog:anime:센과치히로의행방불명:2001",
+            "색의 대비 · 〈데스노트〉: 인물 대립을 붉은색과 푸른색으로 대비시키는 이미지. 〈센과 치히로의 행방불명〉: 붉은 목욕탕과 푸른 물 위의 열차 풍경을 대비.",
+            null
+          ],
+          [
+            "FILM|2001|멀홀랜드 드라이브",
+            "catalog:film:멀홀랜드드라이브:2001",
+            "색의 대비 · 〈데스노트〉: 인물 대립을 붉은색과 푸른색으로 대비시키는 이미지. 〈멀홀랜드 드라이브〉: 파란 상자와 붉은 무대 커튼의 반복.",
+            null
+          ],
+          [
+            "FILM|2000|화양연화",
+            "fallback:film:in-the-mood",
+            "색의 대비 · 〈데스노트〉: 인물 대립을 붉은색과 푸른색으로 대비시키는 이미지. 〈화양연화〉: 치파오 무늬와 붉은 실내가 겹치는 색채.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://www.netflix.com/jp/title/70204970",
+            "label": "Netflix Japan",
+            "anchor": "2006 제작 애니 작품/에피소드 안내",
+            "verifiedClaim": "애니판 신원과 설정을 확인했다. 라이토와 L의 적청 대비를 이 페이지 텍스트로 검증할 수 없다."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+            "label": "Studio Ghibli",
+            "anchor": "배급 스틸 003 실견",
+            "verifiedClaim": "화려한 2층 상점들에 둘러싸인 세 인물이 하단에 작게 놓인다. 온천·기차 스틸은 아니다."
+          },
+          {
+            "url": "https://www.ghibli.jp/gallery/chihiro042.jpg",
+            "label": "Studio Ghibli",
+            "anchor": "배급 스틸 042 실견",
+            "verifiedClaim": "전철 객실의 창 뒤로 하늘과 수면의 청색이 연결된다."
+          },
+          {
+            "url": "https://www.ghibli.jp/gallery/chihiro008.jpg",
+            "label": "Studio Ghibli",
+            "anchor": "배급 스틸 008 실견",
+            "verifiedClaim": "치히로가 붉은 램프와 그림자, 계단 및 골목이 이어지는 거리로 진입한다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|2014|기생수",
+    "providerId": "tmdb:tv:61459",
+    "seedIndex": 106,
+    "rows": [
+      {
+        "row": 305,
+        "source": "ANIME|2014|기생수",
+        "sourceId": "tmdb:tv:61459",
+        "oldTarget": "MANGA|2003|플루토",
+        "oldTargetId": "catalog:manga:플루토:series",
+        "oldReason": "선과 형태의 움직임 · 〈기생수〉: 인체 윤곽이 늘어나고 갈라지는 형상 변화. 〈플루토〉: 기계 부품의 정밀한 윤곽과 사실적인 얼굴 묘사.",
+        "firstGrade": "partial",
+        "independentGrade": "partial",
+        "oldPairId": "b7ad5c8c5bb4c151",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 3,
+            "digest": "74fa76e3d5e374fdcbe581ad9a84f638f91e27ad5a46d45232cddd8d32e928b5",
+            "ids": [
+              [
+                "catalog:book:채식주의자:series",
+                "BOOK|2007|채식주의자"
+              ],
+              [
+                "catalog:book:프랑켄슈타인:series",
+                "BOOK|1818|프랑켄슈타인"
+              ],
+              [
+                "tmdb:movie:709589",
+                "FILM|2021|사랑하는 기생충"
+              ]
+            ]
+          },
+          "story": {
+            "count": 3,
+            "digest": "76c2769065963979d209aeb641b3f8e5cab7030a8ab29b55bca423ddbf8f2c00",
+            "ids": [
+              [
+                "tmdb:tv:208825",
+                "TV|2024|기생수: 더 그레이"
+              ],
+              [
+                "fallback:manga:fullmetal-alchemist",
+                "MANGA|2001|강철의 연금술사"
+              ],
+              [
+                "tmdb:tv:93405",
+                "TV|2021|오징어 게임"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 3,
+            "digest": "9842800dccfa688c5d281b6a69b20ab9c86c4246f63142e4988649a8b39ba9d1",
+            "ids": [
+              [
+                "tmdb:movie:458723",
+                "FILM|2019|어스"
+              ],
+              [
+                "fallback:film:parasite",
+                "FILM|2019|기생충"
+              ],
+              [
+                "catalog:book:빌러비드:series",
+                "BOOK|1987|빌러비드"
+              ]
+            ]
+          },
+          "idea": {
+            "count": 3,
+            "digest": "62c343d10b142fdc7b6b15f2d26162a37009a63b2587850de8b28f3847e892f7",
+            "ids": [
+              [
+                "catalog:book:시녀이야기:series",
+                "BOOK|1985|시녀 이야기"
+              ],
+              [
+                "googlebooks:WtkDEgAAQBAJ",
+                "BOOK|2026|생각이 크는 인문학 31 - 인구"
+              ],
+              [
+                "tmdb:movie:372058",
+                "ANIME|2016|너의 이름은."
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "5a879502673cfb3609b13cdef36ba6e6cb761caeb7e4e848ac29ebe71c9ce00f",
+            "ids": [
+              [
+                "catalog:manga:플루토:series",
+                "MANGA|2003|플루토"
+              ],
+              [
+                "catalog:manga:도박묵시록카이지:series",
+                "MANGA|1996|도박묵시록 카이지"
+              ],
+              [
+                "tmdb:movie:841",
+                "FILM|1984|듄"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "3dff5cf748d1220a95797d449236c94f799ec0f9dc26fc60e66aa08cefcdb885",
+            "ids": [
+              [
+                "catalog:book:변신:series",
+                "BOOK|1915|변신"
+              ],
+              [
+                "catalog:film:솔라리스:1972",
+                "FILM|1972|솔라리스"
+              ],
+              [
+                "catalog:film:괴물:2006",
+                "FILM|2006|괴물"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "MANGA|2003|플루토",
+            "catalog:manga:플루토:series",
+            "선과 형태의 움직임 · 〈기생수〉: 인체 윤곽이 늘어나고 갈라지는 형상 변화. 〈플루토〉: 기계 부품의 정밀한 윤곽과 사실적인 얼굴 묘사.",
+            null
+          ],
+          [
+            "MANGA|1996|도박묵시록 카이지",
+            "catalog:manga:도박묵시록카이지:series",
+            "선과 형태의 움직임 · 〈기생수〉: 인체 윤곽이 늘어나고 갈라지는 형상 변화. 〈도박묵시록 카이지〉: 극단적으로 길어진 얼굴 윤곽과 뾰족한 선.",
+            null
+          ],
+          [
+            "FILM|1984|듄",
+            "tmdb:movie:841",
+            "프레임 안의 배치 · 〈기생수〉: 보통 사람의 얼굴과 일그러진 형상을 근접 이미지로 대비. 〈듄〉: 얼굴을 가까이 잡고 겹쳐지는 내면 독백.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://www.vap.co.jp/kiseiju/images/chara/migi_img01.png",
+            "label": "VAP · 2014 TV 미기 설정화",
+            "anchor": "미기 전신 설정 이미지",
+            "verifiedClaim": "둥근 눈을 받은 두 개의 늘어난 살 줄기와 치아가 드러난 입이 한 몸에 붙는다. 움직이는 컷 순서는 설정화에서 알 수 없다."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://www.jef.or.jp/journal/pdf/C-6_0701.pdf#page=1",
+            "label": "원작 표지 도판 · Japan Spotlight",
+            "anchor": "p.18, ©Urasawa/Studio Nuts·Tezuka·Nagasaki, 001 표지",
+            "verifiedClaim": "게지히트의 사람 같은 얼굴 클로즈업. 눈·손의 연속 칸이나 침묵의 지속은 표지가 증명하지 않는다."
+          },
+          {
+            "url": "https://jpellegrino.com/teaching/ENGL5570/Spring2022/The%20English%20Major%27s%20Cheat%20Sheet%20for%20Reading%20Comics%20and%20Graphic%20Novels.pdf#page=66",
+            "label": "원작 만화 도판 · Reading Comics and Graphic Novels",
+            "anchor": "p.66 두 얼굴이 교차하는 페이지",
+            "verifiedClaim": "눈썹을 찌푸린 인간형 얼굴과 부속으로 된 기계 얼굴이 마주 본 뒤 더 좁아진 양쪽 얼굴을 이어 붙인다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|2003|도쿄 갓파더즈",
+    "providerId": "anilist:759",
+    "seedIndex": 122,
+    "rows": [
+      {
+        "row": 347,
+        "source": "ANIME|2003|도쿄 갓파더즈",
+        "sourceId": "anilist:759",
+        "oldTarget": "ANIME|2001|센과 치히로의 행방불명",
+        "oldTargetId": "catalog:anime:센과치히로의행방불명:2001",
+        "oldReason": "색의 대비 · 〈도쿄 갓파더즈〉: 밤거리의 푸른빛과 따뜻한 크리스마스 조명. 〈센과 치히로의 행방불명〉: 붉은 목욕탕과 푸른 물 위의 열차 풍경을 대비.",
+        "firstGrade": "unverified",
+        "independentGrade": null,
+        "oldPairId": "ff8928f95d424ce4",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 3,
+            "digest": "acb5d7be1bfe7d125e8123dcb027aae0435dfdbd559f3226ac0cb33f725e6ca0",
+            "ids": [
+              [
+                "tmdb:tv:68569",
+                "TV|2016|마더"
+              ],
+              [
+                "tmdb:movie:69530",
+                "FILM|2002|문라이트"
+              ],
+              [
+                "wikipedia:1820547",
+                "FILM|2015|어 퍼펙트 데이"
+              ]
+            ]
+          },
+          "story": {
+            "count": 3,
+            "digest": "5bc33db6cf742b0579ec143b4946f0714d087499b31c73f8f31d71a2fab2a770",
+            "ids": [
+              [
+                "tmdb:movie:25922",
+                "FILM|2008|비포 더 폴"
+              ],
+              [
+                "openlibrary:/works/OL19953446W",
+                "BOOK|2011|Persona normal"
+              ],
+              [
+                "anilist:302",
+                "ANIME|1978|미래소년 코난"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 3,
+            "digest": "2b864aaa8c2397b09f9ab5fcff333f190ec4da112df542b651567835473257f5",
+            "ids": [
+              [
+                "tmdb:movie:265712",
+                "ANIME|2014|도라에몽: 스탠바이미"
+              ],
+              [
+                "wikidata:Q6579725",
+                "MANGA|2008|바라카몬"
+              ],
+              [
+                "tmdb:movie:658905",
+                "FILM|2020|향수: 파리의 조향사"
+              ]
+            ]
+          },
+          "idea": {
+            "count": 2,
+            "digest": "79b6e9830d225f5b560f95e19295f38d197acbd53ca70582f52654619f6b09c4",
+            "ids": [
+              [
+                "catalog:film:어느가족:2018",
+                "FILM|2018|어느 가족"
+              ],
+              [
+                "tmdb:tv:68569",
+                "TV|2016|마더"
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "53ab94488cd612b74a1061abc321bd83f25b4cba3c9a7a6fea028927d4c15957",
+            "ids": [
+              [
+                "catalog:anime:센과치히로의행방불명:2001",
+                "ANIME|2001|센과 치히로의 행방불명"
+              ],
+              [
+                "catalog:film:판의미로:2006",
+                "FILM|2006|판의 미로"
+              ],
+              [
+                "catalog:film:블레이드러너:1982",
+                "FILM|1982|블레이드 러너"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "ebab102625e1bf293f27b88c05d2eca14034150da3d8bc1affbfe161d5d5a9c2",
+            "ids": [
+              [
+                "googlebooks:pCJEDwAAQBAJ",
+                "BOOK|2017|저스트 더 투 오브 어스"
+              ],
+              [
+                "tmdb:movie:416320",
+                "FILM|2020|아마 늦은 여름이었을거야"
+              ],
+              [
+                "catalog:film:칠드런오브맨:2006",
+                "FILM|2006|칠드런 오브 맨"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "ANIME|2001|센과 치히로의 행방불명",
+            "catalog:anime:센과치히로의행방불명:2001",
+            "색의 대비 · 〈도쿄 갓파더즈〉: 밤거리의 푸른빛과 따뜻한 크리스마스 조명. 〈센과 치히로의 행방불명〉: 붉은 목욕탕과 푸른 물 위의 열차 풍경을 대비.",
+            null
+          ],
+          [
+            "FILM|2006|판의 미로",
+            "catalog:film:판의미로:2006",
+            "색의 대비 · 〈도쿄 갓파더즈〉: 밤거리의 푸른빛과 따뜻한 크리스마스 조명. 〈판의 미로〉: 차가운 청색의 현실 공간과 따뜻한 황금빛 환상 공간.",
+            null
+          ],
+          [
+            "FILM|1982|블레이드 러너",
+            "catalog:film:블레이드러너:1982",
+            "공간을 나누는 방식 · 〈도쿄 갓파더즈〉: 상점가와 지하도와 골목을 가로지르는 도시 배경. 〈블레이드 러너〉: 혼잡한 지상 거리와 높은 기업 건물의 수직 배치.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://store.gkids.com/collections/gkids-collection/products/tokyo-godfathers",
+            "label": "GKIDS",
+            "anchor": "Tokyo Godfathers 배급 소개",
+            "verifiedClaim": "크리스마스이브 도쿄에서 아기를 발견하는 설정 확인. 배경이 야간 축제라는 사실과 화면 색 배치는 구별."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+            "label": "Studio Ghibli",
+            "anchor": "배급 스틸 003 실견",
+            "verifiedClaim": "화려한 2층 상점들에 둘러싸인 세 인물이 하단에 작게 놓인다. 온천·기차 스틸은 아니다."
+          },
+          {
+            "url": "https://www.ghibli.jp/gallery/chihiro042.jpg",
+            "label": "Studio Ghibli",
+            "anchor": "배급 스틸 042 실견",
+            "verifiedClaim": "전철 객실의 창 뒤로 하늘과 수면의 청색이 연결된다."
+          },
+          {
+            "url": "https://www.ghibli.jp/gallery/chihiro008.jpg",
+            "label": "Studio Ghibli",
+            "anchor": "배급 스틸 008 실견",
+            "verifiedClaim": "치히로가 붉은 램프와 그림자, 계단 및 골목이 이어지는 거리로 진입한다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|2005|강철의 연금술사: 샴발라를 정복하는 자",
+    "providerId": "tmdb:movie:14003",
+    "seedIndex": 202,
+    "rows": [
+      {
+        "row": 399,
+        "source": "ANIME|2005|강철의 연금술사: 샴발라를 정복하는 자",
+        "sourceId": "tmdb:movie:14003",
+        "oldTarget": "MANGA|2020|장송의 프리렌",
+        "oldTargetId": "catalog:manga:장송의프리렌:series",
+        "oldReason": "장면을 이어 붙이는 시간 · 〈강철의 연금술사: 샴발라를 정복하는 자〉: 서로 다른 세계의 사건 진행을 교차시키는 편집. 〈장송의 프리렌〉: 현재의 장면에 과거의 소소한 일화가 짧게 삽입.",
+        "firstGrade": "partial",
+        "independentGrade": null,
+        "oldPairId": "bb80acabccd80001",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 3,
+            "digest": "fad85c0560ef31dd49b1f6f0197668a06a6222fda6a8cef7976799158f680cc5",
+            "ids": [
+              [
+                "tmdb:movie:458723",
+                "FILM|2019|어스"
+              ],
+              [
+                "catalog:film:솔라리스:1972",
+                "FILM|1972|솔라리스"
+              ],
+              [
+                "tmdb:movie:261680",
+                "FILM|1962|사랑, 너의 이름은 슬픔"
+              ]
+            ]
+          },
+          "story": {
+            "count": 3,
+            "digest": "20d60c2faf9c09ad5c6d44682be37526a054ce63cbca0e07903e8b3d8645c714",
+            "ids": [
+              [
+                "wikidata:Q24040912",
+                "TV|1972|시간을 달리는 소녀 (드라마)"
+              ],
+              [
+                "tmdb:movie:49047",
+                "FILM|2013|그래비티"
+              ],
+              [
+                "tmdb:tv:65733",
+                "ANIME|2005|신 도라에몽"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 3,
+            "digest": "881e20a0a00adabd4ad070cae3713ded85736be720f5e9a62ab61e105ddfe0b7",
+            "ids": [
+              [
+                "catalog:film:인터스텔라:2014",
+                "FILM|2014|인터스텔라"
+              ],
+              [
+                "catalog:book:위대한개츠비:series",
+                "BOOK|1925|위대한 개츠비"
+              ],
+              [
+                "fallback:anime:gunbuster",
+                "ANIME|1988|건버스터"
+              ]
+            ]
+          },
+          "idea": {
+            "count": 2,
+            "digest": "6f79cdf93094da29d67f67877a27d476696b1d8eccf1e81952e0d415a491a785",
+            "ids": [
+              [
+                "wikidata:Q71307273",
+                "FILM|2019|마더"
+              ],
+              [
+                "tmdb:tv:78102",
+                "ANIME|2018|슈타인즈 게이트 제로"
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "540d974f31604f9e040ca322bfd2e576acd52c83faf10cecfdf8b08ad18b39ed",
+            "ids": [
+              [
+                "catalog:manga:장송의프리렌:series",
+                "MANGA|2020|장송의 프리렌"
+              ],
+              [
+                "fallback:film:arrival",
+                "FILM|2016|컨택트"
+              ],
+              [
+                "tmdb:movie:331482",
+                "FILM|2019|작은 아씨들"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "b2970600d0f2ddfa9b30703417ad9d0634f9e0f8d0593808ff40d49226d454dc",
+            "ids": [
+              [
+                "catalog:film:스토커:1979",
+                "FILM|1979|스토커"
+              ],
+              [
+                "catalog:manga:바람계곡의나우시카:series",
+                "MANGA|1982|바람계곡의 나우시카"
+              ],
+              [
+                "fallback:book:klara-and-the-sun",
+                "BOOK|2021|클라라와 태양"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "MANGA|2020|장송의 프리렌",
+            "catalog:manga:장송의프리렌:series",
+            "장면을 이어 붙이는 시간 · 〈강철의 연금술사: 샴발라를 정복하는 자〉: 서로 다른 세계의 사건 진행을 교차시키는 편집. 〈장송의 프리렌〉: 현재의 장면에 과거의 소소한 일화가 짧게 삽입.",
+            null
+          ],
+          [
+            "FILM|2016|컨택트",
+            "fallback:film:arrival",
+            "장면을 이어 붙이는 시간 · 〈강철의 연금술사: 샴발라를 정복하는 자〉: 서로 다른 세계의 사건 진행을 교차시키는 편집. 〈컨택트〉: 서로 다른 시점의 기억 이미지가 현재에 삽입되는 편집.",
+            null
+          ],
+          [
+            "FILM|2019|작은 아씨들",
+            "tmdb:movie:331482",
+            "장면을 이어 붙이는 시간 · 〈강철의 연금술사: 샴발라를 정복하는 자〉: 서로 다른 세계의 사건 진행을 교차시키는 편집. 〈작은 아씨들〉: 현재의 사건과 과거의 사건을 교차시키는 구성.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://www.bones.co.jp/work/fullmetal-alchemist-shamballa/",
+            "label": "BONES · 2005 극장판",
+            "anchor": "Conqueror of Shamballa, 2005.07.23",
+            "verifiedClaim": "2005 극장판의 동일성 확인. 양 세계가 등장하는 설정만으로 교차편집점은 입증되지 않는다."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://www.sunday-webry.com/episode/3269754496548997918",
+            "label": "쇼가쿠칸 · 장송의 프리렌",
+            "anchor": "2020-05-20 원작 제3화 蒼月草",
+            "verifiedClaim": "야마다·아베 원작 제3화와 원정 이후라는 설정 확인. 페이지 뷰어가 반환한 본문에는 현재→회상 접합 칸이 없어 정확한 전환은 보류."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|1999|소녀혁명 우테나 - Adolescence 묵시록",
+    "providerId": "tmdb:movie:19738",
+    "seedIndex": 203,
+    "rows": [
+      {
+        "row": 402,
+        "source": "ANIME|1999|소녀혁명 우테나 - Adolescence 묵시록",
+        "sourceId": "tmdb:movie:19738",
+        "oldTarget": "MANGA|1998|배가본드",
+        "oldTargetId": "catalog:manga:배가본드:series",
+        "oldReason": "프레임 안의 배치 · 〈소녀혁명 우테나 - Adolescence 묵시록〉: 장미가 덮인 무대 위에 인물을 작게 배치. 〈배가본드〉: 동작 사이에 인물의 눈과 자연 풍경을 크게 배치.",
+        "firstGrade": "unverified",
+        "independentGrade": null,
+        "oldPairId": "17fb0bc7e0ead85f",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 2,
+            "digest": "c286d591af95dd75089b227fc009e644ef2a496d25e4f80fc040b0ac0607adeb",
+            "ids": [
+              [
+                "tmdb:movie:258480",
+                "FILM|2015|캐롤"
+              ],
+              [
+                "wikidata:Q669694",
+                "BOOK|1879|인형의 집"
+              ]
+            ]
+          },
+          "story": {
+            "count": 3,
+            "digest": "d2603856dc2e294723ce8917a13575ec9843d90a5bd95efb15f1e4dfb2d06e92",
+            "ids": [
+              [
+                "tmdb:movie:539745",
+                "FILM|2026|동물농장"
+              ],
+              [
+                "tmdb:movie:28850",
+                "FILM|1983|엔드게임"
+              ],
+              [
+                "tmdb:movie:475946",
+                "ANIME|2017|블레이드 러너: 블랙 아웃 2022"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 0,
+            "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "ids": []
+          },
+          "idea": {
+            "count": 3,
+            "digest": "a498e71a5b73d2c5a6418ed4a830f4446db0f9bf698ebac42c442cb41e4d7776",
+            "ids": [
+              [
+                "wikidata:Q47814191",
+                "TV|2019|더 폴리티션"
+              ],
+              [
+                "googlebooks:wfb-EAAAQBAJ",
+                "BOOK|2024|변신"
+              ],
+              [
+                "catalog:book:이방인:series",
+                "BOOK|1942|이방인"
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "52a92e421bc7a5bed2ea91db50abd35c7d9fe7a92e5ddf386b633629230d5171",
+            "ids": [
+              [
+                "catalog:manga:배가본드:series",
+                "MANGA|1998|배가본드"
+              ],
+              [
+                "catalog:manga:nana:series",
+                "MANGA|2000|NANA"
+              ],
+              [
+                "tmdb:tv:93405",
+                "TV|2021|오징어 게임"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "d9e07f239b512c4fb3443ef09c7dedb8dff6801724e8577fcf7da8e329052176",
+            "ids": [
+              [
+                "catalog:film:문라이트:2016",
+                "FILM|2016|문라이트"
+              ],
+              [
+                "tmdb:movie:11446",
+                "FILM|1996|인형의 집으로 오세요"
+              ],
+              [
+                "openlibrary:/works/OL7023201W",
+                "BOOK|1909|Personae"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "MANGA|1998|배가본드",
+            "catalog:manga:배가본드:series",
+            "프레임 안의 배치 · 〈소녀혁명 우테나 - Adolescence 묵시록〉: 장미가 덮인 무대 위에 인물을 작게 배치. 〈배가본드〉: 동작 사이에 인물의 눈과 자연 풍경을 크게 배치.",
+            null
+          ],
+          [
+            "MANGA|2000|NANA",
+            "catalog:manga:nana:series",
+            "프레임 안의 배치 · 〈소녀혁명 우테나 - Adolescence 묵시록〉: 장미가 덮인 무대 위에 인물을 작게 배치. 〈NANA〉: 인물의 독백을 그림 여백에 배치하는 구성.",
+            null
+          ],
+          [
+            "TV|2021|오징어 게임",
+            "tmdb:tv:93405",
+            "공간을 나누는 방식 · 〈소녀혁명 우테나 - Adolescence 묵시록〉: 현실적인 학교 공간 대신 이동하고 재배치되는 건축물로 구성한 배경. 〈오징어 게임〉: 서로 엇갈리게 이어지는 계단 통로의 반복.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://gkids.com/films/adolescence-of-utena/",
+            "label": "GKIDS · Adolescence of Utena",
+            "anchor": "1999년 영화 시놉시스",
+            "verifiedClaim": "장미의 신부, 결투와 오페라적 연출을 확인. 장미 무대에 인물을 작게 놓았다는 장면 크기는 별도."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://asianbeat.com/en/icon/n09060103.html",
+            "label": "asianbeat · 이노우에 다케히코 전시",
+            "anchor": "The LAST Manga Exhibition, Kumamoto",
+            "verifiedClaim": "전시용 그림과 연재 지면은 구분해야 한다. 연재판에서 동작 사이에 특정 눈·풍경 칸을 끼웠음을 이 자료에서 확인할 수 없다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|2013|마법소녀 마도카☆마기카 [신편] 반역의 이야기",
+    "providerId": "tmdb:movie:212162",
+    "seedIndex": 204,
+    "rows": [
+      {
+        "row": 405,
+        "source": "ANIME|2013|마법소녀 마도카☆마기카 [신편] 반역의 이야기",
+        "sourceId": "tmdb:movie:212162",
+        "oldTarget": "BOOK|1949|1984",
+        "oldTargetId": "catalog:book:1984:series",
+        "oldReason": "프레임 안의 배치 · 〈마법소녀 마도카☆마기카 [신편] 반역의 이야기〉: 정교하게 배열된 실내 사물과 동화풍 실루엣을 맞붙인 화면. 〈1984〉: 계단 벽의 커다란 얼굴 포스터와 방에 놓인 텔레스크린을 묘사.",
+        "firstGrade": "partial",
+        "independentGrade": null,
+        "oldPairId": "ac95bf0b9b9ed6f6",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 2,
+            "digest": "6d1aade216663b7c18ea44f600e02b0a10600f184c12c0bc3aaf31c122675a61",
+            "ids": [
+              [
+                "tmdb:movie:604",
+                "FILM|2003|매트릭스 2: 리로디드"
+              ],
+              [
+                "fallback:film:her",
+                "FILM|2013|Her"
+              ]
+            ]
+          },
+          "story": {
+            "count": 2,
+            "digest": "1989c613cf86132d1627cd4d293c3ff07f2db1db47a869faba7e694a84fad287",
+            "ids": [
+              [
+                "catalog:film:매트릭스:1999",
+                "FILM|1999|매트릭스"
+              ],
+              [
+                "tmdb:movie:37165",
+                "FILM|1998|트루먼 쇼"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 3,
+            "digest": "bd71334e4699d40b76534649fa2595c3aab8094e15883166791fede91b65a102",
+            "ids": [
+              [
+                "tmdb:movie:532653",
+                "FILM|2018|프라잇 페스트"
+              ],
+              [
+                "tmdb:movie:429476",
+                "FILM|2018|헬 페스트"
+              ],
+              [
+                "tmdb:tv:14956",
+                "TV|2009|인형의 집"
+              ]
+            ]
+          },
+          "idea": {
+            "count": 3,
+            "digest": "d9929383854f6b2eb6cc8725c7ec19219ba81570cf77639cb0a7c81e132fba82",
+            "ids": [
+              [
+                "catalog:book:제인에어:series",
+                "BOOK|1847|제인 에어"
+              ],
+              [
+                "tmdb:tv:84052",
+                "TV|2018|향수"
+              ],
+              [
+                "catalog:film:타오르는여인의초상:2019",
+                "FILM|2019|타오르는 여인의 초상"
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "fdb70d6d4fb7702bab45eda8ba1cf43361b4e43bf6137ba40116f2af943e0dc8",
+            "ids": [
+              [
+                "catalog:book:1984:series",
+                "BOOK|1949|1984"
+              ],
+              [
+                "catalog:anime:소녀혁명우테나:1997",
+                "ANIME|1997|소녀혁명 우테나"
+              ],
+              [
+                "catalog:film:아가씨:2016",
+                "FILM|2016|아가씨"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "5909ef6e4dd608da4e51ef795fd5ddd7bcaae035ee10b0b474fc0cc95fe2ec83",
+            "ids": [
+              [
+                "tmdb:movie:14784",
+                "FILM|2006|더 폴"
+              ],
+              [
+                "catalog:book:시녀이야기:series",
+                "BOOK|1985|시녀 이야기"
+              ],
+              [
+                "catalog:book:데미안:series",
+                "BOOK|1919|데미안"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "BOOK|1949|1984",
+            "catalog:book:1984:series",
+            "프레임 안의 배치 · 〈마법소녀 마도카☆마기카 [신편] 반역의 이야기〉: 정교하게 배열된 실내 사물과 동화풍 실루엣을 맞붙인 화면. 〈1984〉: 계단 벽의 커다란 얼굴 포스터와 방에 놓인 텔레스크린을 묘사.",
+            null
+          ],
+          [
+            "ANIME|1997|소녀혁명 우테나",
+            "catalog:anime:소녀혁명우테나:1997",
+            "프레임 안의 배치 · 〈마법소녀 마도카☆마기카 [신편] 반역의 이야기〉: 정교하게 배열된 실내 사물과 동화풍 실루엣을 맞붙인 화면. 〈소녀혁명 우테나〉: 장미 테두리와 인물 실루엣으로 무대처럼 둘러싼 이미지.",
+            null
+          ],
+          [
+            "FILM|2016|아가씨",
+            "catalog:film:아가씨:2016",
+            "프레임 안의 배치 · 〈마법소녀 마도카☆마기카 [신편] 반역의 이야기〉: 정교하게 배열된 실내 사물과 동화풍 실루엣을 맞붙인 화면. 〈아가씨〉: 문과 창살로 시야를 겹겹이 구획한 실내 구도.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://www.shaft-web.co.jp/portfolio/j42vn39bf/",
+            "label": "SHAFT",
+            "anchor": "2013 극장판 제작 포트폴리오",
+            "verifiedClaim": "반역의 이야기 제작물 식별. TV판 결계 설명을 이 영화의 실내 배열 증거로 대체하지 않음."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://www.orwellfoundation.com/wp-content/uploads/2010/09/Nineteen-Eighty-Four.pdf#page=7",
+            "label": "Orwell Foundation",
+            "anchor": "1984 1부 1장",
+            "verifiedClaim": "벽에 붙은 포스터 얼굴과 텔레스크린을 소설의 서술로 제시한다. 해당 서술은 포스터 원화 도판이 아니다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|2013|슈타인즈 게이트 극장판 - 부하영역의 데자뷰",
+    "providerId": "tmdb:movie:225745",
+    "seedIndex": 205,
+    "rows": [
+      {
+        "row": 408,
+        "source": "ANIME|2013|슈타인즈 게이트 극장판 - 부하영역의 데자뷰",
+        "sourceId": "tmdb:movie:225745",
+        "oldTarget": "FILM|2019|타오르는 여인의 초상",
+        "oldTargetId": "catalog:film:타오르는여인의초상:2019",
+        "oldReason": "무엇을 보여 주고 가리는가 · 〈슈타인즈 게이트 극장판 - 부하영역의 데자뷰〉: TV 시리즈와 달리 쿠리스의 시선에 무게를 둔 화면 구성. 〈타오르는 여인의 초상〉: 그리는 사람과 그려지는 사람의 시선을 역으로 배치.",
+        "firstGrade": "partial",
+        "independentGrade": null,
+        "oldPairId": "fbf09b98bf9e553f",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 1,
+            "digest": "b21ad86dc0f321f7e90c68aa730ed2c472492134ef02435ac63e4819702f1fbd",
+            "ids": [
+              [
+                "fallback:film:eternal-sunshine",
+                "FILM|2004|이터널 선샤인"
+              ]
+            ]
+          },
+          "story": {
+            "count": 3,
+            "digest": "af6cf79fbf650e9f1368dc7ed862a2ca668b972b7215deba385a24879a598cad",
+            "ids": [
+              [
+                "tmdb:movie:62385",
+                "FILM|1983|시간을 달리는 소녀"
+              ],
+              [
+                "tmdb:movie:565373",
+                "FILM|2019|코코-디 코코-다"
+              ],
+              [
+                "static:game:SIGNALIS",
+                "GAME|2022|SIGNALIS"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 3,
+            "digest": "9d53cf2f58311b2d0045df2bcec5965d7e57715a147014ecee5da951a5d8fa18",
+            "ids": [
+              [
+                "catalog:book:빌러비드:series",
+                "BOOK|1987|빌러비드"
+              ],
+              [
+                "catalog:book:노르웨이의숲:series",
+                "BOOK|1987|노르웨이의 숲"
+              ],
+              [
+                "tmdb:movie:1437396",
+                "FILM|2026|유어 마더 유어 마더 유어 마더"
+              ]
+            ]
+          },
+          "idea": {
+            "count": 0,
+            "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "ids": []
+          },
+          "visual": {
+            "count": 3,
+            "digest": "0d512fea251d7133d474f8e42d4097d60a6617943e105932010d02ebdf6a933f",
+            "ids": [
+              [
+                "catalog:film:타오르는여인의초상:2019",
+                "FILM|2019|타오르는 여인의 초상"
+              ],
+              [
+                "catalog:anime:슈타인즈게이트:2011",
+                "ANIME|2011|슈타인즈 게이트"
+              ],
+              [
+                "catalog:anime:다다미넉장반세계일주:2010",
+                "ANIME|2010|다다미 넉 장 반 세계일주"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "4735032b8856d102631a37020ebff3d21d9f29779e4009a2d16a690ecc8955f5",
+            "ids": [
+              [
+                "catalog:film:인터스텔라:2014",
+                "FILM|2014|인터스텔라"
+              ],
+              [
+                "catalog:film:드라이브마이카:2021",
+                "FILM|2021|드라이브 마이 카"
+              ],
+              [
+                "openlibrary:/works/OL7023201W",
+                "BOOK|1909|Personae"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "FILM|2019|타오르는 여인의 초상",
+            "catalog:film:타오르는여인의초상:2019",
+            "무엇을 보여 주고 가리는가 · 〈슈타인즈 게이트 극장판 - 부하영역의 데자뷰〉: TV 시리즈와 달리 쿠리스의 시선에 무게를 둔 화면 구성. 〈타오르는 여인의 초상〉: 그리는 사람과 그려지는 사람의 시선을 역으로 배치.",
+            null
+          ],
+          [
+            "ANIME|2011|슈타인즈 게이트",
+            "catalog:anime:슈타인즈게이트:2011",
+            "이미지의 반복 · 〈슈타인즈 게이트 극장판 - 부하영역의 데자뷰〉: 같은 실험실과 아키하바라 거리의 순간이 되돌아오는 편집. 〈슈타인즈 게이트〉: 같은 실험실 배치와 거리 풍경이 여러 번 되풀이됨.",
+            null
+          ],
+          [
+            "ANIME|2010|다다미 넉 장 반 세계일주",
+            "catalog:anime:다다미넉장반세계일주:2010",
+            "이미지의 반복 · 〈슈타인즈 게이트 극장판 - 부하영역의 데자뷰〉: 같은 실험실과 아키하바라 거리의 순간이 되돌아오는 편집. 〈다다미 넉 장 반 세계일주〉: 같은 캠퍼스 풍경과 사건을 매회 다르게 배열.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://kadokawa-animation.jp/lineup/steinsgate-movie",
+            "label": "KADOKAWA Animation",
+            "anchor": "부하영역의 데자뷰 극장판 소개",
+            "verifiedClaim": "오카베가 세계선을 넘어 겪는 부담과 관측이라는 설정을 확인하나, 쿠리스 주관 카메라로 바뀌었다는 근거는 아니다."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://www.fdtimes.com/2020/05/17/claire-mathon-afc-portrait-of-a-lady-on-fire/",
+            "label": "클레르 마통 촬영감독 인터뷰",
+            "anchor": "Film and Digital Times, 얼굴 촬영·조명 테스트",
+            "verifiedClaim": "얼굴의 색조와 부드러운 표면을 유지하는 조명·렌즈 테스트를 구체화한다. 정면/측면을 교대하는 각도별 숏 근거는 아니다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|1998|마스터 키튼",
+    "providerId": "tmdb:tv:34674",
+    "seedIndex": 213,
+    "rows": [
+      {
+        "row": 416,
+        "source": "ANIME|1998|마스터 키튼",
+        "sourceId": "tmdb:tv:34674",
+        "oldTarget": "ANIME|2023|플루토",
+        "oldTargetId": "catalog:anime:플루토:2023",
+        "oldReason": "프레임 안의 배치 · 〈마스터 키튼〉: 사물 단서의 근접 그림과 인물 반응을 교차 제시. 〈플루토〉: 근접한 기계 부품과 인물 얼굴을 맞붙이는 화면.",
+        "firstGrade": "unverified",
+        "independentGrade": null,
+        "oldPairId": "532feb56603515ef",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 1,
+            "digest": "0e34864b972c7ea8c6a6f6e9262ecbdb4f36d96dd083ecb9249f2f84025e9f69",
+            "ids": [
+              [
+                "wikipedia:153866",
+                "TV|2001|HERO (드라마)"
+              ]
+            ]
+          },
+          "story": {
+            "count": 0,
+            "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "ids": []
+          },
+          "mood": {
+            "count": 0,
+            "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "ids": []
+          },
+          "idea": {
+            "count": 1,
+            "digest": "d237c08975dcd09e1e4aa74dc3e453a9cbdbdb0bb149f938c45d354be06381e9",
+            "ids": [
+              [
+                "wikidata:Q6579725",
+                "MANGA|2008|바라카몬"
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "7359ca3d8457967dcd80d35bba2874e210fcd62afb82f53a41a103a68f7d47af",
+            "ids": [
+              [
+                "catalog:anime:플루토:2023",
+                "ANIME|2023|플루토"
+              ],
+              [
+                "fallback:film:her",
+                "FILM|2013|Her"
+              ],
+              [
+                "static:game:SIGNALIS",
+                "GAME|2022|SIGNALIS"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "93b7e18c34b6f4954e2b0c268d71484b8ce1a29652e53af91eb96c787705d409",
+            "ids": [
+              [
+                "catalog:book:시간을달리는소녀:series",
+                "BOOK|1967|시간을 달리는 소녀"
+              ],
+              [
+                "tmdb:movie:77",
+                "FILM|2000|메멘토"
+              ],
+              [
+                "catalog:manga:불새:series",
+                "MANGA|1954|불새"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "ANIME|2023|플루토",
+            "catalog:anime:플루토:2023",
+            "프레임 안의 배치 · 〈마스터 키튼〉: 사물 단서의 근접 그림과 인물 반응을 교차 제시. 〈플루토〉: 근접한 기계 부품과 인물 얼굴을 맞붙이는 화면.",
+            null
+          ],
+          [
+            "FILM|2013|Her",
+            "fallback:film:her",
+            "프레임 안의 배치 · 〈마스터 키튼〉: 사물 단서의 근접 그림과 인물 반응을 교차 제시. 〈Her〉: 군중의 도시에서 주인공 얼굴만 가까이 남기는 구도.",
+            null
+          ],
+          [
+            "GAME|2022|SIGNALIS",
+            "static:game:SIGNALIS",
+            "프레임 안의 배치 · 〈마스터 키튼〉: 사물 단서의 근접 그림과 인물 반응을 교차 제시. 〈SIGNALIS〉: 강렬한 단색 바탕 위에 굵은 문자를 배치한 삽입 화면.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://madhouse.co.jp/works/tv_masterkeaton/",
+            "label": "Madhouse",
+            "anchor": "MASTERキートン / 작품정보 1998.10",
+            "verifiedClaim": "1998년 애니판 제작 정보. 추리 단서와 반응 숏의 편집 순서 근거는 미확보."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://www.gigazine.net/gsc_news/en/20231026-pluto-naoki-urasawa-interview",
+            "label": "우라사와 나오키 인터뷰",
+            "anchor": "GIGAZINE, 2023 애니판의 제작 설명",
+            "verifiedClaim": "방의 생김새와 캐릭터 몸의 인상을 작가가 피드백하고 과도한 CG 인상을 피하려 했다는 설명. 특정 기계 부품 숏을 증명하지 않음."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|2010|아마가미 SS",
+    "providerId": "tmdb:tv:52083",
+    "seedIndex": 214,
+    "rows": [
+      {
+        "row": 419,
+        "source": "ANIME|2010|아마가미 SS",
+        "sourceId": "tmdb:tv:52083",
+        "oldTarget": "ANIME|2011|슈타인즈 게이트",
+        "oldTargetId": "catalog:anime:슈타인즈게이트:2011",
+        "oldReason": "이미지의 반복 · 〈아마가미 SS〉: 학교와 거리의 동일한 장소가 다른 이야기에서 되풀이. 〈슈타인즈 게이트〉: 같은 실험실 배치와 거리 풍경이 여러 번 되풀이됨.",
+        "firstGrade": "partial",
+        "independentGrade": null,
+        "oldPairId": "c2a0faee410536f0",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 1,
+            "digest": "00036872d0fea6a988710fc398465ef6731290988f40a34bffec6e468e710901",
+            "ids": [
+              [
+                "tmdb:movie:31005",
+                "FILM|2002|문라이트 마일"
+              ]
+            ]
+          },
+          "story": {
+            "count": 3,
+            "digest": "971e065226415313e7ff76168b415555deee25796dd268ac71c9d3ef2035f0ff",
+            "ids": [
+              [
+                "tmdb:movie:14069",
+                "ANIME|2006|시간을 달리는 소녀"
+              ],
+              [
+                "catalog:anime:마법소녀마도카마기카:2011",
+                "ANIME|2011|마법소녀 마도카 마기카"
+              ],
+              [
+                "tmdb:movie:4960",
+                "FILM|2008|시네도키, 뉴욕"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 2,
+            "digest": "6cdb1cb64cf69f615b51219c7dad00bbe70db89a76bf75df2f4e12ed3463f0f1",
+            "ids": [
+              [
+                "tmdb:movie:647325",
+                "FILM|2020|해리가 샘을 만났을 때"
+              ],
+              [
+                "tmdb:movie:83666",
+                "FILM|2012|문라이즈 킹덤"
+              ]
+            ]
+          },
+          "idea": {
+            "count": 0,
+            "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "ids": []
+          },
+          "visual": {
+            "count": 3,
+            "digest": "757c08ef2ea67c6c03ab11930c171cd85100764e9791910074662bde33f64d86",
+            "ids": [
+              [
+                "catalog:anime:슈타인즈게이트:2011",
+                "ANIME|2011|슈타인즈 게이트"
+              ],
+              [
+                "catalog:manga:20세기소년:series",
+                "MANGA|1999|20세기 소년"
+              ],
+              [
+                "tmdb:movie:458723",
+                "FILM|2019|어스"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "b46a2cf1081b2919ccb22fc42915bb19eeb47dc20ef7121e9d96d76ebbe857b0",
+            "ids": [
+              [
+                "catalog:book:노르웨이의숲:series",
+                "BOOK|1987|노르웨이의 숲"
+              ],
+              [
+                "catalog:film:패스트라이브즈:2023",
+                "FILM|2023|패스트 라이브즈"
+              ],
+              [
+                "catalog:manga:배가본드:series",
+                "MANGA|1998|배가본드"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "ANIME|2011|슈타인즈 게이트",
+            "catalog:anime:슈타인즈게이트:2011",
+            "이미지의 반복 · 〈아마가미 SS〉: 학교와 거리의 동일한 장소가 다른 이야기에서 되풀이. 〈슈타인즈 게이트〉: 같은 실험실 배치와 거리 풍경이 여러 번 되풀이됨.",
+            null
+          ],
+          [
+            "MANGA|1999|20세기 소년",
+            "catalog:manga:20세기소년:series",
+            "이미지의 반복 · 〈아마가미 SS〉: 학교와 거리의 동일한 장소가 다른 이야기에서 되풀이. 〈20세기 소년〉: 같은 상징 문양이 여러 시간대의 그림에 반복 등장.",
+            null
+          ],
+          [
+            "FILM|2019|어스",
+            "tmdb:movie:458723",
+            "이미지의 반복 · 〈아마가미 SS〉: 학교와 거리의 동일한 장소가 다른 이야기에서 되풀이. 〈어스〉: 거울처럼 반복되는 짝의 움직임.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://www.tbs.co.jp/anime/amagami/goods/disc_1.html",
+            "label": "TBS",
+            "anchor": "블루레이 안내 2010 1기와 2012 2기 구분",
+            "verifiedClaim": "1기가 각 히로인을 따라가는 옴니버스임을 확인. 같은 화면 재사용의 증거는 아님."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?partId=10693001&workId=10693",
+            "label": "d Anime Store",
+            "anchor": "STEINS;GATE 1화 소개",
+            "verifiedClaim": "아키하바라 연구소, 과거에 보내는 메일을 확인. 시간 반복 설정과 동일 레이아웃의 재촬영은 다르다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|1979|도라에몽",
+    "providerId": "tmdb:tv:57911",
+    "seedIndex": 216,
+    "rows": [
+      {
+        "row": 425,
+        "source": "ANIME|1979|도라에몽",
+        "sourceId": "tmdb:tv:57911",
+        "oldTarget": "ANIME|2011|마법소녀 마도카 마기카",
+        "oldTargetId": "catalog:anime:마법소녀마도카마기카:2011",
+        "oldReason": "선과 형태의 움직임 · 〈도라에몽〉: 둥근 인물 윤곽과 단순한 기하학적 도구 형태. 〈마법소녀 마도카 마기카〉: 일상 캐릭터의 매끈한 선과 결계의 불규칙한 윤곽 대비.",
+        "firstGrade": "unverified",
+        "independentGrade": null,
+        "oldPairId": "4c26701172385f58",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 1,
+            "digest": "f118ab064a7e2721ede1bf73ffb75e800659f0a1cf9b81031494269a967ff463",
+            "ids": [
+              [
+                "tmdb:movie:37165",
+                "FILM|1998|트루먼 쇼"
+              ]
+            ]
+          },
+          "story": {
+            "count": 1,
+            "digest": "42e2587b18ec4d7e7d4f49a888619f14b40174e3d089136cacbf004b862d2754",
+            "ids": [
+              [
+                "fallback:film:eternal-sunshine",
+                "FILM|2004|이터널 선샤인"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 3,
+            "digest": "7083dd246b2b3651b3d7a118eb69697b77070904a2b62bfa57d4a59ff09551c0",
+            "ids": [
+              [
+                "tmdb:tv:129924",
+                "TV|2014|Secrets from the Sky"
+              ],
+              [
+                "catalog:anime:충사:2005",
+                "ANIME|2005|충사"
+              ],
+              [
+                "tmdb:movie:711485",
+                "FILM|2012|더 라이프 오브 트리"
+              ]
+            ]
+          },
+          "idea": {
+            "count": 3,
+            "digest": "2582245f532899735fb08f053cc77a9e486d1fef5da2d6b278605cf0c1b7e091",
+            "ids": [
+              [
+                "fallback:book:klara-and-the-sun",
+                "BOOK|2021|클라라와 태양"
+              ],
+              [
+                "catalog:film:블레이드러너:1982",
+                "FILM|1982|블레이드 러너"
+              ],
+              [
+                "catalog:book:프랑켄슈타인:series",
+                "BOOK|1818|프랑켄슈타인"
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "7035c29c13118adcd5d469fb87ccdac227a8b2b405bdfb23cf21b3d3322df647",
+            "ids": [
+              [
+                "catalog:anime:마법소녀마도카마기카:2011",
+                "ANIME|2011|마법소녀 마도카 마기카"
+              ],
+              [
+                "catalog:manga:플루토:series",
+                "MANGA|2003|플루토"
+              ],
+              [
+                "fallback:film:parasite",
+                "FILM|2019|기생충"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "77169fb4ef351f3c38fde02f60542b7a1f8df799e3f88e186e46bf46bbbee778",
+            "ids": [
+              [
+                "catalog:book:안드로이드는전기양의꿈을꾸는가:series",
+                "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?"
+              ],
+              [
+                "catalog:film:에브리씽에브리웨어올앳원스:2022",
+                "FILM|2022|에브리씽 에브리웨어 올 앳 원스"
+              ],
+              [
+                "catalog:manga:바람계곡의나우시카:series",
+                "MANGA|1982|바람계곡의 나우시카"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "ANIME|2011|마법소녀 마도카 마기카",
+            "catalog:anime:마법소녀마도카마기카:2011",
+            "선과 형태의 움직임 · 〈도라에몽〉: 둥근 인물 윤곽과 단순한 기하학적 도구 형태. 〈마법소녀 마도카 마기카〉: 일상 캐릭터의 매끈한 선과 결계의 불규칙한 윤곽 대비.",
+            null
+          ],
+          [
+            "MANGA|2003|플루토",
+            "catalog:manga:플루토:series",
+            "선과 형태의 움직임 · 〈도라에몽〉: 둥근 인물 윤곽과 단순한 기하학적 도구 형태. 〈플루토〉: 기계 부품의 정밀한 윤곽과 사실적인 얼굴 묘사.",
+            null
+          ],
+          [
+            "FILM|2019|기생충",
+            "fallback:film:parasite",
+            "공간을 나누는 방식 · 〈도라에몽〉: 반복 등장하는 방과 골목을 간결한 배경으로 그린 구성. 〈기생충〉: 반지하와 저택을 잇는 계단과 높낮이의 반복.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://post.tv-asahi.co.jp/post-82543/",
+            "label": "TV아사히",
+            "anchor": "1979년 방영 1화와 2019년 리메이크 대조",
+            "verifiedClaim": "초대 방영작을 특정한다. 리메이크 도판을 옛 TV판의 작화 증거로 쓰지 않았다."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://note.com/madoka_magica/n/na9738d2c8ac5?hl=en",
+            "label": "제작진 Gekidan Inu Curry",
+            "anchor": "2011 공식 가이드 인터뷰 재록, 마녀와 결계 디자인",
+            "verifiedClaim": "읽히지 않도록 만든 문자 무늬와 일상 세계와 구분되는 마녀 공간 디자인을 설명."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|2005|신 도라에몽",
+    "providerId": "tmdb:tv:65733",
+    "seedIndex": 218,
+    "rows": [
+      {
+        "row": 428,
+        "source": "ANIME|2005|신 도라에몽",
+        "sourceId": "tmdb:tv:65733",
+        "oldTarget": "MANGA|2003|플루토",
+        "oldTargetId": "catalog:manga:플루토:series",
+        "oldReason": "선과 형태의 움직임 · 〈신 도라에몽〉: 원작의 둥근 인물 비례를 매끈한 윤곽선으로 그린 화면. 〈플루토〉: 기계 부품의 정밀한 윤곽과 사실적인 얼굴 묘사.",
+        "firstGrade": "partial",
+        "independentGrade": null,
+        "oldPairId": "f1efe28c7d1357c7",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 1,
+            "digest": "c2523da51857b8c34d933324b5de553c5c596d2079df4b00f59154c8f09883f5",
+            "ids": [
+              [
+                "tmdb:movie:508442",
+                "FILM|2020|소울"
+              ]
+            ]
+          },
+          "story": {
+            "count": 3,
+            "digest": "f86355fe81fdf0d832f7cd5d04a34b3444aeaa49680c6257f185f731c10c84ef",
+            "ids": [
+              [
+                "wikidata:Q24040912",
+                "TV|1972|시간을 달리는 소녀 (드라마)"
+              ],
+              [
+                "tmdb:movie:14003",
+                "ANIME|2005|강철의 연금술사: 샴발라를 정복하는 자"
+              ],
+              [
+                "tmdb:tv:61459",
+                "ANIME|2014|기생수"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 3,
+            "digest": "829a3bb09ad171e1ead32771656f638c450941f4774d93bb27c36ad304c5b1b5",
+            "ids": [
+              [
+                "tmdb:movie:458723",
+                "FILM|2019|어스"
+              ],
+              [
+                "anilist:10588",
+                "ANIME|2011|Persona 4 the Animation"
+              ],
+              [
+                "catalog:anime:센과치히로의행방불명:2001",
+                "ANIME|2001|센과 치히로의 행방불명"
+              ]
+            ]
+          },
+          "idea": {
+            "count": 3,
+            "digest": "dfa9b2160ffc77e0c3f9c97ef189482118a0f98a9dec5068af7760cd3e322a77",
+            "ids": [
+              [
+                "catalog:book:프랑켄슈타인:series",
+                "BOOK|1818|프랑켄슈타인"
+              ],
+              [
+                "fallback:book:klara-and-the-sun",
+                "BOOK|2021|클라라와 태양"
+              ],
+              [
+                "catalog:film:블레이드러너:1982",
+                "FILM|1982|블레이드 러너"
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "20cac0df98a41aaec009546d607b618910bb6ed8ddc182ddabc36f4479887854",
+            "ids": [
+              [
+                "catalog:manga:플루토:series",
+                "MANGA|2003|플루토"
+              ],
+              [
+                "anilist:6675",
+                "ANIME|2009|레드라인"
+              ],
+              [
+                "catalog:manga:nana:series",
+                "MANGA|2000|NANA"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "63f41f797e59cea24f8e6d3f28b94ca955b6ce6a340643ba53a494fded3fedd7",
+            "ids": [
+              [
+                "tmdb:movie:14784",
+                "FILM|2006|더 폴"
+              ],
+              [
+                "tmdb:movie:49047",
+                "FILM|2013|그래비티"
+              ],
+              [
+                "tmdb:tv:246386",
+                "TV|2025|올 허 폴트: 그날의 책임"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "MANGA|2003|플루토",
+            "catalog:manga:플루토:series",
+            "선과 형태의 움직임 · 〈신 도라에몽〉: 원작의 둥근 인물 비례를 매끈한 윤곽선으로 그린 화면. 〈플루토〉: 기계 부품의 정밀한 윤곽과 사실적인 얼굴 묘사.",
+            null
+          ],
+          [
+            "ANIME|2009|레드라인",
+            "anilist:6675",
+            "선과 형태의 움직임 · 〈신 도라에몽〉: 원작의 둥근 인물 비례를 매끈한 윤곽선으로 그린 화면. 〈레드라인〉: 손으로 그린 굵은 외곽선과 과장된 원근감.",
+            null
+          ],
+          [
+            "MANGA|2000|NANA",
+            "catalog:manga:nana:series",
+            "선과 형태의 움직임 · 〈신 도라에몽〉: 원작의 둥근 인물 비례를 매끈한 윤곽선으로 그린 화면. 〈NANA〉: 가늘고 긴 인체 비례와 세밀한 의상 외곽선.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://www.tv-asahi.co.jp/hai/backnumber/0684/",
+            "label": "TV아사히 · 제작 소개",
+            "anchor": "1979 시작판과 2005 성우·제작 전환",
+            "verifiedClaim": "2005년 이후의 시리즈를 구판과 구별. 원작의 비례를 그대로 옮겼다는 비교는 미검증."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://www.jef.or.jp/journal/pdf/C-6_0701.pdf#page=1",
+            "label": "원작 표지 도판 · Japan Spotlight",
+            "anchor": "p.18, ©Urasawa/Studio Nuts·Tezuka·Nagasaki, 001 표지",
+            "verifiedClaim": "게지히트의 사람 같은 얼굴 클로즈업. 눈·손의 연속 칸이나 침묵의 지속은 표지가 증명하지 않는다."
+          },
+          {
+            "url": "https://jpellegrino.com/teaching/ENGL5570/Spring2022/The%20English%20Major%27s%20Cheat%20Sheet%20for%20Reading%20Comics%20and%20Graphic%20Novels.pdf#page=66",
+            "label": "원작 만화 도판 · Reading Comics and Graphic Novels",
+            "anchor": "p.66 두 얼굴이 교차하는 페이지",
+            "verifiedClaim": "눈썹을 찌푸린 인간형 얼굴과 부속으로 된 기계 얼굴이 마주 본 뒤 더 좁아진 양쪽 얼굴을 이어 붙인다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|2017|블레이드 러너: 블랙 아웃 2022",
+    "providerId": "tmdb:movie:475946",
+    "seedIndex": 230,
+    "rows": [
+      {
+        "row": 454,
+        "source": "ANIME|2017|블레이드 러너: 블랙 아웃 2022",
+        "sourceId": "tmdb:movie:475946",
+        "oldTarget": "MANGA|2000|NANA",
+        "oldTargetId": "catalog:manga:nana:series",
+        "oldReason": "선과 형태의 움직임 · 〈블레이드 러너: 블랙 아웃 2022〉: 검은 윤곽과 과장된 움직임이 두드러지는 손그림 애니메이션. 〈NANA〉: 가늘고 긴 인체 비례와 세밀한 의상 외곽선.",
+        "firstGrade": "unverified",
+        "independentGrade": null,
+        "oldPairId": "199df41e345465a2",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 1,
+            "digest": "455661fa9ead4f78034b1b39a8e5ffeb8ce37c27a96bdc368c35bd909d688e5b",
+            "ids": [
+              [
+                "catalog:manga:플루토:series",
+                "MANGA|2003|플루토"
+              ]
+            ]
+          },
+          "story": {
+            "count": 3,
+            "digest": "fb171bf711e05d89c7613ecd1f178d0c5a1e376f8d74568adfbbac634881e837",
+            "ids": [
+              [
+                "tmdb:movie:539745",
+                "FILM|2026|동물농장"
+              ],
+              [
+                "tmdb:movie:19738",
+                "ANIME|1999|소녀혁명 우테나 - Adolescence 묵시록"
+              ],
+              [
+                "tmdb:movie:28850",
+                "FILM|1983|엔드게임"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 2,
+            "digest": "bb62e146c70733651ba5b3099789ec222e5ab1a8621637980de1de4a21fe1c29",
+            "ids": [
+              [
+                "catalog:manga:불새:series",
+                "MANGA|1954|불새"
+              ],
+              [
+                "anilist:21248",
+                "ANIME|2016|PERSONA 3 THE MOVIE: #4 Winter of Rebirth"
+              ]
+            ]
+          },
+          "idea": {
+            "count": 3,
+            "digest": "67fddc8f608f3b3c7043d74a7ca2f602507935533db0c042af1ebd806c2b0577",
+            "ids": [
+              [
+                "tmdb:movie:335984",
+                "FILM|2017|블레이드 러너 2049"
+              ],
+              [
+                "openlibrary:/works/OL18705346W",
+                "BOOK|2010|Tokyo cyberpunk"
+              ],
+              [
+                "openlibrary:/works/OL20173378W",
+                "MANGA|2018|The Ghost in the Shell"
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "1266d0f6a6c3ebea9c655d0c16cfe28d3be769b849c23aa5e1ef43bd9a5f005a",
+            "ids": [
+              [
+                "catalog:manga:nana:series",
+                "MANGA|2000|NANA"
+              ],
+              [
+                "catalog:film:판의미로:2006",
+                "FILM|2006|판의 미로"
+              ],
+              [
+                "anilist:6675",
+                "ANIME|2009|레드라인"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "0b3a07c10eb375cd2a098f00aaf41e07a8d7a8e929330eb3ae4abffa8b5ed992",
+            "ids": [
+              [
+                "catalog:film:블레이드러너:1982",
+                "FILM|1982|블레이드 러너"
+              ],
+              [
+                "fallback:manga:parasite",
+                "MANGA|1988|기생수"
+              ],
+              [
+                "catalog:book:안드로이드는전기양의꿈을꾸는가:series",
+                "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "MANGA|2000|NANA",
+            "catalog:manga:nana:series",
+            "선과 형태의 움직임 · 〈블레이드 러너: 블랙 아웃 2022〉: 검은 윤곽과 과장된 움직임이 두드러지는 손그림 애니메이션. 〈NANA〉: 가늘고 긴 인체 비례와 세밀한 의상 외곽선.",
+            null
+          ],
+          [
+            "FILM|2006|판의 미로",
+            "catalog:film:판의미로:2006",
+            "색의 대비 · 〈블레이드 러너: 블랙 아웃 2022〉: 밤의 청색 계열과 밝게 번지는 도시 조명. 〈판의 미로〉: 차가운 청색의 현실 공간과 따뜻한 황금빛 환상 공간.",
+            null
+          ],
+          [
+            "ANIME|2009|레드라인",
+            "anilist:6675",
+            "선과 형태의 움직임 · 〈블레이드 러너: 블랙 아웃 2022〉: 검은 윤곽과 과장된 움직임이 두드러지는 손그림 애니메이션. 〈레드라인〉: 손으로 그린 굵은 외곽선과 과장된 원근감.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://www.crunchyroll.com/ko/series/GR09Z7W7R/blade-runner-black-out-2022",
+            "label": "Crunchyroll · 단편 배급",
+            "anchor": "블랙아웃 2022, 와타나베 신이치로의 2017년 단편",
+            "verifiedClaim": "2049의 프롤로그 판본임을 확인. 전체 선색이나 몸의 과장 운동을 설명하지 않는다."
+          },
+          {
+            "url": "https://www.animatetimes.com/news/details.php?id=1508554306",
+            "label": "와타나베 신이치로 감독 인터뷰",
+            "anchor": "트릭시의 액션과 이전 실사에 대한 대담",
+            "verifiedClaim": "2017 단편의 연출과 등장인물의 움직임을 다룬다. 모든 작화의 검은 윤곽이 NANA 의상선과 같은 역할이라고 말한 자료는 아니다."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://www.viviennewestwood.com/en-fr/westwood-world/news-and-projects/vivienne-westwood-x-nana---in-conversation-with-ai-yazawa/",
+            "label": "작가 야자와 아이 인터뷰",
+            "anchor": "NANA 원작에서 사용한 의상과 무음 매체에 관한 답변",
+            "verifiedClaim": "자기 옷을 원작의 참조로 삼아 패션으로 음악을 표현했다. 새 협업 일러스트의 구도를 연재 원고의 칸 구성과 혼동하지 않았다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|2012|마법소녀 마도카☆마기카 [후편] 영원의 이야기",
+    "providerId": "tmdb:movie:152044",
+    "seedIndex": 283,
+    "rows": [
+      {
+        "row": 517,
+        "source": "ANIME|2012|마법소녀 마도카☆마기카 [후편] 영원의 이야기",
+        "sourceId": "tmdb:movie:152044",
+        "oldTarget": "ANIME|2006|시간을 달리는 소녀",
+        "oldTargetId": "tmdb:movie:14069",
+        "oldReason": "색의 대비 · 〈마법소녀 마도카☆마기카 [후편] 영원의 이야기〉: 강렬한 분홍빛 이미지와 어두운 추상 공간의 색 대비. 〈시간을 달리는 소녀〉: 여름의 푸른 하늘과 선명한 녹색.",
+        "firstGrade": "unverified",
+        "independentGrade": null,
+        "oldPairId": "f94f46ed18bf4a4d",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 1,
+            "digest": "1ae1787106dfea7a092c244d80062e8b3555aa496174bb3a163c4ad5ecf9d2ce",
+            "ids": [
+              [
+                "fallback:film:eternal-sunshine",
+                "FILM|2004|이터널 선샤인"
+              ]
+            ]
+          },
+          "story": {
+            "count": 0,
+            "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "ids": []
+          },
+          "mood": {
+            "count": 0,
+            "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "ids": []
+          },
+          "idea": {
+            "count": 3,
+            "digest": "3006e4b2b01cf06170512bc760daa9456b66127385f54f5fbb8517af61cce771",
+            "ids": [
+              [
+                "tmdb:movie:83666",
+                "FILM|2012|문라이즈 킹덤"
+              ],
+              [
+                "googlebooks:CV2WEQAAQBAJ",
+                "BOOK|2025|AI 돌봄 윤리"
+              ],
+              [
+                "wikipedia:358135",
+                "MANGA|1970|도라에몽"
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "0942b8c099354839046124d2a5422613e364bdddd5b2c41769f5a8f240cda9c0",
+            "ids": [
+              [
+                "tmdb:movie:14069",
+                "ANIME|2006|시간을 달리는 소녀"
+              ],
+              [
+                "catalog:manga:배가본드:series",
+                "MANGA|1998|배가본드"
+              ],
+              [
+                "catalog:film:판의미로:2006",
+                "FILM|2006|판의 미로"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "4c9e69314b96c4c440265405c07a3171c23cd627287b2faf4ae62e51ce59a679",
+            "ids": [
+              [
+                "catalog:film:동경이야기:1953",
+                "FILM|1953|동경 이야기"
+              ],
+              [
+                "googlebooks:pCJEDwAAQBAJ",
+                "BOOK|2017|저스트 더 투 오브 어스"
+              ],
+              [
+                "catalog:anime:소녀혁명우테나:1997",
+                "ANIME|1997|소녀혁명 우테나"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "ANIME|2006|시간을 달리는 소녀",
+            "tmdb:movie:14069",
+            "색의 대비 · 〈마법소녀 마도카☆마기카 [후편] 영원의 이야기〉: 강렬한 분홍빛 이미지와 어두운 추상 공간의 색 대비. 〈시간을 달리는 소녀〉: 여름의 푸른 하늘과 선명한 녹색.",
+            null
+          ],
+          [
+            "MANGA|1998|배가본드",
+            "catalog:manga:배가본드:series",
+            "화면과 지면의 질감 · 〈마법소녀 마도카☆마기카 [후편] 영원의 이야기〉: 종이 조각과 패턴을 합성한 결계 그림. 〈배가본드〉: 거친 먹선과 비워 둔 흰 종이 표면의 대비.",
+            null
+          ],
+          [
+            "FILM|2006|판의 미로",
+            "catalog:film:판의미로:2006",
+            "색의 대비 · 〈마법소녀 마도카☆마기카 [후편] 영원의 이야기〉: 강렬한 분홍빛 이미지와 어두운 추상 공간의 색 대비. 〈판의 미로〉: 차가운 청색의 현실 공간과 따뜻한 황금빛 환상 공간.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://www.wowow.co.jp/detail/105730",
+            "label": "WOWOW",
+            "anchor": "후편 영화 해설",
+            "verifiedClaim": "TV의 재편집 영화 후편과 호무라의 이야기를 명시. 분홍/검정 조색에 대한 기술 근거는 아님."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://www.awn.com/animationworld/girl-who-leapt-through-time-interview-director-mamoru-hosoda",
+            "label": "호소다 마모루 인터뷰 / AWN",
+            "anchor": "감독 인터뷰, 같은 사건의 재경험",
+            "verifiedClaim": "소녀가 같은 여름을 되짚는 구조가 확인되지만 특정 장소의 녹색과 청색 선별 근거는 아니다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|2002|공각기동대 STAND ALONE COMPLEX",
+    "providerId": "tmdb:tv:1095",
+    "seedIndex": 317,
+    "rows": [
+      {
+        "row": 544,
+        "source": "ANIME|2002|공각기동대 STAND ALONE COMPLEX",
+        "sourceId": "tmdb:tv:1095",
+        "oldTarget": "GAME|2022|SIGNALIS",
+        "oldTargetId": "static:game:SIGNALIS",
+        "oldReason": "공간을 나누는 방식 · 〈공각기동대 STAND ALONE COMPLEX〉: 도시의 고층 구조물과 실내 작전 공간을 정밀한 직선으로 배열. 〈SIGNALIS〉: 반복해 오가는 방을 좁은 복도로 연결한 지도 구조.",
+        "firstGrade": "unverified",
+        "independentGrade": null,
+        "oldPairId": "ba73046f5ae27ae2",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 3,
+            "digest": "fcfbe3da2e6b84f5fc654cc801c58239f111b90ff3729092357b677cab79dcca",
+            "ids": [
+              [
+                "catalog:film:살인의추억:2003",
+                "FILM|2003|살인의 추억"
+              ],
+              [
+                "tmdb:movie:397014",
+                "FILM|2016|빙하: 살인의 추억"
+              ],
+              [
+                "tmdb:movie:314365",
+                "FILM|2015|스포트라이트"
+              ]
+            ]
+          },
+          "story": {
+            "count": 3,
+            "digest": "a0c92846660500e2d523f7c87e2e417542b63f0d4be10541c37cb8901c5d5706",
+            "ids": [
+              [
+                "googlebooks:00bqygAACAAJ",
+                "MANGA|2011|Ghost in the shell. Stand alone complex"
+              ],
+              [
+                "catalog:manga:20세기소년:series",
+                "MANGA|1999|20세기 소년"
+              ],
+              [
+                "catalog:manga:플루토:series",
+                "MANGA|2003|플루토"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 3,
+            "digest": "b8862f2da5f141cf173991f3910c0b616a502aeaebfe66e670eb236f1b732ff9",
+            "ids": [
+              [
+                "wikidata:Q764897",
+                "ANIME|2006|공각기동대 S.A.C. Solid State Society"
+              ],
+              [
+                "wikipedia:4064062",
+                "ANIME|2026|공각기동대 THE GHOST IN THE SHELL"
+              ],
+              [
+                "tmdb:movie:1303550",
+                "FILM|2024|기생수: 이형기생"
+              ]
+            ]
+          },
+          "idea": {
+            "count": 3,
+            "digest": "9b02016a600be35064ee7155e38a697712ddb2c2b764ac866275efbc852f0dc3",
+            "ids": [
+              [
+                "catalog:book:1984:series",
+                "BOOK|1949|1984"
+              ],
+              [
+                "googlebooks:Eb-fEAAAQBAJ",
+                "MANGA|2022|지. (지구의 운동에 대하여)"
+              ],
+              [
+                "googlebooks:00bqygAACAAJ",
+                "MANGA|2011|Ghost in the shell. Stand alone complex"
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "c989f070c698ea23463817eb7bfd6a2d588f767c512bea077e63fb7c08299a89",
+            "ids": [
+              [
+                "static:game:SIGNALIS",
+                "GAME|2022|SIGNALIS"
+              ],
+              [
+                "catalog:manga:nana:series",
+                "MANGA|2000|NANA"
+              ],
+              [
+                "catalog:film:올드보이:2003",
+                "FILM|2003|올드보이"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "2c1a8ae07e977cc7b10a886482ad16c36b161c3903a64176038c796a7a0b9214",
+            "ids": [
+              [
+                "catalog:book:변신:series",
+                "BOOK|1915|변신"
+              ],
+              [
+                "catalog:film:현기증:1958",
+                "FILM|1958|현기증"
+              ],
+              [
+                "catalog:manga:베르세르크:series",
+                "MANGA|1989|베르세르크"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "GAME|2022|SIGNALIS",
+            "static:game:SIGNALIS",
+            "공간을 나누는 방식 · 〈공각기동대 STAND ALONE COMPLEX〉: 도시의 고층 구조물과 실내 작전 공간을 정밀한 직선으로 배열. 〈SIGNALIS〉: 반복해 오가는 방을 좁은 복도로 연결한 지도 구조.",
+            null
+          ],
+          [
+            "MANGA|2000|NANA",
+            "catalog:manga:nana:series",
+            "선과 형태의 움직임 · 〈공각기동대 STAND ALONE COMPLEX〉: 미래 도시의 상세한 부품과 기계 윤곽을 그린 이미지. 〈NANA〉: 가늘고 긴 인체 비례와 세밀한 의상 외곽선.",
+            null
+          ],
+          [
+            "FILM|2003|올드보이",
+            "catalog:film:올드보이:2003",
+            "공간을 나누는 방식 · 〈공각기동대 STAND ALONE COMPLEX〉: 도시의 고층 구조물과 실내 작전 공간을 정밀한 직선으로 배열. 〈올드보이〉: 좁고 가로로 긴 복도를 무대처럼 펼친 구성.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://theghostintheshell.jp/feature/interview08_2",
+            "label": "공각기동대 공식 감독 인터뷰 #02",
+            "anchor": "2002 SAC의 감독 설명; 단편과 연속 사건 구분",
+            "verifiedClaim": "검색된 기사 본문은 SAC 판본과 제작 설명을 확인하지만 해당 직선 배치 주장 미입증",
+            "scope": "identity"
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+            "label": "rose-engine 공식 보도자료",
+            "anchor": "게임 설명과 공식 페이지의 인용 리뷰",
+            "verifiedClaim": "저폴리·픽셀 미학과 반복 탐색; 페이지에 화면 텍스트와 붉고 검은 공간, 폐쇄 복도에 대한 리뷰가 있으나 정확한 프레임·지도 반복 경로는 미확인",
+            "scope": "form-partial"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|2023|블루 자이언트",
+    "providerId": "tmdb:movie:887870",
+    "seedIndex": 340,
+    "rows": [
+      {
+        "row": 594,
+        "source": "ANIME|2023|블루 자이언트",
+        "sourceId": "tmdb:movie:887870",
+        "oldTarget": "FILM|2014|위플래쉬",
+        "oldTargetId": "tmdb:movie:244786",
+        "oldReason": "편집과 움직임의 박자 · 〈블루 자이언트〉: 재즈 음악에 악기와 손과 얼굴 쇼트를 맞추는 편집. 〈위플래쉬〉: 드럼 타격에 악기와 연주자 쇼트를 맞춰 쪼개는 편집.",
+        "firstGrade": "partial",
+        "independentGrade": null,
+        "oldPairId": "d4ef939ded290392",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 1,
+            "digest": "cc3e1cb8050e6f9e88ab0366752b76dc1e1bd00a0df4da3e3880c1edc1dce4df",
+            "ids": [
+              [
+                "tmdb:movie:78056",
+                "FILM|2011|U2: From the Sky Down"
+              ]
+            ]
+          },
+          "story": {
+            "count": 3,
+            "digest": "4267ecdb3b54b1b55b3479049dcec31d8ac3ba474b59500c8a9e4f2e1c37ba14",
+            "ids": [
+              [
+                "tmdb:movie:376651",
+                "FILM|2015|엔드게임"
+              ],
+              [
+                "anilist:20812",
+                "ANIME|2014|시로바코"
+              ],
+              [
+                "tmdb:tv:76472",
+                "ANIME|1984|유리가면"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 1,
+            "digest": "9751a99aa6aaf03d505466c76d2fafa2835f72db81038dceaa352f82f715494c",
+            "ids": [
+              [
+                "tmdb:movie:407936",
+                "FILM|2016|치하야후루 상편"
+              ]
+            ]
+          },
+          "idea": {
+            "count": 3,
+            "digest": "54d257abe4132e34b7d3f5bfe19dc49bc0d141fe8ef400e7dbfc6ed8a4c118fa",
+            "ids": [
+              [
+                "tmdb:movie:408574",
+                "FILM|2016|치하야후루 하편"
+              ],
+              [
+                "catalog:anime:핑퐁:2014",
+                "ANIME|2014|핑퐁"
+              ],
+              [
+                "anilist:416",
+                "ANIME|1992|붉은 돼지"
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "b4c224cef64eaaf0d8ca3bca31016e2cce99691b8d742780997ca68bcd3cb1dd",
+            "ids": [
+              [
+                "tmdb:movie:244786",
+                "FILM|2014|위플래쉬"
+              ],
+              [
+                "catalog:film:스토커:1979",
+                "FILM|1979|스토커"
+              ],
+              [
+                "anilist:6675",
+                "ANIME|2009|레드라인"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "6b0724e79d89dd719947a5411ad05d2ca62a8f793ac8d53202e9132a99afa492",
+            "ids": [
+              [
+                "tmdb:movie:1095219",
+                "FILM|2011|Everything, Everywhere, All the Time"
+              ],
+              [
+                "catalog:manga:슬램덩크:series",
+                "MANGA|1990|슬램덩크"
+              ],
+              [
+                "tmdb:movie:485114",
+                "FILM|2018|치하야후루 무스비"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "FILM|2014|위플래쉬",
+            "tmdb:movie:244786",
+            "편집과 움직임의 박자 · 〈블루 자이언트〉: 재즈 음악에 악기와 손과 얼굴 쇼트를 맞추는 편집. 〈위플래쉬〉: 드럼 타격에 악기와 연주자 쇼트를 맞춰 쪼개는 편집.",
+            null
+          ],
+          [
+            "FILM|1979|스토커",
+            "catalog:film:스토커:1979",
+            "편집과 움직임의 박자 · 〈블루 자이언트〉: 재즈 음악에 악기와 손과 얼굴 쇼트를 맞추는 편집. 〈스토커〉: 인물이 자리를 떠날 때까지 공간에 오래 머무르는 쇼트.",
+            null
+          ],
+          [
+            "ANIME|2009|레드라인",
+            "anilist:6675",
+            "선과 형태의 움직임 · 〈블루 자이언트〉: 손그림 일상 장면에 3D 연주 동작과 그래픽 효과를 결합. 〈레드라인〉: 손으로 그린 굵은 외곽선과 과장된 원근감.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://bluegiant-movie.jp/productionnote.html",
+            "label": "BLUE GIANT 공식 프로덕션 노트",
+            "anchor": "라이브 장면 제작 #15–17",
+            "verifiedClaim": "악곡 녹음 때 촬영한 참고영상, 음악가 동작 캡처 및 컷별 표현 선택을 확인했다. 특정 비트마다 손→얼굴 커트를 붙인다는 규칙은 별개다."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://mande.net/btl/awards/contender-portfolios/the-heartbeat-of-whiplash/",
+            "label": "Whiplash 제작진 인터뷰, The Heartbeat of Whiplash",
+            "anchor": "편집 속도와 음악 싱크, Cross 및 Hurwitz",
+            "verifiedClaim": "드러머가 편집한 듯 빠르고 정확한 커팅을 목표로 삼고 컷에 오버더빙·드럼 타격을 맞췄다고 설명한다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|2021|오드 택시",
+    "providerId": "tmdb:tv:116727",
+    "seedIndex": 353,
+    "rows": [
+      {
+        "row": 628,
+        "source": "ANIME|2021|오드 택시",
+        "sourceId": "tmdb:tv:116727",
+        "oldTarget": "MANGA|1999|20세기 소년",
+        "oldTargetId": "catalog:manga:20세기소년:series",
+        "oldReason": "이미지의 반복 · 〈오드 택시〉: 같은 차량 내부에서 다른 조합의 인물 대화를 되풀이. 〈20세기 소년〉: 같은 상징 문양이 여러 시간대의 그림에 반복 등장.",
+        "firstGrade": "partial",
+        "independentGrade": null,
+        "oldPairId": "9e34424c7430bfd9",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 1,
+            "digest": "fefb7d4c6b12efe718fb2289494bacec435425228a1def559c1ec61d60960a21",
+            "ids": [
+              [
+                "catalog:book:눈먼자들의도시:series",
+                "BOOK|1995|눈먼 자들의 도시"
+              ]
+            ]
+          },
+          "story": {
+            "count": 2,
+            "digest": "94cba0de3f289e6e6ca1c26c2c7c4b15d863ac819359926d5d508185ddcca724",
+            "ids": [
+              [
+                "catalog:book:이방인:series",
+                "BOOK|1942|이방인"
+              ],
+              [
+                "tmdb:movie:10152",
+                "FILM|2003|덤 앤 더머: 해리가 로이드를 만났을 때"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 3,
+            "digest": "207761b8931af9fb26b837261d347ebc6fa0fda40509e9899a7bddd717fa0b52",
+            "ids": [
+              [
+                "fallback:film:her",
+                "FILM|2013|Her"
+              ],
+              [
+                "fallback:book:human-disqualification",
+                "BOOK|1948|인간 실격"
+              ],
+              [
+                "tmdb:tv:228498",
+                "TV|2023|바라카몬"
+              ]
+            ]
+          },
+          "idea": {
+            "count": 0,
+            "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "ids": []
+          },
+          "visual": {
+            "count": 3,
+            "digest": "ef769c11442d60bf657595d453837efac37af42d58591cd17f5015a3e99256f4",
+            "ids": [
+              [
+                "catalog:manga:20세기소년:series",
+                "MANGA|1999|20세기 소년"
+              ],
+              [
+                "fallback:manga:fullmetal-alchemist",
+                "MANGA|2001|강철의 연금술사"
+              ],
+              [
+                "tmdb:movie:458723",
+                "FILM|2019|어스"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "a821cc4fb2311e92f4c66c9acae71a41b6cf96fb756b63bd10072ab8f22957a6",
+            "ids": [
+              [
+                "tmdb:movie:10681",
+                "FILM|2008|월-E"
+              ],
+              [
+                "openlibrary:/works/OL7023201W",
+                "BOOK|1909|Personae"
+              ],
+              [
+                "tmdb:tv:208825",
+                "TV|2024|기생수: 더 그레이"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "MANGA|1999|20세기 소년",
+            "catalog:manga:20세기소년:series",
+            "이미지의 반복 · 〈오드 택시〉: 같은 차량 내부에서 다른 조합의 인물 대화를 되풀이. 〈20세기 소년〉: 같은 상징 문양이 여러 시간대의 그림에 반복 등장.",
+            null
+          ],
+          [
+            "MANGA|2001|강철의 연금술사",
+            "fallback:manga:fullmetal-alchemist",
+            "선과 형태의 움직임 · 〈오드 택시〉: 동물 캐릭터를 단순하고 평면적인 외곽선으로 표현. 〈강철의 연금술사〉: 기하학적인 연성진과 둥글고 단순한 인물 외곽선.",
+            null
+          ],
+          [
+            "FILM|2019|어스",
+            "tmdb:movie:458723",
+            "이미지의 반복 · 〈오드 택시〉: 같은 차량 내부에서 다른 조합의 인물 대화를 되풀이. 〈어스〉: 거울처럼 반복되는 짝의 움직임.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://www.bunka.go.jp/j-mediaarts-festival/award/single/oddtaxi/index.html",
+            "label": "일본 문화청 미디어예술제",
+            "anchor": "제25회 수상작 해설 · 13화 TV",
+            "verifiedClaim": "오도카와의 택시에 여러 손님이 탑승하며 대화들이 실종 사건으로 모인다. 키노시타가 동물형 인물을 디자인했다."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://imrc.jp/images/upload/lecture/data/08GIESA_MEINRENKEN_Cologne.pdf#page=10",
+            "label": "국제만화연구센터 · Giesa/Meinrenken 원연구",
+            "anchor": "그림 7 친구 표지·손과 눈의 근접 묘사, 단행본 9권 사례",
+            "verifiedClaim": "어린 시절 만든 손·눈 문양이 이후 여러 매체에 재등장하며 9권에는 눈·손 근접의 상호작용이 있다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|2009|강철의 연금술사 BROTHERHOOD",
+    "providerId": "tmdb:tv:31911",
+    "seedIndex": 354,
+    "rows": [
+      {
+        "row": 631,
+        "source": "ANIME|2009|강철의 연금술사 BROTHERHOOD",
+        "sourceId": "tmdb:tv:31911",
+        "oldTarget": "ANIME|2003|텍스놀라이즈",
+        "oldTargetId": "catalog:anime:텍스놀라이즈:2003",
+        "oldReason": "편집과 움직임의 박자 · 〈강철의 연금술사 BROTHERHOOD〉: 짧게 과장된 인물 개그 그림에서 정교한 움직임으로 전환. 〈텍스놀라이즈〉: 도입부에서 대사를 억제하고 동작과 침묵을 길게 배치.",
+        "firstGrade": "unverified",
+        "independentGrade": null,
+        "oldPairId": "45b81ff26eb5ca4a",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 1,
+            "digest": "dee3d212f09aeac06ff071b944d9ba9750b431458be9441ccf68c28aec479c7d",
+            "ids": [
+              [
+                "tmdb:movie:155",
+                "FILM|2008|다크 나이트"
+              ]
+            ]
+          },
+          "story": {
+            "count": 3,
+            "digest": "03b0a7588e096e739979bbca2ba604cfa6af264458389b3d89f92987ff108096",
+            "ids": [
+              [
+                "catalog:book:소년이온다:series",
+                "BOOK|2014|소년이 온다"
+              ],
+              [
+                "fallback:manga:parasite",
+                "MANGA|1988|기생수"
+              ],
+              [
+                "catalog:anime:보석의나라:2017",
+                "ANIME|2017|보석의 나라"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 3,
+            "digest": "9c60812c99c2ee26d72799099a4ecdfa76eeb79a9c5298aa2ff8e55a378483d8",
+            "ids": [
+              [
+                "tmdb:tv:60806",
+                "ANIME|2014|캡틴 어스"
+              ],
+              [
+                "tmdb:movie:919609",
+                "ANIME|2022|극장판 오드 택시 인 더 우즈"
+              ],
+              [
+                "tmdb:movie:11299",
+                "ANIME|2001|카우보이 비밥: 천국의 문"
+              ]
+            ]
+          },
+          "idea": {
+            "count": 3,
+            "digest": "8e295c00f7487090eeaf55ce06defe2baf7ff5f0359b3ff6f7eee023769899fd",
+            "ids": [
+              [
+                "catalog:book:남아있는나날:series",
+                "BOOK|1989|남아 있는 나날"
+              ],
+              [
+                "tmdb:movie:10681",
+                "FILM|2008|월-E"
+              ],
+              [
+                "tmdb:movie:595",
+                "FILM|1962|앵무새 죽이기"
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "0915b63b123d59521be9c5fde6145658bc08d28397c384b1bd11b10c454e6e85",
+            "ids": [
+              [
+                "catalog:anime:텍스놀라이즈:2003",
+                "ANIME|2003|텍스놀라이즈"
+              ],
+              [
+                "catalog:film:동경이야기:1953",
+                "FILM|1953|동경 이야기"
+              ],
+              [
+                "catalog:manga:도박묵시록카이지:series",
+                "MANGA|1996|도박묵시록 카이지"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "f7a2dc24ac9362a125b6836f4a6dc3dfc5b02bd9f3e964ea97693b0ce99c8d53",
+            "ids": [
+              [
+                "googlebooks:Eb-fEAAAQBAJ",
+                "MANGA|2022|지. (지구의 운동에 대하여)"
+              ],
+              [
+                "tmdb:movie:397014",
+                "FILM|2016|빙하: 살인의 추억"
+              ],
+              [
+                "wikipedia:153866",
+                "TV|2001|HERO (드라마)"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "ANIME|2003|텍스놀라이즈",
+            "catalog:anime:텍스놀라이즈:2003",
+            "편집과 움직임의 박자 · 〈강철의 연금술사 BROTHERHOOD〉: 짧게 과장된 인물 개그 그림에서 정교한 움직임으로 전환. 〈텍스놀라이즈〉: 도입부에서 대사를 억제하고 동작과 침묵을 길게 배치.",
+            null
+          ],
+          [
+            "FILM|1953|동경 이야기",
+            "catalog:film:동경이야기:1953",
+            "편집과 움직임의 박자 · 〈강철의 연금술사 BROTHERHOOD〉: 짧게 과장된 인물 개그 그림에서 정교한 움직임으로 전환. 〈동경 이야기〉: 인물 대화 사이에 빈 마을 풍경을 끼우는 편집.",
+            null
+          ],
+          [
+            "MANGA|1996|도박묵시록 카이지",
+            "catalog:manga:도박묵시록카이지:series",
+            "선과 형태의 움직임 · 〈강철의 연금술사 BROTHERHOOD〉: 연성진의 기하학적 선이 움직이며 빛나는 화면. 〈도박묵시록 카이지〉: 극단적으로 길어진 얼굴 윤곽과 뾰족한 선.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://www.hagaren.jp/about/story.html",
+            "label": "제작위원회",
+            "anchor": "FULLMETAL ALCHEMIST STORY",
+            "verifiedClaim": "제5연구소 등 해당 2009판 에피소드 줄거리. 데포르메에서 세밀한 동작으로 전환하는 컷의 속도 근거가 아니다."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://www.b-ch.com/titles/6111/003",
+            "label": "Bandai Channel",
+            "anchor": "TEXHNOLYZE 3화",
+            "verifiedClaim": "서두가 아닌 3화 작품·줄거리 페이지. 첫 회의 무대사 숏 길이를 측정할 자료로는 부족."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|2005|유리가면",
+    "providerId": "tmdb:tv:35175",
+    "seedIndex": 357,
+    "rows": [
+      {
+        "row": 640,
+        "source": "ANIME|2005|유리가면",
+        "sourceId": "tmdb:tv:35175",
+        "oldTarget": "GAME|2022|SIGNALIS",
+        "oldTargetId": "static:game:SIGNALIS",
+        "oldReason": "프레임 안의 배치 · 〈유리가면〉: 무대의 전체 연기와 이를 바라보는 얼굴 쇼트를 교차. 〈SIGNALIS〉: 강렬한 단색 바탕 위에 굵은 문자를 배치한 삽입 화면.",
+        "firstGrade": "unverified",
+        "independentGrade": null,
+        "oldPairId": "38fefa9f1bd54655",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 1,
+            "digest": "e6ec16e1955e04bc951859aa14363d96174b4e4aeb72fb7b8234fd31c2cf7e46",
+            "ids": [
+              [
+                "tmdb:movie:2062",
+                "FILM|2007|라따뚜이"
+              ]
+            ]
+          },
+          "story": {
+            "count": 2,
+            "digest": "3754acd60ff3e214f3dfe88b30d6b487b3b6f7e2641d3d59a125bae5b8d0f377",
+            "ids": [
+              [
+                "anilist:585",
+                "ANIME|1995|귀를 기울이면"
+              ],
+              [
+                "tmdb:tv:45247",
+                "ANIME|2011|치하야후루"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 0,
+            "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "ids": []
+          },
+          "idea": {
+            "count": 2,
+            "digest": "a039081114097405066bde67c177f2ec2fc1c049e41391b80652ee65a45d1fb8",
+            "ids": [
+              [
+                "openlibrary:/works/OL17727187W",
+                "BOOK|1980|Man From the Sky"
+              ],
+              [
+                "catalog:film:블레이드러너:1982",
+                "FILM|1982|블레이드 러너"
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "bb710360b3d54cf3d571b63990fdde5d1e00a02f4cf23fb7f2dee58b7d958e50",
+            "ids": [
+              [
+                "static:game:SIGNALIS",
+                "GAME|2022|SIGNALIS"
+              ],
+              [
+                "fallback:film:parasite",
+                "FILM|2019|기생충"
+              ],
+              [
+                "tmdb:tv:93405",
+                "TV|2021|오징어 게임"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "be11a08191b921f508e06e6e77f40bedccf44eee290709d33b9168419d402d17",
+            "ids": [
+              [
+                "catalog:film:문라이트:2016",
+                "FILM|2016|문라이트"
+              ],
+              [
+                "fallback:book:human-disqualification",
+                "BOOK|1948|인간 실격"
+              ],
+              [
+                "catalog:film:버닝:2018",
+                "FILM|2018|버닝"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "GAME|2022|SIGNALIS",
+            "static:game:SIGNALIS",
+            "프레임 안의 배치 · 〈유리가면〉: 무대의 전체 연기와 이를 바라보는 얼굴 쇼트를 교차. 〈SIGNALIS〉: 강렬한 단색 바탕 위에 굵은 문자를 배치한 삽입 화면.",
+            null
+          ],
+          [
+            "FILM|2019|기생충",
+            "fallback:film:parasite",
+            "공간을 나누는 방식 · 〈유리가면〉: 무대의 객석과 분장실을 반복 배치해 연극의 공간 구성. 〈기생충〉: 반지하와 저택을 잇는 계단과 높낮이의 반복.",
+            null
+          ],
+          [
+            "TV|2021|오징어 게임",
+            "tmdb:tv:93405",
+            "공간을 나누는 방식 · 〈유리가면〉: 무대의 객석과 분장실을 반복 배치해 연극의 공간 구성. 〈오징어 게임〉: 서로 엇갈리게 이어지는 계단 통로의 반복.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://www.tms-e.co.jp/alltitles/2000s/587101.html",
+            "label": "TMS 2005 공식 작품 페이지",
+            "anchor": "2005-04-05 방영, 마야의 연기 성장과 스태프",
+            "verifiedClaim": "연도와 연극 내용 확인; 전체 무대/관객 얼굴 교차 기법은 미확인",
+            "scope": "identity"
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+            "label": "rose-engine 공식 보도자료",
+            "anchor": "게임 설명과 공식 페이지의 인용 리뷰",
+            "verifiedClaim": "저폴리·픽셀 미학과 반복 탐색; 페이지에 화면 텍스트와 붉고 검은 공간, 폐쇄 복도에 대한 리뷰가 있으나 정확한 프레임·지도 반복 경로는 미확인",
+            "scope": "form-partial"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|2018|슈타인즈 게이트 제로",
+    "providerId": "tmdb:tv:78102",
+    "seedIndex": 360,
+    "rows": [
+      {
+        "row": 646,
+        "source": "ANIME|2018|슈타인즈 게이트 제로",
+        "sourceId": "tmdb:tv:78102",
+        "oldTarget": "FILM|2001|멀홀랜드 드라이브",
+        "oldTargetId": "catalog:film:멀홀랜드드라이브:2001",
+        "oldReason": "색의 대비 · 〈슈타인즈 게이트 제로〉: 회색 겨울 풍경과 청색 디지털 이미지가 반복되는 팔레트. 〈멀홀랜드 드라이브〉: 파란 상자와 붉은 무대 커튼의 반복.",
+        "firstGrade": "unverified",
+        "independentGrade": null,
+        "oldPairId": "9e0b744a47276ff2",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 3,
+            "digest": "bef17eddb1c44ecb98ea495fda76a767573a11ed69d3df22a6b1b7b3d2dfb061",
+            "ids": [
+              [
+                "catalog:film:솔라리스:1972",
+                "FILM|1972|솔라리스"
+              ],
+              [
+                "tmdb:movie:299534",
+                "FILM|2019|어벤져스: 엔드게임"
+              ],
+              [
+                "tmdb:movie:346804",
+                "FILM|2016|설행: 눈길을 걷다"
+              ]
+            ]
+          },
+          "story": {
+            "count": 3,
+            "digest": "57f2b4e36e55b37077c397c0bfcb46c18cf5895f62a6d669633ae01dcd143def",
+            "ids": [
+              [
+                "fallback:book:never-let-me-go",
+                "BOOK|2005|나를 보내지 마"
+              ],
+              [
+                "catalog:manga:베르세르크:series",
+                "MANGA|1989|베르세르크"
+              ],
+              [
+                "catalog:book:빌러비드:series",
+                "BOOK|1987|빌러비드"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 3,
+            "digest": "69019ba9daeff4866c4ca505e428d83833b161d2725afd2af692061a8fd9cbb6",
+            "ids": [
+              [
+                "catalog:manga:장송의프리렌:series",
+                "MANGA|2020|장송의 프리렌"
+              ],
+              [
+                "catalog:film:드라이브마이카:2021",
+                "FILM|2021|드라이브 마이 카"
+              ],
+              [
+                "openlibrary:/works/OL7023201W",
+                "BOOK|1909|Personae"
+              ]
+            ]
+          },
+          "idea": {
+            "count": 3,
+            "digest": "a356369cd173d5a81b9065509bd510294669355e49572c092c7287d58cfe5b4f",
+            "ids": [
+              [
+                "fallback:book:klara-and-the-sun",
+                "BOOK|2021|클라라와 태양"
+              ],
+              [
+                "openlibrary:/works/OL18705346W",
+                "BOOK|2010|Tokyo cyberpunk"
+              ],
+              [
+                "catalog:manga:플루토:series",
+                "MANGA|2003|플루토"
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "b1880c56c421b1ab84b35bd05ca441227c3ea415d841c70f9fce6abda4b412db",
+            "ids": [
+              [
+                "catalog:film:멀홀랜드드라이브:2001",
+                "FILM|2001|멀홀랜드 드라이브"
+              ],
+              [
+                "catalog:book:듄:series",
+                "BOOK|1965|듄"
+              ],
+              [
+                "fallback:film:her",
+                "FILM|2013|Her"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "5ce8265dddb59b96ce1ea1dfd2828c66b1011ad4aaea348f9b66bfbcf7ac45ef",
+            "ids": [
+              [
+                "catalog:film:인터스텔라:2014",
+                "FILM|2014|인터스텔라"
+              ],
+              [
+                "catalog:book:노르웨이의숲:series",
+                "BOOK|1987|노르웨이의 숲"
+              ],
+              [
+                "tmdb:movie:1437396",
+                "FILM|2026|유어 마더 유어 마더 유어 마더"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "FILM|2001|멀홀랜드 드라이브",
+            "catalog:film:멀홀랜드드라이브:2001",
+            "색의 대비 · 〈슈타인즈 게이트 제로〉: 회색 겨울 풍경과 청색 디지털 이미지가 반복되는 팔레트. 〈멀홀랜드 드라이브〉: 파란 상자와 붉은 무대 커튼의 반복.",
+            null
+          ],
+          [
+            "BOOK|1965|듄",
+            "catalog:book:듄:series",
+            "색의 대비 · 〈슈타인즈 게이트 제로〉: 회색 겨울 풍경과 청색 디지털 이미지가 반복되는 팔레트. 〈듄〉: 홍채와 흰자 전체가 푸른 눈을 반복해서 묘사.",
+            null
+          ],
+          [
+            "FILM|2013|Her",
+            "fallback:film:her",
+            "색의 대비 · 〈슈타인즈 게이트 제로〉: 회색 겨울 풍경과 청색 디지털 이미지가 반복되는 팔레트. 〈Her〉: 살구색과 붉은 옷이 반복되는 따뜻한 도시 팔레트.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://www.kadokawa.co.jp/product/video323/",
+            "label": "KADOKAWA",
+            "anchor": "슈타인즈 게이트 제로, 2010年冬β世界線",
+            "verifiedClaim": "겨울이라는 시간 설정은 확정되나 회색/청색 디지털 이미지가 반복된다는 색채 주장은 이 자료로 알 수 없다."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://cinephiliabeyond.org/mulholland-drive/",
+            "label": "제작진 대담 재록, Cinephilia & Beyond",
+            "anchor": "Club Silencio 세트 회고, red drapes",
+            "verifiedClaim": "제작자가 실렌시오의 붉은 드레이프와 패턴 바닥을 설명했다. 파란 소품의 반복과 도로의 구도는 별도의 문제다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|2019|Sora no Aosa wo Shiru Hito yo",
+    "providerId": "anilist:108577",
+    "seedIndex": 361,
+    "rows": [
+      {
+        "row": 649,
+        "source": "ANIME|2019|Sora no Aosa wo Shiru Hito yo",
+        "sourceId": "anilist:108577",
+        "oldTarget": "FILM|2013|Her",
+        "oldTargetId": "fallback:film:her",
+        "oldReason": "프레임 안의 배치 · 〈Sora no Aosa wo Shiru Hito yo〉: 악기와 연주하는 손의 근접 화면을 인물 얼굴과 연결. 〈Her〉: 군중의 도시에서 주인공 얼굴만 가까이 남기는 구도.",
+        "firstGrade": "unverified",
+        "independentGrade": null,
+        "oldPairId": "9929e0ca52f383c1",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 1,
+            "digest": "7d254fabad75a0ced354e986d4c1793b3f3215fcb5aa11ac552efb045ebb9af1",
+            "ids": [
+              [
+                "catalog:film:패스트라이브즈:2023",
+                "FILM|2023|패스트 라이브즈"
+              ]
+            ]
+          },
+          "story": {
+            "count": 3,
+            "digest": "1032741072f8a94a5d58056478f77a63e40c6a136d8b493d0454184f93bb404c",
+            "ids": [
+              [
+                "openlibrary:/works/OL3759016W",
+                "BOOK|2004|Mistress to Her Husband"
+              ],
+              [
+                "tmdb:movie:647325",
+                "FILM|2020|해리가 샘을 만났을 때"
+              ],
+              [
+                "static:game:SIGNALIS",
+                "GAME|2022|SIGNALIS"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 3,
+            "digest": "d398dd5f4af05116b72d74a8087e8d6d5a70624d6da656e015171e49e072e83b",
+            "ids": [
+              [
+                "fallback:film:eternal-sunshine",
+                "FILM|2004|이터널 선샤인"
+              ],
+              [
+                "catalog:manga:장송의프리렌:series",
+                "MANGA|2020|장송의 프리렌"
+              ],
+              [
+                "fallback:book:never-let-me-go",
+                "BOOK|2005|나를 보내지 마"
+              ]
+            ]
+          },
+          "idea": {
+            "count": 3,
+            "digest": "9724e4d8428cc75f137954d170af1e08dc1168ddc767d273094d46c864e1ef0a",
+            "ids": [
+              [
+                "openlibrary:/works/OL37600W",
+                "BOOK|2003|A perfect day"
+              ],
+              [
+                "tmdb:movie:615643",
+                "FILM|2020|미나리"
+              ],
+              [
+                "tmdb:movie:354912",
+                "FILM|2017|코코"
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "7d640e86c91636dbc00718c22d1a4626373cde3e35ca23382b5f0ea003c8404d",
+            "ids": [
+              [
+                "fallback:film:her",
+                "FILM|2013|Her"
+              ],
+              [
+                "catalog:anime:플루토:2023",
+                "ANIME|2023|플루토"
+              ],
+              [
+                "tmdb:movie:841",
+                "FILM|1984|듄"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "adc8dc98ee96972a9ec5502cd604094e1e199f4a62dafc505b4dd3a750c2c049",
+            "ids": [
+              [
+                "catalog:book:시간을달리는소녀:series",
+                "BOOK|1967|시간을 달리는 소녀"
+              ],
+              [
+                "catalog:manga:빈란드사가:series",
+                "MANGA|2005|빈란드 사가"
+              ],
+              [
+                "tmdb:movie:252391",
+                "FILM|2014|마녀 배달부 키키"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "FILM|2013|Her",
+            "fallback:film:her",
+            "프레임 안의 배치 · 〈Sora no Aosa wo Shiru Hito yo〉: 악기와 연주하는 손의 근접 화면을 인물 얼굴과 연결. 〈Her〉: 군중의 도시에서 주인공 얼굴만 가까이 남기는 구도.",
+            null
+          ],
+          [
+            "ANIME|2023|플루토",
+            "catalog:anime:플루토:2023",
+            "공간을 나누는 방식 · 〈Sora no Aosa wo Shiru Hito yo〉: 산간 마을의 넓은 풍경과 오래된 연습실을 교차. 〈플루토〉: 넓은 미래 도시와 좁은 실내의 교차.",
+            null
+          ],
+          [
+            "FILM|1984|듄",
+            "tmdb:movie:841",
+            "프레임 안의 배치 · 〈Sora no Aosa wo Shiru Hito yo〉: 악기와 연주하는 손의 근접 화면을 인물 얼굴과 연결. 〈듄〉: 얼굴을 가까이 잡고 겹쳐지는 내면 독백.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://en.cloverworks.co.jp/works/soraao/",
+            "label": "CloverWorks",
+            "anchor": "Her Blue Sky, 2019.10.11 STAFF",
+            "verifiedClaim": "2019 극장판과 제작진이 맞다. 손→얼굴의 특정 반복 편집을 제작 크레디트가 입증하지 않는다."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://www.latimes.com/entertainment/movies/moviesnow/la-et-mn-her-spike-jonze-cinematography-20131226-story.html",
+            "label": "호이트 판호이테마 촬영감독 인터뷰",
+            "anchor": "LA Times, 호아킨 피닉스 얼굴의 extreme close-up 문답",
+            "verifiedClaim": "주인공 얼굴에 극단적으로 접근하는 촬영을 직접 논한다. 군중과의 대비가 매 장면에 적용된다는 의미는 아니다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|1998|Kareshi Kanojo no Jijou",
+    "providerId": "anilist:145",
+    "seedIndex": 362,
+    "rows": [
+      {
+        "row": 652,
+        "source": "ANIME|1998|Kareshi Kanojo no Jijou",
+        "sourceId": "anilist:145",
+        "oldTarget": "ANIME|1995|신세기 에반게리온",
+        "oldTargetId": "catalog:anime:신세기에반게리온:1995",
+        "oldReason": "편집과 움직임의 박자 · 〈Kareshi Kanojo no Jijou〉: 정지 화면과 빠른 독백을 맞물려 편집. 〈신세기 에반게리온〉: 정지 화면의 시간을 과감하게 길게 유지하는 구성.",
+        "firstGrade": "unverified",
+        "independentGrade": null,
+        "oldPairId": "d67a2739732f930d",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 2,
+            "digest": "be9092d80c99dcaf675d3bfee8aa197a8a2bbe90034c96734a70258d765e3a25",
+            "ids": [
+              [
+                "wikipedia:2887904",
+                "FILM|2019|퍼펙트 데이트"
+              ],
+              [
+                "wikidata:Q83429809",
+                "FILM|2021|엔드게임: 나는 킬러다"
+              ]
+            ]
+          },
+          "story": {
+            "count": 3,
+            "digest": "dda1a4a1139bb6c9ca405631f089a1e7d017639fc2911c4eeebf33b6e44aa313",
+            "ids": [
+              [
+                "catalog:book:데미안:series",
+                "BOOK|1919|데미안"
+              ],
+              [
+                "catalog:book:채식주의자:series",
+                "BOOK|2007|채식주의자"
+              ],
+              [
+                "catalog:book:시녀이야기:series",
+                "BOOK|1985|시녀 이야기"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 0,
+            "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "ids": []
+          },
+          "idea": {
+            "count": 3,
+            "digest": "284fba1e694035a90fbe0793d5f0ea8f21932f7e27391c743c2a5dbdc6d98f1f",
+            "ids": [
+              [
+                "googlebooks:HamTAQAAQBAJ",
+                "BOOK|2008|남자의 변신은 무죄?"
+              ],
+              [
+                "catalog:book:이방인:series",
+                "BOOK|1942|이방인"
+              ],
+              [
+                "tmdb:tv:64347",
+                "TV|2013|아마짱"
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "0e67e4f82a375c4dad9b382b66e7d434214b1be9b1ac3b5efe6c9c607f17cce9",
+            "ids": [
+              [
+                "catalog:anime:신세기에반게리온:1995",
+                "ANIME|1995|신세기 에반게리온"
+              ],
+              [
+                "tmdb:movie:797",
+                "FILM|1966|퍼소나"
+              ],
+              [
+                "fallback:film:in-the-mood",
+                "FILM|2000|화양연화"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "280dea691ad0cca87f405c0befcf8f9d78e675a63aa8d2304a2cd7bea4cec6d8",
+            "ids": [
+              [
+                "googlebooks:wfb-EAAAQBAJ",
+                "BOOK|2024|변신"
+              ],
+              [
+                "openlibrary:/works/OL7023201W",
+                "BOOK|1909|Personae"
+              ],
+              [
+                "tmdb:movie:11446",
+                "FILM|1996|인형의 집으로 오세요"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "ANIME|1995|신세기 에반게리온",
+            "catalog:anime:신세기에반게리온:1995",
+            "편집과 움직임의 박자 · 〈Kareshi Kanojo no Jijou〉: 정지 화면과 빠른 독백을 맞물려 편집. 〈신세기 에반게리온〉: 정지 화면의 시간을 과감하게 길게 유지하는 구성.",
+            null
+          ],
+          [
+            "FILM|1966|퍼소나",
+            "tmdb:movie:797",
+            "프레임 안의 배치 · 〈Kareshi Kanojo no Jijou〉: 화면에 큼직한 자막과 손그림 만화 칸을 배열. 〈퍼소나〉: 두 얼굴을 겹치거나 반씩 합쳐 한 얼굴처럼 배열.",
+            null
+          ],
+          [
+            "FILM|2000|화양연화",
+            "fallback:film:in-the-mood",
+            "프레임 안의 배치 · 〈Kareshi Kanojo no Jijou〉: 화면에 큼직한 자막과 손그림 만화 칸을 배열. 〈화양연화〉: 문틀과 벽 모서리 뒤에 인물을 가두는 구도.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://www.khara.co.jp/2019/02/26/karekanobdbox-2/",
+            "label": "스튜디오 카라",
+            "anchor": "1998 TV판 박스 수록 내용",
+            "verifiedClaim": "실제 작품과 당시 제작 자료 등의 수록을 확인하나 특정 정지 화면과 독백의 맞물림을 입증하지 않는다."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://gwern.net/doc/anime/eva/tv/1996-newtype-anno-interview",
+            "label": "뉴타입 안노 인터뷰 번역본",
+            "anchor": "1996 인터뷰, 불어 중역 표시",
+            "verifiedClaim": "TV판 연출 인터뷰임은 확인하되 엘리베이터 화면 위치·길이의 직접 근거와 구분했다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|2011|Persona 4 the Animation",
+    "providerId": "anilist:10588",
+    "seedIndex": 363,
+    "rows": [
+      {
+        "row": 655,
+        "source": "ANIME|2011|Persona 4 the Animation",
+        "sourceId": "anilist:10588",
+        "oldTarget": "FILM|2001|멀홀랜드 드라이브",
+        "oldTargetId": "catalog:film:멀홀랜드드라이브:2001",
+        "oldReason": "색의 대비 · 〈Persona 4 the Animation〉: 선명한 노랑과 검정의 전환 화면. 〈멀홀랜드 드라이브〉: 파란 상자와 붉은 무대 커튼의 반복.",
+        "firstGrade": "unverified",
+        "independentGrade": null,
+        "oldPairId": "d09c3b1b43fd3da7",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 3,
+            "digest": "e0b9605e44a4e561c6fc0927cecded191c01733e912362e43c0caa38368f2814",
+            "ids": [
+              [
+                "tmdb:movie:429476",
+                "FILM|2018|헬 페스트"
+              ],
+              [
+                "catalog:book:1984:series",
+                "BOOK|1949|1984"
+              ],
+              [
+                "tmdb:movie:693158",
+                "FILM|2020|컨택트 2020"
+              ]
+            ]
+          },
+          "story": {
+            "count": 1,
+            "digest": "1d31ff811d99a9f9e7fca7d94089554c95a3ff2e4a31d26a405e2baaccbd07d8",
+            "ids": [
+              [
+                "catalog:book:솔라리스:series",
+                "BOOK|1961|솔라리스"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 3,
+            "digest": "074f26762a7e92ef1e8ec1102e16af725b3747cf6f7cbe14d183931a06a58e05",
+            "ids": [
+              [
+                "tmdb:movie:458723",
+                "FILM|2019|어스"
+              ],
+              [
+                "tmdb:tv:246386",
+                "TV|2025|올 허 폴트: 그날의 책임"
+              ],
+              [
+                "catalog:book:채식주의자:series",
+                "BOOK|2007|채식주의자"
+              ]
+            ]
+          },
+          "idea": {
+            "count": 3,
+            "digest": "bfb9bd750d9341f18991ad63333bff9d2504a077f7f178fade834e17e0f6097b",
+            "ids": [
+              [
+                "fallback:anime:angels-egg",
+                "ANIME|1985|천사의 알"
+              ],
+              [
+                "tmdb:tv:27660",
+                "ANIME|1988|은하영웅전설"
+              ],
+              [
+                "catalog:film:살인의추억:2003",
+                "FILM|2003|살인의 추억"
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "8981aa5f54288114ac24af9697dacd2fb1f6565f9b56f73654bcb78318dbc66d",
+            "ids": [
+              [
+                "catalog:film:멀홀랜드드라이브:2001",
+                "FILM|2001|멀홀랜드 드라이브"
+              ],
+              [
+                "catalog:book:백년의고독:series",
+                "BOOK|1967|백년의 고독"
+              ],
+              [
+                "tmdb:movie:4960",
+                "FILM|2008|시네도키, 뉴욕"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "d87d52716e4a6a79ee0cb1eec0851261612d7972ba734d142c2394ab5dd0c8dd",
+            "ids": [
+              [
+                "tmdb:movie:14784",
+                "FILM|2006|더 폴"
+              ],
+              [
+                "openlibrary:/works/OL19708718W",
+                "BOOK|2013|Signaly"
+              ],
+              [
+                "googlebooks:uEslEQAAQBAJ",
+                "MANGA|2024|파리대왕: 그래픽 노블"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "FILM|2001|멀홀랜드 드라이브",
+            "catalog:film:멀홀랜드드라이브:2001",
+            "색의 대비 · 〈Persona 4 the Animation〉: 선명한 노랑과 검정의 전환 화면. 〈멀홀랜드 드라이브〉: 파란 상자와 붉은 무대 커튼의 반복.",
+            null
+          ],
+          [
+            "BOOK|1967|백년의 고독",
+            "catalog:book:백년의고독:series",
+            "색의 대비 · 〈Persona 4 the Animation〉: 선명한 노랑과 검정의 전환 화면. 〈백년의 고독〉: 공중을 가득 채우는 노란 꽃의 문장 이미지.",
+            null
+          ],
+          [
+            "FILM|2008|시네도키, 뉴욕",
+            "tmdb:movie:4960",
+            "장면을 이어 붙이는 시간 · 〈Persona 4 the Animation〉: 날짜가 표시되는 화면으로 인물의 생활 시간을 분절. 〈시네도키, 뉴욕〉: 하루의 대화 안에서도 달과 해가 건너뛰는 시간 생략.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://www.p4a.jp/",
+            "label": "P4A 공식",
+            "anchor": "TV 애니메이션 사이트/판본",
+            "verifiedClaim": "게임과 후속 Golden과 구분할 수 있는 사이트지만 2011 TV 본편의 노랑·검정 전환판이나 날짜 화면 편집의 실증은 아니다."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://cinephiliabeyond.org/mulholland-drive/",
+            "label": "제작진 대담 재록, Cinephilia & Beyond",
+            "anchor": "Club Silencio 세트 회고, red drapes",
+            "verifiedClaim": "제작자가 실렌시오의 붉은 드레이프와 패턴 바닥을 설명했다. 파란 소품의 반복과 도로의 구도는 별도의 문제다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|2026|타코피의 원죄 -고마워, 또 만나-",
+    "providerId": "tmdb:movie:1700953",
+    "seedIndex": 409,
+    "rows": [
+      {
+        "row": 682,
+        "source": "ANIME|2026|타코피의 원죄 -고마워, 또 만나-",
+        "sourceId": "tmdb:movie:1700953",
+        "oldTarget": "ANIME|2012|마법소녀 마도카☆마기카 [전편] 시작의 이야기",
+        "oldTargetId": "tmdb:movie:152042",
+        "oldReason": "이미 만들어진 에피소드나 영상 조각을 다시 골라 이어 붙여 시간과 관람 리듬을 재구성합니다. 〈타코피의 원죄 -고마워, 또 만나-〉: 스트리밍으로 공개된 애니메이션 전 6화를 극장용으로 다시 편집하고 새 장면을 추가한다. 〈마법소녀 마도카☆마기카 [전편] 시작의 이야기〉: TV판 초반부를 장편으로 재구성하고 새로 제작한 컷을 포함한 전후편의 첫 작품이다.",
+        "firstGrade": "partial",
+        "independentGrade": "contradiction",
+        "oldPairId": "238c7cd45179183e",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 1,
+            "digest": "07d0f935cef3aecd3b04aefb749da7092628a4e2b97d49e76016acebf0d94edb",
+            "ids": [
+              [
+                "fallback:book:klara-and-the-sun",
+                "BOOK|2021|클라라와 태양"
+              ]
+            ]
+          },
+          "story": {
+            "count": 3,
+            "digest": "a84fa81f87aa831fe1ea707519bbfd28a80bdc34e1302ee2dc8fdc3e2cd2619b",
+            "ids": [
+              [
+                "openlibrary:/works/OL151989W",
+                "BOOK|1977|Ramona and Her Father"
+              ],
+              [
+                "openlibrary:/works/OL151961W",
+                "BOOK|1979|Ramona and Her Mother"
+              ],
+              [
+                "catalog:manga:바람계곡의나우시카:series",
+                "MANGA|1982|바람계곡의 나우시카"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 1,
+            "digest": "f268edb8c45d48aebb4a59d0c75d60a70379782ca2e0fb27a06109cf639d6638",
+            "ids": [
+              [
+                "anilist:30001",
+                "MANGA|1994|몬스터"
+              ]
+            ]
+          },
+          "idea": {
+            "count": 3,
+            "digest": "9a3f573c6c53bea818b24d71fd8d4566a97b2aec2a5e46e9f681406dae99d035",
+            "ids": [
+              [
+                "tmdb:movie:150540",
+                "FILM|2015|인사이드 아웃"
+              ],
+              [
+                "tmdb:movie:14784",
+                "FILM|2006|더 폴"
+              ],
+              [
+                "tmdb:movie:1022789",
+                "FILM|2024|인사이드 아웃 2"
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "987652d7fd3ddb12e42fd40c011218ec7425bca1084e130ff17d22885350c675",
+            "ids": [
+              [
+                "tmdb:movie:152042",
+                "ANIME|2012|마법소녀 마도카☆마기카 [전편] 시작의 이야기"
+              ],
+              [
+                "tmdb:movie:714194",
+                "ANIME|2020|진격의 거인 ~크로니클~"
+              ],
+              [
+                "tmdb:tv:62070",
+                "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "a321a5925871edc916e7c3c9f53af9d6a07fe31298bbc63e1154495eb6ca061d",
+            "ids": [
+              [
+                "fallback:manga:fullmetal-alchemist",
+                "MANGA|2001|강철의 연금술사"
+              ],
+              [
+                "catalog:book:멋진신세계:series",
+                "BOOK|1932|멋진 신세계"
+              ],
+              [
+                "catalog:film:솔라리스:1972",
+                "FILM|1972|솔라리스"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "ANIME|2012|마법소녀 마도카☆마기카 [전편] 시작의 이야기",
+            "tmdb:movie:152042",
+            "이미 만들어진 에피소드나 영상 조각을 다시 골라 이어 붙여 시간과 관람 리듬을 재구성합니다. 〈타코피의 원죄 -고마워, 또 만나-〉: 스트리밍으로 공개된 애니메이션 전 6화를 극장용으로 다시 편집하고 새 장면을 추가한다. 〈마법소녀 마도카☆마기카 [전편] 시작의 이야기〉: TV판 초반부를 장편으로 재구성하고 새로 제작한 컷을 포함한 전후편의 첫 작품이다.",
+            null
+          ],
+          [
+            "ANIME|2020|진격의 거인 ~크로니클~",
+            "tmdb:movie:714194",
+            "이미 만들어진 에피소드나 영상 조각을 다시 골라 이어 붙여 시간과 관람 리듬을 재구성합니다. 〈타코피의 원죄 -고마워, 또 만나-〉: 스트리밍으로 공개된 애니메이션 전 6화를 극장용으로 다시 편집하고 새 장면을 추가한다. 〈진격의 거인 ~크로니클~〉: TV 시즌 1~3의 59개 에피소드를 한 편의 영화로 압축해 재배열한다.",
+            null
+          ],
+          [
+            "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+            "tmdb:tv:62070",
+            "이미 만들어진 에피소드나 영상 조각을 다시 골라 이어 붙여 시간과 관람 리듬을 재구성합니다. 〈타코피의 원죄 -고마워, 또 만나-〉: 스트리밍으로 공개된 애니메이션 전 6화를 극장용으로 다시 편집하고 새 장면을 추가한다. 〈공각기동대 ARISE ALTERNATIVE ARCHITECTURE〉: 기존 극장 공개 4편을 각각 두 편의 TV 에피소드로 나누고 후속 극장판과 연결되는 새 에피소드 두 편을 더한다.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://www.tbs.co.jp/anime/takopi_project/news/news20260818.html",
+            "label": "TBS",
+            "anchor": "영화 발표 2026.08.18, 41행",
+            "verifiedClaim": "애니메이션 6화의 극장용 재편집과 신규 장면을 명시한다. 원작의 TV 방영 여부까지는 증명하지 않는다."
+          },
+          {
+            "url": "https://www.tbs.co.jp/anime/takopi_project/series/onair/",
+            "label": "TBS·제작위원회",
+            "anchor": "配信情報 / 2025-06-28",
+            "verifiedClaim": "6화의 첫 공개 경로는 다수 스트리밍 서비스로 공시됐다. 이 자료만으로 기존 설명의 TV 방송판 표기는 승인하지 않는다."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://online.aniplex.co.jp/itemVaBhWPnG.html",
+            "label": "Aniplex",
+            "anchor": "상품 설명 76–78행",
+            "verifiedClaim": "원 TV판 12화를 전·후편으로 재편집하고 새 컷을 더한 두 작품 중 전편이다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|2013|공각기동대 ARISE",
+    "providerId": "wikidata:Q13511909",
+    "seedIndex": 441,
+    "rows": [
+      {
+        "row": 698,
+        "source": "ANIME|2013|공각기동대 ARISE",
+        "sourceId": "wikidata:Q13511909",
+        "oldTarget": "MANGA|2001|강철의 연금술사",
+        "oldTargetId": "fallback:manga:fullmetal-alchemist",
+        "oldReason": "선과 형태의 움직임 · 〈공각기동대 ARISE〉: 기계 장치의 정교한 선과 매끈한 인물 윤곽. 〈강철의 연금술사〉: 기하학적인 연성진과 둥글고 단순한 인물 외곽선.",
+        "firstGrade": "partial",
+        "independentGrade": null,
+        "oldPairId": "434189c7fe7a65a7",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 1,
+            "digest": "6b034ce8b8be299bdf38e64fad3e55b1db53a06fac777bf6551836bc6c1d0969",
+            "ids": [
+              [
+                "fallback:book:childhoods-end",
+                "BOOK|1953|유년기의 끝"
+              ]
+            ]
+          },
+          "story": {
+            "count": 3,
+            "digest": "1027c225f7f67dde717778c7818b15d64d6d7e1bbf2f848ed401f778c5215461",
+            "ids": [
+              [
+                "tmdb:movie:407936",
+                "FILM|2016|치하야후루 상편"
+              ],
+              [
+                "tmdb:tv:61459",
+                "ANIME|2014|기생수"
+              ],
+              [
+                "tmdb:movie:244786",
+                "FILM|2014|위플래쉬"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 3,
+            "digest": "b252053798d15d9518ad3c4a6c482817aaa8c5d2021e387a102304720a2249ea",
+            "ids": [
+              [
+                "tmdb:movie:639",
+                "FILM|1989|해리가 샐리를 만났을 때"
+              ],
+              [
+                "tmdb:tv:97173",
+                "TV|2021|비하인드 허 아이즈"
+              ],
+              [
+                "tmdb:movie:709589",
+                "FILM|2021|사랑하는 기생충"
+              ]
+            ]
+          },
+          "idea": {
+            "count": 3,
+            "digest": "b128c99725b52fd1ab92ad7f9f387347e34b5b645c8c2f0d766bcfd63a2d7649",
+            "ids": [
+              [
+                "tmdb:tv:49010",
+                "TV|2013|더 폴"
+              ],
+              [
+                "tmdb:movie:10681",
+                "FILM|2008|월-E"
+              ],
+              [
+                "googlebooks:ZTqNCgAAQBAJ",
+                "BOOK|2015|앵무새 죽이기"
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "f58eda7c29f76b97c6efff58153eed3ebc4c925794e3a1b022a878b900b2db0e",
+            "ids": [
+              [
+                "fallback:manga:fullmetal-alchemist",
+                "MANGA|2001|강철의 연금술사"
+              ],
+              [
+                "catalog:manga:nana:series",
+                "MANGA|2000|NANA"
+              ],
+              [
+                "catalog:anime:센과치히로의행방불명:2001",
+                "ANIME|2001|센과 치히로의 행방불명"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "01f4fed36d55485a33fe13d11c9a57adbdcd3ea7e9017f099d6fbcf603f2b26d",
+            "ids": [
+              [
+                "tmdb:movie:6646",
+                "FILM|1950|보물섬"
+              ],
+              [
+                "googlebooks:WG9fAgAAQBAJ",
+                "BOOK|2014|Sweet Lies (Mills & Boon Modern)"
+              ],
+              [
+                "tmdb:tv:79321",
+                "TV|2018|시크릿 마더"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "MANGA|2001|강철의 연금술사",
+            "fallback:manga:fullmetal-alchemist",
+            "선과 형태의 움직임 · 〈공각기동대 ARISE〉: 기계 장치의 정교한 선과 매끈한 인물 윤곽. 〈강철의 연금술사〉: 기하학적인 연성진과 둥글고 단순한 인물 외곽선.",
+            null
+          ],
+          [
+            "MANGA|2000|NANA",
+            "catalog:manga:nana:series",
+            "선과 형태의 움직임 · 〈공각기동대 ARISE〉: 기계 장치의 정교한 선과 매끈한 인물 윤곽. 〈NANA〉: 가늘고 긴 인체 비례와 세밀한 의상 외곽선.",
+            null
+          ],
+          [
+            "ANIME|2001|센과 치히로의 행방불명",
+            "catalog:anime:센과치히로의행방불명:2001",
+            "색의 대비 · 〈공각기동대 ARISE〉: 붉은 재킷이 회색 도시 배경에서 두드러지는 색 디자인. 〈센과 치히로의 행방불명〉: 붉은 목욕탕과 푸른 물 위의 열차 풍경을 대비.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://theghostintheshell.jp/series/arise",
+            "label": "공각기동대 공식 · ARISE",
+            "anchor": "원작/TV SAC와 구별되는 ARISE 캐릭터·차량 설정",
+            "verifiedClaim": "모토코와 2022년식 광학미채 수송지원차의 개별 디자인 자료를 제공. 의상선·연성진과의 기능적 대응은 별도."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://magazine.jp.square-enix.com/gangan/introduction/hagaren/",
+            "label": "스퀘어에닉스 · 월간 소년 간간",
+            "anchor": "아라카와 히로무 원작 제1화 및 표지 목록",
+            "verifiedClaim": "형이 동생의 영혼을 갑옷에 붙인 설정 확인. 큰 갑옷/작은 형제의 비례와 큰 동작/작은 표정 칸은 서로 다른 주장."
+          },
+          {
+            "url": "https://www.viz.com/manga-books/manga/fullmetal-alchemist-volume-1/product/399",
+            "label": "VIZ · Fullmetal Alchemist",
+            "anchor": "원작 영문판 1권 표지, 표지 도판 교차 확인",
+            "verifiedClaim": "앞의 작은 금발 에드워드 뒤를 훨씬 큰 갑옷 알폰스가 채워 그 크기를 인물과 함께 읽을 수 있다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|1989|마녀 배달부 키키",
+    "providerId": "anilist:512",
+    "seedIndex": 466,
+    "rows": [
+      {
+        "row": 719,
+        "source": "ANIME|1989|마녀 배달부 키키",
+        "sourceId": "anilist:512",
+        "oldTarget": "ANIME|2001|센과 치히로의 행방불명",
+        "oldTargetId": "catalog:anime:센과치히로의행방불명:2001",
+        "oldReason": "색의 대비 · 〈마녀 배달부 키키〉: 푸른 바다와 붉은 도시 지붕의 따뜻한 색조. 〈센과 치히로의 행방불명〉: 붉은 목욕탕과 푸른 물 위의 열차 풍경을 대비.",
+        "firstGrade": "unverified",
+        "independentGrade": "strict",
+        "oldPairId": "83a476e974ae9030",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 3,
+            "digest": "3ffa4e86b6aa5beb94ab949f087101d617752f06e1ac8d19efb30e45a6562878",
+            "ids": [
+              [
+                "tmdb:tv:64347",
+                "TV|2013|아마짱"
+              ],
+              [
+                "catalog:book:노인과바다:series",
+                "BOOK|1952|노인과 바다"
+              ],
+              [
+                "googlebooks:Bo7VDwAAQBAJ",
+                "BOOK|2020|변신·단식 광대"
+              ]
+            ]
+          },
+          "story": {
+            "count": 3,
+            "digest": "f8dfac0e444434c8c002276c91618a7a725a0db94480c7012855a277f2ad5e34",
+            "ids": [
+              [
+                "wikidata:Q21019487",
+                "MANGA|2013|블루 자이언트"
+              ],
+              [
+                "catalog:manga:슬램덩크:series",
+                "MANGA|1990|슬램덩크"
+              ],
+              [
+                "tmdb:movie:508442",
+                "FILM|2020|소울"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 3,
+            "digest": "42cc6c7f4d122ca23684c24a1174a109054a5f55c5c9011ff7a90834d20a5d15",
+            "ids": [
+              [
+                "catalog:anime:텍스놀라이즈:2003",
+                "ANIME|2003|텍스놀라이즈"
+              ],
+              [
+                "catalog:anime:장송의프리렌2기:2026",
+                "ANIME|2026|장송의 프리렌 2기"
+              ],
+              [
+                "catalog:anime:보석의나라:2017",
+                "ANIME|2017|보석의 나라"
+              ]
+            ]
+          },
+          "idea": {
+            "count": 3,
+            "digest": "a88cdc7e8832c6d48fc7f7574bbdece196f3417b305d4ceed98bfbba55580626",
+            "ids": [
+              [
+                "catalog:book:변신:series",
+                "BOOK|1915|변신"
+              ],
+              [
+                "tmdb:movie:773",
+                "FILM|2006|리틀 미스 선샤인"
+              ],
+              [
+                "tmdb:movie:1743604",
+                "FILM|2026|왼손 피아니스트"
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "d4382c9a5d8b41e3f4696b287bd3595f6f38e3765493ce973791aef4ada81cd7",
+            "ids": [
+              [
+                "catalog:anime:센과치히로의행방불명:2001",
+                "ANIME|2001|센과 치히로의 행방불명"
+              ],
+              [
+                "catalog:film:멀홀랜드드라이브:2001",
+                "FILM|2001|멀홀랜드 드라이브"
+              ],
+              [
+                "catalog:anime:데스노트:2006",
+                "ANIME|2006|데스노트"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "3efcc511a75652789a68e608d2ab441bfd8c6e90ce48406543e3e680940ffe06",
+            "ids": [
+              [
+                "catalog:manga:nana:series",
+                "MANGA|2000|NANA"
+              ],
+              [
+                "catalog:book:파친코:series",
+                "BOOK|2017|파친코"
+              ],
+              [
+                "tmdb:movie:615643",
+                "FILM|2020|미나리"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "ANIME|2001|센과 치히로의 행방불명",
+            "catalog:anime:센과치히로의행방불명:2001",
+            "색의 대비 · 〈마녀 배달부 키키〉: 푸른 바다와 붉은 도시 지붕의 따뜻한 색조. 〈센과 치히로의 행방불명〉: 붉은 목욕탕과 푸른 물 위의 열차 풍경을 대비.",
+            null
+          ],
+          [
+            "FILM|2001|멀홀랜드 드라이브",
+            "catalog:film:멀홀랜드드라이브:2001",
+            "색의 대비 · 〈마녀 배달부 키키〉: 푸른 바다와 붉은 도시 지붕의 따뜻한 색조. 〈멀홀랜드 드라이브〉: 파란 상자와 붉은 무대 커튼의 반복.",
+            null
+          ],
+          [
+            "ANIME|2006|데스노트",
+            "catalog:anime:데스노트:2006",
+            "색의 대비 · 〈마녀 배달부 키키〉: 푸른 바다와 붉은 도시 지붕의 따뜻한 색조. 〈데스노트〉: 인물 대립을 붉은색과 푸른색으로 대비시키는 이미지.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://www.ghibli.jp/gallery/majo015.jpg",
+            "label": "Studio Ghibli",
+            "anchor": "공식 스틸 015 실견",
+            "verifiedClaim": "키키와 제복 입은 남자가 어두운 벽 앞에 있다. 바다·빨간 지붕이 아니다."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+            "label": "Studio Ghibli",
+            "anchor": "배급 스틸 003 실견",
+            "verifiedClaim": "화려한 2층 상점들에 둘러싸인 세 인물이 하단에 작게 놓인다. 온천·기차 스틸은 아니다."
+          },
+          {
+            "url": "https://www.ghibli.jp/gallery/chihiro042.jpg",
+            "label": "Studio Ghibli",
+            "anchor": "배급 스틸 042 실견",
+            "verifiedClaim": "전철 객실의 창 뒤로 하늘과 수면의 청색이 연결된다."
+          },
+          {
+            "url": "https://www.ghibli.jp/gallery/chihiro008.jpg",
+            "label": "Studio Ghibli",
+            "anchor": "배급 스틸 008 실견",
+            "verifiedClaim": "치히로가 붉은 램프와 그림자, 계단 및 골목이 이어지는 거리로 진입한다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|1978|미래소년 코난",
+    "providerId": "anilist:302",
+    "seedIndex": 515,
+    "rows": [
+      {
+        "row": 851,
+        "source": "ANIME|1978|미래소년 코난",
+        "sourceId": "anilist:302",
+        "oldTarget": "MANGA|1982|바람계곡의 나우시카",
+        "oldTargetId": "catalog:manga:바람계곡의나우시카:series",
+        "oldReason": "인물과 배경의 크기 차이 · 〈미래소년 코난〉: 거대한 산업 시설과 작게 그린 아이의 몸동작 대비. 〈바람계곡의 나우시카〉: 거대한 생물의 몸과 작은 인물이 한 그림에 놓이는 대비.",
+        "firstGrade": "partial",
+        "independentGrade": null,
+        "oldPairId": "fb2ba80795f2a3ee",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 2,
+            "digest": "8a384ebb46e2e61f59c81d8e822ceaca39047687e653c2bc4b461dd2e708c84d",
+            "ids": [
+              [
+                "catalog:film:칠드런오브맨:2006",
+                "FILM|2006|칠드런 오브 맨"
+              ],
+              [
+                "catalog:book:로드:series",
+                "BOOK|2006|로드"
+              ]
+            ]
+          },
+          "story": {
+            "count": 3,
+            "digest": "8a0a9ec0abbd3e392bb9df26d7e9bed1c721f2ffae6e8dc329eb9ad03d9058f6",
+            "ids": [
+              [
+                "tmdb:tv:100088",
+                "TV|2023|더 라스트 오브 어스"
+              ],
+              [
+                "anilist:759",
+                "ANIME|2003|도쿄 갓파더즈"
+              ],
+              [
+                "wikidata:Q3272467",
+                "FILM|1999|마더"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 3,
+            "digest": "843b61abd3eb461873ca5530e0f7fe7f4704ecf40bdb35eac8f52444ed043ce6",
+            "ids": [
+              [
+                "tmdb:movie:25922",
+                "FILM|2008|비포 더 폴"
+              ],
+              [
+                "tmdb:movie:69530",
+                "FILM|2002|문라이트"
+              ],
+              [
+                "tmdb:movie:438177",
+                "FILM|2014|From the Sky"
+              ]
+            ]
+          },
+          "idea": {
+            "count": 3,
+            "digest": "0e8be1b78fa400c5c9f1cca61b08918ccaddce0b8cd5c2f83be5648a31e8bdb3",
+            "ids": [
+              [
+                "catalog:book:멋진신세계:series",
+                "BOOK|1932|멋진 신세계"
+              ],
+              [
+                "tmdb:tv:219133",
+                "TV|2024|페스트"
+              ],
+              [
+                "catalog:manga:아키라:series",
+                "MANGA|1982|아키라"
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "c9c4427ed018e39fe93693e567b17152f220e73e2be41db49eba380ee3373f44",
+            "ids": [
+              [
+                "catalog:manga:바람계곡의나우시카:series",
+                "MANGA|1982|바람계곡의 나우시카"
+              ],
+              [
+                "fallback:manga:fullmetal-alchemist",
+                "MANGA|2001|강철의 연금술사"
+              ],
+              [
+                "anilist:164",
+                "ANIME|1997|모노노케 히메"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "277e25cb5d94a01c646f676e0669a2a0c179aa55f6314c3b6079387b7ea7e8bd",
+            "ids": [
+              [
+                "catalog:book:파리대왕:series",
+                "BOOK|1954|파리대왕"
+              ],
+              [
+                "fallback:book:childhoods-end",
+                "BOOK|1953|유년기의 끝"
+              ],
+              [
+                "tmdb:movie:37165",
+                "FILM|1998|트루먼 쇼"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "MANGA|1982|바람계곡의 나우시카",
+            "catalog:manga:바람계곡의나우시카:series",
+            "인물과 배경의 크기 차이 · 〈미래소년 코난〉: 거대한 산업 시설과 작게 그린 아이의 몸동작 대비. 〈바람계곡의 나우시카〉: 거대한 생물의 몸과 작은 인물이 한 그림에 놓이는 대비.",
+            null
+          ],
+          [
+            "MANGA|2001|강철의 연금술사",
+            "fallback:manga:fullmetal-alchemist",
+            "인물과 배경의 크기 차이 · 〈미래소년 코난〉: 거대한 산업 시설과 작게 그린 아이의 몸동작 대비. 〈강철의 연금술사〉: 갑옷의 큰 실루엣과 상대적으로 작은 인물의 대비.",
+            null
+          ],
+          [
+            "ANIME|1997|모노노케 히메",
+            "anilist:164",
+            "인물과 배경의 크기 차이 · 〈미래소년 코난〉: 거대한 산업 시설과 작게 그린 아이의 몸동작 대비. 〈모노노케 히메〉: 거대한 신들의 형상과 인간의 움직임을 대비.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://future-boy-conan.com/about/",
+            "label": "일본 애니메이션 공식 · 미래소년 코난",
+            "anchor": "1978 TV, 제5화 인더스트리아·제23화 태양탑",
+            "verifiedClaim": "아이들이 공업 시설과 삼각탑을 탐색하는 설정 확인. 같은 프레임에서 차지하는 인물 크기는 시놉시스만으로 미확인."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://wolfsonhighvisualarts.weebly.com/uploads/4/7/2/7/4727076/cartooning.pdf#page=7",
+            "label": "원작 지면 도판 · Scholastic Art",
+            "anchor": "2011년 11월호 p.7 하단 두 칸, ©Nibariki",
+            "verifiedClaim": "비행선 내부와 갑옷의 그림자를 촘촘한 평행선·겹선으로 묘사. 오른쪽 넓은 칸에서 장갑 입은 인물 쪽으로 다가간다."
+          },
+          {
+            "url": "https://www.tokuma.jp/book/b504000.html",
+            "label": "도쿠마쇼텐 · 원작 만화 1권",
+            "anchor": "ISBN 9784197735815 표지",
+            "verifiedClaim": "무기를 든 인물 뒤를 큰 곤충의 몸이 채운다. 극장판 필름 코믹이 아니다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|2007|초속 5센티미터",
+    "providerId": "anilist:1689",
+    "seedIndex": 534,
+    "rows": [
+      {
+        "row": 902,
+        "source": "ANIME|2007|초속 5센티미터",
+        "sourceId": "anilist:1689",
+        "oldTarget": "FILM|2019|기생충",
+        "oldTargetId": "fallback:film:parasite",
+        "oldReason": "공간을 나누는 방식 · 〈초속 5센티미터〉: 철도 선로와 건널목을 여러 장면의 배경에 반복. 〈기생충〉: 반지하와 저택을 잇는 계단과 높낮이의 반복.",
+        "firstGrade": "partial",
+        "independentGrade": "strict",
+        "oldPairId": "1c537b2242f09ee8",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 2,
+            "digest": "8086b9c53a004d053275bb063a5182537daefecba28ffbaeddf7f9009e4d793e",
+            "ids": [
+              [
+                "catalog:film:패스트라이브즈:2023",
+                "FILM|2023|패스트 라이브즈"
+              ],
+              [
+                "tmdb:movie:11104",
+                "FILM|1994|중경삼림"
+              ]
+            ]
+          },
+          "story": {
+            "count": 3,
+            "digest": "42309b144f4f6b532e89fb502b1ecaa8948300afa0222ca4b3e0daab8c756eb0",
+            "ids": [
+              [
+                "catalog:book:위대한개츠비:series",
+                "BOOK|1925|위대한 개츠비"
+              ],
+              [
+                "catalog:film:현기증:1958",
+                "FILM|1958|현기증"
+              ],
+              [
+                "catalog:book:노르웨이의숲:series",
+                "BOOK|1987|노르웨이의 숲"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 3,
+            "digest": "e053be35da22197aed09da982dbcd83713495861c9672611bcf0665a711f1490",
+            "ids": [
+              [
+                "catalog:manga:장송의프리렌:series",
+                "MANGA|2020|장송의 프리렌"
+              ],
+              [
+                "fallback:film:eternal-sunshine",
+                "FILM|2004|이터널 선샤인"
+              ],
+              [
+                "fallback:book:never-let-me-go",
+                "BOOK|2005|나를 보내지 마"
+              ]
+            ]
+          },
+          "idea": {
+            "count": 3,
+            "digest": "7196aca2f6f0e6afa454c2a5695f623dcc1e978cce3761e6a7255a23d75a4aaa",
+            "ids": [
+              [
+                "catalog:book:빌러비드:series",
+                "BOOK|1987|빌러비드"
+              ],
+              [
+                "tmdb:movie:817796",
+                "FILM|2021|코코: 죽은 자들의 세상"
+              ],
+              [
+                "anilist:142770",
+                "ANIME|2022|스즈메의 문단속"
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "89ceeddc5876b77440ac8966ddc43ef3ff312ca578eea7d9016f61572225f0c7",
+            "ids": [
+              [
+                "fallback:film:parasite",
+                "FILM|2019|기생충"
+              ],
+              [
+                "static:game:SIGNALIS",
+                "GAME|2022|SIGNALIS"
+              ],
+              [
+                "catalog:book:노인과바다:series",
+                "BOOK|1952|노인과 바다"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "e6ca6767b5825a042b0588de0281d709426487f4bbae898ad6d66d015fbbd55b",
+            "ids": [
+              [
+                "catalog:book:남아있는나날:series",
+                "BOOK|1989|남아 있는 나날"
+              ],
+              [
+                "tmdb:movie:2103",
+                "FILM|2002|솔라리스"
+              ],
+              [
+                "tmdb:tv:207333",
+                "TV|2024|백년의 고독"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "FILM|2019|기생충",
+            "fallback:film:parasite",
+            "공간을 나누는 방식 · 〈초속 5센티미터〉: 철도 선로와 건널목을 여러 장면의 배경에 반복. 〈기생충〉: 반지하와 저택을 잇는 계단과 높낮이의 반복.",
+            null
+          ],
+          [
+            "GAME|2022|SIGNALIS",
+            "static:game:SIGNALIS",
+            "공간을 나누는 방식 · 〈초속 5센티미터〉: 철도 선로와 건널목을 여러 장면의 배경에 반복. 〈SIGNALIS〉: 반복해 오가는 방을 좁은 복도로 연결한 지도 구조.",
+            null
+          ],
+          [
+            "BOOK|1952|노인과 바다",
+            "catalog:book:노인과바다:series",
+            "공간을 나누는 방식 · 〈초속 5센티미터〉: 철도 선로와 건널목을 여러 장면의 배경에 반복. 〈노인과 바다〉: 작은 배의 가장자리와 수평선 사이 넓은 물을 반복적으로 묘사.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://www.oricon-group.com/news/3532/",
+            "label": "신카이 감독 게시물 인용, Oricon",
+            "anchor": "2025년 감독이 공개한 건널목 사진과 직접 언급",
+            "verifiedClaim": "2007년 애니메이션의 건널목 장소를 감독이 다시 찾아 확인했다. 특정 장면은 특정되나 여러 장면의 정확한 반복 횟수는 제시하지 않는다."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://www.inkl.com/news/building-the-parasite-house-how-bong-joon-ho-and-his-team-made-the-year-s-best-set",
+            "label": "봉준호·이하준 인터뷰, IndieWire 재게재",
+            "anchor": "박 사장 집과 김 가족 반지하의 설계",
+            "verifiedClaim": "계층 관계가 다른 두 집의 세트 설계에 반영된다는 증언. 연속 계단 동선의 증거는 별도 판별해야 한다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": "ANIME|1986|천공의 성 라퓨타",
+    "providerId": "anilist:513",
+    "seedIndex": 553,
+    "rows": [
+      {
+        "row": 924,
+        "source": "ANIME|1986|천공의 성 라퓨타",
+        "sourceId": "anilist:513",
+        "oldTarget": "ANIME|2006|시간을 달리는 소녀",
+        "oldTargetId": "tmdb:movie:14069",
+        "oldReason": "색의 대비 · 〈천공의 성 라퓨타〉: 푸른 하늘색과 녹색 폐허의 대조. 〈시간을 달리는 소녀〉: 여름의 푸른 하늘과 선명한 녹색.",
+        "firstGrade": "unverified",
+        "independentGrade": null,
+        "oldPairId": "9d4ef91acb03681e",
+        "risk": "first-card-weak",
+        "priorNonvisual": {
+          "deep": {
+            "count": 2,
+            "digest": "a0a08a1f94d8f98515c0d66a72e3828728b0123fe5c4ccd3f0d8ff5b0a68ddf5",
+            "ids": [
+              [
+                "tmdb:movie:438631",
+                "FILM|2021|듄"
+              ],
+              [
+                "tmdb:movie:417147",
+                "FILM|2013|컨택트 킬 좀비"
+              ]
+            ]
+          },
+          "story": {
+            "count": 3,
+            "digest": "d786731f6529eacc318bd2b5ddd5c0f6f560a6117bd565dbb13f2c4687498b84",
+            "ids": [
+              [
+                "catalog:film:스토커:1979",
+                "FILM|1979|스토커"
+              ],
+              [
+                "tmdb:movie:593959",
+                "FILM|2019|뽀로로 극장판 보물섬 대모험"
+              ],
+              [
+                "tmdb:movie:10874",
+                "FILM|1996|머펫의 보물섬"
+              ]
+            ]
+          },
+          "mood": {
+            "count": 3,
+            "digest": "ca5d946acb5db1f5d47ad9dd598fe6e9a984ae025b800449c04b9f6f186bfa4f",
+            "ids": [
+              [
+                "wikidata:Q117663112",
+                "FILM|2023|퍼펙트 데이즈"
+              ],
+              [
+                "anilist:15227",
+                "ANIME|2016|이 세상의 한구석에"
+              ],
+              [
+                "anilist:431",
+                "ANIME|2004|하울의 움직이는 성"
+              ]
+            ]
+          },
+          "idea": {
+            "count": 3,
+            "digest": "582293b81f13d752621a6ed9552a8cb1e374a4a966c33bb5f681c86c248f3e16",
+            "ids": [
+              [
+                "catalog:book:죄와벌:series",
+                "BOOK|1866|죄와 벌"
+              ],
+              [
+                "tmdb:movie:155",
+                "FILM|2008|다크 나이트"
+              ],
+              [
+                "tmdb:movie:106760",
+                "FILM|1988|천사의 창자: 붉은 현기증"
+              ]
+            ]
+          },
+          "visual": {
+            "count": 3,
+            "digest": "0cae7a8ffd664825867be0ca972be95105d879b9bc93f3159fc887f717a65a89",
+            "ids": [
+              [
+                "tmdb:movie:14069",
+                "ANIME|2006|시간을 달리는 소녀"
+              ],
+              [
+                "catalog:book:어둠의왼손:series",
+                "BOOK|1969|어둠의 왼손"
+              ],
+              [
+                "tmdb:movie:14784",
+                "FILM|2006|더 폴"
+              ]
+            ]
+          },
+          "discovery": {
+            "count": 3,
+            "digest": "3201e9129746efa987aea24543d11396f404efe874614ab958fd9918be93ebc8",
+            "ids": [
+              [
+                "wikidata:Q2634066",
+                "FILM|1934|보물섬"
+              ],
+              [
+                "tmdb:tv:33829",
+                "TV|2010|Him & Her"
+              ],
+              [
+                "googlebooks:i07SEAAAQBAJ",
+                "MANGA|2019|마블 스튜디오 어벤저스: 엔드게임 프렐류드"
+              ]
+            ]
+          }
+        },
+        "visualDeck": [
+          [
+            "ANIME|2006|시간을 달리는 소녀",
+            "tmdb:movie:14069",
+            "색의 대비 · 〈천공의 성 라퓨타〉: 푸른 하늘색과 녹색 폐허의 대조. 〈시간을 달리는 소녀〉: 여름의 푸른 하늘과 선명한 녹색.",
+            null
+          ],
+          [
+            "BOOK|1969|어둠의 왼손",
+            "catalog:book:어둠의왼손:series",
+            "인물과 배경의 크기 차이 · 〈천공의 성 라퓨타〉: 거대한 공중 도시와 작게 배치되는 비행체 및 사람. 〈어둠의 왼손〉: 얼어붙은 평원의 넓은 지형 속 작은 썰매와 여행자의 움직임을 묘사.",
+            null
+          ],
+          [
+            "FILM|2006|더 폴",
+            "tmdb:movie:14784",
+            "인물과 배경의 크기 차이 · 〈천공의 성 라퓨타〉: 거대한 공중 도시와 작게 배치되는 비행체 및 사람. 〈더 폴〉: 광활한 풍경 속에 작게 놓인 인물들.",
+            null
+          ]
+        ],
+        "aEvidence": [
+          {
+            "url": "https://www.ghibli.jp/gallery/laputa015.jpg",
+            "label": "Studio Ghibli",
+            "anchor": "공식 스틸 015 실견",
+            "verifiedClaim": "손에 든 달걀 토스트와 바위 바닥이다. 공중 도시나 녹색 폐허·푸른 하늘 샷이 아니다."
+          }
+        ],
+        "bEvidence": [
+          {
+            "url": "https://www.awn.com/animationworld/girl-who-leapt-through-time-interview-director-mamoru-hosoda",
+            "label": "호소다 마모루 인터뷰 / AWN",
+            "anchor": "감독 인터뷰, 같은 사건의 재경험",
+            "verifiedClaim": "소녀가 같은 여름을 되짚는 구조가 확인되지만 특정 장소의 녹색과 청색 선별 근거는 아니다."
+          }
+        ]
+      }
+    ]
+  }
+]

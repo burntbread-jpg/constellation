@@ -1,0 +1,236 @@
+{
+  "target": {
+    "strict": 6,
+    "partial": 15,
+    "failed": 15,
+    "slots": 36,
+    "shown": 34,
+    "blank": 2,
+    "shownStrict": 6,
+    "newShown": 8,
+    "newStrict": 6,
+    "newFailed": [],
+    "othersShown": 26,
+    "othersStrict": 0,
+    "shownFailureList": [
+      {
+        "id": "K-target-65-2",
+        "source": "ANIME|2006|파프리카",
+        "target": "FILM|2001|멀홀랜드 드라이브",
+        "grade": "fail",
+        "reason": "공간 간 동작을 잇는 편집과 밤길의 프레임 배치는 같은 시각적 조작이 아니다. 게다가 린치 대본 도입은 차를 밖에서 뒤따르고 뒤 좌석 여성으로 접근한다. 최종본의 어느 운전석 주관컷을 말하는지 확인할 근거도 없다.",
+        "checked": [
+          "https://konstone.s-kon.net/modules/interview/index.php?content_id=21&page=print",
+          "https://assets.scriptslug.com/live/pdf/scripts/mulholland-drive-2001.pdf?v=1729114958#page=2"
+        ],
+        "newReplacement": null
+      },
+      {
+        "id": "K-target-65-3",
+        "source": "ANIME|2006|파프리카",
+        "target": "BOOK|1967|백년의 고독",
+        "grade": "fail",
+        "reason": "마르케스 7장의 노란 꽃은 실제로 문장에 있다. 하지만 채색·인쇄·삽화 사례가 아니며, 색면을 대비시키는 애니메이션 장면에 대응하는 시각 제작은 제시되지 않는다.",
+        "checked": [
+          "https://screenanarchy.com/2006/10/paprika-interview-with-satoshi-kon.html",
+          "https://people.duke.edu/~garci/cibertextos/bilingues/GARCIA-MARQUEZ-G/CIEN-ANOS-SOLEDAD/CAP07.HTM"
+        ],
+        "newReplacement": null
+      },
+      {
+        "id": "K-target-8-1",
+        "source": "BOOK|1967|백년의 고독",
+        "target": "FILM|2006|판의 미로",
+        "grade": "fail",
+        "reason": "원문은 강가에 마을이 있고 하얀 돌이 강바닥에 있다고 서술한다. ‘마콘도로 들어가는 입구’로 명시하지 않으며, 이는 지면 설계가 아니다. 델토로가 밝힌 원형 구덩이·중앙의 석조물이라는 세트 설계와 비교할 양면 시각 근거가 없다.",
+        "checked": [
+          "https://people.duke.edu/~garci/garcitextos/bilingues/GARCIA-MARQUEZ-G/CIEN-ANOS-SOLEDAD/CAP01.HTM",
+          "https://cinephiliabeyond.org/guillermo-del-toros-pans-labyrinth/"
+        ],
+        "newReplacement": null
+      },
+      {
+        "id": "K-target-8-2",
+        "source": "BOOK|1967|백년의 고독",
+        "target": "ANIME|2001|센과 치히로의 행방불명",
+        "grade": "fail",
+        "reason": "소설 첫머리에 나오는 강바닥의 큰 흰 돌과 명시적인 터널·다리의 통과는 다른 기능이다. ‘초입’이 서두를 뜻할 수는 있지만 마을 진입로라는 지리는 입증되지 않으며 삽화·판형 기술도 없다.",
+        "checked": [
+          "https://people.duke.edu/~garci/garcitextos/bilingues/GARCIA-MARQUEZ-G/CIEN-ANOS-SOLEDAD/CAP01.HTM",
+          "https://www.ghibli.jp/works/chihiro/"
+        ],
+        "newReplacement": null
+      },
+      {
+        "id": "K-target-519-1",
+        "source": "BOOK|1878|안나 카레니나",
+        "target": "MANGA|2003|데스노트",
+        "grade": "fail",
+        "reason": "톨스토이 원문의 무도회·기차역 동작은 서술 시간의 조절이지 1878년 지면의 시각적 분절이 아니다. 원작 만화에 관한 VIZ 자료와 구분해도 둘 다 화면·칸의 속도를 조절했다는 비교가 되지 않는다.",
+        "checked": [
+          "https://www.gutenberg.org/files/1399/1399-h/1399-h.htm",
+          "https://www.viz.com/manga-books/manga/death-note-volume-1/product/513"
+        ],
+        "newReplacement": null
+      },
+      {
+        "id": "K-target-519-2",
+        "source": "BOOK|1878|안나 카레니나",
+        "target": "ANIME|1998|Serial Experiments Lain",
+        "grade": "fail",
+        "reason": "소설의 감각 서술과 TV 애니의 정지에 가까운 화면·음향은 템포라는 일반 개념만 함께한다. 1878 소설의 실제 시각 제작과 대조할 수 없다.",
+        "checked": [
+          "https://www.gutenberg.org/files/1399/1399-h/1399-h.htm",
+          "https://lainarchive.com/snapshots/0acec492baff7d80/index.html"
+        ],
+        "newReplacement": null
+      },
+      {
+        "id": "K-target-100-2",
+        "source": "FILM|1984|아마데우스",
+        "target": "BOOK|1942|이방인",
+        "grade": "fail",
+        "reason": "온드리체크의 실물 초 조명은 제작 자료가 뒷받침한다. 카뮈의 해변 장면은 빛이 몸에 가하는 감각을 글로 묘사할 뿐, 1942년 판면에 조명·그림자를 배치한 증거가 아니다.",
+        "checked": [
+          "https://theasc.com/news/miroslav-ondricek-asc-ack-1934-2015/",
+          "https://festival-avignon.com/storage/document/95/19595_meursaults_total.pdf#page=28"
+        ],
+        "newReplacement": null
+      },
+      {
+        "id": "K-target-496-3",
+        "source": "MANGA|1985|시티헌터",
+        "target": "ANIME|2014|기생수",
+        "grade": "fail",
+        "reason": "인물의 과장된 표정과 숙주 몸 자체가 변형되는 애니메이션은 서사·작화상 다른 현상이다. 지면의 도시 배경 대비가 변형 동작에 대응하는 어떤 선을 남기는지 보여주지 않는다.",
+        "checked": [
+          "https://catalog.coamix.co.jp/cityhunter/",
+          "https://madhouse.co.jp/works/tv_kiseiju/",
+          "https://www.ntv.co.jp/english/pc/2014/07/parasyte--the-maxim-.html"
+        ],
+        "newReplacement": null
+      },
+      {
+        "id": "K-target-247-1",
+        "source": "MANGA|1991|유리 가면",
+        "target": "ANIME|2016|모브 사이코 100",
+        "grade": "unverified",
+        "reason": "출판사에는 미우치 스즈에 작품이 있지만 제시된 1991년 구글도서 식별자와 대사 한순간을 분할한 특정 페이지를 연결하지 못했다. 타 판본이나 2016년 애니의 일반 액션 양상을 대신 입증으로 쓰지 않았다.",
+        "checked": [
+          "https://www.hakusensha.co.jp/glass/",
+          "https://books.google.com/books?id=cleFzgEACAAJ",
+          "https://www.googleapis.com/books/v1/volumes/cleFzgEACAAJ",
+          "https://www.crunchyroll.com/news/interviews/2019/7/30/interview-mob-psychos-director-is-changing-hearts-and-getting-in-trouble-with-the-president-of-bones-2"
+        ],
+        "newReplacement": null
+      },
+      {
+        "id": "K-target-247-3",
+        "source": "MANGA|1991|유리 가면",
+        "target": "BOOK|1919|데미안",
+        "grade": "contradiction",
+        "reason": "헤세 원문에서 싱클레어가 보내는 그림은 새가 지구본에서 나오는 그림이다. ‘알을 깨고 나온다’는 해석은 돌려받은 쪽지의 문장이다. 그림의 내용과 답장을 합쳤고, 1919년 판본의 실제 시각 배치로도 볼 수 없다. 1991 만화의 해당 페이지도 특정되지 않았다.",
+        "checked": [
+          "https://dev.gutenberg.org/cache/epub/74222/pg74222-images.html",
+          "https://www.hakusensha.co.jp/glass/",
+          "https://books.google.com/books?id=cleFzgEACAAJ"
+        ],
+        "newReplacement": null
+      },
+      {
+        "id": "K-target-93-2",
+        "source": "MANGA|1998|배가본드",
+        "target": "FILM|2015|하이-라이즈",
+        "grade": "fail",
+        "reason": "이노우에의 원화집·시연과 휘틀리의 방 안 콘크리트 리브·폐기물에 대한 인터뷰는 각자 실제 작업을 지시한다. 그러나 비워 둔 종이는 지지면인 반면 어질러진 아파트는 극중 세트 상태다. 카드에는 질감이라는 말 외에 두 작업을 이어주는 시각 조작이 없다.",
+        "checked": [
+          "https://itplanning.co.jp/works/vb-jpn-sumi/",
+          "https://ramenparados.com/xx-salon-manga-bcn-masterclass-inoue/",
+          "https://filmmakermagazine.com/95741-managing-rubble-and-the-degradation-of-the-building-ben-wheatley-on-high-rise/"
+        ],
+        "newReplacement": null
+      },
+      {
+        "id": "K-target-238-2",
+        "source": "TV|2022|작은 아씨들",
+        "target": "BOOK|1965|듄",
+        "grade": "fail",
+        "reason": "정서경 설명의 푸른 난초는 반복 소품이고, 허버트의 소설에서 인물의 눈이 온통 푸르다는 것은 문자 묘사이다. 1965 판본의 삽화·색 설계가 아니며 두 파란 사물이 있다는 것만으로 형식적 비교가 되지 않는다.",
+        "checked": [
+          "https://m.kukinews.com/article/view/kuk202210200167",
+          "https://content.penguinrandomhouse.de/content/edition/excerpts_extended/Leseprobe_978-3-453-27446-4.pdf#page=69"
+        ],
+        "newReplacement": null
+      },
+      {
+        "id": "K-target-350-3",
+        "source": "TV|2024|기생수: 더 그레이",
+        "target": "FILM|2015|하이-라이즈",
+        "grade": "fail",
+        "reason": "덱스터는 수인 얼굴·눈·입의 디지털 변형을, 휘틀리는 콘크리트 리브와 건물 쇠락의 설계를 증언한다. 배우의 피부를 변형해 공존을 표현하는 일과 쓰레기가 쌓인 건축 세트에는 ‘표면’ 외에 카드가 설명하는 공통 조형 원리가 없다.",
+        "checked": [
+          "https://dexterstudios.com/netflix-releases-its-latest-original-series-parasyte-the-grey-dexter-studios-uses-its-own-tech-to-debut-a-new-masterpiece-sci-fi-creature/",
+          "https://filmmakermagazine.com/95741-managing-rubble-and-the-degradation-of-the-building-ben-wheatley-on-high-rise/"
+        ],
+        "newReplacement": null
+      }
+    ],
+    "panelSha256": "ff240d64e2604e19d62e61d9f6c49ec987e9d09637d373c9148e7f8e30669cef",
+    "ratingsSha256": "dc23307602588b14ce039871a03e9d16b356b5712d79c0b695b8676c51d5b904"
+  },
+  "outside": {
+    "strict": 9,
+    "partial": 5,
+    "failed": 22,
+    "slots": 36,
+    "shown": 16,
+    "blank": 20,
+    "shownStrict": 9,
+    "newShown": 0,
+    "newStrict": 0,
+    "newFailed": [],
+    "othersShown": 16,
+    "othersStrict": 9,
+    "shownFailureList": [
+      {
+        "id": "K-outside-509-3",
+        "source": "MANGA|1984|드래곤볼",
+        "target": "BOOK|1953|유년기의 끝",
+        "grade": "fail",
+        "reason": "The publisher's excerpt supports the rocket race, shifting point of view and descending ships; it is narrative prose. It supplies no illustrated page, layout, graphic scale, or other visual treatment that could be compared with the 1984 drawn panel.",
+        "checked": [
+          "https://en.dragon-ball-official.com/news/01_672.html",
+          "https://penguinrandomhousehighereducation.com/book/?isbn=9780345444059"
+        ],
+        "newReplacement": null
+      },
+      {
+        "id": "K-outside-523-3",
+        "source": "MANGA|1997|원피스",
+        "target": "BOOK|1953|유년기의 끝",
+        "grade": "fail",
+        "reason": "The publisher supplies real prose imagery and narrative changes of scale, not a drawn or photographed composition. The One Piece low-angle observation cannot make both sides visual; a cross-medium comparison of literary imagery would belong under a different claim.",
+        "checked": [
+          "https://www.jump-mangasho.com/interview/furudate-sensei-vol5/",
+          "https://penguinrandomhousehighereducation.com/book/?isbn=9780345444059"
+        ],
+        "newReplacement": null
+      }
+    ],
+    "panelSha256": "b3974fa24a29f7034a8b37bf475f29ea5bcd49195c2275eb9530cdce79e598b4",
+    "ratingsSha256": "b8c97be187bc57beb8f89a6713c4ec63e1b6aa884f2b9aa082ab2152529a511d"
+  },
+  "combined": {
+    "strict": 15,
+    "partial": 20,
+    "failed": 37,
+    "slots": 72,
+    "shown": 50,
+    "blank": 22,
+    "shownStrict": 15,
+    "newShown": 8,
+    "newStrict": 6,
+    "othersShown": 42,
+    "othersStrict": 9
+  }
+}

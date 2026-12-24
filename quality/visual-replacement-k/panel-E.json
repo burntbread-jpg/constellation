@@ -1,0 +1,1788 @@
+[
+  {
+    "id": "6d2370a0171e6fe1f28aeef1",
+    "source": "BOOK|2014|소년이 온다",
+    "sourceId": "catalog:book:소년이온다:2014",
+    "target": "FILM|1972|대부",
+    "targetId": "catalog:film:대부:1972",
+    "reason": "빛과 그림자의 배치 · 〈소년이 온다〉: 관 주변의 촛불과 어두운 실내를 대비하는 문장 이미지. 〈대부〉: 실내 인물의 눈 주위에 깊은 그림자를 남기는 조명.",
+    "aEvidence": [
+      {
+        "text": "시신을 천으로 덮고 촛불을 켜고 불꽃의 푸른 중심을 응시하는 인물을 작가가 직접 설명한다.",
+        "url": "https://www.nobelprize.org/uploads/2024/12/han-lecture-english.pdf#page=9",
+        "label": "한강, 노벨문학상 수상 강연",
+        "anchor": "Dong-ho, 장례와 촛불을 설명하는 대목"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "눈을 항상 숨긴 것이 아니라 때로 볼 수 없게 해 인물의 속내를 감췄다고 설명한다.",
+        "url": "https://www.newyorker.com/magazine/1997/03/24/godfatherhood",
+        "label": "Gordon Willis 촬영감독 직접 발언",
+        "anchor": "Brando 눈을 가끔 보이지 않게 한 조명 설명"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "8d97a8db0fabe73fd89566ea",
+    "source": "BOOK|1948|설국",
+    "sourceId": "googlebooks:FG98DwAAQBAJ",
+    "target": "ANIME|1997|퍼펙트 블루",
+    "targetId": "fallback:anime:perfect-blue",
+    "reason": "프레임 안의 배치 · 〈설국〉: 열차 차창의 반사와 바깥 풍경을 하나의 문장 이미지에 겹침. 〈퍼펙트 블루〉: 창문과 거울의 반사로 인물 형상을 중첩.",
+    "aEvidence": [
+      {
+        "text": "시마무라와 고마코의 온천마을을 다루는 소설이며, 해당 출판 페이지가 차창 중첩의 원판 이미지를 제시하지는 않는다.",
+        "url": "https://www.penguinrandomhouse.com/books/90459/snow-country-by-yasunari-kawabata/",
+        "label": "Penguin Random House",
+        "anchor": "Snow Country 출판 소개"
+      },
+      {
+        "text": "카탈로그 키는 가와바타 야스나리의 한국어 판본이다. 영어판 소개와 구별.",
+        "url": "https://books.google.com/books?id=FG98DwAAQBAJ",
+        "label": "Google Books 제공판",
+        "anchor": "FG98DwAAQBAJ, ISBN 9788937493614"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "미마가 출연하는 극과 배우 자신의 현실을 혼동하는 구성을 확인. 거울의 특정 숏을 플롯만으로 입증할 수 없음.",
+        "url": "https://gkids.com/films/perfect-blue/",
+        "label": "GKIDS",
+        "anchor": "Perfect Blue 작품 소개"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "f9180a0b29b13b485f122711",
+    "source": "BOOK|1851|모비 딕",
+    "sourceId": "catalog:undefined",
+    "target": "GAME|2022|SIGNALIS",
+    "targetId": "static:game:SIGNALIS",
+    "reason": "프레임 안의 배치 · 〈모비 딕〉: 선박 이야기 사이에 고래의 분류와 묘사를 독립된 장으로 삽입. 〈SIGNALIS〉: 강렬한 단색 바탕 위에 굵은 문자를 배치한 삽입 화면.",
+    "aEvidence": [
+      {
+        "text": "항해 서술 안에 별도로 번호를 붙인 고래 분류 장이 실제로 들어 있다.",
+        "url": "https://www.gutenberg.org/cache/epub/2701/pg2701-images.html",
+        "label": "Herman Melville 소설 원문",
+        "anchor": "목차 및 XXXII: Cetology"
+      },
+      {
+        "text": "같은 해 영국·미국판이 다르므로 원작과 출판연도를 확인하되 개별 판면을 혼용하지 않는다.",
+        "url": "https://www.newberry.org/uploads/files/MelvilleExhibitionChecklist.pdf",
+        "label": "Newberry 소장 초판 실물 목록",
+        "anchor": "1851 런던 Richard Bentley / 뉴욕 Harper & Brothers"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "공동개발자 Barbara Wittmann은 엘스터가 폐시설의 복도에서 왜곡된 형체를 만나며 진행한다고 설명한다. 글자 삽입화면의 특정 바탕색·배열·방 지도의 구획은 이 진술로 증명하지 않았다.",
+        "url": "https://blog.playstation.com/?p=366753",
+        "label": "rose-engine, PlayStation 개발자 글",
+        "anchor": "Signalis 소개: 탐색 / 스크린샷 및 게임플레이 예시"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "575685fe61d5a70ed4ec822a",
+    "source": "BOOK|1985|시녀 이야기",
+    "sourceId": "openlibrary:/works/OL675783W",
+    "target": "FILM|1966|퍼소나",
+    "targetId": "tmdb:movie:797",
+    "reason": "두 이미지 모두 사람의 경계를 얼굴 접합으로 흔든다. 초판 재킷의 콜라주에서는 얼굴과 몸의 비례가 어긋나 접합이 보이고, 영화에서는 두 배우의 반쪽이 한 얼굴처럼 맞아 누구의 얼굴인지 구분이 흐려진다.\n〈시녀 이야기〉 1985년 캐나다 초판의 가운데 콜라주는 정면을 보는 성인 얼굴을 아이처럼 작은 몸에 얹고, 큰 인물의 손이 그 몸을 감싸게 붙였다.\n〈퍼소나〉 베리만은 리브 울만과 비비 안데르손의 얼굴 절반씩을 결합해, 눈과 입이 이어진 한 사람의 얼굴처럼 보이게 했다.",
+    "aEvidence": [
+      {
+        "text": "1985년 캐나다 초판의 가운데 콜라주는 정면을 보는 성인 얼굴을 아이처럼 작은 몸에 얹고, 큰 인물의 손이 그 몸을 감싸게 붙였다.",
+        "url": "https://penguinshop.ca/blogs/news/look-back-at-canadian-covers-for-the-handmaids-tale",
+        "label": "McClelland & Stewart 출판 아카이브 · 1985년 첫 양장 실물 사진",
+        "anchor": "1985 M&S first hardcover edition: central framed collage; 1986 Seal 표지 아님"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "베리만은 리브 울만과 비비 안데르손의 얼굴 절반씩을 결합해, 눈과 입이 이어진 한 사람의 얼굴처럼 보이게 했다.",
+        "url": "https://www.ingmarbergman.se/en/production/persona",
+        "label": "Ingmar Bergman Foundation · 감독 회고와 영화 스틸",
+        "anchor": "half Ullmann's and half Andersson's"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://peoplesgdarchive.org/item/3523/the-handmaid-s-tale",
+      "claim": "Margaret Atwood의 1985 캐나다 초판. Gail Geltner 콜라주, Tad Aronowicz 표지 디자인. TV 홍보 표지나 1986 미국판과 구분."
+    },
+    "targetIdentity": {
+      "url": "https://www.ingmarbergman.se/en/production/persona",
+      "claim": "Ingmar Bergman, 스웨덴 극영화 Persona, 1966."
+    }
+  },
+  {
+    "id": "88626217771cf1357ef0caea",
+    "source": "BOOK|2015|앵무새 죽이기",
+    "sourceId": "googlebooks:ZTqNCgAAQBAJ",
+    "target": "FILM|2003|올드보이",
+    "targetId": "catalog:film:올드보이:2003",
+    "reason": "공간을 나누는 방식 · 〈앵무새 죽이기〉: 동네 골목과 집 앞 계단과 법정의 이동을 중심으로 장면을 배치. 〈올드보이〉: 좁고 가로로 긴 복도를 무대처럼 펼친 구성.",
+    "aEvidence": [
+      {
+        "text": "2015년 국내 번역판 식별. 골목·법정 이동을 잇는 독립 삽화나 지도 판면은 확인되지 않는다.",
+        "url": "https://www.yes24.com/Product/Goods/18757278",
+        "label": "열린책들 2015판 유통 서지 및 미리보기",
+        "anchor": "2015 하퍼 리 작품 판본"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "긴 복도에서 옆으로 펼치는 집단 격투의 미술과 촬영을 해당 감독이 설명한다.",
+        "url": "https://www.vanityfair.com/video/watch/notes-on-a-scene-park-chan-wook-breaks-down-oldboy-fight-scenes",
+        "label": "박찬욱 감독 장면 해설",
+        "anchor": "2003년 영화 복도 격투 장면 해설·원본 프레임"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "94048585b22ce4eb00a372b0",
+    "source": "BOOK|2005|나를 보내지 마",
+    "sourceId": "googlebooks:CAFDEAAAQBAJ",
+    "target": "GAME|2022|SIGNALIS",
+    "targetId": "static:game:SIGNALIS",
+    "reason": "공간을 나누는 방식 · 〈나를 보내지 마〉: 철조망에 붙은 쓰레기와 그 너머 펼쳐진 빈 노퍽 들판의 묘사. 〈SIGNALIS〉: 반복해 오가는 방을 좁은 복도로 연결한 지도 구조.",
+    "aEvidence": [
+      {
+        "text": "황량한 들판 울타리를 마지막 기억의 장소로 서술한다. 페이지 위 지도나 시각적 경로를 증명하지 않는다.",
+        "url": "https://ieas-szeged.hu/downtherabbithole/wp-content/uploads/2020/02/Ishiguro-Kazuo-Never-Let-Me-Go-2012-Vintage.pdf#page=222",
+        "label": "Kazuo Ishiguro, Vintage 원작 본문",
+        "anchor": "23장, 마지막 Norfolk 여행 / 쓰레기가 걸린 울타리"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "공동개발자 Barbara Wittmann은 엘스터가 폐시설의 복도에서 왜곡된 형체를 만나며 진행한다고 설명한다. 글자 삽입화면의 특정 바탕색·배열·방 지도의 구획은 이 진술로 증명하지 않았다.",
+        "url": "https://blog.playstation.com/?p=366753",
+        "label": "rose-engine, PlayStation 개발자 글",
+        "anchor": "Signalis 소개: 탐색 / 스크린샷 및 게임플레이 예시"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "7874baf6b87b05f265fab0cc",
+    "source": "BOOK|1868|작은 아씨들",
+    "sourceId": "catalog:undefined",
+    "target": "BOOK|1952|노인과 바다",
+    "targetId": "catalog:book:노인과바다:series",
+    "reason": "공간을 나누는 방식 · 〈작은 아씨들〉: 온 가족이 모여 앉는 작은 거실과 벽난로 주변을 묘사. 〈노인과 바다〉: 작은 배의 가장자리와 수평선 사이 넓은 물을 반복적으로 묘사.",
+    "aEvidence": [
+      {
+        "text": "벽난로에 슬리퍼를 데우고 램프를 밝히는 가족의 실내 행동이 이어진다.",
+        "url": "https://www.gutenberg.org/cache/epub/514/pg514-images.html",
+        "label": "Louisa May Alcott 소설 원문",
+        "anchor": "I장: Beth, hearth, lamp"
+      },
+      {
+        "text": "제1부 1868 원작 및 작가를 별도로 식별한다. 후대 영화 스틸이나 1869년 2부 삽화를 이 텍스트에 합치지 않는다.",
+        "url": "https://etc.usf.edu/lit2go/36/little-women/409/part-1-chapter-2-a-merry-christmas/",
+        "label": "University of South Florida, Alcott 원문",
+        "anchor": "Little Women, part 1, 1868"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "한 노인이 작은 배로 먼바다에 나가는 설정을 확인. 특정 문단의 수평선 배치·시점 이동은 이 가이드로 확인되지 않는다.",
+        "url": "https://www.simonandschuster.com/books/Old-Man-and-the-Sea/Ernest-Hemingway/9780743237307",
+        "label": "Simon & Schuster, 1952 작품 독서 가이드",
+        "anchor": "Reading Group Guide, Santiago와 skiff"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "df4aa09e27e71688bcd04ad9",
+    "source": "BOOK|1898|나사의 회전",
+    "sourceId": "catalog:undefined",
+    "target": "GAME|2022|SIGNALIS",
+    "targetId": "static:game:SIGNALIS",
+    "reason": "공간을 나누는 방식 · 〈나사의 회전〉: 저택의 창과 탑의 형상을 멀리 바라보는 문장 이미지의 반복. 〈SIGNALIS〉: 반복해 오가는 방을 좁은 복도로 연결한 지도 구조.",
+    "aEvidence": [
+      {
+        "text": "멀리 있는 탑의 높이와 관찰자의 시선, 이후 창문과의 거리로 인물의 출현을 서술한다.",
+        "url": "https://www.gutenberg.org/cache/epub/209/pg209-images.html",
+        "label": "Henry James 소설 원문",
+        "anchor": "탑 꼭대기에 나타나는 인물 단락"
+      },
+      {
+        "text": "1898년에 연재본과 수록 단행본이 공존한다. 구체적으로 지정되지 않은 1898판을 특정 삽화가 있는 연재본으로 자동 승격하지 않는다.",
+        "url": "https://en.wikisource.org/wiki/The_Turn_of_the_Screw",
+        "label": "Wikisource, original edition index",
+        "anchor": "1898 Collier’s Weekly 연재 / 단행본 구분"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "공동개발자 Barbara Wittmann은 엘스터가 폐시설의 복도에서 왜곡된 형체를 만나며 진행한다고 설명한다. 글자 삽입화면의 특정 바탕색·배열·방 지도의 구획은 이 진술로 증명하지 않았다.",
+        "url": "https://blog.playstation.com/?p=366753",
+        "label": "rose-engine, PlayStation 개발자 글",
+        "anchor": "Signalis 소개: 탐색 / 스크린샷 및 게임플레이 예시"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "a98929778fd01b5f0d823e40",
+    "source": "BOOK|1847|제인 에어",
+    "sourceId": "catalog:undefined",
+    "target": "FILM|2019|어스",
+    "targetId": "tmdb:movie:458723",
+    "reason": "색의 대비 · 〈제인 에어〉: 붉은색 커튼과 가구로 둘러싸인 방을 강렬한 색 이미지로 묘사. 〈어스〉: 붉은 의상과 어두운 배경의 대비.",
+    "aEvidence": [
+      {
+        "text": "붉은 다마스크 커튼과 양탄자·진홍 탁상보를 열거해 방의 색을 읽히게 한다.",
+        "url": "https://www.gutenberg.org/cache/epub/1260/pg1260-images.html",
+        "label": "Charlotte Brontë 소설 원문",
+        "anchor": "II, red-room"
+      },
+      {
+        "text": "1847년 원작 소설과 작가를 확인한다. 이후 판에서 새로 그린 삽화로 원작의 판면을 추정하지 않는다.",
+        "url": "https://www.britishlibrary.cn/en/works/charlotte-brontes-jane-eyre/",
+        "label": "British Library 서지",
+        "anchor": "Charlotte Brontë, Jane Eyre (1847)"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "화면 안 실제 의상의 빨강과 그 뒤 어두운 나무·진입로가 대비된다.",
+        "url": "https://www.abc.net.au/news/2019-04-06/us-jordan-peele-film-uses-costume-design-to-telegraph-its-themes/10952464",
+        "label": "의상디자이너 Kym Barrett 인터뷰 / Universal 제공 스틸",
+        "anchor": "어두운 진입로의 빨간 작업복 네 사람"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "191ec7e39c01d56bb065b6e4",
+    "source": "BOOK|1890|도리언 그레이의 초상",
+    "sourceId": "catalog:undefined",
+    "target": "ANIME|1997|소녀혁명 우테나",
+    "targetId": "catalog:anime:소녀혁명우테나:1997",
+    "reason": "이미지의 반복 · 〈도리언 그레이의 초상〉: 동일한 초상화의 표면 변화를 반복 묘사. 〈소녀혁명 우테나〉: 결투장 계단을 오르는 동일 화면의 반복.",
+    "aEvidence": [
+      {
+        "text": "초상화가 대신 늙는 소설이다. 1890 잡지판과 1891 확장판·후대 삽화의 구별 필요.",
+        "url": "https://www.gutenberg.org/ebooks/26740",
+        "label": "Project Gutenberg",
+        "anchor": "Oscar Wilde, 도리언 그레이 텍스트 서지"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "1997년 TV판에서 계단 오르는 작화와 음악을 반복 재사용하는 방식을 분석한 해당 작품 대상 연구.",
+        "url": "https://www.bigakukai.jp/wp-content/uploads/2023/03/2022_03.pdf#page=4",
+        "label": "일본미학회 연구발표",
+        "anchor": "幾原邦彦『少女革命ウテナ』におけるバンクの役割, 계단 장면 분석"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "405670a2078104f8a9b07b10",
+    "source": "BOOK|1925|위대한 개츠비",
+    "sourceId": "catalog:undefined",
+    "target": "FILM|2004|이터널 선샤인",
+    "targetId": "fallback:film:eternal-sunshine",
+    "reason": "공간을 나누는 방식 · 〈위대한 개츠비〉: 만 건너 부두 끝의 초록 불빛과 이를 바라보는 인물의 거리 묘사. 〈이터널 선샤인〉: 서로 다른 기억의 장소가 문 하나로 바로 이어지는 전환.",
+    "aEvidence": [
+      {
+        "text": "만 너머 부두의 초록불을 문장 속 작은 점으로 되풀이한다. 인쇄면 조명이나 촬영 장치에 관한 진술은 아니다.",
+        "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
+        "label": "F. Scott Fitzgerald, 원문",
+        "anchor": "I, V, IX; dock/green light"
+      },
+      {
+        "text": "Fitzgerald 1925 원작 실물은 독립 식별된다. 서비스에 등록됐던 개별 제공자 ID를 복원했다는 뜻은 아니다.",
+        "url": "https://www.sothebys.com/en/articles/a-guide-to-identifying-the-great-gatsby-first-editions",
+        "label": "1925년 초판 실물 비교",
+        "anchor": "Scribner, 1925, 표지·쇄 식별 증거"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "기억 장면을 변형하는 현장 효과·카메라 흔들기는 확인된다. 이 자료로 특정 문 연결 및 인물 스포트의 구체적 위치는 확정하지 않았다.",
+        "url": "https://www.focusfeatures.com/article/legacy_eternal-sunshine_13-year-anniversary",
+        "label": "배급사 Focus Features, 제작진 회고",
+        "anchor": "Practical visual effects / in-camera (anniversary essay)"
+      },
+      {
+        "text": "서로 다른 만남의 시간을 구분하는 두 장면에서 파란 머리와 녹색 머리를 명시한다.",
+        "url": "https://bluecatscreenplay.com/wp-content/uploads/2024/03/Eternal-Sunshine-of-the-Spotless-Mind-Script.pdf",
+        "label": "Charlie Kaufman 촬영 각본",
+        "anchor": "첫 식당에서 파란 머리, 초기 만남 회상 중 green hair 컷 지문"
+      },
+      {
+        "text": "영화에서 클레멘타인의 머리색이 여러 번 달라지는 사실을 배급사가 확인한다.",
+        "url": "https://www.focusfeatures.com/article/eternal-sunshine-of-the-spotless-mind_20th-anniversary",
+        "label": "Focus Features 20주년 회고",
+        "anchor": "Clementine의 hair color가 바뀌는 완성본 설명"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "6d5543729e037e75188bf701",
+    "source": "BOOK|1987|노르웨이의 숲",
+    "sourceId": "catalog:book:노르웨이의숲:1987",
+    "target": "FILM|2004|이터널 선샤인",
+    "targetId": "fallback:film:eternal-sunshine",
+    "reason": "공간을 나누는 방식 · 〈노르웨이의 숲〉: 나오코와 나란히 걷는 들판과 찾을 수 없는 우물 위치를 묘사. 〈이터널 선샤인〉: 서로 다른 기억의 장소가 문 하나로 바로 이어지는 전환.",
+    "aEvidence": [
+      {
+        "text": "원작과 연인을 회상하는 설정 확인. 들판의 우물 위치를 그대로 보여 주는 인쇄된 그림은 확인되지 않는다.",
+        "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780375704024",
+        "label": "PRH Higher Education, 작품 페이지",
+        "anchor": "Norwegian Wood, 1987 원작 / Watanabe의 기억"
+      },
+      {
+        "text": "와타나베는 우물을 자신이 직접 본 적이 없다고 한다. 나오코가 들려준 우물의 상과 실제로 본 초원이 기억 속에서 합쳐진다.",
+        "url": "https://www.cunshang.net/book/nor_en/1.html",
+        "label": "무라카미 하루키 소설 1장 영문 번역 발췌",
+        "anchor": "첫 장 meadow / field well"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "기억 장면을 변형하는 현장 효과·카메라 흔들기는 확인된다. 이 자료로 특정 문 연결 및 인물 스포트의 구체적 위치는 확정하지 않았다.",
+        "url": "https://www.focusfeatures.com/article/legacy_eternal-sunshine_13-year-anniversary",
+        "label": "배급사 Focus Features, 제작진 회고",
+        "anchor": "Practical visual effects / in-camera (anniversary essay)"
+      },
+      {
+        "text": "서로 다른 만남의 시간을 구분하는 두 장면에서 파란 머리와 녹색 머리를 명시한다.",
+        "url": "https://bluecatscreenplay.com/wp-content/uploads/2024/03/Eternal-Sunshine-of-the-Spotless-Mind-Script.pdf",
+        "label": "Charlie Kaufman 촬영 각본",
+        "anchor": "첫 식당에서 파란 머리, 초기 만남 회상 중 green hair 컷 지문"
+      },
+      {
+        "text": "영화에서 클레멘타인의 머리색이 여러 번 달라지는 사실을 배급사가 확인한다.",
+        "url": "https://www.focusfeatures.com/article/eternal-sunshine-of-the-spotless-mind_20th-anniversary",
+        "label": "Focus Features 20주년 회고",
+        "anchor": "Clementine의 hair color가 바뀌는 완성본 설명"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "bbaab75b109d01eea7a75877",
+    "source": "BOOK|2013|보물섬",
+    "sourceId": "googlebooks:7IAaCgAAQBAJ",
+    "target": "ANIME|2021|서니 보이",
+    "targetId": "catalog:anime:서니보이:2021",
+    "reason": "공간을 나누는 방식 · 〈보물섬〉: 섬의 장소와 이동을 항해 경로 및 육지 지형으로 상세하게 묘사. 〈서니 보이〉: 텅 빈 배경과 떠 있는 섬으로 비현실적인 공간 구성.",
+    "aEvidence": [
+      {
+        "text": "로버트 루이스 스티븐슨의 해당 한국어판 서지. 작가가 지도를 보고 착상했다는 소개와 이 판의 실제 지도 수록은 다르다.",
+        "url": "https://books.google.com/books?id=7IAaCgAAQBAJ",
+        "label": "Google Books 제공판",
+        "anchor": "7IAaCgAAQBAJ / 열린책들 세계문학 135"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "내면을 말로 들려주지 않고 그림으로 전달한다고 설명. 특정 섬 지형 도해는 아님.",
+        "url": "https://fullfrontal.moe/2000-lightyears-into-sonny-boy-interview-with-shingo-natsume/",
+        "label": "나츠메 신고·미술진 인터뷰",
+        "anchor": "Annecy, 내부 독백을 배제한 스토리보드 설명"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "c2feeb32a4554af9a62e38e6",
+    "source": "BOOK|1965|듄",
+    "sourceId": "openlibrary:/works/OL893414W",
+    "target": "FILM|2001|멀홀랜드 드라이브",
+    "targetId": "catalog:film:멀홀랜드드라이브:2001",
+    "reason": "색의 대비 · 〈듄〉: 홍채와 흰자 전체가 푸른 눈을 반복해서 묘사. 〈멀홀랜드 드라이브〉: 파란 상자와 붉은 무대 커튼의 반복.",
+    "aEvidence": [
+      {
+        "text": "1965 원작 소설의 발췌를 식별했다. 여기서 색안의 반복이나 사람과 벌레 크기를 나타낸 판면은 확인하지 못했다.",
+        "url": "https://sites.prh.com/dune/read-an-excerpt",
+        "label": "Penguin Random House, Dune 공식 발췌",
+        "anchor": "Read an Excerpt, Frank Herbert"
+      },
+      {
+        "text": "등장인물들의 독특한 청색 눈을 여러 번 묘사한다. 후대 인쇄본에 실린 원문으로, 1965년 초판의 표지나 내지 색 인쇄 증거는 아니다.",
+        "url": "https://logoilibrary.com/wp-content/uploads/2020/05/Dune-Chronicles-volume-1-Frank-Herbert-Dune-40th-Anniversary-Edition-Ace-Trade-2005.pdf#page=366",
+        "label": "Frank Herbert, Ace 40주년판 소설 본문",
+        "anchor": "Piter와 Gurney/hooded Fremen, blue-in-blue"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "2001년 린치의 영화임을 확인한다. 소개만으로 파란 상자와 빨간 커튼이 반복 등장하는 횟수·배치 또는 운전석 숏을 확인한 것은 아니다.",
+        "url": "https://www.criterion.com/films/28050-mulholland-dr",
+        "label": "Criterion, 영화 정식 판본",
+        "anchor": "Mulholland Dr. (2001) / 감독 승인 판본"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "44b734440e6e92a9a01ae1b3",
+    "source": "BOOK|1851|모비 딕",
+    "sourceId": "catalog:undefined",
+    "target": "MANGA|1954|불새",
+    "targetId": "catalog:manga:불새:series",
+    "reason": "프레임 안의 배치 · 〈모비 딕〉: 선박 이야기 사이에 고래의 분류와 묘사를 독립된 장으로 삽입. 〈불새〉: 칸의 크기 변화로 작은 개인과 광대한 공간을 대비.",
+    "aEvidence": [
+      {
+        "text": "고래 분류에 독립 장을 쓴 텍스트의 장 구조다. 만화 칸/애니 컬러 면의 평면 배치인 것은 아니다.",
+        "url": "https://www.gutenberg.org/cache/epub/2701/pg2701-images.html",
+        "label": "Project Gutenberg",
+        "anchor": "Moby Dick, 장목록 및 Cetology"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "확인된 설명은 1969년 우주편의 에피소드; 전체 시리즈 1954 첫 연재 또는 특정 권의 패널 크기로 자동 확장하지 않는다.",
+        "url": "https://tezukaosamu.net/en/manga/393.html",
+        "label": "데즈카 오사무 공식 작품관",
+        "anchor": "Phoenix: Space / COM 1969년 3~7월"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "756e64dc1e79069ffb2d27c6",
+    "source": "BOOK|2021|The Rock from the Sky",
+    "sourceId": "openlibrary:/works/OL24327822W",
+    "target": "FILM|2011|멜랑콜리아",
+    "targetId": "tmdb:movie:62215",
+    "reason": "두 작품에서 독자와 관객은 인물보다 먼저 위협의 크기를 본다. 책은 대사를 끊고 페이지 한 번으로 머리 위 바위를 드러내지만, 영화는 충돌의 느린 전경을 맨 앞에 두고 남은 시간을 기다리게 한다.\n〈The Rock from the Sky〉 클라센은 아래서 인물이 움직이지 않겠다고 고집할 때 페이지를 넘겨 아무 말 없이 그 위로 떨어지는 바위만 보여 준다.\n〈멜랑콜리아〉 영화는 본격적인 자매 이야기 전에 초저속 이미지들의 몽타주와 지구를 삼키는 거대한 행성의 전경을 앞서 놓는다.",
+    "aEvidence": [
+      {
+        "text": "클라센은 아래서 인물이 움직이지 않겠다고 고집할 때 페이지를 넘겨 아무 말 없이 그 위로 떨어지는 바위만 보여 준다.",
+        "url": "https://www.thereadingculturepod.com/jon-klassen",
+        "label": "작가·삽화가 존 클라센 인터뷰",
+        "anchor": "The Rock From the Sky: turn the page / rock silently falling somewhere above him"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "영화는 본격적인 자매 이야기 전에 초저속 이미지들의 몽타주와 지구를 삼키는 거대한 행성의 전경을 앞서 놓는다.",
+        "url": "https://www.fxguide.com/fxfeatured/melancholia-when-worlds-collide-beautifully/",
+        "label": "VFX 감독 피터 요르트·제작진 인터뷰",
+        "anchor": "opening dream vision sequence; Earth enveloped; collision effects"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.candlewick.com/9781536215625/the-rock-from-the-sky/",
+      "claim": "Jon Klassen 글·그림, 2021년 Candlewick 그림책 The Rock from the Sky, ISBN 9781536215625."
+    },
+    "targetIdentity": {
+      "url": "https://www.fxguide.com/fxfeatured/melancholia-when-worlds-collide-beautifully/",
+      "claim": "라르스 폰 트리에 감독의 2011년 극영화 Melancholia와 그 충돌 장면 제작진."
+    }
+  },
+  {
+    "id": "d434a68c1632893c3a969398",
+    "source": "BOOK|1919|데미안",
+    "sourceId": "openlibrary:/works/OL30457295W",
+    "target": "ANIME|1995|신세기 에반게리온",
+    "targetId": "catalog:anime:신세기에반게리온:1995",
+    "reason": "프레임 안의 배치 · 〈데미안〉: 알에서 나오는 새의 그림을 편지와 문장 속 이미지로 서술. 〈신세기 에반게리온〉: 인물을 엘리베이터 양끝에 놓는 고정 구도.",
+    "aEvidence": [
+      {
+        "text": "싱클레어의 변화와 상징이 산문으로 제시된다. 삽화의 화면 배치를 증명하지는 않는다.",
+        "url": "https://www.penguinrandomhouse.com/books/299804/demian-by-hermann-hesse-foreword-by-james-franco-introduction-by-ralph-freedman-translated-by-damion-searls/9780143106784/readers-guide/",
+        "label": "Penguin",
+        "anchor": "Demian 독서 안내"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "TV판 연출 인터뷰임은 확인하되 엘리베이터 화면 위치·길이의 직접 근거와 구분했다.",
+        "url": "https://gwern.net/doc/anime/eva/tv/1996-newtype-anno-interview",
+        "label": "뉴타입 안노 인터뷰 번역본",
+        "anchor": "1996 인터뷰, 불어 중역 표시"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "c7f45951f00d7e7516abb1a1",
+    "source": "BOOK|1818|프랑켄슈타인",
+    "sourceId": "openlibrary:/works/OL26860869W",
+    "target": "MANGA|2001|강철의 연금술사",
+    "targetId": "fallback:manga:fullmetal-alchemist",
+    "reason": "인물과 배경의 크기 차이 · 〈프랑켄슈타인〉: 북극의 넓은 얼음 지형과 멀리 보이는 썰매의 크기 대비. 〈강철의 연금술사〉: 갑옷의 큰 실루엣과 상대적으로 작은 인물의 대비.",
+    "aEvidence": [
+      {
+        "text": "먼 거리 얼음 위에서 썰매를 목격하는 일이 서신을 통해 전달된다. 소설 장면을 실제 렌즈/평면 구성과 혼동하지 않음.",
+        "url": "https://www.gutenberg.org/cache/epub/41445/pg41445-images.html",
+        "label": "Project Gutenberg",
+        "anchor": "Frankenstein, Walton의 북극 편지"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "아라카와의 만화 신원 확인. 실사·TV판 컷을 원작 칸으로 대신하지 않음.",
+        "url": "https://www.viz.com/fullmetal-alchemist",
+        "label": "VIZ",
+        "anchor": "Fullmetal Alchemist 원작 만화 소개"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "90c0944e34dab8236f93e003",
+    "source": "BOOK|1942|이방인",
+    "sourceId": "catalog:book:이방인:1942",
+    "target": "FILM|1984|아마데우스",
+    "targetId": "tmdb:movie:279",
+    "reason": "빛과 그림자의 배치 · 〈이방인〉: 해변에서 눈부신 햇빛이 눈과 이마에 닿는 감각을 반복 묘사. 〈아마데우스〉: 촛불 색조가 감도는 실내와 무대 조명.",
+    "aEvidence": [
+      {
+        "text": "바위 주위의 눈부신 빛과 이마에 닿는 열 등 주관적 감각이 문장으로 조직된다.",
+        "url": "https://lettrines.net/dotclear/public/Docs_1ere_M_Danset/Oral_-_Descriptif_-_conseils_-_questions/Descriptif_def/1e-Descriptif-portrait-NB-2014-2015-Textes-eleve.pdf#page=9",
+        "label": "카뮈 원문 발췌, Littré 학습 자료",
+        "anchor": "1부 6장 해변 장면"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "실제 샹들리에와 타는 촛불을 놓고 극장에서 촬영했다고 회고한다.",
+        "url": "https://filmmakermagazine.com/1273-milos-forman-goyas-ghosts/",
+        "label": "Miloš Forman 감독 직접 인터뷰",
+        "anchor": "Amadeus 극장 촬영 회상, chandeliers / firemen"
+      },
+      {
+        "text": "시대극 영화와 판본을 특정하는 자료. 촛불 수나 모든 무대의 광원은 이 자료만으로 단정하지 않았다.",
+        "url": "https://milosforman.com/en/movies/amadeus",
+        "label": "감독 공식 아카이브",
+        "anchor": "Amadeus (1984), production stills / film identity"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "06f2bb4077eab0f883eb7455",
+    "source": "BOOK|1932|멋진 신세계",
+    "sourceId": "openlibrary:/works/OL64365W",
+    "target": "BOOK|1965|듄",
+    "targetId": "openlibrary:/works/OL893414W",
+    "reason": "한 세계를 종이 한 면에 어떻게 펼칠까? 헉슬리의 초판은 지구본을 재킷 바깥으로 감싸 손으로 돌려 보게 하고, 《듄》 초판은 책을 펼치면 극점 주위의 지형을 한눈에 읽게 한다.\n〈멋진 신세계〉 레슬리 홀런드는 1932년 영국 초판의 앞·책등·뒤를 이어 하나의 지구본 그림이 책을 감싸게 했다.\n〈듄〉 칠턴의 1965년 초판에 실린 아라키스 지도는 북극을 중심에 두고 방사형 경선과 굽은 위도선을 두 쪽에 펼친다.",
+    "aEvidence": [
+      {
+        "text": "레슬리 홀런드는 1932년 영국 초판의 앞·책등·뒤를 이어 하나의 지구본 그림이 책을 감싸게 했다.",
+        "url": "https://bbrarebooks.cdn.bibliopolis.com/images/upload/bbrb-nyiabf-list-2024.pdf#page=18",
+        "label": "B&B Rare Books 실물 기록 · 초판 재킷",
+        "anchor": "London: Chatto & Windus, 1932; wraparound globe illustration by Leslie Holland"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "칠턴의 1965년 초판에 실린 아라키스 지도는 북극을 중심에 두고 방사형 경선과 굽은 위도선을 두 쪽에 펼친다.",
+        "url": "https://crouchrarebooks.com/wp-content/uploads/2025/03/DCRB_FictionalMaps.pdf#page=93",
+        "label": "Daniel Crouch Rare Books · 초판 내지 맞쪽 지도 사진",
+        "anchor": "1965 Chilton original: Map of Arrakis, north pole and radial lines"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://historical.ha.com/itm/books/science-fiction-and-fantasy/aldous-huxley-brave-new-world-london-chatto-and-windus-1932/a/6319-45168.s",
+      "claim": "Aldous Huxley, 1932 Chatto & Windus 초판, Leslie Holland 디자인."
+    },
+    "targetIdentity": {
+      "url": "https://crouchrarebooks.com/wp-content/uploads/2025/03/DCRB_FictionalMaps.pdf#page=92",
+      "claim": "Frank Herbert, Dune, Chilton 1965 초판 초쇄; 아라키스 맞쪽 지도 (Dorothy de Fontaine 귀속)."
+    }
+  },
+  {
+    "id": "0f486d3ff9fc7b4bfcbe6bc8",
+    "source": "BOOK|2021|The Rock from the Sky",
+    "sourceId": "openlibrary:/works/OL24327822W",
+    "target": "MANGA|1988|기생수",
+    "targetId": "fallback:manga:parasite",
+    "reason": "프레임 안의 배치 · 〈The Rock from the Sky〉: 거의 비어 있는 풍경과 작은 캐릭터를 넓은 페이지에 배치. 〈기생수〉: 작은 표정 칸에서 변형된 형태가 칸을 채우는 전환.",
+    "aEvidence": [
+      {
+        "text": "그림책에서 사건이 일어나기 전후 인물을 그리고 무대가 인물보다 크게 느껴지는 인상을 의도했다고 설명.",
+        "url": "https://tygertale.com/2021/04/15/the-rock-from-the-sky-interview-with-jon-klassen/",
+        "label": "Jon Klassen 인터뷰",
+        "anchor": "Tyger Tale, 샷 전후의 정적 및 큰 무대, 21·30행"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "기생생물이 몸을 바꾸는 만화 신원 확인. 특정 얼굴의 칸이 확대되는 연속 페이지는 미확보.",
+        "url": "https://kodansha.us/series/parasyte/",
+        "label": "Kodansha",
+        "anchor": "Hitoshi Iwaaki, Parasyte 원작"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "898462732a2c5b1f5eeadc77",
+    "source": "BOOK|1984|참을 수 없는 존재의 가벼움",
+    "sourceId": "catalog:book:참을수없는존재의가벼움:1984",
+    "target": "FILM|2003|로스트 인 트랜슬레이션",
+    "targetId": "tmdb:movie:153",
+    "reason": "프레임 안의 배치 · 〈참을 수 없는 존재의 가벼움〉: 거울 앞에서 중절모를 쓴 인물의 몸과 반사 모습을 묘사. 〈로스트 인 트랜슬레이션〉: 호텔 유리창에 기대어 도시를 내려다보는 인물.",
+    "aEvidence": [
+      {
+        "text": "Sabina는 검은 중절모를 쓰고 거울 속 인물상은 변한다. 실제 반사 사진이나 거울 삽화를 이 판면에서 확인한 것은 아니다.",
+        "url": "https://www.generalistlab.com/wp-content/uploads/2018/07/Milan-Kundera-The-Unbearable-Lightness-of-Being.pdf",
+        "label": "밀란 쿤데라, 번역 본문",
+        "anchor": "Sabina와 bowler-hat / mirror episode"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "창밖 높은 도시와 고요한 호텔의 대비를 연출의 출발점으로 설명한다.",
+        "url": "https://www.lost-in-translation.com/qaPopup.html",
+        "label": "Sofia Coppola 인터뷰, 영화 공식 Q&A",
+        "anchor": "Park Hyatt Tokyo, 40층 창문"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "a12043d3448a377c4db57fbf",
+    "source": "BOOK|1868|작은 아씨들",
+    "sourceId": "catalog:undefined",
+    "target": "FILM|2019|작은 아씨들",
+    "targetId": "tmdb:movie:331482",
+    "reason": "같은 가족을 한 프레임 안에 모으되, 1868년 삽화는 의자 한 개로 다섯 사람의 자리를 묶는다. 거윅의 영화는 함께 있던 넓은 숏을 어른들의 개별 숏으로 나누어 그 자리가 사라지는 것까지 보여준다.\n〈작은 아씨들〉 메이 올컷의 1868년 권두화는 어머니의 큰 의자를 중심으로 딸들을 양쪽 팔걸이와 등받이, 발치에 모아 놓는다.\n〈작은 아씨들〉 요릭 르 소는 자매의 어린 시절엔 모두가 프레임 안에 들어오는 긴 숏을, 자란 뒤엔 각자를 따로 담는 고정에 가까운 화면을 썼다고 설명한다.",
+    "aEvidence": [
+      {
+        "text": "메이 올컷의 1868년 권두화는 어머니의 큰 의자를 중심으로 딸들을 양쪽 팔걸이와 등받이, 발치에 모아 놓는다.",
+        "url": "https://english.hku.hk/staff/kjohnson/AlcottHospital.html",
+        "label": "홍콩대 소장 교육자료 · 메이 올컷 권두화 복제",
+        "anchor": "Figure 3: Frontispiece to Little Women"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "요릭 르 소는 자매의 어린 시절엔 모두가 프레임 안에 들어오는 긴 숏을, 자란 뒤엔 각자를 따로 담는 고정에 가까운 화면을 썼다고 설명한다.",
+        "url": "https://www.postmagazine.com/publications/2019/november-december-2019/cinematography-little-women/",
+        "label": "촬영감독 요릭 르 소 인터뷰",
+        "anchor": "everyone inside the frame / more still, more precise / frame, one by one"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://anthology.lib.virginia.edu/work/Alcott/alcott-little-women",
+      "claim": "루이자 메이 올컷의 1868년 Roberts Brothers 제1부 초판, 삽화 Abigail May Alcott. 1869 제2부와 다름."
+    },
+    "targetIdentity": {
+      "url": "https://www.vanityfair.com/video/watch/notes-on-a-scene-saoirse-ronan-timothee-chalamet-laura-dern-greta-gerwig-break-down-a-scene-from-little-women",
+      "claim": "2019 Greta Gerwig의 영화 Little Women. 감독·배우들이 장면 동선과 타이밍을 직접 설명."
+    }
+  },
+  {
+    "id": "daa24b5f57ddbe0c20b0d326",
+    "source": "BOOK|1851|모비 딕",
+    "sourceId": "catalog:undefined",
+    "target": "ANIME|2010|다다미 넉 장 반 세계일주",
+    "targetId": "catalog:anime:다다미넉장반세계일주:2010",
+    "reason": "프레임 안의 배치 · 〈모비 딕〉: 선박 이야기 사이에 고래의 분류와 묘사를 독립된 장으로 삽입. 〈다다미 넉 장 반 세계일주〉: 단순한 색면 위에 평면적으로 배열된 인물.",
+    "aEvidence": [
+      {
+        "text": "고래 분류에 독립 장을 쓴 텍스트의 장 구조다. 만화 칸/애니 컬러 면의 평면 배치인 것은 아니다.",
+        "url": "https://www.gutenberg.org/cache/epub/2701/pg2701-images.html",
+        "label": "Project Gutenberg",
+        "anchor": "Moby Dick, 장목록 및 Cetology"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "다른 경로를 골랐다면 어떻게 되었을까라는 재시작 구조를 작품 소개에서 확인.",
+        "url": "https://j-mediaarts-festival.bunka.go.jp/en/award/single/the-tatami-galaxy/",
+        "label": "문화청 미디어예술제",
+        "anchor": "2010 The Tatami Galaxy 수상작·작품 소개"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "d39df53c849924d6133f217c",
+    "source": "BOOK|1989|남아 있는 나날",
+    "sourceId": "openlibrary:/works/OL59048W",
+    "target": "FILM|2023|패스트 라이브즈",
+    "targetId": "catalog:film:패스트라이브즈:2023",
+    "reason": "공간을 나누는 방식 · 〈남아 있는 나날〉: 손님이 머무는 방과 집사가 이동하는 저택의 업무 공간을 구분해 묘사. 〈패스트 라이브즈〉: 뉴욕 보도와 창문을 통해 이어지는 도시 공간.",
+    "aEvidence": [
+      {
+        "text": "달링턴 저택에서 근무한 집사가 회고하는 설정 확인. 저택 서비스 공간을 도면으로 나눈 책이라는 근거는 없다.",
+        "url": "https://www.penguinrandomhouse.com/books/85611/the-remains-of-the-day-by-kazuo-ishiguro-introduction-by-salman-rushdie/9780679731726/",
+        "label": "Penguin Random House: Ishiguro 원작",
+        "anchor": "Stevens, Darlington Hall"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "2023 영화와 35mm 제작을 확인. 특정 보도와 유리창의 연결 방식까지 이 근거로 확정하지 않았다.",
+        "url": "https://www.kodak.com/en/motion/blog-post/past-lives/",
+        "label": "Kodak: Shabier Kirchner 촬영감독 인터뷰",
+        "anchor": "35mm 3-perf 촬영 / 제작진"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "2f87fe3ebf44370707e0db03",
+    "source": "BOOK|1948|인간 실격",
+    "sourceId": "googlebooks:8DW4EAAAQBAJ",
+    "target": "FILM|1966|퍼소나",
+    "targetId": "tmdb:movie:797",
+    "reason": "프레임 안의 배치 · 〈인간 실격〉: 서문 속 세 사진에 나타난 요조의 얼굴과 옷차림을 나란히 묘사. 〈퍼소나〉: 두 얼굴을 겹치거나 반씩 합쳐 한 얼굴처럼 배열.",
+    "aEvidence": [
+      {
+        "text": "세 시기 사진을 차례로 글로 묘사한다. 세 사진의 실제 이미지나 합성 도판을 수록한 장면이 아니다.",
+        "url": "https://www.aozora.gr.jp/cards/000035/files/301_14912.html",
+        "label": "다자이 오사무 일본어 원문",
+        "anchor": "서문 3장의 사진을 묘사하는 첫 문장부터"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "뤼브 울만과 비비 안데르손 얼굴의 각 절반을 Nykvist가 결합해 하나로 보이게 했다.",
+        "url": "https://www.ingmarbergman.se/en/production/persona",
+        "label": "Bergman Foundation, 감독 회고",
+        "anchor": "두 얼굴의 절반을 접합한 사진과 설명"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "3bc4cd6dc6b861c29b4d0047",
+    "source": "BOOK|1952|노인과 바다",
+    "sourceId": "catalog:book:노인과바다:1952",
+    "target": "BOOK|1969|어둠의 왼손",
+    "targetId": "catalog:book:어둠의왼손:series",
+    "reason": "공간을 나누는 방식 · 〈노인과 바다〉: 작은 배의 가장자리와 수평선 사이 넓은 물을 반복적으로 묘사. 〈어둠의 왼손〉: 광활한 빙원을 건너는 동선을 상세히 이어가는 문장.",
+    "aEvidence": [
+      {
+        "text": "한 노인이 작은 배로 먼바다에 나가는 설정을 확인. 특정 문단의 수평선 배치·시점 이동은 이 가이드로 확인되지 않는다.",
+        "url": "https://www.simonandschuster.com/books/Old-Man-and-the-Sea/Ernest-Hemingway/9780743237307",
+        "label": "Simon & Schuster, 1952 작품 독서 가이드",
+        "anchor": "Reading Group Guide, Santiago와 skiff"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "이 소설의 행성 반구 지도가 아카이브에 있다. 지도는 작은 썰매와 사람의 크기 연출, 특정 1969년 내지의 페이지를 입증하지 않는다.",
+        "url": "https://www.ursulakleguin.com/map-of-gethen",
+        "label": "Le Guin Literary Trust",
+        "anchor": "Maps of Gethen, Land Hemisphere / Sea Hemisphere"
+      },
+      {
+        "text": "바람이 만든 얼음 물결 위로 썰매를 당겨 넘기는 일과 수백 마일 지형을 1인칭 글로 묘사한다. 1969판의 작은 인물 삽화 근거는 아니다.",
+        "url": "https://ieas-szeged.hu/downtherabbithole/wp-content/uploads/2018/02/Ursula-K.-Le-Guin-The-Left-Hand-of-Darkness.pdf#page=294",
+        "label": "U. K. Le Guin 작품 원문, 세게드대 수업자료",
+        "anchor": "Gobrin Ice Plateau 횡단, sastrugi와 sledge"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "0455fa7579c6c7e35367f4fa",
+    "source": "BOOK|1878|안나 카레니나",
+    "sourceId": "catalog:undefined",
+    "target": "MANGA|2003|플루토",
+    "targetId": "catalog:manga:플루토:series",
+    "reason": "편집과 움직임의 박자 · 〈안나 카레니나〉: 무도회와 기차역의 작은 동작을 여러 감각 묘사로 늘리는 서술. 〈플루토〉: 행동 전후의 표정과 침묵을 작은 칸으로 느리게 분절.",
+    "aEvidence": [
+      {
+        "text": "무도회와 역을 포함한 산문을 확인. 1878판에 특정 판면 도상이 있다는 근거는 아니다.",
+        "url": "https://www.gutenberg.org/cache/epub/1399/pg1399-images.html",
+        "label": "Project Gutenberg",
+        "anchor": "Anna Karenina, 본문"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "만화판과 애니판 신원을 구별. 권·쪽 단위 무언 표정칸의 배열은 이 소개만으로 확정 못함.",
+        "url": "https://www.viz.com/pluto-urasawa-x-tezuka",
+        "label": "VIZ",
+        "anchor": "Pluto: Urasawa x Tezuka, 원작 만화"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "2b7edbbedc542cee5d83c070",
+    "source": "BOOK|1987|노르웨이의 숲",
+    "sourceId": "catalog:book:노르웨이의숲:1987",
+    "target": "FILM|1958|현기증",
+    "targetId": "tmdb:movie:426",
+    "reason": "초판 두 권에서는 빨강과 초록이 서로의 바탕이 된다. 식당에서는 붉은 벽이 그대로 남아, 초록 옷을 입은 단 한 사람에게 시선을 몰아준다.\n〈노르웨이의 숲〉 1987년 일본 양장 상권은 붉은 바탕에 초록 제목, 하권은 그 관계를 뒤집는다.\n〈현기증〉 어니의 식당에선 붉은 벽 앞에 매들린의 초록 옷자락을 놓아 다른 손님들보다 먼저 눈에 걸리게 한다.",
+    "aEvidence": [
+      {
+        "text": "1987년 일본 양장 상권은 붉은 바탕에 초록 제목, 하권은 그 관계를 뒤집는다.",
+        "url": "https://www.waseda.jp/inst/wihl-annex/essays-en/1265",
+        "label": "와세다 국제문학관 · 초판 두 권을 받은 인터뷰어의 증언",
+        "anchor": "Norwegian Wood: red and green; first volume is a plain field of pure red"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "어니의 식당에선 붉은 벽 앞에 매들린의 초록 옷자락을 놓아 다른 손님들보다 먼저 눈에 걸리게 한다.",
+        "url": "https://www.cinemacentansdejeunesse.org/en/videos/vertigo.html",
+        "label": "Cinéma, cent ans de jeunesse · 영화 장면과 해설",
+        "anchor": "Ernie's restaurant, Madeleine's first appearance"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://pbagalleries.com/lot-details/index/catalog/541/lot/176792",
+      "claim": "무라카미 하루키, 고단샤 1987년 일본어 초판 2권 및 원재킷. 현행 번역판 표지를 포괄하지 않음."
+    },
+    "targetIdentity": {
+      "url": "https://www.tcm.com/watchtcm/titles/94742",
+      "claim": "앨프리드 히치콕 감독의 1958년 영화 Vertigo, 매들린 첫 등장 클립."
+    }
+  },
+  {
+    "id": "bf7a471da10f536b57d79809",
+    "source": "BOOK|1962|이반 데니소비치의 하루",
+    "sourceId": "catalog:undefined",
+    "target": "FILM|2006|괴물",
+    "targetId": "catalog:film:괴물:2006",
+    "reason": "공간을 나누는 방식 · 〈이반 데니소비치의 하루〉: 수용소의 이동 경로와 공간의 경계를 행동 순서에 맞춰 묘사. 〈괴물〉: 일상의 한강 둔치와 지하 배수로를 대비한 공간.",
+    "aEvidence": [
+      {
+        "text": "목표 원작과 수용소라는 무대가 확인된다. 이 판본에 제시된 이동도나 캠프 경계의 시각 배치로 볼 근거는 없다.",
+        "url": "https://www.penguinrandomhouse.com/books/301716/one-day-in-the-life-of-ivan-denisovich-by-alexander-solzhenitsyn/9780451228147/",
+        "label": "Penguin Random House, 원작 판본·소개",
+        "anchor": "1962 publication / Siberian labor camp"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "한강 둔치의 사람들이 일상을 보내다가 큰 괴물이 나타나는 장면을 다룬다. 출연자 크기·배수로의 대비를 측정한 자료는 아니다.",
+        "url": "https://screenanarchy.com/2006/07/k-film-spotlight-bong-joon-ho-talks-the-host.html",
+        "label": "ScreenAnarchy: 봉준호 인터뷰와 장면 소개",
+        "anchor": "Scene 3 및 Han River 질문"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "276fb39e8417f78b25080ba4",
+    "source": "BOOK|1865|이상한 나라의 앨리스",
+    "sourceId": "catalog:undefined",
+    "target": "BOOK|2021|The Rock from the Sky",
+    "targetId": "openlibrary:/works/OL24327822W",
+    "reason": "몸 주변에 남겨 둔 공간이 두 그림의 눈금을 결정한다. 테니얼은 방을 몸으로 꽉 채워 앨리스가 너무 크다는 걸 보여주고, 클라센은 머리 위를 넓게 비워 아래의 동물을 작게 만든다.\n〈이상한 나라의 앨리스〉 테니얼의 11번 도판은 거대해진 앨리스의 몸을 토끼 집 안에 접어 넣어 방 안의 빈자리가 거의 남지 않게 한다.\n〈The Rock from the Sky〉 클라센은 인물이 작아 보이도록 그 위에 넓은 하늘이 움직이는 듯 보이게 그렸다. 인물과 사물은 수채와 마커로 작업했다.",
+    "aEvidence": [
+      {
+        "text": "테니얼의 11번 도판은 거대해진 앨리스의 몸을 토끼 집 안에 접어 넣어 방 안의 빈자리가 거의 남지 않게 한다.",
+        "url": "https://www.gutenberg.org/files/114/114-h/114-h.htm",
+        "label": "존 테니얼의 원 도판 모음",
+        "anchor": "No. 11 · Alice cramped in Rabbit's house"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "클라센은 인물이 작아 보이도록 그 위에 넓은 하늘이 움직이는 듯 보이게 그렸다. 인물과 사물은 수채와 마커로 작업했다.",
+        "url": "https://resources.finalsite.net/images/v1745904127/schoolsscsk12org/nuke8ff4kfzwquknj8vg/The_rock_from_the_sky_-_QA.pdf",
+        "label": "Jon Klassen 작가 Q&A",
+        "anchor": "a big sky that moved above them, making them feel small; watercolors and markers"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.themorgan.org/printed-books/246978",
+      "claim": "루이스 캐럴, 1865년 7월 영국 초판·첫 발행: 존 테니얼 삽화 42점. 미국 1866 표제본과 구분."
+    },
+    "targetIdentity": {
+      "url": "https://www.candlewick.com/9781536215625/the-rock-from-the-sky/",
+      "claim": "존 클라센 글·그림, 2021년 Candlewick 그림책."
+    }
+  },
+  {
+    "id": "a23aaf4ca081ce553162f13c",
+    "source": "BOOK|1961|솔라리스",
+    "sourceId": "openlibrary:/works/OL109524W",
+    "target": "BOOK|1969|어둠의 왼손",
+    "targetId": "catalog:book:어둠의왼손:series",
+    "reason": "공간을 나누는 방식 · 〈솔라리스〉: 해양에서 솟은 거대한 대칭 구조물이 형성되고 변하는 과정을 묘사. 〈어둠의 왼손〉: 광활한 빙원을 건너는 동선을 상세히 이어가는 문장.",
+    "aEvidence": [
+      {
+        "text": "해양의 주름, 수평선의 색 변화와 캡슐의 움직임을 기술한다. 인용된 첫 장에는 대칭체 관측 단락은 없다.",
+        "url": "https://www.lem.pl/en/works/novels/solaris",
+        "label": "Lem 공식 사이트, 소설 원문 발췌",
+        "anchor": "Arrival, 캡슐 창을 통한 바다와 구름"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "이 소설의 행성 반구 지도가 아카이브에 있다. 지도는 작은 썰매와 사람의 크기 연출, 특정 1969년 내지의 페이지를 입증하지 않는다.",
+        "url": "https://www.ursulakleguin.com/map-of-gethen",
+        "label": "Le Guin Literary Trust",
+        "anchor": "Maps of Gethen, Land Hemisphere / Sea Hemisphere"
+      },
+      {
+        "text": "바람이 만든 얼음 물결 위로 썰매를 당겨 넘기는 일과 수백 마일 지형을 1인칭 글로 묘사한다. 1969판의 작은 인물 삽화 근거는 아니다.",
+        "url": "https://ieas-szeged.hu/downtherabbithole/wp-content/uploads/2018/02/Ursula-K.-Le-Guin-The-Left-Hand-of-Darkness.pdf#page=294",
+        "label": "U. K. Le Guin 작품 원문, 세게드대 수업자료",
+        "anchor": "Gobrin Ice Plateau 횡단, sastrugi와 sledge"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "a3b20e4dbc97dcad2feb2559",
+    "source": "BOOK|1897|드라큘라",
+    "sourceId": "catalog:undefined",
+    "target": "BOOK|1987|노르웨이의 숲",
+    "targetId": "catalog:book:노르웨이의숲:1987",
+    "reason": "흡혈귀의 얼굴도, 숲의 그림도 없이 제목이 먼저 눈에 들어온다. 《드라큘라》는 노란 천 위 빨간 날인의 대비를 앞과 등에 반복하는 반면, 《노르웨이의 숲》은 상·하권에서 글자색과 바탕색의 자리를 바꾼다.\n〈드라큘라〉 1897년 콘스터블 런던판은 노란 천으로 감싼 판에 제목과 작가명을 빨간색으로 찍고, 등에도 같은 빨강을 반복했다.\n〈노르웨이의 숲〉 일본어 초판은 인물 그림 대신 상권의 빨강·초록 글자와 하권의 초록·빨강 글자를 서로 반전해 두 권을 한 벌로 디자인했다.",
+    "aEvidence": [
+      {
+        "text": "1897년 콘스터블 런던판은 노란 천으로 감싼 판에 제목과 작가명을 빨간색으로 찍고, 등에도 같은 빨강을 반복했다.",
+        "url": "https://www.bramstoker.org/novels/05dracula.html",
+        "label": "Bram Stoker Bibliography · 런던 Constable 판 사항",
+        "anchor": "390-page hardcover with yellow cloth; red stamping on front and spine"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "일본어 초판은 인물 그림 대신 상권의 빨강·초록 글자와 하권의 초록·빨강 글자를 서로 반전해 두 권을 한 벌로 디자인했다.",
+        "url": "https://www.waseda.jp/inst/wihl-annex/essays-en/1265",
+        "label": "와세다 국제문학관 · 원판 소장 인터뷰어",
+        "anchor": "author designed red and green two-volume packaging"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.sothebys.com/en/buy/auction/2021/detective-fiction-including-the-alexis-galanos-collection/bram-stoker-dracula-1897",
+      "claim": "Bram Stoker, Dracula, London: Constable, 1897 영국 초판 계열. 서지·실물 색 교차 확인."
+    },
+    "targetIdentity": {
+      "url": "https://pbagalleries.com/lot-details/index/catalog/541/lot/176792",
+      "claim": "Haruki Murakami, Noruwei no Mori, 1987 Tokyo Kodansha, 일본 양장 2권."
+    }
+  },
+  {
+    "id": "d1f9cd45429ecf0d50986c6b",
+    "source": "BOOK|1949|1984",
+    "sourceId": "catalog:book:1984:1949",
+    "target": "FILM|2016|아가씨",
+    "targetId": "catalog:film:아가씨:2016",
+    "reason": "프레임 안의 배치 · 〈1984〉: 계단 벽의 커다란 얼굴 포스터와 방에 놓인 텔레스크린을 묘사. 〈아가씨〉: 문과 창살로 시야를 겹겹이 구획한 실내 구도.",
+    "aEvidence": [
+      {
+        "text": "계단층 맞은편에 거대한 얼굴 포스터가 반복되고 집안 벽의 금속 텔레스크린이 소리를 낸다. 그림판이 아닌 묘사다.",
+        "url": "https://www.orwellfoundation.com/wp-content/uploads/2010/09/Nineteen-Eighty-Four.pdf#page=7",
+        "label": "Orwell Foundation, 소설 원문",
+        "anchor": "1장 첫 2쪽"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "서양 서재와 일본식 다다미·정원을 한 공간 안에 설계했다. 소개가 문·창살 레이어 자체까지 증명하지는 않는다.",
+        "url": "https://www.cineart.nl/download/file/id/547#page=5",
+        "label": "Cinéart 프레스북, 박찬욱 인터뷰",
+        "anchor": "Production design: library, Japanese garden, Western shelves"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "8f2398e61ed3d4411b002d96",
+    "source": "BOOK|1879|인형의 집",
+    "sourceId": "catalog:undefined",
+    "target": "ANIME|2002|하이바네 연맹",
+    "targetId": "catalog:anime:하이바네연맹:2002",
+    "reason": "공간을 나누는 방식 · 〈인형의 집〉: 주요 사건을 거실 중심의 한 무대 배치에서 전개. 〈하이바네 연맹〉: 높은 벽으로 둘러싸인 마을의 넓은 풍경.",
+    "aEvidence": [
+      {
+        "text": "문·창·난로 등을 지정한 실내 무대 배치가 실제 대본에 있다. 공연 촬영과는 다른 층위.",
+        "url": "https://www.gutenberg.org/cache/epub/2542/pg2542-images.html",
+        "label": "Project Gutenberg",
+        "anchor": "인형의 집, 1막 서두의 무대 지시"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "머리 위 고리 때문에 뻗는 머리카락과 마을에 적응하는 라카에 관한 소개로, 도시의 색보정표가 아니다.",
+        "url": "https://www.nbcuni.co.jp/rondorobe/anime/haibane/about/rakka.html",
+        "label": "NBCUniversal Japan",
+        "anchor": "라카 캐릭터 소개"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "8afae4b29dd864995640d370",
+    "source": "BOOK|2017|파친코",
+    "sourceId": "openlibrary:/works/OL17762217W",
+    "target": "FILM|2018|어느 가족",
+    "targetId": "catalog:film:어느가족:2018",
+    "reason": "공간을 나누는 방식 · 〈파친코〉: 영도의 좁은 하숙집과 어시장의 통로를 오가는 일상 동선 묘사. 〈어느 가족〉: 여러 사람이 이불과 가구 사이를 채우는 좁은 주거 공간.",
+    "aEvidence": [
+      {
+        "text": "하숙집 장부와 시장에 오가는 가족 일상이 실제로 서술된다. 하숙집·시장 길을 이미지로 설계한 판면은 확인되지 않는다.",
+        "url": "https://www.bu.edu/khc/files/2019/01/PACHINKO-excerpt-KHC-1.pdf",
+        "label": "Min Jin Lee 소설 원문, Boston University 발췌",
+        "anchor": "I장 Hoonie, boarding-house ledger/market"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "집의 철판 벽과 가족의 위치가 중요한 배경이고, 여섯 사람을 함께 잡은 툇마루 숏을 설명한다.",
+        "url": "https://www.kodak.com/en/motion/blog-post/ryuto-kondo/",
+        "label": "Kodak: Ryuto Kondo 촬영감독 직접 인터뷰",
+        "anchor": "porch / fireworks / 여섯 사람을 처음 함께 담은 장면"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "9ef9504bba767e9944f9e607",
+    "source": "BOOK|1925|위대한 개츠비",
+    "sourceId": "catalog:undefined",
+    "target": "FILM|2017|블레이드 러너 2049",
+    "targetId": "tmdb:movie:335984",
+    "reason": "밤의 도시보다 큰 얼굴이 나를 내려다본다. 재킷의 눈은 아래 불빛에서 분리된 떠 있는 상이지만, 조이 광고의 분홍빛은 길 위 인물에게 닿아 광고와 현실을 같은 화면에 묶는다.\n〈위대한 개츠비〉 프랜시스 쿠갓의 1925년 미국 초판 재킷은 야간의 불빛 위에 몸 없이 떠 있는 눈과 입술을 크게 그린 과슈 그림이다.\n〈블레이드 러너 2049〉 거대한 조이 광고는 핑크색으로 촬영한 배우 영상을 LED에 재생해 길 위의 K까지 그 빛으로 물들였다.",
+    "aEvidence": [
+      {
+        "text": "프랜시스 쿠갓의 1925년 미국 초판 재킷은 야간의 불빛 위에 몸 없이 떠 있는 눈과 입술을 크게 그린 과슈 그림이다.",
+        "url": "https://www.princeton.edu/~graphicarts/2010/05/celestial_eyes.html",
+        "label": "프린스턴대 Graphic Arts 소장 원화 Celestial Eyes",
+        "anchor": "GA 2006.02659 · Cugat gouache, illustrated jacket issued in 1925"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "거대한 조이 광고는 핑크색으로 촬영한 배우 영상을 LED에 재생해 길 위의 K까지 그 빛으로 물들였다.",
+        "url": "https://www.artofvfx.com/blade-runner-2049-paul-lambert-vfx-supervisor-double-negative/",
+        "label": "Double Negative의 VFX 감독 폴 램버트 인터뷰",
+        "anchor": "a very pink Joi / LED screen / sole source of light"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.princeton.edu/~graphicarts/2010/05/celestial_eyes.html",
+      "claim": "F. Scott Fitzgerald의 1925년 Scribner 미국 초판 오리지널 더스트 재킷 한정; 본문 삽화와 다름."
+    },
+    "targetIdentity": {
+      "url": "https://vfxblog.com/2017/10/24/more-joi-how-the-giant-blade-runner-2049-hologram-shot-was-pulled-off/",
+      "claim": "2017년 드니 빌뇌브 영화 Blade Runner 2049, 총괄 VFX 감독 존 넬슨의 거대 조이 광고 장면 직접 설명."
+    }
+  },
+  {
+    "id": "fde7cafaafda0333a4cb9c27",
+    "source": "BOOK|1985|시녀 이야기",
+    "sourceId": "openlibrary:/works/OL675783W",
+    "target": "FILM|2000|화양연화",
+    "targetId": "fallback:film:in-the-mood",
+    "reason": "색의 대비 · 〈시녀 이야기〉: 붉은 옷과 흰 날개형 모자가 차지하는 시각적 배치 묘사. 〈화양연화〉: 치파오 무늬와 붉은 실내가 겹치는 색채.",
+    "aEvidence": [
+      {
+        "text": "화자가 옷과 구두의 빨간색, 얼굴 주위 흰 날개의 색과 시선 차단 기능을 언급한다.",
+        "url": "https://www.penguin.co.nz/books/the-handmaids-tale-9780224101936/extracts/1605-the-handmaids-tale",
+        "label": "Penguin, 소설 실제 발췌",
+        "anchor": "red shoes / white wings"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "의상 원단과 실내 장식의 색·무늬를 서로 보완하거나 충돌시키도록 설계했다.",
+        "url": "https://www.tcm.com/articles/1281214/in-the-mood-for-love-2000",
+        "label": "TCM: 미술·편집감독 William Chang 인터뷰 인용",
+        "anchor": "cheongsam / décor / Chang의 색채 레퍼런스"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "0575ae68ae514efd8d2cbd08",
+    "source": "BOOK|1900|오즈의 마법사",
+    "sourceId": "catalog:undefined",
+    "target": "FILM|2017|코코",
+    "targetId": "tmdb:movie:354912",
+    "reason": "어디에 도착했는지 색을 보고 먼저 안다. 오즈에서는 지면의 인쇄색 자체가 지역 표지라면, 코코에서는 빛바랜 마을의 장식과 묘지의 주황 촛불처럼 그 장소에 놓인 사물이 색의 변화를 만든다.\n〈오즈의 마법사〉 덴슬로의 흑백 선화를 지역마다 다른 색으로 찍었다. 캔자스는 회색, 동쪽은 파랑, 에메랄드 시티는 초록이다.\n〈코코〉 픽사의 미술팀은 산타 세실리아의 마을을 햇볕에 바랜 먼지색 위에 축제 장식만 튀게 했고, 묘지는 수많은 촛불의 주황빛으로 채웠다.",
+    "aEvidence": [
+      {
+        "text": "덴슬로의 흑백 선화를 지역마다 다른 색으로 찍었다. 캔자스는 회색, 동쪽은 파랑, 에메랄드 시티는 초록이다.",
+        "url": "https://www.loc.gov/exhibits/oz/ozsect1.html",
+        "label": "미국 의회도서관 · 초판 도판과 지역별 인쇄색",
+        "anchor": "To Please a Child / Denslow's original artwork / Each locale"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "픽사의 미술팀은 산타 세실리아의 마을을 햇볕에 바랜 먼지색 위에 축제 장식만 튀게 했고, 묘지는 수많은 촛불의 주황빛으로 채웠다.",
+        "url": "https://www.pixar.com/coco",
+        "label": "픽사 미술감독 Harley Jessup·조명감독 Danielle Feinberg 제작 설명",
+        "anchor": "The World / Santa Cecilia and Cemetery"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.loc.gov/exhibits/oz/ozsect1.html",
+      "claim": "L. Frank Baum과 W. W. Denslow의 1900년 초판 The Wonderful Wizard of Oz. 후대 색칠본·1939년 영화 아님."
+    },
+    "targetIdentity": {
+      "url": "https://www.pixar.com/coco",
+      "claim": "픽사 2017년 극장 애니메이션 Coco. 리 언크리치 감독·에이드리언 몰리나 공동 감독."
+    }
+  },
+  {
+    "id": "01c87dd22a53a5b89a393143",
+    "source": "BOOK|1900|오즈의 마법사",
+    "sourceId": "catalog:undefined",
+    "target": "FILM|2004|이터널 선샤인",
+    "targetId": "fallback:film:eternal-sunshine",
+    "reason": "공간을 나누는 방식 · 〈오즈의 마법사〉: 노란 벽돌길을 따라 이어지는 장소마다 공간 규칙이 달라짐. 〈이터널 선샤인〉: 서로 다른 기억의 장소가 문 하나로 바로 이어지는 전환.",
+    "aEvidence": [
+      {
+        "text": "도로의 노란색을 방향 찾기 표식으로 사용한다. 초기 삽화가 Denslow이지만 노출 문구에는 내지의 화면 구성 분석이 없다.",
+        "url": "https://www.gutenberg.org/cache/epub/55/pg55-images.html",
+        "label": "L. Frank Baum 소설 원문",
+        "anchor": "동쪽 마녀 사후, 노란 벽돌길을 따라감"
+      },
+      {
+        "text": "Denslow의 선화를 색으로 찍고 지역에 서로 다른 색 체계를 주었다. 캔자스는 회색, 동쪽은 파랑, 에메랄드시티는 초록이다.",
+        "url": "https://www.loc.gov/exhibits/oz/ozsect1",
+        "label": "미국 의회도서관: 1900년 W. W. Denslow 원화·초판 도판",
+        "anchor": "To Please a Child, illustrations, 원본 흑백선과 색 인쇄, 각 지역 색표"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "기억 장면을 변형하는 현장 효과·카메라 흔들기는 확인된다. 이 자료로 특정 문 연결 및 인물 스포트의 구체적 위치는 확정하지 않았다.",
+        "url": "https://www.focusfeatures.com/article/legacy_eternal-sunshine_13-year-anniversary",
+        "label": "배급사 Focus Features, 제작진 회고",
+        "anchor": "Practical visual effects / in-camera (anniversary essay)"
+      },
+      {
+        "text": "서로 다른 만남의 시간을 구분하는 두 장면에서 파란 머리와 녹색 머리를 명시한다.",
+        "url": "https://bluecatscreenplay.com/wp-content/uploads/2024/03/Eternal-Sunshine-of-the-Spotless-Mind-Script.pdf",
+        "label": "Charlie Kaufman 촬영 각본",
+        "anchor": "첫 식당에서 파란 머리, 초기 만남 회상 중 green hair 컷 지문"
+      },
+      {
+        "text": "영화에서 클레멘타인의 머리색이 여러 번 달라지는 사실을 배급사가 확인한다.",
+        "url": "https://www.focusfeatures.com/article/eternal-sunshine-of-the-spotless-mind_20th-anniversary",
+        "label": "Focus Features 20주년 회고",
+        "anchor": "Clementine의 hair color가 바뀌는 완성본 설명"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "4e3bcedbec1073ab636cff9e",
+    "source": "BOOK|2021|클라라와 태양",
+    "sourceId": "googlebooks:SFgmEAAAQBAJ",
+    "target": "ANIME|1998|Serial Experiments Lain",
+    "targetId": "fallback:anime:lain",
+    "reason": "빛과 그림자의 배치 · 〈클라라와 태양〉: 진열창 안쪽에 드는 햇빛의 위치와 밝기 변화를 관찰하는 묘사. 〈Serial Experiments Lain〉: 하얗게 날아간 거리와 검붉은 그림자의 대비.",
+    "aEvidence": [
+      {
+        "text": "인공 친구의 시점으로 전개되는 산문. 그림책의 칸이나 실제 인쇄 격자로 단정할 수 없다.",
+        "url": "https://www.penguinrandomhouse.com/books/653825/klara-and-the-sun-a-gma-book-club-pick-by-kazuo-ishiguro/9780593311295/",
+        "label": "Penguin Random House",
+        "anchor": "Klara and the Sun 2021 판본"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "1998년 TV 작품 신원을 특정한다. 에피소드별 홀드 시간은 별도 검증이 필요하다.",
+        "url": "https://www.nbcuni.co.jp/rondorobe/anime/lain/data.html",
+        "label": "NBCUniversal Japan",
+        "anchor": "serial experiments lain, 정식 TV판 DATA"
+      },
+      {
+        "text": "각 화 음향을 따로 설계했고 그림자에 반복된 붉은 반점은 감독이 현실에 남은 Wired를 암시하려 한 것이라고 답변.",
+        "url": "https://www.lawmune.net/o2klain.htm",
+        "label": "아베·우에다 Otakon 패널",
+        "anchor": "녹취 33–35, 55–61행"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "751f282b16b3313380cbd71b",
+    "source": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+    "sourceId": "openlibrary:/works/OL2172356W",
+    "target": "GAME|2022|SIGNALIS",
+    "targetId": "static:game:SIGNALIS",
+    "reason": "공간을 나누는 방식 · 〈안드로이드는 전기양의 꿈을 꾸는가?〉: 황폐해진 아파트 건물과 텅 빈 실내에 남은 사물 배치 묘사. 〈SIGNALIS〉: 반복해 오가는 방을 좁은 복도로 연결한 지도 구조.",
+    "aEvidence": [
+      {
+        "text": "데커드의 넓은 아파트와 거실, 옥상으로 이어지는 동선이 본문에 있다. 노출이 언급한 폐허 아파트의 빈 사물 위치와는 구별된다.",
+        "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780345404473",
+        "label": "Penguin Random House Higher Education 소설 발췌",
+        "anchor": "서두: Deckard의 apartment와 옥상"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "공동개발자 Barbara Wittmann은 엘스터가 폐시설의 복도에서 왜곡된 형체를 만나며 진행한다고 설명한다. 글자 삽입화면의 특정 바탕색·배열·방 지도의 구획은 이 진술로 증명하지 않았다.",
+        "url": "https://blog.playstation.com/?p=366753",
+        "label": "rose-engine, PlayStation 개발자 글",
+        "anchor": "Signalis 소개: 탐색 / 스크린샷 및 게임플레이 예시"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "d8f08fa690198c34a62f636e",
+    "source": "BOOK|2007|채식주의자",
+    "sourceId": "catalog:book:채식주의자:2007",
+    "target": "ANIME|2003|텍스놀라이즈",
+    "targetId": "catalog:anime:텍스놀라이즈:2003",
+    "reason": "색의 대비 · 〈채식주의자〉: 몸 위의 꽃무늬와 물감의 색을 가까이 묘사하는 장면. 〈텍스놀라이즈〉: 탁한 녹색과 회색의 제한적인 지하 도시 색조.",
+    "aEvidence": [
+      {
+        "text": "영혜와 비디오 작업을 다루는 소설의 세 편 중 하나이다. 인물 몸의 그림이 이 판본의 실제 도판이라는 근거는 없다.",
+        "url": "https://www.changbi.com/BookDetail?bookid=1600",
+        "label": "창비",
+        "anchor": "2007 연작소설 작품 소개, 몽고반점"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "서두가 아닌 3화 작품·줄거리 페이지. 첫 회의 무대사 숏 길이를 측정할 자료로는 부족.",
+        "url": "https://www.b-ch.com/titles/6111/003",
+        "label": "Bandai Channel",
+        "anchor": "TEXHNOLYZE 3화"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "7cfe0ba978305fe276f8be01",
+    "source": "BOOK|1932|멋진 신세계",
+    "sourceId": "openlibrary:/works/OL64365W",
+    "target": "ANIME|1998|Serial Experiments Lain",
+    "targetId": "fallback:anime:lain",
+    "reason": "빛과 그림자의 배치 · 〈멋진 신세계〉: 인공 부화 설비의 차갑고 밝은 작업실과 붉은 빛의 보존실 묘사. 〈Serial Experiments Lain〉: 하얗게 날아간 거리와 검붉은 그림자의 대비.",
+    "aEvidence": [
+      {
+        "text": "부화장 내부의 빛·설비가 서술된다. 촬영·조명도가 실린 도판은 아니다.",
+        "url": "https://www.fadedpage.com/books/20160545/html.php",
+        "label": "Faded Page 원문",
+        "anchor": "멋진 신세계 제1장"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "1998년 TV 작품 신원을 특정한다. 에피소드별 홀드 시간은 별도 검증이 필요하다.",
+        "url": "https://www.nbcuni.co.jp/rondorobe/anime/lain/data.html",
+        "label": "NBCUniversal Japan",
+        "anchor": "serial experiments lain, 정식 TV판 DATA"
+      },
+      {
+        "text": "각 화 음향을 따로 설계했고 그림자에 반복된 붉은 반점은 감독이 현실에 남은 Wired를 암시하려 한 것이라고 답변.",
+        "url": "https://www.lawmune.net/o2klain.htm",
+        "label": "아베·우에다 Otakon 패널",
+        "anchor": "녹취 33–35, 55–61행"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "7dcd9de790e48e45289785c9",
+    "source": "BOOK|1949|1984",
+    "sourceId": "catalog:book:1984:1949",
+    "target": "BOOK|1987|노르웨이의 숲",
+    "targetId": "catalog:book:노르웨이의숲:1987",
+    "reason": "두 초판을 책장에 세우면 같은 두 색이 전혀 다르게 작동한다. 《1984》는 한 권의 표지를 두 색으로 골라 입혔고, 《노르웨이의 숲》은 두 권의 글자와 바탕을 서로 뒤집어 상·하권을 눈으로 짝짓게 했다.\n〈1984〉 마이클 케너드가 디자인한 1949년 영국 초판에는 빨간 재킷과 초록 재킷이 함께 나왔다. 둘은 선후 관계가 없는 같은 책의 두 색이다.\n〈노르웨이의 숲〉 무라카미가 디자인한 1987년 일본 원판에서는 상권의 빨강 바탕과 초록 글자, 하권의 초록 바탕과 빨강 글자가 짝을 이룬다.",
+    "aEvidence": [
+      {
+        "text": "마이클 케너드가 디자인한 1949년 영국 초판에는 빨간 재킷과 초록 재킷이 함께 나왔다. 둘은 선후 관계가 없는 같은 책의 두 색이다.",
+        "url": "https://www.sothebys.com/en/buy/pdp/luxury/books-%26-manuscripts/book/first-edition/_george-orwell-nineteen-eighty-four-1984-first-printing",
+        "label": "Sotheby's의 1949년 영국 초판 실물 및 재킷 기록",
+        "anchor": "original dust jacket; green and red issued simultaneously"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "무라카미가 디자인한 1987년 일본 원판에서는 상권의 빨강 바탕과 초록 글자, 하권의 초록 바탕과 빨강 글자가 짝을 이룬다.",
+        "url": "https://www.waseda.jp/inst/wihl-annex/essays-en/1265",
+        "label": "와세다 국제문학관 · 저자에게 원판 두 권을 받은 인터뷰어",
+        "anchor": "1987 two-volume hardcover; package design by Murakami; pure red / green lettering"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://pbagalleries.com/lot-details/index/catalog/739/lot/245547/Nineteen-Eighty-Four",
+      "claim": "조지 오웰의 영국 1949 Secker & Warburg 초판. 특정 색 하나를 유일한 초판으로 지정하지 않음."
+    },
+    "targetIdentity": {
+      "url": "https://pbagalleries.com/lot-details/index/catalog/541/lot/176792",
+      "claim": "무라카미 하루키, 고단샤 일본어 양장 1987 초판 2권과 재킷."
+    }
+  },
+  {
+    "id": "663845f15425d7dfda1298b6",
+    "source": "BOOK|1954|파리대왕",
+    "sourceId": "catalog:book:파리대왕:1954",
+    "target": "TV|2021|오징어 게임",
+    "targetId": "tmdb:tv:93405",
+    "reason": "공간을 나누는 방식 · 〈파리대왕〉: 해변에 놓인 집회용 장소와 숲 너머의 산의 위치를 반복적으로 묘사. 〈오징어 게임〉: 서로 엇갈리게 이어지는 계단 통로의 반복.",
+    "aEvidence": [
+      {
+        "text": "1954년에 나온 골딩 소설의 2016 후대 판본이다. 표지의 그래픽을 1954판 본문 작화로 소급하지 않음.",
+        "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780143129400",
+        "label": "Penguin",
+        "anchor": "Lord of the Flies Graphic Deluxe Edition 설명"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "출구 없는 반복을 목적으로 에셔의 상대성에서 따온 삼층 미로 세트를 구성했다.",
+        "url": "https://www.architecturaldigest.com/story/squid-game-production-designer-shares-story-art-references",
+        "label": "채경선 미술감독 인터뷰",
+        "anchor": "Architectural Digest, 2021 시즌의 계단 제작, 78–84행"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "963bcefbb86289b6cf3112ce",
+    "source": "BOOK|1897|드라큘라",
+    "sourceId": "catalog:undefined",
+    "target": "FILM|2004|이터널 선샤인",
+    "targetId": "fallback:film:eternal-sunshine",
+    "reason": "장면을 이어 붙이는 시간 · 〈드라큘라〉: 여러 날짜에 쓰인 기록을 나란히 배치해 사건을 구성. 〈이터널 선샤인〉: 기억 속 사건들이 시간의 역순으로 엮이는 구성.",
+    "aEvidence": [
+      {
+        "text": "서로 다른 인물·날짜의 기록 제목이 지면에서 구분되는 서간체 구조이다.",
+        "url": "https://www.gutenberg.org/cache/epub/345/pg345-images.html",
+        "label": "Bram Stoker 소설 원문",
+        "anchor": "목차·I장 Jonathan Harker’s Journal, 편지와 날짜별 항목"
+      },
+      {
+        "text": "동일 연도에 다른 물질적 외양이 존재한다. 본문의 서간체를 근거로 초판 표지나 내부 레이아웃을 다른 판에 이식하지 않는다.",
+        "url": "https://www.bramstoker.org/novels/05dracula.html",
+        "label": "Bram Stoker 작품·판본 자료",
+        "anchor": "1897 런던판 첫 표지와 Colonial Library 대조"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "기억 장면을 변형하는 현장 효과·카메라 흔들기는 확인된다. 이 자료로 특정 문 연결 및 인물 스포트의 구체적 위치는 확정하지 않았다.",
+        "url": "https://www.focusfeatures.com/article/legacy_eternal-sunshine_13-year-anniversary",
+        "label": "배급사 Focus Features, 제작진 회고",
+        "anchor": "Practical visual effects / in-camera (anniversary essay)"
+      },
+      {
+        "text": "서로 다른 만남의 시간을 구분하는 두 장면에서 파란 머리와 녹색 머리를 명시한다.",
+        "url": "https://bluecatscreenplay.com/wp-content/uploads/2024/03/Eternal-Sunshine-of-the-Spotless-Mind-Script.pdf",
+        "label": "Charlie Kaufman 촬영 각본",
+        "anchor": "첫 식당에서 파란 머리, 초기 만남 회상 중 green hair 컷 지문"
+      },
+      {
+        "text": "영화에서 클레멘타인의 머리색이 여러 번 달라지는 사실을 배급사가 확인한다.",
+        "url": "https://www.focusfeatures.com/article/eternal-sunshine-of-the-spotless-mind_20th-anniversary",
+        "label": "Focus Features 20주년 회고",
+        "anchor": "Clementine의 hair color가 바뀌는 완성본 설명"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "149ea72adfd2461860ccaee3",
+    "source": "BOOK|1952|노인과 바다",
+    "sourceId": "catalog:book:노인과바다:1952",
+    "target": "BOOK|2021|The Rock from the Sky",
+    "targetId": "openlibrary:/works/OL24327822W",
+    "reason": "항구의 배와 그림책의 동물은 둘 다 화면 아랫자리에 작게 남는다. 책 재킷에서 그 위의 파랑은 항구 풍경의 너비를 강조하고, 클라센이 비워 둔 하늘은 다음 장에 바위가 떨어져 들어올 자리가 된다.\n〈노인과 바다〉 1952년 미국 초판 재킷의 항구 건물과 배는 그림 아래의 가느다란 영역에 모여 있고, 넓은 청색 면이 그 위를 차지한다.\n〈The Rock from the Sky〉 클라센은 위쪽에 넓은 하늘을 그려 아래의 인물들이 작게 느껴지게 했다. 페이지를 넘기면 인물이 못 보는 바위가 그 하늘에 들어온다.",
+    "aEvidence": [
+      {
+        "text": "1952년 미국 초판 재킷의 항구 건물과 배는 그림 아래의 가느다란 영역에 모여 있고, 넓은 청색 면이 그 위를 차지한다.",
+        "url": "https://www.williamreesecompany.com/media/wysiwyg/catalogues/pdfs/empire-state-2026.pdf#page=32",
+        "label": "William Reese Company · 1952년 Scribner 초판 재킷 실물 사진",
+        "anchor": "The Old Man and the Sea: original illustrated dust jacket, village and boats along lower portion"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "클라센은 위쪽에 넓은 하늘을 그려 아래의 인물들이 작게 느껴지게 했다. 페이지를 넘기면 인물이 못 보는 바위가 그 하늘에 들어온다.",
+        "url": "https://www.thereadingculturepod.com/jon-klassen",
+        "label": "Jon Klassen 글·그림, 해당 장면과 페이지 넘김의 직접 설명",
+        "anchor": "two characters in one spot / turn the page / rock falling above"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://pbagalleries.com/lot-details/index/catalog/80/lot/21093/The-Old-Man-and-the-Sea",
+      "claim": "Ernest Hemingway, New York Scribner 1952 미국 단행본 초판; LIFE 연재 잡지 지면과 다름."
+    },
+    "targetIdentity": {
+      "url": "https://www.candlewick.com/9781536215625/the-rock-from-the-sky/",
+      "claim": "Jon Klassen, 2021 글·그림, Candlewick 그림책."
+    }
+  },
+  {
+    "id": "a6881493b580784545e800e3",
+    "source": "BOOK|1981|한밤의 아이들",
+    "sourceId": "openlibrary:/works/OL457179W",
+    "target": "FILM|2006|더 폴",
+    "targetId": "tmdb:movie:14784",
+    "reason": "프레임 안의 배치 · 〈한밤의 아이들〉: 구술 화자가 사용하는 피클 병과 그 병에 붙은 표지를 이미지로 배치. 〈더 폴〉: 건축물의 기하학적 형태를 중심으로 맞춘 구도.",
+    "aEvidence": [
+      {
+        "text": "러시디의 1981년 소설과 서술자를 확인했다. 이 자료에서 라벨이 붙은 병의 실물 지면 레이아웃은 찾지 못했다.",
+        "url": "https://www.penguinrandomhouse.com/books/158932/midnights-children-by-salman-rushdie/9780307744111/",
+        "label": "Penguin Random House, 원작 판본·줄거리",
+        "anchor": "Midnight’s Children, Saleem의 서술"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "여러 장소를 모으고 특정 경관을 바탕으로 촬영한 2006 영화 제작 과정을 설명한다. 소설의 피클 병에 대응하는 특정 건축 프레임은 지목되지 않는다.",
+        "url": "https://mubi.com/en/notebook/posts/magical-mystery-tour-tarsem-on-the-fall",
+        "label": "MUBI, Tarsem Singh 직접 인터뷰",
+        "anchor": "locations / 시각적 구상과 장소 수집"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "363017848d81d5976506a2c6",
+    "source": "BOOK|1866|죄와 벌",
+    "sourceId": "openlibrary:/works/OL45018229W",
+    "target": "FILM|2003|살인의 추억",
+    "targetId": "catalog:film:살인의추억:2003",
+    "reason": "공간을 나누는 방식 · 〈죄와 벌〉: 낮은 천장의 비좁은 하숙방과 복잡한 거리의 공간 대비. 〈살인의 추억〉: 넓은 논밭과 비좁은 경찰서 내부의 대비.",
+    "aEvidence": [
+      {
+        "text": "다락방을 찬장에 비유하고 낮은 천장과 여섯 걸음 길이를 묘사한다.",
+        "url": "https://www.gutenberg.org/cache/epub/2554/pg2554-images.html",
+        "label": "Dostoevsky 소설 원문",
+        "anchor": "I, 1장 및 방 재묘사"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "경기 지역 논밭이 범죄의 핵심 장소임을 확인. 경찰서의 렌즈와 폭을 비교한 증거는 이 대목에 없다.",
+        "url": "https://www.bfi.org.uk/sight-and-sound/interviews/bong-joon-ho-memories-of-murder-2003-korean-cinema-breakthrough",
+        "label": "BFI, 봉준호 인터뷰",
+        "anchor": "오프닝/엔딩 논밭 및 인터뷰"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "6a9e353c0fb6c047643c35f3",
+    "source": "BOOK|1969|어둠의 왼손",
+    "sourceId": "googlebooks:r1_PEAAAQBAJ",
+    "target": "FILM|2008|시네도키, 뉴욕",
+    "targetId": "tmdb:movie:4960",
+    "reason": "인물과 배경의 크기 차이 · 〈어둠의 왼손〉: 얼어붙은 평원의 넓은 지형 속 작은 썰매와 여행자의 움직임을 묘사. 〈시네도키, 뉴욕〉: 극장 안에 실제 도시 크기의 세트가 자라나는 크기 확장.",
+    "aEvidence": [
+      {
+        "text": "이 소설의 행성 반구 지도가 아카이브에 있다. 지도는 작은 썰매와 사람의 크기 연출, 특정 1969년 내지의 페이지를 입증하지 않는다.",
+        "url": "https://www.ursulakleguin.com/map-of-gethen",
+        "label": "Le Guin Literary Trust",
+        "anchor": "Maps of Gethen, Land Hemisphere / Sea Hemisphere"
+      },
+      {
+        "text": "바람이 만든 얼음 물결 위로 썰매를 당겨 넘기는 일과 수백 마일 지형을 1인칭 글로 묘사한다. 1969판의 작은 인물 삽화 근거는 아니다.",
+        "url": "https://ieas-szeged.hu/downtherabbithole/wp-content/uploads/2018/02/Ursula-K.-Le-Guin-The-Left-Hand-of-Darkness.pdf#page=294",
+        "label": "U. K. Le Guin 작품 원문, 세게드대 수업자료",
+        "anchor": "Gobrin Ice Plateau 횡단, sastrugi와 sledge"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "뉴욕의 창고에서 배우들이 가상의 삶을 재현하는 작품이다. 시놉시스로 특정 프레임의 인물 크기와 세트 면적은 특정할 수 없다.",
+        "url": "https://www.sonypictures.com/movies/synecdochenewyork",
+        "label": "Sony Pictures 배급사",
+        "anchor": "시놉시스: 뉴욕 창고에 집결한 극단"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "593a5c9918cd619110da0181",
+    "source": "BOOK|2020|변신·단식 광대",
+    "sourceId": "googlebooks:Bo7VDwAAQBAJ",
+    "target": "FILM|2019|기생충",
+    "targetId": "fallback:film:parasite",
+    "reason": "공간을 나누는 방식 · 〈변신·단식 광대〉: 방 안 인물과 닫힌 문 밖 가족의 위치를 묘사하는 문장. 〈기생충〉: 반지하와 저택을 잇는 계단과 높낮이의 반복.",
+    "aEvidence": [
+      {
+        "text": "해당 판본은 카프카의 글을 담은 선집이다. 원작의 방 안팎 묘사를 한국어판의 도판·그래픽으로 확인한 것은 아니다.",
+        "url": "https://www.changbi.com/BookDetail?bookid=3398",
+        "label": "창비 출판사, 2020 한국어 판본",
+        "anchor": "창비세계문학 78, 『변신·단식 광대』"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "숨은 인물이 계단을 내려갈 때 식탁에서 보이는지 등 렌즈 시야를 기준으로 설계한 세트이다.",
+        "url": "https://www.architecturaldigest.com/story/bong-joon-ho-parasite-movie-set-design-interview",
+        "label": "이하준 미술감독·봉준호, 세트 제작 취재",
+        "anchor": "박 사장 집의 계단·식탁 시선과 반지하 세트 설계"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "8f9478aa3fcd4df2ec2ddd2d",
+    "source": "BOOK|1865|이상한 나라의 앨리스",
+    "sourceId": "catalog:undefined",
+    "target": "ANIME|2001|센과 치히로의 행방불명",
+    "targetId": "catalog:anime:센과치히로의행방불명:2001",
+    "reason": "인물과 환경의 크기를 한 화면에서 대비해, 장소를 장식이 아닌 행동의 조건으로 만듭니다. 〈이상한 나라의 앨리스〉: 작은 문과 높은 탁자, 좁은 방에 비해 몸의 크기가 반복해서 변한다. 글로 기술된 크기의 대비가 새로운 장애물을 번갈아 만들어 낸다. 〈센과 치히로의 행방불명〉: 과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.",
+    "aEvidence": [
+      {
+        "text": "테니얼 도판에서 사람의 커진 몸이 방을 가득 채운다. 원 노출 설명은 도상이 아니라 글로 기술된 크기를 인용했다.",
+        "url": "https://www.gutenberg.org/files/114/114-h/114-h.htm",
+        "label": "Project Gutenberg / Tenniel",
+        "anchor": "목록 Alice cramped in Rabbit’s house; John Tenniel"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "화려한 2층 상점들에 둘러싸인 세 인물이 하단에 작게 놓인다. 온천·기차 스틸은 아니다.",
+        "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+        "label": "Studio Ghibli",
+        "anchor": "배급 스틸 003 실견"
+      },
+      {
+        "text": "전철 객실의 창 뒤로 하늘과 수면의 청색이 연결된다.",
+        "url": "https://www.ghibli.jp/gallery/chihiro042.jpg",
+        "label": "Studio Ghibli",
+        "anchor": "배급 스틸 042 실견"
+      },
+      {
+        "text": "치히로가 붉은 램프와 그림자, 계단 및 골목이 이어지는 거리로 진입한다.",
+        "url": "https://www.ghibli.jp/gallery/chihiro008.jpg",
+        "label": "Studio Ghibli",
+        "anchor": "배급 스틸 008 실견"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "32747356bcf8ea8c8940e12c",
+    "source": "BOOK|1954|파리대왕",
+    "sourceId": "catalog:book:파리대왕:1954",
+    "target": "FILM|1958|현기증",
+    "targetId": "tmdb:movie:426",
+    "reason": "제목을 그림 위 아무 데나 놓지 않는다. 그로스는 나무가 비켜선 자리에 한 단어를 숨기고, 배스는 눈 한가운데서 글자가 튀어나오게 한다. 정지된 표지에서는 틈을 찾고, 영화에서는 글자의 출발점을 따라가게 된다.\n〈파리대왕〉 앤서니 그로스의 영국 초판 표지는 밀림의 높은 선들 사이 비는 자리에 붉은 제목의 ‘Flies’를 내려 놓아 글자와 나무가 겹치지 않게 짰다.\n〈현기증〉 솔 배스의 타이틀은 눈 클로즈업 안에 글자를 놓는다. 카메라가 눈에 다가가면 나선이 나타나고 감독 이름은 그 눈에서 나오는 듯 움직인다.",
+    "aEvidence": [
+      {
+        "text": "앤서니 그로스의 영국 초판 표지는 밀림의 높은 선들 사이 비는 자리에 붉은 제목의 ‘Flies’를 내려 놓아 글자와 나무가 겹치지 않게 짰다.",
+        "url": "https://letterpressproject.co.uk/inspiring-older-readers/2018-07-12/classic-covers-lord-of-the-flies",
+        "label": "Letterpress Project가 구판 원본 재킷 디자인과 실물을 대조",
+        "anchor": "Anthony Gross; Flies slotted into a gap in the treeline; 소장 제4쇄와 초판 실물 교차확인"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "솔 배스의 타이틀은 눈 클로즈업 안에 글자를 놓는다. 카메라가 눈에 다가가면 나선이 나타나고 감독 이름은 그 눈에서 나오는 듯 움직인다.",
+        "url": "https://catalog.afi.com/Film/52788-VERTIGO",
+        "label": "AFI Catalog · 실제 본편의 시작 크레디트 기술",
+        "anchor": "Saul Bass titles / woman's eye / directed by Alfred Hitchcock"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.whitmorerarebooks.com/images/upload/catalogue26wrb-web.pdf#page=33",
+      "claim": "William Golding의 Faber 1954 영국 초판·초쇄 재킷 사진. 2016 Penguin Deluxe와 구분."
+    },
+    "targetIdentity": {
+      "url": "https://www.tcm.com/watchtcm/titles/94742",
+      "claim": "1958년 Alfred Hitchcock 영화, Saul Bass가 만든 오프닝 크레디트 실물 클립."
+    }
+  },
+  {
+    "id": "6c372243cbdcd7bea1a89b45",
+    "source": "BOOK|1967|백년의 고독",
+    "sourceId": "googlebooks:L8rcswEACAAJ",
+    "target": "ANIME|2006|파프리카",
+    "targetId": "fallback:anime:paprika",
+    "reason": "공간을 나누는 방식 · 〈백년의 고독〉: 맑은 강과 희고 큰 돌이 놓인 마콘도 초입의 공간 묘사. 〈파프리카〉: 영화 화면과 꿈속의 공간을 경계 없이 통과하는 전환.",
+    "aEvidence": [
+      {
+        "text": "원작 소설의 텍스트를 수록한 후대 판본이다. 페이지 구도나 채색 기법을 1967 원판에 소급할 수 없다.",
+        "url": "https://www.penguinrandomhouse.com/books/865853/cien-anos-de-soledad-edicion-deluxe-limitada-centenario--one-hundred-years-of-solitude-centennial-limited-deluxe-edition-by-gabriel-garcia-marquez/",
+        "label": "Penguin Random House",
+        "anchor": "Cien años de soledad / 100주년 한정판"
+      },
+      {
+        "text": "실제 카탈로그는 한국어 도서 노드. 백주년 한정판 장정과 동일한 판면이라고 판정하지 않는다.",
+        "url": "https://books.google.com/books?id=L8rcswEACAAJ",
+        "label": "Google Books 제공판",
+        "anchor": "L8rcswEACAAJ, 한국어 ISBN 9788937460340"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "감독이 꿈과 현실을 함께 다루는 애니 각색을 직접 설명함.",
+        "url": "https://screenanarchy.com/2006/10/paprika-interview-with-satoshi-kon.html",
+        "label": "콘 사토시 본인 인터뷰",
+        "anchor": "ScreenAnarchy, 소설을 각색하며 꿈을 표현하는 방식"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "da39baa169fa397908b747c5",
+    "source": "BOOK|1987|빌러비드",
+    "sourceId": "catalog:book:빌러비드:1987",
+    "target": "FILM|2016|컨택트",
+    "targetId": "tmdb:movie:329865",
+    "reason": "문장을 읽던 눈이 멈추는 방식이 다르다. 모리슨은 독백의 활자 사이를 비워 숨이 끊기는 자리를 남기고, 《컨택트》는 문자 자체를 잉크의 고리로 만들어 어느 지점부터 읽을지 되묻게 한다.\n〈빌러비드〉 빌러비드의 첫 독백(영문 210쪽)은 문장부호 대신 문장 사이의 빈칸과 단락 사이 더 넓은 간격으로 목소리를 끊는다. 바로 다음 독백은 다시 문장부호를 쓴다.\n〈컨택트〉 미술팀은 익숙한 알파벳 대신 번진 잉크가 원을 이루는 문자 형상을 만들었다. 관객은 루이즈와 함께 어느 부분부터 읽어야 하는지 찾아야 한다.",
+    "aEvidence": [
+      {
+        "text": "빌러비드의 첫 독백(영문 210쪽)은 문장부호 대신 문장 사이의 빈칸과 단락 사이 더 넓은 간격으로 목소리를 끊는다. 바로 다음 독백은 다시 문장부호를 쓴다.",
+        "url": "https://guangyi.org/assets/upload/images/2022/12/27/53356c76029e9a847795afc2.pdf#page=23",
+        "label": "중역자 Ho, Wen-Ching(何文敬)의 영어판 조판·번역 작업 직접 증언",
+        "anchor": "Part Two, pp.210 & 214: typographical scheme, spacing and double gaps"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "미술팀은 익숙한 알파벳 대신 번진 잉크가 원을 이루는 문자 형상을 만들었다. 관객은 루이즈와 함께 어느 부분부터 읽어야 하는지 찾아야 한다.",
+        "url": "https://www.wired.com/2016/11/arrivals-designers-crafted-mesmerizing-alien-alphabet/",
+        "label": "미술감독 Patrice Vermette 인터뷰·Martine Bertrand의 원형 문자 디자인",
+        "anchor": "first written reply on the glass / Bertrand's circular ink forms"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://eveningstarbooks-net.cdn.bibliopolis.com/images/upload/march-2020-e-list.pdf#page=6",
+      "claim": "Toni Morrison의 1987년 Alfred A. Knopf 소설 Beloved. 번역자의 설명에서 영어 지면을 확인한 것이며 한국어판 조판으로 확대하지 않음."
+    },
+    "targetIdentity": {
+      "url": "https://www.wired.com/2016/11/arrivals-designers-crafted-mesmerizing-alien-alphabet/",
+      "claim": "2016년 드니 빌뇌브 감독의 영화 Arrival. 프로덕션 디자이너의 직접 증언."
+    }
+  },
+  {
+    "id": "44de085391da394312dfdb61",
+    "source": "BOOK|1965|듄",
+    "sourceId": "openlibrary:/works/OL893414W",
+    "target": "FILM|2012|문라이즈 킹덤",
+    "targetId": "tmdb:movie:83666",
+    "reason": "허구의 장소에 좌표를 주는 두 지도다. 《듄》은 극점에서 뻗는 선을 따라 행성 전체의 지형을 읽게 하고, 앤더슨은 지도에서 숫자로만 표시된 작은 만을 골라 두 아이가 자기들만의 이름을 붙이게 한다.\n〈듄〉 칠턴 초판의 맞쪽 지도는 북극에서 퍼지는 경선으로 아라키스의 지형과 지명을 한꺼번에 읽게 한다.\n〈문라이즈 킹덤〉 샘과 수지가 찾아가는 만은 영화 속 지도에 로맨틱한 이름이 아니라 조수와 거리로 표시된 ‘Mile 3.25 Tidal Inlet’으로 적혀 있다.",
+    "aEvidence": [
+      {
+        "text": "칠턴 초판의 맞쪽 지도는 북극에서 퍼지는 경선으로 아라키스의 지형과 지명을 한꺼번에 읽게 한다.",
+        "url": "https://crouchrarebooks.com/wp-content/uploads/2025/03/DCRB_FictionalMaps.pdf#page=93",
+        "label": "Daniel Crouch Rare Books · 초판 내지 지도 원본 사진",
+        "anchor": "Map of Arrakis, polar projection, radial lines, named basins"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "샘과 수지가 찾아가는 만은 영화 속 지도에 로맨틱한 이름이 아니라 조수와 거리로 표시된 ‘Mile 3.25 Tidal Inlet’으로 적혀 있다.",
+        "url": "https://www.focusfeatures.com/article/a__magical_place",
+        "label": "배급사 Focus Features, 제작자 Jeremy Dawson의 장면 설명",
+        "anchor": "map label for the cove vs what the two children name it"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://crouchrarebooks.com/wp-content/uploads/2025/03/DCRB_FictionalMaps.pdf#page=92",
+      "claim": "Frank Herbert의 1965 Chilton 초판·2면 지도. OpenLibrary OL893414W는 이 소설의 work ID."
+    },
+    "targetIdentity": {
+      "url": "https://www.focusfeatures.com/article/a__magical_place",
+      "claim": "Wes Anderson의 2012 극영화 Moonrise Kingdom; 영화 배급사와 제작자 인터뷰."
+    }
+  },
+  {
+    "id": "c7a17b7261267b405b3a4181",
+    "source": "BOOK|1851|모비 딕",
+    "sourceId": "catalog:undefined",
+    "target": "FILM|2001|릴리 슈슈의 모든 것",
+    "targetId": "tmdb:movie:16664",
+    "reason": "목소리를 들려주기 전에 글자의 배치가 먼저 누가 말하는지 묻게 한다. 갑판에서는 화자 표제가 말을 선원별로 나누고, 이와이의 화면에서는 여러 사람의 메시지가 한 아이의 모습 위로 밀려온다.\n〈모비 딕〉 1851년 미국판 40장 189쪽은 산문 문단 대신 선원들의 발화자 표제를 따로 세우고, 대사 사이의 동작을 괄호로 분리해 여러 목소리가 교대하는 것을 눈으로 읽게 한다.\n〈릴리 슈슈의 모든 것〉 영화에서는 화면을 가득 채운 게시판 문자들이 인물 장면 사이에 반복해 끼어든다. 논에 선 유이치의 영상에도 대화방 문자가 겹친다.",
+    "aEvidence": [
+      {
+        "text": "1851년 미국판 40장 189쪽은 산문 문단 대신 선원들의 발화자 표제를 따로 세우고, 대사 사이의 동작을 괄호로 분리해 여러 목소리가 교대하는 것을 눈으로 읽게 한다.",
+        "url": "https://en.wikisource.org/wiki/Page:Moby-Dick_(1851)_US_edition.djvu/221",
+        "label": "1851년 Harper 미국판 페이지 영인",
+        "anchor": "인쇄면 189; 1st Nantucket sailor / Mate's voice / 2d Nantucket sailor; 소괄호 지시"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "영화에서는 화면을 가득 채운 게시판 문자들이 인물 장면 사이에 반복해 끼어든다. 논에 선 유이치의 영상에도 대화방 문자가 겹친다.",
+        "url": "https://www.filmlinc.org/films/all-about-lily-chou-chou/",
+        "label": "Film at Lincoln Center · 해당 판본 상영 자료",
+        "anchor": "rice field / Internet chat room messages cover the screen"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://melville.electroniclibrary.org/moby-dick-side-by-side",
+      "claim": "Herman Melville의 1851 Harper 미국 단권본으로 한정. Bentley 영국 3권판과 섞지 않음."
+    },
+    "targetIdentity": {
+      "url": "https://www.sfgate.com/entertainment/article/Japanese-director-draws-Lily-Chou-Chou-ideas-2755221.php",
+      "claim": "2001 Shunji Iwai 감독 영화. 감독 인터뷰 및 검은 화면을 채운 게시판 대화에 대한 설명."
+    }
+  },
+  {
+    "id": "e0ac91d3a6d37d3ca524926a",
+    "source": "BOOK|1987|빌러비드",
+    "sourceId": "catalog:book:빌러비드:1987",
+    "target": "FILM|2019|어스",
+    "targetId": "tmdb:movie:458723",
+    "reason": "색의 대비 · 〈빌러비드〉: 124번지 집에 들어온 인물을 감싸는 붉은 빛의 문장 이미지. 〈어스〉: 붉은 의상과 어두운 배경의 대비.",
+    "aEvidence": [
+      {
+        "text": "그가 맥동하는 붉은 빛을 느끼며 집에 들어간다고 쓴다. 인쇄 지면을 붉게 물들인 것은 아니다.",
+        "url": "https://s3.amazonaws.com/files.commons.gc.cuny.edu/wp-content/blogs.dir/24122/files/2023/08/Toni-Morrison-Beloved.pdf",
+        "label": "Toni Morrison, 작품 원문(CUNY 보관)",
+        "anchor": "도입부 Paul D가 124호 문턱을 넘는 단락"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "화면 안 실제 의상의 빨강과 그 뒤 어두운 나무·진입로가 대비된다.",
+        "url": "https://www.abc.net.au/news/2019-04-06/us-jordan-peele-film-uses-costume-design-to-telegraph-its-themes/10952464",
+        "label": "의상디자이너 Kym Barrett 인터뷰 / Universal 제공 스틸",
+        "anchor": "어두운 진입로의 빨간 작업복 네 사람"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "a2a4fffaf990af0e0c7e8f69",
+    "source": "FILM|1984|아마데우스",
+    "sourceId": "tmdb:movie:279",
+    "target": "FILM|2004|이터널 선샤인",
+    "targetId": "tmdb:movie:38",
+    "reason": "극장이나 방 안에서 나는 것처럼 보이는 빛과 보조등을 함께 사용한다. 샹들리에의 불빛은 극장 전체로 펼치고, 아파트의 실용등과 작은 집게등은 배우 가까운 공간에 배치했다.\n〈아마데우스〉 실제 틸 극장 높은 곳에 샹들리에 열한 개를 매달아 촛불로 공간을 밝히고, 250W 차이니즈 랜턴으로 보조 조명을 더했다.\n〈이터널 선샤인〉 조엘의 아파트에서는 집에 있는 조명과 작은 집게등을 숨겨 실내를 밝혔다. 엘런 쿠라스는 집게등 네 개를 스탠드에 묶어 별도 소형 조명도 만들었다.",
+    "aEvidence": [
+      {
+        "text": "실제 틸 극장 높은 곳에 샹들리에 열한 개를 매달아 촛불로 공간을 밝히고, 250W 차이니즈 랜턴으로 보조 조명을 더했다.",
+        "url": "https://theasc.com/news/miroslav-ondricek-asc-ack-1934-2015/",
+        "label": "American Cinematographer · 촬영감독의 아마데우스 회고",
+        "anchor": "soft candlelight all over; 250-watt Chinese lantern"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "조엘의 아파트에서는 집에 있는 조명과 작은 집게등을 숨겨 실내를 밝혔다. 엘런 쿠라스는 집게등 네 개를 스탠드에 묶어 별도 소형 조명도 만들었다.",
+        "url": "https://sbiff.org/eternal-sunshine-of-the-spotless-mind/",
+        "label": "Santa Barbara IFF · 촬영감독 엘런 쿠라스 구술 인용",
+        "anchor": "four clip lights"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://theasc.com/news/miroslav-ondricek-asc-ack-1934-2015/",
+      "claim": "FILM|1984|아마데우스 · 밀로시 포르만"
+    },
+    "targetIdentity": {
+      "url": "https://sbiff.org/eternal-sunshine-of-the-spotless-mind/",
+      "claim": "FILM|2004|이터널 선샤인 · 미셸 공드리"
+    }
+  }
+]

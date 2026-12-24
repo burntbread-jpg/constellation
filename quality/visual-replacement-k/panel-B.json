@@ -1,0 +1,1604 @@
+[
+  {
+    "id": "d1f186eb83bf63e42a67e6c2",
+    "source": "FILM|2006|리틀 미스 선샤인",
+    "sourceId": "tmdb:movie:773",
+    "target": "FILM|2013|Her",
+    "targetId": "fallback:film:her",
+    "reason": "색의 대비 · 〈리틀 미스 선샤인〉: 노란 밴과 사막의 따뜻한 흙빛을 반복. 〈Her〉: 살구색과 붉은 옷이 반복되는 따뜻한 도시 팔레트.",
+    "aEvidence": [
+      {
+        "text": "촬영용 복수의 VW 밴과 가족의 위치를 계획했다. 사막 흙빛을 반복하는 연출 의도는 별도 증거가 필요하다.",
+        "url": "https://www.dga.org/craft/dgaq/issues/1804-fall-2018/shot-to-remember-little-miss-sunshine",
+        "label": "DGA / 공동감독 장면 설명",
+        "anchor": "VW 밴을 함께 미는 장면"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "의상과 도시의 따뜻한 팔레트를 통일하는 제작 방식을 설명한다.",
+        "url": "https://www.latimes.com/entertainment/movies/moviesnow/la-et-mn-her-spike-jonze-future-costumes-20131223-story.html",
+        "label": "의상감독 Casey Storm 인터뷰",
+        "anchor": "미래의 의상과 색조"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "5264add09e07ff744eec1c97",
+    "source": "FILM|2019|조조 래빗",
+    "sourceId": "tmdb:movie:515001",
+    "target": "TV|2022|작은 아씨들",
+    "targetId": "tmdb:tv:134675",
+    "reason": "나중 장면이 대사 없이 읽히도록 소품을 먼저 눈에 익힌다. 로지의 구두는 끝내 누구인지 알아보게 하는 단서이고, 《작은 아씨들》의 푸른 난초는 다시 보일 때마다 같은 사건이 다른 욕망으로 읽히는 표식이다.\n〈조조 래빗〉 카메라를 바닥으로만 내리지 않고 로지가 올라서서 춤출 난간을 찾아, 훗날 구두만으로도 주인을 알아보게 했다.\n〈작은 아씨들〉 반복되는 푸른 난초의 의미가 죽음, 욕망, 개인의 원한으로 바뀌는 구조를 작가가 설명한다.",
+    "aEvidence": [
+      {
+        "text": "카메라를 바닥으로만 내리지 않고 로지가 올라서서 춤출 난간을 찾아, 훗날 구두만으로도 주인을 알아보게 했다.",
+        "url": "https://www.cathsfilmforum.com/?page_id=6199",
+        "label": "촬영감독 Mihai Mălaimare Jr. 인터뷰",
+        "anchor": "로지의 구두가 자연스럽게 보이는 난간"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "반복되는 푸른 난초의 의미가 죽음, 욕망, 개인의 원한으로 바뀌는 구조를 작가가 설명한다.",
+        "url": "https://m.kukinews.com/article/view/kuk202210200167",
+        "label": "정서경 작가 인터뷰",
+        "anchor": "푸른 난초의 의미 변화"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.cathsfilmforum.com/?page_id=6199",
+      "claim": "FILM|2019|조조 래빗 / 타이카 와이티티"
+    },
+    "targetIdentity": {
+      "url": "https://m.kukinews.com/article/view/kuk202210200167",
+      "claim": "TV|2022|작은 아씨들 / 김희원"
+    }
+  },
+  {
+    "id": "a11c31a3f97eb1b0c2f7aff1",
+    "source": "FILM|2011|U2: From the Sky Down",
+    "sourceId": "tmdb:movie:78056",
+    "target": "FILM|1989|해리가 샐리를 만났을 때",
+    "targetId": "tmdb:movie:639",
+    "reason": "두 영화 모두 오래전 일의 당사자에게 화면을 내준다. 밴드의 증언은 미공개 영상으로 펼쳐져 과거를 재구성하고, 노부부의 증언은 극영화 한복판에 잠깐씩 들어와 지금 보는 연애를 훗날의 추억처럼 보게 한다.\n〈U2: From the Sky Down〉 U2 구성원의 회고에 당시 베를린·더블린의 미공개 영상과 애니메이션을 엮어 음반 제작 과정을 재구성한다.\n〈해리가 샐리를 만났을 때〉 감독은 여러 커플이 처음 만난 날을 말하는 짧은 인터뷰를 해리와 샐리 본편 사이에 나눠 배치했다.",
+    "aEvidence": [
+      {
+        "text": "U2 구성원의 회고에 당시 베를린·더블린의 미공개 영상과 애니메이션을 엮어 음반 제작 과정을 재구성한다.",
+        "url": "https://www.u2.com/products/from-the-sky-down",
+        "label": "U2 공식 제작 소개",
+        "anchor": "1991년 녹음 회고 / archival footage / animation"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "감독은 여러 커플이 처음 만난 날을 말하는 짧은 인터뷰를 해리와 샐리 본편 사이에 나눠 배치했다.",
+        "url": "https://blogs.loc.gov/now-see-hear/2026/03/interview-with-rob-reiner-when-harry-met-sally/",
+        "label": "Rob Reiner 감독 / 미국 의회도서관 인터뷰",
+        "anchor": "couples’ stories interspersed"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.u2.com/products/from-the-sky-down",
+      "claim": "FILM|2011|U2: From the Sky Down / 데이비스 구겐하임"
+    },
+    "targetIdentity": {
+      "url": "https://blogs.loc.gov/now-see-hear/2026/03/interview-with-rob-reiner-when-harry-met-sally/",
+      "claim": "FILM|1989|해리가 샐리를 만났을 때 / 롭 라이너"
+    }
+  },
+  {
+    "id": "d29860c34083a070f1fc02b0",
+    "source": "TV|2022|작은 아씨들",
+    "sourceId": "tmdb:tv:134675",
+    "target": "FILM|2019|조조 래빗",
+    "targetId": "tmdb:movie:515001",
+    "reason": "한 번 본 물건을 다시 보게 만든다. 《작은 아씨들》은 같은 푸른 난초의 의미를 거듭 바꾸고, 《조조 래빗》은 난간 위 춤으로 한 번 익혀 둔 구두의 주인을 다음엔 얼굴 없이 알아보게 한다.\n〈작은 아씨들〉 죽음의 표지였던 푸른 난초가 욕망, 개인적 원한으로 의미를 바꿔 가도록 반복했다.\n〈조조 래빗〉 로지가 춤출 때 구두가 자연히 눈높이에 오는 장소를 골라 이후 장면에서 신발만으로 신원을 알게 했다.",
+    "aEvidence": [
+      {
+        "text": "죽음의 표지였던 푸른 난초가 욕망, 개인적 원한으로 의미를 바꿔 가도록 반복했다.",
+        "url": "https://m.kukinews.com/article/view/kuk202210200167",
+        "label": "정서경 작가 인터뷰",
+        "anchor": "푸른 난초의 반복"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "로지가 춤출 때 구두가 자연히 눈높이에 오는 장소를 골라 이후 장면에서 신발만으로 신원을 알게 했다.",
+        "url": "https://www.cathsfilmforum.com/?page_id=6199",
+        "label": "촬영감독 Mihai Mălaimare Jr. 인터뷰",
+        "anchor": "난간에서 춤추는 로지 / 구두 식별"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://m.kukinews.com/article/view/kuk202210200167",
+      "claim": "TV|2022|작은 아씨들 / 김희원"
+    },
+    "targetIdentity": {
+      "url": "https://www.cathsfilmforum.com/?page_id=6199",
+      "claim": "FILM|2019|조조 래빗 / 타이카 와이티티"
+    }
+  },
+  {
+    "id": "9f9745deada1fc36a0cea05b",
+    "source": "TV|2024|기생수: 더 그레이",
+    "sourceId": "tmdb:tv:208825",
+    "target": "FILM|2019|어벤져스: 엔드게임",
+    "targetId": "tmdb:movie:299534",
+    "reason": "수인의 한쪽 눈과 두 번째 입은 얼굴 안의 타인을 보게 한다. 스마트 헐크는 반대로 녹색 얼굴이 얼마나 달라져도 입가와 표정에서 배너라는 한 사람이 남아야 한다. 같은 디지털 얼굴 변형의 정반대 과제다.\n〈기생수: 더 그레이〉 수인의 한쪽 눈 크기와 색을 바꾸고 피부를 늘려 별도의 입을 만들었다.\n〈어벤져스: 엔드게임〉 배우 얼굴의 다양한 형태로 디지털 인형을 구축한 뒤 러팔로의 연기를 헐크 얼굴에 맞춰 이전했다.",
+    "aEvidence": [
+      {
+        "text": "수인의 한쪽 눈 크기와 색을 바꾸고 피부를 늘려 별도의 입을 만들었다.",
+        "url": "https://dexterstudios.com/netflix-releases-its-latest-original-series-parasyte-the-grey-dexter-studios-uses-its-own-tech-to-debut-a-new-masterpiece-sci-fi-creature/",
+        "label": "홍정호 감독 / Dexter Studios",
+        "anchor": "수인 변형 디자인"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "배우 얼굴의 다양한 형태로 디지털 인형을 구축한 뒤 러팔로의 연기를 헐크 얼굴에 맞춰 이전했다.",
+        "url": "https://d23.com/how-bruce-banner-and-hulk-were-merged-for-avengers-endgame/",
+        "label": "Disney Research·ILM / D23",
+        "anchor": "Performance capture of Ruffalo"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://dexterstudios.com/netflix-releases-its-latest-original-series-parasyte-the-grey-dexter-studios-uses-its-own-tech-to-debut-a-new-masterpiece-sci-fi-creature/",
+      "claim": "TV|2024|기생수: 더 그레이 / 연상호"
+    },
+    "targetIdentity": {
+      "url": "https://d23.com/how-bruce-banner-and-hulk-were-merged-for-avengers-endgame/",
+      "claim": "FILM|2019|어벤져스: 엔드게임 / 앤서니 루소·조 루소"
+    }
+  },
+  {
+    "id": "60f48540759251a7f4fee97a",
+    "source": "FILM|1994|작은 아씨들",
+    "sourceId": "tmdb:movie:9587",
+    "target": "FILM|2011|제인 에어",
+    "targetId": "tmdb:movie:38684",
+    "reason": "두 영화의 시대는 치맛단 아래에서도 보인다. 《작은 아씨들》은 여밈 단추와 속치마를 겹쳐 네 자매의 실루엣을 만들고, 《제인 에어》는 실제 옷의 봉제를 연구해 어린 제인과 자란 제인의 시대 차이까지 새긴다.\n〈작은 아씨들〉 코르셋·속치마를 여러 겹 입히고 지퍼 대신 등에 작은 단추를 달아 마치가 자매의 옷을 완성했다.\n〈제인 에어〉 실제 1830·1840년대 의복의 손바느질 구조를 조사하고 제인의 나이에 따라 두 시기의 옷을 구분했다.",
+    "aEvidence": [
+      {
+        "text": "코르셋·속치마를 여러 겹 입히고 지퍼 대신 등에 작은 단추를 달아 마치가 자매의 옷을 완성했다.",
+        "url": "https://www.latimes.com/archives/la-xpm-1994-12-29-ls-13910-story.html",
+        "label": "Colleen Atwood 의상감독 인터뷰",
+        "anchor": "복식 구조: 코르셋·속치마·단추"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "실제 1830·1840년대 의복의 손바느질 구조를 조사하고 제인의 나이에 따라 두 시기의 옷을 구분했다.",
+        "url": "https://www.focusfeatures.com/article/a_classic_novel___a_passionate_adaptation__the_production_of__",
+        "label": "Michael O’Connor 의상감독·Cary Fukunaga 감독 / Focus",
+        "anchor": "Costumes: 1830s / 1840s"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.latimes.com/archives/la-xpm-1994-12-29-ls-13910-story.html",
+      "claim": "FILM|1994|작은 아씨들 / 질리언 암스트롱"
+    },
+    "targetIdentity": {
+      "url": "https://www.focusfeatures.com/article/a_classic_novel___a_passionate_adaptation__the_production_of__",
+      "claim": "FILM|2011|제인 에어 / 캐리 후쿠나가"
+    }
+  },
+  {
+    "id": "0485589095a62345413e8918",
+    "source": "TV|2013|더 폴",
+    "sourceId": "tmdb:tv:49010",
+    "target": "FILM|2003|살인의 추억",
+    "targetId": "tmdb:movie:11423",
+    "reason": "《더 폴》 시즌 2의 심문은 피의자와 수사관의 정면 응시를 바꿔 붙여 렌즈가 방 안 상대의 자리가 되게 한다. 《살인의 추억》 마지막에는 상대 얼굴로 넘어가지 않는다. 비어 있는 역숏 자리에 관객이 앉는다.\n〈더 폴〉 시즌 2 마지막 심문에서 두 배우가 각각 렌즈를 정면으로 보고 연기한 테이크를 편집해, 장면 안에서 우위가 바뀔 때 정면 얼굴을 돌려준다.\n〈살인의 추억〉 마지막 숏에서 형사가 화면 중앙에서 카메라를 똑바로 본다. 감독은 관객석에 있을지 모를 범인과 눈이 마주치기를 원했다.",
+    "aEvidence": [
+      {
+        "text": "시즌 2 마지막 심문에서 두 배우가 각각 렌즈를 정면으로 보고 연기한 테이크를 편집해, 장면 안에서 우위가 바뀔 때 정면 얼굴을 돌려준다.",
+        "url": "https://www.yahoo.com/entertainment/apos-fall-apos-creator-spector-170000905.html",
+        "label": "시리즈 창작자 Allan Cubitt 인터뷰",
+        "anchor": "2013년 시작 영국 시리즈, 시즌 2 마지막 심문 / 정면 테이크"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "마지막 숏에서 형사가 화면 중앙에서 카메라를 똑바로 본다. 감독은 관객석에 있을지 모를 범인과 눈이 마주치기를 원했다.",
+        "url": "https://www.filmlinc.org/daily/bong-joon-ho-on-family-and-class-in-parasite-collecting-films-and-memories-of-murder/",
+        "label": "봉준호 감독 / Film at Lincoln Center",
+        "anchor": "마지막 숏의 화면 중앙 시선"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.yahoo.com/entertainment/apos-fall-apos-creator-spector-170000905.html",
+      "claim": "TV|2013|더 폴 / Allan Cubitt"
+    },
+    "targetIdentity": {
+      "url": "https://www.filmlinc.org/daily/bong-joon-ho-on-family-and-class-in-parasite-collecting-films-and-memories-of-murder/",
+      "claim": "FILM|2003|살인의 추억 / 봉준호"
+    }
+  },
+  {
+    "id": "fb19ee64870a38a0c97d21c8",
+    "source": "FILM|2011|제인 에어",
+    "sourceId": "tmdb:movie:38684",
+    "target": "BOOK|1948|설국",
+    "targetId": "catalog:book:설국:series",
+    "reason": "빛과 그림자의 배치 · 〈제인 에어〉: 창문으로 들어오는 흐린 낮빛과 어두운 촛불 실내의 대비. 〈설국〉: 차창에 비친 얼굴과 저녁 풍경을 빛의 변화로 묘사.",
+    "aEvidence": [
+      {
+        "text": "대칭에 가까운 균형과 중앙 인물 배치, 자연광·촛불·기름 램프를 이용한 실내 촬영을 명시한다.",
+        "url": "https://www.focusfeatures.com/article/a_classic_novel___a_passionate_adaptation__the_production_of__",
+        "label": "Focus Features: Adriano Goldman 촬영감독",
+        "anchor": "프레이밍 및 natural light / fireplace / candle / oil lantern"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "실내 조명이 켜진 뒤 유리에 인물 얼굴이 반사되며 밖 풍경과 겹쳐 보인다고 서술한다. 1948년 내지에 필름이나 별도 사진을 합성한 것은 아니다.",
+        "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780679761044",
+        "label": "PRH 원작 번역 발췌",
+        "anchor": "첫 장 열차 창문이 거울이 되는 단락"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "7714efeea73393baf08b8ae9",
+    "source": "FILM|2020|소울",
+    "sourceId": "tmdb:movie:508442",
+    "target": "ANIME|2023|블루 자이언트",
+    "targetId": "tmdb:movie:887870",
+    "reason": "재즈가 들리지 않아도 누가 연주하는지 보이게 한다. 《소울》은 피아니스트의 실제 손을 보고 조의 손가락을 한 프레임씩 맞췄고, 《블루 자이언트》는 트리오 녹음 영상과 전신 움직임 자료를 컷마다 골라 무대를 그렸다.\n〈소울〉 존 바티스트의 두 손을 촬영한 영상을 보며 조가 음을 누르는 손가락의 타이밍과 관절 동작을 프레임 단위로 맞췄다.\n〈블루 자이언트〉 JASS 곡 녹음 때 참고 영상을 촬영했고, 컷에 따라 모션캡처를 3DCG에 반영하는 방법도 썼다.",
+    "aEvidence": [
+      {
+        "text": "존 바티스트의 두 손을 촬영한 영상을 보며 조가 음을 누르는 손가락의 타이밍과 관절 동작을 프레임 단위로 맞췄다.",
+        "url": "https://news.disney.com/music-for-soul",
+        "label": "Disney / 애니메이터 MontaQue Ruffin",
+        "anchor": "Jon Batiste hand reference"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "JASS 곡 녹음 때 참고 영상을 촬영했고, 컷에 따라 모션캡처를 3DCG에 반영하는 방법도 썼다.",
+        "url": "https://bluegiant-movie.jp/productionnote.html",
+        "label": "영화 공식 제작 노트",
+        "anchor": "JASS 연주 장면 제작, 모션캡처"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://news.disney.com/music-for-soul",
+      "claim": "FILM|2020|소울 / 피트 닥터"
+    },
+    "targetIdentity": {
+      "url": "https://bluegiant-movie.jp/productionnote.html",
+      "claim": "ANIME|2023|블루 자이언트 / 타치카와 유즈루"
+    }
+  },
+  {
+    "id": "11769cdeb5da4f1d460536d3",
+    "source": "FILM|2017|마더!",
+    "sourceId": "tmdb:movie:381283",
+    "target": "FILM|2006|칠드런 오브 맨",
+    "targetId": "tmdb:movie:9693",
+    "reason": "둘 다 인물의 어깨 뒤로 가지만 보여주는 범위가 다르다. 《마더!》는 돌아서면 주인공의 얼굴로 다시 붙어 집 밖을 상상하기 어렵게 하고, 《칠드런 오브 맨》은 테오의 뒷머리 너머에 그가 지나치는 사회를 함께 담는다.\n〈마더!〉 집 안에서 주인공의 얼굴, 어깨 뒤, 그가 보는 방향이라는 제한된 핸드헬드 구도를 사용한다.\n〈칠드런 오브 맨〉 테오가 보는 쪽을 뒤에서 따라가되 개인보다 넓은 사회적 환경이 읽히도록 화면을 넓혔다.",
+    "aEvidence": [
+      {
+        "text": "집 안에서 주인공의 얼굴, 어깨 뒤, 그가 보는 방향이라는 제한된 핸드헬드 구도를 사용한다.",
+        "url": "https://www.kodak.com/en/motion/blog-post/mother/",
+        "label": "Matthew Libatique 촬영감독 / Kodak",
+        "anchor": "인물 얼굴·어깨·시점의 촬영 규칙"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "테오가 보는 쪽을 뒤에서 따라가되 개인보다 넓은 사회적 환경이 읽히도록 화면을 넓혔다.",
+        "url": "https://bpb-ap-se2.wpmucdn.com/learn.stleonards.vic.edu.au/dist/7/135/files/2014/10/At-the-Movies-Children-of-Men-Interview.pdf",
+        "label": "Alfonso Cuarón·Clive Owen 인터뷰",
+        "anchor": "wide social context / Theo from behind"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.kodak.com/en/motion/blog-post/mother/",
+      "claim": "FILM|2017|마더! / 대런 아로노프스키"
+    },
+    "targetIdentity": {
+      "url": "https://bpb-ap-se2.wpmucdn.com/learn.stleonards.vic.edu.au/dist/7/135/files/2014/10/At-the-Movies-Children-of-Men-Interview.pdf",
+      "claim": "FILM|2006|칠드런 오브 맨 / 알폰소 쿠아론"
+    }
+  },
+  {
+    "id": "29688a2a6e5837c04403c136",
+    "source": "FILM|2020|소울",
+    "sourceId": "tmdb:movie:508442",
+    "target": "ANIME|2009|썸머 워즈",
+    "targetId": "anilist:5681",
+    "reason": "추상적인 상태의 변화를 공간이나 사물의 색과 형태 변화로 읽게 합니다. 〈소울〉: 가능한 관심사들이 모인 홀에서 사물의 색을 빼 두었다가 영혼이 그것을 만날 때만 색이 돌아오게 했다. 〈썸머 워즈〉: 시골의 자연 풍경과 여러 색이 터지는 가상공간 OZ를 대비해 현실과 온라인 세계를 구별한다.",
+    "aEvidence": [
+      {
+        "text": "영혼이 관심 대상을 직접 건드리기 전까지 사물의 색을 빼고 상호작용 때에만 색을 돌려주는 설계를 설명한다.",
+        "url": "https://www.pixar.com/soul",
+        "label": "Pixar 제작 미술",
+        "anchor": "Soul, Hall of Everything, Pilcher"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "감독이 검은 네트워크 관습 대신 어린이를 위한 흰 구형 공간을 설계했다고 설명한다. 이 증언은 두 세계의 설계 원리를 지지하지, OZ 색 자체가 사건마다 바뀐다는 증거는 아니다.",
+        "url": "https://ascii.jp/elem/000/000/449/449024/1/",
+        "label": "호소다 마모루 인터뷰",
+        "anchor": "ASCII.jp, OZ 인터페이스 문답"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "936d35646b11594d8b457a6b",
+    "source": "FILM|2019|어벤져스: 엔드게임",
+    "sourceId": "tmdb:movie:299534",
+    "target": "TV|2024|기생수: 더 그레이",
+    "targetId": "tmdb:tv:208825",
+    "reason": "얼굴 하나에 두 존재를 담는 방향이 반대다. 스마트 헐크는 변한 얼굴에서도 러팔로의 표정이 읽혀야 하고, 수인의 얼굴은 한쪽 눈과 입의 비대칭이 커질수록 두 존재가 갈라져 보인다.\n〈어벤져스: 엔드게임〉 러팔로의 얼굴 표정 형태를 촬영한 자료로 디지털 인형을 만들고 실제 얼굴 연기를 스마트 헐크에 옮겼다.\n〈기생수: 더 그레이〉 수인의 한쪽 눈을 키우고 피부를 늘리며 두 번째 입을 만들어 사람 얼굴 위에 불완전한 기생을 나타냈다.",
+    "aEvidence": [
+      {
+        "text": "러팔로의 얼굴 표정 형태를 촬영한 자료로 디지털 인형을 만들고 실제 얼굴 연기를 스마트 헐크에 옮겼다.",
+        "url": "https://d23.com/how-bruce-banner-and-hulk-were-merged-for-avengers-endgame/",
+        "label": "Disney Research·ILM 제작진",
+        "anchor": "Anyma / Medusa"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "수인의 한쪽 눈을 키우고 피부를 늘리며 두 번째 입을 만들어 사람 얼굴 위에 불완전한 기생을 나타냈다.",
+        "url": "https://dexterstudios.com/netflix-releases-its-latest-original-series-parasyte-the-grey-dexter-studios-uses-its-own-tech-to-debut-a-new-masterpiece-sci-fi-creature/",
+        "label": "덱스터 홍정호 감독",
+        "anchor": "Su-in variant"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://d23.com/how-bruce-banner-and-hulk-were-merged-for-avengers-endgame/",
+      "claim": "FILM|2019|어벤져스: 엔드게임 / 앤서니 루소·조 루소"
+    },
+    "targetIdentity": {
+      "url": "https://dexterstudios.com/netflix-releases-its-latest-original-series-parasyte-the-grey-dexter-studios-uses-its-own-tech-to-debut-a-new-masterpiece-sci-fi-creature/",
+      "claim": "TV|2024|기생수: 더 그레이 / 연상호"
+    }
+  },
+  {
+    "id": "bb7ec9fab523586aab1f2dd7",
+    "source": "TV|2024|기생수: 더 그레이",
+    "sourceId": "tmdb:tv:208825",
+    "target": "MANGA|1982|바람계곡의 나우시카",
+    "targetId": "catalog:manga:바람계곡의나우시카:series",
+    "reason": "화면과 지면의 질감 · 〈기생수: 더 그레이〉: 실사 피부의 질감에 기생 생물의 디지털 표면을 결합. 〈바람계곡의 나우시카〉: 세밀하게 겹쳐 그린 자연물과 기계 표면.",
+    "aEvidence": [
+      {
+        "text": "실사 배우의 움직임과 CG 변형을 연결하여 현실감을 만든다. 피부와 디지털 표면의 구체 비교는 자료가 직접 지칭하지 않음",
+        "url": "https://about.netflix.com/en/news/behind-the-scenes-inside-the-immersive-universe-of-parasyte-the-grey",
+        "label": "Netflix 2024 연상호 현장 인터뷰",
+        "anchor": "배우에게 변형 몸짓을 직접 시연, 기생수 CG 움직임과 물리 환경"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "거대한 생명체의 존재는 원작 소개로 확인되나 겹친 선과 질감 작화·특정 칸 미확인",
+        "url": "https://www.viz.com/manga-books/manga/nausicaa-of-the-valley-of-the-wind-volume-2-0/product/177",
+        "label": "VIZ 미야자키 만화 2권",
+        "anchor": "거대한 오무와 나우시카"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "d0cf8d58d3d018e7c50928bc",
+    "source": "FILM|2024|인사이드 아웃 2",
+    "sourceId": "tmdb:movie:1022789",
+    "target": "FILM|2020|소울",
+    "targetId": "tmdb:movie:508442",
+    "reason": "금고 속 블루피와 상담자 제리는 모두 입체 세계에서 윤곽선이 먼저 보인다. 블루피는 평면 캐릭터를 방 안에 합성한 것이고, 제리는 몸을 돌리면 선이 다른 형상을 그리는 입체 조형이다.\n〈인사이드 아웃 2〉 비밀 금고 장면에서 3D 공간의 카드로 블루피 위치와 동작을 먼저 잡고, 그 자리에 손그림 캐릭터를 입힌 뒤 주변 조명에 맞췄다.\n〈소울〉 상담자 제리는 철사 조각을 여러 각도에서 연구해, 입체 공간에서 선 하나가 살아 움직이는 것처럼 표현했다.",
+    "aEvidence": [
+      {
+        "text": "비밀 금고 장면에서 3D 공간의 카드로 블루피 위치와 동작을 먼저 잡고, 그 자리에 손그림 캐릭터를 입힌 뒤 주변 조명에 맞췄다.",
+        "url": "https://vfxvoice.com/expanding-the-mind-for-inside-out-2/",
+        "label": "시각효과·제작디자인 팀 인터뷰",
+        "anchor": "The Vault / Bloofy"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "상담자 제리는 철사 조각을 여러 각도에서 연구해, 입체 공간에서 선 하나가 살아 움직이는 것처럼 표현했다.",
+        "url": "https://news.disney.com/animators-of-pixar-soul",
+        "label": "픽사 애니메이션 감독 Bobby Podesta",
+        "anchor": "The Counselors"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://vfxvoice.com/expanding-the-mind-for-inside-out-2/",
+      "claim": "FILM|2024|인사이드 아웃 2 / 켈시 맨"
+    },
+    "targetIdentity": {
+      "url": "https://news.disney.com/animators-of-pixar-soul",
+      "claim": "FILM|2020|소울 / 피트 닥터"
+    }
+  },
+  {
+    "id": "f86148ec36256aed525fa152",
+    "source": "FILM|2002|피아니스트",
+    "sourceId": "tmdb:movie:423",
+    "target": "BOOK|1868|작은 아씨들",
+    "targetId": "catalog:book:작은아씨들:series",
+    "reason": "공간을 나누는 방식 · 〈피아니스트〉: 폐허가 된 도시의 넓은 거리와 작게 놓인 사람의 대비. 〈작은 아씨들〉: 온 가족이 모여 앉는 작은 거실과 벽난로 주변을 묘사.",
+    "aEvidence": [
+      {
+        "text": "2002년 폴란스키 영화 판본 확인. 빈 거리에 놓인 인물의 상대적 화면 크기를 특정하는 촬영 기록은 확보하지 못했다.",
+        "url": "https://rialtopictures.com/catalogue/the-pianist",
+        "label": "배급사 Rialto Pictures",
+        "anchor": "The Pianist, 2002, 작품 및 스틸 목록"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "벽난로에 슬리퍼를 데우고 램프를 밝히는 가족의 실내 행동이 이어진다.",
+        "url": "https://www.gutenberg.org/cache/epub/514/pg514-images.html",
+        "label": "Louisa May Alcott 소설 원문",
+        "anchor": "I장: Beth, hearth, lamp"
+      },
+      {
+        "text": "제1부 1868 원작 및 작가를 별도로 식별한다. 후대 영화 스틸이나 1869년 2부 삽화를 이 텍스트에 합치지 않는다.",
+        "url": "https://etc.usf.edu/lit2go/36/little-women/409/part-1-chapter-2-a-merry-christmas/",
+        "label": "University of South Florida, Alcott 원문",
+        "anchor": "Little Women, part 1, 1868"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "cb403cd89d05b2012142b523",
+    "source": "FILM|1943|제인 에어",
+    "sourceId": "tmdb:movie:22744",
+    "target": "FILM|1982|블레이드 러너",
+    "targetId": "catalog:film:블레이드러너:1982",
+    "reason": "빛과 그림자의 배치 · 〈제인 에어〉: 흑백 화면에 깊은 그림자와 촛불 계열의 밝은 점을 대비. 〈블레이드 러너〉: 연기와 빗속을 비추는 역광과 네온 조명.",
+    "aEvidence": [
+      {
+        "text": "해당 스티븐슨 판본과 크레디트는 확인되나 촛불의 광원 배치까지 확인되지는 않는다.",
+        "url": "https://catalog.afi.com/Film/712-JANE-EYRE",
+        "label": "AFI 판본 원장",
+        "anchor": "Robert Stevenson·Joan Fontaine·George Barnes"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "연기·역광을 활용해 빛의 기둥을 드러내고 인물을 배경에서 분리한다.",
+        "url": "https://theasc.com/article/blade-runner-cronenweths-photography/",
+        "label": "American Cinematographer / Jordan Cronenweth",
+        "anchor": "역광과 빛줄기 설명"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "a2da4e379c7223435784d341",
+    "source": "FILM|2013|어바웃 타임",
+    "sourceId": "tmdb:movie:122906",
+    "target": "FILM|1994|쇼생크 탈출",
+    "targetId": "tmdb:movie:278",
+    "reason": "비를 배경이 아니라 배우의 상대역으로 쓴다. 결혼식에서는 베일이 얼굴로 날아들어 하객의 몸짓이 코미디가 되고, 앤디의 탈출에서는 딱 맞춰 터지는 번개가 비 아래 선 몸을 드러낸다.\n〈어바웃 타임〉 결혼식 직후 돌풍과 비가 신부의 베일과 하객 행렬을 흐트러뜨려, 날씨가 사람의 몸과 옷을 움직이는 장면을 만든다.\n〈쇼생크 탈출〉 감독은 번개 조명 타이밍을 직접 조절해 앤디의 탈출 동작과 겹치게 했다.",
+    "aEvidence": [
+      {
+        "text": "결혼식 직후 돌풍과 비가 신부의 베일과 하객 행렬을 흐트러뜨려, 날씨가 사람의 몸과 옷을 움직이는 장면을 만든다.",
+        "url": "https://www.youtube.com/watch?v=YcRUYipEtrU",
+        "label": "Universal Pictures 배급사 제작영상",
+        "anchor": "The Wedding and the Weather / 예식 직후"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "감독은 번개 조명 타이밍을 직접 조절해 앤디의 탈출 동작과 겹치게 했다.",
+        "url": "https://www.dga.org/craft/dgaq/issues/1304-fall-2013/shot-to-remember-shawshank-redemption",
+        "label": "Frank Darabont 감독 / DGA",
+        "anchor": "탈출 직후 폭우, lightning controls"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.youtube.com/watch?v=YcRUYipEtrU",
+      "claim": "FILM|2013|어바웃 타임 / 리처드 커티스"
+    },
+    "targetIdentity": {
+      "url": "https://www.dga.org/craft/dgaq/issues/1304-fall-2013/shot-to-remember-shawshank-redemption",
+      "claim": "FILM|1994|쇼생크 탈출 / 프랭크 다라본트"
+    }
+  },
+  {
+    "id": "1fb976d392ed74f91140127d",
+    "source": "FILM|2013|스토커",
+    "sourceId": "tmdb:movie:86825",
+    "target": "ANIME|1995|공각기동대",
+    "targetId": "fallback:anime:ghost-in-the-shell",
+    "reason": "편집과 움직임의 박자 · 〈스토커〉: 사물의 근접 화면과 인물 표정을 연결하는 정교한 몽타주. 〈공각기동대〉: 배를 탄 인물 사이에 도시 풍경을 길게 끼우는 몽타주.",
+    "aEvidence": [
+      {
+        "text": "머리카락에서 풀잎으로 이어지는 디졸브를 구체적으로 설명한다. 모든 사물과 표정의 리듬을 일반화하지 않았다.",
+        "url": "https://www.undertheradarmag.com/interviews/stoker/",
+        "label": "출연진·감독 인터뷰, Under the Radar",
+        "anchor": "키드먼이 처음 본 머리 빗기 장면"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "감독이 간판·군중·상공의 비행기·아래 물길의 배를 층으로 겹친 홍콩형 도시를 설명한다. 배 사이 도시 몽타주의 컷 길이와 반사 프레임은 이 증언에 없다.",
+        "url": "https://theghostintheshell.jp/en/feature/interview02_1",
+        "label": "오시이 마모루 공식 인터뷰",
+        "anchor": "#01, ‘Hong Kong’ 배경 디자인 문답"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "807eb95c1bc67ba86d480028",
+    "source": "FILM|2017|공각기동대: 고스트 인 더 쉘",
+    "sourceId": "tmdb:movie:315837",
+    "target": "BOOK|1818|프랑켄슈타인",
+    "targetId": "catalog:book:프랑켄슈타인:series",
+    "reason": "인물과 배경의 크기 차이 · 〈공각기동대: 고스트 인 더 쉘〉: 도시 건물 사이의 거대한 홀로그램 광고와 작은 사람 대비. 〈프랑켄슈타인〉: 북극의 넓은 얼음 지형과 멀리 보이는 썰매의 크기 대비.",
+    "aEvidence": [
+      {
+        "text": "가상 도시를 통과하는 카메라와 공간 안에 광고가 떠 있는 것처럼 보이는 입체 합성을 감독이 설명한다.",
+        "url": "https://vfxblog.com/2017/04/07/director-interview-rupert-sanders-on-ghost-in-the-shell/",
+        "label": "Rupert Sanders 감독 직접 인터뷰",
+        "anchor": "ghost cam / solograms / urban advertising"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "관측자가 망원경으로 반 마일쯤 떨어져 얼음 위를 가로지르는 썰매와 큰 사람을 본다.",
+        "url": "https://www.gutenberg.org/cache/epub/41445/pg41445-images.html",
+        "label": "Mary Shelley, 1818 텍스트",
+        "anchor": "Walton, Letter IV, August 5"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "16c2494b17990f7f3f499a52",
+    "source": "FILM|2013|그래비티",
+    "sourceId": "tmdb:movie:49047",
+    "target": "FILM|2014|인터스텔라",
+    "targetId": "catalog:film:인터스텔라:2014",
+    "reason": "우주를 촬영 후에만 더하지 않고 배우 앞에서 먼저 틀었다. 《그래비티》에선 움직이는 지구빛이 얼굴을 돌아나가고, 《인터스텔라》에선 어깨 너머 창문 안에 실제로 촬영한 우주가 남는다.\n〈그래비티〉 배우를 둘러싼 LED 패널에서 우주 장면의 빛을 재생해 얼굴에 흐르는 반사와 명암을 얻었다.\n〈인터스텔라〉 비행선 창문 바깥에 우주 영상을 투사해 배우의 어깨 너머로 창밖 배경까지 함께 촬영한 숏이 있다.",
+    "aEvidence": [
+      {
+        "text": "배우를 둘러싼 LED 패널에서 우주 장면의 빛을 재생해 얼굴에 흐르는 반사와 명암을 얻었다.",
+        "url": "https://www.fxguide.com/fxfeatured/gravity/",
+        "label": "프레임스토어 제작진 인터뷰",
+        "anchor": "The light box"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "비행선 창문 바깥에 우주 영상을 투사해 배우의 어깨 너머로 창밖 배경까지 함께 촬영한 숏이 있다.",
+        "url": "https://www.fxguide.com/fxfeatured/interstellar-inside-the-black-art/",
+        "label": "시각효과 감독 Paul Franklin",
+        "anchor": "Projections outside the spacecraft"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.fxguide.com/fxfeatured/gravity/",
+      "claim": "FILM|2013|그래비티 / 알폰소 쿠아론"
+    },
+    "targetIdentity": {
+      "url": "https://www.fxguide.com/fxfeatured/interstellar-inside-the-black-art/",
+      "claim": "FILM|2014|인터스텔라 / 크리스토퍼 놀런"
+    }
+  },
+  {
+    "id": "9960709bc275c60696a13193",
+    "source": "TV|2023|더 라스트 오브 어스",
+    "sourceId": "tmdb:tv:100088",
+    "target": "TV|2024|기생수: 더 그레이",
+    "targetId": "tmdb:tv:208825",
+    "reason": "감염을 설명하는 대신 얼굴에서 사람이 얼마나 남았는지 보게 한다. 클리커는 배우 머리를 덮는 균류 보철로 눈의 자리를 지우고, 수인은 디지털 변형을 한쪽에 치우치게 해 사람과 기생체를 한 표정에 남긴다.\n〈더 라스트 오브 어스〉 클리커 배우의 머리에 균류 형태의 보철 분장을 얹고 현장에서 조정하는 제작 기록이 있다.\n〈기생수: 더 그레이〉 수인의 얼굴에는 한쪽 눈 확대, 피부 변형, 두 번째 입과 촉수를 설계해 불완전한 숙주라는 특징을 표현했다.",
+    "aEvidence": [
+      {
+        "text": "클리커 배우의 머리에 균류 형태의 보철 분장을 얹고 현장에서 조정하는 제작 기록이 있다.",
+        "url": "https://www.bgfx.co.uk/project/the-last-of-us-s1/",
+        "label": "BGFX 분장·조형 제작팀",
+        "anchor": "Clicker makeup / Bloater sculpt"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "수인의 얼굴에는 한쪽 눈 확대, 피부 변형, 두 번째 입과 촉수를 설계해 불완전한 숙주라는 특징을 표현했다.",
+        "url": "https://dexterstudios.com/netflix-releases-its-latest-original-series-parasyte-the-grey-dexter-studios-uses-its-own-tech-to-debut-a-new-masterpiece-sci-fi-creature/",
+        "label": "Dexter Studios / 홍정호 감독",
+        "anchor": "Su-in facial design"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.bgfx.co.uk/project/the-last-of-us-s1/",
+      "claim": "TV|2023|더 라스트 오브 어스 / 크레이그 메이진·닐 드럭만"
+    },
+    "targetIdentity": {
+      "url": "https://dexterstudios.com/netflix-releases-its-latest-original-series-parasyte-the-grey-dexter-studios-uses-its-own-tech-to-debut-a-new-masterpiece-sci-fi-creature/",
+      "claim": "TV|2024|기생수: 더 그레이 / 연상호"
+    }
+  },
+  {
+    "id": "bc844b3109501ecb3d3e3fd9",
+    "source": "TV|2023|더 라스트 오브 어스",
+    "sourceId": "tmdb:tv:100088",
+    "target": "FILM|2015|하이-라이즈",
+    "targetId": "tmdb:movie:254302",
+    "reason": "화면과 지면의 질감 · 〈더 라스트 오브 어스〉: 낡은 건물 표면 위로 번지는 식물과 곰팡이의 질감. 〈하이-라이즈〉: 반듯한 콘크리트와 점차 어질러지는 실내 표면.",
+    "aEvidence": [
+      {
+        "text": "감염 건물과 식물이 뒤덮은 도로를 실제 세트로 재현한 과정을 확인한다.",
+        "url": "https://www.youtube.com/watch?v=RT06jhtu3rQ",
+        "label": "Variety Artisans / 제작자 Craig Mazin·미술감독 John Paino",
+        "anchor": "2023 HBO판 제작 인터뷰의 설명"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "인물의 실내를 침입하는 듯한 콘크리트 리브를 설계하고 건물의 상태 변화를 단계별로 관리했다.",
+        "url": "https://filmmakermagazine.com/95741-managing-rubble-and-the-degradation-of-the-building-ben-wheatley-on-high-rise/",
+        "label": "감독 Ben Wheatley 직접 인터뷰",
+        "anchor": "브루탈리즘 콘크리트 리브·점진적 붕괴"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "2d320a15105e4d79dfe82bc6",
+    "source": "FILM|2006|향수: 어느 살인자의 이야기",
+    "sourceId": "tmdb:movie:1427",
+    "target": "ANIME|1995|공각기동대",
+    "targetId": "fallback:anime:ghost-in-the-shell",
+    "reason": "편집과 움직임의 박자 · 〈향수: 어느 살인자의 이야기〉: 시장 장면에서 표면과 사물의 이미지를 짧게 나열하는 몽타주. 〈공각기동대〉: 배를 탄 인물 사이에 도시 풍경을 길게 끼우는 몽타주.",
+    "aEvidence": [
+      {
+        "text": "시장의 쓰레기를 비롯해 냄새에 대응하는 작은 대상을 클로즈업하고 코가 향을 잇는 속도에 카메라를 맞췄다고 설명한다.",
+        "url": "https://www.mprnews.org/story/2007/01/04/perfume",
+        "label": "톰 티크베어 인터뷰, MPR",
+        "anchor": "카메라가 냄새를 옮기는 방식, fishmarket"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "감독이 간판·군중·상공의 비행기·아래 물길의 배를 층으로 겹친 홍콩형 도시를 설명한다. 배 사이 도시 몽타주의 컷 길이와 반사 프레임은 이 증언에 없다.",
+        "url": "https://theghostintheshell.jp/en/feature/interview02_1",
+        "label": "오시이 마모루 공식 인터뷰",
+        "anchor": "#01, ‘Hong Kong’ 배경 디자인 문답"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "d962be7d46165f67c9636698",
+    "source": "FILM|2019|조조 래빗",
+    "sourceId": "tmdb:movie:515001",
+    "target": "FILM|1984|듄",
+    "targetId": "tmdb:movie:841",
+    "reason": "프레임 안의 배치 · 〈조조 래빗〉: 신발 같은 특정 사물을 화면 아래에서 가까이 보여주는 구도. 〈듄〉: 얼굴을 가까이 잡고 겹쳐지는 내면 독백.",
+    "aEvidence": [
+      {
+        "text": "신발 숏의 카메라 위치를 설계했고 마지막 겨울의 색을 단색에 가깝게 바꿨다.",
+        "url": "https://www.cathsfilmforum.com/?page_id=6199",
+        "label": "촬영감독 Mihai Mălaimare Jr. 인터뷰",
+        "anchor": "신발을 보여 주는 카메라·후반 겨울"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "1984 Lynch 판본을 식별한다. 카드의 구체적인 얼굴-내면 독백 결합은 여기서 확인하지 못했다.",
+        "url": "https://catalog.afi.com/Film/67647-DUNE?cxt=filmography",
+        "label": "AFI 1984판",
+        "anchor": "Lynch/Dune 제작 기록"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "419b942ca31cfcc90bf3581b",
+    "source": "FILM|1997|가타카",
+    "sourceId": "tmdb:movie:782",
+    "target": "FILM|2013|Her",
+    "targetId": "tmdb:movie:152601",
+    "reason": "미래 도시를 새로 짓지 않고, 오늘의 길에서 땅을 지운다. 《가타카》는 협곡에 걸친 다리 같은 건물을 골랐고, 《Her》는 차가 프레임 아래로 사라지는 원형 보행로를 골랐다.\n〈가타카〉 패서디나 협곡에 다리처럼 걸친 기존 아트센터를 미래 건축의 한 장소로 선택했다.\n〈Her〉 자동차가 화면에서 시대를 특정하지 않도록 상하이의 높인 원형 보행로를 미래 LA 외경으로 촬영했다.",
+    "aEvidence": [
+      {
+        "text": "패서디나 협곡에 다리처럼 걸친 기존 아트센터를 미래 건축의 한 장소로 선택했다.",
+        "url": "https://maximumfun.org/transcripts/switchblade-sisters/transcript-switchblade-sisters-ep-137-gattaca-with-twilight-and-thirteen-director-catherine-hardwicke/",
+        "label": "미술감독 Catherine Hardwicke 인터뷰",
+        "anchor": "패서디나 Art Center, 협곡 위 건축물"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "자동차가 화면에서 시대를 특정하지 않도록 상하이의 높인 원형 보행로를 미래 LA 외경으로 촬영했다.",
+        "url": "https://www.motionpictures.org/2013/12/production-designer-k-k-barrett-on-creating-hers-beautiful-future/",
+        "label": "미술감독 K.K. Barrett / The Credits",
+        "anchor": "Shanghai / elevated circular walkway"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://maximumfun.org/transcripts/switchblade-sisters/transcript-switchblade-sisters-ep-137-gattaca-with-twilight-and-thirteen-director-catherine-hardwicke/",
+      "claim": "FILM|1997|가타카 / 앤드루 니콜"
+    },
+    "targetIdentity": {
+      "url": "https://www.motionpictures.org/2013/12/production-designer-k-k-barrett-on-creating-hers-beautiful-future/",
+      "claim": "FILM|2013|Her / 스파이크 존즈"
+    }
+  },
+  {
+    "id": "9d280deb271a178c78c18a55",
+    "source": "FILM|1989|해리가 샐리를 만났을 때",
+    "sourceId": "tmdb:movie:639",
+    "target": "FILM|2011|U2: From the Sky Down",
+    "targetId": "tmdb:movie:78056",
+    "reason": "당사자가 지난 일을 들려줄 때 편집은 어디로 가는가. 《해리가 샐리를 만났을 때》는 노부부 인터뷰를 삽입한 뒤 주인공들에게 돌아오고, 《From the Sky Down》은 밴드의 회고에서 당시의 실제 촬영분과 애니메이션으로 들어간다.\n〈해리가 샐리를 만났을 때〉 감독은 해리와 샐리 이야기 사이에 여러 노부부가 처음 만난 일을 회상하는 짧은 인터뷰 장면을 배치했다.\n〈U2: From the Sky Down〉 오래된 음반을 회상하는 밴드의 대화와 베를린·더블린 미공개 영상, 애니메이션을 교차한다.",
+    "aEvidence": [
+      {
+        "text": "감독은 해리와 샐리 이야기 사이에 여러 노부부가 처음 만난 일을 회상하는 짧은 인터뷰 장면을 배치했다.",
+        "url": "https://blogs.loc.gov/now-see-hear/2026/03/interview-with-rob-reiner-when-harry-met-sally/",
+        "label": "Rob Reiner 감독 / 미국 의회도서관 인터뷰",
+        "anchor": "노부부의 만남을 본편 사이에 끼워 넣은 경위"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "오래된 음반을 회상하는 밴드의 대화와 베를린·더블린 미공개 영상, 애니메이션을 교차한다.",
+        "url": "https://www.u2.com/products/from-the-sky-down",
+        "label": "U2 공식 제작 소개",
+        "anchor": "Davis Guggenheim documentary / conversation, unseen footage"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://blogs.loc.gov/now-see-hear/2026/03/interview-with-rob-reiner-when-harry-met-sally/",
+      "claim": "FILM|1989|해리가 샐리를 만났을 때 / 롭 라이너"
+    },
+    "targetIdentity": {
+      "url": "https://www.u2.com/products/from-the-sky-down",
+      "claim": "FILM|2011|U2: From the Sky Down / 데이비스 구겐하임"
+    }
+  },
+  {
+    "id": "783e7cb6120d6a4b3669e6fb",
+    "source": "FILM|2006|향수: 어느 살인자의 이야기",
+    "sourceId": "tmdb:movie:1427",
+    "target": "FILM|2007|라따뚜이",
+    "targetId": "tmdb:movie:2062",
+    "reason": "보이지 않는 감각을 찍는 두 방법. 《향수》는 생선시장의 작은 물체에 코끝처럼 다가가 냄새의 출처를 보여주고, 《라따뚜이》는 입에 넣은 뒤 퍼지는 맛을 색과 도형의 움직임으로 옮긴다.\n〈향수: 어느 살인자의 이야기〉 냄새를 맡는 주인공을 따라 생선시장 쓰레기와 공방의 작은 병처럼 향의 출처를 근접 촬영한다.\n〈라따뚜이〉 레미가 맛볼 때 음식의 맛을 상상한 색과 모양으로 바꾼 별도 그래픽이 등장한다.",
+    "aEvidence": [
+      {
+        "text": "냄새를 맡는 주인공을 따라 생선시장 쓰레기와 공방의 작은 병처럼 향의 출처를 근접 촬영한다.",
+        "url": "https://www.mprnews.org/story/2007/01/04/perfume",
+        "label": "Tom Tykwer 감독 인터뷰",
+        "anchor": "생선시장·향수 공방의 클로즈업"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "레미가 맛볼 때 음식의 맛을 상상한 색과 모양으로 바꾼 별도 그래픽이 등장한다.",
+        "url": "https://www.animationartconservation.com/ratatouille.html",
+        "label": "Brad Bird 감독 / Michel Gagné 원화·화면 자료",
+        "anchor": "Remy tasting / animated graphics"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.mprnews.org/story/2007/01/04/perfume",
+      "claim": "FILM|2006|향수: 어느 살인자의 이야기 / 톰 티크베어"
+    },
+    "targetIdentity": {
+      "url": "https://www.animationartconservation.com/ratatouille.html",
+      "claim": "FILM|2007|라따뚜이 / 브래드 버드"
+    }
+  },
+  {
+    "id": "34858f171d674e1254494c3c",
+    "source": "FILM|1994|쇼생크 탈출",
+    "sourceId": "tmdb:movie:278",
+    "target": "FILM|2015|하이-라이즈",
+    "targetId": "tmdb:movie:254302",
+    "reason": "선과 형태의 움직임 · 〈쇼생크 탈출〉: 감옥의 수직 창살과 반복되는 복도 구조. 〈하이-라이즈〉: 외벽의 규칙적인 수평층과 수직 기둥의 반복.",
+    "aEvidence": [
+      {
+        "text": "반복된 120개 감방, 복도와 계단의 실제 세트 조명에 대해 설명한다.",
+        "url": "https://theasc.com/article/flashback-the-shawshank-redemption/",
+        "label": "ASC / 제작진",
+        "anchor": "감방 세트·보행로·계단"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "인물의 실내를 침입하는 듯한 콘크리트 리브를 설계하고 건물의 상태 변화를 단계별로 관리했다.",
+        "url": "https://filmmakermagazine.com/95741-managing-rubble-and-the-degradation-of-the-building-ben-wheatley-on-high-rise/",
+        "label": "감독 Ben Wheatley 직접 인터뷰",
+        "anchor": "브루탈리즘 콘크리트 리브·점진적 붕괴"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "a1eb3049a6a16b420b9107c6",
+    "source": "FILM|2013|그래비티",
+    "sourceId": "tmdb:movie:49047",
+    "target": "FILM|2006|칠드런 오브 맨",
+    "targetId": "catalog:film:칠드런오브맨:2006",
+    "reason": "컷을 잘게 나누지 않고 카메라가 인물 가까이 이동해 하나의 연속된 공간으로 느끼게 합니다. 〈그래비티〉: LED 광원을 배열한 상자 안쪽에서 디지털 카메라를 움직이도록 설계하여 배우 가까이에서 길게 이어지는 쇼트를 구현했다. 〈칠드런 오브 맨〉: 특수 리그로 자동차 좌석 사이를 이동해 촬영한 여러 구간을 디지털 전환으로 이어, 하나의 카메라 움직임처럼 보이게 한다.",
+    "aEvidence": [
+      {
+        "text": "앉아 있는 배우 주위로 카메라·LED 환경을 움직여 떠서 회전하는 것처럼 보이게 했다.",
+        "url": "https://www.motionpictures.org/2013/10/one-of-the-greatest-cinematographers-ever-gravitys-emmanuel-lubezki/",
+        "label": "촬영감독 Lubezki",
+        "anchor": "LED 상자와 로봇 L43–49"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "카메라가 차 안팎과 승객 사이를 훑는 연속 쇼트를 위해 좌석과 앞유리를 개조했다.",
+        "url": "https://www.motionpictures.org/2013/10/one-of-the-greatest-cinematographers-ever-gravitys-emmanuel-lubezki/",
+        "label": "Motion Picture Association / Lubezki 인터뷰",
+        "anchor": "차량 습격 L21–25"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "a84cf8751fdf0ee1923cd06f",
+    "source": "FILM|2011|제인 에어",
+    "sourceId": "tmdb:movie:38684",
+    "target": "FILM|1972|대부",
+    "targetId": "tmdb:movie:238",
+    "reason": "얼굴에 빛을 더 얹지 않은 이유가 다르다. 《제인 에어》는 방 안의 불빛이 닿는 만큼만 제인을 보게 하고, 《대부》는 빛을 위에서 내려 눈을 감춰 상대가 대부의 속내를 읽기 어렵게 한다.\n〈제인 에어〉 제인을 자주 화면 중앙에 두고 실내는 벽난로·촛불·기름등과 자연광에 의존했다.\n〈대부〉 브란도의 얼굴은 머리 위 빛으로 비춰 눈을 뚜렷하게 보이지 않게 했다.",
+    "aEvidence": [
+      {
+        "text": "제인을 자주 화면 중앙에 두고 실내는 벽난로·촛불·기름등과 자연광에 의존했다.",
+        "url": "https://www.focusfeatures.com/article/a_classic_novel___a_passionate_adaptation__the_production_of__",
+        "label": "Adriano Goldman 촬영감독 / Focus",
+        "anchor": "Framing and period light"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "브란도의 얼굴은 머리 위 빛으로 비춰 눈을 뚜렷하게 보이지 않게 했다.",
+        "url": "https://freshairarchive.org/segments/fresh-air-remembers-cinematographer-gordon-willis",
+        "label": "Gordon Willis 촬영감독 인터뷰",
+        "anchor": "Overhead light on Brando"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.focusfeatures.com/article/a_classic_novel___a_passionate_adaptation__the_production_of__",
+      "claim": "FILM|2011|제인 에어 / 캐리 후쿠나가"
+    },
+    "targetIdentity": {
+      "url": "https://freshairarchive.org/segments/fresh-air-remembers-cinematographer-gordon-willis",
+      "claim": "FILM|1972|대부 / 프랜시스 포드 코폴라"
+    }
+  },
+  {
+    "id": "ad51f8efdef1032c55d7111f",
+    "source": "FILM|1943|제인 에어",
+    "sourceId": "tmdb:movie:22744",
+    "target": "FILM|2011|제인 에어",
+    "targetId": "tmdb:movie:38684",
+    "reason": "같은 손필드를 두 번 보자. 1943년판은 돌벽과 사람 사이에 짙은 그림자와 안개를 세운다. 2011년판은 불빛이 닿는 방 한쪽만 남겨, 같은 저택의 어둠을 제인이 실제로 더듬고 다닐 거리처럼 만든다.\n〈제인 에어〉 손필드의 성벽 같은 돌벽을 그림자로 갈라 인물이 어둠 속에 잠기도록 보여주고 안개로 원경을 흐린다.\n〈제인 에어〉 해던 홀의 실제 벽난로와 촛불·기름등을 이용하고 현대적 설비는 프레임에서 가렸다.",
+    "aEvidence": [
+      {
+        "text": "손필드의 성벽 같은 돌벽을 그림자로 갈라 인물이 어둠 속에 잠기도록 보여주고 안개로 원경을 흐린다.",
+        "url": "https://blog.scienceandmediamuseum.org.uk/decoding-jane-eyre/",
+        "label": "영국 National Science and Media Museum / 1943 영화 스틸·장면 해설",
+        "anchor": "손필드의 돌벽·그림자·안개"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "해던 홀의 실제 벽난로와 촛불·기름등을 이용하고 현대적 설비는 프레임에서 가렸다.",
+        "url": "https://www.focusfeatures.com/article/a_classic_novel___a_passionate_adaptation__the_production_of__",
+        "label": "촬영감독 Adriano Goldman / Focus Features",
+        "anchor": "Haddon Hall / practical period lighting"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://blog.scienceandmediamuseum.org.uk/decoding-jane-eyre/",
+      "claim": "FILM|1943|제인 에어 / 로버트 스티븐슨"
+    },
+    "targetIdentity": {
+      "url": "https://www.focusfeatures.com/article/a_classic_novel___a_passionate_adaptation__the_production_of__",
+      "claim": "FILM|2011|제인 에어 / 캐리 후쿠나가"
+    }
+  },
+  {
+    "id": "6778a4b841597003a0808490",
+    "source": "FILM|2008|다크 나이트",
+    "sourceId": "tmdb:movie:155",
+    "target": "FILM|1982|블레이드 러너",
+    "targetId": "catalog:film:블레이드러너:1982",
+    "reason": "빛과 그림자의 배치 · 〈다크 나이트〉: 도시의 밤을 밝히는 실제 거리 광원과 깊은 그림자. 〈블레이드 러너〉: 연기와 빗속을 비추는 역광과 네온 조명.",
+    "aEvidence": [
+      {
+        "text": "IMAX의 사용이 야간 조명 방식을 바꿨다. 실제 가로등만으로 비췄다는 자료는 아니다.",
+        "url": "https://static.bafta.org/uploads_pre_202411/transcripts/baftaalifeinpictureschristophernolan.pdf#page=8",
+        "label": "BAFTA / Christopher Nolan",
+        "anchor": "다크 나이트 IMAX 야간 조명"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "연기·역광을 활용해 빛의 기둥을 드러내고 인물을 배경에서 분리한다.",
+        "url": "https://theasc.com/article/blade-runner-cronenweths-photography/",
+        "label": "American Cinematographer / Jordan Cronenweth",
+        "anchor": "역광과 빛줄기 설명"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "b0e6522258188b58ff79095e",
+    "source": "FILM|2024|인사이드 아웃 2",
+    "sourceId": "tmdb:movie:1022789",
+    "target": "ANIME|2009|썸머 워즈",
+    "targetId": "anilist:5681",
+    "reason": "추상적인 상태의 변화를 공간이나 사물의 색과 형태 변화로 읽게 합니다. 〈인사이드 아웃 2〉: 새 감정을 말로 소개하는 대신 전편의 마음속 본부에 철거 인부들이 들어와 조종 공간 자체를 바꾼다. 〈썸머 워즈〉: 시골의 자연 풍경과 여러 색이 터지는 가상공간 OZ를 대비해 현실과 온라인 세계를 구별한다.",
+    "aEvidence": [
+      {
+        "text": "새 감정이 올 때 기존 본부를 철거한다. 추상적 변화에 물리적 공간 변화를 부여한 구체 사례다.",
+        "url": "https://www.pixar.com/inside-out-2",
+        "label": "Pixar 제작 소개",
+        "anchor": "Inside Out 2, Introduction / Headquarters"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "감독이 검은 네트워크 관습 대신 어린이를 위한 흰 구형 공간을 설계했다고 설명한다. 이 증언은 두 세계의 설계 원리를 지지하지, OZ 색 자체가 사건마다 바뀐다는 증거는 아니다.",
+        "url": "https://ascii.jp/elem/000/000/449/449024/1/",
+        "label": "호소다 마모루 인터뷰",
+        "anchor": "ASCII.jp, OZ 인터페이스 문답"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "21441a7285147735e8d8f530",
+    "source": "FILM|2013|스토커",
+    "sourceId": "tmdb:movie:86825",
+    "target": "FILM|1968|2001 스페이스 오디세이",
+    "targetId": "tmdb:movie:62",
+    "reason": "《스토커》는 머리카락 결을 풀잎과 잠시 포개 실내에서 풀밭으로 건너간다. 《2001》은 비슷하게 기울어진 뼈와 우주선을 포개지 않고 끊어 붙여, 한 컷으로 시대 자체를 뛰어넘는다.\n〈스토커〉 에비의 머리카락이 풀잎 화면에 겹쳐지며 자리를 내주는 디졸브가 있다.\n〈2001 스페이스 오디세이〉 뼈의 기울기와 우주선의 방향을 맞춘 한 번의 컷으로 시대를 뛰어넘는다.",
+    "aEvidence": [
+      {
+        "text": "에비의 머리카락이 풀잎 화면에 겹쳐지며 자리를 내주는 디졸브가 있다.",
+        "url": "https://www.undertheradarmag.com/interviews/stoker/",
+        "label": "박찬욱·니콜 키드먼 등 제작진 인터뷰",
+        "anchor": "Evie’s hair / blades of grass dissolve"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "뼈의 기울기와 우주선의 방향을 맞춘 한 번의 컷으로 시대를 뛰어넘는다.",
+        "url": "https://www.sciencefriday.com/segments/50-years-ago-the-odyssey-to-craft-2001/",
+        "label": "Science Friday / 제작사 연구자 Michael Benson 인터뷰",
+        "anchor": "Bone-to-spacecraft graphic match"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.undertheradarmag.com/interviews/stoker/",
+      "claim": "FILM|2013|스토커 / 박찬욱"
+    },
+    "targetIdentity": {
+      "url": "https://www.sciencefriday.com/segments/50-years-ago-the-odyssey-to-craft-2001/",
+      "claim": "FILM|1968|2001 스페이스 오디세이 / 스탠리 큐브릭"
+    }
+  },
+  {
+    "id": "b87901bbc989f1b6c5d9d2f0",
+    "source": "FILM|2017|공각기동대: 고스트 인 더 쉘",
+    "sourceId": "tmdb:movie:315837",
+    "target": "FILM|2017|블레이드 러너 2049",
+    "targetId": "tmdb:movie:335984",
+    "reason": "도시 위에 거대한 사람 광고가 서 있다. 《공각기동대》는 여러 시점에서 촬영한 몸을 건물 사이에 놓고, 《블레이드 러너 2049》는 조이의 빛이 안개를 거쳐 K에게 닿는 거리로 광고의 크기를 체감시킨다.\n〈공각기동대: 고스트 인 더 쉘〉 80대 카메라로 배우를 여러 방향에서 동시에 찍어 입체 광고를 만들고 도시 전경에 배치했다.\n〈블레이드 러너 2049〉 조이 역 배우를 찍은 영상을 대형 비디오월에서 재생해 현장 안개와 K의 몸에 광고 빛이 실제로 번지게 했다.",
+    "aEvidence": [
+      {
+        "text": "80대 카메라로 배우를 여러 방향에서 동시에 찍어 입체 광고를 만들고 도시 전경에 배치했다.",
+        "url": "https://www.mpcvfx.com/en/filmography/ghost-shell-scarlett-johansson/",
+        "label": "MPC 시각효과팀",
+        "anchor": "City solograms"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "조이 역 배우를 찍은 영상을 대형 비디오월에서 재생해 현장 안개와 K의 몸에 광고 빛이 실제로 번지게 했다.",
+        "url": "https://vfxblog.com/2017/10/24/more-joi-how-the-giant-blade-runner-2049-hologram-shot-was-pulled-off/",
+        "label": "시각효과 감독 John Nelson 인터뷰",
+        "anchor": "Giant Joi / video wall"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.mpcvfx.com/en/filmography/ghost-shell-scarlett-johansson/",
+      "claim": "FILM|2017|공각기동대: 고스트 인 더 쉘 / 루퍼트 샌더스"
+    },
+    "targetIdentity": {
+      "url": "https://vfxblog.com/2017/10/24/more-joi-how-the-giant-blade-runner-2049-hologram-shot-was-pulled-off/",
+      "claim": "FILM|2017|블레이드 러너 2049 / 드니 빌뇌브"
+    }
+  },
+  {
+    "id": "b5f55f906056327f593ed300",
+    "source": "FILM|2006|괴물",
+    "sourceId": "tmdb:movie:1255",
+    "target": "ANIME|2013|진격의 거인",
+    "targetId": "catalog:anime:진격의거인:2013",
+    "reason": "인물과 배경의 크기 차이 · 〈괴물〉: 한강의 넓은 공간과 물가의 작은 인물을 맞붙인 크기 대비. 〈진격의 거인〉: 높은 벽과 거대한 형상 앞에 작게 놓인 인물들.",
+    "aEvidence": [
+      {
+        "text": "감독이 초반 대낮에 괴물 전신을 공개했다고 밝혔다. 강가 인물을 아주 작게 두는 특정 구도에 대한 진술은 아니다.",
+        "url": "https://www.filmlinc.org/daily/bong-joon-ho-on-family-and-class-in-parasite-collecting-films-and-memories-of-murder/",
+        "label": "봉준호 대담, Film at Lincoln Center",
+        "anchor": "The Host 단락, 화면에 괴물 전신을 드러낸 시점"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "50m 성벽 아래 사는 인류라는 설정 확인. 특정 숏의 인물 크기나 카메라 경로는 소개문만으로 확정할 수 없다.",
+        "url": "https://www.witstudio.co.jp/works/shingeki",
+        "label": "WIT Studio",
+        "anchor": "2013년 첫 TV판 Story"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "4b85125e1d70cf0afdd8f9c1",
+    "source": "TV|2022|작은 아씨들",
+    "sourceId": "tmdb:tv:134675",
+    "target": "FILM|2001|멀홀랜드 드라이브",
+    "targetId": "catalog:film:멀홀랜드드라이브:2001",
+    "reason": "색의 대비 · 〈작은 아씨들〉: 난초의 푸른빛을 제한된 강조 색으로 반복. 〈멀홀랜드 드라이브〉: 파란 상자와 붉은 무대 커튼의 반복.",
+    "aEvidence": [
+      {
+        "text": "TV판에서 푸른 난초가 반복되며 죽음에서 욕망, 원한으로 의미가 변한다.",
+        "url": "https://m.kukinews.com/article/view/kuk202210200167",
+        "label": "정서경 작가 인터뷰",
+        "anchor": "푸른 난초의 의미 변화"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "배급사의 설명에서 파란 열쇠를 특정하지만 파란 상자와 붉은 커튼의 반복까지 입증되지는 않는다.",
+        "url": "https://www.youtube.com/watch?v=5NqKSxAkKjU",
+        "label": "STUDIOCANAL 공식 2001 영화 복원판 예고편 설명",
+        "anchor": "기억상실 여성의 가방"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "69a638f0eb993c6a3979372e",
+    "source": "FILM|1989|해리가 샐리를 만났을 때",
+    "sourceId": "tmdb:movie:639",
+    "target": "GAME|2022|SIGNALIS",
+    "targetId": "static:game:SIGNALIS",
+    "reason": "무엇을 보여 주고 가리는가 · 〈해리가 샐리를 만났을 때〉: 커플 인터뷰의 정면 화면을 사건 사이에 삽입. 〈SIGNALIS〉: 탑다운 탐색 화면과 1인칭 이미지가 교차.",
+    "aEvidence": [
+      {
+        "text": "가상의 노부부 다큐멘터리식 인터뷰를 사건 사이에 삽입한다.",
+        "url": "https://catalog.afi.com/Catalog/moviedetails/58353",
+        "label": "AFI",
+        "anchor": "중간 인터뷰 기록"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "탑다운 3인칭 탐색과 세밀한 1인칭 구간을 구분한다.",
+        "url": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+        "label": "개발사 rose-engine 공식 프레스 키트",
+        "anchor": "History / Features"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "2e6acb675cee27753a085d12",
+    "source": "FILM|1997|가타카",
+    "sourceId": "tmdb:movie:782",
+    "target": "FILM|2006|판의 미로",
+    "targetId": "catalog:film:판의미로:2006",
+    "reason": "공간을 광원이나 필터, 색채 설계로 물들여 일상과 다른 세계처럼 보이게 합니다. 〈가타카〉: 미래 도시를 통째로 새롭게 짓기보다 촬영 필터를 강하게 사용해 많은 야외 화면을 황금색에 가까운 노란빛으로 물들인다. 〈판의 미로〉: 오필리아의 환상에는 짙은 진홍과 황금빛 호박색을 배치하고 다락방 등의 장면에서는 차가운 배경과 따뜻한 조명을 한 화면에 섞는다.",
+    "aEvidence": [
+      {
+        "text": "세계 전체를 재건하는 대신 강한 필터로 공간을 물들이는 선택.",
+        "url": "https://www.theavanti.com/gattaca/niccolwindow.html",
+        "label": "감독 Niccol 제작 인터뷰",
+        "anchor": "Idziak 필터 설명"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "환상 세계의 진홍·호박색과 현실의 차가운 톤을 부서 공통 팔레트로 구분했다.",
+        "url": "https://theasc.com/post/historical-2/pans-labyrinth-cinematography-navarro/",
+        "label": "ASC / Navarro·del Toro",
+        "anchor": "색채 계획 L217–221"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "71e1304d2284b4687febf1f7",
+    "source": "FILM|1994|작은 아씨들",
+    "sourceId": "tmdb:movie:9587",
+    "target": "BOOK|1948|설국",
+    "targetId": "catalog:book:설국:series",
+    "reason": "빛과 그림자의 배치 · 〈작은 아씨들〉: 벽난로와 창문 주변의 따뜻한 실내 빛. 〈설국〉: 차창에 비친 얼굴과 저녁 풍경을 빛의 변화로 묘사.",
+    "aEvidence": [
+      {
+        "text": "크리스마스 가족의 실내 장면이 중요한 판본임을 확인한다. 특정 벽난로·창가의 따뜻한 광원은 이 자료로 증명되지 않는다.",
+        "url": "https://www.tcm.com/articles/1451982/little-women-1994",
+        "label": "TCM: 제작 경위 및 1994판 식별",
+        "anchor": "Columbia / 크리스마스 장면을 강조한 기획"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "실내 조명이 켜진 뒤 유리에 인물 얼굴이 반사되며 밖 풍경과 겹쳐 보인다고 서술한다. 1948년 내지에 필름이나 별도 사진을 합성한 것은 아니다.",
+        "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780679761044",
+        "label": "PRH 원작 번역 발췌",
+        "anchor": "첫 장 열차 창문이 거울이 되는 단락"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "abcf28c53da178afda9e8424",
+    "source": "FILM|1994|중경삼림",
+    "sourceId": "tmdb:movie:11104",
+    "target": "BOOK|1948|설국",
+    "targetId": "catalog:book:설국:series",
+    "reason": "프레임 안의 배치 · 〈중경삼림〉: 유리창과 좁은 통로를 사이에 둔 인물 구도. 〈설국〉: 열차 차창의 반사와 바깥 풍경을 하나의 문장 이미지에 겹침.",
+    "aEvidence": [
+      {
+        "text": "촬영 화면비 및 복원판과 원판의 차이를 논한다. 한 특정 창에서 빛의 반사상을 겹친 숏은 이 자료로 확인되지 않는다.",
+        "url": "https://www.criterion.com/current/posts/7325-world-of-wong-kar-wai-directors-note",
+        "label": "왕가위, 직접 쓴 판본 복원 설명",
+        "anchor": "World of Wong Kar Wai: 감독 노트"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "실내 조명이 켜진 뒤 유리에 인물 얼굴이 반사되며 밖 풍경과 겹쳐 보인다고 서술한다. 1948년 내지에 필름이나 별도 사진을 합성한 것은 아니다.",
+        "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780679761044",
+        "label": "PRH 원작 번역 발췌",
+        "anchor": "첫 장 열차 창문이 거울이 되는 단락"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "589cf550f7eec5e0d25e3ddd",
+    "source": "FILM|2008|다크 나이트",
+    "sourceId": "tmdb:movie:155",
+    "target": "FILM|2010|인셉션",
+    "targetId": "tmdb:movie:27205",
+    "reason": "중력이 뒤집히는 순간에 무게가 남는다. 《다크 나이트》는 고정된 빌딩 사이에서 트럭 한 대를 세로로 뒤집고, 《인셉션》은 반대로 사람을 둘러싼 방을 돌려 벽을 발밑으로 가져온다.\n〈다크 나이트〉 시카고 도로에서 실제 대형 트럭이 세로로 뒤집히는 동작을 여러 카메라로 촬영했다.\n〈인셉션〉 호텔 복도 세트 자체가 회전해 배우가 바닥이 아닌 벽에서 몸을 받치게 했다.",
+    "aEvidence": [
+      {
+        "text": "시카고 도로에서 실제 대형 트럭이 세로로 뒤집히는 동작을 여러 카메라로 촬영했다.",
+        "url": "https://www.latimes.com/archives/la-xpm-2008-nov-05-en-lights5-story.html",
+        "label": "특수효과 감독 Chris Corbould",
+        "anchor": "LaSalle Street truck stunt"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "호텔 복도 세트 자체가 회전해 배우가 바닥이 아닌 벽에서 몸을 받치게 했다.",
+        "url": "https://www.latimes.com/archives/la-xpm-2010-dec-07-la-en-inception-scene-20101207-story.html",
+        "label": "미술감독 Guy Hendrix Dyas·촬영감독 Wally Pfister",
+        "anchor": "회전 호텔 복도"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.latimes.com/archives/la-xpm-2008-nov-05-en-lights5-story.html",
+      "claim": "FILM|2008|다크 나이트 / 크리스토퍼 놀런"
+    },
+    "targetIdentity": {
+      "url": "https://www.latimes.com/archives/la-xpm-2010-dec-07-la-en-inception-scene-20101207-story.html",
+      "claim": "FILM|2010|인셉션 / 크리스토퍼 놀런"
+    }
+  },
+  {
+    "id": "0d6667a943862a59e575a467",
+    "source": "FILM|2013|어바웃 타임",
+    "sourceId": "tmdb:movie:122906",
+    "target": "ANIME|2011|슈타인즈 게이트",
+    "targetId": "catalog:anime:슈타인즈게이트:2011",
+    "reason": "장면을 이어 붙이는 시간 · 〈어바웃 타임〉: 동일한 날짜의 장면을 세부를 바꿔서 반복 제시. 〈슈타인즈 게이트〉: 반복되는 시간대의 사건을 세부를 달리해 제시.",
+    "aEvidence": [
+      {
+        "text": "팀이 시간을 되돌려 자기 삶의 일을 바꾸는 설정을 확인한다. 반복된 한 장면의 매칭 방식·카메라 배치는 명시되지 않는다.",
+        "url": "https://www.universalpicturesathome.com/movies/about-time",
+        "label": "Universal Pictures Home Entertainment",
+        "anchor": "About Time, Synopsis"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "과거에 메일을 보내 개입을 되풀이하는 설정이다. 동일한 날의 개별 장면을 어떤 화면 순서로 반복하는지까지는 확인되지 않는다.",
+        "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?partId=10693001&workId=10693",
+        "label": "d아니메스토어 공식 배급",
+        "anchor": "2011 TV판 1화 작품 소개"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "2cf9a26435b210778335681c",
+    "source": "FILM|1994|쇼생크 탈출",
+    "sourceId": "tmdb:movie:278",
+    "target": "FILM|2019|기생충",
+    "targetId": "tmdb:movie:496243",
+    "reason": "비 오는 밤, 물은 인물의 움직임에 반대되는 결말을 준다. 앤디는 수위를 올린 개울을 건너 화면이 트이는 곳으로 나가고, 김 가족은 실제로 물이 차는 골목 안으로 내려가 집으로 돌아갈 길을 잃는다.\n〈쇼생크 탈출〉 탈출구로 이어지는 실제 개울을 막아 수위를 높이고, 도랑에서 나온 앤디를 돌리로 따라갔다.\n〈기생충〉 반지하 골목 전체를 특수효과용 수조에 지어 실제 수위가 오르는 장면을 촬영했다.",
+    "aEvidence": [
+      {
+        "text": "탈출구로 이어지는 실제 개울을 막아 수위를 높이고, 도랑에서 나온 앤디를 돌리로 따라갔다.",
+        "url": "https://www.dga.org/craft/dgaq/issues/1304-fall-2013/shot-to-remember-shawshank-redemption",
+        "label": "Frank Darabont 감독 / Directors Guild of America",
+        "anchor": "Andy exits drain; dammed creek / dolly"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "반지하 골목 전체를 특수효과용 수조에 지어 실제 수위가 오르는 장면을 촬영했다.",
+        "url": "https://frontrowfeatures.com/features-category-of-interviews-and-spotlights/film-features/bong-joon-ho-offers-a-korean-upstairs-downstairs-with-parasite-27153.html",
+        "label": "봉준호 감독 인터뷰",
+        "anchor": "동네 전용 수조 세트"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.dga.org/craft/dgaq/issues/1304-fall-2013/shot-to-remember-shawshank-redemption",
+      "claim": "FILM|1994|쇼생크 탈출 / 프랭크 다라본트"
+    },
+    "targetIdentity": {
+      "url": "https://frontrowfeatures.com/features-category-of-interviews-and-spotlights/film-features/bong-joon-ho-offers-a-korean-upstairs-downstairs-with-parasite-27153.html",
+      "claim": "FILM|2019|기생충 / 봉준호"
+    }
+  },
+  {
+    "id": "ebbfacb6480902ab45e799da",
+    "source": "TV|2021|오징어 게임",
+    "sourceId": "tmdb:tv:93405",
+    "target": "FILM|2010|인셉션",
+    "targetId": "tmdb:movie:27205",
+    "reason": "두 계단 모두 끝과 시작을 찾기 어렵다. 《오징어 게임》은 행렬을 여러 층으로 보내 탈출구를 지우고, 《인셉션》은 설계한 시점에서만 끝단이 이어져 보이는 계단으로 눈을 속인다.\n〈오징어 게임〉 에셔에서 착안한 반복 계단에서 참가자들이 한 줄로 오르내린다. 미술감독은 출구가 보이지 않는 구조를 속박으로 설계했다고 밝혔다.\n〈인셉션〉 펜로즈 계단은 실물 종이모형을 열두 번 시험한 뒤 디지털 모델로 촬영 렌즈를 맞춰 실제 계단을 만들었다.",
+    "aEvidence": [
+      {
+        "text": "에셔에서 착안한 반복 계단에서 참가자들이 한 줄로 오르내린다. 미술감독은 출구가 보이지 않는 구조를 속박으로 설계했다고 밝혔다.",
+        "url": "https://www.architecturaldigest.com/story/squid-game-production-designer-shares-story-art-references",
+        "label": "채경선 미술감독",
+        "anchor": "Escher / Relativity 계단"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "펜로즈 계단은 실물 종이모형을 열두 번 시험한 뒤 디지털 모델로 촬영 렌즈를 맞춰 실제 계단을 만들었다.",
+        "url": "https://www.vanityfair.com/hollywood/2011/01/inception",
+        "label": "미술감독 Guy Hendrix Dyas",
+        "anchor": "Penrose staircase, 12 models"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.architecturaldigest.com/story/squid-game-production-designer-shares-story-art-references",
+      "claim": "TV|2021|오징어 게임 / 황동혁"
+    },
+    "targetIdentity": {
+      "url": "https://www.vanityfair.com/hollywood/2011/01/inception",
+      "claim": "FILM|2010|인셉션 / 크리스토퍼 놀런"
+    }
+  },
+  {
+    "id": "2ab1fa7e9c30f7fb2e76a28d",
+    "source": "FILM|2011|U2: From the Sky Down",
+    "sourceId": "tmdb:movie:78056",
+    "target": "FILM|1990|대부 3",
+    "targetId": "tmdb:movie:242",
+    "reason": "함께 볼 지점 · 기록 영상과 새 장면의 교차 편집\n〈U2: From the Sky Down〉 베를린과 더블린에서 기록한 당시 미공개 영상에 새 인터뷰를 결합해 앨범 제작의 과거를 구성한다.\n〈대부 3〉 마이클이 자녀에게 보내는 편지의 음성 내레이션을 이전 영화의 과거 장면과 교차 편집했다.",
+    "aEvidence": [],
+    "bEvidence": [],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "f7c7265ff8cd6b530362f0f5",
+    "source": "FILM|2019|어벤져스: 엔드게임",
+    "sourceId": "tmdb:movie:299534",
+    "target": "FILM|2011|멜랑콜리아",
+    "targetId": "fallback:film:melancholia",
+    "reason": "프레임 안의 배치 · 〈어벤져스: 엔드게임〉: 둥근 문 모양의 밝은 테두리를 여러 층으로 펼친 화면. 〈멜랑콜리아〉: 그림처럼 정면으로 멈춰 선 서막의 인물 배치.",
+    "aEvidence": [
+      {
+        "text": "후반 전투·디지털 캐릭터 제작 담당은 확인된다. 이 자료만으로 밝은 원의 중첩과 정면 인물 배치가 같은 방식이라는 근거는 없다.",
+        "url": "https://www.artofvfx.com/avengers-endgame-matt-aitken-vfx-supervisor-sidney-kombo-kintombo-animation-supervisor-gerardo-aguilera-fx-supervisor-weta-digital/",
+        "label": "Weta Digital 시각효과 제작진",
+        "anchor": "엔드게임 후반부 전투"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "본편 Alexa, 도입 느린 장면 Phantom 고속 촬영.",
+        "url": "https://hdproguide.com/melancholia-cinematographer-manuel-alberto-claro-on-available-light-vfx-and-handheld/",
+        "label": "촬영감독 Claro 인터뷰",
+        "anchor": "카메라 질문, L22"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "6bf10732a408f3221aff2c43",
+    "source": "TV|2013|더 폴",
+    "sourceId": "tmdb:tv:49010",
+    "target": "MANGA|2011|Ghost in the shell. Stand alone complex",
+    "targetId": "googlebooks:00bqygAACAAJ",
+    "reason": "함께 볼 지점 · 서로 다른 이야기 흐름의 병렬 구성\n〈더 폴〉 수사관 스텔라 깁슨의 삶과 용의자 폴 스펙터의 삶을 병렬로 따라가며 수사와 범죄의 서로 다른 관점을 제공한다.\n〈Ghost in the shell. Stand alone complex〉 공안 9과의 개별 사건을 다루는 편과 웃는 남자에 관한 장기 수사를 함께 진행하는 만화 구성.",
+    "aEvidence": [],
+    "bEvidence": [],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "8d12f042244f01d7259e6728",
+    "source": "FILM|2006|괴물",
+    "sourceId": "tmdb:movie:1255",
+    "target": "TV|2023|더 라스트 오브 어스",
+    "targetId": "tmdb:tv:100088",
+    "reason": "괴물을 어둠 속 단서로만 남기지 않는다. 《괴물》은 대낮에 한강 괴수의 전신을 한꺼번에 보여주고, 《더 라스트 오브 어스》는 얼굴을 덮는 실리콘 균류와 드러난 치아만 봐도 감염 단계를 알아보게 한다.\n〈괴물〉 괴물 전신을 초반 대낮에 내놓아 관객이 몸 형태를 보도록 했다.\n〈더 라스트 오브 어스〉 클리커 역 배우에게 실리콘·발포 라텍스 안면 조형과 맞춤형 치아를 장착해 감염 진행 단계를 분장으로 구분했다.",
+    "aEvidence": [
+      {
+        "text": "괴물 전신을 초반 대낮에 내놓아 관객이 몸 형태를 보도록 했다.",
+        "url": "https://www.filmlinc.org/daily/bong-joon-ho-on-family-and-class-in-parasite-collecting-films-and-memories-of-murder/",
+        "label": "봉준호 감독 / Film at Lincoln Center",
+        "anchor": "Opening monster reveal"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "클리커 역 배우에게 실리콘·발포 라텍스 안면 조형과 맞춤형 치아를 장착해 감염 진행 단계를 분장으로 구분했다.",
+        "url": "https://www.bgfx.co.uk/project/the-last-of-us-s1/",
+        "label": "BGFX 보철 제작팀",
+        "anchor": "Clicker / silicone and foam latex appliances"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.filmlinc.org/daily/bong-joon-ho-on-family-and-class-in-parasite-collecting-films-and-memories-of-murder/",
+      "claim": "FILM|2006|괴물 / 봉준호"
+    },
+    "targetIdentity": {
+      "url": "https://www.bgfx.co.uk/project/the-last-of-us-s1/",
+      "claim": "TV|2023|더 라스트 오브 어스 / 크레이그 메이진·닐 드럭만"
+    }
+  },
+  {
+    "id": "49425261ddc05d86014b1040",
+    "source": "FILM|2017|마더!",
+    "sourceId": "tmdb:movie:381283",
+    "target": "FILM|2019|기생충",
+    "targetId": "fallback:film:parasite",
+    "reason": "공간을 나누는 방식 · 〈마더!〉: 집 안의 열린 방과 복도를 반복해서 이동하며 탐색. 〈기생충〉: 반지하와 저택을 잇는 계단과 높낮이의 반복.",
+    "aEvidence": [
+      {
+        "text": "인물 얼굴·어깨 뒤·POV 세 가지 핸드헬드로 움직이며 집 안 여러 방 사이를 자유롭게 이동하도록 설계했다.",
+        "url": "https://www.kodak.com/en/motion/blog-post/mother/",
+        "label": "Kodak / 촬영감독 Libatique",
+        "anchor": "L47 인물에 붙는 세 숏"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "미술감독이 여러 집, 계단과 반지하를 위에서 아래로 이어 계층 관계를 표현했다고 설명한다.",
+        "url": "https://thespaces.com/parasite-set-design-lee-ha-jun/",
+        "label": "미술감독 이하준 인터뷰",
+        "anchor": "L54–57 수직성·계단"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "e6b9467540e298c2b618d50c",
+    "source": "FILM|2006|리틀 미스 선샤인",
+    "sourceId": "tmdb:movie:773",
+    "target": "FILM|2006|칠드런 오브 맨",
+    "targetId": "tmdb:movie:9693",
+    "reason": "차 안의 한 사람을 보던 카메라가 누구에게 넘어가는지 따라가 보자. 《리틀 미스 선샤인》은 달리는 밴 안의 여러 시점으로 가족 반응을 나누고, 《칠드런 오브 맨》은 따로 찍은 동작들을 한 바퀴 회전하는 시선처럼 꿰매 위기를 끊지 않는다.\n〈리틀 미스 선샤인〉 여러 방향에서 여섯 식구를 담기 위해 동일한 VW 밴 여러 대를 준비하고, 실제 도로를 달리면서 사람들 사이에서 카메라를 움직였다.\n〈칠드런 오브 맨〉 차 안에서 시점이 한 바퀴 도는 습격 장면을 여러 부분으로 찍고 비슷한 프레임을 디지털로 이었다.",
+    "aEvidence": [
+      {
+        "text": "여러 방향에서 여섯 식구를 담기 위해 동일한 VW 밴 여러 대를 준비하고, 실제 도로를 달리면서 사람들 사이에서 카메라를 움직였다.",
+        "url": "https://www.dga.org/craft/dgaq/issues/1804-fall-2018/shot-to-remember-little-miss-sunshine",
+        "label": "Jonathan Dayton·Valerie Faris 감독 / DGA",
+        "anchor": "six people in the bus / practical highway shoot"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "차 안에서 시점이 한 바퀴 도는 습격 장면을 여러 부분으로 찍고 비슷한 프레임을 디지털로 이었다.",
+        "url": "https://www.moviemaker.com/alex-rodriguez/",
+        "label": "편집감독 Alex Rodríguez 인터뷰",
+        "anchor": "car ambush: segments joined digitally"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.dga.org/craft/dgaq/issues/1804-fall-2018/shot-to-remember-little-miss-sunshine",
+      "claim": "FILM|2006|리틀 미스 선샤인 / 조너선 데이턴 · 발레리 패리스"
+    },
+    "targetIdentity": {
+      "url": "https://www.moviemaker.com/alex-rodriguez/",
+      "claim": "FILM|2006|칠드런 오브 맨 / 알폰소 쿠아론"
+    }
+  },
+  {
+    "id": "626b8b6647f0dd46b18ec3b9",
+    "source": "TV|2021|오징어 게임",
+    "sourceId": "tmdb:tv:93405",
+    "target": "FILM|2019|기생충",
+    "targetId": "fallback:film:parasite",
+    "reason": "공간을 나누는 방식 · 〈오징어 게임〉: 서로 엇갈리게 이어지는 계단 통로의 반복. 〈기생충〉: 반지하와 저택을 잇는 계단과 높낮이의 반복.",
+    "aEvidence": [
+      {
+        "text": "유년의 놀이터를 현실과 다른 공간으로 만들며 연분홍·연녹색을 쓴다. 다층 계단에는 Escher가 주요 참조다.",
+        "url": "https://www.intjournal.com/chae-kyoung-sun",
+        "label": "시즌1 미술감독 채경선",
+        "anchor": "놀이터·Escher 계단·색채"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "미술감독이 여러 집, 계단과 반지하를 위에서 아래로 이어 계층 관계를 표현했다고 설명한다.",
+        "url": "https://thespaces.com/parasite-set-design-lee-ha-jun/",
+        "label": "미술감독 이하준 인터뷰",
+        "anchor": "L54–57 수직성·계단"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "51c87aa4be24eb24c08e9a86",
+    "source": "FILM|2010|인셉션",
+    "sourceId": "tmdb:movie:27205",
+    "target": "FILM|2006|칠드런 오브 맨",
+    "targetId": "catalog:film:칠드런오브맨:2006",
+    "reason": "장면 속 움직임을 만들기 위해 배우가 있는 물리적 공간과 그 안을 통과하는 카메라 경로를 함께 설계합니다. 〈인셉션〉: 호텔 복도 장면에서 실제로 회전하는 세트와 중력 방향이 90도 달라진 모양의 별도 세트를 사용하고 숨겨진 카메라 레일과 천장 조명으로 움직임을 이어 촬영했다. 〈칠드런 오브 맨〉: 특수 리그로 자동차 좌석 사이를 이동해 촬영한 여러 구간을 디지털 전환으로 이어, 하나의 카메라 움직임처럼 보이게 한다.",
+    "aEvidence": [
+      {
+        "text": "회전하는 복도 세트와 그에 맞춘 카메라·조명으로 배우와 중력 기준을 달리 보이게 했다.",
+        "url": "https://theasc.com/article/dream-thieves-wally-pfister-asc-and-christopher-nolan-on-inception/",
+        "label": "ASC / Pfister·Nolan",
+        "anchor": "회전 복도 촬영 도면 및 현장"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "카메라가 차 안팎과 승객 사이를 훑는 연속 쇼트를 위해 좌석과 앞유리를 개조했다.",
+        "url": "https://www.motionpictures.org/2013/10/one-of-the-greatest-cinematographers-ever-gravitys-emmanuel-lubezki/",
+        "label": "Motion Picture Association / Lubezki 인터뷰",
+        "anchor": "차량 습격 L21–25"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "d30d816b8003f859c164ad81",
+    "source": "FILM|2002|피아니스트",
+    "sourceId": "tmdb:movie:423",
+    "target": "FILM|2019|기생충",
+    "targetId": "tmdb:movie:496243",
+    "reason": "위기가 집 한 채가 아니라 동네 전체를 바꾸는 것을 거리의 표면에서 본다. 《피아니스트》는 살아남은 벽에 사라진 간판을 되붙이고, 《기생충》은 반지하 골목을 지어 물이 실제로 차오르게 한다.\n〈피아니스트〉 프라가에 남은 거리의 벽에 당시 간판과 포스터를 붙여 게토의 대로를 재구성했다.\n〈기생충〉 반지하 동네를 특수효과용 수조에 건설하고 물에 잠기는 장면을 촬영했다.",
+    "aEvidence": [
+      {
+        "text": "프라가에 남은 거리의 벽에 당시 간판과 포스터를 붙여 게토의 대로를 재구성했다.",
+        "url": "https://cinema.com/articles/1594/pianist-the-production-notes.phtml",
+        "label": "《피아니스트》 제작 노트",
+        "anchor": "Praga quarter / period signage"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "반지하 동네를 특수효과용 수조에 건설하고 물에 잠기는 장면을 촬영했다.",
+        "url": "https://frontrowfeatures.com/features-category-of-interviews-and-spotlights/film-features/bong-joon-ho-offers-a-korean-upstairs-downstairs-with-parasite-27153.html",
+        "label": "봉준호 감독 인터뷰",
+        "anchor": "Flooded neighborhood / tank"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://cinema.com/articles/1594/pianist-the-production-notes.phtml",
+      "claim": "FILM|2002|피아니스트 / 로만 폴란스키"
+    },
+    "targetIdentity": {
+      "url": "https://frontrowfeatures.com/features-category-of-interviews-and-spotlights/film-features/bong-joon-ho-offers-a-korean-upstairs-downstairs-with-parasite-27153.html",
+      "claim": "FILM|2019|기생충 / 봉준호"
+    }
+  },
+  {
+    "id": "3dc0a88f6487fe4136de50a1",
+    "source": "FILM|1994|중경삼림",
+    "sourceId": "tmdb:movie:11104",
+    "target": "FILM|2019|기생충",
+    "targetId": "tmdb:movie:496243",
+    "reason": "두 집에 비친 물살은 실제 물이다. 《중경삼림》은 663이 지내는 좁은 집 하나를 촬영감독의 실제 아파트에서 물에 잠기게 했다. 《기생충》은 반대로 골목 전체를 수조에 지어 한 집의 침수가 동네 규모로 번지게 했다.\n〈중경삼림〉 촬영감독이 당시 살던 홍콩 아파트를 663의 집으로 쓰고 실제 물을 들여 침수 장면을 찍었다.\n〈기생충〉 특수효과용 수조 안에 동네 전체를 만들고 물을 채워 반지하 침수를 촬영했다.",
+    "aEvidence": [
+      {
+        "text": "촬영감독이 당시 살던 홍콩 아파트를 663의 집으로 쓰고 실제 물을 들여 침수 장면을 찍었다.",
+        "url": "https://www.bfi.org.uk/interviews/christopher-doyle-shooting-chungking-express",
+        "label": "Christopher Doyle 촬영감독 / BFI",
+        "anchor": "663의 아파트 침수 장면"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "특수효과용 수조 안에 동네 전체를 만들고 물을 채워 반지하 침수를 촬영했다.",
+        "url": "https://frontrowfeatures.com/features-category-of-interviews-and-spotlights/film-features/bong-joon-ho-offers-a-korean-upstairs-downstairs-with-parasite-27153.html",
+        "label": "봉준호 감독 인터뷰",
+        "anchor": "수조에 세운 침수 골목"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.bfi.org.uk/interviews/christopher-doyle-shooting-chungking-express",
+      "claim": "FILM|1994|중경삼림 / 왕가위"
+    },
+    "targetIdentity": {
+      "url": "https://frontrowfeatures.com/features-category-of-interviews-and-spotlights/film-features/bong-joon-ho-offers-a-korean-upstairs-downstairs-with-parasite-27153.html",
+      "claim": "FILM|2019|기생충 / 봉준호"
+    }
+  },
+  {
+    "id": "928e1490d936a6514f4f1772",
+    "source": "FILM|2010|인셉션",
+    "sourceId": "tmdb:movie:27205",
+    "target": "FILM|1968|2001 스페이스 오디세이",
+    "targetId": "tmdb:movie:62",
+    "reason": "실제로 방을 돌려 발이 붙는 방향을 바꾼 두 영화다. 《인셉션》에서는 벽이 갑자기 싸움터의 바닥이 되고, 《2001》에서는 같은 원리가 사람이 우주에서도 평범하게 걸을 바닥을 만든다.\n〈인셉션〉 회전하는 호텔 복도와 수직으로 세운 복도 둘을 구분해 지면 방향이 달라지는 격투와 무중력 동작을 촬영했다.\n〈2001 스페이스 오디세이〉 디스커버리호 생활구역을 회전하는 실물 원심 세트로 제작해 우주선 안 인공중력을 보이게 했다.",
+    "aEvidence": [
+      {
+        "text": "회전하는 호텔 복도와 수직으로 세운 복도 둘을 구분해 지면 방향이 달라지는 격투와 무중력 동작을 촬영했다.",
+        "url": "https://www.latimes.com/archives/la-xpm-2010-dec-07-la-en-inception-scene-20101207-story.html",
+        "label": "미술감독 Guy Hendrix Dyas·촬영감독 Wally Pfister",
+        "anchor": "회전 복도와 수직 복도"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "디스커버리호 생활구역을 회전하는 실물 원심 세트로 제작해 우주선 안 인공중력을 보이게 했다.",
+        "url": "https://www.in70mm.com/presents/1959_super_panavision/1968_2001/press/index.htm",
+        "label": "MGM 개봉 당시 제작자료 / 2001: A Space Odyssey Production Information",
+        "anchor": "Discovery centrifuge"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.latimes.com/archives/la-xpm-2010-dec-07-la-en-inception-scene-20101207-story.html",
+      "claim": "FILM|2010|인셉션 / 크리스토퍼 놀런"
+    },
+    "targetIdentity": {
+      "url": "https://www.in70mm.com/presents/1959_super_panavision/1968_2001/press/index.htm",
+      "claim": "FILM|1968|2001 스페이스 오디세이 / 스탠리 큐브릭"
+    }
+  }
+]

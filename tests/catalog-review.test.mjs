@@ -462,7 +462,7 @@ test('all 30 fixed recommendation seeds have a credit, a cover and a reviewed li
 test('instant entries preserve all the exact identities returned by reviewed search',async t=>{
   const {default:worker}=await import('../dist/server/index.js');
   const catalog=JSON.parse(fs.readFileSync('dist/client/search-catalog.json','utf8'));
-  const localSource=fs.readFileSync('src/client/navigation.js','utf8').split('// A title lookup')[0];
+  const localSource=fs.readFileSync('src/client/navigation.js','utf8').split(/\/\/ (?:@internal )?A title lookup/)[0];
   const keys=fs.readFileSync('src/work-reference.js','utf8');
   const {localReference}=await import('data:text/javascript;base64,'+
     Buffer.from(keys+'\n'+localSource+'\nexport {localReference}').toString('base64'));

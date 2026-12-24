@@ -1,0 +1,130 @@
+[
+  {
+    "id": "dc5fe47c73c9b7a7874f8440",
+    "source": "FILM|1989|해리가 샐리를 만났을 때",
+    "sourceId": "tmdb:movie:639",
+    "target": "FILM|2011|U2: From the Sky Down",
+    "targetId": "tmdb:movie:78056",
+    "reason": "서사의 중간마다 사람들이 과거를 이야기한다. 《해리가 샐리를 만났을 때》는 실제 일화를 재연하는 배우 커플의 정면 인터뷰 화면을 본편에 삽입한다. 《From the Sky Down》은 실제 밴드 인터뷰를 당시 기록 영상과 애니메이션에 연결해 회고의 시간으로 들어간다. 실제 인터뷰와 허구적 인터뷰 형식의 차이를 확인할 수 있다.\n〈해리가 샐리를 만났을 때〉 실제 노부부의 만남 일화를 배우들이 재연한다. 배우 두 명이 카메라를 바로 보고 자신의 만남을 회상하는 다큐멘터리풍 장면이 해리와 샐리의 극영화 사이에 거듭 삽입된다.\n〈U2: From the Sky Down〉 1991년 음반 Achtung Baby 제작을 회고하는 밴드의 실제 인터뷰를 베를린·더블린 미공개 기록 영상과 애니메이션에 연결해 구성했다.",
+    "aEvidence": [
+      {
+        "text": "실제 노부부의 만남 일화를 배우들이 재연한다. 배우 두 명이 카메라를 바로 보고 자신의 만남을 회상하는 다큐멘터리풍 장면이 해리와 샐리의 극영화 사이에 거듭 삽입된다.",
+        "url": "https://americanfilm.afi.com/issue/2014/7/film-exclusive",
+        "label": "미국 영화연구소(AF​I) 독점 Rob Reiner 감독 인터뷰",
+        "anchor": "FILM EXCLUSIVE / actor portrayal, direct-to-camera testimonials"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "1991년 음반 Achtung Baby 제작을 회고하는 밴드의 실제 인터뷰를 베를린·더블린 미공개 기록 영상과 애니메이션에 연결해 구성했다.",
+        "url": "https://www.u2.com/blogs/news/from-the-sky-down-this-sunday?source=app-embed",
+        "label": "U2 공식 첫 방송 안내",
+        "anchor": "밴드 인터뷰와 미공개 footage·animation을 결합한 회고 구성"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://americanfilm.afi.com/issue/2014/7/film-exclusive",
+      "claim": "FILM|1989|해리가 샐리를 만났을 때 / 롭 라이너"
+    },
+    "targetIdentity": {
+      "url": "https://www.u2.com/blogs/news/from-the-sky-down-this-sunday?source=app-embed",
+      "claim": "FILM|2011|U2: From the Sky Down / 데이비스 구겐하임"
+    }
+  },
+  {
+    "id": "c691c18660455dd9e4244b51",
+    "source": "FILM|1997|가타카",
+    "sourceId": "tmdb:movie:782",
+    "target": "FILM|2013|Her",
+    "targetId": "tmdb:movie:152601",
+    "reason": "두 미술감독은 현실의 기존 건축을 미래 공간으로 다시 찍었다. 《가타카》는 Marin County Civic Center를 우주 비행 관제 본부로 바꿔 쓰고, 《Her》는 상하이의 원형 고가 보행로에서 자동차가 보이지 않게 촬영했다. 한쪽은 실제 공공건물을 단색의 미래 기관으로 조형하고, 다른 쪽은 현대 도시에서 시대를 드러낼 요소를 화면 밖으로 뺀다.\n〈가타카〉 미술감독 Jan Roelfs는 프랭크 로이드 라이트가 설계한 기존 Marin County Civic Center를 우주 비행 관제 본부로 사용했다. 오늘의 건축을 단색 계열과 매끈한 금속 표면을 지닌 미래 공간으로 재구성했다.\n〈Her〉 미술감독 K.K. Barrett는 상하이의 높은 원형 보행로와 그 주변 빌딩을 미래 LA의 외경으로 골랐다. 차가 나오는 도로를 보이지 않게 하여 화면만으로 특정 시대를 단정하기 어렵도록 설계했다.",
+    "aEvidence": [
+      {
+        "text": "미술감독 Jan Roelfs는 프랭크 로이드 라이트가 설계한 기존 Marin County Civic Center를 우주 비행 관제 본부로 사용했다. 오늘의 건축을 단색 계열과 매끈한 금속 표면을 지닌 미래 공간으로 재구성했다.",
+        "url": "https://www.deutsche-kinemathek.de/system/files/m/u/Ausstellungen/2005/ProductionDesign/Moving_Spaces_english.pdf#page=73",
+        "label": "독일 영화박물관 Deutsche Kinemathek 미술감독 Jan Roelfs 작품 전시 도록",
+        "anchor": "Moving Spaces: Production Design + Film, Jan Roelfs, PDF 73쪽"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "미술감독 K.K. Barrett는 상하이의 높은 원형 보행로와 그 주변 빌딩을 미래 LA의 외경으로 골랐다. 차가 나오는 도로를 보이지 않게 하여 화면만으로 특정 시대를 단정하기 어렵도록 설계했다.",
+        "url": "https://www.motionpictures.org/2013/12/production-designer-k-k-barrett-on-creating-hers-beautiful-future/",
+        "label": "미술감독 K.K. Barrett / The Credits",
+        "anchor": "Shanghai / elevated circular walkway"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.deutsche-kinemathek.de/system/files/m/u/Ausstellungen/2005/ProductionDesign/Moving_Spaces_english.pdf#page=73",
+      "claim": "FILM|1997|가타카 / 앤드루 니콜"
+    },
+    "targetIdentity": {
+      "url": "https://www.motionpictures.org/2013/12/production-designer-k-k-barrett-on-creating-hers-beautiful-future/",
+      "claim": "FILM|2013|Her / 스파이크 존즈"
+    }
+  },
+  {
+    "id": "dc6d9cdd46435f597766043c",
+    "source": "FILM|1994|쇼생크 탈출",
+    "sourceId": "tmdb:movie:278",
+    "target": "FILM|2019|기생충",
+    "targetId": "tmdb:movie:496243",
+    "reason": "실제 물의 높이를 바꿔 배우의 몸과 공간을 동시에 보여준다. 《쇼생크 탈출》은 개울을 가로질러 빠져나가는 앤디를 돌리로 따라가 몸이 열린 바깥으로 향하게 한다. 《기생충》은 수조에 지은 반지하 집에 실제로 물을 채워 돌아온 김 가족이 침수된 방 안에서 물건을 건지는 처지를 보여준다.\n〈쇼생크 탈출〉 실제 개울을 막아 물 높이를 올리고 배수관에서 기어 나온 앤디가 개울을 헤쳐 나가는 몸짓을 돌리로 따라갔다.\n〈기생충〉 반지하 골목과 집을 대형 특수효과용 수조 안에 지은 뒤 실제로 물을 채웠다. 촬영 단계마다 물 높이와 변기에서 물이 치솟는 압력까지 미리 시험했다.",
+    "aEvidence": [
+      {
+        "text": "실제 개울을 막아 물 높이를 올리고 배수관에서 기어 나온 앤디가 개울을 헤쳐 나가는 몸짓을 돌리로 따라갔다.",
+        "url": "https://www.dga.org/craft/dgaq/issues/1304-fall-2013/shot-to-remember-shawshank-redemption",
+        "label": "Frank Darabont 감독 / Directors Guild of America",
+        "anchor": "Andy exits drain; dammed creek / dolly"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "반지하 골목과 집을 대형 특수효과용 수조 안에 지은 뒤 실제로 물을 채웠다. 촬영 단계마다 물 높이와 변기에서 물이 치솟는 압력까지 미리 시험했다.",
+        "url": "https://frontrowfeatures.com/features-category-of-interviews-and-spotlights/film-features/bong-joon-ho-offers-a-korean-upstairs-downstairs-with-parasite-27153.html",
+        "label": "봉준호 감독 인터뷰",
+        "anchor": "침수 골목 수조, 각 촬영 단계의 수위와 변기 분출 시험"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.dga.org/craft/dgaq/issues/1304-fall-2013/shot-to-remember-shawshank-redemption",
+      "claim": "FILM|1994|쇼생크 탈출 / 프랭크 다라본트"
+    },
+    "targetIdentity": {
+      "url": "https://frontrowfeatures.com/features-category-of-interviews-and-spotlights/film-features/bong-joon-ho-offers-a-korean-upstairs-downstairs-with-parasite-27153.html",
+      "claim": "FILM|2019|기생충 / 봉준호"
+    }
+  },
+  {
+    "id": "876a954a078fb96fbcf8622b",
+    "source": "FILM|2011|U2: From the Sky Down",
+    "sourceId": "tmdb:movie:78056",
+    "target": "FILM|1989|해리가 샐리를 만났을 때",
+    "targetId": "tmdb:movie:639",
+    "reason": "《From the Sky Down》은 밴드의 실제 회고 인터뷰 옆에 베를린·더블린 영상과 애니메이션을 배치한다. 《해리가 샐리를 만났을 때》는 실화를 맡은 배우 두 명이 카메라를 바로 보는 가상 인터뷰를 극영화 사이에 반복 삽입한다. 앞 작품은 회고를 실제 기록으로 펼치고 뒤 작품은 다큐멘터리 형식을 빌려 허구의 본편에 삶의 시간감을 더한다.\n〈U2: From the Sky Down〉 1991년 음반 Achtung Baby 제작을 회고하는 밴드의 실제 인터뷰를 베를린·더블린 미공개 기록 영상과 애니메이션에 연결해 구성했다.\n〈해리가 샐리를 만났을 때〉 실제 노부부의 만남 일화를 배우들이 재연한다. 배우 두 명이 카메라를 바로 보고 자신의 만남을 회상하는 다큐멘터리풍 장면이 해리와 샐리의 극영화 사이에 거듭 삽입된다.",
+    "aEvidence": [
+      {
+        "text": "1991년 음반 Achtung Baby 제작을 회고하는 밴드의 실제 인터뷰를 베를린·더블린 미공개 기록 영상과 애니메이션에 연결해 구성했다.",
+        "url": "https://www.u2.com/blogs/news/from-the-sky-down-this-sunday?source=app-embed",
+        "label": "U2 공식 첫 방송 안내",
+        "anchor": "밴드 인터뷰와 미공개 footage·animation을 결합한 회고 구성"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "실제 노부부의 만남 일화를 배우들이 재연한다. 배우 두 명이 카메라를 바로 보고 자신의 만남을 회상하는 다큐멘터리풍 장면이 해리와 샐리의 극영화 사이에 거듭 삽입된다.",
+        "url": "https://americanfilm.afi.com/issue/2014/7/film-exclusive",
+        "label": "미국 영화연구소(AF​I) 독점 Rob Reiner 감독 인터뷰",
+        "anchor": "FILM EXCLUSIVE / actor portrayal, direct-to-camera testimonials"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.u2.com/blogs/news/from-the-sky-down-this-sunday?source=app-embed",
+      "claim": "FILM|2011|U2: From the Sky Down / 데이비스 구겐하임"
+    },
+    "targetIdentity": {
+      "url": "https://americanfilm.afi.com/issue/2014/7/film-exclusive",
+      "claim": "FILM|1989|해리가 샐리를 만났을 때 / 롭 라이너"
+    }
+  }
+]

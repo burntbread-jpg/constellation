@@ -257,9 +257,49 @@ if(activeMode==='visual')for(const item of items){
   item.modeEvidence.legacyFactCorrections=factFixes.map(({id,edition,source,anchor})=>({id,edition,source,anchor}));
  }
 }
-return json({items:items.map(canonicalPreviewIDH),mode,scope:discovery?'discovery':'featured',
+// Independent K replacements may change only an exact frozen weak VISUAL receipt,
+// after original scoring, order and previous J citation/copy fixes. Never
+// silently replace a validated pair, saved/hidden/visited work, or pad a gap.
+let finalItems=items,visualHeldK=[];
+if(activeMode==='visual'){
+ const priorTitles=new Set(items.map(w=>cardKey(w.title))),inserted=new Set();
+ finalItems=[];
+ for(const old of items){
+  if(old.modeEvidence?.legacyAudit){finalItems.push(old);continue;}
+  const keyK=visualFactKeyJ(old,old.reason),fixed=VISUAL_REPLACEMENTS_K.get(keyK)||[],hold=VISUAL_HOLDS_K.get(keyK);
+  const candidates=[];
+  for(const edge of fixed){
+   if(edge.identityRepaired&&source.creator!==edge.sourceCreator)continue;
+   const refs=WORK_REFERENCES.filter(w=>editionKey(w)===edge.target&&w.creator===edge.targetCreator&&([w.id,w.providerId,w.canonicalKey?'catalog:'+w.canonicalKey:null].includes(edge.targetId)||edge.targetIdentityVerified||edge.targetLocalAliasVerified));
+   if(refs.length!==1)continue;
+   const work={...refs[0],id:edge.targetId,source:'검수 카탈로그'},k=cardKey(work.title);
+   if(priorTitles.has(k)||inserted.has(k)||shown.has(k)||exposed.has(k)||!available(work)||!allowsScopedClaimH(source,work,activeMode)||editionLinks.get(editionLinkKey(linkIdentity(source),linkIdentity(work)))===false)continue;
+   const reason=edge.bridge+'\n〈'+source.title+'〉 '+edge.visualA.text+'\n〈'+work.title+'〉 '+edge.visualB.text;
+   if(previousReasons.has(k)||!allowsScopedClaimH(source,work,activeMode,reason)||v130DisprovenSourceText(reason))continue;
+   const norm=normalizeWork(work),match=archiveFit(taste,[...supportedTasteTags(norm,connectionAnalysis(norm))],mode);
+   candidates.push({edge,work,k,reason,match});
+  }
+  candidates.sort((a,b)=>(b.match?.boost||0)-(a.match?.boost||0)||a.work.id.localeCompare(b.work.id));
+  const next=candidates[0];
+  // Established explicit positive source feedback is retained unless the
+  // original visual claim independently failed as factual/non-visual.
+  if(next&&(!(sourceFeedback.get(old.id)>0)||hold)){
+   inserted.add(next.k);const {edge,work,reason,match}=next;
+   finalItems.push(present({...stripCatalogMeta(work),sharedTags:['시각적 표현 기법'],exploratory:false,reason,connectionBasis:'pair',
+      modeEvidence:{mode:'visual',axis:'visual/edition-form-replacement-k',tier:'sourced-facets',method:'edition-form-replacement-k',details:[edge.visualA.text,edge.visualB.text],
+      bridge:edge.bridge,facets:['form'],citations:[{edition:editionKey(source),facet:'form',source:edge.visualA.url,label:edge.visualA.label,kind:'observed'},{edition:editionKey(work),facet:'form',source:edge.visualB.url,label:edge.visualB.label,kind:'observed'}],
+      replacementK:{row:edge.row,id:edge.id,oldEdition:editionKey(old)}},fromWorkId:source.id,mode,feedback:sourceFeedback.get(work.id)||0,persisted:false},match));
+  }else if(hold){visualHeldK.push({row:hold.row,reason:hold.why});}
+  else {
+   const reviewed=VISUAL_RETAINED_K.get(keyK);
+   if(reviewed&&old.modeEvidence)old.modeEvidence={...old.modeEvidence,citations:[...(old.modeEvidence.citations||[]).filter(x=>x.facet!=='form'),...reviewed.citations],legacyAuditK:{row:reviewed.row,id:reviewed.id}};
+   finalItems.push(old);
+  }
+ }
+}
+return json({items:finalItems.map(canonicalPreviewIDH),mode,scope:discovery?'discovery':'featured',
   engine:'mode-evidence-v130-preview',cached:false,
   diagnostics:{...diagnostics,policy:activeMode,strictEvidence:!!motifDetails(source)||['deep','visual'].includes(activeMode),queries:catalogFirst?[]:queries,candidates:ranked.length,pgvectorCandidates:catalog.length,
     catalogFirst,catalogIndexed:indexed,modeWeighting:mode==='deep'?'all':'weighted',
-    mediaTypes:[...new Set(items.map(item=>item.mediaType))],builtInSafetyNet:true}});
+    mediaTypes:[...new Set(finalItems.map(item=>item.mediaType))],...(activeMode==='visual'&&visualHeldK.length?{visualHeldK}:{}),builtInSafetyNet:true}});
 }

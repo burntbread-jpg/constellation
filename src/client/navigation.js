@@ -5,7 +5,7 @@ function localReference(item){
   const edition=['MANGA','BOOK'].includes(item.mediaType)?'series':item.year;
   return {...item,id:item.id||['catalog',item.mediaType.toLowerCase(),key,edition].join(':'),source:item.source||'검수 카탈로그'};
 }
-// A title lookup can miss an edition.
+// @internal A title lookup can miss an edition.
 // @internal Keep only public work metadata in this history entry, never archive notes or account data.
 function navigationSnapshot(work){
   const fields=['id','externalId','canonicalKey','title','originalTitle','mediaType','type',
@@ -19,6 +19,9 @@ function saveWorkLocation(replace){
   const params=new URLSearchParams({work:current,title:work.title,media:cardMedia(work)});
   if(work.year)params.set('year',work.year);
   if(mode!=='deep')params.set('mode',mode);
+  // @internal Preserve the explicitly requested public preview across every SPA work URL.
+  // @internal Do not persist it in shared storage or silently enable it for stable visitors.
+  modePreview&&params.set('modePreview','130');
   const same=url.searchParams.get('work')===current;
   url.search=params;
   const state={recent:recentTitles,origin:arrival,work:navigationSnapshot(work)};

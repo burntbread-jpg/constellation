@@ -1,0 +1,130 @@
+[
+  {
+    "id": "37baedddad3f81c6683d0cec",
+    "source": "FILM|2016|아가씨",
+    "sourceId": "tmdb:movie:290098",
+    "target": "FILM|2014|그랜드 부다페스트 호텔",
+    "targetId": "tmdb:movie:120467",
+    "reason": "서로 맞지 않는 시대와 취향을 한 건물에 물리적으로 겹친 방식이다. 아가씨는 옆방으로 넘어가며 건축의 모순을 몸으로 보이고, 호텔은 같은 방의 표면을 벗겨 지나간 두 시대를 보여준다.\n〈아가씨〉 한 저택에서 서양식 침대가 있는 히데코 방 바로 옆에 일본식 하녀방과 이불을 넣는 벽장을 두었다. 인물들이 두 건축 양식의 경계를 넘을 때 신발을 벗거나 신는 동작도 달라진다.\n〈그랜드 부다페스트 호텔〉 괴를리츠 백화점에 호텔의 1960년대 모습을 먼저 지었다. 뒤의 시대를 촬영하고 설치한 층을 벗겨 그 아래 숨겨 둔 1930년대 호텔을 드러냈다.",
+    "aEvidence": [
+      {
+        "text": "한 저택에서 서양식 침대가 있는 히데코 방 바로 옆에 일본식 하녀방과 이불을 넣는 벽장을 두었다. 인물들이 두 건축 양식의 경계를 넘을 때 신발을 벗거나 신는 동작도 달라진다.",
+        "url": "https://www.cineart.nl/download/file/id/547#page=5",
+        "label": "Cinéart · 박찬욱 감독 공식 프레스북 인터뷰",
+        "anchor": "Hideko’s room is located in a Western-style wing"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "괴를리츠 백화점에 호텔의 1960년대 모습을 먼저 지었다. 뒤의 시대를 촬영하고 설치한 층을 벗겨 그 아래 숨겨 둔 1930년대 호텔을 드러냈다.",
+        "url": "https://www.celluloidportraits.com/documenti/pressbook/The%20Grand%20Budapest%20Hotel%20-%20Pressbook%20inglese.pdf#page=14",
+        "label": "Fox Searchlight 제작 프레스북 · 애덤 스톡하우젠 미술감독 설명",
+        "anchor": "peeling away layers to expose the earlier period hotel within"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.cineart.nl/download/file/id/547#page=5",
+      "claim": "FILM|2016|아가씨 · 박찬욱"
+    },
+    "targetIdentity": {
+      "url": "https://www.celluloidportraits.com/documenti/pressbook/The%20Grand%20Budapest%20Hotel%20-%20Pressbook%20inglese.pdf#page=14",
+      "claim": "FILM|2014|그랜드 부다페스트 호텔 · 웨스 앤더슨"
+    }
+  },
+  {
+    "id": "d04d4d2a9b01ce4e56fc5e80",
+    "source": "FILM|1974|위대한 개츠비",
+    "sourceId": "tmdb:movie:11034",
+    "target": "FILM|2019|작은 아씨들",
+    "targetId": "tmdb:movie:331482",
+    "reason": "의상에 반복 색을 배정해 한눈에 인물을 읽는다. 개츠비는 무리의 색을 의도적으로 옅게 모으고 데이지를 흰색에 두지만, 작은 아씨들은 옷에 네 사람의 서로 다른 색을 남긴다.\n〈위대한 개츠비〉 잭 클레이턴이 미술감독 존 박스에게 남긴 지시에는 주요 인물 의상을 연한 파스텔과 얇은 직물로 통일하고 데이지를 거의 언제나 흰색으로 보이게 한다는 원칙이 있다.\n〈작은 아씨들〉 재클린 듀란은 네 자매의 의상에 반복되는 각각의 기본색을 정했다. 조는 빨강·남색, 에이미는 연한 파랑, 멕은 초록·연보라, 베스는 갈색·분홍으로 구별했다.",
+    "aEvidence": [
+      {
+        "text": "잭 클레이턴이 미술감독 존 박스에게 남긴 지시에는 주요 인물 의상을 연한 파스텔과 얇은 직물로 통일하고 데이지를 거의 언제나 흰색으로 보이게 한다는 원칙이 있다.",
+        "url": "https://www.bfi.org.uk/features/great-gatsby-robert-redford-mia-farrow",
+        "label": "BFI · 잭 클레이턴의 보관 제작 서신",
+        "anchor": "pale pastels in principal costume"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "재클린 듀란은 네 자매의 의상에 반복되는 각각의 기본색을 정했다. 조는 빨강·남색, 에이미는 연한 파랑, 멕은 초록·연보라, 베스는 갈색·분홍으로 구별했다.",
+        "url": "https://www.vogue.com/article/little-women-movie-costume-designer-jacqueline-durran-interview",
+        "label": "Vogue · 재클린 듀란 의상감독 인터뷰",
+        "anchor": "Each girl had a core color palette"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.bfi.org.uk/features/great-gatsby-robert-redford-mia-farrow",
+      "claim": "FILM|1974|위대한 개츠비 · 잭 클레이턴"
+    },
+    "targetIdentity": {
+      "url": "https://www.vogue.com/article/little-women-movie-costume-designer-jacqueline-durran-interview",
+      "claim": "FILM|2019|작은 아씨들 · 그레타 거윅"
+    }
+  },
+  {
+    "id": "bd06ff5ea09d0264b9ab9b4b",
+    "source": "FILM|2015|하이-라이즈",
+    "sourceId": "tmdb:movie:254302",
+    "target": "FILM|2021|듄",
+    "targetId": "tmdb:movie:438631",
+    "reason": "큰 건축을 멀리서 과시하는 대신 인물의 생활 공간에 침범시켰다. 타워의 콘크리트 구조는 한 건물의 모든 층을 지배하고, 폴의 침대 위 석재는 한 사람의 잠자리까지 거대한 건축이 짓누른 듯하다.\n〈하이-라이즈〉 로비부터 펜트하우스까지 이어지는 콘크리트 버팀 구조를 세트의 공통 형태로 골랐다. 같은 건물의 서로 다른 층도 이 반복된 구조 위에 내부 장식으로 구별했다.\n〈듄〉 폴의 침대 바로 위에는 미술감독 파트리스 베르메트가 거대한 석재 구조물을 놓았다. 누운 인물을 짓누를 것 같은 방의 상부가 긴장감을 만든다.",
+    "aEvidence": [
+      {
+        "text": "로비부터 펜트하우스까지 이어지는 콘크리트 버팀 구조를 세트의 공통 형태로 골랐다. 같은 건물의 서로 다른 층도 이 반복된 구조 위에 내부 장식으로 구별했다.",
+        "url": "https://filmmakermagazine.com/98082-tribeca-2016-five-questions-for-high-rise-dp-laurie-rose/",
+        "label": "Filmmaker · 로리 로즈 촬영감독의 제작 설계 설명",
+        "anchor": "concrete buttressing was present throughout from the lobby to the penthouse"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "폴의 침대 바로 위에는 미술감독 파트리스 베르메트가 거대한 석재 구조물을 놓았다. 누운 인물을 짓누를 것 같은 방의 상부가 긴장감을 만든다.",
+        "url": "https://www.fastcompany.com/90733790/how-did-patrice-vermette-design-dune-he-started-with-two-water-bottles",
+        "label": "Fast Company · 파트리스 베르메트 미술감독 인터뷰",
+        "anchor": "Above his bed, there’s this massive stone"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://filmmakermagazine.com/98082-tribeca-2016-five-questions-for-high-rise-dp-laurie-rose/",
+      "claim": "FILM|2015|하이-라이즈 · 벤 웨틀리"
+    },
+    "targetIdentity": {
+      "url": "https://www.fastcompany.com/90733790/how-did-patrice-vermette-design-dune-he-started-with-two-water-bottles",
+      "claim": "FILM|2021|듄 · 드니 빌뇌브"
+    }
+  },
+  {
+    "id": "8897b961fb8685de62a981fe",
+    "source": "FILM|2003|올드보이",
+    "sourceId": "tmdb:movie:670",
+    "target": "FILM|2010|인셉션",
+    "targetId": "tmdb:movie:27205",
+    "reason": "좁은 복도라는 틀 안에서 카메라와 몸의 관계를 바꾼다. 오대수의 복도는 옆에서 보므로 양끝까지의 거리가 보이고, 인셉션은 복도 자체를 돌려 어느 면이 바닥인지 헷갈리게 한다.\n〈올드보이〉 복도 옆면에서 오대수와 상대들을 한 줄에 두고 따라가는 긴 숏을 만들었다. 몸들이 앞으로 몰려들거나 뒤로 물러나는 모습이 잘리지 않는다.\n〈인셉션〉 호텔 복도 세트는 360도 회전하며 바닥이 벽으로 뒤집히는 듯 보인다. 카펫 아래에 카메라 이동 레일을 숨겼다.",
+    "aEvidence": [
+      {
+        "text": "복도 옆면에서 오대수와 상대들을 한 줄에 두고 따라가는 긴 숏을 만들었다. 몸들이 앞으로 몰려들거나 뒤로 물러나는 모습이 잘리지 않는다.",
+        "url": "https://czasopisma.bg.ug.edu.pl/index.php/panoptikum/article/download/6513/5741/10062#page=10",
+        "label": "Panoptikum · 원판 숏 직접 분석과 Fig. 6",
+        "anchor": "single tracking shot"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "호텔 복도 세트는 360도 회전하며 바닥이 벽으로 뒤집히는 듯 보인다. 카펫 아래에 카메라 이동 레일을 숨겼다.",
+        "url": "https://www.fastcompany.com/1662823/exclusive-wally-pfister-inceptions-cinematographer-on-designing-dreamworlds",
+        "label": "Fast Company · 월리 피스터 촬영감독 제작 인터뷰",
+        "anchor": "360-degree rotating hallway"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.vanityfair.com/video/watch/notes-on-a-scene-park-chan-wook-breaks-down-oldboy-fight-scenes",
+      "claim": "FILM|2003|올드보이 · 박찬욱"
+    },
+    "targetIdentity": {
+      "url": "https://www.fastcompany.com/1662823/exclusive-wally-pfister-inceptions-cinematographer-on-designing-dreamworlds",
+      "claim": "FILM|2010|인셉션 · 크리스토퍼 놀런"
+    }
+  }
+]

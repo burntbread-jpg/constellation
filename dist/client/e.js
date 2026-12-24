@@ -2,6 +2,10 @@
 // synopsis; disclosure distinguishes a reading from independently cited facts.
 const box=document.querySelector('#recommendations');
 function update(){
+ if(mode==='visual'&&box.querySelector('.rec-card')&&box.querySelectorAll('.rec-card').length<3&&!box.querySelector('[data-held-k]')){
+  const note=document.createElement('p');note.dataset.heldK='';note.className='recommendation-loading';note.setAttribute('role','status');
+  note.textContent='이 판본에서 비교할 시각 기법의 후보가 충분하지 않을 수 있어요. 다른 연결 방식도 살펴보세요.';box.append(note);
+ }
  if(mode==='deep'&&box.textContent==='지금 이 관점으로 추천할 근거가 충분한 작품이 없어요.')box.textContent='이 판본은 다른 매체와 행동·결과를 대조할 근거가 아직 부족해요. 다른 탭은 계속 볼 수 있어요.';
  for(const card of box.querySelectorAll('article[data-card-id]')){
   const proof=works[card.dataset.cardId]?.modeEvidence,refs=proof?.citations;
@@ -19,13 +23,14 @@ function update(){
   }
   if(card.querySelector('[data-facet-sources]'))continue;
   if(!refs?.length)continue;
-  const exact=proof.method==='edition-pair-contrast',d=document.createElement('details'),s=document.createElement('summary'),ul=document.createElement('ul');
+  const formK=proof.method==='edition-form-replacement-k',exact=formK||proof.method==='edition-pair-contrast',d=document.createElement('details'),s=document.createElement('summary'),ul=document.createElement('ul');
   d.dataset.facetSources='';s.textContent=exact?'두 작품의 장면과 출처':'두 작품의 출처';d.append(s);
   if(exact){
    card.querySelector('.reason').textContent=proof.bridge;
    card.querySelector('.bridge-note')?.remove();
-   const badge=card.querySelector('.match-score');
-   if(badge){badge.textContent='판본 대조';badge.title='출처를 확인한 두 작품의 연결 해석';}
+   let badge=card.querySelector('.match-score');
+   if(formK&&!badge){badge=document.createElement('span');badge.className='match-score';card.querySelector('.type')?.after(badge);}
+   if(badge){badge.textContent=formK?'시각 기법 대조':'판본 대조';badge.title='출처를 확인한 두 작품의 연결 해석';}
    const editions=[...new Set(refs.map(x=>x.edition))];
    for(let i=0;i<proof.details.length;i++){
     const p=document.createElement('p'),strong=document.createElement('strong');

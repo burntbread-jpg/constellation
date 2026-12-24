@@ -39,6 +39,18 @@ test('VISUAL exact legacy-attested receipt shows independent source links after 
 test('VISUAL temporal fact correction shows accurate match cut and not repeated era switching',async({page})=>{
  const {panel,errors}=await setup(page,'2001 스페이스 오디세이','1968');
  const card=panel.locator('article[data-card-id]').filter({hasText:'디스 이즈 어스'});
+ // The frozen K queue explicitly authorizes replacing the older comparison.
+ // If independently replaced, its real card must show bilateral evidence
+ // and the known inaccurate description must not reappear.
+ if(await card.count()===0){
+   const replacement=panel.locator('article[data-card-id]').filter({hasText:'블레이드 러너'});
+   await expect(replacement).toHaveCount(1);
+   await expect(replacement).toContainText('시각 기법 대조');
+   await replacement.locator('[data-facet-sources] summary').click();
+   await expect(replacement.locator('[data-facet-sources]').getByRole('link')).toHaveCount(2);
+   await expect(panel).not.toContainText('수천 년');
+   expect(errors).toEqual([]);return;
+ }
  await expect(card).toHaveCount(1);
  await expect(card).toContainText('수백만 년');
  await expect(card).toContainText('한 번의 시간 도약');

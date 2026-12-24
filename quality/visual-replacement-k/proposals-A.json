@@ -1,0 +1,684 @@
+[
+  {
+    "row": 94,
+    "source": "FILM|2004|이터널 선샤인",
+    "sourceId": "tmdb:movie:38",
+    "oldTarget": "BOOK|1925|위대한 개츠비",
+    "oldTargetId": "catalog:book:위대한개츠비:series",
+    "target": "FILM|2010|인셉션",
+    "targetId": "tmdb:movie:27205",
+    "visualA": {
+      "text": "바닥을 기울이고 식탁 면을 비틀어, 탁자 밑의 성인 조엘이 어린아이만 하게 보이게 했다.",
+      "url": "https://www.focusfeatures.com/article/legacy_eternal-sunshine_13-year-anniversary",
+      "label": "Focus Features · 배급사 제작 회고",
+      "anchor": "slanted floor and skewed rectangular surface"
+    },
+    "visualB": {
+      "text": "호텔 복도를 통째로 360도 돌리고 복도에 고정한 레일에서 카메라를 움직여, 벽 위에서 싸우는 모습을 찍었다.",
+      "url": "https://theasc.com/article/dream-thieves-wally-pfister-asc-and-christopher-nolan-on-inception/",
+      "label": "American Cinematographer · 놀런·피스터 인터뷰",
+      "anchor": "hallway vertically rotates 360 degrees"
+    },
+    "bridge": "배우가 아니라 방을 바꾸는 착시다. 식탁은 몸의 크기를 속이고, 돌아가는 복도는 어느 쪽이 바닥인지 속인다.",
+    "sourceIdentity": {
+      "url": "https://www.focusfeatures.com/article/legacy_eternal-sunshine_13-year-anniversary",
+      "claim": "FILM|2004|이터널 선샤인 · 미셸 공드리"
+    },
+    "targetIdentity": {
+      "url": "https://theasc.com/article/dream-thieves-wally-pfister-asc-and-christopher-nolan-on-inception/",
+      "claim": "FILM|2010|인셉션 · 크리스토퍼 놀런"
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 97,
+    "source": "FILM|1968|2001 스페이스 오디세이",
+    "sourceId": "tmdb:movie:62",
+    "oldTarget": "TV|2016|디스 이즈 어스",
+    "oldTargetId": "tmdb:tv:67136",
+    "target": "FILM|1982|블레이드 러너",
+    "targetId": "tmdb:movie:78",
+    "visualA": {
+      "text": "검은 벨벳으로 둘러싼 무대에서 우주선 모형의 대형 스틸을 찍어 65mm 우주선 숏의 기초로 썼다.",
+      "url": "https://space1999.org/features/ask_brianjohnson/2001-10a.html",
+      "label": "모형 제작진 브라이언 존슨 구술",
+      "anchor": "black velvetted stage"
+    },
+    "visualB": {
+      "text": "공중 차량은 카메라가 어느 거리까지 접근하는지에 따라 크기가 다른 모형을 골라 65mm로 찍었다. 연기와 빛을 겹쳐 시가지의 깊이를 냈다.",
+      "url": "https://theasc.com/article/blade-runner-photographic-effects/",
+      "label": "American Cinematographer · 특수촬영 감독 데이비드 드라이어",
+      "anchor": "18″ model"
+    },
+    "bridge": "작은 모형을 진짜 비행체의 거리감으로 바꾼다. 우주선은 검은 여백에 윤곽을 남기고, 스피너는 연기 낀 거리 안으로 파고든다.",
+    "sourceIdentity": {
+      "url": "https://theasc.com/article/beyond-the-frame-2001-a-space-odyssey-1968/",
+      "claim": "FILM|1968|2001 스페이스 오디세이 · 스탠리 큐브릭"
+    },
+    "targetIdentity": {
+      "url": "https://theasc.com/article/blade-runner-photographic-effects/",
+      "claim": "FILM|1982|블레이드 러너 · 리들리 스콧"
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 112,
+    "source": "FILM|1953|동경 이야기",
+    "sourceId": "tmdb:movie:18148",
+    "oldTarget": "FILM|2000|화양연화",
+    "oldTargetId": "fallback:film:in-the-mood",
+    "target": "FILM|2023|퍼펙트 데이즈",
+    "targetId": "wikidata:Q117663112",
+    "visualA": {
+      "text": "앉은 가족의 대화를 낮고 거의 움직이지 않는 카메라로 받는다. 말하는 도중에는 다른 얼굴로 좀처럼 자르지 않는다.",
+      "url": "https://www.criterion.com/current/posts/301-tokyo-story",
+      "label": "Criterion · 데이비드 보드웰의 판본 분석",
+      "anchor": "low camera height"
+    },
+    "visualB": {
+      "text": "프란츠 루스티히는 전편을 손에 든 카메라로 찍었다. 야쿠쇼 고지는 촬영자가 현장에서 위치를 바꿔도 그 움직임을 알아차리고 연기를 이어갔다.",
+      "url": "https://www.banger.jp/movie/97531/4/",
+      "label": "BANGER!!! · 빔 벤더스 감독 현장 인터뷰",
+      "anchor": "手持ちカメラで全編"
+    },
+    "bridge": "조용한 일상을 지켜보는 두 카메라의 차이. 오즈는 자리를 지키며 말이 끝나길 기다리고, 벤더스의 카메라는 히라야마와 한 공간에서 함께 움직인다.",
+    "sourceIdentity": {
+      "url": "https://www.criterion.com/current/posts/301-tokyo-story",
+      "claim": "FILM|1953|동경 이야기 · 오즈 야스지로"
+    },
+    "targetIdentity": {
+      "url": "https://www.banger.jp/movie/97531/4/",
+      "claim": "FILM|2023|퍼펙트 데이즈 · 빔 벤더스"
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 127,
+    "source": "FILM|2019|타오르는 여인의 초상",
+    "sourceId": "tmdb:movie:531428",
+    "oldTarget": "ANIME|1997|퍼펙트 블루",
+    "oldTargetId": "fallback:anime:perfect-blue",
+    "target": "FILM|1984|아마데우스",
+    "targetId": "tmdb:movie:279",
+    "visualA": {
+      "text": "촛불 장면에서 램프를 뺀 조명기에 실제 초를 놓고 2000K 리본 LED와 작은 텅스텐 전구를 섞어 얼굴에 닿는 빛을 만들었다.",
+      "url": "https://www.reddigitalcinema.com/stories/claire-mathon-afc",
+      "label": "RED · 클레르 마통 촬영감독 인터뷰",
+      "anchor": "2000 K Ribbon LEDs"
+    },
+    "visualB": {
+      "text": "프라하 틸 극장에서는 샹들리에 11개에 각각 40~60개의 초를 태워 넓은 극장 전체를 부드러운 불빛으로 감쌌다.",
+      "url": "https://theasc.com/news/miroslav-ondricek-asc-ack-1934-2015/",
+      "label": "American Cinematographer · 미로슬라프 온드리체크 구술",
+      "anchor": "11 700-pound chandeliers"
+    },
+    "bridge": "같은 시대극의 촛빛도 만드는 단위가 다르다. 한쪽은 여러 광원을 얼굴에 모으고, 다른 쪽은 수백 개의 불꽃을 객석 위로 펼친다.",
+    "sourceIdentity": {
+      "url": "https://www.reddigitalcinema.com/stories/claire-mathon-afc",
+      "claim": "FILM|2019|타오르는 여인의 초상 · 셀린 시아마"
+    },
+    "targetIdentity": {
+      "url": "https://theasc.com/news/miroslav-ondricek-asc-ack-1934-2015/",
+      "claim": "FILM|1984|아마데우스 · 밀로시 포르만"
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 136,
+    "source": "FILM|2003|올드보이",
+    "sourceId": "tmdb:movie:670",
+    "oldTarget": "FILM|1958|현기증",
+    "oldTargetId": "catalog:film:현기증:1958",
+    "target": "FILM|2013|올드보이",
+    "targetId": "tmdb:movie:87516",
+    "visualA": {
+      "text": "복도를 긴 옆면에서 통째로 틀에 넣고 카메라가 오대수와 상대들을 따라 좌우로 왕복한다. 한 숏 안에서 몸의 속도가 바뀐다.",
+      "url": "https://czasopisma.bg.ug.edu.pl/index.php/panoptikum/article/download/6513/5741/10062#page=10",
+      "label": "Panoptikum · 원판 숏 분석, Fig. 6",
+      "anchor": "single tracking shot"
+    },
+    "visualB": {
+      "text": "스파이크 리는 나선 계단 세트를 짓는 대신 높이가 다른 여러 층이 이어지는 실제 공간을 골라 망치 장면을 위아래로 전개했다.",
+      "url": "https://www.slashfilm.com/529070/film-interview-spike-lee-talks-oldboy-the-sweet-blood-of-jesus-and-obviously-the-new-york-knicks/",
+      "label": "/Film · 스파이크 리 감독 인터뷰",
+      "anchor": "location that had different levels"
+    },
+    "bridge": "원판에서는 복도의 양 끝을 오갈수록 몸이 지친다. 리메이크에서는 같은 망치가 서로 다른 층을 잇는다. 액션을 읽는 축이 가로에서 세로로 바뀐다.",
+    "sourceIdentity": {
+      "url": "https://www.jigsawlounge.co.uk/film/parkchanwookinterview.html",
+      "claim": "FILM|2003|올드보이 · 박찬욱"
+    },
+    "targetIdentity": {
+      "url": "https://www.slashfilm.com/529070/film-interview-spike-lee-talks-oldboy-the-sweet-blood-of-jesus-and-obviously-the-new-york-knicks/",
+      "claim": "FILM|2013|올드보이 · 스파이크 리"
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 139,
+    "source": "FILM|2003|살인의 추억",
+    "sourceId": "tmdb:movie:11423",
+    "oldTarget": "FILM|2000|화양연화",
+    "oldTargetId": "fallback:film:in-the-mood",
+    "target": "FILM|2016|문라이트",
+    "targetId": "tmdb:movie:376867",
+    "visualA": {
+      "text": "마지막에 박두만이 렌즈를 정면으로 본다. 봉준호는 객석에 범인이 있다면 그와 눈이 마주치게 하려 했다고 설명했다.",
+      "url": "https://www.filmlinc.org/daily/bong-joon-ho-on-family-and-class-in-parasite-collecting-films-and-memories-of-murder/",
+      "label": "Film at Lincoln Center · 봉준호 감독 인터뷰",
+      "anchor": "lock eyes"
+    },
+    "visualB": {
+      "text": "운동장 시퀀스에서 배우 두 사람이 각각 렌즈를 똑바로 보는 숏을 따로 찍었다. 편집자 냇 샌더스가 시퀀스를 만들 때 활용한 두 얼굴이다.",
+      "url": "https://www.moviemaker.com/moonlights-nat-sanders-on-editing/2/",
+      "label": "MovieMaker · 냇 샌더스 편집자 인터뷰",
+      "anchor": "two shots of the actors directly looking at the camera"
+    },
+    "bridge": "눈길이 렌즈에서 멈추는 순간, 박두만은 관객을 쳐다보고 샤이론의 운동장에선 서로를 바라보는 두 사람 사이에 관객이 놓인다.",
+    "sourceIdentity": {
+      "url": "https://www.filmlinc.org/daily/bong-joon-ho-on-family-and-class-in-parasite-collecting-films-and-memories-of-murder/",
+      "claim": "FILM|2003|살인의 추억 · 봉준호"
+    },
+    "targetIdentity": {
+      "url": "https://www.moviemaker.com/moonlights-nat-sanders-on-editing/2/",
+      "claim": "FILM|2016|문라이트 · 배리 젱킨스"
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 142,
+    "source": "FILM|2016|아가씨",
+    "sourceId": "tmdb:movie:290098",
+    "oldTarget": "BOOK|1949|1984",
+    "oldTargetId": "catalog:book:1984:series",
+    "target": "FILM|2019|기생충",
+    "targetId": "tmdb:movie:496243",
+    "visualA": {
+      "text": "류성희는 일본 구와나의 저택 사진을 바탕으로 서양식 요소를 합성했다. 고즈키의 서재에는 그가 과시하고 싶은 취향을 압축했다.",
+      "url": "https://www.koreajoongangdaily.com/entertainment/awardwinning-art-director-discusses-craft/10377164",
+      "label": "Korea JoongAng Daily · 류성희 미술감독 인터뷰",
+      "anchor": "mansion in Kuwana"
+    },
+    "visualB": {
+      "text": "이하준은 반지하에서 박 사장 집까지 계단으로 층위를 잇고 아래로 내려갈수록 공간의 밀도가 달라지도록 설계했다.",
+      "url": "https://thespaces.com/parasite-set-design-lee-ha-jun/",
+      "label": "The Spaces · 이하준 미술감독 구술",
+      "anchor": "density of the space shifts as you descend"
+    },
+    "bridge": "집주인을 소개하는 대신 집을 읽게 한다. 고즈키의 권력은 한 방에 겹친 두 건축 양식에, 박 사장네 권력은 누가 어느 계단 아래에 있는지에 드러난다.",
+    "sourceIdentity": {
+      "url": "https://www.koreajoongangdaily.com/entertainment/awardwinning-art-director-discusses-craft/10377164",
+      "claim": "FILM|2016|아가씨 · 박찬욱"
+    },
+    "targetIdentity": {
+      "url": "https://thespaces.com/parasite-set-design-lee-ha-jun/",
+      "claim": "FILM|2019|기생충 · 봉준호"
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 162,
+    "source": "FILM|2006|칠드런 오브 맨",
+    "sourceId": "tmdb:movie:9693",
+    "oldTarget": "FILM|2013|그래비티",
+    "oldTargetId": "tmdb:movie:49047",
+    "target": "FILM|2021|드라이브 마이 카",
+    "targetId": "tmdb:movie:758866",
+    "visualA": {
+      "text": "달리는 차 안에서 2축 이동 장치로 카메라를 좌우·앞뒤로 옮기며 좌석과 창밖을 한 바퀴 훑었다. 장치를 보이지 않고 시선을 돌릴 수 있었다.",
+      "url": "https://www.slashfilm.com/1225787/children-of-mens-car-scenes-called-for-inventing-brand-new-camera-tech/",
+      "label": "/Film · 프랭크 부오노 카메라 오퍼레이터 설명",
+      "anchor": "look around 360"
+    },
+    "visualB": {
+      "text": "하마구치는 차 안 인물을 잡은 화면 뒤로 실제 풍경이 흐르게 했다. 카메라가 잠잠해도 창밖이 계속 달라져 관객이 대화에 머물 수 있다는 설명이다.",
+      "url": "https://s3.amazonaws.com/criterion-production/janus_promo_packages/590-/DRIVE%20MY%20CAR%20__%20Press%20Notes%20Final%20%282%29_original.pdf#page=7",
+      "label": "Janus Films · 하마구치 류스케 감독 프레스 인터뷰",
+      "anchor": "No shot in a car is truly static"
+    },
+    "bridge": "두 자동차 숏에서 움직이는 것이 정반대다. 한쪽은 위험을 찾아 보는 눈이 좌석 사이를 돌고, 다른 쪽은 사람을 지켜보는 동안 풍경이 곁을 지난다.",
+    "sourceIdentity": {
+      "url": "https://www.slashfilm.com/1225787/children-of-mens-car-scenes-called-for-inventing-brand-new-camera-tech/",
+      "claim": "FILM|2006|칠드런 오브 맨 · 알폰소 쿠아론"
+    },
+    "targetIdentity": {
+      "url": "https://s3.amazonaws.com/criterion-production/janus_promo_packages/590-/DRIVE%20MY%20CAR%20__%20Press%20Notes%20Final%20%282%29_original.pdf#page=7",
+      "claim": "FILM|2021|드라이브 마이 카 · 하마구치 류스케"
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 287,
+    "source": "FILM|1984|아마데우스",
+    "sourceId": "tmdb:movie:279",
+    "oldTarget": "BOOK|2014|소년이 온다",
+    "oldTargetId": "catalog:book:소년이온다:series",
+    "target": "FILM|2004|이터널 선샤인",
+    "targetId": "tmdb:movie:38",
+    "visualA": {
+      "text": "실제 틸 극장의 높은 곳에 샹들리에 열한 개를 매달고 초를 수십 개씩 밝혀, 배우 가까이에서뿐 아니라 극장 전체에서 촛빛이 나게 했다.",
+      "url": "https://theasc.com/news/miroslav-ondricek-asc-ack-1934-2015/",
+      "label": "American Cinematographer · 촬영감독의 아마데우스 회고",
+      "anchor": "soft candlelight all over"
+    },
+    "visualB": {
+      "text": "조엘의 아파트에서는 집에 있는 조명과 작은 집게등을 숨겨 실내를 밝혔다. 엘런 쿠라스는 집게등 네 개를 스탠드에 묶어 별도 소형 조명도 만들었다.",
+      "url": "https://sbiff.org/eternal-sunshine-of-the-spotless-mind/",
+      "label": "Santa Barbara IFF · 촬영감독 엘런 쿠라스 구술 인용",
+      "anchor": "four clip lights"
+    },
+    "bridge": "촬영등이 아니라 방 안에서 나올 법한 빛으로 배우를 따라간다. 샹들리에의 불빛은 넓게 펼치고, 아파트의 전구들은 인물 가까운 곳에 숨겼다.",
+    "sourceIdentity": {
+      "url": "https://theasc.com/news/miroslav-ondricek-asc-ack-1934-2015/",
+      "claim": "FILM|1984|아마데우스 · 밀로시 포르만"
+    },
+    "targetIdentity": {
+      "url": "https://sbiff.org/eternal-sunshine-of-the-spotless-mind/",
+      "claim": "FILM|2004|이터널 선샤인 · 미셸 공드리"
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 329,
+    "source": "FILM|2006|더 폴",
+    "sourceId": "tmdb:movie:14784",
+    "oldTarget": "FILM|2000|화양연화",
+    "oldTargetId": "fallback:film:in-the-mood",
+    "target": "FILM|2014|그랜드 부다페스트 호텔",
+    "targetId": "tmdb:movie:120467",
+    "visualA": {
+      "text": "조드푸르의 파란 마을을 더 선명하게 담으려고 타셈 싱은 촬영 두 달 전 주민들에게 페인트를 제공했다. 화면의 파랑은 현장 집 벽의 색이다.",
+      "url": "https://editorial.rottentomatoes.com/article/exclusive-the-fall-tarsems-visual-companion-part-2/",
+      "label": "Rotten Tomatoes · 타셈 싱의 장면별 해설",
+      "anchor": "buckets and buckets of paint"
+    },
+    "visualB": {
+      "text": "괴를리츠 백화점에 지은 호텔 로비는 1930년대에는 붉은 카펫이, 1960년대에는 초록과 주황이 눈에 띈다.",
+      "url": "https://www.dwell.com/article/behind-the-scenes-grand-budapest-hotel-65ab4652",
+      "label": "Dwell · 미술감독 애덤 스톡하우젠 인터뷰",
+      "anchor": "green and orange lobby"
+    },
+    "bridge": "색을 필터로 덧씌우지 않고 실제 건축 표면에 놓았다. 한 영화는 마을 전체를 한 번에 낯설게 하고, 다른 영화는 같은 로비에서 지나간 세월을 보이게 한다.",
+    "sourceIdentity": {
+      "url": "https://editorial.rottentomatoes.com/article/exclusive-the-fall-tarsems-visual-companion-part-2/",
+      "claim": "FILM|2006|더 폴 · 타셈 싱"
+    },
+    "targetIdentity": {
+      "url": "https://www.dwell.com/article/behind-the-scenes-grand-budapest-hotel-65ab4652",
+      "claim": "FILM|2014|그랜드 부다페스트 호텔 · 웨스 앤더슨"
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 335,
+    "source": "FILM|2015|하이-라이즈",
+    "sourceId": "tmdb:movie:254302",
+    "oldTarget": "ANIME|1998|Serial Experiments Lain",
+    "oldTargetId": "fallback:anime:lain",
+    "target": "FILM|2019|기생충",
+    "targetId": "tmdb:movie:496243",
+    "visualA": {
+      "text": "브루탈리즘 건물을 참조해 타워 안의 아파트를 실제처럼 좁게 만들되 로열의 집만 예외로 크게 했다.",
+      "url": "https://www.bfi.org.uk/interviews/ben-wheatley-high-rise",
+      "label": "BFI · 벤 휘틀리 감독 인터뷰",
+      "anchor": "except of course for Royal’s"
+    },
+    "visualB": {
+      "text": "반지하부터 박 사장 집까지, 아래로 내려갈수록 계단과 방 안의 밀도가 달라지는 수직 구조를 만들었다.",
+      "url": "https://thespaces.com/parasite-set-design-lee-ha-jun/",
+      "label": "The Spaces · 이하준 미술감독 인터뷰",
+      "anchor": "numerous stairs and the density"
+    },
+    "bridge": "타워에서는 옆으로 얼마나 넓게 걸을 수 있는지가, 기생충에서는 아래로 몇 번 꺾어 내려가는지가 신분을 먼저 말한다. 대사보다 방의 치수를 보는 비교다.",
+    "sourceIdentity": {
+      "url": "https://www.bfi.org.uk/interviews/ben-wheatley-high-rise",
+      "claim": "FILM|2015|하이-라이즈 · 벤 웨틀리"
+    },
+    "targetIdentity": {
+      "url": "https://thespaces.com/parasite-set-design-lee-ha-jun/",
+      "claim": "FILM|2019|기생충 · 봉준호"
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 341,
+    "source": "FILM|2019|어스",
+    "sourceId": "tmdb:movie:458723",
+    "oldTarget": "FILM|2000|화양연화",
+    "oldTargetId": "fallback:film:in-the-mood",
+    "target": "FILM|1966|퍼소나",
+    "targetId": "tmdb:movie:797",
+    "visualA": {
+      "text": "조라의 추격 장면은 앞의 배우, 뒤에서 길을 가로지르는 실루엣, 팬이 끝나고 차 옆에 보이는 대역까지 세 사람으로 한 분신의 이동을 만든다.",
+      "url": "https://www.visualhollywood.com/us-2019-production-notes",
+      "label": "영화 제작 노트 · 시각효과 감독 그레이디 코퍼 구술",
+      "anchor": "three Zoras for that scene"
+    },
+    "visualB": {
+      "text": "뉘크비스트와 베리만은 울만과 안데르손의 얼굴을 각각 절반씩 취해 한 얼굴로 접합했다. 두 배우의 서로 다른 반쪽이 화면 한가운데서 이어진다.",
+      "url": "https://www.ingmarbergman.se/en/production/persona",
+      "label": "잉마르 베리만 재단 · 감독의 제작 회고",
+      "anchor": "half Ullmann's and half Andersson's"
+    },
+    "bridge": "분신을 보여주는 방향이 반대다. 조라는 카메라가 도는 동안 여러 몸으로 흩어지고, 베리만의 두 여성은 움직이지 않는 얼굴 하나로 합쳐진다.",
+    "sourceIdentity": {
+      "url": "https://www.visualhollywood.com/us-2019-production-notes",
+      "claim": "FILM|2019|어스 · 조던 필"
+    },
+    "targetIdentity": {
+      "url": "https://www.ingmarbergman.se/en/production/persona",
+      "claim": "FILM|1966|퍼소나 · 잉마르 베리만"
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 360,
+    "source": "FILM|1984|듄",
+    "sourceId": "tmdb:movie:841",
+    "oldTarget": "ANIME|2023|플루토",
+    "oldTargetId": "catalog:anime:플루토:2023",
+    "target": "FILM|2004|이터널 선샤인",
+    "targetId": "tmdb:movie:38",
+    "visualA": {
+      "text": "아트레이데스 우주선은 카메라 가까이에 모형을, 멀리에 배우가 걸을 실물 통로를 놓고 두 경계를 같은 각도로 맞춰 한 덩어리로 보이게 했다.",
+      "url": "https://duneinfo.com/arrakis/filming",
+      "label": "Dune 제작 현장 사진·해설 아카이브",
+      "anchor": "full size background set piece"
+    },
+    "visualB": {
+      "text": "어린 시절 식탁 아래에 숨은 조엘은 배우를 작게 합성한 것이 아니다. 비스듬한 바닥과 틀어진 탁자 면을 같은 시선으로 찍어 덩치가 줄어 보인다.",
+      "url": "https://www.focusfeatures.com/article/legacy_eternal-sunshine_13-year-anniversary",
+      "label": "Focus Features · 배급사 제작 해설",
+      "anchor": "slanted floor and skewed rectangular surface"
+    },
+    "bridge": "카메라가 보는 한 지점에서만 맞아떨어지는 원근법. 한 영화는 통로를 우주선만큼 키우고, 다른 영화는 성인을 식탁 밑 아이만큼 줄인다.",
+    "sourceIdentity": {
+      "url": "https://duneinfo.com/arrakis/filming",
+      "claim": "FILM|1984|듄 · 데이비드 린치"
+    },
+    "targetIdentity": {
+      "url": "https://www.focusfeatures.com/article/legacy_eternal-sunshine_13-year-anniversary",
+      "claim": "FILM|2004|이터널 선샤인 · 미셸 공드리"
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 437,
+    "source": "FILM|1974|위대한 개츠비",
+    "sourceId": "tmdb:movie:11034",
+    "oldTarget": "BOOK|1948|설국",
+    "oldTargetId": "catalog:book:설국:series",
+    "target": "FILM|2013|위대한 개츠비",
+    "targetId": "tmdb:movie:64682",
+    "visualA": {
+      "text": "저택 파티의 1973년 현장 사진에는 데이지와 조던이 모두 스팽글 이브닝드레스와 긴 진주 목걸이를 착용한 모습이 남아 있다.",
+      "url": "https://artsandculture.google.com/asset/mia-farrow-and-lois-chiles-on-the-set-of-the-great-gatsby-vogue-0098/1QEOI_13VTIQfw",
+      "label": "Condé Nast Archive · 듀안 마이클스의 촬영 현장 사진",
+      "anchor": "costume sequined evening dresses and strands of pearls"
+    },
+    "visualB": {
+      "text": "같은 원작의 바즈 루어만 판에서 데이지가 개츠비의 파티에 입고 가는 의상은 프라다가 제작한 ‘샹들리에’ 드레스에 진주와 다이아몬드 머리띠를 조합했다.",
+      "url": "https://cdn.festival-cannes.com/media/uploads/2023/03/80084.pdf#page=18",
+      "label": "칸 영화제 수록 제작 노트 · 캐서린 마틴 의상감독",
+      "anchor": "chandelier"
+    },
+    "bridge": "같은 파티에서 무엇이 먼저 빛나는지 보라. 1974년판은 나란히 선 두 여성의 반짝임을 맞추고, 2013년판은 데이지 한 사람을 샹들리에처럼 차려입힌다.",
+    "sourceIdentity": {
+      "url": "https://artsandculture.google.com/asset/mia-farrow-and-lois-chiles-on-the-set-of-the-great-gatsby-vogue-0098/1QEOI_13VTIQfw",
+      "claim": "FILM|1974|위대한 개츠비 · 잭 클레이턴"
+    },
+    "targetIdentity": {
+      "url": "https://cdn.festival-cannes.com/media/uploads/2023/03/80084.pdf#page=18",
+      "claim": "FILM|2013|위대한 개츠비 · 배즈 루어먼"
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 457,
+    "source": "FILM|2023|퍼펙트 데이즈",
+    "sourceId": "wikidata:Q117663112",
+    "oldTarget": "FILM|2019|어스",
+    "oldTargetId": "tmdb:movie:458723",
+    "target": "FILM|2022|애프터썬",
+    "targetId": "tmdb:movie:965150",
+    "visualA": {
+      "text": "도나타 벤더스는 바람에 흔들리는 나뭇잎으로 햇빛과 그늘이 바뀌는 모습을 찍어 히라야마의 꿈에 넣었다. 낮에 그가 지켜본 빛이 밤에도 움직인다.",
+      "url": "https://leica-camera.com/pl-PL/event/donata-wenders-reading-time",
+      "label": "Leica Gallery · 꿈 영상을 촬영한 도나타 벤더스 구술",
+      "anchor": "Filming Hirayama's 'komorebi dreams'"
+    },
+    "visualB": {
+      "text": "성인이 된 소피가 아버지와 마주하는 춤 장면은 스트로브가 켜질 때만 몸을 선명하게 보여주고 다시 어둠에 놓는다.",
+      "url": "https://www.rogerebert.com/interviews/aftersun-interview",
+      "label": "RogerEbert.com · 샬럿 웰스 감독 인터뷰와 장면 해설",
+      "anchor": "blinking strobe light"
+    },
+    "bridge": "두 영화는 기억을 대사 대신 빛의 간격으로 돌려준다. 나뭇잎 그늘에서는 하루가 부드럽게 되살아나고, 춤추는 아버지의 윤곽은 번쩍할 때마다 놓칠 듯 나타난다.",
+    "sourceIdentity": {
+      "url": "https://www.perfectdays-movie.jp/en/wenders/",
+      "claim": "FILM|2023|퍼펙트 데이즈 · 빔 벤더스"
+    },
+    "targetIdentity": {
+      "url": "https://www.rogerebert.com/interviews/aftersun-interview",
+      "claim": "FILM|2022|애프터썬 · 샬롯 웰스"
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 493,
+    "source": "FILM|2006|신나는 동물농장",
+    "sourceId": "tmdb:movie:9907",
+    "oldTarget": "ANIME|1997|모노노케 히메",
+    "oldTargetId": "anilist:164",
+    "target": "FILM|2007|라따뚜이",
+    "targetId": "tmdb:movie:2062",
+    "visualA": {
+      "text": "농장주가 있는 동안 네 발로 선 동물을 보여준 뒤, 사람이 사라지자 동물들이 뒷다리로 일어서게 한다. 자세 전환이 숨겨진 사회가 열리는 신호다.",
+      "url": "https://zooscope.group.shef.ac.uk/barnyard-zoom/",
+      "label": "셰필드대 ZooScope · 영화 장면 직접 분석",
+      "anchor": "rise up on their hind legs"
+    },
+    "visualB": {
+      "text": "브래드 버드는 쥐들의 근육이 네 발 보행에서도 제대로 움직이도록 다시 작업했다. 그래서 레미가 두 발로 서는 순간은 인간을 모방하는 선택으로 보인다.",
+      "url": "https://www.awn.com/animationworld/brad-bird-offers-early-taste-ratatouille",
+      "label": "Animation World Network · 브래드 버드 감독 인터뷰",
+      "anchor": "when Remy gets on two legs"
+    },
+    "bridge": "앞발이 땅에서 떨어지는 동작 하나가 대사 대신 일한다. 농장에서는 남몰래 사는 무리 전체를 드러내고, 주방에서는 무리와 다르게 살려는 한 마리의 결심을 드러낸다.",
+    "sourceIdentity": {
+      "url": "https://www.paramount.com/movies/barnyard",
+      "claim": "FILM|2006|신나는 동물농장 · 스티브 오데커크"
+    },
+    "targetIdentity": {
+      "url": "https://www.awn.com/animationworld/brad-bird-offers-early-taste-ratatouille",
+      "claim": "FILM|2007|라따뚜이 · 브래드 버드"
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 529,
+    "source": "FILM|2003|매트릭스 2: 리로디드",
+    "sourceId": "tmdb:movie:604",
+    "oldTarget": "TV|2021|오징어 게임",
+    "oldTargetId": "tmdb:tv:93405",
+    "target": "FILM|2019|어스",
+    "targetId": "tmdb:movie:458723",
+    "visualA": {
+      "text": "동기화한 HD 카메라 다섯 대로 배우의 표정을 동시에 찍고, 중립 표정의 3D 모델에 시간에 따라 움직이는 피부 무늬와 미세 주름을 입혔다.",
+      "url": "https://www.scribblethink.org/Work/Pdfs/UCap-s2003.pdf#page=1",
+      "label": "SIGGRAPH · 보르슈코프 외 제작진의 Universal Capture 논문",
+      "anchor": "five synchronized cameras"
+    },
+    "visualB": {
+      "text": "시각효과팀은 본배우와 대역이 자리를 바꿔 같은 대결을 연기한 두 테이크를 얻고 한쪽의 얼굴을 다른 테이크의 대역 위에 붙일 수 있었다.",
+      "url": "https://www.visualhollywood.com/us-2019-production-notes",
+      "label": "Us 제작 노트 · 시각효과 감독 구술",
+      "anchor": "graft it on the picture double"
+    },
+    "bridge": "배우의 얼굴을 다른 몸에 옮기는 두 방법. 리로디드는 여러 각도의 표정으로 새 3D 얼굴을 만들고, 어스는 실제 연기한 두 몸 사이에서 찍힌 얼굴을 바꿔 붙인다.",
+    "sourceIdentity": {
+      "url": "https://www.scribblethink.org/Work/Pdfs/UCap-s2003.pdf#page=1",
+      "claim": "FILM|2003|매트릭스 2: 리로디드 · 라나 워쇼스키·릴리 워쇼스키"
+    },
+    "targetIdentity": {
+      "url": "https://www.visualhollywood.com/us-2019-production-notes",
+      "claim": "FILM|2019|어스 · 조던 필"
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 532,
+    "source": "FILM|2003|매트릭스 3: 레볼루션",
+    "sourceId": "tmdb:movie:605",
+    "oldTarget": "FILM|2016|문라이트",
+    "oldTargetId": "catalog:film:문라이트:2016",
+    "target": "FILM|2019|기생충",
+    "targetId": "tmdb:movie:496243",
+    "visualA": {
+      "text": "마지막 폭우 결투에서는 실물 비 앞뒤로 CG 비를 합성했다. 낱낱의 빗줄기 폭과 반짝임, 옷 가장자리에서 튀는 물보라까지 따로 조절했다.",
+      "url": "https://www.cgw.com/Publications/CGW/2003/Volume-26-Issue-12-December-2003-/The-Matrix-Resolution.aspx",
+      "label": "Computer Graphics World · CG·합성 감독의 결투 제작 해설",
+      "anchor": "CG rain poured down in front of and behind real rain"
+    },
+    "visualB": {
+      "text": "반지하 침수 장면은 특수효과 수조 안에 골목 전체를 지어 실제 물을 채웠다. 피부용 머드팩을 써서 물이 더럽게 보이도록 했다.",
+      "url": "https://frontrowfeatures.com/features-category-of-interviews-and-spotlights/film-features/bong-joon-ho-offers-a-korean-upstairs-downstairs-with-parasite-27153.html",
+      "label": "Front Row Features · 봉준호 감독 인터뷰",
+      "anchor": "built the whole neighborhood"
+    },
+    "bridge": "한쪽은 인물 앞뒤에 물방울 층을 쌓아 폭우의 깊이를 만들고, 다른 쪽은 인물이 선 바닥부터 실제 수면을 올린다. 물이 화면을 차지하는 방향부터 다르다.",
+    "sourceIdentity": {
+      "url": "https://www.cgw.com/Publications/CGW/2003/Volume-26-Issue-12-December-2003-/The-Matrix-Resolution.aspx",
+      "claim": "FILM|2003|매트릭스 3: 레볼루션 · 라나 워쇼스키·릴리 워쇼스키"
+    },
+    "targetIdentity": {
+      "url": "https://frontrowfeatures.com/features-category-of-interviews-and-spotlights/film-features/bong-joon-ho-offers-a-korean-upstairs-downstairs-with-parasite-27153.html",
+      "claim": "FILM|2019|기생충 · 봉준호"
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 535,
+    "source": "FILM|2021|매트릭스: 리저렉션",
+    "sourceId": "tmdb:movie:624860",
+    "oldTarget": "FILM|1999|매트릭스",
+    "oldTargetId": "catalog:film:매트릭스:1999",
+    "target": "FILM|2010|인셉션",
+    "targetId": "tmdb:movie:27205",
+    "visualA": {
+      "text": "티파니의 작업실에서는 서로 다른 속도로 찍힌 인물과 화면 조각들을 한 프레임 안에 합성했다. 편집자는 8·24·96·120fps의 층이 동시에 보이는 과정을 설명한다.",
+      "url": "https://blog.frame.io/2021/12/22/art-of-the-cut-matrix-resurrections/",
+      "label": "Frame.io · 조지프 제트 샐리 편집감독 인터뷰",
+      "anchor": "Tiffany’s workshop"
+    },
+    "visualB": {
+      "text": "파리 거리 폭발은 카메라 여섯 대로 여러 방향에서 고속 촬영해 잔해가 잠깐 공중에 매달린 듯 보이게 했다. 일부 파편은 나중에 보탰다.",
+      "url": "https://www.female.com.au/inception-dvd-interview-part2.htm",
+      "label": "Inception DVD · 월리 피스터·폴 프랭클린 제작 인터뷰",
+      "anchor": "six cameras to capture the sequence"
+    },
+    "bridge": "시간이 멎어 보이는 화면의 규칙이 다르다. 티파니의 작업실에선 한 화면 안의 사람마다 시계가 다르고, 인셉션의 거리에서는 터져 나간 파편의 한순간 전체가 늘어난다.",
+    "sourceIdentity": {
+      "url": "https://blog.frame.io/2021/12/22/art-of-the-cut-matrix-resurrections/",
+      "claim": "FILM|2021|매트릭스: 리저렉션 · 라나 워쇼스키"
+    },
+    "targetIdentity": {
+      "url": "https://www.female.com.au/inception-dvd-interview-part2.htm",
+      "claim": "FILM|2010|인셉션 · 크리스토퍼 놀런"
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 541,
+    "source": "FILM|2018|치하야후루 무스비",
+    "sourceId": "tmdb:movie:485114",
+    "oldTarget": "ANIME|1995|공각기동대",
+    "oldTargetId": "fallback:anime:ghost-in-the-shell",
+    "target": "FILM|2014|위플래쉬",
+    "targetId": "tmdb:movie:244786",
+    "visualA": {
+      "text": "《무스비》의 결승전은 치하야와 이오리가 패를 가져가는 순서를 감정 고조에 맞게 재배열했다. 편집 뒤 서로 맞지 않게 된 바닥의 패 수는 합성으로 바로잡았다.",
+      "url": "https://videosalon.jp/report/editor_real_hogaki1/",
+      "label": "Video Salon · 편집자 호가키 준노스케 인터뷰",
+      "anchor": "三作目『結び』の決勝戦"
+    },
+    "visualB": {
+      "text": "마지막 연주의 스틱 클로즈업은 느려졌다 빨라진다. 음악은 늘이거나 줄이지 않고, 화면에서 프레임을 골라 빼 타격마다 맞췄다.",
+      "url": "https://emanuellevy.com/review/whiplash-what-inspired-the-editing-french-connection-the-wild-bunch/",
+      "label": "톰 크로스 편집자 · 장편 피날레 제작 인터뷰",
+      "anchor": "manually, for every drum hit"
+    },
+    "bridge": "결승의 손과 피날레의 스틱은 실제 동작을 그대로 재생한 것이 아니다. 한쪽은 패를 뽑는 순서를 바꾸고, 다른 쪽은 드럼을 치는 순간을 한 프레임씩 다시 맞춘다.",
+    "sourceIdentity": {
+      "url": "https://videosalon.jp/report/editor_real_hogaki1/",
+      "claim": "FILM|2018|치하야후루 무스비 · 코이즈미 노리히로"
+    },
+    "targetIdentity": {
+      "url": "https://emanuellevy.com/review/whiplash-what-inspired-the-editing-french-connection-the-wild-bunch/",
+      "claim": "FILM|2014|위플래쉬 · 데이미언 셔젤"
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 551,
+    "source": "FILM|1988|미시시피 버닝",
+    "sourceId": "tmdb:movie:1632",
+    "oldTarget": "BOOK|1985|시녀 이야기",
+    "oldTargetId": "catalog:book:시녀이야기:series",
+    "target": "FILM|2015|스포트라이트",
+    "targetId": "tmdb:movie:314365",
+    "visualA": {
+      "text": "앨런 파커는 1960년대의 사진을 참고해 촬영용 촉토 마을을 처음부터 지었다. 새로 마련한 배경이 오랫동안 그곳에 있던 동네처럼 보이게 한 것이다.",
+      "url": "https://www.alanparker.com/film/mississippi-burning/making",
+      "label": "앨런 파커 감독 공식 제작 일지 · 4월 16일",
+      "anchor": "built the Choctaw Indian Village from scratch"
+    },
+    "visualB": {
+      "text": "스티브 카터는 토론토의 옛 창고 안에 2001년 보스턴 글로브 편집국의 배치와 쓰레기통까지 재현했다. 실제 보스턴 계단에서 재현된 복도로 연결한 숏도 있다.",
+      "url": "https://www.bostonglobe.com/arts/movies/2017/06/15/spotlight-director-globe-building-was-one-movie-stars/Jv65VEOpK6lTkmCi2bDNpL/story.html",
+      "label": "The Boston Globe · 톰 매카시 감독 회고",
+      "anchor": "set hallway in Toronto"
+    },
+    "bridge": "실제 사건을 다루는 영화라도 관객이 본 장소가 곧 원래 장소는 아니다. 하나는 옛 사진에서 마을 전체를, 다른 하나는 복도 한 굽이를 기준으로 사라진 편집국을 복원한다.",
+    "sourceIdentity": {
+      "url": "https://alanparker.com/film/mississippi-burning/",
+      "claim": "FILM|1988|미시시피 버닝 · 앨런 파커"
+    },
+    "targetIdentity": {
+      "url": "https://www.bostonglobe.com/arts/movies/2017/06/15/spotlight-director-globe-building-was-one-movie-stars/Jv65VEOpK6lTkmCi2bDNpL/story.html",
+      "claim": "FILM|2015|스포트라이트 · 톰 매카시"
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 554,
+    "source": "FILM|2014|매직 인 더 문라이트",
+    "sourceId": "tmdb:movie:229297",
+    "oldTarget": "FILM|2013|위대한 개츠비",
+    "oldTargetId": "tmdb:movie:64682",
+    "target": "FILM|2015|캐롤",
+    "targetId": "tmdb:movie:258480",
+    "visualA": {
+      "text": "다리우스 콘지는 자크 앙리 라르티그의 사진을 참고해 1970년대 시네마스코프 렌즈와 필름을 쓰고 대비를 낮춰 남프랑스의 햇빛을 부드럽게 했다.",
+      "url": "https://emanuellevy.com/review/magic-in-the-moonlight-locations-and-visual-style/",
+      "label": "다리우스 콘지 촬영감독 · 작품 제작 해설",
+      "anchor": "old Cinemascope lenses from the seventies"
+    },
+    "visualB": {
+      "text": "에드 래크먼은 옛 엑타크롬의 색과 솔 라이터가 유리와 창문을 통과해 거리를 찍은 방식을 참고했다. 1950년대 화면을 투명한 쇼윈도처럼만 보이게 하지는 않았다.",
+      "url": "https://www.awardsdaily.com/2015/12/03/interview-edward-lachman-on-crafting-carol/",
+      "label": "Awards Daily · 에드 래크먼 촬영감독 인터뷰",
+      "anchor": "Saul Leiter"
+    },
+    "bridge": "두 촬영감독은 시대를 흉내 낼 의상보다 그 시대를 보던 사진가의 시선을 빌린다. 하나는 렌즈의 대비를 누그러뜨리고, 하나는 창유리를 인물과 관객 사이에 남긴다.",
+    "sourceIdentity": {
+      "url": "https://emanuellevy.com/review/magic-in-the-moonlight-locations-and-visual-style/",
+      "claim": "FILM|2014|매직 인 더 문라이트 · 우디 앨런"
+    },
+    "targetIdentity": {
+      "url": "https://www.awardsdaily.com/2015/12/03/interview-edward-lachman-on-crafting-carol/",
+      "claim": "FILM|2015|캐롤 · 토드 헤인스"
+    },
+    "status": "source-checked"
+  }
+]
