@@ -1,0 +1,75 @@
+[
+  {
+    "id": "6497a7d8bcca7952a010",
+    "seed": "evangelion",
+    "source": "ANIME|1995|신세기 에반게리온",
+    "sourceCreator": "안노 히데아키",
+    "sourceIds": [
+      "evangelion"
+    ],
+    "target": "ANIME|2003|텍스놀라이즈",
+    "targetCreator": "하마사키 히로시",
+    "targetIds": [
+      "catalog:anime:텍스놀라이즈:2003"
+    ],
+    "mode": "discovery",
+    "reason": "〈신세기 에반게리온〉 20화에서 초호기와 하나가 된 신지를 NERV가 회수하려 한다. 〈텍스놀라이즈〉 3화에서는 가족의 기억을 떠올리다 실험실에서 깨어난 이치세 앞에서 닥이 새 의수와 의족을 준비한다. 거대 병기에서 자기 몸으로 돌아오는 문제를, 반대로 기술을 자기 몸에 들이려는 남자의 이야기로 뒤집어 볼 만하다.",
+    "citations": [
+      {
+        "edition": "ANIME|1995|신세기 에반게리온",
+        "source": "https://play.google.com/store/tv/show/NEON_GENESIS_EVANGELION?cdid=tvseason-yZO942nO5PE.P&gdid=tvepisode-mJenGZhHQnY.P&hl=en_GB&id=NIx85FAbFr4.P",
+        "label": "정식 유통 20화",
+        "anchor": "20화: 초호기와 융합한 신지를 NERV가 회수하려 함",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2003|텍스놀라이즈",
+        "source": "https://www.b-ch.com/titles/6111/003",
+        "label": "반다이 채널 3화",
+        "anchor": "2003년 TV 3화: 랩에서 깨어난 이치세 앞에서 닥이 새 의수와 의족을 조정·준비함. 수술 완료는 4화.",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ],
+    "priorId": "3c4f2b6e1e9b158046a6"
+  },
+  {
+    "id": "b2e1ed3e092b20f7fb33",
+    "seed": "evangelion",
+    "source": "ANIME|1995|신세기 에반게리온",
+    "sourceCreator": "안노 히데아키",
+    "sourceIds": [
+      "evangelion"
+    ],
+    "target": "BOOK|2005|나를 보내지 마",
+    "targetCreator": "가즈오 이시구로",
+    "targetIds": [
+      "catalog:book:나를보내지마:2005",
+      "catalog:book:나를보내지마:series",
+      "fallback:book:never-let-me-go",
+      "googlebooks:CAFDEAAAQBAJ"
+    ],
+    "mode": "idea",
+    "reason": "〈신세기 에반게리온〉 17~18화에서 겐도는 3호기 조종사를 정하도록 지시하고 신지는 누가 그 기체에 타는지 알지 못한다. 〈나를 보내지 마〉에서는 헤일셤의 미스 에밀리가 아이들을 보호한다는 이유로 진실을 숨겼다고 설명한다. 하나는 전투 조직의 정보 격차, 다른 하나는 보호를 내세운 교육기관의 은폐다. 어른이 관리하는 세계에서 아이가 자기 삶의 위험과 미래를 어디까지 알 권리가 있는지 묻게 한다.",
+    "citations": [
+      {
+        "edition": "ANIME|1995|신세기 에반게리온",
+        "source": "https://play.google.com/store/tv/show/NEON_GENESIS_EVANGELION?cdid=tvseason-yZO942nO5PE.P&gdid=tvepisode-mJenGZhHQnY.P&hl=en_GB&id=NIx85FAbFr4.P",
+        "label": "정식 유통 17~18화",
+        "anchor": "겐도의 조종사 선정 지시, 신지가 3호기 조종사를 모르는 상황",
+        "facet": "idea",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|2005|나를 보내지 마",
+        "source": "https://www.penguinrandomhouse.com/books/85609/never-let-me-go-by-kazuo-ishiguro/readers-guide",
+        "label": "Penguin Random House 소설 독서가이드",
+        "anchor": "Miss Emily가 아이들을 보호하고자 진실을 감춘 일을 변론; 출판사 질문 8, 12 인접",
+        "facet": "idea",
+        "kind": "observed"
+      }
+    ],
+    "priorId": "9f975fbf4011d7cab4da"
+  }
+]

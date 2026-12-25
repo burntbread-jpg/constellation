@@ -1,0 +1,362 @@
+[
+  {
+    "id": "3f88b8b89e53d1cce726",
+    "source": "ANIME|2021|서니 보이",
+    "sourceId": "catalog:anime:서니보이:2021",
+    "sourceCreator": "나츠메 신고",
+    "mode": "deep",
+    "target": "BOOK|1985|시녀 이야기",
+    "targetId": "catalog:book:시녀이야기:series",
+    "targetCreator": "마거릿 애트우드",
+    "reason": "사령관의 집에선 경전이, 표류한 교실에선 표결이 한 사람의 거절을 무효로 만든다.",
+    "sources": []
+  },
+  {
+    "id": "822328e01a35d0e4f6a4",
+    "source": "MANGA|1996|도박묵시록 카이지",
+    "sourceId": "catalog:manga:도박묵시록카이지:series",
+    "sourceCreator": "후쿠모토 노부유키",
+    "mode": "visual",
+    "target": "FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+    "targetId": "catalog:film:에브리씽에브리웨어올앳원스:2022",
+    "targetCreator": "대니얼 콴·대니얼 샤이너트",
+    "reason": "〈도박묵시록 카이지〉: 군중이 술렁이는 소리를 배경 글자로 쓰다가, 아무도 없는 곳에서도 인물의 동요를 보이게 하려고 같은 의성어를 놓았다. 〈에브리씽 에브리웨어 올 앳 원스〉: 협곡에서 두 돌이 움직이지 않는 동안 모녀의 말과 웃음은 목소리가 아니라 화면의 글자로 나타난다. 사람 없는 칸의 ‘술렁…’은 카이지의 불안을 군중 소리처럼 보이게 한다. 바위만 놓인 협곡의 글자는 엄마와 딸이 말하고 웃는 모습을 대신한다. 읽는 소리는 비슷하지만 하나는 의성어, 하나는 대화다.",
+    "sources": [
+      {
+        "edition": "MANGA|1996|도박묵시록 카이지",
+        "source": "https://www.cinematoday.jp/news/N0036518",
+        "label": "후쿠모토 노부유키 인터뷰 · Cinema Today",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+        "source": "https://www.vanityfair.com/hollywood/2023/03/awards-insider-the-making-of-eeaao-rock-world",
+        "label": "다니엘스 감독·촬영감독 인터뷰 · Vanity Fair",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "9cfeafc7f878a63dae7e",
+    "source": "FILM|1974|위대한 개츠비",
+    "sourceId": "tmdb:movie:11034",
+    "sourceCreator": "잭 클레이턴",
+    "mode": "idea",
+    "target": "BOOK|2021|클라라와 태양",
+    "targetId": "fallback:book:klara-and-the-sun",
+    "targetCreator": "가즈오 이시구로",
+    "reason": "개츠비가 만 건너 데이지에게서 돌려받으려는 건 함께 살지 못한 오 년이다. 클라라는 조시가 아픈 날의 걸음걸이까지 기억해 둔다.",
+    "sources": []
+  },
+  {
+    "id": "70fc89665707048f1505",
+    "source": "MANGA|2007|우주형제",
+    "sourceId": "catalog:manga:우주형제:series",
+    "sourceCreator": "코야마 츄야",
+    "mode": "story",
+    "target": "ANIME|1995|신세기 에반게리온",
+    "targetId": "catalog:anime:신세기에반게리온:1995",
+    "targetCreator": "안노 히데아키",
+    "reason": "〈우주형제〉과 〈신세기 에반게리온〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "c71f39b073815c2c0e86",
+    "source": "FILM|2002|스토커",
+    "sourceId": "tmdb:movie:9357",
+    "sourceCreator": "마크 로마넥",
+    "mode": "deep",
+    "target": "BOOK|2022|하녀",
+    "targetId": "openlibrary:/works/OL27729743W",
+    "targetCreator": "프리다 맥파든",
+    "reason": "《스토커》(2002)의 사진 현상원 사이는 요킨 가족의 사진을 오랫동안 보며 자신도 그 일부라고 믿고 집안의 비밀을 발견한다. 《하녀》의 밀리는 윈체스터 집에서 아이를 데려오고 식사를 차리지만 자신의 방에서는 홀로 지내며 고용주의 비밀에 다가간다. 서비스 노동자만 얻는 사적인 정보와 정작 가족의 바깥에 있는 위치가 긴장의 구조를 만든다.",
+    "sources": [
+      {
+        "edition": "FILM|2002|스토커",
+        "source": "https://www.searchlightpictures.com/onehourphoto",
+        "label": "Searchlight One Hour Photo 공식 소개",
+        "facet": "deep",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|2022|하녀",
+        "source": "https://bookouture.com/books/2616/",
+        "label": "Bookouture 2022년 원작 공식 소개",
+        "facet": "deep",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "b5960bcfc7b642f41df9",
+    "source": "BOOK|2024|변신",
+    "sourceId": "googlebooks:wfb-EAAAQBAJ",
+    "sourceCreator": "김남열",
+    "mode": "story",
+    "target": "FILM|1966|퍼소나",
+    "targetId": "tmdb:movie:797",
+    "targetCreator": "잉마르 베리만",
+    "reason": "주변에 맞춰 제 모습을 고치다 거울에서 누구에게 맞추던 중이었는지 잊는다. 엘리사베트는 어떤 표정도 연기가 될까 봐 아예 입을 닫는다.",
+    "sources": []
+  },
+  {
+    "id": "f3196eb4b43adfc81b74",
+    "source": "TV|2010|피아니스트",
+    "sourceId": "tmdb:tv:256839",
+    "sourceCreator": "문준하",
+    "mode": "visual",
+    "target": "FILM|2009|마더",
+    "targetId": "catalog:film:마더:2009",
+    "targetCreator": "봉준호",
+    "reason": "〈피아니스트〉과 〈마더〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "512b3e8dc877ca8c9977",
+    "source": "BOOK|2010|The girl who fell from the sky",
+    "sourceId": "openlibrary:/works/OL13839077W",
+    "sourceCreator": "Heidi W. Durrow",
+    "mode": "deep",
+    "target": "FILM|2022|애프터썬",
+    "targetId": "catalog:film:애프터썬:2022",
+    "targetCreator": "샬롯 웰스",
+    "reason": "할머니 집에 자리가 마련돼 있어도 소녀가 불리고 싶은 이름까지 마련돼 있진 않다. 어른이 된 소피는 휴가 영상에서 자기를 찍던 아버지 쪽으로 카메라를 돌리고 싶다.",
+    "sources": []
+  },
+  {
+    "id": "746e2ddf5cc8b112375a",
+    "source": "FILM|2002|문라이트",
+    "sourceId": "tmdb:movie:69530",
+    "sourceCreator": "Paula van der Oest",
+    "mode": "discovery",
+    "target": "MANGA|2000|NANA",
+    "targetId": "catalog:manga:nana:series",
+    "targetCreator": "야자와 아이",
+    "reason": "연결 적합성은 미검증이에요. 기존 새롭게 발견할 구체적인 지점 출처 조사에서 찾은 비교용 단서입니다.\n〈문라이트〉 한 소녀가 창고에서 자신과 비슷한 나이의 부상당한 아프가니스탄 소년을 발견하면서 자신의 일상이 달라진다.\n〈NANA〉 고마츠 나나는 연애의 어려움을 뒤로하고 도쿄로 향하며, 오사키 나나는 록 음악가의 꿈을 따라 같은 도시로 가 두 사람이 친구가 된다.",
+    "sources": [
+      {
+        "edition": "FILM|2002|문라이트",
+        "source": "https://www.filmfestival.nl/en/film/moonlight-2",
+        "label": "네덜란드 영화제 아카이브",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "MANGA|2000|NANA",
+        "source": "https://www.viz.com/nana",
+        "label": "공식 출판사·배급사·제작사 작품 안내",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "94b4ad53ff3402c6d692",
+    "source": "FILM|1983|엔드게임",
+    "sourceId": "tmdb:movie:28850",
+    "sourceCreator": "Joe D'Amato",
+    "mode": "mood",
+    "target": "BOOK|1954|파리대왕",
+    "targetId": "catalog:book:파리대왕:series",
+    "targetCreator": "윌리엄 골딩",
+    "reason": "사냥 경기에서 살아남으려는 선수가 도망칠 방향보다 함께 달릴 편부터 고른다. 섬의 아이들은 구조 신호를 올릴 불과 저녁 사냥 사이에 일손을 나눠야 한다.",
+    "sources": []
+  },
+  {
+    "id": "70529f8c90f9320a7399",
+    "source": "MANGA|2007|3월의 라이온",
+    "sourceId": "catalog:manga:3월의라이온:series",
+    "sourceCreator": "우미노 치카",
+    "mode": "mood",
+    "target": "ANIME|2012|늑대아이",
+    "targetId": "anilist:12355",
+    "targetCreator": "호소다 마모루",
+    "reason": "《3월의 라이온》에서 가족을 잃어 홀로 살아가는 레이는 가와모토 자매들과 어울리며 잊고 지낸 일상의 온기를 조금씩 회복한다. 《늑대아이》의 하나는 남편의 죽음 뒤 어린 아메와 유키를 기르려고 시골의 낡은 집으로 옮긴다. 상실 이후 가족의 새로운 모습이 만들어지는 과정에서 거창한 위로보다 매일의 집과 돌봄에서 느끼는 온기가 닮았다.",
+    "sources": [
+      {
+        "edition": "MANGA|2007|3월의 라이온",
+        "source": "https://3lion.younganimal.com/story.html",
+        "label": "공식 출판사·배급사 작품 안내",
+        "facet": "mood",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2012|늑대아이",
+        "source": "https://gkids.com/films/wolf-children/",
+        "label": "공식 출판사·배급사·제작사 작품 안내",
+        "facet": "mood",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "0624dfd9e4bee6950b86",
+    "source": "BOOK|1999|현대시학의두구도",
+    "sourceId": "googlebooks:r40UAQAAMAAJ",
+    "sourceCreator": "이은정",
+    "mode": "mood",
+    "target": "FILM|2004|이터널 선샤인",
+    "targetId": "fallback:film:eternal-sunshine",
+    "targetCreator": "미셸 공드리",
+    "reason": "〈현대시학의두구도〉과 〈이터널 선샤인〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "711edad1e4cd2f5ca818",
+    "source": "BOOK|1898|나사의 회전",
+    "sourceId": "catalog:book:나사의회전:series",
+    "sourceCreator": "헨리 제임스",
+    "mode": "idea",
+    "target": "FILM|2009|마더",
+    "targetId": "catalog:film:마더:2009",
+    "targetCreator": "봉준호",
+    "reason": "《나사의 회전》의 가정교사는 돌보는 아이들을 지키려는 마음으로 저택의 이상한 방문자를 해석하지만 그 관찰이 무엇을 뜻하는지 확신하기 어렵다. 《마더》(2009)의 어머니는 도준의 유죄를 받아들일 수 없어 직접 사건을 조사하고 자신이 원하지 않았던 진실에 가까워진다. 아이가 안전하기를 바라는 진심과 관찰한 증거를 객관적으로 판단할 의무가 충돌하는 순간을 공유한다.",
+    "sources": [
+      {
+        "edition": "BOOK|1898|나사의 회전",
+        "source": "https://www.gutenberg.org/cache/epub/209/pg209-images.html",
+        "label": "Project Gutenberg 원문",
+        "facet": "idea",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2009|마더",
+        "source": "https://www.magpictures.com/mother/home/",
+        "label": "Magnolia Pictures 2009년판 공식 배급 자료",
+        "facet": "idea",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "0457b21bbd659275f5bb",
+    "source": "TV|2025|아마데우스",
+    "sourceId": "tmdb:tv:246864",
+    "sourceCreator": "줄리안 파리노·Alice Seabright",
+    "mode": "discovery",
+    "target": "FILM|1972|대부",
+    "targetId": "catalog:film:대부:1972",
+    "targetCreator": "프랜시스 포드 코폴라",
+    "reason": "모차르트가 빈의 궁정에 바라는 건 찬사보다 봉급이 딸린 자리다. 마이클이 아버지를 지키려 한 발 다가서자 피하고 싶던 후계자 자리도 한 발 가까워진다.",
+    "sources": []
+  },
+  {
+    "id": "345f9e353f66bcdfa33f",
+    "source": "ANIME|2008|강철의 라인배럴",
+    "sourceId": "tmdb:tv:36248",
+    "sourceCreator": "히다카 마사미츠",
+    "mode": "idea",
+    "target": "ANIME|2016|모브 사이코 100",
+    "targetId": "catalog:anime:모브사이코100:2016",
+    "targetCreator": "타치카와 유즈루",
+    "reason": "《강철의 라인배럴》의 코이치는 정의를 동경하던 무력한 소년이었으나 거대 로봇을 얻고 지켜야 할 사람이 생긴다. 《모브 사이코 100》에서는 강한 초능력을 지닌 모브가 오히려 평범하게 살기 위해 힘을 억누른다. 힘을 얻어 정의를 실현하려는 소년과 힘을 되도록 사용하지 않으려는 소년을 통해 능력과 책임의 관계를 대비할 수 있다.",
+    "sources": [
+      {
+        "edition": "ANIME|2008|강철의 라인배럴",
+        "source": "https://www.gonzo.co.jp/works/kurogane/index.html",
+        "label": "GONZO 공식 작품 안내",
+        "facet": "idea",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2016|모브 사이코 100",
+        "source": "https://www.b-ch.com/titles/5242/",
+        "label": "반다이 채널 공식 2016년판 소개",
+        "facet": "idea",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "622ec95b42c3f89920d5",
+    "source": "BOOK|1969|어둠의 왼손",
+    "sourceId": "googlebooks:r1_PEAAAQBAJ",
+    "sourceCreator": "어슐러 K. 르 귄",
+    "mode": "visual",
+    "target": "MANGA|1998|배가본드",
+    "targetId": "catalog:manga:배가본드:series",
+    "targetCreator": "이노우에 다케히코",
+    "reason": "〈어둠의 왼손〉과 〈배가본드〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "49f2f54c0f5b0b366334",
+    "source": "MANGA|2008|바쿠만",
+    "sourceId": "catalog:manga:바쿠만:series",
+    "sourceCreator": "오바 츠구미 · 오바타 타케시",
+    "mode": "visual",
+    "target": "ANIME|2025|극장판 도라에몽: 진구의 그림이야기",
+    "targetId": "tmdb:movie:1372489",
+    "targetCreator": "테라모토 유키요",
+    "reason": "〈바쿠만〉: 오바타는 작중 만화의 개성이 유독 다르면 《Otter No. 11》처럼 어울리는 그림체를 지닌 다른 작가에게 맡긴다고 설명한다. 〈극장판 도라에몽: 진구의 그림이야기〉: 인물이 처음 들어가는 그림에는 두꺼운 유화 물감을 바른 흔적을 살리고, 이후에는 그림마다 다른 붓의 터치를 주었다. 작품 속 작품에 들어갔다는 사실을 테두리보다 먼저 손끝이 알려 줍니다. 《바쿠만》은 가상의 만화에 다른 작가의 손맛을 빌리고, 극장판 도라에몽은 그림을 옮겨갈 때마다 배경의 붓결부터 바꿉니다.",
+    "sources": [
+      {
+        "edition": "MANGA|2008|바쿠만",
+        "source": "https://www.viz.com/blog/posts/interview-takeshi-obata-651",
+        "label": "VIZ · 오바타 다케시 작가 인터뷰",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2025|극장판 도라에몽: 진구의 그림이야기",
+        "source": "https://en.mantan-web.jp/e_article/20250228dog00m200074000c.html",
+        "label": "MANTANWEB · 데라모토 유키요 감독 인터뷰",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "2f159a0ddb52295ef982",
+    "source": "ANIME|2015|극장판 진격의 거인: 자유의 날개",
+    "sourceId": "tmdb:movie:330081",
+    "sourceCreator": "아라키 테츠로",
+    "mode": "visual",
+    "target": "BOOK|1866|죄와 벌",
+    "targetId": "catalog:book:죄와벌:series",
+    "targetCreator": "표도르 도스토옙스키",
+    "reason": "〈극장판 진격의 거인: 자유의 날개〉과 〈죄와 벌〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "21d5d28e858bebd44504",
+    "source": "BOOK|2024|우주의 알",
+    "sourceId": "googlebooks:GcMCEQAAQBAJ",
+    "sourceCreator": "테스 건티",
+    "mode": "mood",
+    "target": "FILM|2018|어느 가족",
+    "targetId": "catalog:film:어느가족:2018",
+    "targetCreator": "고레에다 히로카즈",
+    "reason": "《우주의 알》은 자동차 산업이 떠난 마을의 낡은 아파트에서 보호시설을 나온 네 청소년이 살아가는 모습을 그린다. 《어느 가족》에서는 좀도둑질로 생계를 이어 가는 가난한 가족이 추위에 떨던 아이를 받아들인다. 제도 밖의 불안정한 공동생활 속에서 친밀함과 안전을 찾아야 하는 두 작품의 서늘한 다정함이 닮았다.",
+    "sources": [
+      {
+        "edition": "BOOK|2024|우주의 알",
+        "source": "https://www.penguinrandomhouse.com/books/705719/the-rabbit-hutch-by-tess-gunty/",
+        "label": "펭귄 랜덤하우스 공식 소개",
+        "facet": "mood",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2018|어느 가족",
+        "source": "https://www.fujitv.com/movie/shoplifters/",
+        "label": "후지TV 공식 작품 안내",
+        "facet": "mood",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "189d4215c6b01e7a3773",
+    "source": "BOOK|2020|우리 안의 실크로드",
+    "sourceId": "googlebooks:x5_9DwAAQBAJ",
+    "sourceCreator": "정수일",
+    "mode": "idea",
+    "target": "FILM|2022|애프터썬",
+    "targetId": "catalog:film:애프터썬:2022",
+    "targetCreator": "샬롯 웰스",
+    "reason": "한반도에서 발견한 작은 물건 하나로 교역로의 끝을 더 멀리 옮긴다. 소피는 캠코더에 분명히 찍힌 아버지가 그날 행복했는지 확인할 수 없다.",
+    "sources": []
+  }
+]

@@ -1,0 +1,356 @@
+{
+  "default": {
+    "seeds": 556,
+    "decks": 3336,
+    "totalCards": 10008,
+    "averageUnique": 17.931654676258994,
+    "discoveryNoNew": 3,
+    "repeat": 38,
+    "repeatSameReason": 0,
+    "sourceChecked": 19,
+    "pending": 3520,
+    "rowsExactlyEqual": true,
+    "seedStatesExactlyEqual": true,
+    "rowsSha256": "639d87f9aa1e3e021ef1f0697c75f937c0beb15b13bf4b3af8a37927bcca1e60",
+    "seedStatesSha256": "e1ab1a0bf5e8bfa2811b721330d68e9be8cef2869abe06609b4b616922b5e313",
+    "baselineServerSha": "b4167d99816c4805c6dffb6e4c54661c68a88c0a30e71cca7c89a89f086b6d7a",
+    "finalServerSha": "25c53dbac88f629a8b34879483c8746cc026ee8552b432c3a9ef87bf1d0ec77d"
+  },
+  "preview": {
+    "seeds": 556,
+    "decks": 3336,
+    "totalCards": 6880,
+    "averageUnique": 12.154676258992806,
+    "discoveryNoNew": 4,
+    "repeat": 122,
+    "repeatSameReason": 0,
+    "sourceChecked": 0,
+    "pending": 0,
+    "rowsExactlyEqual": true,
+    "seedStatesExactlyEqual": true,
+    "rowsSha256": "9c01b30de1624674d80c55697c6f07b4e6bb75747ec4deeeeac13056b3abf7f4",
+    "seedStatesSha256": "44c6aa13971815349e7826bb607ba9190ff7a9d38a064004d3ccb2d59a66115e",
+    "baselineServerSha": "48c40d354e50d8a8c375590d562c9075af5f16e6c2e7912af2ed1a9c0edd1c85",
+    "finalServerSha": "25c53dbac88f629a8b34879483c8746cc026ee8552b432c3a9ef87bf1d0ec77d"
+  },
+  "personalization": {
+    "comparisonCount": 108,
+    "sameRanking": 108,
+    "samePublicItem": 86,
+    "sameTrial": 108,
+    "changedOnlyExactVerifiedReasons": 28
+  },
+  "pilot": {
+    "seeds": 3,
+    "slots": 18,
+    "baselineFirstChecked": 0,
+    "frozenFirstReview": {
+      "strict": 16,
+      "partial": 1,
+      "fail": 1
+    },
+    "finalFirstChecked": 17,
+    "finalFirstUnknown": 1,
+    "postActualSeparateStrict": 1,
+    "changesAfterPanel": [
+      {
+        "seed": "parasite",
+        "mode": "discovery",
+        "old": {
+          "reason": "선을 넘지 말라는 집주인과 출신을 잊지 말라는 사회에서 부모는 자식에게 다른 주소를 물려주려 한다.",
+          "status": "편집 가설 · 적합성/출처 미검증"
+        },
+        "new": {
+          "reason": "〈기생충〉과 〈파친코〉 사이의 새롭게 발견할 구체적인 지점은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "status": "탐색 후보 · 근거 미확인"
+        },
+        "sameTarget": true
+      },
+      {
+        "seed": "parasite",
+        "mode": "idea",
+        "old": {
+          "reason": "〈기생충〉에서 기우의 가족은 자기 생계를 확보하기 위해 다른 가난한 운전기사와 가정부의 일자리를 빼앗는다. 〈변신〉의 그레고르는 벌레가 된 아침에도 놓친 출근 열차와 회사부터 걱정하지만, 더 이상 돈을 벌 수 없게 된 뒤 가족의 경제적 짐으로 취급받는다. 생존을 위해 타인을 밀어내는 가족과, 생계를 책임지지 못하게 된 구성원을 밀어내는 가족을 맞대어 인간의 가치가 노동 능력으로 환원되어도 되는지 묻게 한다.",
+          "status": "양쪽 근거 확인"
+        },
+        "new": {
+          "reason": "〈기생충〉에서 기우의 가족은 자기 생계를 확보하기 위해 기존 운전기사와 가정부의 일자리를 빼앗는다. 〈변신〉의 그레고르는 벌레가 된 아침에도 놓친 출근 열차와 회사부터 걱정하지만, 더 이상 돈을 벌 수 없게 된 뒤 가족의 경제적 짐으로 취급받는다. 생존을 위해 타인을 밀어내는 가족과, 생계를 책임지지 못하게 된 구성원을 밀어내는 가족을 맞대어 인간의 가치가 노동 능력으로 환원되어도 되는지 묻게 한다.",
+          "status": "양쪽 근거 확인"
+        },
+        "sameTarget": true
+      }
+    ],
+    "decks": [
+      {
+        "seed": "evangelion",
+        "mode": "discovery",
+        "baseline": [
+          "인간 실격",
+          "로드",
+          "인터스텔라"
+        ],
+        "final": [
+          "텍스놀라이즈",
+          "로드",
+          "인터스텔라"
+        ],
+        "status": "양쪽 근거 확인"
+      },
+      {
+        "seed": "evangelion",
+        "mode": "story",
+        "baseline": [
+          "작은 아씨들",
+          "릴리 슈슈의 모든 것",
+          "슬램덩크"
+        ],
+        "final": [
+          "마법소녀 마도카 마기카",
+          "릴리 슈슈의 모든 것",
+          "잘 자, 푼푼"
+        ],
+        "status": "양쪽 근거 확인"
+      },
+      {
+        "seed": "evangelion",
+        "mode": "mood",
+        "baseline": [
+          "퍼소나",
+          "눈먼 자들의 도시",
+          "멜랑콜리아"
+        ],
+        "final": [
+          "로스트 인 트랜슬레이션",
+          "눈먼 자들의 도시",
+          "멜랑콜리아"
+        ],
+        "status": "양쪽 근거 확인"
+      },
+      {
+        "seed": "evangelion",
+        "mode": "idea",
+        "baseline": [
+          "2001 스페이스 오디세이",
+          "SIGNALIS",
+          "채식주의자"
+        ],
+        "final": [
+          "나를 보내지 마",
+          "퍼소나",
+          "SIGNALIS"
+        ],
+        "status": "양쪽 근거 확인"
+      },
+      {
+        "seed": "evangelion",
+        "mode": "visual",
+        "baseline": [
+          "화양연화",
+          "동경 이야기",
+          "NANA"
+        ],
+        "final": [
+          "타오르는 여인의 초상",
+          "작은 아씨들",
+          "NANA"
+        ],
+        "status": "양쪽 근거 확인"
+      },
+      {
+        "seed": "evangelion",
+        "mode": "deep",
+        "baseline": [
+          "오야스미 푼푼",
+          "데미안",
+          "유년기의 끝"
+        ],
+        "final": [
+          "강철의 연금술사",
+          "데미안",
+          "유년기의 끝"
+        ],
+        "status": "양쪽 근거 확인"
+      },
+      {
+        "seed": "parasite",
+        "mode": "discovery",
+        "baseline": [
+          "하녀",
+          "파친코",
+          "진격의 거인"
+        ],
+        "final": [
+          "파친코",
+          "진격의 거인",
+          "기생수"
+        ],
+        "status": "탐색 후보 · 근거 미확인"
+      },
+      {
+        "seed": "parasite",
+        "mode": "story",
+        "baseline": [
+          "도쿄 갓파더즈",
+          "빌러비드",
+          "로드"
+        ],
+        "final": [
+          "하녀",
+          "빌러비드",
+          "로드"
+        ],
+        "status": "양쪽 근거 확인"
+      },
+      {
+        "seed": "parasite",
+        "mode": "mood",
+        "baseline": [
+          "제인 에어",
+          "NANA",
+          "나를 보내지 마"
+        ],
+        "final": [
+          "버닝",
+          "제인 에어",
+          "나를 보내지 마"
+        ],
+        "status": "양쪽 근거 확인"
+      },
+      {
+        "seed": "parasite",
+        "mode": "idea",
+        "baseline": [
+          "남아 있는 나날",
+          "신세기 에반게리온",
+          "기생수"
+        ],
+        "final": [
+          "변신",
+          "도쿄 갓파더즈",
+          "남아 있는 나날"
+        ],
+        "status": "양쪽 근거 확인"
+      },
+      {
+        "seed": "parasite",
+        "mode": "visual",
+        "baseline": [
+          "눈먼 자들의 도시",
+          "SIGNALIS",
+          "변신"
+        ],
+        "final": [
+          "중경삼림",
+          "신세기 에반게리온",
+          "NANA"
+        ],
+        "status": "양쪽 근거 확인"
+      },
+      {
+        "seed": "parasite",
+        "mode": "deep",
+        "baseline": [
+          "작은 아씨들",
+          "위대한 개츠비",
+          "센과 치히로의 행방불명"
+        ],
+        "final": [
+          "센과 치히로의 행방불명",
+          "작은 아씨들",
+          "위대한 개츠비"
+        ],
+        "status": "양쪽 근거 확인"
+      },
+      {
+        "seed": "her",
+        "mode": "discovery",
+        "baseline": [
+          "클라라와 태양",
+          "슈타인즈 게이트",
+          "노르웨이의 숲"
+        ],
+        "final": [
+          "클라라와 태양",
+          "슈타인즈 게이트",
+          "노르웨이의 숲"
+        ],
+        "status": "양쪽 근거 확인"
+      },
+      {
+        "seed": "her",
+        "mode": "story",
+        "baseline": [
+          "프랑켄슈타인",
+          "NANA",
+          "센과 치히로의 행방불명"
+        ],
+        "final": [
+          "이터널 선샤인",
+          "오야스미 푼푼",
+          "센과 치히로의 행방불명"
+        ],
+        "status": "양쪽 근거 확인"
+      },
+      {
+        "seed": "her",
+        "mode": "mood",
+        "baseline": [
+          "SIGNALIS",
+          "카우보이 비밥",
+          "남아 있는 나날"
+        ],
+        "final": [
+          "남아 있는 나날",
+          "SIGNALIS",
+          "카우보이 비밥"
+        ],
+        "status": "양쪽 근거 확인"
+      },
+      {
+        "seed": "her",
+        "mode": "idea",
+        "baseline": [
+          "공각기동대",
+          "멋진 신세계",
+          "보석의 나라"
+        ],
+        "final": [
+          "공각기동대",
+          "멋진 신세계",
+          "보석의 나라"
+        ],
+        "status": "양쪽 근거 확인"
+      },
+      {
+        "seed": "her",
+        "mode": "visual",
+        "baseline": [
+          "고독한 군중",
+          "텍스놀라이즈",
+          "아키라"
+        ],
+        "final": [
+          "가타카",
+          "고독한 군중",
+          "텍스놀라이즈"
+        ],
+        "status": "양쪽 근거 확인"
+      },
+      {
+        "seed": "her",
+        "mode": "deep",
+        "baseline": [
+          "Serial Experiments Lain",
+          "안드로이드는 전기양의 꿈을 꾸는가?",
+          "사랑의 기술"
+        ],
+        "final": [
+          "안드로이드는 전기양의 꿈을 꾸는가?",
+          "Serial Experiments Lain",
+          "사랑의 기술"
+        ],
+        "status": "양쪽 근거 확인"
+      }
+    ]
+  }
+}

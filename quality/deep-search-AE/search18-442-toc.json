@@ -1,0 +1,144 @@
+{
+  "index": 442,
+  "grade": "partial",
+  "japaneseWorkIdentity": "strict",
+  "koreanEditionEquivalence": "unverified",
+  "providerId": "wikidata:Q18685033",
+  "recommendedOriginalLabel": "1998 일본 원작 단편집 · 이토 준지 공포만화 Collection 10권 (あやつり屋敷)",
+  "japanese": {
+    "title": "伊藤潤二恐怖マンガCollection 10 あやつり屋敷",
+    "author": "伊藤潤二",
+    "publisher": "朝日ソノラマ",
+    "date": "1998-07-15",
+    "isbn10": "4257903228",
+    "isbn13": "9784257903222",
+    "pages": 222,
+    "contentsStatus": "collector-transcribed, not official complete contents",
+    "contents": [
+      "アイスクリームバス",
+      "仲間の家",
+      "煙草会",
+      "中古レコード",
+      "睡魔の部屋",
+      "贈る人",
+      "あやつり屋敷"
+    ],
+    "commentary": "内田春菊"
+  },
+  "korean": {
+    "title": "인형의 집",
+    "author": "이토 준지",
+    "publisher": "시공사",
+    "volume": 8,
+    "isbn13": "9788952702630",
+    "pages": 150,
+    "datePublisher": "1999-08-13",
+    "dateRetailer": "1999-08-31",
+    "contentsStatus": "Exact edition table of contents unavailable; title story confirmed from retailer description, other contents unknown."
+  },
+  "checked": [
+    {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q18685033.json",
+      "anchor": "Provider direct JSON P179 Q116481853, P50 Junji Ito, en/ko title; P31 manga, adjacent series volumes P155/P156."
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q116481853.json",
+      "anchor": "Direct reciprocal series JSON Horror World of Junji Ito, P527 Q18685033 qualifier P1545=10; source reference fan database, corroborated with Japanese bibliographic records."
+    },
+    {
+      "url": "https://www.netoff.co.jp/detail/0000011437/",
+      "anchor": "106–108,132–143: exact original Japanese volume 10 title, author, ISBN 4257903228, Asahi Sonorama, 1998-07-15."
+    },
+    {
+      "url": "https://www.suruga-ya.jp/product/detail/503002791",
+      "anchor": "157,193–196 independently corroborates Japanese title, vol10, publisher, author, date."
+    },
+    {
+      "url": "https://kucms.org/wp-content/uploads/2021/08/sagan2021_miyamoto.pdf#page=17",
+      "anchor": "Academic citation line239 confirms 1998 Asahi Sonorama vol10 and one included story 中古レコード pp71–104."
+    },
+    {
+      "url": "https://www.squibbon.net/archives/11104517.html",
+      "anchor": "107–115 collector-transcribed contents of Japanese vol10: seven headings and commentary. Not publisher/library primary source, so full Japanese TOC provisional."
+    },
+    {
+      "url": "https://manga.hamaken.site/en/work/10390",
+      "anchor": "11–37 corroborates exact title, author, publisher, ISBN and 222 pages; links MADB C263663."
+    },
+    {
+      "url": "https://mediaarts-db.artmuseums.go.jp/id/C263663",
+      "anchor": "HTTP 200 JS shell only, no readable official record content; not used as affirmative proof."
+    },
+    {
+      "url": "https://ndlsearch.ndl.go.jp/api/opensearch?isbn=4257903228",
+      "anchor": "HTTP 429, no record retrieved; no bypass."
+    },
+    {
+      "url": "https://sigongsa.com/search/search.php?catecode=04040400&detail_searchword=&old_searchword=&ordertype=bookname&page=119&searchword=",
+      "anchor": "89–94 original Korean publisher confirms distinct vol8, title, author, 1999-08-13 but no contents, page count placeholder 0."
+    },
+    {
+      "url": "https://www.yes24.com/product/goods/66526",
+      "anchor": "682–697 exact Korean ISBN 9788952702630, 150p, Aug31, description confirms title story but no TOC."
+    },
+    {
+      "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=214188",
+      "anchor": "731–736,790 corroborates 150p, ISBN, Korean vol8, no TOC."
+    },
+    {
+      "url": "https://www.nl.go.kr/NL/contents/search.do?kwd=9788952702630",
+      "anchor": "HTTP 200 explicit no search results by ISBN13."
+    }
+  ],
+  "rationale": "Original Japanese collection identity is exact enough for a separately labeled work-level Japanese vol10 entry; explicit reciprocal Wikidata membership and matching physical Japanese bibliographic retailers with academic citation show Q18685033 is the volume, not title story alone. Korean exact 1999 vol8 title and ISBN corroborated, but no Korean contents table or publication statement proving all seven stories match original volume. 150 vs 222 pages and different numbering further counsel against equating full coverage. No cover or Korean edition equivalence approved.",
+  "correctedOriginalLabelProof": {
+    "index": 442,
+    "grade": "strict",
+    "edition": "MANGA|null|인형의 집",
+    "desiredId": "wikidata:Q18685033",
+    "verifiedId": "wikidata:Q18685033",
+    "editionLabel": "일본 원판 10권 · 1998년 출판 · 한국 8권 대응 미확인",
+    "aliases": [
+      "伊藤潤二恐怖マンガCollection あやつり屋敷(10)"
+    ],
+    "posterVerified": false,
+    "posterUrl": null,
+    "noVerifiedCover": true,
+    "status": "verified",
+    "claims": [
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q18685033.json",
+        "label": "Exact Wikidata provider entity",
+        "anchor": "HTTP 200 raw JSON: Q18685033 manga, English House of the Marionettes and Korean 인형의 집, P50 Q744237 Junji Ito, P179 Q116481853 series."
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q116481853.json",
+        "label": "Reciprocal Wikidata collection series",
+        "anchor": "HTTP 200 JSON, Horror World of Junji Ito, P527 Q18685033 explicitly qualified P1545=10. The source is series membership, not a standalone chapter."
+      },
+      {
+        "url": "https://www.netoff.co.jp/detail/0000011437/",
+        "label": "Japanese first-edition physical book bibliographic listing",
+        "anchor": "Lines106–108,132–143 identify 伊藤潤二恐怖マンガコレクション(10)－あやつり屋敷－, 伊藤潤二, 朝日ソノラマ, ISBN4257903228, 1998-07-15."
+      },
+      {
+        "url": "https://www.suruga-ya.jp/product/detail/503002791",
+        "label": "Independent Japanese physical book bibliographic listing",
+        "anchor": "Lines157,193–196 exact title 伊藤潤二恐怖マンガCollection あやつり屋敷(10), 伊藤潤二, 朝日ソノラマ, 1998-07-15."
+      },
+      {
+        "url": "https://kucms.org/wp-content/uploads/2021/08/sagan2021_miyamoto.pdf#page=17",
+        "label": "Academic research citation to original collection",
+        "anchor": "Line239 cites 伊藤潤二恐怖マンガ COLLECTION ⑩あやつり屋敷, 朝日ソノラマ 1998, 中古レコード pp71–104, confirming original collection includes another story besides title chapter."
+      }
+    ],
+    "checked": [
+      "https://www.wikidata.org/wiki/Special:EntityData/Q18685033.json",
+      "https://www.wikidata.org/wiki/Special:EntityData/Q116481853.json",
+      "https://www.netoff.co.jp/detail/0000011437/",
+      "https://www.suruga-ya.jp/product/detail/503002791",
+      "https://kucms.org/wp-content/uploads/2021/08/sagan2021_miyamoto.pdf#page=17"
+    ],
+    "rationale": "Strict for original Japanese collection identity ONLY: exact provider Q p179 affiliation and reciprocal p527 numbered 10 distinguish volume from title chapter; two independent Japanese bookseller records corroborate original Japanese title, mangaka, publisher, publication date and one ISBN; academic citation confirms another included work in original numbered collection. Frozen title/ID/null year preserved; label explicitly disclaims Korean volume mapping and no cover or standalone chapter alias approved."
+  }
+}

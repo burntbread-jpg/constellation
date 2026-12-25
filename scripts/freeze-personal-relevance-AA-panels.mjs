@@ -1,0 +1,12 @@
+import fs from 'node:fs';import {createHash} from 'node:crypto';
+const q='quality/personal-relevance-AA/',read=f=>JSON.parse(fs.readFileSync(f)),sha=v=>createHash('sha256').update(v).digest('hex'),plan=read(q+'profile-plan.json'),a=read('/tmp/AA-baseline.json'),b=read('/tmp/AA-candidate.json'),idx=j=>new Map(j.rows.map(r=>[r.profileId+'|'+r.mode+'|'+r.state,r])),aa=idx(a),bb=idx(b),rows=new Map(),mapping=[];
+function add(p,d,c,kind,condition){const row={profileId:p.id,seed:d.seed,seedId:d.seedId,mode:d.mode,preference:p.lens,saved:p.saved.map(s=>({edition:s.edition,creator:s.creator})),target:c?.edition||null,targetId:c?.id||null,targetCreator:c?.creator||null,reason:c?.reason||null,citations:c?.citations||[]};const rid=sha(JSON.stringify(row)).slice(0,20);rows.set(rid,{id:rid,...row});mapping.push({id:rid,profileId:p.id,mode:d.mode,kind,condition,first:d.items[0]?.id===c?.id});}
+for(const p of plan){for(const [condition,d] of [['neutral',aa.get(p.id+'|'+p.mode+'|neutral')],['baseline-liked',aa.get(p.id+'|'+p.mode+'|liked')],['candidate-liked',bb.get(p.id+'|'+p.mode+'|liked')]])add(p,d,d.items[0],'focus-first',condition);
+ for(const mode of ['discovery','story','mood','idea','visual','deep']){const x=aa.get(p.id+'|'+mode+'|liked'),y=bb.get(p.id+'|'+mode+'|liked');const xid=x.items.map(c=>c.id),yid=y.items.map(c=>c.id);if(JSON.stringify(xid)===JSON.stringify(yid))continue;
+  if(xid[0]!==yid[0]){add(p,x,x.items[0],'changed-first','baseline-liked');add(p,y,y.items[0],'changed-first','candidate-liked');}
+  for(const c of x.items.filter(z=>!yid.includes(z.id)))add(p,x,c,'changed-membership','baseline-liked');
+  for(const c of y.items.filter(z=>!xid.includes(z.id)))add(p,y,c,'changed-membership','candidate-liked');
+ }
+}
+const sorted=[...rows.values()].sort((a,b)=>sha('AA-audit-v1|'+a.id).localeCompare(sha('AA-audit-v1|'+b.id))),n=Math.ceil(sorted.length/20);for(let i=0;i<n;i++){const file=q+'panel-'+(i+1)+'.json';fs.writeFileSync(file,JSON.stringify(sorted.slice(i*20,(i+1)*20),null,2)+'\n');console.log(file,sorted.slice(i*20,(i+1)*20).length,sha(fs.readFileSync(file)));}
+fs.writeFileSync(q+'blind-mapping.json',JSON.stringify({baselineSha:sha(fs.readFileSync('/tmp/AA-baseline.json')),candidateSha:sha(fs.readFileSync('/tmp/AA-candidate.json')),planSha:sha(fs.readFileSync(q+'profile-plan.json')),mapping},null,2)+'\n');console.log('unique panel',rows.size,'mapped',mapping.length,'panels',n);

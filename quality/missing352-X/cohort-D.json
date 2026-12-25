@@ -1,0 +1,3354 @@
+[
+  {
+    "index": 133,
+    "edition": "ANIME|2008|PERSONA -trinity soul-",
+    "id": "anilist:3366",
+    "title": "PERSONA -trinity soul-",
+    "year": 2008,
+    "mediaType": "ANIME",
+    "creator": "마츠모토 준",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "story": {
+        "text": "신과 준은 경찰서장이 된 큰형 료와 십 년 만에 재회하고, 의문의 학생 사망 사건에 휘말린 신은 페르소나라는 존재를 깨운다.",
+        "kind": "observed",
+        "axis": "family-mystery",
+        "source": {
+          "url": "https://www.aniplex.co.jp/lineup/persona/",
+          "label": "공식 출판사·배급사 작품 안내",
+          "anchor": "카나자토 신과 준이 경찰서장인 큰형 료를 십 년 만에 만나며 신에게 페르소나가 깨어남"
+        }
+      },
+      "mood": {
+        "text": "오랜 기간 떨어져 지낸 형제의 재회가 미스터리한 사건에 겹쳐지면서 반가움보다 불안한 거리감이 두드러진다.",
+        "kind": "inference",
+        "axis": "estranged-family",
+        "source": {
+          "url": "https://www.aniplex.co.jp/lineup/persona/",
+          "label": "공식 출판사·배급사 작품 안내",
+          "anchor": "카나자토 신과 준이 경찰서장인 큰형 료를 십 년 만에 만나며 신에게 페르소나가 깨어남"
+        }
+      },
+      "idea": {
+        "text": "오랫동안 떨어졌던 가족에게 다시 다가가려는 마음과 그 가족을 둘러싼 비밀을 파헤쳐야 하는 필요가 충돌하면 어떻게 해야 할까?",
+        "kind": "inference",
+        "axis": "family-vs-secret",
+        "source": {
+          "url": "https://www.aniplex.co.jp/lineup/persona/",
+          "label": "공식 출판사·배급사 작품 안내",
+          "anchor": "카나자토 신과 준이 경찰서장인 큰형 료를 십 년 만에 만나며 신에게 페르소나가 깨어남"
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "BOOK|1847|제인 에어",
+        "FILM|2001|릴리 슈슈의 모든 것",
+        "MANGA|1999|20세기 소년"
+      ],
+      "story": [
+        "FILM|2018|버닝",
+        "BOOK|1987|빌러비드",
+        "FILM|1953|동경 이야기"
+      ],
+      "mood": [
+        "FILM|2019|어스",
+        "FILM|1966|퍼소나",
+        "BOOK|1995|눈먼 자들의 도시"
+      ],
+      "idea": [
+        "FILM|2019|기생충",
+        "GAME|2022|SIGNALIS",
+        "BOOK|1989|남아 있는 나날"
+      ],
+      "visual": [
+        "FILM|2006|판의 미로",
+        "MANGA|2000|NANA",
+        "BOOK|2007|채식주의자"
+      ],
+      "discovery": [
+        "MANGA|2007|오야스미 푼푼",
+        "BOOK|1915|변신",
+        "FILM|2001|멀홀랜드 드라이브"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 210,
+    "edition": "ANIME|1987|작은 아씨들",
+    "id": "tmdb:tv:21618",
+    "title": "작은 아씨들",
+    "year": 1987,
+    "mediaType": "ANIME",
+    "creator": "쿠로카와 후미오",
+    "providerId": "anilist:2548",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "story": {
+        "text": "아버지가 군복무 중인 마치 가족 네 자매와 어머니는 전쟁 때문에 집을 잃고 친척에게 의지해 이사하며 새로운 이웃을 만난다.",
+        "kind": "observed",
+        "axis": "family-reconstruction",
+        "source": {
+          "url": "https://www.nippon-animation.co.jp/work/1511/",
+          "label": "공식 출판사·배급사 작품 안내",
+          "anchor": "1987 TV판, 남북전쟁으로 집을 잃고 이사하는 마치 가족, 이웃과의 교류"
+        }
+      },
+      "mood": {
+        "text": "집을 잃고도 새집에서 소박하고 즐거운 생활을 함께 만들어 가는 가족의 모습에 상실을 견디게 하는 온기가 있다.",
+        "kind": "inference",
+        "axis": "domestic-resilience",
+        "source": {
+          "url": "https://www.nippon-animation.co.jp/work/1511/",
+          "label": "공식 출판사·배급사 작품 안내",
+          "anchor": "1987 TV판, 남북전쟁으로 집을 잃고 이사하는 마치 가족, 이웃과의 교류"
+        }
+      },
+      "idea": {
+        "text": "가족이 함께 어려움을 견뎌 내는 일과 각자 자신의 미래를 찾아 떠나는 일이 어떻게 조화를 이룰 수 있을까?",
+        "kind": "inference",
+        "axis": "family-vs-independence",
+        "source": {
+          "url": "https://www.nippon-animation.co.jp/work/1511/",
+          "label": "공식 출판사·배급사 작품 안내",
+          "anchor": "1987 TV판, 남북전쟁으로 집을 잃고 이사하는 마치 가족, 이웃과의 교류"
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "FILM|2019|기생충",
+        "BOOK|1967|백년의 고독",
+        "FILM|2014|인터스텔라"
+      ],
+      "story": [
+        "BOOK|1987|빌러비드",
+        "FILM|2018|어느 가족",
+        "FILM|2022|에브리씽 에브리웨어 올 앳 원스"
+      ],
+      "mood": [
+        "BOOK|1847|제인 에어",
+        "FILM|1953|동경 이야기",
+        "MANGA|1999|20세기 소년"
+      ],
+      "idea": [
+        "BOOK|1981|한밤의 아이들",
+        "BOOK|2017|파친코",
+        "FILM|2011|트리 오브 라이프"
+      ],
+      "visual": [
+        "BOOK|1948|설국",
+        "MANGA|2000|NANA",
+        "FILM|2006|판의 미로"
+      ],
+      "discovery": [
+        "BOOK|2022|하녀",
+        "MANGA|2005|빈란드 사가",
+        "FILM|2022|애프터썬"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 355,
+    "edition": "ANIME|2003|강철의 연금술사",
+    "id": "tmdb:tv:37863",
+    "title": "강철의 연금술사",
+    "year": 2003,
+    "mediaType": "ANIME",
+    "creator": "미즈시마 세이지",
+    "providerId": "anilist:121",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "어머니를 되살리려다 몸을 잃은 엘릭 형제는 원래의 몸을 되찾을 방법을 찾는다.",
+    "fields": {
+      "story": {
+        "text": "현자의 돌을 찾던 에드와 알은 변방 마을 리올에서 태양신의 대리인을 자처하는 코넬로가 기적을 행하는 장면을 목격한다.",
+        "kind": "observed",
+        "axis": "public-miracle-investigation",
+        "source": {
+          "url": "https://www.hagaren.jp/story/01.html",
+          "label": "2003년 TV판 공식 · 1화 〈태양에 도전하는 자〉 소개 및 장면 사진",
+          "anchor": "현자의 돌을 찾는 형제가 리올에서 코넬로 교주의 기적을 목격한다. 1화 두 번째 공식 스틸은 빛줄기를 받는 교주를 아래에서 올려다본다."
+        }
+      },
+      "mood": {
+        "text": "구경하는 이들에게는 경이로운 기적이 형제에게는 확인해야 할 단서가 된다는 긴장이 생긴다.",
+        "kind": "inference",
+        "axis": "doubt-inside-a-spectacle",
+        "source": {
+          "url": "https://www.hagaren.jp/story/01.html",
+          "label": "2003년 TV판 공식 · 1화 〈태양에 도전하는 자〉 소개 및 장면 사진",
+          "anchor": "현자의 돌을 찾는 형제가 리올에서 코넬로 교주의 기적을 목격한다. 1화 두 번째 공식 스틸은 빛줄기를 받는 교주를 아래에서 올려다본다."
+        }
+      },
+      "idea": {
+        "text": "눈앞에서 벌어진 놀라운 일이 그 광경을 설명하는 사람의 권위까지 증명할까?",
+        "kind": "inference",
+        "axis": "miracle-or-explanation",
+        "source": {
+          "url": "https://www.hagaren.jp/story/01.html",
+          "label": "2003년 TV판 공식 · 1화 〈태양에 도전하는 자〉 소개 및 장면 사진",
+          "anchor": "현자의 돌을 찾는 형제가 리올에서 코넬로 교주의 기적을 목격한다. 1화 두 번째 공식 스틸은 빛줄기를 받는 교주를 아래에서 올려다본다."
+        }
+      },
+      "form": {
+        "text": "1화에서 교주를 담은 장면은 낮은 위치에서 그의 검은 옷을 올려다보게 하고, 뒤편 높은 곳에서 들어오는 빛줄기를 그 위에 얹는다.",
+        "kind": "observed",
+        "axis": "low-angle-cult-iconography",
+        "source": {
+          "url": "https://www.hagaren.jp/story/01.html",
+          "label": "2003년 TV판 공식 · 1화 〈태양에 도전하는 자〉 소개 및 장면 사진",
+          "anchor": "현자의 돌을 찾는 형제가 리올에서 코넬로 교주의 기적을 목격한다. 1화 두 번째 공식 스틸은 빛줄기를 받는 교주를 아래에서 올려다본다."
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "MANGA|2005|빈란드 사가",
+        "FILM|2022|애프터썬",
+        "MANGA|1988|기생수"
+      ],
+      "story": [
+        "FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+        "MANGA|2020|장송의 프리렌",
+        "BOOK|2005|나를 보내지 마"
+      ],
+      "mood": [
+        "FILM|2004|이터널 선샤인",
+        "FILM|2021|드라이브 마이 카",
+        "MANGA|1996|도박묵시록 카이지"
+      ],
+      "idea": [
+        "BOOK|1969|어둠의 왼손",
+        "TV|2021|오징어 게임",
+        "FILM|1972|솔라리스"
+      ],
+      "visual": [
+        "FILM|2008|시네도키, 뉴욕",
+        "BOOK|1987|노르웨이의 숲",
+        "FILM|1979|스토커"
+      ],
+      "discovery": [
+        "MANGA|2003|데스노트",
+        "FILM|2014|인터스텔라",
+        "BOOK|1967|시간을 달리는 소녀"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 453,
+    "edition": "ANIME|2006|공각기동대 S.A.C. Solid State Society",
+    "id": "wikidata:Q764897",
+    "title": "공각기동대 S.A.C. Solid State Society",
+    "year": 2006,
+    "mediaType": "ANIME",
+    "creator": "카미야마 켄지",
+    "providerId": "anilist:1566",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "story": {
+        "text": "새 공안 9과는 잇따른 난제의 배후에 있는 해커를 추적하는 한편 조직을 떠난 쿠사나기는 여러 원격 신체를 사용해 독자적으로 사건을 조사한다.",
+        "kind": "observed",
+        "axis": "institutional-investigation",
+        "source": {
+          "url": "https://theghostintheshell.jp/en/series/stand_alone_complex",
+          "label": "공각기동대 공식 글로벌 사이트",
+          "anchor": "Solid State Society 절: 새 공안 9과의 연쇄 사건과 퍼페티어, 조직에서 떠난 쿠사나기의 복수 원격 신체 조사"
+        }
+      },
+      "mood": {
+        "text": "여러 사건의 배후에 하나의 보이지 않는 존재가 있을지 모른다는 정보망 속 불안이 강해진다.",
+        "kind": "inference",
+        "axis": "network-paranoia",
+        "source": {
+          "url": "https://theghostintheshell.jp/en/series/stand_alone_complex",
+          "label": "공각기동대 공식 글로벌 사이트",
+          "anchor": "Solid State Society 절: 새 공안 9과의 연쇄 사건과 퍼페티어, 조직에서 떠난 쿠사나기의 복수 원격 신체 조사"
+        }
+      },
+      "idea": {
+        "text": "공적 조직이 해결 못 하는 문제를 개인의 판단으로 처리하는 것이 필요할 때 사회적 책임은 누가 지는가?",
+        "kind": "inference",
+        "axis": "institution-vs-independence",
+        "source": {
+          "url": "https://theghostintheshell.jp/en/series/stand_alone_complex",
+          "label": "공각기동대 공식 글로벌 사이트",
+          "anchor": "Solid State Society 절: 새 공안 9과의 연쇄 사건과 퍼페티어, 조직에서 떠난 쿠사나기의 복수 원격 신체 조사"
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "FILM|2019|어스",
+        "FILM|2001|멀홀랜드 드라이브",
+        "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?"
+      ],
+      "story": [
+        "BOOK|1818|프랑켄슈타인",
+        "MANGA|1999|20세기 소년",
+        "FILM|1997|가타카"
+      ],
+      "mood": [
+        "BOOK|1915|변신",
+        "BOOK|2021|클라라와 태양",
+        "MANGA|2003|플루토"
+      ],
+      "idea": [
+        "MANGA|1988|기생수",
+        "FILM|2013|Her",
+        "FILM|2000|메멘토"
+      ],
+      "visual": [
+        "FILM|1999|매트릭스",
+        "BOOK|1995|눈먼 자들의 도시",
+        "FILM|2018|버닝"
+      ],
+      "discovery": [
+        "MANGA|2001|강철의 연금술사",
+        "FILM|1958|현기증",
+        "BOOK|1932|멋진 신세계"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 527,
+    "edition": "ANIME|1988|이웃집 토토로",
+    "id": "anilist:523",
+    "title": "이웃집 토토로",
+    "year": 1988,
+    "mediaType": "ANIME",
+    "creator": "미야자키 하야오",
+    "providerId": "anilist:523",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "story": {
+        "text": "사츠키와 메이는 아버지와 시골집으로 이사해 집과 주변 숲의 신기한 생명들을 만나 모험을 겪는다.",
+        "kind": "observed",
+        "axis": "childhood-discovery",
+        "source": {
+          "url": "https://gkids.com/films/my-neighbor-totoro/",
+          "label": "GKIDS 공식 배급작 소개",
+          "anchor": "사츠키와 메이의 시골 이사, 아이에게 보이는 숲 정령 토토로와 고양이 버스"
+        }
+      },
+      "mood": {
+        "text": "여러 도시락을 차리는 아이의 평범한 일상과 어린아이에게만 보이는 숲의 정령이라는 환상이 다정한 안정감을 준다.",
+        "kind": "inference",
+        "axis": "domestic-tenderness",
+        "source": {
+          "url": "https://www.ghibli.jp/gallery/totoro015.jpg",
+          "label": "Studio Ghibli 공식 작품 스틸 15",
+          "anchor": "다다미 위 소녀와 여러 개 도시락, 찜통·식기"
+        }
+      },
+      "idea": {
+        "text": "어린이가 경험하는 세계를 어른의 증거와 기준으로만 판단해도 되는가?",
+        "kind": "inference",
+        "axis": "imagination-reality",
+        "source": {
+          "url": "https://gkids.com/films/my-neighbor-totoro/",
+          "label": "GKIDS 공식 배급작 소개",
+          "anchor": "사츠키와 메이의 시골 이사, 아이에게 보이는 숲 정령 토토로와 고양이 버스"
+        }
+      },
+      "form": {
+        "text": "다다미 위 도시락 통과 식기, 찜통을 화면 아래에 놓고 그 사이에서 음식을 준비하는 소녀를 배치한 생활 밀착형 화면.",
+        "kind": "observed",
+        "axis": "domestic-detail",
+        "source": {
+          "url": "https://www.ghibli.jp/gallery/totoro015.jpg",
+          "label": "Studio Ghibli 공식 작품 스틸 15",
+          "anchor": "다다미 위 소녀와 여러 개 도시락, 찜통·식기"
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "BOOK|1868|작은 아씨들",
+        "FILM|1979|스토커",
+        "MANGA|1988|기생수"
+      ],
+      "story": [
+        "BOOK|1967|백년의 고독",
+        "BOOK|1965|듄",
+        "MANGA|1999|20세기 소년"
+      ],
+      "mood": [
+        "FILM|1966|퍼소나",
+        "BOOK|1981|한밤의 아이들",
+        "FILM|1972|솔라리스"
+      ],
+      "idea": [
+        "FILM|2004|이터널 선샤인",
+        "BOOK|1952|노인과 바다",
+        "FILM|2008|시네도키, 뉴욕"
+      ],
+      "visual": [
+        "FILM|2006|더 폴",
+        "MANGA|1982|바람계곡의 나우시카",
+        "FILM|1999|매트릭스"
+      ],
+      "discovery": [
+        "MANGA|2001|강철의 연금술사",
+        "FILM|2001|멀홀랜드 드라이브",
+        "MANGA|1954|불새"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 21,
+    "edition": "BOOK|2006|로드",
+    "id": "openlibrary:/works/OL40873W",
+    "title": "로드",
+    "year": 2006,
+    "mediaType": "BOOK",
+    "creator": "코맥 매카시",
+    "providerId": "openlibrary:/works/OL40873W",
+    "canonicalKey": "book:로드:2006",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "2006년 코맥 매카시의 책으로, 세상이 재가 된 뒤에도 아버지와 아들이 불씨 하나를 사람답게 지키는 작품.",
+    "fields": {
+      "story": {
+        "text": "붕괴된 세계에서 아버지와 아들은 살아갈 수 있는 곳을 향해 이동한다. 생존을 위한 행동은 상대를 떠나지 않고 지키려는 관계와 결부된다.",
+        "kind": "observed",
+        "axis": "care-and-survival",
+        "source": {
+          "url": "https://www.penguinrandomhouse.com/books/110490/the-road-by-cormac-mccarthy/9780307267450/",
+          "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+          "anchor": "2006 원작 출판 소개: 붕괴된 세계에서 생존을 위해 이동하는 부자와 서로에 대한 사랑"
+        }
+      },
+      "mood": {
+        "text": "아무런 희망도 남지 않은 듯한 환경에서 아버지와 아들은 서로에게 살아갈 이유가 된다. 큰 절망 속에 작은 위안이 남는다.",
+        "kind": "inference",
+        "axis": "fragile-hope",
+        "source": {
+          "url": "https://www.penguinrandomhouse.com/books/110490/the-road-by-cormac-mccarthy/9780307267450/",
+          "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+          "anchor": "2006 원작 출판 소개: 붕괴된 세계에서 생존을 위해 이동하는 부자와 서로에 대한 사랑"
+        }
+      },
+      "idea": {
+        "text": "생존만을 생각해야 할 만큼 조건이 어려울 때, 가까운 이를 보호하는 책임은 어떤 행동의 기준으로 남을 수 있을까?",
+        "kind": "inference",
+        "axis": "survival-and-care",
+        "source": {
+          "url": "https://www.penguinrandomhouse.com/books/110490/the-road-by-cormac-mccarthy/9780307267450/",
+          "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+          "anchor": "2006 원작 출판 소개: 붕괴된 세계에서 생존을 위해 이동하는 부자와 서로에 대한 사랑"
+        }
+      },
+      "form": {
+        "text": "주인공 부자를 고유명 대신 남자와 소년으로만 지칭해 개인의 이력보다 두 사람의 관계 자체를 부각한다.",
+        "kind": "observed",
+        "axis": "nameless-protagonists",
+        "source": {
+          "url": "https://www.penguinrandomhouse.com/books/110490/the-road-by-cormac-mccarthy/readers-guide/",
+          "label": "PRH 공식 독서가이드",
+          "anchor": "주인공 지칭이 고유명 대신 the man/the boy라는 일반 명칭임을 독서 질문에서 명시. 본문 인용·쪽수 포함."
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "ANIME|2003|도쿄 갓파더즈",
+        "FILM|2014|인터스텔라",
+        "TV|2021|오징어 게임"
+      ],
+      "story": [
+        "FILM|2018|어느 가족",
+        "ANIME|1984|바람계곡의 나우시카",
+        "MANGA|2001|강철의 연금술사"
+      ],
+      "mood": [
+        "FILM|2019|어스",
+        "FILM|1953|동경 이야기",
+        "ANIME|1988|건버스터"
+      ],
+      "idea": [
+        "FILM|2011|멜랑콜리아",
+        "MANGA|1989|베르세르크",
+        "ANIME|2023|장송의 프리렌"
+      ],
+      "visual": [
+        "GAME|2022|SIGNALIS",
+        "FILM|2011|트리 오브 라이프",
+        "ANIME|2021|서니 보이"
+      ],
+      "discovery": [
+        "FILM|2006|칠드런 오브 맨",
+        "ANIME|2013|진격의 거인",
+        "ANIME|1995|신세기 에반게리온"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 138,
+    "edition": "BOOK|2026|향수와 AI",
+    "id": "googlebooks:ApDEEQAAQBAJ",
+    "title": "향수와 AI",
+    "year": 2026,
+    "mediaType": "BOOK",
+    "creator": "이선미, 이경전",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "idea": {
+        "text": "향기가 개인의 기억과 감정을 표현한다면, 향료 데이터를 분석하는 AI가 조향사와 협업할 때 어떤 창작 판단은 사람이 맡아야 할까?",
+        "kind": "inference",
+        "axis": "craft-and-automation",
+        "source": {
+          "url": "https://www.commbooks.com/도서/향수와-ai/",
+          "label": "커뮤니케이션북스 공식 책소개·목차·발췌",
+          "anchor": "제례와 증류를 거친 향수의 역사, 후각과 기억, AI 조향 플랫폼·개인화 추천, AI는 조향사의 협력자라는 소개"
+        }
+      },
+      "form": {
+        "text": "종교적 제례와 증류 기술, 근대 화학의 향료 혁신에서 출발해 AI 조향 및 향수 추천·구독 같은 현대 산업 사례로 이동하는 역사·기술 구성이다.",
+        "kind": "observed",
+        "axis": "historical-to-technical",
+        "source": {
+          "url": "https://www.commbooks.com/도서/향수와-ai/",
+          "label": "커뮤니케이션북스 공식 책소개·목차·발췌",
+          "anchor": "제례와 증류를 거친 향수의 역사, 후각과 기억, AI 조향 플랫폼·개인화 추천, AI는 조향사의 협력자라는 소개"
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "FILM|2016|컨택트",
+        "FILM|1982|블레이드 러너",
+        "ANIME|2026|장송의 프리렌 2기"
+      ],
+      "story": [
+        "FILM|2001|릴리 슈슈의 모든 것",
+        "ANIME|2005|충사",
+        "FILM|2011|트리 오브 라이프"
+      ],
+      "mood": [
+        "FILM|2004|이터널 선샤인",
+        "ANIME|1997|퍼펙트 블루",
+        "MANGA|2003|플루토"
+      ],
+      "idea": [
+        "GAME|2022|SIGNALIS",
+        "FILM|2023|패스트 라이브즈",
+        "ANIME|1998|카우보이 비밥"
+      ],
+      "visual": [
+        "FILM|2022|애프터썬",
+        "FILM|2000|화양연화",
+        "MANGA|1954|불새"
+      ],
+      "discovery": [
+        "FILM|2021|드라이브 마이 카",
+        "ANIME|2017|보석의 나라",
+        "FILM|2014|인터스텔라"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 151,
+    "edition": "BOOK|2024|영화 속 인공지능",
+    "id": "googlebooks:j30jEQAAQBAJ",
+    "title": "영화 속 인공지능",
+    "year": 2024,
+    "mediaType": "BOOK",
+    "creator": "김희경",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "idea": {
+        "text": "《엑스 마키나》나 《그녀》처럼 감정을 나누는 AI와의 관계가 단순한 도구 사용을 넘어설 때 인간과 AI의 역할을 어떻게 구분해야 할까?",
+        "kind": "inference",
+        "axis": "personhood-and-care",
+        "source": {
+          "url": "https://www.commbooks.com/도서/영화-속-인공지능/",
+          "label": "커뮤니케이션북스 공식 책소개·목차·발췌",
+          "anchor": "책소개 19–24행 및 목차 31–40행: 메트로폴리스, HAL 9000, 엑스 마키나, 그녀; 사랑·통제·의존 장"
+        }
+      },
+      "form": {
+        "text": "대표 영화 사례를 AI의 등장·정체성·사랑·윤리·통제와 의존 같은 쟁점별로 나누어 비교하는 분석 구성이 사용된다.",
+        "kind": "observed",
+        "axis": "comparative-case-structure",
+        "source": {
+          "url": "https://www.commbooks.com/도서/영화-속-인공지능/",
+          "label": "커뮤니케이션북스 공식 책소개·목차·발췌",
+          "anchor": "책소개 19–24행 및 목차 31–40행: 메트로폴리스, HAL 9000, 엑스 마키나, 그녀; 사랑·통제·의존 장"
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "FILM|2013|Her",
+        "ANIME|2017|보석의 나라",
+        "FILM|1997|가타카"
+      ],
+      "story": [
+        "FILM|1968|2001 스페이스 오디세이",
+        "MANGA|1982|아키라",
+        "ANIME|1998|Serial Experiments Lain"
+      ],
+      "mood": [
+        "MANGA|2003|플루토",
+        "FILM|2014|인터스텔라",
+        "ANIME|2006|파프리카"
+      ],
+      "idea": [
+        "GAME|2022|SIGNALIS",
+        "MANGA|2001|강철의 연금술사",
+        "ANIME|1984|바람계곡의 나우시카"
+      ],
+      "visual": [
+        "BOOK|1818|프랑켄슈타인",
+        "BOOK|1932|멋진 신세계",
+        "ANIME|2003|텍스놀라이즈"
+      ],
+      "discovery": [
+        "ANIME|1995|공각기동대",
+        "FILM|1982|블레이드 러너",
+        "FILM|1999|매트릭스"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 158,
+    "edition": "BOOK|2019|이브, 너의 이름은 아내가 아니었다",
+    "id": "googlebooks:oNuaDwAAQBAJ",
+    "title": "이브, 너의 이름은 아내가 아니었다",
+    "year": 2019,
+    "mediaType": "BOOK",
+    "creator": "윤옥순",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "idea": {
+        "text": "여성이 결혼을 해야 한다는 사회적 규범과 자신의 방식으로 사랑하고 살아갈 권리는 어떻게 부딪히는가?",
+        "kind": "inference",
+        "axis": "marriage-autonomy",
+        "source": {
+          "url": "https://www.yes24.com/product/goods/74214247",
+          "label": "좋은땅 제공 2019 전자판 발췌",
+          "anchor": "1996 소설 재발간, 2019.05.24 전자판. 작가 후기: 독신 1세대 강희의 사회·심리적 갈등과 인간의 삶, 유찬의 오랜 수감 경험."
+        }
+      },
+      "mood": {
+        "text": "독신 여성 강희가 사람을 사랑하면서도 혼자 살아가게 되는 사회적·심리적 갈등의 외로움.",
+        "kind": "inference",
+        "axis": "solitude-social-pressure",
+        "source": {
+          "url": "https://www.yes24.com/product/goods/74214247",
+          "label": "좋은땅 제공 2019 전자판 발췌",
+          "anchor": "1996 소설 재발간, 2019.05.24 전자판. 작가 후기: 독신 1세대 강희의 사회·심리적 갈등과 인간의 삶, 유찬의 오랜 수감 경험."
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "FILM|2019|타오르는 여인의 초상",
+        "FILM|2013|위대한 개츠비",
+        "MANGA|2000|NANA"
+      ],
+      "story": [
+        "FILM|2000|화양연화",
+        "ANIME|2011|슈타인즈 게이트",
+        "ANIME|1997|소녀혁명 우테나"
+      ],
+      "mood": [
+        "FILM|2008|시네도키, 뉴욕",
+        "FILM|2013|Her",
+        "ANIME|1995|신세기 에반게리온"
+      ],
+      "idea": [
+        "GAME|2022|SIGNALIS",
+        "FILM|1984|아마데우스",
+        "FILM|2001|릴리 슈슈의 모든 것"
+      ],
+      "visual": [
+        "ANIME|1998|Serial Experiments Lain",
+        "ANIME|1997|퍼펙트 블루",
+        "FILM|1953|동경 이야기"
+      ],
+      "discovery": [
+        "FILM|1958|현기증",
+        "MANGA|2007|오야스미 푼푼",
+        "ANIME|2023|플루토"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 164,
+    "edition": "BOOK|2012|영화 이론:영화는 육체와 어떤 관계인가?",
+    "id": "googlebooks:V0zQDAAAQBAJ",
+    "title": "영화 이론:영화는 육체와 어떤 관계인가?",
+    "year": 2012,
+    "mediaType": "BOOK",
+    "creator": "토마스 엘새서, 말테 하게너",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "idea": {
+        "text": "영화를 이해하는 일이 눈앞의 이미지를 해석하는 데 그칠까, 아니면 관객의 몸과 감각이 함께 구성하는 경험일까?",
+        "kind": "inference",
+        "axis": "embodied-perception",
+        "source": {
+          "url": "https://elsaesser.dff.film/books/157film-theory",
+          "label": "Thomas Elsaesser 공식 아카이브",
+          "anchor": "영화이론을 창, 틀, 문, 거울, 눈, 피부, 귀 등의 감각적 관계를 다루는 일곱 개념군으로 재배치."
+        }
+      },
+      "form": {
+        "text": "학파의 연대기 대신 창과 틀, 문, 거울, 눈, 피부, 귀 같은 감각적 개념을 따라 이론을 재배열한다.",
+        "kind": "observed",
+        "axis": "conceptual-lens-structure",
+        "source": {
+          "url": "https://elsaesser.dff.film/books/157film-theory",
+          "label": "Thomas Elsaesser 공식 아카이브",
+          "anchor": "영화이론을 창, 틀, 문, 거울, 눈, 피부, 귀 등의 감각적 관계를 다루는 일곱 개념군으로 재배치."
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "FILM|1966|퍼소나",
+        "FILM|2006|판의 미로",
+        "MANGA|2007|오야스미 푼푼"
+      ],
+      "story": [
+        "ANIME|2010|다다미 넉 장 반 세계일주",
+        "MANGA|2001|강철의 연금술사",
+        "FILM|2018|버닝"
+      ],
+      "mood": [
+        "FILM|2004|이터널 선샤인",
+        "FILM|2021|드라이브 마이 카",
+        "MANGA|2003|플루토"
+      ],
+      "idea": [
+        "MANGA|1999|20세기 소년",
+        "FILM|1984|아마데우스",
+        "ANIME|2006|파프리카"
+      ],
+      "visual": [
+        "FILM|2008|시네도키, 뉴욕",
+        "ANIME|1997|퍼펙트 블루",
+        "FILM|2003|살인의 추억"
+      ],
+      "discovery": [
+        "FILM|2019|타오르는 여인의 초상",
+        "MANGA|1954|불새",
+        "ANIME|1985|천사의 알"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 172,
+    "edition": "BOOK|2016|오늘 당신이 좋아서",
+    "id": "googlebooks:wI97DQAAQBAJ",
+    "title": "오늘 당신이 좋아서",
+    "year": 2016,
+    "mediaType": "BOOK",
+    "creator": "전소연",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "mood": {
+        "text": "함께 커피를 마신 순간이 아쉬워 시곗바늘을 되돌렸다는 기록에 사랑의 애틋한 마음이 남는다.",
+        "kind": "inference",
+        "axis": "tender-longing",
+        "source": {
+          "url": "https://www.yes24.com/product/goods/33343980",
+          "label": "난다 제공 2016년 전자책 본문 발췌·소개",
+          "anchor": "2016.11.14 전자판, 2010년 365일의 사진과 글. March 22 시곗바늘/건전지, June 26 외로움, July 5 서로 다른 산책 습관."
+        }
+      },
+      "idea": {
+        "text": "서로 다른 산책 습관을 지닌 연인은 같은 것을 좋아하기보다 어떤 차이를 인정하며 같이 걸을 수 있을까?",
+        "kind": "inference",
+        "axis": "intimacy-individuality",
+        "source": {
+          "url": "https://www.yes24.com/product/goods/33343980",
+          "label": "난다 제공 2016년 전자책 본문 발췌·소개",
+          "anchor": "2016.11.14 전자판, 2010년 365일의 사진과 글. March 22 시곗바늘/건전지, June 26 외로움, July 5 서로 다른 산책 습관."
+        }
+      },
+      "form": {
+        "text": "2010년의 날짜를 붙인 365일의 산문과 작가가 찍은 사진을 함께 엮어 사랑의 시간을 기록한다.",
+        "kind": "observed",
+        "axis": "photo-diary",
+        "source": {
+          "url": "https://www.yes24.com/product/goods/33343980",
+          "label": "난다 제공 2016년 전자책 본문 발췌·소개",
+          "anchor": "2016.11.14 전자판, 2010년 365일의 사진과 글. March 22 시곗바늘/건전지, June 26 외로움, July 5 서로 다른 산책 습관."
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "ANIME|2026|장송의 프리렌 2기",
+        "FILM|2019|타오르는 여인의 초상",
+        "MANGA|1954|불새"
+      ],
+      "story": [
+        "ANIME|2006|시간을 달리는 소녀",
+        "FILM|2000|화양연화",
+        "FILM|2011|트리 오브 라이프"
+      ],
+      "mood": [
+        "FILM|2004|이터널 선샤인",
+        "FILM|2023|패스트 라이브즈",
+        "ANIME|1997|퍼펙트 블루"
+      ],
+      "idea": [
+        "GAME|2022|SIGNALIS",
+        "FILM|2014|인터스텔라",
+        "ANIME|2017|보석의 나라"
+      ],
+      "visual": [
+        "FILM|2001|릴리 슈슈의 모든 것",
+        "ANIME|2011|슈타인즈 게이트",
+        "FILM|2021|드라이브 마이 카"
+      ],
+      "discovery": [
+        "FILM|2000|메멘토",
+        "ANIME|1998|카우보이 비밥",
+        "FILM|2022|애프터썬"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 177,
+    "edition": "BOOK|2025|애니메이션 속 AI",
+    "id": "googlebooks:XuBbEQAAQBAJ",
+    "title": "애니메이션 속 AI",
+    "year": 2025,
+    "mediaType": "BOOK",
+    "creator": "우지환",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "idea": {
+        "text": "《공각기동대》의 기억 조작과 《월-E》의 생활 편의 시스템은 AI가 제공하는 능력과 편리함이 인간의 자율성을 줄일 수도 있음을 함께 묻게 한다.",
+        "kind": "inference",
+        "axis": "convenience-and-autonomy",
+        "source": {
+          "url": "https://www.commbooks.com/도서/애니메이션-속-ai/",
+          "label": "커뮤니케이션북스 공식 책소개·목차·발췌",
+          "anchor": "01장 공각기동대 기억 해킹과 자유의지; 03장 메가로 박스; 06장 아키라; 월-E 편의 기술과 인간 활동 능력"
+        }
+      },
+      "form": {
+        "text": "《공각기동대》의 기억 해킹, 《메가로 박스》의 신체 강화 장치, 《월-E》의 자동화된 생활처럼 개별 애니메이션 사례를 통해 기술의 윤리 문제를 분석한다.",
+        "kind": "observed",
+        "axis": "comparative-case-structure",
+        "source": {
+          "url": "https://www.commbooks.com/도서/애니메이션-속-ai/",
+          "label": "커뮤니케이션북스 공식 책소개·목차·발췌",
+          "anchor": "01장 공각기동대 기억 해킹과 자유의지; 03장 메가로 박스; 06장 아키라; 월-E 편의 기술과 인간 활동 능력"
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "FILM|2013|Her",
+        "ANIME|2017|보석의 나라",
+        "ANIME|1998|Serial Experiments Lain"
+      ],
+      "story": [
+        "FILM|1997|가타카",
+        "MANGA|2003|플루토",
+        "ANIME|1984|바람계곡의 나우시카"
+      ],
+      "mood": [
+        "FILM|1968|2001 스페이스 오디세이",
+        "MANGA|2001|강철의 연금술사",
+        "FILM|1999|매트릭스"
+      ],
+      "idea": [
+        "GAME|2022|SIGNALIS",
+        "FILM|2014|인터스텔라",
+        "MANGA|1982|아키라"
+      ],
+      "visual": [
+        "BOOK|1818|프랑켄슈타인",
+        "BOOK|1932|멋진 신세계",
+        "ANIME|2003|텍스놀라이즈"
+      ],
+      "discovery": [
+        "ANIME|1995|공각기동대",
+        "FILM|1982|블레이드 러너",
+        "ANIME|2006|파프리카"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 269,
+    "edition": "BOOK|2020|변신·단식 광대",
+    "id": "googlebooks:Bo7VDwAAQBAJ",
+    "title": "변신·단식 광대",
+    "year": 2020,
+    "mediaType": "BOOK",
+    "creator": "프란츠 카프카",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "story": {
+        "text": "「변신」에서 벌레가 된 그레고르와 「단식 광대」에서 단식을 이어 가는 인물은 각기 익숙한 사회의 역할을 벗어난다.",
+        "kind": "inference",
+        "axis": "identity-disruption",
+        "source": {
+          "url": "https://www.changbi.com/BookDetail?bookid=3398",
+          "label": "창비 판본 소개",
+          "anchor": "창비세계문학 78, 변신·단식 광대·법 앞에서 등 22편. 인간과 사물의 경계, 권력, 역설을 중심으로 해설."
+        }
+      },
+      "mood": {
+        "text": "사람 취급을 받지 못하게 되는 그레고르와 사회가 원하는 공연을 할 수 없는 광대에게서 소외가 짙어진다.",
+        "kind": "inference",
+        "axis": "existential-alienation",
+        "source": {
+          "url": "https://www.changbi.com/BookDetail?bookid=3398",
+          "label": "창비 판본 소개",
+          "anchor": "창비세계문학 78, 변신·단식 광대·법 앞에서 등 22편. 인간과 사물의 경계, 권력, 역설을 중심으로 해설."
+        }
+      },
+      "idea": {
+        "text": "사회가 필요로 하는 능력이나 역할을 잃어도 한 존재의 존엄은 변함없이 유지되어야 하지 않을까?",
+        "kind": "inference",
+        "axis": "dignity-social-usefulness",
+        "source": {
+          "url": "https://www.changbi.com/BookDetail?bookid=3398",
+          "label": "창비 판본 소개",
+          "anchor": "창비세계문학 78, 변신·단식 광대·법 앞에서 등 22편. 인간과 사물의 경계, 권력, 역설을 중심으로 해설."
+        }
+      },
+      "form": {
+        "text": "일상의 규범과 상식에서 벗어난 사건으로 역설을 만들고, 인간과 비인간의 경계를 흔드는 단편들을 함께 묶는다.",
+        "kind": "observed",
+        "axis": "paradox-allegory",
+        "source": {
+          "url": "https://www.changbi.com/BookDetail?bookid=3398",
+          "label": "창비 판본 소개",
+          "anchor": "창비세계문학 78, 변신·단식 광대·법 앞에서 등 22편. 인간과 사물의 경계, 권력, 역설을 중심으로 해설."
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "ANIME|2002|하이바네 연맹",
+        "FILM|2001|릴리 슈슈의 모든 것",
+        "MANGA|1988|기생수"
+      ],
+      "story": [
+        "ANIME|1998|Serial Experiments Lain",
+        "FILM|2011|멜랑콜리아",
+        "MANGA|1982|아키라"
+      ],
+      "mood": [
+        "FILM|2003|로스트 인 트랜슬레이션",
+        "FILM|1966|퍼소나",
+        "ANIME|2003|텍스놀라이즈"
+      ],
+      "idea": [
+        "BOOK|1818|프랑켄슈타인",
+        "BOOK|1969|어둠의 왼손",
+        "ANIME|2017|보석의 나라"
+      ],
+      "visual": [
+        "BOOK|1942|이방인",
+        "BOOK|1915|변신",
+        "BOOK|2007|채식주의자"
+      ],
+      "discovery": [
+        "ANIME|1995|공각기동대",
+        "FILM|2016|문라이트",
+        "MANGA|2001|강철의 연금술사"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 307,
+    "edition": "BOOK|2017|나를 보는 당신을 바라보았다",
+    "id": "googlebooks:txNkDwAAQBAJ",
+    "title": "나를 보는 당신을 바라보았다",
+    "year": 2017,
+    "mediaType": "BOOK",
+    "creator": "김혜리",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "idea": {
+        "text": "영화를 보며 느낀 개인적 감각을 글로 전할 때, 비평은 작품에 대한 설명과 비평가의 경험 사이에서 어떤 자리를 차지하는가?",
+        "kind": "inference",
+        "axis": "experience-and-interpretation",
+        "source": {
+          "url": "https://acrossbook.com/upload/book/press/59-%EB%82%98%EB%A5%BC%20%EB%B3%B4%EB%8A%94%20%EB%8B%B9%EC%8B%A0%EC%9D%84%20%EB%B0%94%EB%9D%BC%EB%B3%B4%EC%95%98%EB%8B%A4-%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C.pdf#page=1",
+          "label": "어크로스 공식 출간 보도자료",
+          "anchor": "김혜리가 영화에서 만난 기억 조각들을 자신의 얼굴 대신 글의 음색과 감각으로 전달하고 싶다고 설명"
+        }
+      },
+      "form": {
+        "text": "씨네21에 연재된 영화 관람 일기 가운데 글을 골라 실제 관람 날짜를 기준으로 열두 달 목차로 재배열한다.",
+        "kind": "observed",
+        "axis": "calendar-composition",
+        "source": {
+          "url": "https://www.gwanak.go.kr/site/enews/news/news_view.do?aid=7622&mvid=1018",
+          "label": "관악구 도서 소개",
+          "anchor": "씨네21 2014–2017년 영화의 일기 글을 영화 관람 날짜 기준 열두 달로 구성"
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "ANIME|2006|시간을 달리는 소녀",
+        "FILM|2019|타오르는 여인의 초상",
+        "MANGA|2020|장송의 프리렌"
+      ],
+      "story": [
+        "MANGA|1954|불새",
+        "FILM|2023|패스트 라이브즈",
+        "ANIME|1988|건버스터"
+      ],
+      "mood": [
+        "ANIME|2011|슈타인즈 게이트",
+        "FILM|1966|퍼소나",
+        "FILM|2021|드라이브 마이 카"
+      ],
+      "idea": [
+        "FILM|2016|컨택트",
+        "FILM|1982|블레이드 러너",
+        "MANGA|2003|플루토"
+      ],
+      "visual": [
+        "FILM|2000|화양연화",
+        "ANIME|1997|퍼펙트 블루",
+        "FILM|2018|버닝"
+      ],
+      "discovery": [
+        "FILM|2014|인터스텔라",
+        "ANIME|2024|지. -지구의 운동에 대하여-",
+        "FILM|1958|현기증"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 380,
+    "edition": "BOOK|1991|사랑의 기술:선과 정신분석(홍신사상신서 39)",
+    "id": "googlebooks:UU51MQAACAAJ",
+    "title": "사랑의 기술:선과 정신분석(홍신사상신서 39)",
+    "year": 1991,
+    "mediaType": "BOOK",
+    "creator": "에리히프롬",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "idea": {
+        "text": "사랑을 단순히 누군가에게 받는 감정이 아니라 여러 관계 속에서 기르는 능력으로 여긴다면 사랑을 배우기 위해 무엇을 해야 하는가?",
+        "kind": "inference",
+        "axis": "love-practice",
+        "source": {
+          "url": "https://openroadmedia.com/ebook/the-art-of-loving/9781480402003",
+          "label": "원작 전자책 권리 출판사 소개",
+          "anchor": "사랑의 기술은 여러 형태의 사랑과 사랑을 실천하는 능력을 검토한다."
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "FILM|2000|화양연화",
+        "FILM|2013|Her",
+        "ANIME|2026|장송의 프리렌 2기"
+      ],
+      "story": [
+        "FILM|2001|릴리 슈슈의 모든 것",
+        "ANIME|2011|슈타인즈 게이트",
+        "MANGA|2001|강철의 연금술사"
+      ],
+      "mood": [
+        "ANIME|1998|Serial Experiments Lain",
+        "FILM|1966|퍼소나",
+        "FILM|2009|마더"
+      ],
+      "idea": [
+        "FILM|2004|이터널 선샤인",
+        "FILM|2023|패스트 라이브즈",
+        "ANIME|2005|충사"
+      ],
+      "visual": [
+        "FILM|2019|타오르는 여인의 초상",
+        "FILM|2003|로스트 인 트랜슬레이션",
+        "ANIME|2003|도쿄 갓파더즈"
+      ],
+      "discovery": [
+        "FILM|2013|위대한 개츠비",
+        "MANGA|2000|NANA",
+        "FILM|1958|현기증"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 386,
+    "edition": "BOOK|1990|Sexual Personae",
+    "id": "openlibrary:/works/OL15839803W",
+    "title": "Sexual Personae",
+    "year": 1990,
+    "mediaType": "BOOK",
+    "creator": "Camille Paglia",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "idea": {
+        "text": "파글리아가 묘사하는 성과 자연의 힘, 이를 다스리려는 이성 및 문화적 표상 사이의 관계는 인간이 만든 정체성의 해석을 어떻게 바꾸는가?",
+        "kind": "inference",
+        "axis": "nature-and-representation",
+        "source": {
+          "url": "https://yalebooks.yale.edu/book/9780300182132/sexual-personae/",
+          "label": "Yale University Press 원저 소개",
+          "anchor": "메두사/로런 버콜의 여성 뱀파이어 유형, 안티노우스/도리언 그레이의 아름다운 청년 유형 및 자연·성·이성 논의"
+        }
+      },
+      "form": {
+        "text": "메두사와 로런 버콜, 안티노우스와 도리언 그레이처럼 시대와 매체가 다른 사례를 반복되는 인물 유형 아래 병치하는 비교 분석 형식이다.",
+        "kind": "observed",
+        "axis": "comparative-typology",
+        "source": {
+          "url": "https://yalebooks.yale.edu/book/9780300182132/sexual-personae/",
+          "label": "Yale University Press 원저 소개",
+          "anchor": "메두사/로런 버콜의 여성 뱀파이어 유형, 안티노우스/도리언 그레이의 아름다운 청년 유형 및 자연·성·이성 논의"
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "FILM|2008|시네도키, 뉴욕",
+        "FILM|2019|타오르는 여인의 초상",
+        "MANGA|2007|오야스미 푼푼"
+      ],
+      "story": [
+        "FILM|2016|문라이트",
+        "ANIME|1997|소녀혁명 우테나",
+        "FILM|2018|버닝"
+      ],
+      "mood": [
+        "FILM|1966|퍼소나",
+        "MANGA|2003|플루토",
+        "FILM|2016|아가씨"
+      ],
+      "idea": [
+        "FILM|2013|위대한 개츠비",
+        "ANIME|1997|퍼펙트 블루",
+        "FILM|2003|살인의 추억"
+      ],
+      "visual": [
+        "BOOK|1942|이방인",
+        "BOOK|1995|눈먼 자들의 도시",
+        "FILM|2001|멀홀랜드 드라이브"
+      ],
+      "discovery": [
+        "FILM|1984|아마데우스",
+        "FILM|1958|현기증",
+        "ANIME|2016|모브 사이코 100"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 393,
+    "edition": "BOOK|2021|Encuentra tu persona vitamina",
+    "id": "openlibrary:/works/OL24915410W",
+    "title": "Encuentra tu persona vitamina",
+    "year": 2021,
+    "mediaType": "BOOK",
+    "creator": "Marian Rojas Estapé",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "idea": {
+        "text": "현재의 관계를 이해할 때 상대의 행동과 자신이 살아오며 형성한 애착 가운데 무엇을 함께 살펴야 할까?",
+        "kind": "inference",
+        "axis": "relationship-patterns",
+        "source": {
+          "url": "https://www.planetadelibros.com/libro-encuentra-tu-persona-vitamina/329152",
+          "label": "Planeta 공식 판본 소개",
+          "anchor": "2021년 발행, 가족·연인·친구·직장 관계와 자신의 감정사를 함께 검토하는 심리 자기계발서."
+        }
+      },
+      "form": {
+        "text": "가족, 연인, 친구, 직장이라는 관계의 서로 다른 영역을 자신의 감정사와 함께 검토하는 구성.",
+        "kind": "observed",
+        "axis": "relationship-domain-comparison",
+        "source": {
+          "url": "https://www.planetadelibros.com/libro-encuentra-tu-persona-vitamina/329152",
+          "label": "Planeta 공식 판본 소개",
+          "anchor": "2021년 발행, 가족·연인·친구·직장 관계와 자신의 감정사를 함께 검토하는 심리 자기계발서."
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "FILM|2001|릴리 슈슈의 모든 것",
+        "FILM|2013|Her",
+        "ANIME|1998|Serial Experiments Lain"
+      ],
+      "story": [
+        "FILM|2000|화양연화",
+        "GAME|2022|SIGNALIS",
+        "ANIME|2003|도쿄 갓파더즈"
+      ],
+      "mood": [
+        "FILM|1966|퍼소나",
+        "FILM|2003|로스트 인 트랜슬레이션",
+        "ANIME|2005|충사"
+      ],
+      "idea": [
+        "FILM|2004|이터널 선샤인",
+        "ANIME|1998|카우보이 비밥",
+        "FILM|2009|마더"
+      ],
+      "visual": [
+        "ANIME|2011|슈타인즈 게이트",
+        "FILM|1972|솔라리스",
+        "FILM|2018|어느 가족"
+      ],
+      "discovery": [
+        "ANIME|1995|신세기 에반게리온",
+        "FILM|2023|패스트 라이브즈",
+        "FILM|1958|현기증"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 403,
+    "edition": "BOOK|2017|피아노 앞 에서 아름다운 피아니스트 김 예지",
+    "id": "openlibrary:/works/OL45907876W",
+    "title": "피아노 앞 에서 아름다운 피아니스트 김 예지",
+    "year": 2017,
+    "mediaType": "BOOK",
+    "creator": "김예지",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "story": {
+        "text": "김예지는 자신의 미국 유학 도전과 박사학위 취득의 경험을 되돌아보며 음악을 통해 사람들과 어울리고 싶다는 소망을 적는다.",
+        "kind": "observed",
+        "axis": "persistence",
+        "source": {
+          "url": "https://dl.nanet.go.kr/detail/MONO1201804113",
+          "label": "국회도서관 서지·목차",
+          "anchor": "2017 솟대 김예지 지음. 미국에서의 도전, 박사학위 취득, 슈베르트와 나무, 음악으로 함께 행복하고 싶다는 장 수록."
+        }
+      },
+      "mood": {
+        "text": "힘든 유학의 도전 뒤 박사학위를 취득하는 순간을 감동으로 표현한 장 제목에서 성취의 기쁨이 읽힌다.",
+        "kind": "inference",
+        "axis": "fulfillment",
+        "source": {
+          "url": "https://dl.nanet.go.kr/detail/MONO1201804113",
+          "label": "국회도서관 서지·목차",
+          "anchor": "2017 솟대 김예지 지음. 미국에서의 도전, 박사학위 취득, 슈베르트와 나무, 음악으로 함께 행복하고 싶다는 장 수록."
+        }
+      },
+      "idea": {
+        "text": "음악을 통해 타인과 함께 행복해지겠다는 저자의 바람은 사람마다 다른 감각과 경험을 음악의 공동체가 어떻게 받아들일 수 있을지 묻게 한다.",
+        "kind": "inference",
+        "axis": "inclusion",
+        "source": {
+          "url": "https://dl.nanet.go.kr/detail/MONO1201804113",
+          "label": "국회도서관 서지·목차",
+          "anchor": "2017 솟대 김예지 지음. 미국에서의 도전, 박사학위 취득, 슈베르트와 나무, 음악으로 함께 행복하고 싶다는 장 수록."
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "MANGA|1990|슬램덩크",
+        "ANIME|2010|다다미 넉 장 반 세계일주",
+        "FILM|2014|인터스텔라"
+      ],
+      "story": [
+        "MANGA|1998|배가본드",
+        "ANIME|1988|건버스터",
+        "FILM|2019|작은 아씨들"
+      ],
+      "mood": [
+        "MANGA|2000|NANA",
+        "ANIME|1998|카우보이 비밥",
+        "FILM|2021|드라이브 마이 카"
+      ],
+      "idea": [
+        "FILM|2014|위플래쉬",
+        "FILM|1997|가타카",
+        "ANIME|1988|은하영웅전설"
+      ],
+      "visual": [
+        "ANIME|1995|신세기 에반게리온",
+        "FILM|2016|문라이트",
+        "FILM|2011|트리 오브 라이프"
+      ],
+      "discovery": [
+        "FILM|2019|타오르는 여인의 초상",
+        "ANIME|2016|모브 사이코 100",
+        "FILM|1972|대부"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 549,
+    "edition": "BOOK|1880|Nana",
+    "id": "openlibrary:/works/OL118984W",
+    "title": "Nana",
+    "year": 1880,
+    "mediaType": "BOOK",
+    "creator": "에밀 졸라",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "story": {
+        "text": "가난한 환경을 벗어난 나나는 화려한 사교계에서 사람들을 사로잡으며 사회적 지위를 높인다.",
+        "kind": "inference",
+        "axis": "social-ascent-cost",
+        "source": {
+          "url": "https://www.gutenberg.org/ebooks/5250",
+          "label": "Project Gutenberg 공개 원작",
+          "anchor": "1880년 완성된 루공 마카르 총서 9번째 소설. 프랑스 제2제정 말기의 나나가 유력 인물들과 관계를 맺으며 사교계의 인물이 됨."
+        }
+      },
+      "idea": {
+        "text": "타인의 욕망을 이용해 부를 얻는 일은 스스로 자유로워지는 것인가, 그 욕망의 질서에 더욱 종속되는 것인가?",
+        "kind": "inference",
+        "axis": "agency-commodification",
+        "source": {
+          "url": "https://www.gutenberg.org/ebooks/5250",
+          "label": "Project Gutenberg 공개 원작",
+          "anchor": "1880년 완성된 루공 마카르 총서 9번째 소설. 프랑스 제2제정 말기의 나나가 유력 인물들과 관계를 맺으며 사교계의 인물이 됨."
+        }
+      },
+      "form": {
+        "text": "첫 장은 주인공을 곧바로 등장시키지 않고 어두운 막과 관객이 기다리는 객석, 극장 안내원의 대화부터 차례로 서술한다.",
+        "kind": "observed",
+        "axis": "setting-before-character",
+        "source": {
+          "url": "https://www.gutenberg.org/cache/epub/5250/pg5250-images.html",
+          "label": "프랑스국립도서관 이미지 기반 Project Gutenberg 원어 본문",
+          "anchor": "1장 32~42행 오페레타가 시작되기 전 극장의 객석과 무대, 발코니, 관객·안내원 대화로 출발."
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "FILM|2008|시네도키, 뉴욕",
+        "FILM|1958|현기증",
+        "ANIME|1997|소녀혁명 우테나"
+      ],
+      "story": [
+        "FILM|2019|타오르는 여인의 초상",
+        "FILM|2016|문라이트",
+        "ANIME|1997|퍼펙트 블루"
+      ],
+      "mood": [
+        "FILM|1966|퍼소나",
+        "FILM|2018|버닝",
+        "MANGA|2003|플루토"
+      ],
+      "idea": [
+        "FILM|2001|멀홀랜드 드라이브",
+        "FILM|2016|아가씨",
+        "FILM|2003|살인의 추억"
+      ],
+      "visual": [
+        "BOOK|1925|위대한 개츠비",
+        "BOOK|1942|이방인",
+        "BOOK|1950|고독한 군중"
+      ],
+      "discovery": [
+        "BOOK|1989|남아 있는 나날",
+        "FILM|1984|아마데우스",
+        "BOOK|2007|채식주의자"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 142,
+    "edition": "BOOK|2017|푸디토리움의 음반가게",
+    "id": "googlebooks:DyQkDgAAQBAJ",
+    "title": "푸디토리움의 음반가게",
+    "year": 2017,
+    "mediaType": "BOOK",
+    "creator": "김정범",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {},
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "ANIME|2026|장송의 프리렌 2기",
+        "FILM|2019|타오르는 여인의 초상",
+        "MANGA|1954|불새"
+      ],
+      "story": [
+        "FILM|2001|릴리 슈슈의 모든 것",
+        "ANIME|2006|시간을 달리는 소녀",
+        "FILM|2014|위플래쉬"
+      ],
+      "mood": [
+        "FILM|2004|이터널 선샤인",
+        "ANIME|2011|슈타인즈 게이트",
+        "MANGA|2000|NANA"
+      ],
+      "idea": [
+        "FILM|2021|드라이브 마이 카",
+        "MANGA|1999|20세기 소년",
+        "ANIME|1998|카우보이 비밥"
+      ],
+      "visual": [
+        "FILM|2023|패스트 라이브즈",
+        "FILM|2000|화양연화",
+        "ANIME|2010|다다미 넉 장 반 세계일주"
+      ],
+      "discovery": [
+        "ANIME|2014|핑퐁",
+        "MANGA|2005|빈란드 사가",
+        "FILM|2022|애프터썬"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 163,
+    "edition": "BOOK|2026|AI, 글쓰기, 저작권",
+    "id": "googlebooks:T17YEQAAQBAJ",
+    "title": "AI, 글쓰기, 저작권",
+    "year": 2026,
+    "mediaType": "BOOK",
+    "creator": "정지우",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {},
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "FILM|2013|Her",
+        "ANIME|1997|모노노케 히메",
+        "FILM|2008|시네도키, 뉴욕"
+      ],
+      "story": [
+        "FILM|2006|더 폴",
+        "ANIME|2017|보석의 나라",
+        "FILM|1997|가타카"
+      ],
+      "mood": [
+        "FILM|1972|솔라리스",
+        "ANIME|1998|Serial Experiments Lain",
+        "FILM|1966|퍼소나"
+      ],
+      "idea": [
+        "FILM|1968|2001 스페이스 오디세이",
+        "ANIME|2005|충사",
+        "FILM|1984|아마데우스"
+      ],
+      "visual": [
+        "FILM|2021|드라이브 마이 카",
+        "ANIME|2006|파프리카",
+        "MANGA|1982|아키라"
+      ],
+      "discovery": [
+        "ANIME|1995|공각기동대",
+        "MANGA|1954|불새",
+        "FILM|2019|작은 아씨들"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 251,
+    "edition": "BOOK|2022|페스트(북플라자 클래식 고전 명작)",
+    "id": "googlebooks:kELvzgEACAAJ",
+    "title": "페스트(북플라자 클래식 고전 명작)",
+    "year": 2022,
+    "mediaType": "BOOK",
+    "creator": "알베르 카뮈",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {},
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "FILM|2003|로스트 인 트랜슬레이션",
+        "ANIME|2003|도쿄 갓파더즈",
+        "TV|2021|오징어 게임"
+      ],
+      "story": [
+        "FILM|2000|화양연화",
+        "ANIME|2013|진격의 거인",
+        "MANGA|2001|강철의 연금술사"
+      ],
+      "mood": [
+        "FILM|2011|멜랑콜리아",
+        "ANIME|2005|충사",
+        "FILM|2006|괴물"
+      ],
+      "idea": [
+        "GAME|2022|SIGNALIS",
+        "FILM|2018|어느 가족",
+        "ANIME|1984|바람계곡의 나우시카"
+      ],
+      "visual": [
+        "FILM|2004|이터널 선샤인",
+        "FILM|2009|마더",
+        "ANIME|2021|서니 보이"
+      ],
+      "discovery": [
+        "ANIME|2026|장송의 프리렌 2기",
+        "FILM|2023|패스트 라이브즈",
+        "FILM|2006|칠드런 오브 맨"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 366,
+    "edition": "BOOK|2013|보물섬",
+    "id": "googlebooks:7IAaCgAAQBAJ",
+    "title": "보물섬",
+    "year": 2013,
+    "mediaType": "BOOK",
+    "creator": "로버트 루이스 스티븐슨",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {},
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "ANIME|2026|장송의 프리렌 2기",
+        "FILM|2023|패스트 라이브즈",
+        "TV|2021|오징어 게임"
+      ],
+      "story": [
+        "ANIME|2006|시간을 달리는 소녀",
+        "MANGA|2005|빈란드 사가",
+        "ANIME|1984|바람계곡의 나우시카"
+      ],
+      "mood": [
+        "FILM|2004|이터널 선샤인",
+        "ANIME|1998|카우보이 비밥",
+        "FILM|2006|괴물"
+      ],
+      "idea": [
+        "MANGA|1989|베르세르크",
+        "FILM|1962|아라비아의 로렌스",
+        "ANIME|2021|서니 보이"
+      ],
+      "visual": [
+        "MANGA|1954|불새",
+        "FILM|1979|스토커",
+        "FILM|2006|칠드런 오브 맨"
+      ],
+      "discovery": [
+        "ANIME|2011|마법소녀 마도카 마기카",
+        "MANGA|1998|배가본드",
+        "ANIME|2013|진격의 거인"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 377,
+    "edition": "BOOK|1891|Chronicles of the Schoenberg-Cotta Family",
+    "id": "googlebooks:PaoA8XZreMsC",
+    "title": "Chronicles of the Schoenberg-Cotta Family",
+    "year": 1891,
+    "mediaType": "BOOK",
+    "creator": "Elizabeth Rundle Charles",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {},
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "FILM|1972|대부",
+        "FILM|2014|인터스텔라",
+        "ANIME|2024|지. -지구의 운동에 대하여-"
+      ],
+      "story": [
+        "FILM|2022|애프터썬",
+        "FILM|2011|트리 오브 라이프",
+        "ANIME|2006|시간을 달리는 소녀"
+      ],
+      "mood": [
+        "ANIME|1998|카우보이 비밥",
+        "MANGA|2020|장송의 프리렌",
+        "FILM|1999|매트릭스"
+      ],
+      "idea": [
+        "GAME|2022|SIGNALIS",
+        "FILM|2023|패스트 라이브즈",
+        "FILM|2006|판의 미로"
+      ],
+      "visual": [
+        "FILM|2004|이터널 선샤인",
+        "FILM|2000|화양연화",
+        "ANIME|1997|퍼펙트 블루"
+      ],
+      "discovery": [
+        "FILM|2019|타오르는 여인의 초상",
+        "ANIME|2011|슈타인즈 게이트",
+        "MANGA|2005|빈란드 사가"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 398,
+    "edition": "BOOK|1982|Distrust Her Shadow",
+    "id": "openlibrary:/works/OL3845131W",
+    "title": "Distrust Her Shadow",
+    "year": 1982,
+    "mediaType": "BOOK",
+    "creator": "Jessica Steele",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {},
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "GAME|2022|SIGNALIS",
+        "FILM|1958|현기증",
+        "MANGA|1988|기생수"
+      ],
+      "story": [
+        "MANGA|1989|베르세르크",
+        "ANIME|2004|몬스터",
+        "FILM|2019|어스"
+      ],
+      "mood": [
+        "FILM|2009|마더",
+        "ANIME|1985|천사의 알",
+        "MANGA|2003|플루토"
+      ],
+      "idea": [
+        "ANIME|2013|진격의 거인",
+        "FILM|2019|기생충",
+        "FILM|2001|멀홀랜드 드라이브"
+      ],
+      "visual": [
+        "FILM|2016|아가씨",
+        "FILM|2003|살인의 추억",
+        "FILM|2006|판의 미로"
+      ],
+      "discovery": [
+        "FILM|2018|버닝",
+        "FILM|2006|괴물",
+        "FILM|1979|스토커"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 112,
+    "edition": "FILM|2008|시네도키, 뉴욕",
+    "id": "tmdb:movie:4960",
+    "title": "시네도키, 뉴욕",
+    "year": 2008,
+    "mediaType": "FILM",
+    "creator": "찰리 카우프먼",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": true,
+    "description": "한 연극 연출가가 창고 안에 자기 삶을 재현할 도시를 만들고 연극과 현실의 경계를 잃어가는 영화.",
+    "fields": {
+      "story": {
+        "text": "연극 연출가 케이든은 아내와 딸이 떠난 뒤 뉴욕의 창고에 배우들을 모아 삶을 정직하게 그리는 거대한 연극을 만들려 한다. 작품에 몰두할수록 실제 관계와 극 속 관계가 뒤섞인다.",
+        "kind": "observed",
+        "axis": "창작과 삶",
+        "source": {
+          "url": "https://www.sonypictures.com/movies/synecdochenewyork",
+          "label": "Sony Pictures 작품 소개",
+          "anchor": "Caden obsessed with mortality; wife leaves with daughter; gathers cast in warehouse; years fold, dramatic reality blurs"
+        }
+      },
+      "mood": {
+        "text": "삶을 이해하려 창작에 매달리는 인물이 그 과정에서 실제 삶을 잃어가는 모습이 허무와 절박함을 남긴다.",
+        "kind": "inference",
+        "axis": "불안과 상실",
+        "source": {
+          "url": "https://www.sonypictures.com/movies/synecdochenewyork",
+          "label": "Sony Pictures 작품 소개",
+          "anchor": "Caden obsessed with mortality; wife leaves with daughter; gathers cast in warehouse; years fold, dramatic reality blurs"
+        }
+      },
+      "idea": {
+        "text": "케이든은 죽음과 삶의 의미를 이해하려 무대 위에 삶을 재구성한다. 삶을 재현하는 예술이 실제로 살아갈 시간을 대신할 수 있을까?",
+        "kind": "inference",
+        "axis": "창작과 실제 삶",
+        "source": {
+          "url": "https://www.sonypictures.com/movies/synecdochenewyork",
+          "label": "Sony Pictures 작품 소개",
+          "anchor": "Caden obsessed with mortality; wife leaves with daughter; gathers cast in warehouse; years fold, dramatic reality blurs"
+        }
+      },
+      "form": {
+        "text": "뉴욕의 창고를 반복적으로 확장되는 연극의 공간으로 삼고 배우들의 관계와 실제 관계를 중첩해 연극과 현실의 경계를 흐린다.",
+        "kind": "observed",
+        "axis": "공간과 재현 구조",
+        "source": {
+          "url": "https://www.sonypictures.com/movies/synecdochenewyork",
+          "label": "Sony Pictures 작품 소개",
+          "anchor": "Caden obsessed with mortality; wife leaves with daughter; gathers cast in warehouse; years fold, dramatic reality blurs"
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "BOOK|1984|참을 수 없는 존재의 가벼움",
+        "ANIME|1997|퍼펙트 블루",
+        "ANIME|2006|파프리카"
+      ],
+      "story": [
+        "BOOK|1981|한밤의 아이들",
+        "ANIME|2006|시간을 달리는 소녀",
+        "ANIME|2010|다다미 넉 장 반 세계일주"
+      ],
+      "mood": [
+        "BOOK|1925|위대한 개츠비",
+        "ANIME|2026|장송의 프리렌 2기",
+        "BOOK|2005|나를 보내지 마"
+      ],
+      "idea": [
+        "BOOK|1952|노인과 바다",
+        "MANGA|1989|베르세르크",
+        "ANIME|2001|센과 치히로의 행방불명"
+      ],
+      "visual": [
+        "BOOK|1868|작은 아씨들",
+        "BOOK|1995|눈먼 자들의 도시",
+        "ANIME|1985|천사의 알"
+      ],
+      "discovery": [
+        "ANIME|2011|슈타인즈 게이트",
+        "MANGA|1954|불새",
+        "BOOK|1989|남아 있는 나날"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 191,
+    "edition": "FILM|1969|너의 이름은 여자",
+    "id": "tmdb:movie:579231",
+    "title": "너의 이름은 여자",
+    "year": 1969,
+    "mediaType": "FILM",
+    "creator": "이형표",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "story": {
+        "text": "남편의 사고 뒤 외롭게 지내던 상희는 젊은 대학생을 만나지만 자신의 결혼 생활을 둘러싸고 괴로워한다.",
+        "kind": "observed",
+        "axis": "marital-loneliness",
+        "source": {
+          "url": "https://watcha.com/ko/contents/m5NyzLd",
+          "label": "Watcha 작품 상세",
+          "anchor": "남편이 사고를 겪은 뒤 외로움을 느낀 상희가 대학생을 만나고 결혼 생활에 대한 죄책감으로 괴로워한다."
+        }
+      },
+      "mood": {
+        "text": "관계에서 느끼는 외로움과 기존 결혼에 대한 부담 사이에서 죄책감과 고독을 읽을 수 있다.",
+        "kind": "inference",
+        "axis": "loneliness-and-guilt",
+        "source": {
+          "url": "https://watcha.com/ko/contents/m5NyzLd",
+          "label": "Watcha 작품 상세",
+          "anchor": "남편이 사고를 겪은 뒤 외로움을 느낀 상희가 대학생을 만나고 결혼 생활에 대한 죄책감으로 괴로워한다."
+        }
+      },
+      "idea": {
+        "text": "결혼 관계 속 상대에 대한 책임과 각 개인이 관계에서 느끼는 외로움과 행복은 어떻게 조율될 수 있는가?",
+        "kind": "inference",
+        "axis": "individual-desire-vs-marriage",
+        "source": {
+          "url": "https://watcha.com/ko/contents/m5NyzLd",
+          "label": "Watcha 작품 상세",
+          "anchor": "남편이 사고를 겪은 뒤 외로움을 느낀 상희가 대학생을 만나고 결혼 생활에 대한 죄책감으로 괴로워한다."
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "BOOK|1942|이방인",
+        "MANGA|2007|잘 자, 푼푼",
+        "GAME|2022|SIGNALIS"
+      ],
+      "story": [
+        "ANIME|2011|슈타인즈 게이트",
+        "BOOK|1969|어둠의 왼손",
+        "ANIME|1995|신세기 에반게리온"
+      ],
+      "mood": [
+        "ANIME|1998|Serial Experiments Lain",
+        "MANGA|2000|NANA",
+        "BOOK|2007|채식주의자"
+      ],
+      "idea": [
+        "FILM|2001|릴리 슈슈의 모든 것",
+        "FILM|2011|멜랑콜리아",
+        "ANIME|2002|하이바네 연맹"
+      ],
+      "visual": [
+        "FILM|2003|로스트 인 트랜슬레이션",
+        "FILM|2013|Her",
+        "FILM|2000|화양연화"
+      ],
+      "discovery": [
+        "BOOK|1948|인간 실격",
+        "BOOK|1950|고독한 군중",
+        "BOOK|1989|남아 있는 나날"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 223,
+    "edition": "FILM|2014|마녀 배달부 키키",
+    "id": "tmdb:movie:252391",
+    "title": "마녀 배달부 키키",
+    "year": 2014,
+    "mediaType": "FILM",
+    "creator": "시미즈 다카시",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "story": {
+        "text": "마녀가 되기로 결심한 키키는 열세 살에 집을 떠나 낯선 마을에서 비행 배달업을 시작한다.",
+        "kind": "observed",
+        "axis": "independent-work",
+        "source": {
+          "url": "https://jfdb.jp/en/title/4088",
+          "label": "UNIJAPAN 2014 실사판",
+          "anchor": "마녀와 인간 사이에서 태어난 키키가 13세에 집을 떠나 낯선 마을에서 비행 배달업을 시작한다."
+        }
+      },
+      "mood": {
+        "text": "처음 독립해 생계를 꾸려야 하는 키키의 상황은 두려움과 기대를 함께 불러일으킨다.",
+        "kind": "inference",
+        "axis": "hopeful-apprehension",
+        "source": {
+          "url": "https://jfdb.jp/en/title/4088",
+          "label": "UNIJAPAN 2014 실사판",
+          "anchor": "마녀와 인간 사이에서 태어난 키키가 13세에 집을 떠나 낯선 마을에서 비행 배달업을 시작한다."
+        }
+      },
+      "idea": {
+        "text": "가족의 전통을 따르면서도 새로운 지역에서 일을 만들어 자기만의 삶을 구축할 수 있는가?",
+        "kind": "inference",
+        "axis": "autonomy-vs-belonging",
+        "source": {
+          "url": "https://jfdb.jp/en/title/4088",
+          "label": "UNIJAPAN 2014 실사판",
+          "anchor": "마녀와 인간 사이에서 태어난 키키가 13세에 집을 떠나 낯선 마을에서 비행 배달업을 시작한다."
+        }
+      },
+      "form": {
+        "text": "실사 키키의 빗자루 비행과 검은 고양이를 만들기 위해 그린백·3D CG 합성을 제작 현장에서 미리 확인하며 촬영했다.",
+        "kind": "observed",
+        "axis": "green-screen-flight",
+        "source": {
+          "url": "https://cgworld.jp/feature/dexs2014fukuoka.html",
+          "label": "VFX 감독 아키야마 다카히코 제작 세미나 보도",
+          "anchor": "키키의 빗자루 비행과 검은 고양이 지지의 동물 애니메이션 제작 과정, 그린백과 3D CG 합성 결과를 현장에서 확인하는 방법을 설명했다."
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "BOOK|1925|위대한 개츠비",
+        "BOOK|1989|남아 있는 나날",
+        "ANIME|2010|다다미 넉 장 반 세계일주"
+      ],
+      "story": [
+        "BOOK|1868|작은 아씨들",
+        "ANIME|1988|건버스터",
+        "ANIME|2001|센과 치히로의 행방불명"
+      ],
+      "mood": [
+        "BOOK|1847|제인 에어",
+        "ANIME|1998|카우보이 비밥",
+        "BOOK|2017|파친코"
+      ],
+      "idea": [
+        "BOOK|1952|노인과 바다",
+        "ANIME|2016|모브 사이코 100",
+        "TV|2021|오징어 게임"
+      ],
+      "visual": [
+        "ANIME|2013|진격의 거인",
+        "MANGA|1990|슬램덩크",
+        "MANGA|2005|빈란드 사가"
+      ],
+      "discovery": [
+        "BOOK|2005|나를 보내지 마",
+        "MANGA|2000|NANA",
+        "ANIME|1988|은하영웅전설"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 229,
+    "edition": "FILM|2017|블레이드 러너 2036: 넥서스 던",
+    "id": "tmdb:movie:473072",
+    "title": "블레이드 러너 2036: 넥서스 던",
+    "year": 2017,
+    "mediaType": "FILM",
+    "creator": "루크 스콧",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "story": {
+        "text": "니안더 월리스는 새롭게 만들어진 복제인간 제품군을 관계자들에게 소개한다.",
+        "kind": "observed",
+        "axis": "corporate-replicant-presentation",
+        "source": {
+          "url": "https://www.youtube.com/watch?v=UgsS3nhRRzQ",
+          "label": "공식 Sony Pictures 단편 소개",
+          "anchor": "니안더 월리스가 새로운 복제인간 제품군을 소개하는 2036년 단편이다."
+        }
+      },
+      "mood": {
+        "text": "기업이 인공적으로 만든 존재를 새로운 상품으로 제시하는 상황은 불확실성과 불편함을 일으킨다.",
+        "kind": "inference",
+        "axis": "uneasy-anticipation",
+        "source": {
+          "url": "https://www.youtube.com/watch?v=UgsS3nhRRzQ",
+          "label": "공식 Sony Pictures 단편 소개",
+          "anchor": "니안더 월리스가 새로운 복제인간 제품군을 소개하는 2036년 단편이다."
+        }
+      },
+      "idea": {
+        "text": "인간과 흡사한 존재를 제품군으로 소개하고 관리할 때 그 존재의 권리와 개별성을 어떻게 인정할 수 있는가?",
+        "kind": "inference",
+        "axis": "personhood-vs-commodity",
+        "source": {
+          "url": "https://www.youtube.com/watch?v=UgsS3nhRRzQ",
+          "label": "공식 Sony Pictures 단편 소개",
+          "anchor": "니안더 월리스가 새로운 복제인간 제품군을 소개하는 2036년 단편이다."
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "BOOK|1949|1984",
+        "ANIME|2024|지. -지구의 운동에 대하여-",
+        "GAME|2022|SIGNALIS"
+      ],
+      "story": [
+        "ANIME|1988|은하영웅전설",
+        "BOOK|2005|나를 보내지 마",
+        "MANGA|1999|20세기 소년"
+      ],
+      "mood": [
+        "BOOK|2014|소년이 온다",
+        "MANGA|2003|플루토",
+        "BOOK|1995|눈먼 자들의 도시"
+      ],
+      "idea": [
+        "BOOK|1954|파리대왕",
+        "ANIME|2013|진격의 거인",
+        "BOOK|1818|프랑켄슈타인"
+      ],
+      "visual": [
+        "ANIME|2021|서니 보이",
+        "BOOK|2021|클라라와 태양",
+        "MANGA|2001|강철의 연금술사"
+      ],
+      "discovery": [
+        "BOOK|1985|시녀 이야기",
+        "ANIME|1997|소녀혁명 우테나",
+        "ANIME|1995|공각기동대"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 257,
+    "edition": "FILM|1996|인형의 집으로 오세요",
+    "id": "tmdb:movie:11446",
+    "title": "인형의 집으로 오세요",
+    "year": 1996,
+    "mediaType": "FILM",
+    "creator": "토드 솔론즈",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "story": {
+        "text": "돈 위너는 중학교와 첫사랑에서 모욕과 좌절을 겪다가 현재의 교외 생활이 아닌 다른 삶을 바라기 시작한다.",
+        "kind": "observed",
+        "axis": "adolescent-exclusion",
+        "source": {
+          "url": "https://www.sonyclassics.com/welcome/index.html",
+          "label": "Sony Pictures Classics 배급 소개",
+          "anchor": "뉴저지 중학교에 다니는 열한 살 돈 위너는 모욕과 좌절된 첫사랑 속에서도 기쁨의 순간을 찾고 다른 삶의 가능성을 생각한다."
+        }
+      },
+      "mood": {
+        "text": "학교에서 타인의 평가와 관계의 실패를 반복해서 겪는 열한 살 아이의 경험은 수치심과 소외감을 느끼게 한다.",
+        "kind": "inference",
+        "axis": "social-humiliation",
+        "source": {
+          "url": "https://www.sonyclassics.com/welcome/index.html",
+          "label": "Sony Pictures Classics 배급 소개",
+          "anchor": "뉴저지 중학교에 다니는 열한 살 돈 위너는 모욕과 좌절된 첫사랑 속에서도 기쁨의 순간을 찾고 다른 삶의 가능성을 생각한다."
+        }
+      },
+      "idea": {
+        "text": "또래에게 인정받지 못하는 상황에서 소속되기 위해 자신을 바꾸는 일과 자기 존중을 지키는 일 사이에서 무엇을 선택해야 하는가?",
+        "kind": "inference",
+        "axis": "conformity-vs-self-respect",
+        "source": {
+          "url": "https://www.sonyclassics.com/welcome/index.html",
+          "label": "Sony Pictures Classics 배급 소개",
+          "anchor": "뉴저지 중학교에 다니는 열한 살 돈 위너는 모욕과 좌절된 첫사랑 속에서도 기쁨의 순간을 찾고 다른 삶의 가능성을 생각한다."
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "BOOK|1847|제인 에어",
+        "ANIME|2002|하이바네 연맹",
+        "MANGA|1999|20세기 소년"
+      ],
+      "story": [
+        "ANIME|2013|진격의 거인",
+        "BOOK|1987|빌러비드",
+        "BOOK|1969|어둠의 왼손"
+      ],
+      "mood": [
+        "MANGA|2003|플루토",
+        "ANIME|1998|Serial Experiments Lain",
+        "BOOK|1915|변신"
+      ],
+      "idea": [
+        "GAME|2022|SIGNALIS",
+        "BOOK|1942|이방인",
+        "ANIME|2014|기생수"
+      ],
+      "visual": [
+        "BOOK|1995|눈먼 자들의 도시",
+        "MANGA|1994|몬스터",
+        "BOOK|2007|채식주의자"
+      ],
+      "discovery": [
+        "BOOK|2022|하녀",
+        "BOOK|1948|인간 실격",
+        "ANIME|1985|천사의 알"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 288,
+    "edition": "FILM|2016|살인자의 스토커",
+    "id": "tmdb:movie:394684",
+    "title": "살인자의 스토커",
+    "year": 2016,
+    "mediaType": "FILM",
+    "creator": "로드리고 소로고옌",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "story": {
+        "text": "마드리드의 벨라르데와 알파로는 사건을 추적하며 범인과 자신들이 전혀 다르지 않을 수 있다는 사실을 깨닫는다.",
+        "kind": "observed",
+        "axis": "investigation-self-recognition",
+        "source": {
+          "url": "https://www.sansebastianfestival.com/2016/secciones_y_peliculas/seccion_oficial/7/640581/es",
+          "label": "산세바스티안 영화제 공식 소개",
+          "anchor": "혼란스러운 마드리드에서 벨라르데와 알파로 형사가 사건을 해결하려다 자신과 범인의 유사성을 발견한다."
+        }
+      },
+      "mood": {
+        "text": "사건을 좇는 두 사람이 자신과 추적 대상의 유사성을 발견하는 과정에서 자기 자신에 대한 두려움을 느낄 수 있다.",
+        "kind": "inference",
+        "axis": "self-dread",
+        "source": {
+          "url": "https://www.sansebastianfestival.com/2016/secciones_y_peliculas/seccion_oficial/7/640581/es",
+          "label": "산세바스티안 영화제 공식 소개",
+          "anchor": "혼란스러운 마드리드에서 벨라르데와 알파로 형사가 사건을 해결하려다 자신과 범인의 유사성을 발견한다."
+        }
+      },
+      "idea": {
+        "text": "정의를 집행하는 사람이 자신의 행위에서 수사 대상과 닮은 점을 발견한다면 무엇으로 그 행위를 정당화할 수 있는가?",
+        "kind": "inference",
+        "axis": "law-vs-abuse",
+        "source": {
+          "url": "https://www.sansebastianfestival.com/2016/secciones_y_peliculas/seccion_oficial/7/640581/es",
+          "label": "산세바스티안 영화제 공식 소개",
+          "anchor": "혼란스러운 마드리드에서 벨라르데와 알파로 형사가 사건을 해결하려다 자신과 범인의 유사성을 발견한다."
+        }
+      },
+      "form": {
+        "text": "묘지에서 시작한 도입부를 경찰의 폭력이 담긴 영상으로 전환하는 방식으로 구성했다.",
+        "kind": "observed",
+        "axis": "opening-image-transition",
+        "source": {
+          "url": "https://www.festival-cannes.com/en/2026/rodrigo-sorogoyen-the-art-of-starting-a-film/",
+          "label": "Sorogoyen 감독 칸 영화제 인터뷰",
+          "anchor": "영화가 묘지 장면에서 시작하여 경찰의 폭력 영상으로 전환한다고 설명한다."
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "BOOK|1995|눈먼 자들의 도시",
+        "BOOK|1950|고독한 군중",
+        "ANIME|2004|몬스터"
+      ],
+      "story": [
+        "MANGA|1989|베르세르크",
+        "ANIME|2013|진격의 거인",
+        "BOOK|2007|채식주의자"
+      ],
+      "mood": [
+        "GAME|2022|SIGNALIS",
+        "BOOK|1942|이방인",
+        "ANIME|1985|천사의 알"
+      ],
+      "idea": [
+        "BOOK|1987|빌러비드",
+        "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+        "MANGA|1988|기생수"
+      ],
+      "visual": [
+        "BOOK|1925|위대한 개츠비",
+        "BOOK|2022|하녀",
+        "MANGA|2007|오야스미 푼푼"
+      ],
+      "discovery": [
+        "BOOK|1989|남아 있는 나날",
+        "ANIME|1997|퍼펙트 블루",
+        "MANGA|2003|플루토"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 295,
+    "edition": "FILM|2020|컨택트 2020",
+    "id": "tmdb:movie:693158",
+    "title": "컨택트 2020",
+    "year": 2020,
+    "mediaType": "FILM",
+    "creator": "Eric Demeusy",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "story": {
+        "text": "주인공은 기억나지 않는 사건이 자신의 카메라에 촬영된 사실을 발견하고 그 기록을 다른 사람들에게 알리려 한다.",
+        "kind": "observed",
+        "axis": "unexplained-event-and-evidence",
+        "source": {
+          "url": "https://gruv.com/collections/blu-ray-all-products/products/proximity-blu-ray-_1986212512",
+          "label": "GRUV 정식 배급 제품 정보",
+          "anchor": "사건 이후 기억을 잃은 주인공이 자신의 카메라에 기록된 영상을 통해 무슨 일이 있었는지 사람들에게 알리려 한다. Eric Demeusy 영화 Proximity 2020."
+        }
+      },
+      "mood": {
+        "text": "기억만으로 설명할 수 없는 일을 영상으로 확인해야 하는 상황에서 혼란과 호기심을 느낄 수 있다.",
+        "kind": "inference",
+        "axis": "disbelief-and-curiosity",
+        "source": {
+          "url": "https://gruv.com/collections/blu-ray-all-products/products/proximity-blu-ray-_1986212512",
+          "label": "GRUV 정식 배급 제품 정보",
+          "anchor": "사건 이후 기억을 잃은 주인공이 자신의 카메라에 기록된 영상을 통해 무슨 일이 있었는지 사람들에게 알리려 한다. Eric Demeusy 영화 Proximity 2020."
+        }
+      },
+      "idea": {
+        "text": "자신이 경험한 일을 기억하지 못하고 영상이라는 기록만 남아 있을 때 무엇으로 사건의 진실을 판단할 수 있는가?",
+        "kind": "inference",
+        "axis": "evidence-vs-belief",
+        "source": {
+          "url": "https://gruv.com/collections/blu-ray-all-products/products/proximity-blu-ray-_1986212512",
+          "label": "GRUV 정식 배급 제품 정보",
+          "anchor": "사건 이후 기억을 잃은 주인공이 자신의 카메라에 기록된 영상을 통해 무슨 일이 있었는지 사람들에게 알리려 한다. Eric Demeusy 영화 Proximity 2020."
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "BOOK|1969|어둠의 왼손",
+        "ANIME|1998|카우보이 비밥",
+        "ANIME|2024|지. -지구의 운동에 대하여-"
+      ],
+      "story": [
+        "ANIME|2023|장송의 프리렌",
+        "BOOK|1967|백년의 고독",
+        "BOOK|1953|유년기의 끝"
+      ],
+      "mood": [
+        "BOOK|1987|빌러비드",
+        "ANIME|2011|슈타인즈 게이트",
+        "MANGA|2003|플루토"
+      ],
+      "idea": [
+        "GAME|2022|SIGNALIS",
+        "BOOK|1987|노르웨이의 숲",
+        "ANIME|2005|충사"
+      ],
+      "visual": [
+        "BOOK|1948|설국",
+        "BOOK|1949|1984",
+        "ANIME|1997|퍼펙트 블루"
+      ],
+      "discovery": [
+        "BOOK|1961|솔라리스",
+        "MANGA|1954|불새",
+        "ANIME|2006|시간을 달리는 소녀"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 330,
+    "edition": "FILM|1974|대부 2",
+    "id": "tmdb:movie:240",
+    "title": "대부 2",
+    "year": 1974,
+    "mediaType": "FILM",
+    "creator": "프랜시스 포드 코폴라",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "story": {
+        "text": "젊은 비토가 가족의 기반을 쌓으며 권력을 얻는 이야기와 마이클이 그 가문의 새로운 지도자가 되는 이야기가 함께 펼쳐진다.",
+        "kind": "observed",
+        "axis": "가족과 권력",
+        "source": {
+          "url": "https://www.paramountpictures.com/movies/the-godfather-part-ii",
+          "label": "Paramount 공식 작품 소개",
+          "anchor": "Two generational stories: roots and rise of young Vito; Michael ascends as new Don"
+        }
+      },
+      "mood": {
+        "text": "가족의 시작과 권력의 계승이 나란히 이어지면서 이전 세대의 생존 욕망이 다음 세대에게 남기는 무게를 느끼게 한다.",
+        "kind": "inference",
+        "axis": "애착과 고립",
+        "source": {
+          "url": "https://www.paramountpictures.com/movies/the-godfather-part-ii",
+          "label": "Paramount 공식 작품 소개",
+          "anchor": "Two generational stories: roots and rise of young Vito; Michael ascends as new Don"
+        }
+      },
+      "idea": {
+        "text": "마이클은 비토가 만들었던 가문의 권력을 물려받는다. 가족의 유산을 지키는 것과 이전 세대의 삶을 반복하지 않을 자유는 어떻게 구분될까?",
+        "kind": "inference",
+        "axis": "계승과 자유",
+        "source": {
+          "url": "https://www.paramountpictures.com/movies/the-godfather-part-ii",
+          "label": "Paramount 공식 작품 소개",
+          "anchor": "Two generational stories: roots and rise of young Vito; Michael ascends as new Don"
+        }
+      },
+      "form": {
+        "text": "젊은 비토가 성장하는 과거와 마이클이 새로운 가문의 수장이 되는 시대를 교차해 두 세대의 권력 획득을 비교한다.",
+        "kind": "observed",
+        "axis": "시간과 교차 서사",
+        "source": {
+          "url": "https://www.paramountpictures.com/movies/the-godfather-part-ii",
+          "label": "Paramount 공식 작품 소개",
+          "anchor": "Two generational stories: roots and rise of young Vito; Michael ascends as new Don"
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "BOOK|1987|빌러비드",
+        "BOOK|1868|작은 아씨들",
+        "ANIME|1995|신세기 에반게리온"
+      ],
+      "story": [
+        "BOOK|1967|백년의 고독",
+        "ANIME|2003|도쿄 갓파더즈",
+        "BOOK|2022|하녀"
+      ],
+      "mood": [
+        "ANIME|2011|슈타인즈 게이트",
+        "BOOK|1981|한밤의 아이들",
+        "MANGA|2003|플루토"
+      ],
+      "idea": [
+        "GAME|2022|SIGNALIS",
+        "ANIME|2023|장송의 프리렌",
+        "MANGA|1999|20세기 소년"
+      ],
+      "visual": [
+        "BOOK|1948|설국",
+        "ANIME|2002|하이바네 연맹",
+        "MANGA|2005|빈란드 사가"
+      ],
+      "discovery": [
+        "BOOK|2017|파친코",
+        "ANIME|1988|건버스터",
+        "MANGA|2000|NANA"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 407,
+    "edition": "FILM|2024|Persona",
+    "id": "tmdb:movie:1259735",
+    "title": "Persona",
+    "year": 2024,
+    "mediaType": "FILM",
+    "creator": "Mike Ho",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "story": {
+        "text": "부상을 입은 두 여성이 외딴집에 갇힌 상태에서 깨어난다. 다가오는 위협을 피하려 서로 협력해야 하지만 두 사람 사이의 불신도 커진다.",
+        "kind": "observed",
+        "axis": "위기와 신뢰",
+        "source": {
+          "url": "https://tubitv.com/movies/100038672/persona",
+          "label": "Tubi Mike Ho 2024년 공식 작품 소개",
+          "anchor": "Two injured women awaken captives in secluded house, must unite amid growing distrust"
+        }
+      },
+      "mood": {
+        "text": "같은 위협 속에서 살아남아야 할 상대를 믿을 수 없는 상황이 고립감과 불안을 만든다.",
+        "kind": "inference",
+        "axis": "불안과 고립",
+        "source": {
+          "url": "https://tubitv.com/movies/100038672/persona",
+          "label": "Tubi Mike Ho 2024년 공식 작품 소개",
+          "anchor": "Two injured women awaken captives in secluded house, must unite amid growing distrust"
+        }
+      },
+      "idea": {
+        "text": "두 여성은 협력해야 살 가능성이 높지만 서로를 의심한다. 위험한 상황에서 자기 보호와 타인에 대한 신뢰 중 무엇을 먼저 선택해야 할까?",
+        "kind": "inference",
+        "axis": "생존과 신뢰",
+        "source": {
+          "url": "https://tubitv.com/movies/100038672/persona",
+          "label": "Tubi Mike Ho 2024년 공식 작품 소개",
+          "anchor": "Two injured women awaken captives in secluded house, must unite amid growing distrust"
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "BOOK|1925|위대한 개츠비",
+        "BOOK|1987|빌러비드",
+        "GAME|2022|SIGNALIS"
+      ],
+      "story": [
+        "BOOK|1847|제인 에어",
+        "MANGA|1999|20세기 소년",
+        "MANGA|2007|오야스미 푼푼"
+      ],
+      "mood": [
+        "MANGA|2003|플루토",
+        "BOOK|1915|변신",
+        "ANIME|1997|퍼펙트 블루"
+      ],
+      "idea": [
+        "BOOK|1948|인간 실격",
+        "ANIME|2013|진격의 거인",
+        "ANIME|2014|기생수"
+      ],
+      "visual": [
+        "BOOK|1995|눈먼 자들의 도시",
+        "ANIME|2016|모브 사이코 100",
+        "BOOK|2007|채식주의자"
+      ],
+      "discovery": [
+        "BOOK|1989|남아 있는 나날",
+        "BOOK|2022|하녀",
+        "ANIME|2004|몬스터"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 414,
+    "edition": "FILM|1976|맨발의 눈길",
+    "id": "tmdb:movie:437701",
+    "title": "맨발의 눈길",
+    "year": 1976,
+    "mediaType": "FILM",
+    "creator": "임권택",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "story": {
+        "text": "혜선은 거듭 관계의 상처를 겪고 병든 아들의 치료비를 마련하기 위해 신분을 속여 결혼하기에 이른다.",
+        "kind": "observed",
+        "axis": "maternal-sacrifice",
+        "source": {
+          "url": "https://www.koreafilm.or.kr/movie/PM_002658",
+          "label": "한국영상자료원 시네마테크 상영 소개",
+          "anchor": "혜선은 고아원 출신으로 명구와 희석에게 상처를 입고 아들의 치료비를 마련하려 거짓 결혼까지 한다. 여러 세월을 빠르게 전개한다."
+        }
+      },
+      "mood": {
+        "text": "남편과의 결혼 생활이 무너지고 아들까지 중병에 걸리는 혜선의 상황에서 절망과 슬픔을 느낄 수 있다.",
+        "kind": "inference",
+        "axis": "heartbreak",
+        "source": {
+          "url": "https://www.koreafilm.or.kr/movie/PM_002658",
+          "label": "한국영상자료원 시네마테크 상영 소개",
+          "anchor": "혜선은 고아원 출신으로 명구와 희석에게 상처를 입고 아들의 치료비를 마련하려 거짓 결혼까지 한다. 여러 세월을 빠르게 전개한다."
+        }
+      },
+      "idea": {
+        "text": "가족의 생명을 구하기 위해 타인을 속여야 하는 처지에서 돌봄과 정직의 가치는 어떻게 충돌하는가?",
+        "kind": "inference",
+        "axis": "care-vs-deception",
+        "source": {
+          "url": "https://www.koreafilm.or.kr/movie/PM_002658",
+          "label": "한국영상자료원 시네마테크 상영 소개",
+          "anchor": "혜선은 고아원 출신으로 명구와 희석에게 상처를 입고 아들의 치료비를 마련하려 거짓 결혼까지 한다. 여러 세월을 빠르게 전개한다."
+        }
+      },
+      "form": {
+        "text": "세 남자와의 관계가 이어지는 여러 시기를 빠르게 건너뛰며 옴니버스처럼 분절된 이야기 구성으로 편집했다.",
+        "kind": "observed",
+        "axis": "episodic-time-cuts",
+        "source": {
+          "url": "https://www.koreafilm.or.kr/movie/PM_002658",
+          "label": "한국영상자료원 시네마테크 상영 소개",
+          "anchor": "혜선은 고아원 출신으로 명구와 희석에게 상처를 입고 아들의 치료비를 마련하려 거짓 결혼까지 한다. 여러 세월을 빠르게 전개한다."
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "BOOK|1925|위대한 개츠비",
+        "ANIME|2002|하이바네 연맹",
+        "BOOK|2022|하녀"
+      ],
+      "story": [
+        "BOOK|1847|제인 에어",
+        "ANIME|2013|진격의 거인",
+        "ANIME|1995|신세기 에반게리온"
+      ],
+      "mood": [
+        "MANGA|2000|NANA",
+        "BOOK|2017|파친코",
+        "TV|2021|오징어 게임"
+      ],
+      "idea": [
+        "FILM|2021|드라이브 마이 카",
+        "FILM|2014|인터스텔라",
+        "ANIME|2003|도쿄 갓파더즈"
+      ],
+      "visual": [
+        "FILM|2019|어스",
+        "FILM|2019|기생충",
+        "FILM|2015|하이-라이즈"
+      ],
+      "discovery": [
+        "BOOK|1989|남아 있는 나날",
+        "BOOK|2005|나를 보내지 마",
+        "ANIME|2001|센과 치히로의 행방불명"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 422,
+    "edition": "FILM|2011|인사이드 아웃",
+    "id": "tmdb:movie:70877",
+    "title": "인사이드 아웃",
+    "year": 2011,
+    "mediaType": "FILM",
+    "creator": "Artie Mandelberg",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "story": {
+        "text": "13년간 수감됐던 AJ는 조용한 삶을 꿈꾸며 돌아오지만 친구 잭이 범죄 조직과 얽히면서 평범하게 살려는 목표가 흔들린다.",
+        "kind": "observed",
+        "axis": "우정과 자유",
+        "source": {
+          "url": "https://www.youtube.com/watch?v=meum6sJL0GE",
+          "label": "WWE Studios 공식 2011년 영화 소개",
+          "anchor": "AJ returns after 13 years in prison, childhood friend Jack involved in danger from crime boss"
+        }
+      },
+      "mood": {
+        "text": "형기를 마치고 돌아온 안도감이 가까운 친구의 위험 때문에 다시 뒤집히면서 과거에 묶인 듯한 답답함이 남는다.",
+        "kind": "inference",
+        "axis": "안도와 불안",
+        "source": {
+          "url": "https://www.youtube.com/watch?v=meum6sJL0GE",
+          "label": "WWE Studios 공식 2011년 영화 소개",
+          "anchor": "AJ returns after 13 years in prison, childhood friend Jack involved in danger from crime boss"
+        }
+      },
+      "idea": {
+        "text": "AJ는 새로운 삶을 시작할 자유를 얻었지만 친구가 위험에 처하면서 개입할지 고민해야 한다. 자신의 재출발과 친구에 대한 책임 중 무엇이 우선일까?",
+        "kind": "inference",
+        "axis": "자립과 의리",
+        "source": {
+          "url": "https://www.youtube.com/watch?v=meum6sJL0GE",
+          "label": "WWE Studios 공식 2011년 영화 소개",
+          "anchor": "AJ returns after 13 years in prison, childhood friend Jack involved in danger from crime boss"
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "BOOK|2005|나를 보내지 마",
+        "BOOK|1969|어둠의 왼손",
+        "ANIME|2004|몬스터"
+      ],
+      "story": [
+        "BOOK|1965|듄",
+        "ANIME|1998|Serial Experiments Lain",
+        "MANGA|2005|빈란드 사가"
+      ],
+      "mood": [
+        "ANIME|1988|건버스터",
+        "MANGA|2003|데스노트",
+        "BOOK|1950|고독한 군중"
+      ],
+      "idea": [
+        "BOOK|1866|죄와 벌",
+        "MANGA|2003|플루토",
+        "BOOK|2007|채식주의자"
+      ],
+      "visual": [
+        "ANIME|1997|모노노케 히메",
+        "ANIME|2013|진격의 거인",
+        "BOOK|1942|이방인"
+      ],
+      "discovery": [
+        "MANGA|1989|베르세르크",
+        "ANIME|2002|하이바네 연맹",
+        "BOOK|2014|소년이 온다"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 454,
+    "edition": "FILM|2014|현기증 (2014년 영화)",
+    "id": "wikipedia:1187820",
+    "title": "현기증 (2014년 영화)",
+    "year": 2014,
+    "mediaType": "FILM",
+    "creator": "이돈구",
+    "providerId": "tmdb:movie:314639",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "story": {
+        "text": "순임이 자신의 실수로 생긴 비극을 감추자 가족들은 서로에게 분노하고 자신의 고통으로 인해 다른 가족을 돌보지 못한다.",
+        "kind": "observed",
+        "axis": "guilt-and-family-collapse",
+        "source": {
+          "url": "https://www.koreafilm.or.kr/movie/PM_006834",
+          "label": "한국영상자료원 특별 상영 소개",
+          "anchor": "순임이 실수로 가족의 비극을 일으키고 죄책감과 두려움으로 침묵하자 가족들이 분노하며 서로의 고통을 돌보지 못한다."
+        }
+      },
+      "mood": {
+        "text": "돌이킬 수 없는 실수를 감춘 채 함께 살아가는 가족 사이에서 비극의 슬픔과 죄책감, 답답함이 겹친다.",
+        "kind": "inference",
+        "axis": "guilt-and-grief",
+        "source": {
+          "url": "https://www.koreafilm.or.kr/movie/PM_006834",
+          "label": "한국영상자료원 특별 상영 소개",
+          "anchor": "순임이 실수로 가족의 비극을 일으키고 죄책감과 두려움으로 침묵하자 가족들이 분노하며 서로의 고통을 돌보지 못한다."
+        }
+      },
+      "idea": {
+        "text": "사랑하는 가족에게 상처를 주었을 때 침묵으로 자신을 보호하는 일과 진실을 밝혀 함께 고통을 받아들이는 일 중 무엇이 필요한가?",
+        "kind": "inference",
+        "axis": "truth-vs-protection",
+        "source": {
+          "url": "https://www.koreafilm.or.kr/movie/PM_006834",
+          "label": "한국영상자료원 특별 상영 소개",
+          "anchor": "순임이 실수로 가족의 비극을 일으키고 죄책감과 두려움으로 침묵하자 가족들이 분노하며 서로의 고통을 돌보지 못한다."
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "BOOK|2022|하녀",
+        "ANIME|2003|도쿄 갓파더즈",
+        "BOOK|2006|로드"
+      ],
+      "story": [
+        "BOOK|1987|빌러비드",
+        "BOOK|1847|제인 에어",
+        "ANIME|1995|신세기 에반게리온"
+      ],
+      "mood": [
+        "MANGA|2000|NANA",
+        "BOOK|1915|변신",
+        "ANIME|2013|진격의 거인"
+      ],
+      "idea": [
+        "BOOK|1995|눈먼 자들의 도시",
+        "GAME|2022|SIGNALIS",
+        "MANGA|1988|기생수"
+      ],
+      "visual": [
+        "MANGA|1989|베르세르크",
+        "MANGA|1994|몬스터",
+        "ANIME|1985|천사의 알"
+      ],
+      "discovery": [
+        "ANIME|2002|하이바네 연맹",
+        "BOOK|2007|채식주의자",
+        "MANGA|1999|20세기 소년"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 543,
+    "edition": "FILM|1981|버닝",
+    "id": "tmdb:movie:24124",
+    "title": "버닝",
+    "year": 1981,
+    "mediaType": "FILM",
+    "creator": "토니 메일럼",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "story": {
+        "text": "과거에 피해를 입었던 크롭시는 오랜 시간이 흐른 뒤 인근 여름 캠프에 나타나고 캠프에 모인 청소년들이 위험에 처한다.",
+        "kind": "observed",
+        "axis": "과거와 위협",
+        "source": {
+          "url": "https://www.arrowfilms.com/p/the-burning-blu-ray/11336797/",
+          "label": "Arrow Films 정식 배급 소개",
+          "anchor": "Tony Maylam 1981 summer camp horror, past harm leads Cropsy seeking revenge on nearby camp"
+        }
+      },
+      "mood": {
+        "text": "여름 캠프라는 평범한 휴식 장소에 오래전의 원한이 침입하며 즐거운 일상이 불안으로 변한다.",
+        "kind": "inference",
+        "axis": "일상 속 공포",
+        "source": {
+          "url": "https://www.arrowfilms.com/p/the-burning-blu-ray/11336797/",
+          "label": "Arrow Films 정식 배급 소개",
+          "anchor": "Tony Maylam 1981 summer camp horror, past harm leads Cropsy seeking revenge on nearby camp"
+        }
+      },
+      "idea": {
+        "text": "과거 자신이 겪은 피해를 이유로 크롭시는 다른 사람들에게 위협을 가한다. 자신의 상처가 무관한 사람들을 향한 복수를 정당화할 수 있는가?",
+        "kind": "inference",
+        "axis": "상처와 책임",
+        "source": {
+          "url": "https://www.arrowfilms.com/p/the-burning-blu-ray/11336797/",
+          "label": "Arrow Films 정식 배급 소개",
+          "anchor": "Tony Maylam 1981 summer camp horror, past harm leads Cropsy seeking revenge on nearby camp"
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "BOOK|2005|나를 보내지 마",
+        "BOOK|1995|눈먼 자들의 도시",
+        "ANIME|2004|몬스터"
+      ],
+      "story": [
+        "BOOK|1965|듄",
+        "MANGA|2005|빈란드 사가",
+        "ANIME|1985|천사의 알"
+      ],
+      "mood": [
+        "BOOK|1987|빌러비드",
+        "MANGA|2003|데스노트",
+        "ANIME|1988|건버스터"
+      ],
+      "idea": [
+        "MANGA|1999|20세기 소년",
+        "BOOK|1866|죄와 벌",
+        "ANIME|2023|플루토"
+      ],
+      "visual": [
+        "ANIME|1997|모노노케 히메",
+        "BOOK|1942|이방인",
+        "MANGA|1988|기생수"
+      ],
+      "discovery": [
+        "BOOK|2014|소년이 온다",
+        "MANGA|1989|베르세르크",
+        "ANIME|1988|은하영웅전설"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 186,
+    "edition": "FILM|1989|꼬마 대부",
+    "id": "tmdb:movie:416520",
+    "title": "꼬마 대부",
+    "year": 1989,
+    "mediaType": "FILM",
+    "creator": "강용규",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {},
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "BOOK|1948|설국",
+        "MANGA|2000|NANA",
+        "ANIME|2023|장송의 프리렌"
+      ],
+      "story": [
+        "BOOK|1868|작은 아씨들",
+        "MANGA|2001|강철의 연금술사",
+        "ANIME|1995|신세기 에반게리온"
+      ],
+      "mood": [
+        "BOOK|1847|제인 에어",
+        "GAME|2022|SIGNALIS",
+        "BOOK|2006|로드"
+      ],
+      "idea": [
+        "BOOK|1925|위대한 개츠비",
+        "ANIME|2003|도쿄 갓파더즈",
+        "BOOK|2017|파친코"
+      ],
+      "visual": [
+        "ANIME|2002|하이바네 연맹",
+        "BOOK|1961|솔라리스",
+        "ANIME|2005|충사"
+      ],
+      "discovery": [
+        "BOOK|2005|나를 보내지 마",
+        "ANIME|1998|카우보이 비밥",
+        "BOOK|2022|하녀"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 246,
+    "edition": "MANGA|2026|블루 자이언트 모멘텀",
+    "id": "googlebooks:cLwNEgAAQBAJ",
+    "title": "블루 자이언트 모멘텀",
+    "year": 2026,
+    "mediaType": "MANGA",
+    "creator": "Shinichi ISHIZUKA, NUMBER 8",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "story": {
+        "text": "다이와 콰르텟은 맨해튼에 도착한다. 재즈의 중심에서 연주하려던 네 사람은 공연 자리를 얻기 전에 생활을 꾸리는 일부터 막힌다.",
+        "kind": "observed",
+        "axis": "new-city-survival",
+        "source": {
+          "url": "https://shogakukan-comic.jp/book?isbn=9784098627509",
+          "label": "쇼가쿠칸 BLUE GIANT MOMENTUM 1권 소개·편집자 해설",
+          "anchor": "맨해튼에 도착한 콰르텟이 아직 공연은커녕 뉴욕 생활조차 어렵다고 밝힌다. 한국어판 Google Play cLwNEgAAQBAJ는 1권."
+        }
+      },
+      "mood": {
+        "text": "재즈의 중심지에 도착한 기대가 당장 생활하기도 어렵다는 현실과 부딪친다.",
+        "kind": "inference",
+        "axis": "arrival-uncertainty",
+        "source": {
+          "url": "https://shogakukan-comic.jp/book?isbn=9784098627509",
+          "label": "쇼가쿠칸 BLUE GIANT MOMENTUM 1권 소개·편집자 해설",
+          "anchor": "맨해튼에 도착한 콰르텟이 아직 공연은커녕 뉴욕 생활조차 어렵다고 밝힌다. 한국어판 Google Play cLwNEgAAQBAJ는 1권."
+        }
+      },
+      "idea": {
+        "text": "네 사람이 모여 있어도 연주할 자리를 얻기 전에는 뉴욕 생활을 버텨야 한다. 음악가가 함께 일하려면 재능 말고 어떤 조건이 필요한가?",
+        "kind": "inference",
+        "axis": "material-conditions-of-art",
+        "source": {
+          "url": "https://shogakukan-comic.jp/book?isbn=9784098627509",
+          "label": "쇼가쿠칸 BLUE GIANT MOMENTUM 1권 소개·편집자 해설",
+          "anchor": "맨해튼에 도착한 콰르텟이 아직 공연은커녕 뉴욕 생활조차 어렵다고 밝힌다. 한국어판 Google Play cLwNEgAAQBAJ는 1권."
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "BOOK|1952|노인과 바다",
+        "ANIME|1995|신세기 에반게리온",
+        "ANIME|2016|모브 사이코 100"
+      ],
+      "story": [
+        "BOOK|1868|작은 아씨들",
+        "FILM|2014|위플래쉬",
+        "ANIME|1988|건버스터"
+      ],
+      "mood": [
+        "BOOK|1847|제인 에어",
+        "FILM|1984|아마데우스",
+        "ANIME|1998|카우보이 비밥"
+      ],
+      "idea": [
+        "FILM|2021|드라이브 마이 카",
+        "FILM|1997|가타카",
+        "ANIME|1988|은하영웅전설"
+      ],
+      "visual": [
+        "FILM|2019|타오르는 여인의 초상",
+        "FILM|2011|트리 오브 라이프",
+        "ANIME|2010|다다미 넉 장 반 세계일주"
+      ],
+      "discovery": [
+        "BOOK|1919|데미안",
+        "ANIME|2014|핑퐁",
+        "FILM|2014|인터스텔라"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 241,
+    "edition": "TV|2013|아마짱",
+    "id": "tmdb:tv:64347",
+    "title": "아마짱",
+    "year": 2013,
+    "mediaType": "TV",
+    "creator": "구도 간쿠로",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "story": {
+        "text": "도쿄의 생활 속도에 적응하기 힘들었던 고등학생 아키는 24년 만에 고향으로 향하는 엄마 하루코와 함께 처음으로 기타산리쿠를 찾는다.",
+        "kind": "observed",
+        "axis": "성장과 장소",
+        "source": {
+          "url": "https://spdy.jp/en/news-en/s152646/",
+          "label": "주연 NON 소속사 Speedy 공식 재방송 소개",
+          "anchor": "2013 NHK morning drama; Aki withdraws in Tokyo, visits northern Sanriku with mother returning after 24 years"
+        }
+      },
+      "mood": {
+        "text": "도시에서 위축됐던 소녀가 엄마의 오래된 고향을 만나는 변화에서 새로운 환경이 주는 해방감이 느껴진다.",
+        "kind": "inference",
+        "axis": "답답함과 해방",
+        "source": {
+          "url": "https://spdy.jp/en/news-en/s152646/",
+          "label": "주연 NON 소속사 Speedy 공식 재방송 소개",
+          "anchor": "2013 NHK morning drama; Aki withdraws in Tokyo, visits northern Sanriku with mother returning after 24 years"
+        }
+      },
+      "idea": {
+        "text": "아키는 도쿄의 속도를 따라가기 어려워하지만 엄마가 돌아온 고향에서 다른 일상의 가능성을 마주한다. 개인이 사회의 속도에 맞추는 것과 자신에게 맞는 삶을 찾아가는 것 중 무엇이 성장인가?",
+        "kind": "inference",
+        "axis": "적응과 자기 선택",
+        "source": {
+          "url": "https://spdy.jp/en/news-en/s152646/",
+          "label": "주연 NON 소속사 Speedy 공식 재방송 소개",
+          "anchor": "2013 NHK morning drama; Aki withdraws in Tokyo, visits northern Sanriku with mother returning after 24 years"
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "BOOK|1847|제인 에어",
+        "ANIME|2014|핑퐁",
+        "MANGA|1998|배가본드"
+      ],
+      "story": [
+        "BOOK|1868|작은 아씨들",
+        "ANIME|1995|신세기 에반게리온",
+        "ANIME|1988|건버스터"
+      ],
+      "mood": [
+        "FILM|2019|타오르는 여인의 초상",
+        "MANGA|2000|NANA",
+        "FILM|1984|아마데우스"
+      ],
+      "idea": [
+        "MANGA|2005|빈란드 사가",
+        "ANIME|1988|은하영웅전설",
+        "FILM|1972|대부"
+      ],
+      "visual": [
+        "ANIME|2016|모브 사이코 100",
+        "BOOK|1952|노인과 바다",
+        "FILM|2011|트리 오브 라이프"
+      ],
+      "discovery": [
+        "MANGA|1990|슬램덩크",
+        "ANIME|1997|소녀혁명 우테나",
+        "FILM|2014|인터스텔라"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 299,
+    "edition": "TV|2025|치하야후루: 메구리",
+    "id": "tmdb:tv:284241",
+    "title": "치하야후루: 메구리",
+    "year": 2025,
+    "mediaType": "TV",
+    "creator": "코이즈미 노리히로",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "story": {
+        "text": "내신 점수 때문에 카루타부에 이름만 올렸던 메구리는 선배들의 은퇴 시합에 인원 보충으로 참가해 패배 후 우는 선배들을 본다. 선배가 떠나자 부는 폐부 위기에 놓인다.",
+        "kind": "observed",
+        "axis": "성장과 경쟁",
+        "source": {
+          "url": "https://www.ntv.co.jp/chihayafuru-meguri/story/01.html",
+          "label": "닛폰TV 1화 줄거리",
+          "anchor": "Meguru joins for grades, sees seniors cry after loss; club nearly dissolves; Kana asks when she could cry similarly"
+        }
+      },
+      "mood": {
+        "text": "시간 효율을 중시하던 메구리가 패배한 선배들이 주저앉아 우는 모습을 이해하려 하면서 처음으로 열정을 갈망하는 마음이 드러난다.",
+        "kind": "inference",
+        "axis": "놀라움과 갈망",
+        "source": {
+          "url": "https://www.ntv.co.jp/chihayafuru-meguri/story/01.html",
+          "label": "닛폰TV 1화 줄거리",
+          "anchor": "Meguru joins for grades, sees seniors cry after loss; club nearly dissolves; Kana asks when she could cry similarly"
+        }
+      },
+      "idea": {
+        "text": "메구리에게 카루타는 내신 관리 수단이지만 고문 카나는 함께 몰두했던 과거를 값진 경험으로 여긴다. 성과로 환산되지 않는 시간에도 가치가 있는가?",
+        "kind": "inference",
+        "axis": "효율과 열정",
+        "source": {
+          "url": "https://www.ntv.co.jp/chihayafuru-meguri/story/01.html",
+          "label": "닛폰TV 1화 줄거리",
+          "anchor": "Meguru joins for grades, sees seniors cry after loss; club nearly dissolves; Kana asks when she could cry similarly"
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "BOOK|1847|제인 에어",
+        "ANIME|1988|은하영웅전설",
+        "FILM|2019|타오르는 여인의 초상"
+      ],
+      "story": [
+        "BOOK|1868|작은 아씨들",
+        "FILM|2014|인터스텔라",
+        "MANGA|1998|배가본드"
+      ],
+      "mood": [
+        "MANGA|1990|슬램덩크",
+        "BOOK|1952|노인과 바다",
+        "ANIME|1997|소녀혁명 우테나"
+      ],
+      "idea": [
+        "MANGA|2005|빈란드 사가",
+        "FILM|1984|아마데우스",
+        "ANIME|1998|카우보이 비밥"
+      ],
+      "visual": [
+        "FILM|2014|위플래쉬",
+        "ANIME|2016|모브 사이코 100",
+        "MANGA|2000|NANA"
+      ],
+      "discovery": [
+        "ANIME|2010|다다미 넉 장 반 세계일주",
+        "ANIME|1988|건버스터",
+        "FILM|1972|대부"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 429,
+    "edition": "TV|2012|유리가면",
+    "id": "tmdb:tv:195749",
+    "title": "유리가면",
+    "year": 2012,
+    "mediaType": "TV",
+    "creator": "성도준 · 김용민",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "story": {
+        "text": "살인자의 딸로 태어난 여성은 자신이 선택하지 않은 출신으로 겪는 고난 속에서 살아남고 복수를 계획한다.",
+        "kind": "observed",
+        "axis": "생존과 복수",
+        "source": {
+          "url": "https://www.studiodragon.net/en/works/portfolio/glass-mask/",
+          "label": "Studio Dragon 제작 포트폴리오",
+          "anchor": "2012 TV series follows a woman whose father is a murderer, hardship and revenge"
+        }
+      },
+      "mood": {
+        "text": "자신이 저지르지 않은 일 때문에 가혹한 삶을 견디는 인물이 복수를 준비하며 억울함과 분노가 생존의 의지로 전환된다.",
+        "kind": "inference",
+        "axis": "억울함과 분노",
+        "source": {
+          "url": "https://www.studiodragon.net/en/works/portfolio/glass-mask/",
+          "label": "Studio Dragon 제작 포트폴리오",
+          "anchor": "2012 TV series follows a woman whose father is a murderer, hardship and revenge"
+        }
+      },
+      "idea": {
+        "text": "아버지의 죄를 이유로 딸도 고난을 겪는다. 혈연으로 이어진 과거와 개인이 직접 한 행위 사이에서 책임은 어떻게 구분되어야 하는가?",
+        "kind": "inference",
+        "axis": "출신과 책임",
+        "source": {
+          "url": "https://www.studiodragon.net/en/works/portfolio/glass-mask/",
+          "label": "Studio Dragon 제작 포트폴리오",
+          "anchor": "2012 TV series follows a woman whose father is a murderer, hardship and revenge"
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "FILM|2003|살인의 추억",
+        "BOOK|1925|위대한 개츠비",
+        "FILM|1984|아마데우스"
+      ],
+      "story": [
+        "BOOK|2007|채식주의자",
+        "FILM|1966|퍼소나",
+        "FILM|1958|현기증"
+      ],
+      "mood": [
+        "FILM|2019|타오르는 여인의 초상",
+        "BOOK|1989|남아 있는 나날",
+        "BOOK|1950|고독한 군중"
+      ],
+      "idea": [
+        "FILM|2008|시네도키, 뉴욕",
+        "BOOK|1948|인간 실격",
+        "ANIME|2023|플루토"
+      ],
+      "visual": [
+        "BOOK|1995|눈먼 자들의 도시",
+        "ANIME|1997|퍼펙트 블루",
+        "FILM|2018|버닝"
+      ],
+      "discovery": [
+        "ANIME|1997|소녀혁명 우테나",
+        "FILM|2016|문라이트",
+        "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 438,
+    "edition": "TV|2018|향수",
+    "id": "tmdb:tv:84052",
+    "title": "향수",
+    "year": 2018,
+    "mediaType": "TV",
+    "creator": "Philipp Kadelbach",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "story": {
+        "text": "사망한 가수 사건을 조사하던 수사가 과거 기숙학교에서 향기를 통해 권력과 사랑을 얻으려 실험했던 다섯 사람에게 닿는다.",
+        "kind": "observed",
+        "axis": "욕망과 과거",
+        "source": {
+          "url": "https://www.filmstiftung.de/news/filmstiftungsgefoerderte-serie-parfum-tv-premiere-14-november/",
+          "label": "제작지원기관 Filmstiftung NRW 공식 소개",
+          "anchor": "2018 Philipp Kadelbach adaptation, five boarding school students experiment with scent seeking power and love"
+        }
+      },
+      "mood": {
+        "text": "사랑받고 싶은 욕망이 인간의 향을 통제하려는 실험으로 변해 갔다는 과거가 밝혀지면서 매혹과 불쾌함이 뒤섞인다.",
+        "kind": "inference",
+        "axis": "끌림과 불안",
+        "source": {
+          "url": "https://www.filmstiftung.de/news/filmstiftungsgefoerderte-serie-parfum-tv-premiere-14-november/",
+          "label": "제작지원기관 Filmstiftung NRW 공식 소개",
+          "anchor": "2018 Philipp Kadelbach adaptation, five boarding school students experiment with scent seeking power and love"
+        }
+      },
+      "idea": {
+        "text": "학생들은 향을 이용해 권력과 사랑을 얻으려 했다. 상대의 감정에 영향을 주어 얻은 애정은 스스로 선택한 사랑과 같은가?",
+        "kind": "inference",
+        "axis": "사랑과 통제",
+        "source": {
+          "url": "https://www.filmstiftung.de/news/filmstiftungsgefoerderte-serie-parfum-tv-premiere-14-november/",
+          "label": "제작지원기관 Filmstiftung NRW 공식 소개",
+          "anchor": "2018 Philipp Kadelbach adaptation, five boarding school students experiment with scent seeking power and love"
+        }
+      }
+    },
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "BOOK|1987|빌러비드",
+        "FILM|2003|올드보이",
+        "ANIME|2026|장송의 프리렌 2기"
+      ],
+      "story": [
+        "BOOK|1967|백년의 고독",
+        "FILM|2022|애프터썬",
+        "FILM|2009|마더"
+      ],
+      "mood": [
+        "FILM|2004|이터널 선샤인",
+        "BOOK|1989|남아 있는 나날",
+        "FILM|1958|현기증"
+      ],
+      "idea": [
+        "BOOK|1987|노르웨이의 숲",
+        "FILM|2014|인터스텔라",
+        "ANIME|1998|카우보이 비밥"
+      ],
+      "visual": [
+        "FILM|2023|패스트 라이브즈",
+        "FILM|2000|화양연화",
+        "MANGA|1994|몬스터"
+      ],
+      "discovery": [
+        "FILM|2000|메멘토",
+        "MANGA|1999|20세기 소년",
+        "FILM|2021|드라이브 마이 카"
+      ]
+    },
+    "status": "unresolved"
+  },
+  {
+    "index": 440,
+    "edition": "TV|2014|인형의 집",
+    "id": "tmdb:tv:88800",
+    "title": "인형의 집",
+    "year": 2014,
+    "mediaType": "TV",
+    "creator": "이규식",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {},
+    "priorProofs": [],
+    "baselineDecks": {
+      "deep": [
+        "FILM|1979|스토커",
+        "BOOK|2022|하녀",
+        "ANIME|2004|몬스터"
+      ],
+      "story": [
+        "FILM|2019|어스",
+        "FILM|2019|기생충",
+        "MANGA|1999|20세기 소년"
+      ],
+      "mood": [
+        "BOOK|1847|제인 에어",
+        "BOOK|1995|눈먼 자들의 도시",
+        "FILM|1958|현기증"
+      ],
+      "idea": [
+        "BOOK|1987|빌러비드",
+        "FILM|2003|살인의 추억",
+        "FILM|2003|올드보이"
+      ],
+      "visual": [
+        "GAME|2022|SIGNALIS",
+        "BOOK|1915|변신",
+        "FILM|2001|멀홀랜드 드라이브"
+      ],
+      "discovery": [
+        "FILM|2016|아가씨",
+        "BOOK|2006|로드",
+        "ANIME|2023|플루토"
+      ]
+    },
+    "status": "unresolved"
+  }
+]

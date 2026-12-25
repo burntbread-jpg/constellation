@@ -1,0 +1,24 @@
+[
+  {
+    "seedIndex": 255,
+    "source": "MANGA|2017|[고화질] 미드나이트 불새",
+    "sourceId": "googlebooks:6yo6DwAAQBAJ",
+    "reason": "13권 PA8 미리보기 직접 열람 실패가 해소되지 않았다. 기존 구체 패널 설명 또는 표지나 임의 권차로 대체하지 않는다.",
+    "attempts": [
+      "https://play.google.com/books/reader?id=6yo6DwAAQBAJ&hl=ko&pg=GBS.PA8",
+      "https://www.googleapis.com/books/v1/volumes/6yo6DwAAQBAJ",
+      "https://www.latimes.com/entertainment/envelope/la-et-mn-whiplash-scene-20141209-story.html"
+    ]
+  },
+  {
+    "seedIndex": 368,
+    "source": "MANGA|2011|Ghost in the shell. Stand alone complex",
+    "sourceId": "googlebooks:00bqygAACAAJ",
+    "reason": "공식 코단샤 2011.05.24 영어 인쇄본 1권(ISBN 9781935429852)의 고위 공직자 납치와 공안9과 수사 확인. 그러나 Google Books 키 00bqygAACAAJ가 정확히 1권인지 공개 서지 재접근 실패로 독립 입증되지 않아 해당 권의 사건을 임의 적용하지 않는다.",
+    "attempts": [
+      "https://kodansha.us/series/ghost-in-the-shell-stand-alone-complex/volume-1/",
+      "https://books.google.com/books?id=00bqygAACAAJ",
+      "https://www.googleapis.com/books/v1/volumes/00bqygAACAAJ"
+    ]
+  }
+]

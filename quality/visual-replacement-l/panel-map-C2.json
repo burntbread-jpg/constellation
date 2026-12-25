@@ -1,0 +1,76 @@
+[
+  {
+    "id": "ad668eaa1715de32140a10d0",
+    "kind": "candidate",
+    "row": 606,
+    "proposal": {
+      "row": 606,
+      "source": "ANIME|2009|강철의 연금술사 BROTHERHOOD",
+      "sourceId": "tmdb:tv:31911",
+      "oldTarget": "ANIME|2003|텍스놀라이즈",
+      "oldTargetId": "catalog:anime:텍스놀라이즈:2003",
+      "target": "ANIME|2006|파프리카",
+      "targetId": "catalog:anime:파프리카:2006",
+      "visualA": {
+        "text": "카메다 요시미치는 TV판 원화를 펴 보이며 한 컷 안에서 얼굴이 화면을 채울 때까지 접근했다가 후퇴하고, 다음 컷에서도 접근과 후퇴를 반복하는 구도를 설명한다. 화면이 얼굴로 덮일 때 배경 그림을 갈아 끼울 수 있다.",
+        "url": "https://fullfrontal.moe/kameda/",
+        "label": "원화가 카메다 요시미치 · 원화집 도판과 인터뷰",
+        "anchor": "It’s the way I draw now: 먼저 쓰루 즐겨 쓰던 기법, 이어 Milos와 구분해 TV show 원화의 두 접근·후퇴를 직접 짚음."
+      },
+      "visualB": {
+        "text": "식당 앞에서 스케이터 뒤로 뛰어든 파프리카가 티셔츠의 그림이 된다. 그림이 화면을 가득 채우면, 같은 인물이 다른 거리에서 뒤로 한 발 튕긴다.",
+        "url": "https://mubi.com/en/notebook/posts/one-shot-paprika",
+        "label": "MUBI Notebook · 원 장면 도판과 7초 숏 분석",
+        "anchor": "Dan Schindel, One Shot: Paprika, 2024-11-20, 식당 출구→티셔츠→다른 거리. 콘 소유 사이트 인터뷰 Q4에서 세부 전환을 콘티로 확정한 제작 과정 확인."
+      },
+      "bridge": "얼굴이 화면을 덮는 순간과 티셔츠 그림이 화면을 덮는 순간을 비교해 보세요. 주변 풍경이 잠시 안 보이는 틈에 작화의 시점이, 꿈에서는 아예 거리 자체가 바뀝니다.",
+      "sourceIdentity": {
+        "url": "https://www.hagaren.jp/about/story.html",
+        "claim": "이리에 야스히로 감독의 2009–10 TV 애니메이션. 2003년판·극장판이 아니라 2009년판 원화가 카메다의 증언."
+      },
+      "targetIdentity": {
+        "url": "https://www.sonypictures.com/movies/paprika",
+        "claim": "콘 사토시 감독, 츠츠이 원작 소설이 아닌 2006년 극장판 애니메이션."
+      },
+      "status": "source-checked"
+    },
+    "digest": "ad668eaa1715de32140a10d0fbb8e15e6a533578034f5aed0e4e345af5a4bd69"
+  },
+  {
+    "id": "83be5217195d87dab6a55102",
+    "kind": "candidate",
+    "row": 764,
+    "proposal": {
+      "row": 764,
+      "source": "MANGA|2011|은수저",
+      "sourceId": "catalog:undefined",
+      "oldTarget": "MANGA|2003|데스노트",
+      "oldTargetId": "catalog:manga:데스노트:series",
+      "target": "ANIME|1984|바람계곡의 나우시카",
+      "targetId": "catalog:anime:바람계곡의나우시카:1984",
+      "visualA": {
+        "text": "1권 표지에서는 얼룩소 머리와 등이 화면을 가로질러, 그 옆에 두 손을 머리 뒤로 모은 학생의 몸집이 작아 보인다.",
+        "url": "https://www.shogakukan.co.jp/thumbnail/snsbooks/09123180",
+        "label": "쇼가쿠칸 · 아라카와 히로무 원작 1권 정식 표지",
+        "anchor": "ISBN 9784091231802 표지 원화, 넓은 소의 옆면과 오른쪽 학생. 본문 칸 교차라고 주장하지 않음."
+      },
+      "visualB": {
+        "text": "오무의 붉은 눈들이 화면 뒤를 가득 채운다. 그 앞을 가로지르는 흰 활공기와 왼쪽의 새 두 마리(한 마리에는 기수가 보인다)가 자가 되어 오무의 폭을 드러낸다.",
+        "url": "https://www.ghibli.jp/gallery/nausicaa009.jpg",
+        "label": "스튜디오 지브리 공식 장면 사진",
+        "anchor": "nausicaa009, 정면 오무·붉은 눈, 앞쪽 흰 활공기. 015의 날개 달린 곤충과 혼동하지 않음."
+      },
+      "bridge": "소의 얼룩과 오무의 붉은 눈을 따라 화면을 가로질러 보세요. 사람에게 익숙한 크기인 학생과 활공기를 바로 옆에 두니, 동물이 얼마나 큰지 숫자 없이도 읽힙니다.",
+      "sourceIdentity": {
+        "url": "https://www.shogakukan.co.jp/books/09123180",
+        "claim": "아라카와 히로무 만화 『銀の匙 Silver Spoon』 1권, 2011년 쇼가쿠칸."
+      },
+      "targetIdentity": {
+        "url": "https://www.ghibli.jp/works/nausicaa/",
+        "claim": "미야자키 하야오 원작·각본·감독, 1984.03.11 개봉 극장판. 제작은 당시 톱크래프트."
+      },
+      "status": "source-checked"
+    },
+    "digest": "83be5217195d87dab6a551022f58422f4dfcd129cc5a691b55123b289751c891"
+  }
+]

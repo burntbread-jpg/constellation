@@ -1,0 +1,43 @@
+[
+  {
+    "index": 424,
+    "grade": "strict",
+    "checked": [
+      "https://siff.kr/films/%ED%94%BC%EC%95%84%EB%8B%88%EC%8A%A4%ED%8A%B8/",
+      "https://www.themoviedb.org/movie/814681"
+    ],
+    "rationale": "SIFF lines 75–77 and 159–168 identify 2021 short The pianist, Jo Eun-sun, 28m25s, KAFA. Direct HTTP GET 200 returned canonical TMDB 814681-the-pianist with Korean title, 2021/05/01 KR, 29m and Jo Eun-sun. Exact identity corroborated, no poster approval."
+  },
+  {
+    "index": 439,
+    "grade": "strict",
+    "checked": [
+      "https://miuchisuzue.com/garakame/tv-drama/",
+      "https://www.themoviedb.org/tv/84196"
+    ],
+    "rationale": "Direct source HTTP 200 independently confirms official creator's archive lists Part1 1997-07-07–09-15 (11) and Part2 1998-04-13–06-29 (12), both Yumi Adachi as Maya. Direct TMDB HTTP 200 canonical 84196-garasu-no-kamen shows Korean title 유리가면 (1997), Japanese title and season 2 1998 12 episodes, air dates match. Label must include both runs; separate special not asserted, no poster."
+  },
+  {
+    "index": 441,
+    "grade": "strict",
+    "checked": [
+      "https://theghostintheshell.jp/en/series/arise",
+      "https://theghostintheshell.jp/en/news/all-anime-exhibition",
+      "https://www.wikidata.org/wiki/Special:EntityData/Q13511909.json"
+    ],
+    "rationale": "Official franchise site lines 52–60 separates ARISE and THE NEW MOVIE; retrospective line 46 explicitly names 2013 OVA directed by Kazuchika Kise. Direct raw provider JSON HTTP 200 Q13511909 returns exact en/ja/ko labels, P31 two types, P57 Q11677791, P156 points to Q20038326. Exact series identity, no cover."
+  },
+  {
+    "index": 442,
+    "grade": "partial",
+    "checked": [
+      "https://www.wikidata.org/wiki/Special:EntityData/Q18685033.json",
+      "https://www.wikidata.org/wiki/Special:EntityData/Q116481853.json",
+      "https://www.sigongsa.com/comics/writerView.php?page=1&search=all&searchword=&seq=10674&subpage=2",
+      "https://sigongsa.com/search/search.php?catecode=04040400&detail_searchword=&old_searchword=&ordertype=bookname&page=119&searchword=",
+      "https://www.yes24.com/product/goods/66526",
+      "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=214188"
+    ],
+    "rationale": "Direct exact Q18685033 JSON HTTP 200 has House of the Marionettes and 인형의 집 labels, P50 Junji Ito, P179 Q116481853. Direct reciprocal Q116481853 JSON names Horror World of Junji Ito and explicitly lists Q18685033 as P527 with P1545 volume 10, not a single-story item. However Korean original publisher alternate catalogue lines 89–94 confirms Korean volume 8, 1999-08-13; YES24 lines 682–697 and Aladin 733–736,790 identify Korean volume 8 ISBN 9788952702630, 150pp, matching title. The Japanese volume 10 and Korean volume 8 are distinct numbering and exact contents equivalence is not established; publisher confirms existence but no contents table or cross-edition link proving whole-Q coverage. Hold exact Korean edition mapping until verified; no English aliases, no cover."
+  }
+]

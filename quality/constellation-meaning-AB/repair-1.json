@@ -1,0 +1,40 @@
+[
+  {
+    "profile": "AA-02-B",
+    "id": "proposal:aed49c2be31eb8a2f1fb-repair1",
+    "source": "FILM|1972|대부",
+    "target": "BOOK|1866|죄와 벌",
+    "sourceId": "tmdb:movie:238",
+    "targetId": "openlibrary:/works/OL45018229W",
+    "sourceCreator": "프랜시스 포드 코폴라",
+    "targetCreator": "표도르 도스토옙스키",
+    "mode": "idea",
+    "reason": "《대부》에서 마이클은 형 소니를 죽음으로 몰고 간 코니의 남편 카를로의 죽음에 관여하고도 아내 케이에게 그 사실을 부인한다. 문이 닫히면서 케이는 남편의 세계에서 배제된다. 《죄와 벌》의 라스콜니코프는 전당포 주인을 죽인 뒤 소냐에게 범행을 고백하며 자신이 나폴레옹처럼 될 수 있다고 믿었음을 털어놓는다. 자신이 정한 목적을 위해 저지른 살인 앞에서 가까운 사람에게 진실을 감추는 선택과 드러내는 선택이 관계와 책임을 어떻게 바꾸는가를 대비한다.",
+    "citations": [
+      {
+        "edition": "FILM|1972|대부",
+        "source": "https://catalog.afi.com/Film/54023-THE-GODFATHER?cxt=topsearches",
+        "label": "AFI 1972년 영화 상세 기록",
+        "anchor": "History, 108행: Michael의 명령으로 Carlo가 살해됨; Synopsis 마지막 장면 및 Kay에게 닫힌 문.",
+        "facet": "idea",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|1972|대부",
+        "source": "https://www.northcountrypublicradio.org/news/npr/502250244/to-make-the-godfather-his-way-francis-ford-coppola-waged-a-studio-battle",
+        "label": "NPR Fresh Air 코폴라 감독 직접 인터뷰",
+        "anchor": "최종 장면 대담: Kay가 Carlo의 죽음에 관한 진실을 묻고 Michael이 답하는 장면, 문이 닫히는 결말.",
+        "facet": "idea",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1866|죄와 벌",
+        "source": "https://www.gutenberg.org/files/2554/2554-h/2554-h.htm",
+        "label": "Project Gutenberg 원작 소설 원문(Constance Garnett 영어 번역)",
+        "anchor": "제5부 제4장, 5717–5729행: Raskolnikov가 Sonia에게 전당포 노파를 살해한 사실과 나폴레옹이 되고 싶었다는 이유를 고백.",
+        "facet": "idea",
+        "kind": "observed"
+      }
+    ]
+  }
+]

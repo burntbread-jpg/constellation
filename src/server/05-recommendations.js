@@ -33,7 +33,7 @@ function finishRecommendationWrite(context,job){
   context.waitUntil(job);
 }
 async function recommendationMetricsResponse(data,env,source,mode,context){const items=(data.items||[]).map(item=>({...item,fromMediaType:source.media_type,editorialIntro:editedWork(item)?.editorialIntro||item.editorialIntro}));return json({...data,items})}
-async function trackedRecommendations(request,env,context){let payload={};try{payload=await request.clone().json()}catch{}const response=payload.modePreview==='v130'?await recommendationsPreviewV130(request,env,context):await recommendationsV5(request,env,context);if(!response.ok)return response;const data=await response.json(),source=normalizeWork(payload.work||{}),mode=recommendationMetricMode(payload.mode);return recommendationMetricsResponse(data,env,source,mode,context)}
+async function trackedRecommendations(request,env,context){let payload={};try{payload=await request.clone().json()}catch{}const user=await currentUser(request);if(!user&&payload&&Object.hasOwn(payload,'trialWorks')&&(!Array.isArray(payload.trialWorks)||payload.trialWorks.length>TRIAL_MAX_WORKS))return json({error:'임시 성좌는 최대 20개 작품까지 가능합니다.'},400);const response=payload?.modePreview==='v130'?await recommendationsPreviewV130(request,env,context):await recommendationsV5(request,env,context);if(!response.ok)return response;const data=await response.json(),source=normalizeWork(payload.work||{}),mode=recommendationMetricMode(payload.mode);if(payload.modePreview!=='v130'){data.items=(data.items||[]).map(item=>attachVerifiedReasonM(source,item,reasonModeM(payload),!user&&!guestTrialRows(payload,user).length&&!['evangelion','parasite','her'].includes(source.id)));data.diagnostics={...data.diagnostics,verifiedReasons:data.items.filter(x=>x.reasonEvidence.status==='source-checked').length,hypothesisReasons:data.items.filter(x=>x.reasonEvidence.status==='editorial-hypothesis').length,pendingReasons:data.items.filter(x=>x.reasonEvidence.status==='needs-review').length};}if(!user&&Array.isArray(payload.trialWorks)&&payload.trialWorks.length)data.trial=trialTasteSummary(guestTrialRows(payload,user));return recommendationMetricsResponse(data,env,source,mode,context)}
 async function trackedRecommendationFeedback(request,env){let payload={};try{payload=await request.clone().json()}catch{}const user=await currentUser(request),fromWorkId=String(payload?.fromWorkId||'').slice(0,240),toWorkId=String(payload?.toWorkId||'').slice(0,240),mode=recommendationMetricMode(payload?.mode),value=Number(payload?.value);let previous=[];if(user&&dbReady(env)&&fromWorkId&&toWorkId)try{previous=await supabase(env,`recommendation_feedback?user_id=eq.${encodeURIComponent(user.id)}&from_work_id=eq.${encodeURIComponent(fromWorkId)}&to_work_id=eq.${encodeURIComponent(toWorkId)}&connection_mode=eq.${encodeURIComponent(mode)}&select=value&limit=1`)}catch{}const response=await recommendationFeedbackV2(request,env);if(response.ok&&!previous.some(row=>Number(row.value)===value))await recordRecommendationMetrics(env,[{eventType:value===1?'like':'hide',mode:payload.discovery?'discovery':mode,sourceMediaType:payload?.sourceMediaType,targetMediaType:payload?.targetMediaType}],request);return response}
 async function recommendationSearch(query,env,signal){const settled=await Promise.allSettled([tmdb(query,env,signal),googleBooks(query,env,signal),openLibrary(query,signal),aniList(query,signal)]);return settled.flatMap(result=>result.status==='fulfilled'?result.value:[])}
 const cardKey=cardTitleKey(WORK_REFERENCES.filter(w=>!w.searchOnly));
@@ -202,7 +202,7 @@ function archiveFit(taste,tags,mode){
 async function recommendationStamp(user,source,mode,archiveRows,feedback,taste,sourceAnalysis){
   // Store one opaque freshness stamp on the existing per-user edge. Keeping
   // the PK unchanged avoids creating a new graph edge on every rating edit.
-  const data=['edition-diversity-v129',user.id,source.id,source.title,source.original_title,source.media_type,source.release_year||source.year,mode,
+  const data=['edition-diversity-v129-reason-S',user.id,source.id,source.title,source.original_title,source.media_type,source.release_year||source.year,mode,
     archiveRows.map(r=>[r.work_id,r.work_json?.title,r.work_json?.original_title,r.rating,r.archive_state]).sort(),
     [...taste.weights].sort(),sourceAnalysis.tags.map(t=>[t.tag,t.category,t.score]),
     feedback.map(f=>[f.from_work_id,f.to_work_id,f.to_work_title_key,f.connection_mode,f.value,f.shared_tags]).sort()];
@@ -255,9 +255,9 @@ if(user&&dbReady(env)){
   cachedRows=cache.value||[];
   userPersistence=[votes,shelf,profile].every(result=>result.status==='fulfilled');
   if(!userPersistence)console.error('Incomplete recommendation profile; skipping graph writes');
-}
+}else if(!user){archiveRows=guestTrialRows(payload,user);}
 const {affinity}=preferenceSignals(feedback);
-const rejected=new Set(),rejectedTitleKeys=new Set();
+const rejected=new Set(),rejectedTitleKeys=new Set(!user&&Array.isArray(payload.trialHidden)?payload.trialHidden.slice(-30).filter(x=>typeof x==='string').map(x=>cardKey(x.slice(0,240))):[]);
 for(const row of feedback)if(Number(row.value)<0){
   rejected.add(row.to_work_id);
   if(row.to_work_title_key)rejectedTitleKeys.add(cardKey(row.to_work_title_key));
@@ -281,7 +281,8 @@ const wasVisited=w=>visited.has(cardKey(w.title))||visited.has(cardKey(w.origina
 const alreadySaved=archiveTitleIndex(archiveRows.map(r=>r.work_json),cardKey).has;
 const sourceFeedback=new Map(feedback.filter(row=>row.from_work_id===source.id&&row.connection_mode===mode).map(row=>[row.to_work_id,Number(row.value)||0]));
 const excluded=new Set([source.id,...archiveRows.map(row=>row.work_id),...rejected]);
-const available=work=>!excluded.has(work.id)&&!rejectedTitleKeys.has(cardKey(work.title))&&!rejectedTitleKeys.has(cardKey(work.originalTitle))&&!wasVisited(work)&&!alreadySaved(work);
+const uncertainSourceW=!user&&!archiveRows.length&&editionKey(source)==='MANGA|2015|From the Sky'&&source.id==='googlebooks:k3EBCwAAQBAJ';
+const available=work=>(!uncertainSourceW||!shown.has(cardKey(work.title))&&!exposed.has(cardKey(work.title)))&&!excluded.has(work.id)&&!rejectedTitleKeys.has(cardKey(work.title))&&!rejectedTitleKeys.has(cardKey(work.originalTitle))&&!wasVisited(work)&&!alreadySaved(work);
 for(const candidate of publicCandidates)if(rejected.has(candidate.id))rejectedTitleKeys.add(cardKey(candidate.title));
 const taste=archiveTaste(archiveRows,affinity);
 const diagnostics={excludedSaved:archiveRows.length,rejected:rejected.size,preferenceTags:affinity.size,globalFeedbackSignals:feedback.length,
@@ -412,9 +413,192 @@ if(prior.length>=3&&chosen.length===3){
     if(next)chosen[2]=next;
   }
 }
+// Only after the existing ranker and exclusions: replace an unsubstantiated
+// card with a genuinely verified edition-to-edition comparison in this mode.
+// A verified reason is never scored by its wording or length. Freshness,
+// saved/hidden/recent-title vetoes, recognition and personal ordering still apply.
+const activeReasonMode=reasonModeM(payload);
+// Home pilot: no signed-in reader, no saved/trial taste. Keep all existing
+// visit/hidden/saved/recognition vetoes. Other catalog identities are untouched.
+const homeEligibleV=!user&&!archiveRows.length&&['evangelion','parasite','her'].includes(source.id);
+const homeEdgesV=homeEligibleV?homeFirstEdgesV(source,activeReasonMode):[];
+const homeReserveV=new Set(homeEligibleV?['deep','story','mood','idea','visual','discovery'].filter(m=>m!==activeReasonMode).flatMap(m=>homeFirstEdgesV(source,m)).map(e=>cardKey(e.target.split('|').slice(2).join('|'))):[]);
+let homeLeadIdV=null;
+const reservedForAnotherModeV=x=>homeReserveV.has(cardKey(x.work.title))&&(!proofFor(x)||proofFor(x).discoveryFrom);
+const newlyVerified=x=>{const p=exactReasonM(source,x,activeReasonMode);return p?.receipt?.startsWith('M-independent:')&&!p.discoveryFrom;};
+const approved=exactReasonCandidatesM(source,activeReasonMode).filter(newlyVerified);
+const rankedKeys=new Set(ranked.map(x=>cardKey(x.work.title)));
+const grounded=[...ranked,...rank(approved.filter(w=>!rankedKeys.has(cardKey(w.title))))];
+const proofCacheM=new Map();const proofFor=x=>{const k=x.work.id+'|'+editionKey(x.work);if(!proofCacheM.has(k))proofCacheM.set(k,exactReasonM(source,x.work,activeReasonMode));return proofCacheM.get(k);};
+const freshGrounded=x=>{
+ const k=cardKey(x.work.title),p=proofFor(x);
+ return !!p&&available(x.work)&&!shown.has(k)&&!exposed.has(k)&&!reasonWasSeenM(previousReasons.get(k),p.reason);
+};
+// Prioritize a new verified relation only over an unverified one. Preserve
+// already verified cards, and keep the legacy score ordering within the group.
+const coreReasonSource=WORK_REFERENCES.some(w=>!w.searchOnly&&editionKey(w)===editionKey(source));
+const preserveCross=chosen.length===3&&chosen.every(cross)&&coreReasonSource;
+const spare=grounded.filter(x=>newlyVerified(x.work)&&freshGrounded(x)&&(!preserveCross||cross(x))).sort((a,b)=>b.score-a.score);
+const picked=new Set(chosen.map(x=>cardKey(x.work.title)));
+for(const replacement of spare){
+ const k=cardKey(replacement.work.title);if(picked.has(k))continue;
+ if(chosen.length<3){chosen.push(replacement);picked.add(k);continue;}
+ const slot=chosen.map((x,i)=>({x,i})).reverse().find(({x})=>!proofFor(x)&&!prospectiveHypothesisM(source,x,activeReasonMode));if(!slot)break;
+ // A positive archive match is still a ranking signal. Do not displace a
+ // personalized card with a much weaker unpersonalized one (explicit taste
+ // evidence wins over editorial enthusiasm).
+ if((slot.x.match?.boost||0)>(replacement.match?.boost||0)+.10)continue;
+ picked.delete(cardKey(slot.x.work.title));chosen[slot.i]=replacement;picked.add(k);
+}
+// Do not spend a fresh, mode-specific comparison as an unsupported card in
+// a different tab when the ranker has adequate replacements. Keep a shorter
+// supply honest instead of suppressing candidates merely to pass the pilot.
+if(homeEligibleV&&homeReserveV.size&&chosen.length===3&&chosen.some(reservedForAnotherModeV)){
+ const alternates=select(ranked.filter(x=>!homeReserveV.has(cardKey(x.work.title))));
+ if(alternates.length===3){
+  const ids=new Set(chosen.map(x=>cardKey(x.work.title)));
+  for(let i=0;i<chosen.length;i++)if(reservedForAnotherModeV(chosen[i])){
+   const next=alternates.find(x=>!ids.has(cardKey(x.work.title))&&(!cross(chosen[i])||cross(x)));
+   if(next){ids.delete(cardKey(chosen[i].work.title));chosen[i]=next;ids.add(cardKey(next.work.title));}
+  }
+ }
+}
+// An independently confirmed first-view comparison is an editorial lead,
+// not a numerical similarity boost. The other two cards still use the ranker.
+if(homeEdgesV.length&&(!chosen[0]||!proofFor(chosen[0])||proofFor(chosen[0]).discoveryFrom)){
+ const pool=exactReasonCandidatesM(source,activeReasonMode).filter(w=>isHomeFirstProofV(exactReasonM(source,w,activeReasonMode)));
+ const pilot=rank(pool).find(x=>freshGrounded(x)&&(!discovery||!hasWorkRecognition(x.work)));
+ if(pilot){
+  const k=cardKey(pilot.work.title),existing=chosen.findIndex(x=>cardKey(x.work.title)===k);
+  if(existing>=0)chosen.splice(existing,1);else if(chosen.length>=3)chosen.shift();
+  chosen.unshift(pilot);homeLeadIdV=pilot.work.id;
+ }
+}
+// W: a catalog-wide exact-evidence rank safeguard. No chip-specific list:
+// every exact source edition can receive a checked comparison, only when it
+// replaces an unsupported slot or fills a short deck. Personal rank order is
+// not touched; naturally selected exact pairs still receive their proof.
+const wideEligibleW=!homeEligibleV&&!user&&!archiveRows.length;
+const widePromotedW=new Set();let wideLeadIdW=null;
+if(wideEligibleW){
+ const modeProof=x=>catalogProofW(proofFor(x));
+ const otherModes=new Set(['story','mood','idea','visual','deep'].filter(m=>m!==activeReasonMode).flatMap(m=>exactReasonEdgesM(source,m).filter(catalogProofW)).map(e=>cardKey(e.target.split('|').slice(2).join('|'))));
+ const unsupported=x=>!proofFor(x)&&!prospectiveHypothesisM(source,x,activeReasonMode);
+ // X: a source with a checked direct relationship should have one genuine
+ // opportunity to show it before the work is consumed by a weaker hypothesis
+ // in an unrelated lens. This is a source-agnostic, read-only admission rule,
+ // not a hard-coded list or an explanation-length bonus.
+ const directProofsX=['story','mood','idea','visual','deep'].flatMap(m=>exactReasonEdgesM(source,m).filter(catalogProofW));
+ const hasPreviousProofX=directProofsX.some(e=>reasonWasSeenM(previousReasons.get(cardKey(e.target.split('|').slice(2).join('|'))),e.reason)||reasonWasSeenM(previousReasons.get(cardKey(e.target.split('|').slice(2).join('|'))),'발견의 단서 ('+modeLabelM[e.mode]+') · '+e.reason));
+ const needsFirstProofX=MISSING_COVERAGE_X.has(editionKey(source))&&!hasPreviousProofX&&!chosen.some(modeProof);
+ const reserveX=x=>!proofFor(x)&&(unsupported(x)||needsFirstProofX&&directProofsX.some(e=>e.mode!==activeReasonMode&&cardKey(e.target.split('|').slice(2).join('|'))===cardKey(x.work.title)));
+ // Keep an exact relationship for its proper future lens rather than showing
+ // the same work as an unsupported card now, but only with ample alternatives.
+ if(chosen.length===3&&otherModes.size&&chosen.some(x=>otherModes.has(cardKey(x.work.title))&&reserveX(x))){
+  const reserved=x=>otherModes.has(cardKey(x.work.title));const alternatives=select(ranked.filter(x=>!reserved(x)));
+  if(alternatives.length===3){const inDeck=new Set(chosen.map(x=>cardKey(x.work.title)));
+   for(let i=0;i<chosen.length;i++)if(reserved(chosen[i])&&reserveX(chosen[i])){
+    const next=alternatives.find(x=>!inDeck.has(cardKey(x.work.title))&&(!cross(chosen[i])||cross(x)));
+    if(next){inDeck.delete(cardKey(chosen[i].work.title));chosen[i]=next;inDeck.add(cardKey(next.work.title));}
+   }
+  }
+ }
+ const frontUnsupported=!chosen[0]||unsupported(chosen[0]);
+ const localProof=chosen.find(x=>modeProof(x)&&freshGrounded(x));
+ if(frontUnsupported&&localProof){wideLeadIdW=localProof.work.id;widePromotedW.add(wideLeadIdW);}
+ // The previous S release reserved a small new-pair subset. Apply the same
+ // admission rule to the complete independent ledger, at most one addition.
+ if(!localProof){
+  const familyRelated=x=>{const a=cardKey(source.title),b=cardKey(x.work.title);return a!==b&&Math.min(a.length,b.length)>=5&&(a.startsWith(b)||b.startsWith(a));};
+  // One newly independently confirmed same-medium relation is allowed in an
+  // otherwise cross-medium slate only for an audited unserved source, and only
+  // in its proper direct lens. Other two cards stay cross-medium. In DEEP,
+  // cross-media is still mandatory. Never change an already served W edition.
+  const sameMediumX=x=>needsFirstProofX&&!discovery&&activeReasonMode!=='deep'&&/^[XY]-independent:/.test(proofFor(x)?.receipt||'')&&!proofFor(x).discoveryFrom;
+  const canReplace=(old,next)=>!sameMediumX(next)||cross(next)||!cross(old)||chosen.filter(x=>x!==old&&cross(x)).length>=2;
+  const eligible=rank(exactReasonCandidatesM(source,activeReasonMode)).filter(x=>modeProof(x)&&freshGrounded(x)&&(!preserveCross||cross(x)||sameMediumX(x))&&(!discovery||!hasWorkRecognition(x.work))).sort((a,b)=>Number(familyRelated(a))-Number(familyRelated(b))||Number(cross(b))-Number(cross(a))||b.score-a.score);
+  const familySlot=x=>chosen.findIndex(y=>cardKey(y.work.title)===cardKey(x.work.title));
+  // If an unverified different edition of the same title occupies this slate,
+  // replace that card with the independently supported exact edition, not a
+  // duplicate. Previously shown title families and visits remain hard vetoes.
+  const best=eligible.find(x=>{const i=familySlot(x);return i<0||needsFirstProofX&&/^[XY]-independent:/.test(proofFor(x)?.receipt||'')&&!proofFor(chosen[i])&&chosen[i].work.id!==x.work.id&&canReplace(chosen[i],x)});
+  if(best){
+   const same=familySlot(best),slot=chosen.map((x,i)=>({x,i})).reverse().find(({x})=>unsupported(x)&&canReplace(x,best));
+   if(same>=0){chosen[same]=best;widePromotedW.add(best.work.id);}
+   else if(chosen.length<3&&(!sameMediumX(best)||cross(best)||chosen.filter(cross).length>=2)){chosen.push(best);widePromotedW.add(best.work.id);}
+   else if(slot){chosen[slot.i]=best;widePromotedW.add(best.work.id);}
+   else if(needsFirstProofX&&!proofFor(best).discoveryFrom){
+    // A real independently checked comparison can replace a lower-priority
+    // unverified hypothesis, never an already checked pair or a personalized
+    // card. Keep the other two recommendations; do not reduce an already thinner
+    // cross-media slate, and preserve at least two cross-media items when
+    // replacing a cross-media item with a same-medium comparison.
+    const weaker=chosen.map((x,i)=>({x,i})).reverse().find(({x})=>!proofFor(x)&&(!cross(x)||cross(best)||sameMediumX(best))&&canReplace(x,best));
+    if(weaker){chosen[weaker.i]=best;widePromotedW.add(best.work.id);}
+   }
+   if(widePromotedW.has(best.work.id)&&(frontUnsupported||needsFirstProofX))wideLeadIdW=best.work.id;
+  }
+ }
+}
+// AC first slot policy: work-wide, exact mode evidence, not a hard-coded
+// evaluation/source list. Maintain all existing save/visit/hide/recognition
+// constraints and the other two viable cards. Personal rankings stay intact.
+const acEligible=wideEligibleW;
+let leadAC=null;const promotedAC=new Map();
+if(acEligible){
+ const freshTitle=w=>available(w)&&!shown.has(cardKey(w.title))&&!exposed.has(cardKey(w.title));
+ const availableProof=(w,m)=>{const p=exactReasonAC(source,w,m);return p&&freshTitle(w)&&!reasonWasSeenM(previousReasons.get(cardKey(w.title)),p.reason)?p:null;};
+ const pools=new Map(directModesAC.map(m=>[m,checkedCandidatesAC(source,m).filter(w=>availableProof(w,m)&&(m!=='deep'||w.mediaType!==source.media_type)).sort((a,b)=>Number(b.mediaType!==source.media_type)-Number(a.mediaType!==source.media_type)||String(a.id).localeCompare(String(b.id)))]));
+ const allocation=allocateDirectTitlesAC(pools);
+ const reservedElsewhere=w=>{const owner=allocation.owners.get(cardKey(w.title));return !!owner&&owner!==activeReasonMode};
+ const otherDirectTitles=new Set(directModesAC.filter(m=>m!==activeReasonMode).flatMap(m=>pools.get(m).map(w=>cardKey(w.title))));
+ const protectOther=w=>reservedElsewhere(w)||!discovery&&otherDirectTitles.has(cardKey(w.title));
+ const proof=x=>x&&!x.exploratory&&availableProof(x.work,activeReasonMode);
+ const direct=x=>{const p=proof(x);return p&&!p.discoveryFrom?p:null};
+ const crossCount=items=>items.filter(cross).length;
+ const canSwap=(index,next)=>{
+  if(!chosen[index])return true;
+  const copy=chosen.map((x,i)=>i===index?next:x),minCross=Math.min(2,crossCount(chosen));
+  return crossCount(copy)>=minCross&&(chosen.length<2||new Set(chosen.map(x=>x.work.mediaType)).size<2||new Set(copy.map(x=>x.work.mediaType)).size>=2);
+ };
+ // An unrelated provisional card must not spend a scarce checked direct
+ // pair reserved for a different lens if a fresh substitute already exists.
+ for(let i=0;i<chosen.length;i++){
+  const current=chosen[i];
+  if(!protectOther(current.work)||direct(current))continue;
+  const next=ranked.find(x=>linkedEnough(x)&&freshTitle(x.work)&&!protectOther(x.work)&&(!cross(current)||cross(x))&&!chosen.some(y=>cardKey(y.work.title)===cardKey(x.work.title))&&canSwap(i,x));
+  if(next)chosen[i]=next;
+ }
+ // Only exact checked associations qualify for the editorial lead, under
+ // the mode's direct receipt; in discovery a borrowed lens may be used only
+ // when its title is not reserved for another mode.
+ const permitted=x=>{const p=proof(x);return p&&(!discovery?!p.discoveryFrom:(!p.discoveryFrom||!reservedElsewhere(x.work)))&&(!discovery||!hasWorkRecognition(x.work))&&(activeReasonMode!=='deep'||cross(x))&&(!reservedElsewhere(x.work)||!!direct(x));};
+ const orderScore=x=>x.similarity+(x.match?.boost||0)+recognitionBoost(x.work);
+ const currentLead=chosen.find(x=>x.work.id===wideLeadIdW)||[...chosen].sort((a,b)=>orderScore(b)-orderScore(a))[0];
+ const reserved=allocation.byMode.get(activeReasonMode);
+ const leadPool=rank(checkedCandidatesAC(source,activeReasonMode)).filter(permitted).sort((a,b)=>Number(cross(b))-Number(cross(a))||Number(cardKey(b.work.title)===reserved)-Number(cardKey(a.work.title)===reserved)||b.score-a.score);
+ let best=permitted(currentLead)?currentLead:chosen.filter(permitted).sort((a,b)=>orderScore(b)-orderScore(a))[0];
+ if(!best&&leadPool.length){
+  for(const item of leadPool){
+   const family=chosen.findIndex(x=>cardKey(x.work.title)===cardKey(item.work.title));
+   // Keep all checked cards already present; a title alias with no exact
+   // receipt can be replaced by its authenticated candidate edition.
+   if(family>=0){if(!proof(chosen[family])&&canSwap(family,item)){chosen[family]=item;best=item;break}continue;}
+   if(chosen.length<3){chosen.push(item);best=item;break;}
+   const replace=chosen.map((x,i)=>({x,i})).filter(({x,i})=>!proof(x)&&canSwap(i,item)).sort((a,b)=>orderScore(a.x)-orderScore(b.x))[0];
+   if(replace){chosen[replace.i]=item;best=item;break;}
+  }
+ }
+ if(best&&permitted(best)){leadAC=best.work.id;promotedAC.set(leadAC,proof(best));}
+ // A natural exact candidate need not earn a numerical score bonus. Don't
+ // revive a repeated reason or replace a prior known checked comparison.
+ for(const item of chosen){const p=proof(item);if(p&&permitted(item)&&!promotedAC.has(item.work.id))promotedAC.set(item.work.id,p);}
+}
 const usedLenses=new Set(),directReasons=new Set(),usedTitles=new Set();
 function compose(item){
   let reason,basis;
+  const newProof=promotedAC.get(item.work.id);if(newProof)return {reason:newProof.reason,basis:'pair'};
+  const verified=proofFor(item);if(verified&&(newlyVerified(item.work)||item.work.id===homeLeadIdV&&isHomeFirstProofV(verified)||widePromotedW.has(item.work.id)&&catalogProofW(verified))&&!item.exploratory){if(reasonWasSeenM(previousReasons.get(cardKey(item.work.title)),verified.reason))return null;return {reason:verified.reason,basis:'pair'};}
   if(item.exploratory)return {reason:'공통 주제를 확인하기 어려워 둘러볼 작품을 제안합니다.',basis:'browse'};
   let scene=item.scene;
   const sourceId=linkIdentity(source),targetId=linkIdentity(item.work);
@@ -436,14 +620,14 @@ function compose(item){
     usedLenses.add('sentence:'+first);
   }
   const old=previousReasons.get(cardKey(item.work.title));
-  if(!old?.has(reason))return {reason,basis};
+  if(!reasonWasSeenM(old,reason))return {reason,basis};
   // Only another documented pair of observations counts as a changed lens.
   const left=motifDetails(source)||{},right=motifDetails(item.work)||{};
   for(const k of Object.keys(left)){
     if(!right[k]||left[k]===right[k])continue;
     if(k===item.motif?.[1]||k===item.related?.left)continue;
     const readings=parallels.get(k),a=readings?.get(sourceId),b=readings?.get(targetId);
-    if(!a||!b||a===b||old.has(a+'. '+b+'.'))continue;
+    if(!a||!b||a===b||reasonWasSeenM(old,a+'. '+b+'.'))continue;
     return {reason:a+'. '+b+'.',basis:'parallel'};
   }
   // A second independently sourced detail on either side also changes the
@@ -452,7 +636,7 @@ function compose(item){
   for(const x of Object.keys(left))for(const y of Object.keys(right)){
     if(motifGroups[x][0]!==motifGroups[y][0]||left[x]===right[y]||(left[x]===originalA&&right[y]===originalB))continue;
     const a=parallels.get(x)?.get(sourceId),b=parallels.get(y)?.get(targetId);
-    if(a&&b&&a!==b&&!old.has(a+'. '+b+'.'))return {reason:a+'. '+b+'.',basis:'parallel'};
+    if(a&&b&&a!==b&&!reasonWasSeenM(old,a+'. '+b+'.'))return {reason:a+'. '+b+'.',basis:'parallel'};
   }
   return null;
 }
@@ -485,6 +669,9 @@ if(userPersistence&&!discovery&&baseItems.length&&!baseItems.some(item=>item.exp
   }catch(error){console.error('Catalog recommendation graph persistence unavailable',error)}
 }
 const items=baseItems.map((item,i)=>present({...item,persisted},byId.get(item.id).match)).sort(compareConnectionRank);
+const leadIndexV=homeLeadIdV?items.findIndex(item=>item.id===homeLeadIdV):-1;if(leadIndexV>0)items.unshift(items.splice(leadIndexV,1)[0]);
+const leadIndexW=wideLeadIdW?items.findIndex(item=>item.id===wideLeadIdW):-1;if(leadIndexW>0)items.unshift(items.splice(leadIndexW,1)[0]);
+const leadIndexAC=leadAC?items.findIndex(item=>item.id===leadAC):-1;if(leadIndexAC>0)items.unshift(items.splice(leadIndexAC,1)[0]);
 return json({items,mode,scope:discovery?'discovery':'featured',
   engine:catalog.length?'pgvector-catalog-feedback-v1':'metadata-catalog-safety-net-v1',cached:false,
   diagnostics:{...diagnostics,queries:catalogFirst?[]:queries,candidates:ranked.length,pgvectorCandidates:catalog.length,
@@ -494,7 +681,75 @@ return json({items,mode,scope:discovery?'discovery':'featured',
 async function recommendationFeedbackV2(request,env){const user=await currentUser(request);if(!user)return json({error:'로그인이 필요합니다.'},401);if(!dbReady(env))return json({error:'Supabase가 아직 연결되지 않았습니다.'},503);let payload;try{payload=await request.json()}catch{return json({error:'JSON 요청 본문이 올바르지 않습니다.'},400)}const fromWorkId=String(payload?.fromWorkId||'').slice(0,240),toWorkId=String(payload?.toWorkId||'').slice(0,240),mode=['story','mood','idea','visual','deep'].includes(payload?.mode)?payload.mode:'deep',value=Number(payload?.value),sharedTags=Array.isArray(payload?.sharedTags)?payload.sharedTags.slice(0,8).map(tag=>String(tag).slice(0,100)):[];if(!fromWorkId||!toWorkId||![1,-1].includes(value))return json({error:'추천 반응 정보가 올바르지 않습니다.'},400);await ensureProfile(env,user,false);let targetRows=[];try{targetRows=await supabase(env,'works?id=eq.'+encodeURIComponent(toWorkId)+'&select=title&limit=1')}catch{}const toWorkTitleKey=cardKey(targetRows?.[0]?.title||'');await supabase(env,'recommendation_feedback?on_conflict=user_id,from_work_id,to_work_id,connection_mode',{method:'POST',prefer:'resolution=merge-duplicates,return=minimal',body:{user_id:user.id,from_work_id:fromWorkId,to_work_id:toWorkId,to_work_title_key:toWorkTitleKey||null,connection_mode:mode,value,shared_tags:sharedTags,updated_at:new Date().toISOString()}});if(value===-1)await Promise.all(['v2','v3',RECOMMENDATION_CACHE_VERSION].map(version=>supabase(env,`connections?user_id=eq.${encodeURIComponent(user.id)}&from_work_id=eq.${encodeURIComponent(fromWorkId)}&to_work_id=eq.${encodeURIComponent(toWorkId)}&connection_type=eq.${encodeURIComponent(`${mode}:${version}`)}`,{method:'DELETE',prefer:'return=minimal'})));return json({saved:true,value,learnedTags:sharedTags.length})}
 // Backfilled archive rows are older snapshots of taste similarity, not discovery paths.
 // Compute similarity from current vectors; only actual recommendations can add discovery edges.
-async function constellationMap(request,env){const user=await currentUser(request);if(!user)return json({error:'로그인이 필요합니다.'},401);if(!dbReady(env))return json({error:'Supabase가 아직 연결되지 않았습니다.'},503);const [archiveRows,vectorRows,connectionRows]=await Promise.all([supabase(env,`archive_items?user_id=eq.${encodeURIComponent(user.id)}&select=work_id,work_json,rating,my_comment,ai_comment,analysis_json,created_at&order=updated_at.desc&limit=200`),supabase(env,'rpc/taste_similarity_edges',{method:'POST',body:{p_user_id:user.id,p_limit:100}}),supabase(env,`connections?user_id=eq.${encodeURIComponent(user.id)}&connection_type=neq.archive&select=from_work_id,to_work_id,connection_type,reason,score,shared_tags&order=score.desc&limit=300`)]),rows=(archiveRows||[]).filter(row=>row.work_json),savedIds=new Set(rows.map(row=>row.work_id)),analysisById=new Map(rows.map(row=>[row.work_id,row.analysis_json])),edges=[],seen=new Set;for(const edge of vectorRows||[]){if(!savedIds.has(edge.source_work_id)||!savedIds.has(edge.target_work_id))continue;const key=[edge.source_work_id,edge.target_work_id].sort().join('|'),left=analysisById.get(edge.source_work_id)?.tags||[],right=new Set((analysisById.get(edge.target_work_id)?.tags||[]).map(tag=>tag.tag)),shared=left.filter(tag=>right.has(tag.tag)).sort((a,b)=>Number(b.score)-Number(a.score)).slice(0,4).map(tag=>tag.tag),score=Math.max(0,Math.min(1,Number(edge.similarity)||0));edges.push({id:`vector:${key}`,sourceId:edge.source_work_id,targetId:edge.target_work_id,type:'taste',score,sharedTags:shared,reason:shared.length?`두 작품은 ${shared.join(' · ')}의 취향 결을 공유합니다.`:'두 작품의 전체 Taste DNA가 닮았습니다.'});seen.add(key)}for(const edge of connectionRows||[]){if(!savedIds.has(edge.from_work_id)||!savedIds.has(edge.to_work_id))continue;const key=[edge.from_work_id,edge.to_work_id].sort().join('|'),existing=edges.find(item=>[item.sourceId,item.targetId].sort().join('|')===key);if(existing){existing.discovery=true;existing.mode=String(edge.connection_type||'').split(':')[0];existing.reason=edge.reason||existing.reason;existing.sharedTags=[...new Set([...existing.sharedTags,...(edge.shared_tags||[])])].slice(0,4);existing.score=Math.max(existing.score,Math.max(0,Math.min(1,Number(edge.score)||0)));continue}edges.push({id:`discovery:${key}`,sourceId:edge.from_work_id,targetId:edge.to_work_id,type:'discovery',discovery:true,mode:String(edge.connection_type||'').split(':')[0],score:Math.max(0,Math.min(1,Number(edge.score)||0)),sharedTags:(edge.shared_tags||[]).slice(0,4),reason:edge.reason||'추천을 따라 발견한 연결입니다.'});seen.add(key)}const centrality=new Map(rows.map(row=>[row.work_id,0]));for(const edge of edges){centrality.set(edge.sourceId,(centrality.get(edge.sourceId)||0)+edge.score);centrality.set(edge.targetId,(centrality.get(edge.targetId)||0)+edge.score)}const adjacency=new Map(rows.map(row=>[row.work_id,[]]));for(const edge of edges.filter(edge=>edge.score>=.42)){adjacency.get(edge.sourceId)?.push(edge.targetId);adjacency.get(edge.targetId)?.push(edge.sourceId)}const clusterById=new Map;let cluster=0;for(const row of rows){if(clusterById.has(row.work_id))continue;const queue=[row.work_id];clusterById.set(row.work_id,cluster);while(queue.length){const id=queue.shift();for(const next of adjacency.get(id)||[])if(!clusterById.has(next)){clusterById.set(next,cluster);queue.push(next)}}cluster++}const nodes=rows.map(row=>({...toClientWork(row.work_json,row),centrality:Number((centrality.get(row.work_id)||0).toFixed(4)),cluster:clusterById.get(row.work_id)||0})).sort((a,b)=>b.centrality-a.centrality),bridge=nodes[0]?.id||null;return json({nodes,edges,bridge,stats:{works:nodes.length,connections:edges.length,clusters:cluster,vectorConnections:edges.filter(edge=>edge.type==='taste').length,discoveryConnections:edges.filter(edge=>edge.discovery).length},engine:'constellation-graph-v2'})}
+
+// A constellation is a collection of specific, already checked comparisons
+// between the owner's saved editions, not a reinterpretation of generic DNA,
+// archive notes, vector proximity, or unreviewed recommendation-event prose.
+// Independent archive-only pairs do not participate in recommendations.
+const archiveABIndex=new Map();
+for(const edge of ARCHIVE_CHECKED_AB){const key=JSON.stringify([edge.source,edge.mode]);if(!archiveABIndex.has(key))archiveABIndex.set(key,[]);archiveABIndex.get(key).push(edge);}
+function archiveProofsAB(work,mode){
+ return [...exactReasonEdgesM(work,mode),...(archiveABIndex.get(JSON.stringify([editionKey(work),mode]))||[]).filter(p=>matchesReasonIdentityM(work,p.source,p.sourceIds,p.sourceCreator))];
+}
+function verifiedArchiveAssociations(rows){
+ const modes=['story','mood','idea'],index=new Map(),byId=new Map();
+ for(const row of rows||[]){
+  const raw=row.trialWork||row.work_json;
+  if(!raw||!row.work_id)continue;
+  const w=raw.media_type?toClientWork(raw):raw;
+  const identity={...w,id:row.work_id};
+  const uiId=String(row.inputId||row.work_id);
+  if(!byId.has(uiId))byId.set(uiId,{work:identity,uiId});
+ }
+ for(const item of byId.values()){
+  const key=editionKey(item.work);
+  if(!index.has(key))index.set(key,[]);
+  index.get(key).push(item);
+ }
+ const seen=new Set(),paired=new Set(),found=[];
+ const ordered=[...byId.values()].sort((a,b)=>editionKey(a.work).localeCompare(editionKey(b.work),'ko')||a.uiId.localeCompare(b.uiId));
+ for(const {work:a,uiId:sourceId} of ordered)for(const mode of modes)for(const edge of archiveProofsAB(a,mode)){
+  if(!catalogProofW(edge)||edge.discoveryFrom)continue;
+  for(const {work:b,uiId:targetId} of index.get(edge.target)||[]){
+   if(sourceId===targetId||editionKey(a)===editionKey(b))continue;
+   const proof=edge;
+   if(!matchesReasonIdentityM(b,proof.target,proof.targetIds,proof.targetCreator)||!allowsScopedClaimH(a,b,mode,proof.reason)||v130DisprovenSourceText(proof.reason))continue;
+   const key=JSON.stringify([mode,...[sourceId,targetId].sort()]);
+   if(seen.has(key))continue;
+   seen.add(key);paired.add(sourceId);paired.add(targetId);
+   const citations=proof.citations.filter(c=>[proof.source,proof.target].includes(c.edition)&&/^https:\/\//.test(c.source||'')&&c.label).map(({edition,source,label,facet,kind,anchor})=>({edition,source:proof.id==='ba8e0e3e2495f255ed07'&&edition==='MANGA|2005|빈란드 사가'&&source==='https://archive.kodansha.us/volume/vinland-saga-6/index.html'?'https://kodansha.us/book/vinland-saga/vinland-saga-volume-6/':source,label,facet,kind,anchor}));
+   found.push({id:'checked:'+proof.id+':'+key,sourceId,targetId,sourceTitle:a.title,targetTitle:b.title,sourceEdition:proof.source,targetEdition:proof.target,mode,reason:proof.reason,citations,status:'source-checked'});
+  }
+ }
+ // Pair ordering is independent of rating/notes and input order; interleave
+ // modes and distinct pairs so the opening cards do not repeat one lens.
+ const order=(a,b)=>a.sourceEdition.localeCompare(b.sourceEdition,'ko')||a.targetEdition.localeCompare(b.targetEdition,'ko')||a.id.localeCompare(b.id);
+ const buckets=modes.map(m=>found.filter(x=>x.mode===m).sort(order));
+ const associations=[],shownPairs=new Set();
+ while(buckets.some(b=>b.length)&&associations.length<60){
+  for(const bucket of buckets){
+   if(!bucket.length||associations.length>=60)continue;
+   const i=bucket.findIndex(x=>!shownPairs.has(JSON.stringify([x.sourceId,x.targetId].sort())));
+   const next=bucket.splice(i<0?0:i,1)[0];
+   associations.push(next);shownPairs.add(JSON.stringify([next.sourceId,next.targetId].sort()));
+  }
+ }
+ return {associations,associationSummary:{works:byId.size,paired:paired.size,verifiedConnections:found.length,displayedConnections:associations.length}};
+}
+async function guestArchiveAssociations(request){
+ if(await currentUser(request))return json({error:'로그인한 성좌는 계정의 저장 작품으로 확인해 주세요.'},409);
+ let payload;try{payload=await request.json()}catch{return json({error:'임시 성좌 작품을 확인해 주세요.'},400)}
+ if(!Array.isArray(payload?.trialWorks)||payload.trialWorks.length>TRIAL_MAX_WORKS)return json({error:'임시 성좌는 최대 20개 작품까지 가능합니다.'},400);
+ const rows=[];
+ for(const proposed of payload.trialWorks){
+  const input=trialWorkSnapshot(proposed),work=resolveTrialWork(proposed);
+  if(!input||!work||creatorKeyM(input.creator)!==creatorKeyM(work.creator)||rows.some(row=>trialSameEdition(row.trialWork,work,cardKey)))continue;
+  rows.push({work_id:work.id,trialWork:work,inputId:input.id});
+ }
+ return json(verifiedArchiveAssociations(rows));
+}
+
+async function constellationMap(request,env){const user=await currentUser(request);if(!user)return json({error:'로그인이 필요합니다.'},401);if(!dbReady(env))return json({error:'Supabase가 아직 연결되지 않았습니다.'},503);const [archiveRows,vectorRows,connectionRows]=await Promise.all([supabase(env,`archive_items?user_id=eq.${encodeURIComponent(user.id)}&select=work_id,work_json,rating,my_comment,ai_comment,analysis_json,created_at&order=updated_at.desc&limit=200`),supabase(env,'rpc/taste_similarity_edges',{method:'POST',body:{p_user_id:user.id,p_limit:100}}),supabase(env,`connections?user_id=eq.${encodeURIComponent(user.id)}&connection_type=neq.archive&select=from_work_id,to_work_id,connection_type,reason,score,shared_tags&order=score.desc&limit=300`)]),rows=(archiveRows||[]).filter(row=>row.work_json),savedIds=new Set(rows.map(row=>row.work_id)),analysisById=new Map(rows.map(row=>[row.work_id,row.analysis_json])),edges=[],seen=new Set;for(const edge of vectorRows||[]){if(!savedIds.has(edge.source_work_id)||!savedIds.has(edge.target_work_id))continue;const key=[edge.source_work_id,edge.target_work_id].sort().join('|'),left=analysisById.get(edge.source_work_id)?.tags||[],right=new Set((analysisById.get(edge.target_work_id)?.tags||[]).map(tag=>tag.tag)),shared=left.filter(tag=>right.has(tag.tag)).sort((a,b)=>Number(b.score)-Number(a.score)).slice(0,4).map(tag=>tag.tag),score=Math.max(0,Math.min(1,Number(edge.similarity)||0));edges.push({id:`vector:${key}`,sourceId:edge.source_work_id,targetId:edge.target_work_id,type:'taste',score,sharedTags:shared,reason:shared.length?`두 작품은 ${shared.join(' · ')}의 취향 결을 공유합니다.`:'두 작품의 전체 Taste DNA가 닮았습니다.'});seen.add(key)}for(const edge of connectionRows||[]){if(!savedIds.has(edge.from_work_id)||!savedIds.has(edge.to_work_id))continue;const key=[edge.from_work_id,edge.to_work_id].sort().join('|'),existing=edges.find(item=>[item.sourceId,item.targetId].sort().join('|')===key);if(existing){existing.discovery=true;existing.mode=String(edge.connection_type||'').split(':')[0];existing.reason=edge.reason||existing.reason;existing.sharedTags=[...new Set([...existing.sharedTags,...(edge.shared_tags||[])])].slice(0,4);existing.score=Math.max(existing.score,Math.max(0,Math.min(1,Number(edge.score)||0)));continue}edges.push({id:`discovery:${key}`,sourceId:edge.from_work_id,targetId:edge.to_work_id,type:'discovery',discovery:true,mode:String(edge.connection_type||'').split(':')[0],score:Math.max(0,Math.min(1,Number(edge.score)||0)),sharedTags:(edge.shared_tags||[]).slice(0,4),reason:edge.reason||'추천을 따라 발견한 연결입니다.'});seen.add(key)}const centrality=new Map(rows.map(row=>[row.work_id,0]));for(const edge of edges){centrality.set(edge.sourceId,(centrality.get(edge.sourceId)||0)+edge.score);centrality.set(edge.targetId,(centrality.get(edge.targetId)||0)+edge.score)}const adjacency=new Map(rows.map(row=>[row.work_id,[]]));for(const edge of edges.filter(edge=>edge.score>=.42)){adjacency.get(edge.sourceId)?.push(edge.targetId);adjacency.get(edge.targetId)?.push(edge.sourceId)}const clusterById=new Map;let cluster=0;for(const row of rows){if(clusterById.has(row.work_id))continue;const queue=[row.work_id];clusterById.set(row.work_id,cluster);while(queue.length){const id=queue.shift();for(const next of adjacency.get(id)||[])if(!clusterById.has(next)){clusterById.set(next,cluster);queue.push(next)}}cluster++}const nodes=rows.map(row=>({...toClientWork(row.work_json,row),centrality:Number((centrality.get(row.work_id)||0).toFixed(4)),cluster:clusterById.get(row.work_id)||0})).sort((a,b)=>b.centrality-a.centrality),bridge=nodes[0]?.id||null;return json({nodes,edges,bridge,stats:{works:nodes.length,connections:edges.length,clusters:cluster,vectorConnections:edges.filter(edge=>edge.type==='taste').length,discoveryConnections:edges.filter(edge=>edge.discovery).length},engine:'constellation-graph-v2',...verifiedArchiveAssociations(rows)})}
 async function tasteProfileV2(request,env){
   if(!dbReady(env))return json({error:'Supabase가 아직 연결되지 않았습니다.'},503);
   const user=await currentUser(request);

@@ -1,0 +1,248 @@
+{
+  "schema": "reason-S-narrow-delivery/1",
+  "baseCommit": "c4c0221f967a73e5f664759ac7687107d0cc28d3",
+  "rejectedQCommit": "08c5b88b90d384cac0ba5550cab2402565dbed7a",
+  "rejectedRCommit": "d198d3eee61c097e297684c457a906f18fd85ae1",
+  "publicMasterRemains": "29d2292e884ef60e0e78a3e01e5c1d50c338e10c",
+  "workerSha": "b4167d99816c4805c6dffb6e4c54661c68a88c0a30e71cca7c89a89f086b6d7a",
+  "seeds": 556,
+  "decks": 3336,
+  "slots": 10008,
+  "changedDecks": [
+    {
+      "source": "FILM|2008|월-E",
+      "mode": "visual",
+      "before": [
+        [
+          "catalog:book:안드로이드는전기양의꿈을꾸는가:series",
+          "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?"
+        ],
+        [
+          "catalog:anime:바람계곡의나우시카:1984",
+          "ANIME|1984|바람계곡의 나우시카"
+        ],
+        [
+          "catalog:book:파리대왕:series",
+          "BOOK|1954|파리대왕"
+        ]
+      ],
+      "after": [
+        [
+          "tmdb:movie:354912",
+          "FILM|2017|코코"
+        ],
+        [
+          "tmdb:movie:49047",
+          "FILM|2013|그래비티"
+        ],
+        [
+          "catalog:book:안드로이드는전기양의꿈을꾸는가:series",
+          "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?"
+        ]
+      ]
+    },
+    {
+      "source": "FILM|2008|월-E",
+      "mode": "discovery",
+      "before": [
+        [
+          "fallback:book:klara-and-the-sun",
+          "BOOK|2021|클라라와 태양"
+        ],
+        [
+          "fallback:anime:gunbuster",
+          "ANIME|1988|건버스터"
+        ],
+        [
+          "fallback:anime:ghost-in-the-shell",
+          "ANIME|1995|공각기동대"
+        ]
+      ],
+      "after": [
+        [
+          "fallback:book:klara-and-the-sun",
+          "BOOK|2021|클라라와 태양"
+        ],
+        [
+          "fallback:anime:gunbuster",
+          "ANIME|1988|건버스터"
+        ],
+        [
+          "catalog:manga:바람계곡의나우시카:series",
+          "MANGA|1982|바람계곡의 나우시카"
+        ]
+      ]
+    }
+  ],
+  "identicalOrderedDecks": 3334,
+  "exactSameRankAndReason": 4904,
+  "statusCounts": {
+    "editorial-hypothesis": 4904,
+    "needs-review": 3520,
+    "facet-leads": 1565,
+    "source-checked": 19
+  },
+  "modeCounts": {
+    "deep": {
+      "editorial-hypothesis": 1051,
+      "needs-review": 424,
+      "facet-leads": 190,
+      "source-checked": 3
+    },
+    "story": {
+      "editorial-hypothesis": 945,
+      "facet-leads": 233,
+      "needs-review": 490
+    },
+    "mood": {
+      "editorial-hypothesis": 993,
+      "facet-leads": 287,
+      "needs-review": 386,
+      "source-checked": 2
+    },
+    "idea": {
+      "editorial-hypothesis": 958,
+      "facet-leads": 345,
+      "needs-review": 365
+    },
+    "visual": {
+      "needs-review": 1401,
+      "facet-leads": 261,
+      "source-checked": 6
+    },
+    "discovery": {
+      "editorial-hypothesis": 957,
+      "needs-review": 454,
+      "source-checked": 8,
+      "facet-leads": 249
+    }
+  },
+  "baselineAverageUnique": 17.931654676258994,
+  "averageUnique": 17.931654676258994,
+  "discoveryNoNew": 3,
+  "repeatSameReason": 0,
+  "sameDeckRepeatedTerminalQuestion": 0,
+  "previewIsolation": {
+    "identicalRowsAndSeedStates": true,
+    "rowsSha": "06acd93145b8df5152029e8a3402f4af01e75ed6da3c8745c296086caaff63ac",
+    "seedStatesSha": "a3993cd69220016fe70cdbf08cd09f173d80605d92ca077598b0c278f1b4f647"
+  },
+  "targetedActualReview": {
+    "denominator": 6,
+    "strict": 3,
+    "partial": 3,
+    "panelSha": "76ad1aeea6d7041b2647f3317cf4a225964a436f15338b2b94aff143df8ee4be",
+    "ratingsSha": "c46984baa5dbe8528bbf937084fef65b456fb57a0b7a7e5a337f696b115c00d1",
+    "acceptedActualFinal": [
+      {
+        "source": "리틀 포레스트",
+        "mode": "story",
+        "target": "마녀 배달부 키키",
+        "id": "8f935628bcdd8de14340"
+      },
+      {
+        "source": "월-E",
+        "mode": "visual",
+        "target": "코코",
+        "id": "8fe5f5b538f9e663c3cc"
+      },
+      {
+        "source": "월-E",
+        "mode": "visual",
+        "target": "그래비티",
+        "id": "9b6adbb4dbacc05f707b"
+      }
+    ],
+    "held": [
+      {
+        "id": "415f2a1072725d2ba53d",
+        "source": "FILM|2018|리틀 포레스트",
+        "sourceId": "tmdb:movie:448491",
+        "sourceCreator": "임순례",
+        "mode": "mood",
+        "target": "FILM|2023|퍼펙트 데이즈",
+        "targetId": "wikidata:Q117663112",
+        "targetCreator": "빔 벤더스",
+        "reason": "혜원이 직접 기른 제철 재료로 한 끼씩 만들어 먹으며 사계절의 평온을 되찾는다면, 히라야마는 출근길 자동차에서 카세트를 듣고 점심 무렵 나무 사이 햇빛을 사진으로 남깁니다. 귀향의 회복과 도시의 반복되는 일상에서 다른 방식으로 만나는 작은 즐거움입니다.",
+        "sources": [
+          {
+            "edition": "FILM|2018|리틀 포레스트",
+            "source": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?mode=INDEX_FILMS_LIST&movieCd=20170841&pageIndex=1",
+            "label": "영화진흥위원회 공식 작품 정보",
+            "facet": "mood",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|2023|퍼펙트 데이즈",
+            "source": "https://eng.koreafilm.or.kr/cinematheque/programs/PI_01585",
+            "label": "한국영상자료원 시네마테크 해설",
+            "facet": "mood",
+            "kind": "observed"
+          }
+        ]
+      },
+      {
+        "id": "e390a17991ef88bac15e",
+        "source": "FILM|2018|리틀 포레스트",
+        "sourceId": "tmdb:movie:448491",
+        "sourceCreator": "임순례",
+        "mode": "story",
+        "target": "FILM|2020|미나리",
+        "targetId": "tmdb:movie:615643",
+        "targetCreator": "정이삭",
+        "reason": "혜원은 도시에서 실패하고 고향 집으로 돌아가 직접 기른 재료로 살아갑니다. 제이컵은 반대로 가족을 데리고 낯선 아칸소 농장으로 옮겨 작물을 기르며 새 삶을 열려 합니다. 농사라는 행동은 같지만, 귀환을 통한 자기 회복과 이주를 통한 가족의 생계 기반 마련이라는 서로 다른 이야기의 출발점입니다.",
+        "sources": [
+          {
+            "edition": "FILM|2018|리틀 포레스트",
+            "source": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?mode=INDEX_FILMS_LIST&movieCd=20170841&pageIndex=1",
+            "label": "영화진흥위원회 공식 작품 정보",
+            "facet": "story",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|2020|미나리",
+            "source": "https://production.a24films.com/notes/2021/01/reclaiming-the-american-dream-with-steven-yeun",
+            "label": "A24 제작사·주연 배우 인터뷰",
+            "facet": "story",
+            "kind": "observed"
+          }
+        ]
+      },
+      {
+        "id": "a1013d3afc25415bd240",
+        "source": "FILM|2018|리틀 포레스트",
+        "sourceId": "tmdb:movie:448491",
+        "sourceCreator": "임순례",
+        "mode": "idea",
+        "target": "FILM|2020|소울",
+        "targetId": "tmdb:movie:508442",
+        "targetCreator": "피트 닥터",
+        "reason": "혜원이 취업·시험 실패로 도시에서 물러나 돌아온 마을에서 요리와 농사로 삶을 다시 생각한다면, 재즈 연주 일을 삶의 목표로 삼던 조는 지구에 가기 싫은 영혼 22를 만납니다. 직업적 성취가 삶의 의미를 독점할 수 있는지 두 인물의 다른 선택으로 읽을 수 있습니다.",
+        "sources": [
+          {
+            "edition": "FILM|2018|리틀 포레스트",
+            "source": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?mode=INDEX_FILMS_LIST&movieCd=20170841&pageIndex=1",
+            "label": "영화진흥위원회 공식 작품 정보",
+            "facet": "idea",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|2020|소울",
+            "source": "https://www.pixar.com/soul",
+            "label": "Pixar 공식 캐릭터·제작 소개",
+            "facet": "idea",
+            "kind": "observed"
+          }
+        ]
+      }
+    ]
+  },
+  "legacyHypothesesNotVerified": true,
+  "overallQualityScore": "not re-evaluated; Q and R rejected, original 80% gate unmet",
+  "tests": {
+    "npm": "253/253",
+    "localChromium": "12/12",
+    "physicalDeviceAndRealAccount": "not tested"
+  },
+  "deployment": "not requested / not deployed"
+}

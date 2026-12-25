@@ -1,0 +1,322 @@
+[
+  {
+    "id": "c4bf894a7101f56dd4",
+    "source": "BOOK|2019|영화는 두 번 시작된다",
+    "mode": "discovery",
+    "slot": 1,
+    "sourceId": "googlebooks:owm1DwAAQBAJ",
+    "sourceCreator": "이동진",
+    "target": "FILM|2019|타오르는 여인의 초상",
+    "targetId": "catalog:film:타오르는여인의초상:2019",
+    "targetCreator": "셀린 시아마",
+    "reason": "극장을 나선 사람의 머릿속에서 영화가 본편과 다른 순서로 다시 시작된다. 마리안느는 캔버스에서 지운 얼굴을 오랜 세월 눈을 감고도 그릴 수 있다.",
+    "citations": []
+  },
+  {
+    "id": "44a2ff4e4dccb5d072",
+    "source": "FILM|2022|재즈 페스트: 어 뉴올리언스 스토리",
+    "mode": "discovery",
+    "slot": 1,
+    "sourceId": "tmdb:movie:934332",
+    "sourceCreator": "Frank Marshall·Ryan Suffern",
+    "target": "MANGA|2000|NANA",
+    "targetId": "catalog:manga:nana:series",
+    "targetCreator": "야자와 아이",
+    "reason": "뉴올리언스의 합주는 공연장 울타리를 벗어나서도 거리의 박자를 타고 이어진다. 블랙 스톤즈가 다시 한 무대에 설 수 있을지는 헤어진 두 사람의 사생활에 달렸다.",
+    "citations": []
+  },
+  {
+    "id": "c3d2690b53d82a1468",
+    "source": "ANIME|2013|슈타인즈 게이트 극장판 - 부하영역의 데자뷰",
+    "mode": "discovery",
+    "slot": 1,
+    "sourceId": "tmdb:movie:225745",
+    "sourceCreator": "사토 타쿠야 · 하마사키 히로시 · 와카바야시 칸지",
+    "target": "FILM|2023|패스트 라이브즈",
+    "targetId": "catalog:film:패스트라이브즈:2023",
+    "targetCreator": "셀린 송",
+    "reason": "모두의 시간을 기억하던 오카베가 사라지자 이번에는 그를 기억할 사람이 필요하다. 노라와 해성은 사는 나라가 달라진 뒤 십이 년씩 건너뛰며 서로의 현재에 도착한다.",
+    "citations": []
+  },
+  {
+    "id": "492c2c0de49807bfe4",
+    "source": "GAME|2022|SIGNALIS",
+    "mode": "discovery",
+    "slot": 1,
+    "sourceId": "static:game:SIGNALIS",
+    "sourceCreator": "rose-engine",
+    "target": "FILM|2000|메멘토",
+    "targetId": "tmdb:movie:77",
+    "targetCreator": "크리스토퍼 놀런",
+    "reason": "엘스터에게는 낡은 사진 한 장이, 레너드에게는 사진 밑의 몇 글자가 지금의 자신에게 내리는 과거의 명령이다.",
+    "citations": []
+  },
+  {
+    "id": "87535af10126fba327",
+    "source": "BOOK|1868|작은 아씨들",
+    "mode": "story",
+    "slot": 1,
+    "sourceId": "catalog:book:작은아씨들:series",
+    "sourceCreator": "루이자 메이 올컷",
+    "target": "FILM|2019|기생충",
+    "targetId": "fallback:film:parasite",
+    "targetCreator": "봉준호",
+    "reason": "가난한 집 아이들이 글로 돈을 벌기 시작한다. 조는 소설을 쓰고 기정은 오빠의 재학증명서를 만든다.",
+    "citations": []
+  },
+  {
+    "id": "07da18f09927be03ad",
+    "source": "FILM|2021|사랑하는 기생충",
+    "mode": "story",
+    "slot": 1,
+    "sourceId": "tmdb:movie:709589",
+    "sourceCreator": "가키모토 겐사쿠",
+    "target": "MANGA|2007|잘 자, 푼푼",
+    "targetId": "catalog:manga:잘자푼푼:series",
+    "targetCreator": "아사노 이니오",
+    "reason": "〈사랑하는 기생충〉과 〈잘 자, 푼푼〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": []
+  },
+  {
+    "id": "9d63868cc47f8b16e9",
+    "source": "TV|2025|에이리언: 어스",
+    "mode": "story",
+    "slot": 1,
+    "sourceId": "tmdb:tv:157239",
+    "sourceCreator": "노아 홀리",
+    "target": "BOOK|1987|빌러비드",
+    "targetId": "catalog:book:빌러비드:series",
+    "targetCreator": "토니 모리슨",
+    "reason": "연결 적합성은 미검증이에요. 기존 사건 전개와 인물의 선택 출처 조사에서 찾은 비교용 단서입니다.\n〈에이리언: 어스〉 웬디와 오빠는 기업의 개입으로 헤어졌다 다시 만나지만 오빠는 하이브리드 신체 속의 동생을 알아보기 어려워한다.\n〈빌러비드〉 세서는 과거의 노예 생활을 떠올리게 하는 낯선 젊은 여성 빌러비드와 마주한다. 어렵게 이어 오던 현재의 가족 생활과 오래된 기억이 충돌한다.",
+    "citations": [
+      {
+        "edition": "TV|2025|에이리언: 어스",
+        "source": "https://www.fxnetworks.com/shows/alien-earth/podcast/episode-3",
+        "label": "FX 공식 제작진 팟캐스트",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1987|빌러비드",
+        "source": "https://www.penguinrandomhouse.com/books/117647/beloved-by-toni-morrison/readers-guide",
+        "label": "출판사 독서 가이드",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "34e8c3a6aa8e1ef296",
+    "source": "BOOK|2021|The Rock from the Sky",
+    "mode": "mood",
+    "slot": 1,
+    "sourceId": "openlibrary:/works/OL24327822W",
+    "sourceCreator": "Jon Klassen",
+    "target": "FILM|2011|멜랑콜리아",
+    "targetId": "fallback:film:melancholia",
+    "targetCreator": "라스 폰 트리에",
+    "reason": "하늘에서 바위가 떨어지려는 순간까지 거북이는 제 자리 하나를 고집한다. 행성이 지구와 충돌할 판에 저스틴은 조카가 숨을 나뭇가지 집부터 짓는다.",
+    "citations": []
+  },
+  {
+    "id": "22a883b2c3b75828b3",
+    "source": "FILM|2019|스토커 : 페르소나",
+    "mode": "mood",
+    "slot": 1,
+    "sourceId": "tmdb:movie:703494",
+    "sourceCreator": "Richard Kim",
+    "target": "BOOK|1847|제인 에어",
+    "targetId": "catalog:book:제인에어:series",
+    "targetCreator": "샬럿 브론테",
+    "reason": "〈스토커 : 페르소나〉과 〈제인 에어〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": []
+  },
+  {
+    "id": "79d5a3118b28745999",
+    "source": "ANIME|2013|푸른 강철의 아르페지오: 아르스 노바",
+    "mode": "mood",
+    "slot": 1,
+    "sourceId": "tmdb:tv:57406",
+    "sourceCreator": "키시 세이지",
+    "target": "FILM|2013|Her",
+    "targetId": "fallback:film:her",
+    "targetCreator": "스파이크 존즈",
+    "reason": "인류가 바다를 되찾으러 올라탄 잠수함은 바다를 빼앗은 함대 출신이다. 시어도어의 일정을 관리하던 사만다에게 그가 모르는 사생활이 생긴다.",
+    "citations": []
+  },
+  {
+    "id": "ec2a97630b3a7ce017",
+    "source": "BOOK|2024|영화 속 인공지능",
+    "mode": "idea",
+    "slot": 1,
+    "sourceId": "googlebooks:j30jEQAAQBAJ",
+    "sourceCreator": "김희경",
+    "target": "BOOK|2021|클라라와 태양",
+    "targetId": "fallback:book:klara-and-the-sun",
+    "targetCreator": "가즈오 이시구로",
+    "reason": "《영화 속 인공지능》은 사만다가 인간과 사랑하고 소통하는 사례를 통해 AI를 도구로만 볼 수 있는지 묻는다. 《클라라와 태양》은 매장에서 사람들을 관찰하며 누군가의 인공 친구로 선택되기를 기다리는 클라라의 시점으로 사랑의 의미를 탐색한다. 관계 맺기를 위해 개발된 존재의 애정을 사람 자신의 사랑처럼 이해할 수 있을까라는 질문을 영화 비평과 소설로 확장한다.",
+    "citations": [
+      {
+        "edition": "BOOK|2024|영화 속 인공지능",
+        "source": "https://www.commbooks.com/도서/영화-속-인공지능/",
+        "label": "커뮤니케이션북스 공식 책소개·목차·발췌",
+        "facet": "idea",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|2021|클라라와 태양",
+        "source": "https://www.penguinrandomhouse.com/books/653825/klara-and-the-sun-a-gma-book-club-pick-by-kazuo-ishiguro/9780593311295/",
+        "label": "출판사 원작 소개",
+        "facet": "idea",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "30ba323a527e3bcec5",
+    "source": "FILM|2015|어 퍼펙트 데이",
+    "mode": "idea",
+    "slot": 1,
+    "sourceId": "wikipedia:1820547",
+    "sourceCreator": "페르난도 레온 데 아라노아",
+    "target": "BOOK|2005|나를 보내지 마",
+    "targetId": "fallback:book:never-let-me-go",
+    "targetCreator": "가즈오 이시구로",
+    "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈어 퍼펙트 데이〉 해석 단서: 사람들의 기본적인 생존을 보장해야 할 때 비합리적인 규정과 충돌하는 구호팀은 무엇을 우선할 수 있는가?\n〈나를 보내지 마〉 해석 단서: 아이들을 지켜 준다는 이유로 그들의 미래에 관한 사실을 숨겨도 될까, 아니면 불편한 사실도 스스로 알고 선택하게 해야 할까?",
+    "citations": [
+      {
+        "edition": "FILM|2015|어 퍼펙트 데이",
+        "source": "https://sede.mcu.gob.es/CatalogoICAA/en-us/Peliculas/Detalle?Pelicula=19514",
+        "label": "스페인 문화부 ICAA 영화 DB",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "BOOK|2005|나를 보내지 마",
+        "source": "https://www.penguinrandomhouse.com/books/85609/never-let-me-go-by-kazuo-ishiguro/readers-guide/",
+        "label": "출판사 독서 가이드",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "ef9cc40f6f6890f303",
+    "source": "ANIME|1997|소녀혁명 우테나",
+    "mode": "idea",
+    "slot": 1,
+    "sourceId": "catalog:anime:소녀혁명우테나:1997",
+    "sourceCreator": "이쿠하라 쿠니히코",
+    "target": "BOOK|2014|소년이 온다",
+    "targetId": "catalog:book:소년이온다:series",
+    "targetCreator": "한강",
+    "reason": "우테나가 결투에서 이겨도 신부의 주인을 승자가 정한다는 규칙은 그대로다. 광주의 목소리를 검열한 자리에 남은 빈칸이 지워진 사람들의 존재를 증언한다.",
+    "citations": []
+  },
+  {
+    "id": "c59e30a74ab8fbc1ad",
+    "source": "MANGA|1998|히카루의 바둑",
+    "mode": "idea",
+    "slot": 1,
+    "sourceId": "catalog:manga:히카루의바둑:series",
+    "sourceCreator": "홋타 유미 · 오바타 타케시",
+    "target": "BOOK|1919|데미안",
+    "targetId": "catalog:book:데미안:series",
+    "targetCreator": "헤르만 헤세",
+    "reason": "〈히카루의 바둑〉과 〈데미안〉 사이의 가치와 질문은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": []
+  },
+  {
+    "id": "875fb7f3e1b9e1e471",
+    "source": "BOOK|1861|위대한 유산",
+    "mode": "visual",
+    "slot": 1,
+    "sourceId": "catalog:book:위대한유산:series",
+    "sourceCreator": "찰스 디킨스",
+    "target": "MANGA|1990|슬램덩크",
+    "targetId": "catalog:manga:슬램덩크:series",
+    "targetCreator": "이노우에 다케히코",
+    "reason": "〈위대한 유산〉과 〈슬램덩크〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": []
+  },
+  {
+    "id": "50d99692b3c442101d",
+    "source": "FILM|2018|프라잇 페스트",
+    "mode": "visual",
+    "slot": 1,
+    "sourceId": "tmdb:movie:532653",
+    "sourceCreator": "Ante Novakovic",
+    "target": "BOOK|2022|하녀",
+    "targetId": "openlibrary:/works/OL27729743W",
+    "targetCreator": "프리다 맥파든",
+    "reason": "〈프라잇 페스트〉과 〈하녀〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": []
+  },
+  {
+    "id": "9ab32836bbb3fe4a21",
+    "source": "TV|2014|인형의 집",
+    "mode": "visual",
+    "slot": 1,
+    "sourceId": "tmdb:tv:88800",
+    "sourceCreator": "이규식",
+    "target": "GAME|2022|SIGNALIS",
+    "targetId": "static:game:SIGNALIS",
+    "targetCreator": "rose-engine",
+    "reason": "〈인형의 집〉과 〈SIGNALIS〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": []
+  },
+  {
+    "id": "11d39f7fa4da254649",
+    "source": "BOOK|2014|소년이 온다",
+    "mode": "deep",
+    "slot": 1,
+    "sourceId": "catalog:book:소년이온다:2014",
+    "sourceCreator": "한강",
+    "target": "FILM|2022|애프터썬",
+    "targetId": "catalog:film:애프터썬:2022",
+    "targetCreator": "샬롯 웰스",
+    "reason": "소년을 불러내는 여러 목소리와 아버지를 다시 보는 딸의 영상은 그날의 당사자가 남기지 못한 말을 더듬는다.",
+    "citations": []
+  },
+  {
+    "id": "2582fbe2103d63b8ec",
+    "source": "FILM|1974|대부 2",
+    "mode": "deep",
+    "slot": 1,
+    "sourceId": "tmdb:movie:240",
+    "sourceCreator": "프랜시스 포드 코폴라",
+    "target": "BOOK|1948|설국",
+    "targetId": "catalog:book:설국:series",
+    "targetCreator": "가와바타 야스나리",
+    "reason": "비토가 낯선 땅에 자리를 잡던 시절과 아들이 그 자리를 지키는 시대가 교차한다. 기차 유리에 비친 요코의 얼굴을 해 질 녘 눈 고장의 불빛이 지나간다.",
+    "citations": []
+  },
+  {
+    "id": "4aba2d19fa3a42bee7",
+    "source": "ANIME|2014|Kanojo ga Flag wo Oraretara",
+    "mode": "deep",
+    "slot": 1,
+    "sourceId": "anilist:19685",
+    "sourceCreator": "와타나베 아유무",
+    "target": "MANGA|1996|도박묵시록 카이지",
+    "targetId": "catalog:manga:도박묵시록카이지:series",
+    "targetCreator": "후쿠모토 노부유키",
+    "reason": "연결 적합성은 미검증이에요. 기존 매체를 건너 잇는 구조 출처 조사에서 찾은 비교용 단서입니다.\n〈Kanojo ga Flag wo Oraretara〉 전학생 소타는 사람들의 미래를 나타내는 깃발을 보고 제어할 수 있어 등굣길 사고를 예방하고, 나나미는 이를 눈치챈다.\n〈도박묵시록 카이지〉 부채와 분노에 짓눌린 카이지는 자신의 목숨을 걸어야 하는 도박으로 내몰린다.",
+    "citations": [
+      {
+        "edition": "ANIME|2014|Kanojo ga Flag wo Oraretara",
+        "source": "https://www.crunchyroll.com/ko/watch/GY3V71EWR/im-going-to-marry-her-once-i-leave-this-school",
+        "label": "공식 출판사·배급사 작품 안내",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "MANGA|1996|도박묵시록 카이지",
+        "source": "https://denpa.pub/manga/gambling-apocalypse-kaiji-volume-1",
+        "label": "공식 출판사·배급사·제작사 작품 안내",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  }
+]

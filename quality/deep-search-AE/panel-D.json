@@ -1,0 +1,398 @@
+[
+  {
+    "seedIndex": 437,
+    "source": "TV|2018|인형의 집",
+    "sourceId": "tmdb:tv:76995",
+    "sourceCreator": "김상휘",
+    "mode": "deep",
+    "target": "MANGA|1996|도박묵시록 카이지",
+    "targetId": "catalog:manga:도박묵시록카이지:series",
+    "targetCreator": "후쿠모토 노부유키",
+    "reason": "〈인형의 집〉에서 우수 판매원 세연은 재벌 손녀 경혜의 절도를 목격하고 오히려 해고당한 뒤 같은 재벌 그룹으로부터 경혜의 개인 쇼퍼 일을 제안받는다. 〈도박묵시록 카이지〉 1권에서 빚에 눌린 카이지는 야쿠자의 방문 뒤 목숨을 거는 도박으로 내몰린다. 양쪽 모두 취약해진 개인에게 권력자가 제시하는 선택이 경제적 탈출구처럼 보이지만 선택의 조건부터 불평등하다. 전자는 부유층의 사생활에 종속되는 노동의 제안을, 후자는 재산과 생명까지 위태롭게 하는 도박의 강요를 통해 선택과 동의의 차이를 드러낸다.",
+    "sourceEvidence": {
+      "url": "https://global.kbsmedia.co.kr/Guide/Data/guide_drama2019.pdf#page=15",
+      "label": "KBS Media 2019 공식 프로그램 카탈로그",
+      "anchor": "547–562행, 경혜 절도 목격, 해고 뒤 같은 집안의 개인 쇼퍼 제안 및 2018 제작정보"
+    },
+    "targetEvidence": {
+      "url": "https://denpa.pub/manga/gambling-apocalypse-kaiji-volume-1",
+      "label": "DENPA 원작 만화 1권",
+      "anchor": "3–7행, 채무와 야쿠자의 방문, 도박 강요"
+    },
+    "id": "9fc423fbbdb8eadb54e9"
+  },
+  {
+    "seedIndex": 252,
+    "source": "BOOK|2024|우주의 알",
+    "sourceId": "googlebooks:GcMCEQAAQBAJ",
+    "sourceCreator": "테스 건티",
+    "mode": "deep",
+    "target": "ANIME|1997|모노노케 히메",
+    "targetId": "anilist:164",
+    "targetCreator": "미야자키 하야오",
+    "reason": "〈우주의 알〉의 블랜딘은 자동차산업이 떠난 도시를 되살린다는 재개발 사업이 자신에게 유일한 집 같은 녹지를 없애려 하자 반대한다. 〈모노노케 히메〉의 산은 철을 생산하는 타타라 마을의 인간들이 그녀가 자라 온 숲과 그곳의 생명을 파괴하는 것을 막으려 한다. 산업이 제공하는 번영은 타인의 생활 기반을 없앨 때 구원이 될 수 있는가? 소설은 도시 재생의 경제적 약속과 공공 녹지의 가치를, 애니메이션은 생계를 일구는 공동체와 숲의 생명을 충돌시킨다.",
+    "sourceEvidence": {
+      "url": "https://www.penguinrandomhouse.com/books/705719/the-rabbit-hutch-by-tess-gunty/",
+      "label": "PRH 원작 작가 Tess Gunty 직접 문답",
+      "anchor": "303–308행, 녹지 Chastity Valley 개발과 블랜딘의 반대"
+    },
+    "targetEvidence": {
+      "url": "https://gkids.com/films/princess-mononoke/",
+      "label": "GKIDS 공식 배급판",
+      "anchor": "21–22행, Iron Town 에보시와 산의 집인 숲 파괴를 둘러싼 대립"
+    },
+    "id": "c886d557858c34b1d781"
+  },
+  {
+    "seedIndex": 28,
+    "source": "BOOK|1961|솔라리스",
+    "sourceId": "openlibrary:/works/OL109524W",
+    "sourceCreator": "스타니스와프 렘",
+    "mode": "deep",
+    "target": "MANGA|1982|바람계곡의 나우시카",
+    "targetId": "anilist:30651",
+    "targetCreator": "미야자키 하야오",
+    "reason": "〈솔라리스〉에서 켈빈은 인식의 대상으로만 여겼던 외계 지성의 우주정거장에 도착하자 오히려 당황한 연구자의 반응부터 해석해야 한다. 〈바람계곡의 나우시카〉 원작 만화 2권에서는 나우시카가 오무와 교감하며 남쪽 숲의 경고를 이해하려 하고 인간 제국의 자원 전쟁 속에 놓인다. 인간 중심의 설명이 타자의 의도를 담지 못한다는 지성의 한계를, 이해가 좌절되는 과학적 조우와 비인간 존재를 통해 인간의 전쟁을 다시 판단하는 윤리적 조우로 대조한다.",
+    "sourceEvidence": {
+      "url": "https://www.lem.pl/en/works/novels/solaris",
+      "label": "스타니스와프 렘 공식 사이트, 원문 발췌 및 저자 회고",
+      "anchor": "79–96행 켈빈과 스나우트의 첫 대면; 201행 저자의 서술 회고; 10행 인식의 드라마"
+    },
+    "targetEvidence": {
+      "url": "https://www.viz.com/manga-books/manga/nausicaa-of-the-valley-of-the-wind-volume-2-0/product/177",
+      "label": "VIZ 만화 원작 2권",
+      "anchor": "47–51행, 오무의 경고 해석과 제국 간 자원 전쟁"
+    },
+    "id": "5e4b71e1e49e6bf14b1b"
+  },
+  {
+    "seedIndex": 57,
+    "source": "FILM|2006|칠드런 오브 맨",
+    "sourceId": "tmdb:movie:9693",
+    "sourceCreator": "알폰소 쿠아론",
+    "mode": "deep",
+    "target": "ANIME|1978|미래소년 코난",
+    "targetId": "anilist:302",
+    "targetCreator": "미야자키 하야오",
+    "reason": "〈칠드런 오브 맨〉에서 마지막 출생 이후 18년이 지난 세계의 테오는 임신부를 국외로 데려다주기 위해 모든 것을 건다. 〈미래소년 코난〉 1–2화에서는 문명 붕괴 뒤 고립된 섬에서 자란 코난이 세계를 장악하려는 사람들에게 납치된 라나를 구하려 섬을 떠난다. 두 여정은 문명의 미래를 바꿀 수 있는 한 사람을 집단의 목적을 위한 수단으로만 대할 수 없다는 선택에서 시작된다. 성인의 회의적인 시선을 좇는 영화와 어린 소년의 능동적인 구조 모험은 그 책임이 생기는 방식이 다르다.",
+    "sourceEvidence": {
+      "url": "https://www.universalpicturesathome.com/movies/children-of-men",
+      "label": "Universal 2006년 공식 소개",
+      "anchor": "35–37행, 임신부 국외 호송과 테오의 위험 감수"
+    },
+    "targetEvidence": {
+      "url": "https://gkids.com/series/future-boy-conan/",
+      "label": "GKIDS 1978년 TV 애니메이션 회차 소개",
+      "anchor": "12–25행, 라나의 납치 배후와 코난의 구조 여행"
+    },
+    "id": "7f0987f8cdd61de50ebb"
+  },
+  {
+    "seedIndex": 340,
+    "source": "ANIME|2023|블루 자이언트",
+    "sourceId": "tmdb:movie:887870",
+    "sourceCreator": "타치카와 유즈루",
+    "mode": "deep",
+    "target": "MANGA|1990|슬램덩크",
+    "targetId": "anilist:30051",
+    "targetCreator": "이노우에 다케히코",
+    "reason": "〈블루 자이언트〉에서 색소폰의 대가를 꿈꾸는 다이는 친구 슌지에게 드럼을 배우도록 설득해 저마다 다른 능력을 지닌 트리오를 만든다. 〈슬램덩크〉 원작 5권에서 하나미치는 부상당한 주장 아카기 대신 투입된 뒤 결정적인 패스를 여러 번 만들어 팀의 점수차를 좁힌다. 두 작품은 개인이 빛나는 데 필요한 역량이 자기 기술만이 아니라 동료가 맡은 역할을 성장시키고 활용하는 역량임을 보여준다. 한쪽은 아직 없는 팀을 함께 창작하고, 다른 쪽은 갑작스러운 공백 속에서 팀의 기능을 회복한다.",
+    "sourceEvidence": {
+      "url": "https://gkids.com/films/blue-giant/",
+      "label": "GKIDS 2023년 극장판 소개",
+      "anchor": "22–24행, 다이의 슌지 설득과 트리오 결성"
+    },
+    "targetEvidence": {
+      "url": "https://www.viz.com/manga-books/manga/slam-dunk-volume-5/product/1649",
+      "label": "VIZ 원작 5권 소개",
+      "anchor": "47–52행, 주장의 부상과 하나미치의 대체 투입, 팀에 기여한 패스"
+    },
+    "id": "8874a7a7e70a69e6bd79"
+  },
+  {
+    "seedIndex": 236,
+    "source": "TV|2025|에이리언: 어스",
+    "sourceId": "tmdb:tv:157239",
+    "sourceCreator": "노아 홀리",
+    "mode": "deep",
+    "target": "BOOK|1915|변신",
+    "targetId": "googlebooks:Bo7VDwAAQBAJ",
+    "targetCreator": "프란츠 카프카",
+    "reason": "〈에이리언: 어스〉에서 허밋은 하이브리드 신체의 웬디가 초인적인 행동을 할 때 동생의 새 이름을, 그 안의 인간성을 느낄 때 마시라는 본래 이름을 부른다. 〈변신〉에서는 그레고르의 여동생이 가족 앞에서 그를 더 이상 오빠라고 부르지 않겠다고 선언한다. 변화한 몸을 보고 관계의 이름을 바꾸는 행위가 가족의 인정 자체를 결정짓는다. 전자는 몸이 달라져도 인간성을 다시 알아보는 가능성을, 후자는 가족이 인간성을 인정하는 일을 포기할 때의 비극을 탐구한다.",
+    "sourceEvidence": {
+      "url": "https://www.fxnetworks.com/shows/alien-earth/podcast/episode-3",
+      "label": "FX 공식 3화 팟캐스트, 공동제작자 겸 작가 Migizi Pensoneau",
+      "anchor": "59–62행, 허밋이 Wendy와 Marcy를 장면별로 선택하는 의미"
+    },
+    "targetEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/5200/pg5200-images.html",
+      "label": "Project Gutenberg 원작(David Wyllie 번역)",
+      "anchor": "3부 298–308행, 여동생이 오빠라 부르지 않고 그레고르임을 부정"
+    },
+    "id": "a5c27fe9fd4a71de7c41"
+  },
+  {
+    "seedIndex": 60,
+    "source": "ANIME|1998|Serial Experiments Lain",
+    "sourceId": "catalog:anime:serialexperimentslain:1998",
+    "sourceCreator": "나카무라 류타로",
+    "mode": "deep",
+    "target": "FILM|2022|애프터썬",
+    "targetId": "tmdb:movie:965150",
+    "targetCreator": "샬롯 웰스",
+    "reason": "〈Serial Experiments Lain〉에서 레인은 죽은 급우에게서 전자우편을 받고 그가 아직 전자 세계에 존재한다는 주장에 직면한다. 〈애프터썬〉에서 성인 소피는 약 20년 전 아버지와 여행했던 시간을 사진과 영상이 포함된 기억의 형식으로 다시 바라본다. 기록이 부재하는 사람을 현재로 데려올 수 있는지 두 작품은 서로 다른 답을 제시한다. 레인에게는 기록과 실제 존재의 경계가 무너지고, 소피에게는 당시의 기록조차 변화한 현재의 마음을 통해서만 해석할 수 있는 한계가 남는다.",
+    "sourceEvidence": {
+      "url": "https://www.alltheanime.com/products/serial-experiments-lain-blu-ray",
+      "label": "Anime Limited 전 13화 공식 배급판 소개",
+      "anchor": "73–78행, 죽은 급우가 보낸 메일과 두 세계 경계"
+    },
+    "targetEvidence": {
+      "url": "https://production.a24films.com/notes/2022/10/a-note-from-charlotte-wells",
+      "label": "A24 샬럿 웰스 감독 직접 서신",
+      "anchor": "57–66행, 성인 소피 관점과 사진·영상 기록을 통한 기억의 불완전성"
+    },
+    "id": "5f69a27616e2a44fb3b1"
+  },
+  {
+    "seedIndex": 99,
+    "source": "MANGA|2003|데스노트",
+    "sourceId": "anilist:30021",
+    "sourceCreator": "오바 쓰구미·오바타 다케시",
+    "mode": "deep",
+    "target": "BOOK|1949|1984",
+    "targetId": "catalog:book:1984:1949",
+    "targetCreator": "조지 오웰",
+    "reason": "〈데스노트〉에서 라이토는 범죄 없는 세계를 만들겠다는 명분을 내세우고도 수사망이 좁혀지자 아버지가 담당하는 경찰 수사자료에 접근해 추적자보다 유리한 위치를 점한다. 〈1984〉의 윈스턴은 진리부 직원으로 당의 현재 설명에 맞추어 과거의 신문 기록을 고친다. 두 작품에서 공적 기록에 접근할 수 있는 권한은 정의나 진실을 보호하는 대신 권력을 유지하는 데 악용될 수 있다. 전자는 개인이 공적 정보의 비대칭을 이용하는 경우, 후자는 국가가 기록을 바꾸는 작업을 제도화한 경우다.",
+    "sourceEvidence": {
+      "url": "https://www.viz.com/manga-books/manga/death-note-volume-1-0/product/513",
+      "label": "VIZ 원작 만화 1권 및 시리즈 소개",
+      "anchor": "47–52행, L의 추적과 아버지의 경찰 수사자료 사용; 1권의 수사 역전"
+    },
+    "targetEvidence": {
+      "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/books-by-orwell/nineteen-eighty-four/",
+      "label": "The Orwell Foundation 공식 소개",
+      "anchor": "74–79행, 진리부의 신문 사설 재작성과 당의 권력"
+    },
+    "id": "1058c5250845b5d875fc"
+  },
+  {
+    "seedIndex": 461,
+    "source": "BOOK|2017|강철의 꽃",
+    "sourceId": "googlebooks:q_4xDwAAQBAJ",
+    "sourceCreator": "홍희수",
+    "mode": "deep",
+    "target": "FILM|1997|가타카",
+    "targetId": "tmdb:movie:782",
+    "targetCreator": "앤드루 니콜",
+    "reason": "〈강철의 꽃〉 1권에서 약혼자의 배신 뒤 관료 시험에 합격한 마리나는 황성에서 고된 일을 버티게 해 준 첫사랑이 정체를 숨기고 가까이 있었음을 알게 된다. 〈가타카〉의 빈센트는 유전적 평가를 우회하려 남의 신분으로 우주비행을 준비하지만 수사가 시작되자 그가 사랑하는 동료까지 정체를 의심한다. 직업적 꿈을 위해 구축한 생활에서 가까운 상대의 숨겨진 정체가 신뢰를 흔든다. 로맨스 소설은 감춰진 연인을 알아가는 관료의 시선에서, SF 영화는 자신의 비밀을 지켜야만 꿈을 추구할 수 있는 인물의 시선에서 직업과 사랑의 조건을 뒤집는다.",
+    "sourceEvidence": {
+      "url": "https://www.yes24.com/product/goods/45018435",
+      "label": "루시노블 제공 YES24 2017 전자책 1권 소개",
+      "anchor": "551, 560, 604행, 관료 합격, 숨겨진 첫사랑과 일·사랑의 양립"
+    },
+    "targetEvidence": {
+      "url": "https://www.sonypictures.com/movies/gattaca",
+      "label": "Sony Pictures 공식 작품 소개",
+      "anchor": "27–31행, 유전 엘리트 신분 위장, 우주비행 수사와 동료의 의심"
+    },
+    "id": "6db95a634b47c2141902"
+  },
+  {
+    "seedIndex": 462,
+    "source": "BOOK|1874|The Two Shipmates",
+    "sourceId": "googlebooks:tvC7LJgJooUC",
+    "sourceCreator": "William Henry Giles Kingston",
+    "mode": "deep",
+    "target": "FILM|1984|아마데우스",
+    "targetId": "tmdb:movie:279",
+    "targetCreator": "밀로시 포르만",
+    "reason": "〈The Two Shipmates〉에서 선원 딕은 한 살 어린 랠프의 승진을 편애로 받아들여 그의 명령을 받느니 배를 떠나겠다고 말한다. 〈아마데우스〉의 궁정 작곡가 살리에리는 자신이 평생 헌신한 음악에서 모차르트의 천재성을 알아보고도 그의 성공을 방해한다. 능력에 대한 정확한 판단이 타인의 성취를 인정하게 하기는커녕 자신의 자격에 대한 믿음을 위협한다는 역설을, 선상 위계의 거부와 예술적 재능을 향한 모략으로 각각 탐구한다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/23051/pg23051-images.html",
+      "label": "Project Gutenberg 원작",
+      "anchor": "1장 32–35행, 선원의 실력 인정과 딕의 승진 이의, 하선 선언"
+    },
+    "targetEvidence": {
+      "url": "https://milosforman.com/en/movies/amadeus",
+      "label": "밀로시 포르만 공식 작품 소개",
+      "anchor": "230–233행, 살리에리의 재능 인정과 모략, 신에 대한 원망"
+    },
+    "id": "522506541961a1b89ec9"
+  },
+  {
+    "seedIndex": 233,
+    "source": "FILM|2020|향수: 파리의 조향사",
+    "sourceId": "tmdb:movie:658905",
+    "sourceCreator": "Grégory Magne",
+    "mode": "deep",
+    "target": "MANGA|2008|바라카몬",
+    "targetId": "wikidata:Q6579725",
+    "targetCreator": "요시노 사츠키",
+    "reason": "〈향수: 파리의 조향사〉에서 완벽주의 조향사 앤은 생계와 딸의 양육권 때문에 일하는 운전기사 기욤이 자기 요구에 반발할 때 비로소 그를 생활에 받아들이기 시작한다. 〈바라카몬〉 1권의 젊은 서예가 한다는 섬으로 옮긴 뒤 초등학교 1학년 나루에게 생활 방식을 배워야 한다. 고도의 전문 기술을 가진 사람이 상대보다 모든 면에서 우위라는 전제가 깨지며 배움이 시작된다. 한쪽은 고용관계의 역전, 다른 한쪽은 어른과 아이의 교사·학생 역할 역전이다.",
+    "sourceEvidence": {
+      "url": "https://icarusfilms.com/di-perfum",
+      "label": "Icarus Films 공식 배급 소개",
+      "anchor": "29–30행, 기욤의 생계·양육권과 앤의 요구에 대한 반발"
+    },
+    "targetEvidence": {
+      "url": "https://yenpress.com/titles/9780316384414-barakamon-vol-1",
+      "label": "Yen Press 원작 1권",
+      "anchor": "117–118행, 서예가의 섬 생활과 초등 1학년 나루가 가르치는 역할"
+    },
+    "id": "34f0f4865d447e46c9be"
+  },
+  {
+    "seedIndex": 8,
+    "source": "BOOK|1967|백년의 고독",
+    "sourceId": "googlebooks:L8rcswEACAAJ",
+    "sourceCreator": "가브리엘 가르시아 마르케스",
+    "mode": "deep",
+    "target": "FILM|2017|코코",
+    "targetId": "tmdb:movie:354912",
+    "targetCreator": "리 언크리치",
+    "reason": "〈백년의 고독〉에서 부엔디아 가문 일곱 세대와 마콘도의 집단적 운명은 책 안에 암호화되어 있으며 아우렐리아노만이 이를 풀 수 있다. 〈코코〉에서 음악을 금지당한 미겔은 조상의 세계로 들어가 가족사의 비밀을 캐고 헥토르는 자신의 사진이 제단에 놓여야 산 자의 세계로 건너갈 수 있다. 세대를 넘어 남겨진 물질적 기록이 한 가족의 구성원에게 현재를 이해할 기회를 준다. 전자는 기록이 운명을 밝히는 방향, 후자는 살아 있는 세대의 기억 행위가 조상의 미래를 열어 주는 방향으로 작동한다.",
+    "sourceEvidence": {
+      "url": "https://www.penguin.co.uk/books/482987/one-hundred-years-of-solitude-by-marquez-gabriel-garcia/9780241968581",
+      "label": "Penguin 원작 출판사",
+      "anchor": "31–32행, 암호화된 책과 마콘도의 운명을 해독하는 아우렐리아노"
+    },
+    "targetEvidence": {
+      "url": "https://www.pixar.com/coco",
+      "label": "Pixar 제작진 인물 소개",
+      "anchor": "54–83행, 가족 전통의 비밀, 음악 금지, 헥토르의 사진에 따른 저승의 규칙"
+    },
+    "id": "82a74f64b6e35c8a3299"
+  },
+  {
+    "seedIndex": 38,
+    "source": "FILM|1979|스토커",
+    "sourceId": "tmdb:movie:1398",
+    "sourceCreator": "안드레이 타르콥스키",
+    "mode": "deep",
+    "target": "BOOK|1900|오즈의 마법사",
+    "targetId": "catalog:book:오즈의마법사:series",
+    "targetCreator": "라이먼 프랭크 바움",
+    "reason": "〈스토커〉의 안내자는 작가와 교수를 가장 깊은 소망을 실현한다는 방으로 이끈다. 〈오즈의 마법사〉에서 허수아비와 사자는 지혜와 용기를 받으려 마법사를 찾아가지만 마법사는 여행 중 이미 용기를 보였으며 지혜는 경험에서 얻는다고 답한다. 소원을 이루는 권위를 찾는 여정이 오히려 그 소원의 본질을 심문하는 구조다. 〈스토커〉는 내면의 욕망을 아는 것이 가능한지 묻고, 〈오즈의 마법사〉는 이미 행동으로 보여 준 덕목과 자신이 부족하다고 믿는 덕목의 차이를 드러낸다.",
+    "sourceEvidence": {
+      "url": "https://www.criterion.com/films/28150-stalker",
+      "label": "Criterion 1979년 영화 공식 소개",
+      "anchor": "20–21행, Zone의 방과 가장 깊은 소망을 찾아가는 세 사람"
+    },
+    "targetEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/55/pg55-images.html",
+      "label": "Project Gutenberg 원작",
+      "anchor": "16장 직전 1397–1411행, 허수아비의 지혜와 사자의 용기가 이미 경험에 있음"
+    },
+    "id": "26a75f316ae8db9974c2"
+  },
+  {
+    "seedIndex": 254,
+    "source": "BOOK|2021|The Rock from the Sky",
+    "sourceId": "openlibrary:/works/OL24327822W",
+    "sourceCreator": "Jon Klassen",
+    "mode": "deep",
+    "target": "FILM|1998|트루먼 쇼",
+    "targetId": "tmdb:movie:37165",
+    "targetCreator": "피터 위어",
+    "reason": "〈The Rock from the Sky〉에서 인물들은 자신이 서 있는 자리가 완벽하다고 확신하지만 독자에게는 위에서 떨어질 바위가 예고된다. 〈트루먼 쇼〉에서 시청자는 평온한 고향이 거대한 세트이고 아내까지 계약 배우임을 알지만 트루먼은 점차 진실을 발견한다. 두 작품에서 관객에게만 제공된 정보가 안전하다는 인물의 확신을 무너뜨린다. 그림책은 예측 못 한 자연의 위험을, 영화는 안전하게 꾸며진 삶 자체가 자유의 위험이라는 반전을 제시한다.",
+    "sourceEvidence": {
+      "url": "https://www.candlewick.com/9781536222692/the-rock-from-the-sky-canadian-edition/",
+      "label": "Candlewick 원작 캐나다 전자판(같은 2021 작품)",
+      "anchor": "38–49행, 완벽하다고 생각한 위치 위의 바위와 시각적 서스펜스"
+    },
+    "targetEvidence": {
+      "url": "https://www.paramount.com/movies/the-truman-show",
+      "label": "Paramount 1998년 영화 공식 소개",
+      "anchor": "60–62행, 거대한 스튜디오로 꾸며진 고향과 트루먼의 발견"
+    },
+    "id": "6bf4323aa4e474713db1"
+  },
+  {
+    "seedIndex": 308,
+    "source": "MANGA|2024|파리대왕: 그래픽 노블",
+    "sourceId": "googlebooks:uEslEQAAQBAJ",
+    "sourceCreator": "윌리엄 골딩 · 에메 드 용",
+    "mode": "deep",
+    "target": "ANIME|2021|서니 보이",
+    "targetId": "catalog:anime:서니보이:2021",
+    "targetCreator": "나츠메 신고",
+    "reason": "〈파리대왕: 그래픽 노블〉에서 기존 사회에서 떨어져 나온 소년들은 스스로 살아갈 공동체를 만들지만 사냥 놀이가 살인으로 변하면서 질서가 무너진다. 〈서니 보이〉 1화에서 학교가 다른 차원으로 떠내려가고 학생들이 특수 능력으로 놀기 시작하자 학생회는 새 규칙을 만들어 반대파를 처벌한다. 공적 권력이 사라진 공간에서 집단 규범은 폭력을 막는 도구가 되어야 하지만, 바로 그 규범을 강제하는 능력이 새로운 폭력의 근거가 될 수도 있다. 전자가 놀이의 폭력화를 그린다면 후자는 초능력으로 강제되는 질서의 폭력을 시험한다.",
+    "sourceEvidence": {
+      "url": "https://penguinrandomhousebacklistvault.com/book/?isbn=9780143138877",
+      "label": "PRH Aimée de Jongh 그래픽 노블 출판사",
+      "anchor": "57–60행, 소년의 자치 사회와 사냥 놀이의 살인화"
+    },
+    "targetEvidence": {
+      "url": "https://sh-anime.shochiku.co.jp/sonny-boy/story.html",
+      "label": "Shochiku 공식 2021년 TV 1화",
+      "anchor": "271–286행, 학생회의 규칙과 반발 학생의 처벌"
+    },
+    "id": "775b3583b7a8e40426a8"
+  },
+  {
+    "seedIndex": 125,
+    "source": "ANIME|2026|장송의 프리렌 2기",
+    "sourceId": "catalog:anime:장송의프리렌2기:2026",
+    "sourceCreator": "기타가와 도모야",
+    "mode": "deep",
+    "target": "FILM|2015|어 퍼펙트 데이",
+    "targetId": "wikipedia:1820547",
+    "targetCreator": "페르난도 레온 데 아라노아",
+    "reason": "〈장송의 프리렌 2기〉 29화에서 프리렌과 페른은 봉마광이 뒤덮인 구덩이에서 자신들의 전문 능력인 마법이 무효화되자 다른 출구를 찾지만 마물을 마주한다. 〈어 퍼펙트 데이〉에서 구호팀은 오염된 우물을 정화하려 해도 분쟁 상황 때문에 평범한 로프조차 구하기 어려워지고 필요한 물건을 찾는 일이 임무가 된다. 한쪽은 초자연적인 환경이 익숙한 능력을 제거하고, 다른 쪽은 인간이 만든 비합리적 환경이 전문성을 무력화한다. 결과의 화려함보다 기본적인 수단을 다시 마련하고 행동하는 과정이 인물의 역량을 시험한다.",
+    "sourceEvidence": {
+      "url": "https://frieren-anime.jp/story/2nd/ep29/",
+      "label": "TV 애니메이션 제작위원회 공식 2기 29화",
+      "anchor": "24–43행, 봉마광 때문에 마법 없이 출구 탐색"
+    },
+    "targetEvidence": {
+      "url": "https://www.filmikamari.fi/pressit/uploads/other/A_Perfect_Day_Pressikirja.pdf#page=4",
+      "label": "2015년 영화 공식 프레스북, 감독 및 배우 직접 인터뷰",
+      "anchor": "96–102행 우물 정화 난관, 253–255행 로프 찾는 행동"
+    },
+    "id": "3660e3d99bab511b6c7d"
+  },
+  {
+    "seedIndex": 87,
+    "source": "MANGA|1989|베르세르크",
+    "sourceId": "anilist:30002",
+    "sourceCreator": "미우라 켄타로",
+    "mode": "deep",
+    "target": "FILM|2016|문라이트",
+    "targetId": "tmdb:movie:376867",
+    "targetCreator": "배리 젱킨스",
+    "reason": "〈베르세르크〉 원작 4권에서 구츠는 자신을 거둔 용병 감비노의 가혹한 양육을 돌아본다. 전장을 떠도는 동안 기른 전투 능력은 그리피스의 관심을 끄는 재능이 된다. 〈문라이트〉의 후안은 어린 샤이론에게 수영을 가르치고 자신이 누구인지는 스스로 결정해야 한다고 말한다. 두 소년에게 보호자를 만난 경험은 앞으로 살아갈 기술과 정체성의 기준을 형성한다. 하지만 구츠의 기술은 폭력적인 환경을 견디며 그 환경에 다시 편입되는 수단인 반면, 샤이론에게 수영을 가르치는 행동은 보호자가 없을 때도 자기 힘으로 살아갈 방법을 전해 주는 돌봄이다.",
+    "sourceEvidence": {
+      "url": "https://images.darkhorse.com/common/salestools/catalogs/DH_Backlist_2011.pdf#page=12",
+      "label": "Dark Horse 공식 원작 4권 카탈로그",
+      "anchor": "192–196행, 감비노의 가혹한 양육과 전장에서 성장한 구츠"
+    },
+    "targetEvidence": {
+      "url": "https://a24films.com/notes/2020/06/whos-your-a24-daddy",
+      "label": "A24 공식 인물·장면 소개",
+      "anchor": "63–70행, 후안의 수영 지도와 스스로 정체성을 선택하라는 조언"
+    },
+    "id": "864f70d6beda1976e687"
+  },
+  {
+    "seedIndex": 97,
+    "source": "MANGA|2000|NANA",
+    "sourceId": "anilist:30028",
+    "sourceCreator": "야자와 아이",
+    "mode": "deep",
+    "target": "FILM|2015|캐롤",
+    "targetId": "tmdb:movie:258480",
+    "targetCreator": "토드 헤인스",
+    "reason": "〈NANA〉 원작 만화 13권에서 하치는 다쿠미와 살기 시작한 뒤 예전 친구들과의 생일 모임으로 관계를 회복하려 하지만 다쿠미의 분노 앞에서 나나 대신 다쿠미를 선택하도록 압박받는다. 〈캐롤〉에서는 남편이 테레즈와의 관계를 이유로 캐롤의 어머니 자격까지 문제 삼고, 캐롤은 테레즈와 여행을 떠난다. 가정의 안정이라는 조건이 어떤 다른 인간관계를 지울 수 있는 권리로 변하는 순간을 두 작품이 탐구한다. 친구와의 재회를 포기하도록 압박받는 장면과 결혼 밖의 사랑을 위해 가정을 벗어나는 선택이 대조된다.",
+    "sourceEvidence": {
+      "url": "https://www.viz.com/manga-books/manga/nana-volume-13/product/1298",
+      "label": "VIZ 원작 13권 소개",
+      "anchor": "47–53행, 친구들과의 생일파티, 다쿠미의 분노와 강요된 선택"
+    },
+    "targetEvidence": {
+      "url": "https://cdn-media.festival-cannes.com/film_film/0002/15/935531a9da842a4f4a7f4f9181e362c074ef15cf.pdf#page=2",
+      "label": "2015년 영화 제작진 칸 프레스북",
+      "anchor": "49–54행, 양육 자격 공격과 테레즈와의 여행"
+    },
+    "id": "e4adeffb3edcda9ffa3a"
+  }
+]

@@ -1,0 +1,949 @@
+[
+  {
+    "index": 35,
+    "edition": "FILM|1968|2001 스페이스 오디세이",
+    "id": "tmdb:movie:62",
+    "title": "2001 스페이스 오디세이",
+    "year": 1968,
+    "mediaType": "FILM",
+    "creator": "스탠리 큐브릭",
+    "providerId": "tmdb:movie:62",
+    "canonicalKey": "film:2001스페이스오디세이:1968",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": true,
+    "description": "1968년 스탠리 큐브릭의 영화로, 원숭이가 던진 뼈를 우주선까지 날려 인간의 진화를 한 번의 점프로 보여주는 작품.",
+    "fields": {
+      "story": {
+        "text": "인류의 선사시대에서 우주 개척의 시대로 이야기가 옮겨가고 우주비행사 보먼은 인간과 기계의 갈등이 있는 여정을 거쳐 미지의 영역으로 향한다.",
+        "kind": "observed",
+        "axis": "인간과 기계",
+        "source": {
+          "url": "https://app.powster.com/warnerbros/2001-a-space-odyssey/us/synopsis/",
+          "label": "Warner Bros 재개봉 공식 소개",
+          "anchor": "prehistoric past, millennia-spanning jump cut to space, astronaut Bowman voyage, human vs machine"
+        }
+      },
+      "mood": {
+        "text": "인류의 오랜 시간에서 우주와 미지로 비약하는 규모가 인간이 이해하는 세계가 너무 작다는 경외와 불안을 만든다.",
+        "kind": "inference",
+        "axis": "경외와 불안",
+        "source": {
+          "url": "https://app.powster.com/warnerbros/2001-a-space-odyssey/us/synopsis/",
+          "label": "Warner Bros 재개봉 공식 소개",
+          "anchor": "prehistoric past, millennia-spanning jump cut to space, astronaut Bowman voyage, human vs machine"
+        }
+      },
+      "idea": {
+        "text": "우주를 개척하는 인간이 자신이 만든 기계와 갈등을 겪는다. 기술적 진보가 인간의 판단과 통제를 넘어설 때 발전의 목적은 무엇인가?",
+        "kind": "inference",
+        "axis": "진보와 통제",
+        "source": {
+          "url": "https://app.powster.com/warnerbros/2001-a-space-odyssey/us/synopsis/",
+          "label": "Warner Bros 재개봉 공식 소개",
+          "anchor": "prehistoric past, millennia-spanning jump cut to space, astronaut Bowman voyage, human vs machine"
+        }
+      },
+      "form": {
+        "text": "선사시대의 이미지에서 우주에 진출한 시대의 이미지로 컷을 연결해 수천 년의 시간을 단번에 압축한다.",
+        "kind": "observed",
+        "axis": "편집과 시간",
+        "source": {
+          "url": "https://app.powster.com/warnerbros/2001-a-space-odyssey/us/synopsis/",
+          "label": "Warner Bros 재개봉 공식 소개",
+          "anchor": "prehistoric past, millennia-spanning jump cut to space, astronaut Bowman voyage, human vs machine"
+        }
+      }
+    }
+  },
+  {
+    "index": 47,
+    "edition": "FILM|2018|버닝",
+    "id": "tmdb:movie:491584",
+    "title": "버닝",
+    "year": 2018,
+    "mediaType": "FILM",
+    "creator": "이창동",
+    "providerId": "tmdb:movie:491584",
+    "canonicalKey": "film:버닝:2018",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "2018년 이창동의 영화로, 보이지 않는 비닐하우스처럼 청춘의 분노가 어디서 타는지 끝내 보여주지 않는 작품.",
+    "fields": {
+      "story": {
+        "text": "종수는 어린 시절 이웃 해미와 우연히 다시 만나고 그녀가 소개한 수수께끼 같은 벤을 통해 이전과 다른 관계에 얽힌다.",
+        "kind": "observed",
+        "axis": "enigmatic-triangle",
+        "source": {
+          "url": "https://www.festival-cannes.com/en/f/burning/",
+          "label": "칸 영화제 공식 소개",
+          "anchor": "종수가 어린 시절 이웃 해미를 우연히 만나고 여행을 마친 해미가 수수께끼 같은 벤을 소개한다."
+        }
+      },
+      "mood": {
+        "text": "오랜만에 만난 사람과 그가 소개한 의도를 알기 어려운 새로운 인물 사이에서 불편한 호기심을 읽을 수 있다.",
+        "kind": "inference",
+        "axis": "uneasy-curiosity",
+        "source": {
+          "url": "https://www.festival-cannes.com/en/f/burning/",
+          "label": "칸 영화제 공식 소개",
+          "anchor": "종수가 어린 시절 이웃 해미를 우연히 만나고 여행을 마친 해미가 수수께끼 같은 벤을 소개한다."
+        }
+      },
+      "idea": {
+        "text": "상대에 대해 알고 싶은 마음이 커질수록 실제로 확인한 사실과 자신이 추측하는 이야기를 어떻게 구분할 수 있는가?",
+        "kind": "inference",
+        "axis": "knowledge-vs-assumptions",
+        "source": {
+          "url": "https://www.festival-cannes.com/en/f/burning/",
+          "label": "칸 영화제 공식 소개",
+          "anchor": "종수가 어린 시절 이웃 해미를 우연히 만나고 여행을 마친 해미가 수수께끼 같은 벤을 소개한다."
+        }
+      },
+      "form": {
+        "text": "촬영감독은 이 영화의 주요 조명을 햇빛으로 삼아 자연광을 중심으로 화면을 구성했다.",
+        "kind": "observed",
+        "axis": "sunlight-as-key",
+        "source": {
+          "url": "https://cdn-media.festival-cannes.com/film_film/0002/55/e8d332f4e7f36e27bedfdfe126a0f53278db1800.pdf#page=8",
+          "label": "칸 공식 프레스킷 홍경표 촬영감독 발언",
+          "anchor": "주요 조명은 햇빛이라고 촬영감독이 설명한다."
+        }
+      }
+    }
+  },
+  {
+    "index": 48,
+    "edition": "FILM|2003|올드보이",
+    "id": "tmdb:movie:670",
+    "title": "올드보이",
+    "year": 2003,
+    "mediaType": "FILM",
+    "creator": "박찬욱",
+    "providerId": "tmdb:movie:670",
+    "canonicalKey": "film:올드보이:2003",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "2003년 박찬욱의 영화로, 복수의 문을 연 사람이 그 문이 자기 기억으로 만든 감옥임을 알게 되는 작품.",
+    "fields": {
+      "story": {
+        "text": "오대수는 아무 이유도 모른 채 15년간 감금되었다 풀려난 뒤 닷새 동안 자신이 갇혔던 이유와 가해자를 찾아 복수하려 한다.",
+        "kind": "observed",
+        "axis": "복수와 진실",
+        "source": {
+          "url": "https://www.neonrated.com/film/oldboy",
+          "label": "NEON 2003년 오리지널 한국 영화 재개봉 배급 소개",
+          "anchor": "Park Chan-wook, Oh Dae-su 15 years captive, released for no reason, five days to trace captors"
+        }
+      },
+      "mood": {
+        "text": "오랜 감금 끝에 자유를 얻었지만 그 자유조차 누군가 정한 조건일 수 있다는 상황에서 분노와 공포가 겹친다.",
+        "kind": "inference",
+        "axis": "분노와 불안",
+        "source": {
+          "url": "https://www.neonrated.com/film/oldboy",
+          "label": "NEON 2003년 오리지널 한국 영화 재개봉 배급 소개",
+          "anchor": "Park Chan-wook, Oh Dae-su 15 years captive, released for no reason, five days to trace captors"
+        }
+      },
+      "idea": {
+        "text": "오대수는 자신의 고통을 일으킨 사람을 찾으려 한다. 복수는 빼앗긴 삶을 되찾는 일인가, 과거의 고통에 계속 얽매이는 일인가?",
+        "kind": "inference",
+        "axis": "복수와 이해",
+        "source": {
+          "url": "https://www.neonrated.com/film/oldboy",
+          "label": "NEON 2003년 오리지널 한국 영화 재개봉 배급 소개",
+          "anchor": "Park Chan-wook, Oh Dae-su 15 years captive, released for no reason, five days to trace captors"
+        }
+      }
+    }
+  },
+  {
+    "index": 39,
+    "edition": "FILM|1972|솔라리스",
+    "id": "tmdb:movie:593",
+    "title": "솔라리스",
+    "year": 1972,
+    "mediaType": "FILM",
+    "creator": "안드레이 타르콥스키",
+    "providerId": "tmdb:movie:593",
+    "canonicalKey": "film:솔라리스:1972",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "1972년 안드레이 타르콥스키의 영화로, 우주 정거장이 과학자의 죄책감을 가장 사랑했던 사람으로 되살리는 작품.",
+    "fields": {
+      "story": {
+        "text": "심리학자 켈빈은 솔라리스 정거장의 이상 현상을 조사하다 자신에게도 일어나는 기이한 현상과 내면의 기억을 마주한다.",
+        "kind": "observed",
+        "axis": "memory-encounter",
+        "source": {
+          "url": "https://www.criterion.com/films/553",
+          "label": "Criterion 배급 소개",
+          "anchor": "심리학자 켈빈이 우주 정거장에 파견되어 승무원들을 괴롭힌 기현상을 겪고 자신 내면의 기억을 마주한다."
+        }
+      },
+      "mood": {
+        "text": "우주 정거장 조사 중 과학적 판단으로 설명하기 어려운 기억과 현상이 나타나 혼란을 일으킨다.",
+        "kind": "inference",
+        "axis": "disorientation",
+        "source": {
+          "url": "https://www.criterion.com/films/553",
+          "label": "Criterion 배급 소개",
+          "anchor": "심리학자 켈빈이 우주 정거장에 파견되어 승무원들을 괴롭힌 기현상을 겪고 자신 내면의 기억을 마주한다."
+        }
+      },
+      "idea": {
+        "text": "설명할 수 없는 현상의 과학적 이해보다 그 현상 속에서 경험하는 사랑과 진실이 더 중요할 수 있는가?",
+        "kind": "inference",
+        "axis": "knowledge-vs-intimacy",
+        "source": {
+          "url": "https://www.criterion.com/films/553",
+          "label": "Criterion 배급 소개",
+          "anchor": "심리학자 켈빈이 우주 정거장에 파견되어 승무원들을 괴롭힌 기현상을 겪고 자신 내면의 기억을 마주한다."
+        }
+      },
+      "form": {
+        "text": "컬러 쇼트와 흑백 쇼트를 번갈아 보여주고, 카메라가 책장과 벽을 훑는 장면을 사용한다.",
+        "kind": "observed",
+        "axis": "monochrome-color-edit",
+        "source": {
+          "url": "https://www.criterion.com/current/posts/239-solaris-inner-space",
+          "label": "Criterion 판본 해설",
+          "anchor": "컬러와 흑백 쇼트 교대, 책장과 벽을 훑는 카메라의 움직임을 구체적으로 기술한다."
+        }
+      }
+    }
+  },
+  {
+    "index": 103,
+    "edition": "FILM|2013|위대한 개츠비",
+    "id": "tmdb:movie:64682",
+    "title": "위대한 개츠비",
+    "year": 2013,
+    "mediaType": "FILM",
+    "creator": "배즈 루어먼",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "뉴욕 근교에 이사 온 닉은 호화로운 파티를 여는 부자 개츠비와 그의 오래된 사랑을 알게 된다.",
+    "fields": {
+      "story": {
+        "text": "닉은 자신의 꿈을 찾아 1922년 뉴욕에 와 이웃 부호 개츠비와 만 건너 사촌 데이지의 삶에 얽힌다. 화려한 상류층의 관계 속에서 그들의 환상과 기만을 본다.",
+        "kind": "observed",
+        "axis": "욕망과 관계",
+        "source": {
+          "url": "https://www.youtube.com/watch?v=xIGbuEoXI1c",
+          "label": "Warner Bros 공식 영화 예고편 소개",
+          "anchor": "Nick moves Midwest to NY in 1922; neighbor Gatsby and cousin Daisy across bay, wealthy world"
+        }
+      },
+      "mood": {
+        "text": "빛나는 재즈와 파티의 매혹이 사람들의 거짓과 관계를 가리는 모습에서 황홀함 뒤의 공허함이 드러난다.",
+        "kind": "inference",
+        "axis": "화려함과 공허",
+        "source": {
+          "url": "https://www.youtube.com/watch?v=xIGbuEoXI1c",
+          "label": "Warner Bros 공식 영화 예고편 소개",
+          "anchor": "Nick moves Midwest to NY in 1922; neighbor Gatsby and cousin Daisy across bay, wealthy world"
+        }
+      },
+      "idea": {
+        "text": "닉은 성공을 꿈꾸지만 부유한 이들의 사랑과 환상, 기만을 목격한다. 사회적 성공은 진정한 행복을 가능하게 하는가, 오히려 방해하는가?",
+        "kind": "inference",
+        "axis": "부와 행복",
+        "source": {
+          "url": "https://www.youtube.com/watch?v=xIGbuEoXI1c",
+          "label": "Warner Bros 공식 영화 예고편 소개",
+          "anchor": "Nick moves Midwest to NY in 1922; neighbor Gatsby and cousin Daisy across bay, wealthy world"
+        }
+      },
+      "form": {
+        "text": "시드니 스튜디오에서 1920년대 뉴욕을 세트로 재현하고 톰의 양복 안감에는 예일대 시절을 나타내는 해골과 뼈 문양을 넣어 사회적 배경을 표현했다.",
+        "kind": "observed",
+        "axis": "공간과 의상 미술",
+        "source": {
+          "url": "https://fashionista.com/2013/04/great-gatsby-costume-and-set-designer-catherine-martin-tells-all",
+          "label": "미술·의상 디자이너 Catherine Martin 직접 인터뷰",
+          "anchor": "Recreated 1920s NY at Sydney Fox Studios; Tom's suit Skull and Bones lining references Yale"
+        }
+      }
+    }
+  },
+  {
+    "index": 64,
+    "edition": "ANIME|1997|퍼펙트 블루",
+    "id": "catalog:anime:퍼펙트블루:1997",
+    "title": "퍼펙트 블루",
+    "year": 1997,
+    "mediaType": "ANIME",
+    "creator": "콘 사토시",
+    "canonicalKey": "anime:퍼펙트블루:1997",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "1997년 콘 사토시의 애니메이션로, 스타의 얼굴을 여러 거울에 깨뜨려 진짜 내가 어느 조각인지 묻는 작품.",
+    "fields": {
+      "story": {
+        "text": "미마는 아이돌에서 배우로 전향하며 새로운 역할을 맡지만 팬들의 반발과 스토커의 접근, 주변의 살인 사건을 겪는다.",
+        "kind": "observed",
+        "axis": "identity-persecution",
+        "source": {
+          "url": "https://gkids.com/films/perfect-blue/",
+          "label": "GKIDS 공식 배급작 소개",
+          "anchor": "아이돌 미마의 배우 전향, 스토커와 살인 사건, 극중극과 현실·환상·사이버 공간의 혼합"
+        }
+      },
+      "mood": {
+        "text": "자기 인생을 바꾸려 한 행동이 자신을 바라보는 팬의 위협으로 되돌아올 때 자기 모습이 낯설어지는 공포가 남는다.",
+        "kind": "inference",
+        "axis": "persecuted-identity",
+        "source": {
+          "url": "https://gkids.com/films/perfect-blue/",
+          "label": "GKIDS 공식 배급작 소개",
+          "anchor": "아이돌 미마의 배우 전향, 스토커와 살인 사건, 극중극과 현실·환상·사이버 공간의 혼합"
+        }
+      },
+      "idea": {
+        "text": "대중이 사랑해 온 이미지를 지킬 책임이 배우 자신의 정체성을 변화시킬 권리보다 앞설 수 있는가?",
+        "kind": "inference",
+        "axis": "identity-autonomy",
+        "source": {
+          "url": "https://gkids.com/films/perfect-blue/",
+          "label": "GKIDS 공식 배급작 소개",
+          "anchor": "아이돌 미마의 배우 전향, 스토커와 살인 사건, 극중극과 현실·환상·사이버 공간의 혼합"
+        }
+      },
+      "form": {
+        "text": "극중 드라마 속 역할과 미마의 현실, 환상·사이버 공간을 서로 뒤섞는 극중극 구성으로 두 층위의 경계를 흐린다.",
+        "kind": "observed",
+        "axis": "nested-performance",
+        "source": {
+          "url": "https://gkids.com/films/perfect-blue/",
+          "label": "GKIDS 공식 배급작 소개",
+          "anchor": "아이돌 미마의 배우 전향, 스토커와 살인 사건, 극중극과 현실·환상·사이버 공간의 혼합"
+        }
+      }
+    }
+  },
+  {
+    "index": 62,
+    "edition": "ANIME|1985|천사의 알",
+    "id": "catalog:anime:천사의알:1985",
+    "title": "천사의 알",
+    "year": 1985,
+    "mediaType": "ANIME",
+    "creator": "오시이 마모루",
+    "canonicalKey": "anime:천사의알:1985",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "1985년 오시이 마모루의 애니메이션로, 깨지면 믿음도 사라질 것 같은 알 하나로 폐허 전체를 숨 쉬게 하는 작품.",
+    "fields": {
+      "story": {
+        "text": "소녀는 물에 잠긴 도시에서 알을 돌보고, 꿈에서 본 새를 찾는 소년과 마주한다.",
+        "kind": "observed",
+        "axis": "faith-encounter",
+        "source": {
+          "url": "https://gkids.com/films/angels-egg/",
+          "label": "GKIDS 공식 배급작 소개",
+          "anchor": "큰 알을 품고 있는 소녀와 꿈속 새를 찾는 소년"
+        }
+      },
+      "mood": {
+        "text": "침수된 도시에서 알 하나를 품은 소녀의 모습은 믿음을 놓기 두려워하는 고독을 남긴다.",
+        "kind": "inference",
+        "axis": "fragile-hope",
+        "source": {
+          "url": "https://gkids.com/films/angels-egg/",
+          "label": "GKIDS 공식 배급작 소개",
+          "anchor": "큰 알을 품고 있는 소녀와 꿈속 새를 찾는 소년"
+        }
+      },
+      "idea": {
+        "text": "눈앞에 증거가 없는 소중한 믿음을 지키는 것과 의심하는 것 중 어느 쪽이 더 필요한가?",
+        "kind": "inference",
+        "axis": "belief-skepticism",
+        "source": {
+          "url": "https://gkids.com/films/angels-egg/",
+          "label": "GKIDS 공식 배급작 소개",
+          "anchor": "큰 알을 품고 있는 소녀와 꿈속 새를 찾는 소년"
+        }
+      },
+      "form": {
+        "text": "아마노 요시타카의 잉크 회화 양식을 살린 손그림의 우화적 화면.",
+        "kind": "observed",
+        "axis": "ink-illustration",
+        "source": {
+          "url": "https://store.gkids.com/products/angels-egg-music-collection-living-in-water-ost",
+          "label": "GKIDS 공식 음반 소개",
+          "anchor": "아마노 요시타카의 잉크 회화 양식과 손그림 알레고리"
+        }
+      }
+    }
+  },
+  {
+    "index": 68,
+    "edition": "ANIME|2004|몬스터",
+    "id": "catalog:anime:몬스터:2004",
+    "title": "몬스터",
+    "year": 2004,
+    "mediaType": "ANIME",
+    "creator": "코지마 마사유키",
+    "canonicalKey": "anime:몬스터:2004",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "2004년 코지마 마사유키의 애니메이션로, 한 의사가 살린 생명이 세상의 악이 되었을 때 생명을 구한다는 선택을 다시 묻는 작품.",
+    "fields": {
+      "story": {
+        "text": "과거에 살려 준 요한을 뒤쫓는 덴마는 자신을 범인으로 의심하는 경찰의 추적도 피해야 한다.",
+        "kind": "observed",
+        "axis": "pursuer-under-suspicion",
+        "source": {
+          "url": "https://www.b-ch.com/titles/2479/",
+          "label": "반다이 채널 · 2004년 TV 애니메이션 인물·회차 소개",
+          "anchor": "경찰의 추적을 받는 신경외과의 덴마가 과거에 목숨을 구한 요한을 뒤쫓는다."
+        }
+      },
+      "mood": {
+        "text": "사람을 살렸던 기억이 더는 안심할 근거가 못 된다는 불안이 덴마의 추적을 따라다닌다.",
+        "kind": "inference",
+        "axis": "dread-after-care",
+        "source": {
+          "url": "https://www.b-ch.com/titles/2479/",
+          "label": "반다이 채널 · 2004년 TV 애니메이션 인물·회차 소개",
+          "anchor": "경찰의 추적을 받는 신경외과의 덴마가 과거에 목숨을 구한 요한을 뒤쫓는다."
+        }
+      },
+      "idea": {
+        "text": "의사는 자신이 살린 사람이 이후에 저지른 일까지 책임져야 할까?",
+        "kind": "inference",
+        "axis": "duty-beyond-rescue",
+        "source": {
+          "url": "https://www.b-ch.com/titles/2479/",
+          "label": "반다이 채널 · 2004년 TV 애니메이션 인물·회차 소개",
+          "anchor": "경찰의 추적을 받는 신경외과의 덴마가 과거에 목숨을 구한 요한을 뒤쫓는다."
+        }
+      },
+      "form": {
+        "text": "원작자의 유럽 취재를 그대로 빌리는 데 그치지 않고, 애니메이션 팀도 유럽 현장을 다시 조사했다.",
+        "kind": "observed",
+        "axis": "location-researched-animation",
+        "source": {
+          "url": "https://tezukaosamu.net/jp/mushi/201412/special2.html",
+          "label": "데즈카 프로덕션 · 원작자 우라사와 나오키 대담",
+          "anchor": "우라사와가 인체를 그리는 방법에 대해 의견을 보냈고 애니메이션 팀은 유럽에 다시 취재를 갔다고 회고한다."
+        }
+      }
+    }
+  },
+  {
+    "index": 80,
+    "edition": "ANIME|2017|보석의 나라",
+    "id": "catalog:anime:보석의나라:2017",
+    "title": "보석의 나라",
+    "year": 2017,
+    "mediaType": "ANIME",
+    "creator": "쿄고쿠 타카히코",
+    "canonicalKey": "anime:보석의나라:2017",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "2017년 쿄고쿠 타카히코의 애니메이션로, 깨질수록 단단해지는 보석의 몸이 변할수록 자기 자신을 잃어 가는 작품.",
+    "fields": {
+      "story": {
+        "text": "쉽게 부서져 전투에 나서기 어려운 포스에게 첫 일거리가 생긴다. 싸우는 대신 세계의 사물을 조사해 박물지를 편찬하는 일이다.",
+        "kind": "observed",
+        "axis": "unsuited-fighter-becomes-observer",
+        "source": {
+          "url": "https://land-of-the-lustrous.com/story/01.html",
+          "label": "2017년 TV 애니메이션 공식 · 1화",
+          "anchor": "몸이 무르고 쉽게 부서져 전투에 맞지 않는 포스가 300세를 앞두고 처음으로 박물지 편찬을 맡는다."
+        }
+      },
+      "mood": {
+        "text": "첫 임무를 기다려 온 설렘 속에, 자기 몸이 허락하는 일이 남들과 다르다는 답답함이 걸린다.",
+        "kind": "inference",
+        "axis": "restlessness-of-being-fragile",
+        "source": {
+          "url": "https://land-of-the-lustrous.com/story/01.html",
+          "label": "2017년 TV 애니메이션 공식 · 1화",
+          "anchor": "몸이 무르고 쉽게 부서져 전투에 맞지 않는 포스가 300세를 앞두고 처음으로 박물지 편찬을 맡는다."
+        }
+      },
+      "idea": {
+        "text": "싸울 수 있는 단단함만이 공동체에 기여하는 힘일까, 기록을 남기는 일도 힘이 될까?",
+        "kind": "inference",
+        "axis": "worth-beyond-combat",
+        "source": {
+          "url": "https://land-of-the-lustrous.com/story/01.html",
+          "label": "2017년 TV 애니메이션 공식 · 1화",
+          "anchor": "몸이 무르고 쉽게 부서져 전투에 맞지 않는 포스가 300세를 앞두고 처음으로 박물지 편찬을 맡는다."
+        }
+      },
+      "form": {
+        "text": "포스의 머리카락은 완전히 투명한 물체로 두지 않았다. 굴절·반사용 모델과 하이라이트를 조합해 머리 안쪽이 훤히 보이지 않아도 보석처럼 빛나게 했다.",
+        "kind": "observed",
+        "axis": "simulated-crystalline-hair",
+        "source": {
+          "url": "https://cgworld.jp/feature/201710-cgw231T2-houseki-3.html",
+          "label": "CGWORLD · 오렌지의 CG 제작진이 제시한 포스 머리카락 제작 자료·발언",
+          "anchor": "속이 전부 비치지 않되 투명해 보이도록 굴절·반사용 모델과 색을 조절하고, 하이라이트 소재를 더했다."
+        }
+      }
+    }
+  },
+  {
+    "index": 27,
+    "edition": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+    "id": "openlibrary:/works/OL2172356W",
+    "title": "안드로이드는 전기양의 꿈을 꾸는가?",
+    "year": 1968,
+    "mediaType": "BOOK",
+    "creator": "필립 K. 딕",
+    "providerId": "openlibrary:/works/OL2172356W",
+    "canonicalKey": "book:안드로이드는전기양의꿈을꾸는가:1968",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "1968년 필립 K. 딕의 책으로, 가짜 인간을 사냥하는 사람이 자기 감정의 진품 여부를 의심하게 되는 작품.",
+    "fields": {
+      "story": {
+        "text": "현상금 사냥꾼 데커드는 지구로 들어온 안드로이드를 찾아 처리하라는 임무를 받는다. 인간과 구별하기 어려운 대상에 대한 판별이 그 일을 어렵게 만든다.",
+        "kind": "observed",
+        "axis": "hunting-and-identity",
+        "source": {
+          "url": "https://www.penguinrandomhouse.com/books/40617/do-androids-dream-of-electric-sheep-by-philip-k-dick/",
+          "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+          "anchor": "릭 데커드의 임무, 인간과 사실상 동일한 안드로이드, 실제·인공 동물에 관한 세계 설명"
+        }
+      },
+      "mood": {
+        "text": "인간과 너무 닮은 안드로이드를 판별해야 하는 상황은 익숙한 인간의 모습조차 확신할 수 없다는 불편함과 긴장을 만든다.",
+        "kind": "inference",
+        "axis": "identity-uncertainty",
+        "source": {
+          "url": "https://www.penguinrandomhouse.com/books/40617/do-androids-dream-of-electric-sheep-by-philip-k-dick/",
+          "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+          "anchor": "릭 데커드의 임무, 인간과 사실상 동일한 안드로이드, 실제·인공 동물에 관한 세계 설명"
+        }
+      },
+      "idea": {
+        "text": "사람의 외모와 행동을 거의 구별할 수 없는 안드로이드를 어떤 기준으로 인간과 다르게 대해야 하는가?",
+        "kind": "inference",
+        "axis": "personhood-and-empathy",
+        "source": {
+          "url": "https://www.penguinrandomhouse.com/books/40617/do-androids-dream-of-electric-sheep-by-philip-k-dick/",
+          "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+          "anchor": "릭 데커드의 임무, 인간과 사실상 동일한 안드로이드, 실제·인공 동물에 관한 세계 설명"
+        }
+      },
+      "form": {
+        "text": "첫 장의 부부 싸움에서 감정 조절기의 다이얼이 대화와 행동에 개입하게 해, 기술이 지배하는 세계를 집안의 일상으로 먼저 보여 준다.",
+        "kind": "observed",
+        "axis": "domestic-sf-exposition",
+        "source": {
+          "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780345404473",
+          "label": "PRH Higher Education 원작 본문 샘플",
+          "anchor": "1장 아침 침실에서 릭과 이란이 감정 조절기 Penfield의 설정을 두고 대화, 릭의 실제 감정이 다이얼 설정과 어긋나는 서술이 중간에 끼어듦."
+        }
+      }
+    }
+  },
+  {
+    "index": 20,
+    "edition": "BOOK|1985|시녀 이야기",
+    "id": "openlibrary:/works/OL675783W",
+    "title": "시녀 이야기",
+    "year": 1985,
+    "mediaType": "BOOK",
+    "creator": "마거릿 애트우드",
+    "providerId": "openlibrary:/works/OL675783W",
+    "canonicalKey": "book:시녀이야기:1985",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "1985년 마거릿 애트우드의 책으로, 여성의 몸을 국가 재산으로 만든 세계에서 기억이 반란이 되는 작품.",
+    "fields": {
+      "story": {
+        "text": "길리어드의 엄격한 역할을 강요받는 오브프레드는 자신의 이름과 가족에게서 떨어져 살아가야 한다. 이전 삶의 기억은 현재의 통제에서 자신을 유지하는 방법이 된다.",
+        "kind": "observed",
+        "axis": "bodily-autonomy",
+        "source": {
+          "url": "https://assets.penguinrandomhouse.com/book-resumes/AtwoodMargaret_HandmaidsTale.pdf#page=1",
+          "label": "Penguin Random House 작품 설명 자료",
+          "anchor": "길리어드의 강제 사회 역할, 이름·가족·자유를 빼앗긴 오브프레드와 기억"
+        }
+      },
+      "mood": {
+        "text": "자신의 이름과 가족 관계조차 마음대로 정할 수 없는 일상에 감시와 자유 상실에 대한 공포가 쌓인다.",
+        "kind": "inference",
+        "axis": "coerced-dread",
+        "source": {
+          "url": "https://assets.penguinrandomhouse.com/book-resumes/AtwoodMargaret_HandmaidsTale.pdf#page=1",
+          "label": "Penguin Random House 작품 설명 자료",
+          "anchor": "길리어드의 강제 사회 역할, 이름·가족·자유를 빼앗긴 오브프레드와 기억"
+        }
+      },
+      "idea": {
+        "text": "사회가 출생과 재생산을 집단의 의무로 규정한다면 개인은 자신의 신체와 가족 관계를 결정할 권리를 어떻게 지킬 수 있을까?",
+        "kind": "inference",
+        "axis": "bodily-autonomy",
+        "source": {
+          "url": "https://www.penguinrandomhouse.com/books/815632/the-handmaids-tale-deluxe-edition-by-margaret-atwood/9798217009114/",
+          "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+          "anchor": "1985년 원작 소개, 전체주의적 사회 역할과 오브프레드의 기억"
+        }
+      },
+      "form": {
+        "text": "제1장 체육관에서 잠드는 화자의 1인칭 서술은 남아 있는 농구 골대와 나무 바닥을 통해 그 공간의 과거를 현재 위에 겹친다.",
+        "kind": "observed",
+        "axis": "first-person-memory-layering",
+        "source": {
+          "url": "https://catdir.loc.gov/catdir/enhancements/fy0665/2006042618-s.html",
+          "label": "미국 의회도서관 출판사 제공 원문 샘플",
+          "anchor": "1부 Night, 1장. 여성들이 감시하에 잠자는 체육관의 현재와 옛 농구·춤·껌 냄새 등 과거의 흔적을 I/we 서술로 교차."
+        }
+      }
+    }
+  },
+  {
+    "index": 399,
+    "edition": "BOOK|1991|페스트 ; 이방인",
+    "id": "openlibrary:/works/OL43557729W",
+    "title": "페스트 ; 이방인",
+    "year": 1991,
+    "mediaType": "BOOK",
+    "creator": "알베르 카뮈 · 장 주네",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": false,
+    "recognition": false,
+    "fields": {
+      "story": {
+        "text": "합본의 페스트에서는 오랑에 전염병이 퍼지자 의사 리외가 다른 주민들의 다양한 반응 속에서 질병에 맞선다.",
+        "kind": "observed",
+        "axis": "collective-crisis",
+        "source": {
+          "url": "https://www.penguinrandomhouse.com/books/671040/la-peste--the-plague-by-albert-camus/9781644732908/",
+          "label": "페스트 권리 출판사 원작 소개",
+          "anchor": "전염병이 오랑을 휩쓸고 주민들은 체념하거나 비난하거나 의사 리외처럼 대응한다."
+        }
+      },
+      "mood": {
+        "text": "합본의 페스트에서 언제 누구에게 닥칠지 모르는 전염병을 마주한 도시의 일상에 불안이 감돈다.",
+        "kind": "inference",
+        "axis": "dread",
+        "source": {
+          "url": "https://www.penguinrandomhouse.com/books/671040/la-peste--the-plague-by-albert-camus/9781644732908/",
+          "label": "페스트 권리 출판사 원작 소개",
+          "anchor": "전염병이 오랑을 휩쓸고 주민들은 체념하거나 비난하거나 의사 리외처럼 대응한다."
+        }
+      },
+      "idea": {
+        "text": "합본의 페스트에서 자신의 안전도 보장할 수 없는 상황에 놓인 사람은 다른 이의 고통에 어디까지 책임져야 하는가?",
+        "kind": "inference",
+        "axis": "solidarity",
+        "source": {
+          "url": "https://www.penguinrandomhouse.com/books/671040/la-peste--the-plague-by-albert-camus/9781644732908/",
+          "label": "페스트 권리 출판사 원작 소개",
+          "anchor": "전염병이 오랑을 휩쓸고 주민들은 체념하거나 비난하거나 의사 리외처럼 대응한다."
+        }
+      }
+    }
+  },
+  {
+    "index": 22,
+    "edition": "BOOK|1954|파리대왕",
+    "id": "catalog:book:파리대왕:1954",
+    "title": "파리대왕",
+    "year": 1954,
+    "mediaType": "BOOK",
+    "creator": "윌리엄 골딩",
+    "canonicalKey": "book:파리대왕:1954",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "1954년 윌리엄 골딩의 책으로, 어른 없는 섬에서 문명이 얼마나 얇은 껍질인지 벗겨 보이는 작품.",
+    "fields": {
+      "story": {
+        "text": "어른 없이 무인도에 고립된 소년들은 스스로 살아갈 질서를 세워야 한다. 밤의 알 수 없는 위협에 대한 두려움이 커지면서 서로 대하는 방식이 변한다.",
+        "kind": "observed",
+        "axis": "survival-and-rules",
+        "source": {
+          "url": "https://www.faber.co.uk/product/9780571191475-lord-of-the-flies/",
+          "label": "Faber 공식 원작 소개",
+          "anchor": "무인도에 고립된 소년들, 생존과 밤의 괴물에 대한 공포, 변해 가는 놀이"
+        }
+      },
+      "mood": {
+        "text": "낮의 탐험과 아름다운 섬이라는 인상은 밤이 되면 알 수 없는 괴물에 대한 두려움으로 바뀐다. 놀이의 공간에 공포가 깃든다.",
+        "kind": "inference",
+        "axis": "collective-fear",
+        "source": {
+          "url": "https://www.faber.co.uk/product/9780571191475-lord-of-the-flies/",
+          "label": "Faber 공식 원작 소개",
+          "anchor": "무인도에 고립된 소년들, 생존과 밤의 괴물에 대한 공포, 변해 가는 놀이"
+        }
+      },
+      "idea": {
+        "text": "기존의 사회가 사라진 곳에서 생존의 필요 때문에 새 규칙을 만들 때, 서로의 안전을 지키는 일과 힘 있는 사람의 통제를 어떻게 구분할 수 있을까?",
+        "kind": "inference",
+        "axis": "security-and-self-government",
+        "source": {
+          "url": "https://www.faber.co.uk/product/9780571295715-lord-of-the-flies/",
+          "label": "Faber 원작 교육판 소개",
+          "anchor": "1954년 출간 원작, 사회적 규칙과 질서가 사라진 조건의 문제"
+        }
+      },
+      "form": {
+        "text": "첫 장에서 소라의 소리를 숲과 바위에 울리는 물리적 현상으로 묘사한 뒤 그 소라를 아이들의 모임과 지도력의 표지로 사용한다.",
+        "kind": "observed",
+        "axis": "symbolic-object",
+        "source": {
+          "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780143129400",
+          "label": "PRH Higher Education 본문 샘플",
+          "anchor": "1장, 랠프와 피기가 소라를 불어 모임을 소집. 소리의 크기와 반향을 세밀하게 묘사하고, 이후 모인 아이들의 지도자 선택에 소라가 작용함."
+        }
+      }
+    }
+  },
+  {
+    "index": 89,
+    "edition": "MANGA|1982|아키라",
+    "id": "anilist:30664",
+    "title": "아키라",
+    "year": 1982,
+    "mediaType": "MANGA",
+    "creator": "오토모 가쓰히로",
+    "providerId": "anilist:30664",
+    "canonicalKey": "manga:아키라:series",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "1982년 오토모 가쓰히로의 만화로, 폭발 뒤 다시 세운 도시의 지하에서 억눌린 힘과 청춘이 함께 폭주하는 작품.",
+    "fields": {
+      "story": {
+        "text": "테츠오에게 초능력이 나타나자 비밀 기관이 그를 쫓으며, 카네다와 오토바이를 타던 일상이 깨진다.",
+        "kind": "observed",
+        "axis": "new-ability-exposes-friends",
+        "source": {
+          "url": "https://kodansha.us/series/akira/volume-1/",
+          "label": "고단샤 · 만화 1권 줄거리",
+          "anchor": "테츠오에게 능력이 생기자 비밀 기관이 그를 추적하고 카네다와의 관계가 달라진다."
+        }
+      },
+      "mood": {
+        "text": "익숙한 거리에서 깨어난 힘을 소년 자신도 도시의 권력자도 통제하지 못한다는 불안이 커진다.",
+        "kind": "inference",
+        "axis": "escalation-beyond-control",
+        "source": {
+          "url": "https://kodansha.us/series/akira/",
+          "label": "고단샤 미국 지사 · 만화 연재 및 줄거리",
+          "anchor": "1982년 일본 첫 연재, 폐허 위의 네오도쿄, 초능력을 연구하는 엘리트 집단과 폭주족의 거리."
+        }
+      },
+      "idea": {
+        "text": "도시를 지키겠다는 조직이 위험을 막기 위해 한 소년을 통제해도 될까?",
+        "kind": "inference",
+        "axis": "control-and-risk",
+        "source": {
+          "url": "https://kodansha.us/series/akira/volume-1/",
+          "label": "고단샤 · 만화 1권 줄거리",
+          "anchor": "테츠오에게 능력이 생기자 비밀 기관이 그를 추적하고 카네다와의 관계가 달라진다."
+        }
+      },
+      "form": {
+        "text": "오토모가 손으로 그린 효과음 글자가 원작의 오른쪽에서 왼쪽으로 읽는 판면에 그림과 함께 놓인다. 영화판의 움직임을 이 만화에 옮겨 적지 않는다.",
+        "kind": "observed",
+        "axis": "hand-lettered-effects",
+        "source": {
+          "url": "https://kodansha.us/book/akira-hardcover-collection/akira-hardcover-collection-volume-1/",
+          "label": "고단샤 · 원래 독서 방향을 복원한 만화 단행본",
+          "anchor": "오른쪽에서 왼쪽으로 읽는 일본 원작 판면과 오토모가 손으로 그린 일본어 효과음 lettering."
+        }
+      }
+    }
+  },
+  {
+    "index": 92,
+    "edition": "MANGA|2007|잘 자, 푼푼",
+    "id": "anilist:34632",
+    "title": "잘 자, 푼푼",
+    "year": 2007,
+    "mediaType": "MANGA",
+    "creator": "아사노 이니오",
+    "providerId": "anilist:34632",
+    "canonicalKey": "manga:잘자푼푼:series",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "2007년 아사노 이니오의 만화로, 낙서 같은 새의 얼굴로 그려진 소년이 너무 사실적인 절망을 통과하는 작품.",
+    "fields": {
+      "story": {
+        "text": "푼푼은 좋아하는 소녀에게 마음을 얻고 싶고 자기 고민을 신에게 털어놓지만 희망대로 되지 않는다.",
+        "kind": "observed",
+        "axis": "disillusionment",
+        "source": {
+          "url": "https://www.viz.com/goodnight-punpun",
+          "label": "VIZ 공식 만화 소개",
+          "anchor": "푼푼의 성장과 짝사랑, 신과의 대화"
+        }
+      },
+      "mood": {
+        "text": "귀여운 새 같은 모습을 한 푼푼이 갈수록 어두운 사건을 겪을 때 어린 시절의 기대가 무너지는 상실감이 커진다.",
+        "kind": "inference",
+        "axis": "crumbling-innocence",
+        "source": {
+          "url": "https://www.viz.com/blog/posts/a-story-about-falling-down",
+          "label": "VIZ 편집부 원작 만화 해설",
+          "anchor": "푼푼 및 가족의 새 모양 막대인형 표현, 어두운 사건 대비"
+        }
+      },
+      "idea": {
+        "text": "사랑이 자기 삶을 구해 주리라는 기대와 상대의 독립된 삶을 인정하는 태도 중 무엇을 택해야 할까?",
+        "kind": "inference",
+        "axis": "ideal-reality",
+        "source": {
+          "url": "https://www.viz.com/goodnight-punpun",
+          "label": "VIZ 공식 만화 소개",
+          "anchor": "푼푼의 성장과 짝사랑, 신과의 대화"
+        }
+      },
+      "form": {
+        "text": "푼푼과 가족을 새 모양 막대인형으로 단순화해 심각한 사건과 캐릭터 그림 사이에 시각적 간극을 둔다.",
+        "kind": "observed",
+        "axis": "stylized-character-contrast",
+        "source": {
+          "url": "https://www.viz.com/blog/posts/a-story-about-falling-down",
+          "label": "VIZ 편집부 원작 만화 해설",
+          "anchor": "푼푼 및 가족의 새 모양 막대인형 표현, 어두운 사건 대비"
+        }
+      }
+    }
+  },
+  {
+    "index": 247,
+    "edition": "MANGA|1991|유리 가면",
+    "id": "googlebooks:cleFzgEACAAJ",
+    "title": "유리 가면",
+    "year": 1991,
+    "mediaType": "MANGA",
+    "creator": "美内すずえ",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": false,
+    "recognition": false,
+    "fields": {
+      "story": {
+        "text": "마야는 연극 두 왕녀의 주인공 역할을 얻고, 희귀한 연극 홍천녀를 놓고 아유미와 대등하게 경쟁할 기회를 잡는다.",
+        "kind": "observed",
+        "axis": "rivalry-performance",
+        "source": {
+          "url": "https://www.hakusensha.co.jp/comicslist/40377/",
+          "label": "공식 출판사·배급사 작품 안내",
+          "anchor": "하쿠센샤 원작 24권, 마야가 두 왕녀의 주인공 역을 얻고 아유미와 대결"
+        }
+      },
+      "mood": {
+        "text": "오랫동안 무대를 꿈꾼 배우가 드디어 강력한 경쟁자와 같은 위치에서 맞설 때 두려움과 벅찬 기대가 교차한다.",
+        "kind": "inference",
+        "axis": "creative-pressure",
+        "source": {
+          "url": "https://www.hakusensha.co.jp/comicslist/40377/",
+          "label": "공식 출판사·배급사 작품 안내",
+          "anchor": "하쿠센샤 원작 24권, 마야가 두 왕녀의 주인공 역을 얻고 아유미와 대결"
+        }
+      },
+      "idea": {
+        "text": "배우의 연기를 더 깊게 만드는 것이 경쟁자에게 이기는 일인가, 아니면 자기 표현을 새롭게 발견하는 일인가?",
+        "kind": "inference",
+        "axis": "talent-vs-competition",
+        "source": {
+          "url": "https://www.hakusensha.co.jp/comicslist/40377/",
+          "label": "공식 출판사·배급사 작품 안내",
+          "anchor": "하쿠센샤 원작 24권, 마야가 두 왕녀의 주인공 역을 얻고 아유미와 대결"
+        }
+      }
+    }
+  },
+  {
+    "index": 350,
+    "edition": "TV|2024|기생수: 더 그레이",
+    "id": "tmdb:tv:208825",
+    "title": "기생수: 더 그레이",
+    "year": 2024,
+    "mediaType": "TV",
+    "creator": "연상호",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "story": {
+        "text": "사고를 당한 수인은 자신을 살려 준 기생생물 하이디와 한 몸을 공유하게 되고 인간과 기생생물 사이에서 추적을 피해야 한다.",
+        "kind": "observed",
+        "axis": "몸과 공존",
+        "source": {
+          "url": "https://www.netflix.com/tudum/articles/parasyte-the-gray-release-date-news",
+          "label": "Netflix Tudum 출연자·감독 인터뷰",
+          "anchor": "Su-in saved by parasite after accident; after meeting Heidi learns benefits of coexistence"
+        }
+      },
+      "mood": {
+        "text": "혼자 살아가야 한다고 믿었던 수인이 몸 안의 낯선 존재에게 생명을 빚지면서 연결의 필요를 깨닫는 쓸쓸한 따뜻함이 생긴다.",
+        "kind": "inference",
+        "axis": "고독에서 신뢰로",
+        "source": {
+          "url": "https://www.netflix.com/tudum/articles/parasyte-the-gray-release-date-news",
+          "label": "Netflix Tudum 출연자·감독 인터뷰",
+          "anchor": "Su-in saved by parasite after accident; after meeting Heidi learns benefits of coexistence"
+        }
+      },
+      "idea": {
+        "text": "기생생물과 공존한 수인은 혼자라는 자기 인식을 바꾼다. 다른 존재에 생명을 의존하는 순간에도 개인의 독립성을 지킬 수 있을까?",
+        "kind": "inference",
+        "axis": "생존과 타자",
+        "source": {
+          "url": "https://www.netflix.com/tudum/articles/parasyte-the-gray-release-date-news",
+          "label": "Netflix Tudum 출연자·감독 인터뷰",
+          "anchor": "Su-in saved by parasite after accident; after meeting Heidi learns benefits of coexistence"
+        }
+      }
+    }
+  }
+]

@@ -23,6 +23,7 @@ test('a summary-only TV provider cannot overwrite the reviewed Squid Game detail
     await expect(page.locator('#workTitle')).toHaveText('오징어 게임');
     await expect(page.locator('#workYear')).toHaveText('2021');
     await expect(page.locator('#workCreator')).toHaveText('황동혁');
+    if(await page.locator('#mobileWorkOverview #workQuote').count()&&!await page.locator('#workDetails').evaluate(el=>el.open))await page.locator('#workDetails summary').click();
     await expect(page.locator('#workQuote')).toBeVisible();
     await expect(page.locator('#workQuote')).toContainText('놀이터');
   };

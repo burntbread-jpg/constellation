@@ -1,0 +1,596 @@
+[
+  {
+    "seedIndex": 361,
+    "source": "ANIME|2019|Sora no Aosa wo Shiru Hito yo",
+    "sourceId": "anilist:108577",
+    "sourceCreator": "나가이 타츠유키",
+    "mode": "deep",
+    "target": "BOOK|1847|제인 에어",
+    "targetId": "catalog:book:제인에어:series",
+    "targetCreator": "샬럿 브론테",
+    "reason": "〈Sora no Aosa wo Shiru Hito yo〉에서 아카네는 부모의 죽음 후 어린 동생을 기르기 위해 도쿄로 떠날 계획을 포기하고 고향에 취직한다. 〈제인 에어〉에서 세인트 존은 제인이 자기와 결혼해야만 선교의 길을 갈 수 있다고 압박하지만, 제인은 동료로서 함께할 의향과 사랑 없는 결혼에 대한 거부를 분명히 구분한다. 타인을 돌보거나 봉사한다는 가치가 개인의 삶 전체를 요구할 때 두 인물은 다른 결단을 내린다. 아카네의 자발적 희생은 동생의 죄책감을 만들고, 제인의 거부는 선의의 목적조차 타인의 자유를 구속할 명분이 될 수 없음을 보여 준다.",
+    "sourceEvidence": {
+      "url": "https://www.fujitv.co.jp/movie/01movie/20190000_07_M00.html",
+      "label": "후지TV 공식 영화 소개",
+      "anchor": "17–19행, 아카네가 상경을 포기하고 아오이를 양육"
+    },
+    "targetEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/1260/pg1260-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "6323–6339행, 세인트 존의 결혼과 선교 요구 및 제인의 거절"
+    },
+    "id": "613725bda938c34c8f85"
+  },
+  {
+    "seedIndex": 71,
+    "source": "ANIME|2011|슈타인즈 게이트",
+    "sourceId": "catalog:anime:슈타인즈게이트:2011",
+    "sourceCreator": "사토 타쿠야·하마사키 히로시",
+    "mode": "deep",
+    "target": "FILM|2004|이터널 선샤인",
+    "targetId": "tmdb:movie:38",
+    "targetCreator": "미셸 공드리",
+    "reason": "〈슈타인즈 게이트〉에서 오카베는 과거로 메일을 보내는 장치를 발명한 뒤 역사를 반복해 바꾸다가 파국을 경험하고 이를 피하기 위한 싸움을 시작한다. 〈이터널 선샤인〉에서 조엘은 클레멘타인이 자신과의 기억을 없앤 사실을 알고 똑같은 시술을 택하지만 기억이 지워지는 중에 여전히 그녀를 사랑하고 있음을 깨닫는다. 둘 다 과거를 다시 만들 수 있다는 기대가 처음의 목적 자체를 뒤집는다. 오카베는 세계의 사건을 고쳐 타인까지 바뀌는 결과에 책임져야 하고, 조엘은 이미 일어난 사건은 남긴 채 그 기억과 자기 정체성을 지울지를 고민한다.",
+    "sourceEvidence": {
+      "url": "https://www.bs11.jp/anime/steinsgate/",
+      "label": "BS11 2011 애니메이션 소개",
+      "anchor": "49–51행, 과거로 메일을 보내는 발명과 비극 회피"
+    },
+    "targetEvidence": {
+      "url": "https://www.focusfeatures.com/eternal_sunshine_of_the_spotless_mind",
+      "label": "Focus Features 공식 영화 소개",
+      "anchor": "25–27행, 클레멘타인의 기억 삭제와 조엘의 후회"
+    },
+    "id": "ff5b40fafdfeb857f216"
+  },
+  {
+    "seedIndex": 501,
+    "source": "MANGA|2007|3월의 라이온",
+    "sourceId": "catalog:manga:3월의라이온:series",
+    "sourceCreator": "우미노 치카",
+    "mode": "deep",
+    "target": "BOOK|1847|제인 에어",
+    "targetId": "catalog:book:제인에어:series",
+    "targetCreator": "샬럿 브론테",
+    "reason": "〈3월의 라이온〉 11권에서 레이는 그를 따뜻하게 맞아 준 가와모토 가족을 위해 세 자매의 이기적인 아버지 세이지로와 대립하고, 가와모토 가족은 그의 존재가 얼마나 커졌는지 깨닫는다. 〈제인 에어〉에서 자신을 받아 준 리버스 남매와 혈연관계임을 알게 된 제인은 자신의 유산 2만 파운드를 네 사람에게 똑같이 나누기로 한다. 두 고아가 돌봄의 수혜자에서 가족을 지키는 주체로 바뀐다. 레이는 혈연이 아닌 사람들을 위해 직접 관계 갈등에 뛰어들고, 제인은 되찾은 혈연 가족의 경제적 독립을 보장한다.",
+    "sourceEvidence": {
+      "url": "https://www.hakusensha.co.jp/comicslist/43172/",
+      "label": "하쿠센샤 원작 11권 공식 작품 소개",
+      "anchor": "53행, 레이가 가와모토 자매의 아버지와 맞서고 가족이 그의 존재를 깨달음"
+    },
+    "targetEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/1260/pg1260-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "6041–6067행, 유산을 나누기로 한 제인의 가족 되찾기와 돌봄에 대한 보답"
+    },
+    "id": "93aa5ae83b0af770a903"
+  },
+  {
+    "seedIndex": 472,
+    "source": "ANIME|2009|썸머 워즈",
+    "sourceId": "anilist:5681",
+    "sourceCreator": "호소다 마모루",
+    "mode": "deep",
+    "target": "BOOK|1970|This Perfect Day",
+    "targetId": "openlibrary:/works/OL28316W",
+    "targetCreator": "Ira Levin",
+    "reason": "〈썸머 워즈〉에서 일상생활을 운영하는 가상공간 OZ가 AI에 공격당해 켄지의 온라인 정체성이 도용되고 현실의 재난이 일어난다. 〈This Perfect Day〉에서 밥은 과거에는 대륙별 컴퓨터 밖으로 사람들이 벗어날 수 있었지만 이제는 UniComp가 세계 어디서나 사람을 보호한다고 칩을 안심시킨 뒤 그의 의문을 추가 처치 대상으로 보고한다. 두 작품은 생활의 통합을 안전과 편의로 평가하는 전제가 어떻게 위험해지는지를 다룬다. 애니메이션은 외부 침입이 중앙화의 취약점을 폭로하며 새로운 공동체의 협력을 요구하고, 소설은 시스템 정상 작동 자체가 개인의 자율성을 침해한다.",
+    "sourceEvidence": {
+      "url": "https://gkids.com/films/summer-wars/",
+      "label": "GKIDS 공식 애니메이션 배급 소개",
+      "anchor": "9–10행, OZ와 켄지의 신분 도용, 가족과 재난"
+    },
+    "targetEvidence": {
+      "url": "https://www.iralevin.org/book-excerpts/this-perfect-day-excerpt.pdf#page=8",
+      "label": "Ira Levin 공식 원문 발췌",
+      "anchor": "196–203, 226–248행, UniComp의 전 지구적 연결과 의문에 대한 추가 처치"
+    },
+    "id": "616f17b0117a30dd6a82"
+  },
+  {
+    "seedIndex": 523,
+    "source": "MANGA|1997|원피스",
+    "sourceId": "catalog:manga:원피스:series",
+    "sourceCreator": "오다 에이치로",
+    "mode": "deep",
+    "target": "ANIME|2011|마법소녀 마도카 마기카",
+    "targetId": "catalog:anime:마법소녀마도카마기카:2011",
+    "targetCreator": "신보 아키유키",
+    "reason": "〈원피스〉 1권에서 루피는 악마의 열매를 먹어 고무처럼 몸을 늘릴 수 있게 되는 대신 수영 능력을 잃고도 배를 타고 해적왕의 꿈을 좇는다. 〈마법소녀 마도카 마기카〉 7화에서 사야카는 자신의 소원이 실현된 대가로 마법소녀의 신체에 관한 비밀을 알게 되면서 큰 대가와 싸워야 하는 운명 사이에서 흔들린다. 두 작품은 힘을 얻는 사건이 같은 인물의 자유나 능력을 줄이는 구조를 공유하지만, 루피는 모험을 계속하기 위한 약점을 받아들이고 사야카는 숨겨진 계약 비용이 애초의 선택을 바꾸었을지 돌아보게 된다.",
+    "sourceEvidence": {
+      "url": "https://www.viz.com/manga-books/manga/one-piece-volume-1-0/product/139/digital",
+      "label": "VIZ 원작 1권 안내",
+      "anchor": "42행, 고무 능력과 수영 불능, 해적왕 목표"
+    },
+    "targetEvidence": {
+      "url": "https://madokamagicausa.com/tv/story/07.html",
+      "label": "Aniplex 2011 TV판 7화 공식 소개",
+      "anchor": "31–32행, 이루어진 소원과 신체의 비밀, 큰 대가 사이의 갈등"
+    },
+    "id": "38938686f75959117b58"
+  },
+  {
+    "seedIndex": 171,
+    "source": "BOOK|2022|불완전 채식주의자",
+    "sourceId": "googlebooks:WHh5EAAAQBAJ",
+    "sourceCreator": "정진아",
+    "mode": "deep",
+    "target": "MANGA|2011|은수저",
+    "targetId": "catalog:manga:은수저:series",
+    "targetCreator": "아라카와 히로무",
+    "reason": "〈불완전 채식주의자〉에서 정진아는 고기를 끊으려다 새우를 자주 먹게 된 자신을 발견하고, 먹는 동물의 수가 오히려 늘어난 선택을 다시 검토한다. 〈은수저〉 4권의 하치켄은 자신이 돌본 돼지의 고기를 직접 사서 베이컨으로 만드는 과정에서 가축을 돌보는 일과 먹는 일의 모순을 마주한다. 둘은 생명을 음식과 분리해 생각하는 관행을 뒤집되, 전자는 피해를 줄이는 방향으로 식단을 수정하고 후자는 축산 노동과 소비를 동시에 책임지는 방법을 모색한다.",
+    "sourceEvidence": {
+      "url": "https://m.yes24.com/goods/detail/109343921",
+      "label": "허밍버드 제공 본문 발췌 및 출판사 리뷰",
+      "anchor": "343–346행, 새우 파스타 앞에서 비육식 선택을 재검토하는 장면"
+    },
+    "targetEvidence": {
+      "url": "https://yenpress.com/titles/9781975327590-silver-spoon-vol-4",
+      "label": "Yen Press 만화 4권 소개",
+      "anchor": "109행, 하치켄이 Pork Bowl을 구매하고 가축 돌봄과 식용의 관계를 고민함"
+    },
+    "id": "044fa9a6da717c2a3b01"
+  },
+  {
+    "seedIndex": 429,
+    "source": "TV|2012|유리가면",
+    "sourceId": "tmdb:tv:195749",
+    "sourceCreator": "성도준 · 김용민",
+    "mode": "deep",
+    "target": "FILM|2015|스포트라이트",
+    "targetId": "tmdb:movie:314365",
+    "targetCreator": "톰 매카시",
+    "reason": "〈유리가면〉 2012년 드라마의 이경과 선재는 경찰청장 자리를 노리며 과거의 죄를 감추는 인철에게 맞서고, 116화에서 그의 옛 상관을 증인으로 신청한 뒤 118화에서 기태의 누명을 벗긴다. 〈스포트라이트〉의 보스턴 글로브 기자들은 지역 교구 내 아동 학대 의혹을 조사하여 종교·법조·정부 기관에 걸친 장기간의 은폐를 밝힌다. 두 작품은 권력의 내부 지위가 사실을 은폐할 방패가 되는 상황에서 외부 공개와 증언을 통해 진실을 되찾는 방식을 보여 준다. 드라마는 한 개인의 누명과 복수의 종결을, 영화는 제도를 가로지르는 피해 및 책임의 확인을 목표로 한다.",
+    "sourceEvidence": {
+      "url": "https://tvn.cjenm.com/ko/mask/episodes/",
+      "label": "tvN 2012년 드라마 공식 회차 미리보기",
+      "anchor": "147–157행, 인철의 은폐, 선재의 증인 신청, 기태의 누명을 밝히는 이경"
+    },
+    "targetEvidence": {
+      "url": "https://www.universalpicturesathome.com/movies/spotlight",
+      "label": "Universal 공식 영화 소개",
+      "anchor": "26행, 보스턴 글로브의 교구 조사와 여러 기관의 은폐 폭로"
+    },
+    "id": "73ab5a891c852c841061"
+  },
+  {
+    "seedIndex": 454,
+    "source": "FILM|2014|현기증 (2014년 영화)",
+    "sourceId": "wikipedia:1187820",
+    "sourceCreator": "이돈구",
+    "mode": "deep",
+    "target": "BOOK|1879|인형의 집",
+    "targetId": "catalog:book:인형의집:series",
+    "targetCreator": "헨리크 입센",
+    "reason": "〈현기증 (2014년 영화)〉에서 순임은 자신의 실수로 아기가 죽자 죄책감과 공포 때문에 침묵하고 남은 가족의 관계도 무너진다. 〈인형의 집〉에서 노라는 남편의 생명을 구하려 자기 아버지 이름으로 서명을 하고 그 사실을 숨겼으나 크로그스타드가 법적 책임을 들이밀면서 가정의 안정이 흔들린다. 두 작품에서 비밀은 가족의 안정을 지키려는 수단이지만 소통을 막는 장벽이 된다. 전자의 비밀은 치명적 실수와 책임 회피의 문제이고, 후자의 비밀은 돌봄을 위해 법을 어긴 선의와 제도적 판단이 충돌하는 문제다.",
+    "sourceEvidence": {
+      "url": "https://www.koreafilm.or.kr/movie/PM_006834",
+      "label": "한국영상자료원 특별 상영 소개",
+      "anchor": "48행, 순임의 실수에 의한 아기 죽음과 침묵, 남은 가족의 분노"
+    },
+    "targetEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/2542/pg2542-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "531–548, 1171–1211행, 생명을 구할 돈을 몰래 마련한 노라와 서명 위조의 법적 위협"
+    },
+    "id": "bb216effbaceac7c98ae"
+  },
+  {
+    "seedIndex": 497,
+    "source": "MANGA|2011|은수저",
+    "sourceId": "catalog:manga:은수저:series",
+    "sourceCreator": "아라카와 히로무",
+    "mode": "deep",
+    "target": "BOOK|2022|불완전 채식주의자",
+    "targetId": "googlebooks:WHh5EAAAQBAJ",
+    "targetCreator": "정진아",
+    "reason": "〈은수저〉 4권에서 하치켄은 자신이 돌봐 온 돼지의 고기를 구매하고 베이컨을 만들면서 돌봄과 식용의 관계를 묻는다. 〈불완전 채식주의자〉의 정진아는 육류를 대신해 새우를 빈번히 먹고 있는 자신을 발견한다. 둘은 눈앞의 먹거리를 살아 있었던 개체와 연결해 소비의 윤리를 점검한다. 하치켄은 축산 노동의 당사자로서 생명을 먹는 책임을 받아들이려 하고, 정진아는 소비자로서 다른 생명에 가는 피해까지 고려해 식생활의 기준을 계속 고친다.",
+    "sourceEvidence": {
+      "url": "https://yenpress.com/titles/9781975327590-silver-spoon-vol-4",
+      "label": "Yen Press 원작 4권 소개",
+      "anchor": "109행, 하치켄의 Pork Bowl 구매와 베이컨 제조"
+    },
+    "targetEvidence": {
+      "url": "https://m.yes24.com/goods/detail/109343921",
+      "label": "허밍버드 제공 원문 발췌",
+      "anchor": "343–346행, 새우를 먹는 자신의 선택에 대한 윤리적 성찰"
+    },
+    "id": "cd435e4dd96c43a1f9b4"
+  },
+  {
+    "seedIndex": 104,
+    "source": "FILM|2019|작은 아씨들",
+    "sourceId": "tmdb:movie:331482",
+    "sourceCreator": "그레타 거윅",
+    "mode": "deep",
+    "target": "BOOK|1879|인형의 집",
+    "targetId": "catalog:book:인형의집:series",
+    "targetCreator": "헨리크 입센",
+    "reason": "〈작은 아씨들〉의 2019년 영화판은 조가 출판사와 인세와 저작권을 협상하고 자기 책을 손에 넣는 결말을 중심에 둔다. 〈인형의 집〉에서 노라는 남편을 살리기 위해 돈을 마련하지만 아내가 남편 동의 없이 빌릴 수 없다는 규범과 서명 위조에 관한 법적 위협에 부딪힌다. 두 작품은 여성의 실질적 행위 능력이 계약과 재산권의 배분에 의존한다는 것을 구체적 거래로 보여 준다. 조는 창작물에 대한 권리를 협상하여 자신의 노동을 인정받고, 노라는 가족을 위한 노동조차 제도적으로 인정받지 못하는 모순을 드러낸다.",
+    "sourceEvidence": {
+      "url": "https://www.filmcomment.com/article/lifes-work/",
+      "label": "그레타 거윅 감독 직접 인터뷰",
+      "anchor": "58–62, 109–110행, 조의 책을 손에 넣는 결말과 인세·저작권 협상"
+    },
+    "targetEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/2542/pg2542-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "531–574, 1171–1211행, 노라의 차용과 남편 동의 필요, 서명 문제"
+    },
+    "id": "f9ef5ee83940efc76613"
+  },
+  {
+    "seedIndex": 516,
+    "source": "ANIME|1992|붉은 돼지",
+    "sourceId": "anilist:416",
+    "sourceCreator": "미야자키 하야오",
+    "mode": "deep",
+    "target": "BOOK|1915|변신",
+    "targetId": "googlebooks:Bo7VDwAAQBAJ",
+    "targetCreator": "프란츠 카프카",
+    "reason": "〈붉은 돼지〉에서 포르코는 돼지 얼굴로 변한 뒤에도 비행사에서 현상금 사냥꾼으로 활동하고, 피오와 지나의 도움으로 커티스와 맞선다. 〈변신〉에서 그레고르는 갑자기 벌레로 변해 외판원 일을 할 수 없게 되고 결국 여동생은 그 존재를 더 이상 오빠로 받아들일 수 없다고 말한다. 두 작품은 몸의 형태가 바뀌어도 이전의 인격과 관계가 보존되는가를 반대 방향으로 묻는다. 포르코에게는 기량과 동료 관계가 계속되지만, 그레고르는 가족 내 역할과 인정까지 잃는다.",
+    "sourceEvidence": {
+      "url": "https://gkids.com/films/porco-rosso/",
+      "label": "GKIDS 1992년 애니메이션 공식 배급 소개",
+      "anchor": "10행, 포르코의 변신과 현상금 사냥꾼 직업, 피오·지나의 도움"
+    },
+    "targetEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/5200/pg5200-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "30–31, 297–309행, 그레고르의 변신 및 여동생이 가족으로 인정하기를 거부하는 장면"
+    },
+    "id": "bc4807ce9ada49195600"
+  },
+  {
+    "seedIndex": 96,
+    "source": "MANGA|1990|슬램덩크",
+    "sourceId": "anilist:30051",
+    "sourceCreator": "이노우에 다케히코",
+    "mode": "deep",
+    "target": "FILM|2007|라따뚜이",
+    "targetId": "tmdb:movie:2062",
+    "targetCreator": "브래드 버드",
+    "reason": "〈슬램덩크〉 5권에서 하나미치는 다친 아카기의 자리를 맡아 상대의 공을 빼앗고 득점으로 이어지는 패스를 하면서 자신의 기량을 입증한다. 〈라따뚜이〉의 링귀니는 쓰레기 관리 직원이지만 레미의 요리 기량을 자신의 손으로 구현하는 비밀 협력으로 주목받는다. 두 작품 모두 기존의 역할 배분이 예상하지 못한 능력과 기회를 낳지만, 농구는 개인의 기량이 팀의 성과로 평가되는 반면 주방에서는 누가 실제로 성과를 만들었는지라는 공로 배분 문제가 생긴다.",
+    "sourceEvidence": {
+      "url": "https://www.viz.com/manga-books/manga/slam-dunk-volume-5/product/1649",
+      "label": "VIZ 원작 5권 소개",
+      "anchor": "47행, 부상한 아카기 대신 교체 투입된 하나미치의 수비와 패스"
+    },
+    "targetEvidence": {
+      "url": "https://www.pixar.com/ratatouille",
+      "label": "Pixar 공식 등장인물 설정",
+      "anchor": "89–91행, 링귀니와 레미의 비밀 요리 협력과 높아지는 주목"
+    },
+    "id": "3202dce46e3d6eedd44f"
+  },
+  {
+    "seedIndex": 451,
+    "source": "MANGA|2008|바라카몬",
+    "sourceId": "wikidata:Q6579725",
+    "sourceCreator": "요시노 사츠키",
+    "mode": "deep",
+    "target": "FILM|2020|소울",
+    "targetId": "tmdb:movie:508442",
+    "targetCreator": "피트 닥터",
+    "reason": "〈바라카몬〉 1권에서 도시에서 온 서예가 한다를 시골 생활에 적응시키는 스승은 초등학교 1학년 나루다. 〈소울〉에서 재즈 교사 조는 과거 제자였던 컬리 덕분에 평생 바라던 오디션 기회를 얻는다. 두 작품은 전문적 지위가 가르치는 자와 배우는 자의 역할을 고정하지 못한다는 구조를 보여 준다. 한다의 경우 창작자가 아이의 생활 지식을 배우며 낯선 공동체에서 다시 성장하고, 조의 경우 제자가 성장한 능력과 직업적 연결망이 오히려 스승의 꿈을 실현할 기회를 연다.",
+    "sourceEvidence": {
+      "url": "https://yenpress.com/titles/9780316336086-barakamon-vol-1",
+      "label": "Yen Press 1권 공식 출판 소개",
+      "anchor": "108–109행, 초1 나루가 도시인 서예가 한다를 가르치는 섬 생활"
+    },
+    "targetEvidence": {
+      "url": "https://www.pixar.com/soul",
+      "label": "Pixar 공식 인물 소개",
+      "anchor": "Curley 항목, 조의 제자가 도로시아 윌리엄스 밴드의 드러머가 되어 조에게 오디션 연결"
+    },
+    "id": "958945d508e8e2c9ae21"
+  },
+  {
+    "seedIndex": 427,
+    "source": "TV|2014|Secrets from the Sky",
+    "sourceId": "tmdb:tv:129924",
+    "sourceCreator": "Luke McLaughlin",
+    "mode": "deep",
+    "target": "BOOK|2005|실크로드를달려온신라왕족",
+    "targetId": "googlebooks:AIpEAAAAMAAJ",
+    "targetCreator": "정형진",
+    "reason": "〈Secrets from the Sky〉의 벤 로빈슨과 베터니 휴스는 틴태절 성을 비롯한 유적들을 공중에서 살핀다. 로빈슨은 작물의 무늬, 건물 기초의 배열과 같은 흔적이 사라진 정착지와 산업·방어 기능을 추론하는 단서라고 설명한다. 〈실크로드를달려온신라왕족〉에서 정형진은 사슴·늑대와 금관의 상징을 비교해 신라 왕족이 천산 일대에서 왔을 가능성을 탐색한다. 현재 남은 흔적을 과거 인간 활동의 증거로 읽는 방식은 같지만, 전자는 장소의 기능에 대한 질문을 역사적 풍경에서 제기하고 후자는 광범위한 왕족 이동의 역사 가설을 세운다. 상징적 유사성이 혈연 기원을 입증한다는 의미는 아니다.",
+    "sourceEvidence": {
+      "url": "https://www.english-heritage.org.uk/visit/inspire-me/blog/secrets-from-the-sky-itv/",
+      "label": "English Heritage 진행자 벤 로빈슨 직접 인터뷰",
+      "anchor": "245–257, 279–281행, 유적 항공 관측과 작물 흔적 및 기초 배열을 읽는 방식"
+    },
+    "targetEvidence": {
+      "url": "https://www.yes24.com/product/goods/1448440",
+      "label": "일빛 출판사 제공 책소개 및 목차",
+      "anchor": "611–615행, 신라 왕족의 기원 가설과 사슴·금관·늑대 상징"
+    },
+    "id": "3638424fcd0cdc4c9fca"
+  },
+  {
+    "seedIndex": 25,
+    "source": "BOOK|1984|참을 수 없는 존재의 가벼움",
+    "sourceId": "catalog:book:참을수없는존재의가벼움:1984",
+    "sourceCreator": "밀란 쿤데라",
+    "mode": "deep",
+    "target": "ANIME|2019|Sora no Aosa wo Shiru Hito yo",
+    "targetId": "anilist:108577",
+    "targetCreator": "나가이 타츠유키",
+    "reason": "〈참을 수 없는 존재의 가벼움〉에서 테레자는 토마시의 연인들로부터 벗어날 수 있으리라 기대하며 함께 스위스로 갔다가 믿음이 깨지자 홀로 프라하로 돌아간다. 〈Sora no Aosa wo Shiru Hito yo〉에서 아카네는 부모의 사망 후 동생 아오이를 돌보기 위해 연인과 도쿄로 떠나는 계획을 포기하고 고향에 남는다. 관계의 선택이 거주지와 이후 삶의 가능성을 결정한다는 점이 두 작품의 핵심이다. 전자는 사랑의 대상과 지리적 거리를 재조정하지만 관계의 불안이 해소되지 않고, 후자는 돌봄의 의무를 받아들이지만 동생까지 그 선택에 죄책감을 느낀다.",
+    "sourceEvidence": {
+      "url": "https://www.yes24.com/product/Goods/3657268",
+      "label": "민음사 제공 출판사 리뷰",
+      "anchor": "902행, 스위스로 간 테레자가 토마시를 신뢰하지 못해 프라하 귀환"
+    },
+    "targetEvidence": {
+      "url": "https://www.fujitv.co.jp/movie/01movie/20190000_07_M00.html",
+      "label": "후지TV 2019 애니메이션 공식 소개",
+      "anchor": "17–25행, 아카네의 상경 포기와 아오이의 죄책감"
+    },
+    "id": "217e3f31e1fa1aff351a"
+  },
+  {
+    "seedIndex": 482,
+    "source": "BOOK|1847|폭풍의 언덕",
+    "sourceId": "catalog:book:폭풍의언덕:series",
+    "sourceCreator": "에밀리 브론테",
+    "mode": "deep",
+    "target": "FILM|1966|퍼소나",
+    "targetId": "tmdb:movie:797",
+    "targetCreator": "잉마르 베리만",
+    "reason": "〈폭풍의 언덕〉에서 히스클리프는 캐서린이 자신과 결혼하면 지위가 낮아진다고 말하는 부분까지만 듣고 떠난다. 〈퍼소나〉의 알마는 엘리사벳이 의사에게 자신에 관해 쓴 편지에 상처를 받고 깨진 유리 조각을 일부러 그녀의 길에 남긴다. 상대가 다른 청자에게 하는 말을 몰래 접한 친밀한 관계가 상처와 보복의 관계로 변한다. 전자는 청취가 중단되어 사랑의 고백이 누락되고, 후자는 돌봄의 상대가 자신을 관찰 대상으로 삼았음을 발견하는 배신이다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/768/pg768-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "제9장 843–845행, 캐서린의 결혼 고백과 히스클리프의 중도 이탈"
+    },
+    "targetEvidence": {
+      "url": "https://www.criterion.com/current/posts/5596-10-things-i-learned-persona",
+      "label": "Criterion 제작 담당자 Abbey Lustgarten",
+      "anchor": "64행, 의사에게 보낸 글에 대한 알마의 원망과 유리 조각"
+    },
+    "id": "57fcb03148867dba13f9"
+  },
+  {
+    "seedIndex": 111,
+    "source": "FILM|1966|퍼소나",
+    "sourceId": "tmdb:movie:797",
+    "sourceCreator": "잉마르 베리만",
+    "mode": "deep",
+    "target": "BOOK|1879|인형의 집",
+    "targetId": "catalog:book:인형의집:series",
+    "targetCreator": "헨리크 입센",
+    "reason": "〈퍼소나〉에서 알마는 엘리사벳이 의사에게 자신에 관해 쓴 글을 접하고 분노하여 깨진 유리 조각을 그녀의 길에 남긴다. 〈인형의 집〉의 노라는 크로그스타드의 편지가 남편에게 자신의 비밀을 알렸을 때 남편이 자신을 보호하리라 믿었지만, 그 기대가 무너진 뒤 자신과 남편의 관계를 재평가한다. 두 여성은 자신을 둘러싼 친밀함 속에 숨은 타인의 태도를 편지를 통해 발견한다. 알마는 돌봄 관계를 보복의 관계로 바꾸는 반면 노라는 이상화했던 결혼의 역할을 거부하며 자신에게도 의무가 있다고 선언한다.",
+    "sourceEvidence": {
+      "url": "https://www.criterion.com/current/posts/5596-10-things-i-learned-persona",
+      "label": "Criterion 복원판 제작 담당자 Abbey Lustgarten",
+      "anchor": "64행, 엘리사벳의 편지를 둘러싼 알마의 분노 및 유리 조각"
+    },
+    "targetEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/2542/pg2542-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "3481–3499, 3554–3579행, 편지 공개 이후 헬메르의 태도를 재평가하는 노라의 대화"
+    },
+    "id": "7bb2b53abddf384938fa"
+  },
+  {
+    "seedIndex": 544,
+    "source": "FILM|2019|버닝",
+    "sourceId": "tmdb:movie:508138",
+    "sourceCreator": "마이크 갠",
+    "mode": "deep",
+    "target": "BOOK|1847|제인 에어",
+    "targetId": "catalog:book:제인에어:series",
+    "targetCreator": "샬럿 브론테",
+    "reason": "〈버닝〉(2019, 마이크 갠)에서 주유소의 멀린다는 동료에게 가려진 외로움 때문에 강도 빌리와 관계를 형성할 기회를 발견하고 다른 사람이 다치더라도 감수하려 한다. 〈제인 에어〉의 로체스터는 자신에게 살아 있는 아내가 있음을 알게 된 제인에게 자신과 계속 함께해 달라고 애원하지만, 제인은 자신의 원칙과 자유를 지키기 위해 그를 거절한다. 두 작품은 고독이 타인과의 연결을 지배하거나 그 피해를 무시할 이유가 될 수 있는지 묻는다. 영화는 연결을 원하는 사람의 위험한 욕망을, 소설은 그 욕망의 상대가 경계를 지키기로 결심하는 모습을 보여 준다.",
+    "sourceEvidence": {
+      "url": "https://play.google.com/store/movies/details/Burn?hl=en-US&id=4plKbGsbcdQ.P",
+      "label": "Google Play 정식 영화 배급 소개",
+      "anchor": "50행, 멀린다가 강도 빌리와 관계를 맺으려 하며 타인 피해를 개의치 않음"
+    },
+    "targetEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/1260/pg1260-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "4821, 4926–4966행, 살아 있는 아내와 자신에 대한 존중을 이유로 거부하는 제인"
+    },
+    "id": "a14e4040ec13dff02521"
+  },
+  {
+    "seedIndex": 312,
+    "source": "FILM|2003|매트릭스 2: 리로디드",
+    "sourceId": "tmdb:movie:604",
+    "sourceCreator": "라나 워쇼스키·릴리 워쇼스키",
+    "mode": "deep",
+    "target": "BOOK|1970|This Perfect Day",
+    "targetId": "openlibrary:/works/OL28316W",
+    "targetCreator": "Ira Levin",
+    "reason": "〈매트릭스 2: 리로디드〉에서 네오와 트리니티, 모피어스는 기계의 위협을 받는 시온을 지키려 매트릭스로 돌아간다. 〈This Perfect Day〉에서 상담자 밥은 컴퓨터와 연결되지 않은 시절의 이탈자들은 환자였다고 어린 칩에게 설명하고, 칩의 의문을 추가 처치 대상으로 삼는다. 두 작품에서 중앙화된 기계 체제에 복종하지 않는 행위는 기존 질서의 위협이다. 영화는 체제의 억압을 이미 이해한 자들의 집단 저항을, 소설은 보호와 치료를 명분으로 비판적 질문을 억제하는 일상적 통제의 형성을 보여 준다.",
+    "sourceEvidence": {
+      "url": "https://tv.apple.com/us/movie/the-matrix-reloaded/umc.cmc.5b3qv27alugfj95rrag186slh",
+      "label": "Warner Bros 정식 Apple TV 영화 소개",
+      "anchor": "12행, 시온을 구하기 위해 매트릭스로 되돌아간 네오와 동료들"
+    },
+    "targetEvidence": {
+      "url": "https://www.iralevin.org/book-excerpts/this-perfect-day-excerpt.pdf#page=8",
+      "label": "Ira Levin 공식 원문 발췌",
+      "anchor": "172–203, 226–248행, 이탈자를 환자로 설명하고 질문에 추가 처치를 결정"
+    },
+    "id": "118a52d7d0f58395d368"
+  },
+  {
+    "seedIndex": 537,
+    "source": "BOOK|1895|타임 머신",
+    "sourceId": "catalog:book:타임머신:series",
+    "sourceCreator": "허버트 조지 웰스",
+    "mode": "deep",
+    "target": "FILM|1997|가타카",
+    "targetId": "tmdb:movie:782",
+    "targetCreator": "앤드루 니콜",
+    "reason": "〈타임 머신〉에서 시간여행자는 우물 아래 존재를 본 뒤 지상과 지하에 분리된 두 종을 자본가와 노동자의 차이가 장기간 확대된 결과로 해석한다. 〈가타카〉에서는 유전적 하위 계층인 빈센트가 상위 계층 신분을 빌려 우주비행을 추구하다가 살인 사건 수사에 휘말린다. 둘 다 계급과 몸의 관계를 극단화하지만, 전자는 경제적 분리가 생물학적 분화로 진화한다는 가설이고 후자는 생물학적 차이가 사회적 분리의 명분이 되는 역방향의 체제다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/35/pg35-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "406–417행, 지상·지하 인류의 분화와 자본가·노동자의 차이에 관한 여행자의 가설"
+    },
+    "targetEvidence": {
+      "url": "https://www.sonypictures.com/movies/gattaca",
+      "label": "Sony Pictures 공식 1997 영화 소개",
+      "anchor": "27–28행, 유전적 계층제와 신분을 빌린 빈센트의 우주여행 꿈 및 살인 수사"
+    },
+    "id": "b995d5730b9d9bda5fe6"
+  },
+  {
+    "seedIndex": 455,
+    "source": "TV|2001|HERO (드라마)",
+    "sourceId": "wikipedia:153866",
+    "sourceCreator": "후쿠다 야스시",
+    "mode": "deep",
+    "target": "BOOK|1949|1984",
+    "targetId": "catalog:book:1984:1949",
+    "targetCreator": "조지 오웰",
+    "reason": "〈HERO (드라마)〉의 쿠리우는 사건 규모에 관계없이 열심히 수사하는 검사의 태도 때문에 승진과 보신을 중시하는 동료들과 충돌하고 그들에게 영향을 준다. 〈1984〉의 윈스턴 스미스는 진리부에서 당의 현재 입장에 맞춰 과거 신문 사설을 고치는 일에 종사한다. 두 작품의 기관은 공적 직업을 통해 무엇이 사실인지 정하는 권한을 가진다. 쿠리우는 조직 내에서 개인의 진실 추구가 관행을 바꾸는 가능성을 보여 주지만, 윈스턴의 업무는 제도적 권력이 진실 그 자체를 조작하도록 만든 반대 사례다.",
+    "sourceEvidence": {
+      "url": "https://www.fujitv.co.jp/b_hp/hero/index.html",
+      "label": "후지TV 2001년 프로그램 소개",
+      "anchor": "8–12행, 사건 규모를 불문한 쿠리우의 수사와 조직 내 갈등·감화"
+    },
+    "targetEvidence": {
+      "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/books-by-orwell/nineteen-eighty-four/",
+      "label": "The Orwell Foundation 공식 작품 소개",
+      "anchor": "78–79행, 당의 입장에 맞춰 신문 사설을 다시 쓰는 윈스턴"
+    },
+    "id": "ea13f60d12fb40252a1a"
+  },
+  {
+    "seedIndex": 362,
+    "source": "ANIME|1998|Kareshi Kanojo no Jijou",
+    "sourceId": "anilist:145",
+    "sourceCreator": "안노 히데아키 · 사토 히로키",
+    "mode": "deep",
+    "target": "BOOK|1879|인형의 집",
+    "targetId": "catalog:book:인형의집:series",
+    "targetCreator": "헨리크 입센",
+    "reason": "〈Kareshi Kanojo no Jijou〉 2화에서 유키노는 모범생으로 꾸민 자신의 실체를 아리마에게 들킨 뒤 비밀을 지켜주는 조건으로 그의 위원회 일을 돕는다. 〈인형의 집〉의 노라는 남편 몰래 돈을 빌리고 아버지의 서명을 쓴 과거를 크로그스타드에게 들켜 법적 책임과 폭로의 위험을 마주한다. 두 작품은 사회적으로 기대받는 역할과 숨겨 둔 실제 행동의 간극이 타인의 협상 수단이 되는 구조를 공유한다. 애니메이션은 학교의 인기를 지키려는 비밀이 두 인물 간 새로운 접촉으로 바뀌고, 희곡은 아내로서의 역할이 권력을 가진 상대에게 빌미가 되어 기존 관계를 붕괴시킨다.",
+    "sourceEvidence": {
+      "url": "https://king-cr.jp/special/karekano_bdbox/",
+      "label": "King Records 1998 TV판 회차 안내",
+      "anchor": "340–357행, 모범생 유키노의 실체를 안 아리마와 비밀 유지 조건의 위원회 일"
+    },
+    "targetEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/2542/pg2542-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "1171–1211, 3554–3579행, 크로그스타드의 위조 서명 협박과 남편에 대한 재평가"
+    },
+    "id": "a869814d844578cf3dfd"
+  },
+  {
+    "seedIndex": 519,
+    "source": "BOOK|1878|안나 카레니나",
+    "sourceId": "catalog:book:안나카레니나:series",
+    "sourceCreator": "레프 톨스토이",
+    "mode": "deep",
+    "target": "FILM|2014|현기증 (2014년 영화)",
+    "targetId": "wikipedia:1187820",
+    "targetCreator": "이돈구",
+    "reason": "〈안나 카레니나〉 첫 장에서는 오블론스키의 불륜을 발견한 아내가 동거를 거부하자 부부뿐 아니라 집에 사는 아이와 고용인들까지 갈등의 영향을 받는다. 〈현기증 (2014년 영화)〉에서는 순임이 실수로 발생한 아기의 죽음을 죄책감 때문에 감춰 가족들이 서로에게 분노한다. 두 작품은 개인의 비밀이 가족 구성원의 관계 전체를 바꾸는 과정을 다룬다. 소설은 배신이 드러난 뒤 가족 역할과 일상이 어떻게 붕괴하는지를, 영화는 사고의 원인이 침묵 속에 남으면서 애도를 함께하지 못하는 윤리적 고립을 보여 준다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/1399/pg1399-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "43–45행, 불륜을 발견한 아내의 동거 거부와 가정 구성원 전체의 혼란"
+    },
+    "targetEvidence": {
+      "url": "https://www.koreafilm.or.kr/movie/PM_006834",
+      "label": "한국영상자료원 특별 상영 소개",
+      "anchor": "48행, 순임의 침묵과 가족의 분노"
+    },
+    "id": "e2fbed5a8f75ecef584f"
+  },
+  {
+    "seedIndex": 478,
+    "source": "BOOK|1813|오만과 편견",
+    "sourceId": "catalog:book:오만과편견:series",
+    "sourceCreator": "제인 오스틴",
+    "mode": "deep",
+    "target": "FILM|2018|버닝",
+    "targetId": "tmdb:movie:491584",
+    "targetCreator": "이창동",
+    "reason": "〈오만과 편견〉에서 엘리자베스는 다아시의 편지를 다시 읽으며 위컴의 설명에 끌렸던 자신의 허영과 선입견을 알아차린다. 〈버닝〉에서 종수는 벤의 수수께끼 같은 취미를 알고 해미가 사라진 뒤 오히려 벤에 대한 집착이 커진다. 두 작품은 새로 발견한 정보가 이미 형성된 인물 판단에 개입하는 구조를 공유한다. 소설은 자신의 판단을 고치는 능력으로 관계를 열지만, 영화는 해석의 집착이 사실 확인을 대신할 위험을 남긴다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/1342/pg1342-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "2333–2336행, 다아시 편지 재독과 엘리자베스의 허영·선입견에 대한 성찰"
+    },
+    "targetEvidence": {
+      "url": "https://wellgousa.com/films/burning",
+      "label": "Well Go USA 공식 배급 소개",
+      "anchor": "12–13행, 벤의 취미를 알게 된 뒤 해미가 사라지고 종수의 집착이 커짐"
+    },
+    "id": "6f31e0c5af15c4aea6ff"
+  },
+  {
+    "seedIndex": 370,
+    "source": "BOOK|2005|실크로드를달려온신라왕족",
+    "sourceId": "googlebooks:AIpEAAAAMAAJ",
+    "sourceCreator": "정형진",
+    "mode": "deep",
+    "target": "TV|2014|Secrets from the Sky",
+    "targetId": "tmdb:tv:129924",
+    "targetCreator": "Luke McLaughlin",
+    "reason": "〈실크로드를달려온신라왕족〉에서 정형진은 신라 금관과 사슴·늑대의 상징을 조사하며 신라 왕족의 기원을 천산 북쪽 사카족 및 김일제 계통에 연결하는 가설을 제시한다. 〈Secrets from the Sky〉에서 고고학자 벤 로빈슨은 틴태절 성 등 역사 유적을 하늘에서 살피고 건물 기초 및 지표의 흔적이 이전 사회의 생활을 어떻게 드러낼 수 있는지 설명한다. 남은 물질적 흔적으로 기록이 빈약한 과거를 재구성하는 공통의 추론 방식을 비교할 수 있다. 책은 여러 문화 상징의 연쇄로 민족 기원 가설을 확대하고, 다큐멘터리는 특정 유적의 공간적 흔적을 관찰해 역사적 질문을 제기한다. 왕족 기원 가설이 입증되었다는 뜻은 아니다.",
+    "sourceEvidence": {
+      "url": "https://www.yes24.com/product/goods/1448440",
+      "label": "일빛 출판사 제공 소개 및 목차",
+      "anchor": "611–615행, 사카족 계통 가설 및 금관·사슴·늑대 상징을 다루는 장들"
+    },
+    "targetEvidence": {
+      "url": "https://www.english-heritage.org.uk/visit/inspire-me/blog/secrets-from-the-sky-itv/",
+      "label": "English Heritage의 진행자 벤 로빈슨 직접 인터뷰",
+      "anchor": "245, 249–257, 279–281행, 틴태절 성의 항공 관측, 건물 기초와 지표의 흔적"
+    },
+    "id": "49fa2e009b48e1bb5e3b"
+  },
+  {
+    "seedIndex": 47,
+    "source": "FILM|2018|버닝",
+    "sourceId": "tmdb:movie:491584",
+    "sourceCreator": "이창동",
+    "mode": "deep",
+    "target": "BOOK|1898|나사의 회전",
+    "targetId": "catalog:book:나사의회전:series",
+    "targetCreator": "헨리 제임스",
+    "reason": "〈버닝〉에서 종수는 벤의 취미에 관한 이야기를 알게 되고 해미가 갑자기 사라지자 혼란과 집착을 키운다. 〈나사의 회전〉에서 가정교사는 마일스의 행동을 의심해 추궁하고 창밖의 존재를 막아 냈다고 믿지만 결국 품 안에서 아이의 심장이 멎음을 확인한다. 두 작품은 타인을 지키거나 찾겠다는 의도가 충분한 검증 없이 단서에 의미를 부여하는 권한으로 변질되는 과정을 따라간다. 영화는 실종의 진실을 둘러싼 집착을, 소설은 보호자 자신의 개입과 아이의 죽음 사이의 섬뜩한 불확실성을 드러낸다.",
+    "sourceEvidence": {
+      "url": "https://wellgousa.com/films/burning",
+      "label": "Well Go USA 공식 배급 소개",
+      "anchor": "12–13행, 해미 실종과 벤의 취미 이후 종수의 집착"
+    },
+    "targetEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/209/pg209-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "1557, 1619–1640행, 마일스를 추궁하고 창가 존재를 보던 가정교사와 아이의 죽음"
+    },
+    "id": "4908aca6a89dac896c8c"
+  },
+  {
+    "seedIndex": 194,
+    "source": "FILM|2022|제로 컨택트",
+    "sourceId": "tmdb:movie:872170",
+    "sourceCreator": "Rick Dugdale",
+    "mode": "deep",
+    "target": "ANIME|2011|슈타인즈 게이트",
+    "targetId": "catalog:anime:슈타인즈게이트:2011",
+    "targetCreator": "사토 타쿠야·하마사키 히로시",
+    "reason": "〈제로 컨택트〉에서 고인이 된 핀리 하트에게 충실했던 다섯 인물은 인류의 문제를 해결할 수도 파국을 일으킬 수도 있는 발명품을 멈추기 위해 협력한다. 〈슈타인즈 게이트〉에서 오카베는 우연히 과거에 메일을 보낼 방법을 발견하고 호기심으로 과거에 개입하다가 비극을 일으키고 이를 막기 위해 나선다. 발명의 파급력이 개발자나 계승자의 통제를 넘어갈 때 기술의 가능성보다 피해를 막을 의무가 우선한다. 전자는 남이 남긴 발명에 집단으로 책임지고, 후자는 자신의 시행착오가 만든 비극을 발명자 자신이 바로잡으려 한다.",
+    "sourceEvidence": {
+      "url": "https://tv.apple.com/us/movie/zero-contact/umc.cmc.1crrzxywih4ibjjxkakclqwyq",
+      "label": "Lionsgate 정식 Apple TV 작품 메타데이터",
+      "anchor": "16, 104–114행, 핀리 하트의 발명품을 멈추기 위해 다섯 사람이 협력"
+    },
+    "targetEvidence": {
+      "url": "https://www.bs11.jp/anime/steinsgate/",
+      "label": "BS11 2011년 애니메이션 소개",
+      "anchor": "49–51행, 과거로 메일을 보내는 발명, 호기심의 개입과 비극"
+    },
+    "id": "510699719606a463400a"
+  }
+]

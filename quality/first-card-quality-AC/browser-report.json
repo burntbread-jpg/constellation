@@ -1,0 +1,179 @@
+{
+  "method": "Technical development examples only, not blind holdout. Actual built worker and real Chromium, upstream blocked; no production user account or writes.",
+  "workerSha256": "fbc96d464a247c89e25f5181fc4428a72e93d21e7bc19b06b62a80f99d3f003b",
+  "examples": [
+    {
+      "case": {
+        "cohort": "A",
+        "title": "진격의 거인",
+        "year": 2013,
+        "media": "ANIME",
+        "mode": "story",
+        "target": "모노노케 히메",
+        "targetYear": 1997,
+        "targetMedia": "ANIME",
+        "proof": "ce42bd398e71001781e7"
+      },
+      "status": "pass",
+      "seedId": "catalog:anime:진격의거인:2013",
+      "actual": "모노노케 히메",
+      "targetId": "anilist:164",
+      "proof": {
+        "status": "source-checked",
+        "id": "ce42bd398e71001781e7",
+        "mode": "story",
+        "receipt": "AC-independent:ce42bd398e71001781e7",
+        "citations": [
+          {
+            "edition": "ANIME|2013|진격의 거인",
+            "source": "https://tv.apple.com/kr/show/attack-on-titan/umc.cmc.1o8bhtjzw43b5sxvfr1g2qc5?l=en",
+            "label": "Apple TV 2013 애니메이션 공급사 소개",
+            "facet": "story",
+            "kind": "observed"
+          },
+          {
+            "edition": "ANIME|1997|모노노케 히메",
+            "source": "https://gkids.com/films/princess-mononoke/",
+            "label": "GKIDS 공식 배급 소개",
+            "facet": "story",
+            "kind": "observed"
+          }
+        ]
+      },
+      "reason": "에렌은 거인이 성벽을 무너뜨려 어머니를 잃자 거인에게 맞서겠다고 결심한다. 아시타카는 치명적인 저주를 받은 뒤 치료 방법을 찾아 고향을 떠나 제철 마을과 숲의 갈등 속으로 들어간다. 평범했던 고향 생활을 뒤흔드는 초자연적 위협 때문에 주인공이 보호받던 곳을 떠나 더 넓은 세계와 맞서는 원인과 결과가 연결된다.",
+      "links": [
+        "https://tv.apple.com/kr/show/attack-on-titan/umc.cmc.1o8bhtjzw43b5sxvfr1g2qc5?l=en",
+        "https://gkids.com/films/princess-mononoke/"
+      ],
+      "backAndReloadExact": true,
+      "errors": []
+    },
+    {
+      "case": {
+        "cohort": "B",
+        "title": "스토커",
+        "year": 1979,
+        "media": "FILM",
+        "mode": "story",
+        "target": "솔라리스",
+        "targetYear": 1972,
+        "targetMedia": "FILM",
+        "proof": "d326051bef7613e68855"
+      },
+      "status": "pass",
+      "seedId": "catalog:film:스토커:1979",
+      "actual": "솔라리스",
+      "targetId": "catalog:film:솔라리스:1972",
+      "proof": {
+        "status": "source-checked",
+        "id": "d326051bef7613e68855",
+        "mode": "story",
+        "receipt": "AC-independent:d326051bef7613e68855",
+        "citations": [
+          {
+            "edition": "FILM|1979|스토커",
+            "source": "https://www.bfi.org.uk/features/andrei-tarkovsky-solaris-stalker",
+            "label": "BFI 영화 해설",
+            "facet": "story",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|1972|솔라리스",
+            "source": "https://www.criterion.com/current/posts/239",
+            "label": "Criterion 1972년 영화 해설",
+            "facet": "story",
+            "kind": "observed"
+          }
+        ]
+      },
+      "reason": "〈스토커〉에서 교수는 소원을 실현한다는 방에 다다르자 오히려 그 힘이 잘못 쓰일 것을 걱정한다. 타르콥스키의 〈솔라리스〉에서는 켈빈이 정거장에서 다시 나타난 하리가 실재하는 아내가 아님을 알고도 곁에 붙잡아 두려 한다. 미지의 장소에서 열망이 현실에 영향을 미치는 순간, 그 힘을 거부하는 선택과 사랑하는 기억을 붙드는 선택이 서로 대조된다.",
+      "links": [
+        "https://www.bfi.org.uk/features/andrei-tarkovsky-solaris-stalker",
+        "https://www.criterion.com/current/posts/239"
+      ],
+      "backAndReloadExact": true,
+      "errors": []
+    },
+    {
+      "case": {
+        "cohort": "C",
+        "title": "노인과 바다",
+        "year": 1952,
+        "media": "BOOK",
+        "mode": "mood",
+        "target": "로드",
+        "targetYear": 2006,
+        "targetMedia": "BOOK",
+        "proof": "b632f040ab0526531aa0"
+      },
+      "status": "pass",
+      "seedId": "catalog:book:노인과바다:series",
+      "actual": "로드",
+      "targetId": "catalog:book:로드:series",
+      "proof": {
+        "status": "source-checked",
+        "id": "b632f040ab0526531aa0",
+        "mode": "mood",
+        "receipt": "AC-independent:b632f040ab0526531aa0",
+        "citations": [
+          {
+            "edition": "BOOK|1952|노인과 바다",
+            "source": "https://www.simonandschuster.com/books/Old-Man-and-the-Sea/Ernest-Hemingway/9780684801223",
+            "label": "Simon & Schuster 원작 발췌",
+            "facet": "mood",
+            "kind": "observed"
+          },
+          {
+            "edition": "BOOK|2006|로드",
+            "source": "https://www.penguinrandomhouse.com/books/110490/the-road-by-cormac-mccarthy/9780307267450/",
+            "label": "Penguin Random House 원작 소개",
+            "facet": "mood",
+            "kind": "observed"
+          }
+        ]
+      },
+      "reason": "어획을 못한 산티아고가 빈손으로 돌아오는 날, 마놀린은 소년이 탄 다른 배가 잘되고 있는데도 노인과 다시 함께 일하고 싶다고 말한다. 재앙 이후 황량한 미국을 걷는 아버지와 아들은 수레에 주운 식량을 싣고 서로에게 의지한다. 한없이 거친 세상에서 어른과 아이가 곁에 있다는 사실만으로 절망을 조금 견디게 되는 따스함과 불안이 함께 남는다.",
+      "links": [
+        "https://www.simonandschuster.com/books/Old-Man-and-the-Sea/Ernest-Hemingway/9780684801223",
+        "https://www.penguinrandomhouse.com/books/110490/the-road-by-cormac-mccarthy/9780307267450/"
+      ],
+      "backAndReloadExact": true,
+      "errors": []
+    }
+  ],
+  "regressions": [
+    {
+      "preview": false,
+      "status": "pass",
+      "viewport": [
+        390,
+        844
+      ],
+      "firstReasonTop": 736,
+      "firstReasonBottom": 887,
+      "mobileOverviewDisclosure": true,
+      "navigationExact": true,
+      "guestSaveReloadRemove": true,
+      "archiveRoute": true,
+      "noCloudWrites": true,
+      "errors": []
+    },
+    {
+      "preview": true,
+      "status": "pass",
+      "viewport": [
+        390,
+        844
+      ],
+      "firstReasonTop": 736,
+      "firstReasonBottom": 822,
+      "mobileOverviewDisclosure": true,
+      "navigationExact": true,
+      "guestSaveReloadRemove": true,
+      "archiveRoute": true,
+      "noCloudWrites": true,
+      "errors": []
+    }
+  ],
+  "errors": []
+}

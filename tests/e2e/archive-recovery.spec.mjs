@@ -7,6 +7,8 @@ test('synthetic archive survives download, loss, fresh load and reimport with it
   await page.route('**/api/**',route=>{
     const request=route.request(),path=new URL(request.url()).pathname;
     const reply=json=>route.fulfill({json});
+    if(path==='/api/auth-session')return request.headers().authorization==='Bearer dr-test'?reply({user:{id:'dr-fixture',email:'dr@example.test'}}):route.fulfill({status:401,json:{}});
+    if(path.startsWith('/api/archive')&&request.headers().authorization!=='Bearer dr-test')return route.fulfill({status:401,json:{}});
     if(path==='/api/archive'&&request.method()==='GET')return reply({items:archive});
     if(path==='/api/archive'&&request.method()==='POST'){
       posts++;
@@ -20,6 +22,7 @@ test('synthetic archive survives download, loss, fresh load and reimport with it
   // Inspect the exact bytes the UI hands to the browser, not a reconstructed fixture.
   // Cloud Chromium may decline to persist a download on disk.
   await page.addInitScript(()=>{
+    localStorage.setItem('taste-constellation.supabase-session.v1',JSON.stringify({access_token:'dr-test',expires_at:4e9,family:'dr-test'}));
     const create=URL.createObjectURL.bind(URL);
     URL.createObjectURL=blob=>{
       if(blob.type.startsWith('application/json'))window.exportedArchive=blob.text();

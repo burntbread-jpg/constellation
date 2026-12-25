@@ -1,0 +1,106 @@
+trial-last-npm.log
+ℹ tests 257
+ℹ pass 257
+ℹ fail 0
+
+trial-final-browser.log
+  ✓   2 [desktop-chromium] › tests/e2e/archive-recovery.spec.mjs:3:1 › synthetic archive survives download, loss, fresh load and reimport with its rating and note (1.8s)
+  ✓   1 [desktop-chromium] › tests/e2e/account-session.spec.mjs:55:1 › logout immediately hides private data and an already-open tab only uses the newly selected account (3.6s)
+  ✓   4 [desktop-chromium] › tests/e2e/account-session.spec.mjs:90:1 › a same-login credential rotation is reused without reloading an open tab (1.8s)
+  ✓   3 [desktop-chromium] › tests/e2e/archive-thirty.spec.mjs:55:1 › 30 works survive duplicate import and rate limiting with distinct visible stars and no spurious paths (3.8s)
+  ✓   6 [desktop-chromium] › tests/e2e/archive-thirty.spec.mjs:109:1 › a user can stop a throttled import without submitting the queued works (1.2s)
+  ✓   5 [desktop-chromium] › tests/e2e/account-session.spec.mjs:105:1 › a token refresh already in flight cannot revive a logged-out session (1.6s)
+  ✓   7 [desktop-chromium] › tests/e2e/archive-thirty.spec.mjs:120:1 › an individual rate-limited save keeps the rating and note available for a single retry (1.2s)
+  ✓   8 [desktop-chromium] › tests/e2e/account-session.spec.mjs:127:1 › management loads operational health only after opening its lazy reviewer bundle (1.3s)
+  ✓   9 [desktop-chromium] › tests/e2e/offline-shell.spec.mjs:11:1 › offline navigation retains the privacy document instead of sending readers home (1.4s)
+  ✓  11 [desktop-chromium] › tests/e2e/offline-shell.spec.mjs:30:1 › install clears only older Constellation shell caches and keeps unrelated caches (704ms)
+  ✓  12 [desktop-chromium] › tests/e2e/preview-address-k.spec.mjs:30:1 › explicit 130 preview persists in search, six tab URLs, work navigation, back/forward, refresh, shared fresh URL (2.7s)
+  ✓  13 [desktop-chromium] › tests/e2e/preview-address-k.spec.mjs:68:1 › stable access never inherits preview from a previously opened tab, even if same browser storage (2.2s)
+  ✓  10 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:38:1 › guest actual search, keyboard add, 1/3/5 trial signals, persistence, exact edition list and clear (11.5s)
+  ✓  14 [desktop-chromium] › tests/e2e/reason-grounding-m.spec.mjs:5:1 › ordinary default search suppresses the old generic MOOD question, and STORY shows an exact checked comparison and sources (4.3s)
+  ✓  15 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:49:1 › authenticated browser trial stays separate and only explicitly selected entries are imported; prior note and browser list survive (3.5s)
+  ✓  16 [desktop-chromium] › tests/e2e/taste-constellation.spec.mjs:140:1 › Google OAuth exchanges a PKCE code and keeps the existing API session contract (4.5s)
+  ✓  17 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:59:1 › blocked browser storage is stated honestly and guest edits stay in memory (3.0s)
+  ✓  18 [desktop-chromium] › tests/e2e/taste-constellation.spec.mjs:188:1 › Google login stays visible during setup and can retry after a network error (1.9s)
+  ✓  19 [desktop-chromium] › tests/e2e/taste-constellation.spec.mjs:208:3 › Google login from the save trial opens account archive without writing (4.2s)
+  ✓  20 [mobile-chromium] › tests/e2e/account-session.spec.mjs:55:1 › logout immediately hides private data and an already-open tab only uses the newly selected account (6.4s)
+  ✓  21 [desktop-chromium] › tests/e2e/taste-constellation.spec.mjs:208:3 › Google login from the archive trial opens account archive without writing (3.1s)
+  ✓  22 [mobile-chromium] › tests/e2e/account-session.spec.mjs:90:1 › a same-login credential rotation is reused without reloading an open tab (2.7s)
+  ✓  24 [mobile-chromium] › tests/e2e/account-session.spec.mjs:105:1 › a token refresh already in flight cannot revive a logged-out session (1.8s)
+  ✓  25 [mobile-chromium] › tests/e2e/account-session.spec.mjs:127:1 › management loads operational health only after opening its lazy reviewer bundle (1.6s)
+  ✓  26 [mobile-chromium] › tests/e2e/archive-recovery.spec.mjs:3:1 › synthetic archive survives download, loss, fresh load and reimport with its rating and note (1.3s)
+  ✓  27 [mobile-chromium] › tests/e2e/archive-thirty.spec.mjs:55:1 › 30 works survive duplicate import and rate limiting with distinct visible stars and no spurious paths (3.4s)
+  ✓  23 [desktop-chromium] › tests/e2e/taste-constellation.spec.mjs:330:1 › save, archive, delete, and undo keep the constellation in sync (10.8s)
+  ✓  28 [mobile-chromium] › tests/e2e/archive-thirty.spec.mjs:109:1 › a user can stop a throttled import without submitting the queued works (1.7s)
+  ✘  29 [desktop-chromium] › tests/e2e/taste-constellation.spec.mjs:442:1 › primary screens meet WCAG A and AA without serious violations (2.6s)
+  ✓  30 [mobile-chromium] › tests/e2e/archive-thirty.spec.mjs:120:1 › an individual rate-limited save keeps the rating and note available for a single retry (1.8s)
+  ✓  32 [desktop-chromium] › tests/e2e/taste-constellation.spec.mjs:468:1 › visible cards, click, cross-media open and save carry the selected mode (2.6s)
+  ✓  33 [desktop-chromium] › tests/e2e/taste-constellation.spec.mjs:724:1 › verified film to recommended book survives save and reload without counting test traffic (3.2s)
+  ✓  34 [mobile-chromium] › tests/e2e/offline-shell.spec.mjs:11:1 › offline navigation retains the privacy document instead of sending readers home (1.0s)
+  ✓  35 [mobile-chromium] › tests/e2e/offline-shell.spec.mjs:30:1 › install clears only older Constellation shell caches and keeps unrelated caches (1.9s)
+  ✓  36 [mobile-chromium] › tests/e2e/preview-address-k.spec.mjs:30:1 › explicit 130 preview persists in search, six tab URLs, work navigation, back/forward, refresh, shared fresh URL (5.5s)
+  ✓  31 [mobile-chromium] › tests/e2e/guest-trial.spec.mjs:38:1 › guest actual search, keyboard add, 1/3/5 trial signals, persistence, exact edition list and clear (17.3s)
+  ✓  37 [mobile-chromium] › tests/e2e/preview-address-k.spec.mjs:68:1 › stable access never inherits preview from a previously opened tab, even if same browser storage (4.1s)
+  ✓  38 [mobile-chromium] › tests/e2e/guest-trial.spec.mjs:49:1 › authenticated browser trial stays separate and only explicitly selected entries are imported; prior note and browser list survive (3.3s)
+  ✓  40 [mobile-chromium] › tests/e2e/guest-trial.spec.mjs:59:1 › blocked browser storage is stated honestly and guest edits stay in memory (3.8s)
+  ✓  39 [mobile-chromium] › tests/e2e/reason-grounding-m.spec.mjs:5:1 › ordinary default search suppresses the old generic MOOD question, and STORY shows an exact checked comparison and sources (5.7s)
+  ✓  41 [mobile-chromium] › tests/e2e/taste-constellation.spec.mjs:140:1 › Google OAuth exchanges a PKCE code and keeps the existing API session contract (3.3s)
+  ✓  42 [mobile-chromium] › tests/e2e/taste-constellation.spec.mjs:188:1 › Google login stays visible during setup and can retry after a network error (1.9s)
+  ✓  43 [mobile-chromium] › tests/e2e/taste-constellation.spec.mjs:208:3 › Google login from the save trial opens account archive without writing (3.0s)
+  ✓  44 [mobile-chromium] › tests/e2e/taste-constellation.spec.mjs:208:3 › Google login from the archive trial opens account archive without writing (2.4s)
+  ✓  45 [mobile-chromium] › tests/e2e/taste-constellation.spec.mjs:330:1 › save, archive, delete, and undo keep the constellation in sync (12.7s)
+  ✘  46 [mobile-chromium] › tests/e2e/taste-constellation.spec.mjs:442:1 › primary screens meet WCAG A and AA without serious violations (2.7s)
+  ✓  47 [mobile-chromium] › tests/e2e/taste-constellation.spec.mjs:468:1 › visible cards, click, cross-media open and save carry the selected mode (3.6s)
+  ✓  48 [mobile-chromium] › tests/e2e/taste-constellation.spec.mjs:724:1 › verified film to recommended book survives save and reload without counting test traffic (4.1s)
+  2 failed
+  46 passed (1.9m)
+
+trial-auth-final.log
+  ✓  1 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:38:1 › guest actual search, keyboard add, 1/3/5 trial signals, persistence, exact edition list and clear (10.5s)
+  ✓  3 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:49:1 › authenticated browser trial stays separate and only explicitly selected entries are imported; prior note and browser list survive (2.1s)
+  ✓  4 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:59:1 › blocked browser storage is stated honestly and guest edits stay in memory (1.7s)
+  ✓  5 [desktop-chromium] › tests/e2e/taste-constellation.spec.mjs:442:1 › primary screens meet WCAG A and AA without serious violations (5.8s)
+  ✓  2 [desktop-chromium] › tests/e2e/guest-trial-authenticated.spec.mjs:8:1 › isolated authenticated accounts use actual save and recommendation handlers: 0/1/3/5, contrasting profiles, explicit guest import (28.4s)
+  5 passed (32.3s)
+
+trial-mobile-last.log
+  ✓  1 [mobile-chromium] › tests/e2e/archive-recovery.spec.mjs:3:1 › synthetic archive survives download, loss, fresh load and reimport with its rating and note (5.6s)
+  ✓  2 [mobile-chromium] › tests/e2e/account-session.spec.mjs:55:1 › logout immediately hides private data and an already-open tab only uses the newly selected account (7.4s)
+  ✓  3 [mobile-chromium] › tests/e2e/archive-thirty.spec.mjs:120:1 › an individual rate-limited save keeps the rating and note available for a single retry (3.0s)
+  ✓  4 [mobile-chromium] › tests/e2e/account-session.spec.mjs:90:1 › a same-login credential rotation is reused without reloading an open tab (3.5s)
+  ✓  6 [mobile-chromium] › tests/e2e/account-session.spec.mjs:105:1 › a token refresh already in flight cannot revive a logged-out session (3.4s)
+  ✓  5 [mobile-chromium] › tests/e2e/guest-trial.spec.mjs:38:1 › guest actual search, keyboard add, 1/3/5 trial signals, persistence, exact edition list and clear (17.9s)
+  ✓  7 [mobile-chromium] › tests/e2e/taste-constellation.spec.mjs:330:1 › save, archive, delete, and undo keep the constellation in sync (11.9s)
+  ✓  8 [mobile-chromium] › tests/e2e/guest-trial.spec.mjs:49:1 › authenticated browser trial stays separate and only explicitly selected entries are imported; prior note and browser list survive (2.2s)
+  ✓  9 [mobile-chromium] › tests/e2e/taste-constellation.spec.mjs:442:1 › primary screens meet WCAG A and AA without serious violations (5.3s)
+  9 passed (36.4s)
+
+trial-S-legacy.log
+  ✘  1 [desktop-chromium] › tests/e2e/taste-constellation.spec.mjs:245:1 › poster orbit changes the featured work in place and keeps all curated awards visible (9.3s)
+  ✘  2 [desktop-chromium] › tests/e2e/taste-constellation.spec.mjs:277:1 › Connection Mode opens a complete reviewed game and offers a discovery tab (30.6s)
+    Locator:  getByRole('group', { name: '포스터 성운' }).locator('[data-orbit-pick]:visible')
+    Expected: 2
+    Received: 0
+    Timeout:  7000ms
+    Error: locator.click: Test timeout of 30000ms exceeded.
+      - waiting for locator('#recommendations').getByRole('button', { name: /SIGNALIS/ })
+    > 283 |   await page.locator('#recommendations').getByRole('button', {name: /SIGNALIS/}).click();
+  2 failed
+
+trial-T-legacy.log
+  ✘  1 [desktop-chromium] › tests/e2e/taste-constellation.spec.mjs:247:1 › poster orbit changes the featured work in place and keeps all curated awards visible (8.9s)
+  ✘  2 [desktop-chromium] › tests/e2e/taste-constellation.spec.mjs:279:1 › Connection Mode opens a complete reviewed game and offers a discovery tab (30.3s)
+    Locator:  getByRole('group', { name: '포스터 성운' }).locator('[data-orbit-pick]:visible')
+    Expected: 2
+    Received: 0
+    Timeout:  7000ms
+    Error: locator.click: Test timeout of 30000ms exceeded.
+      - waiting for locator('#recommendations').getByRole('button', { name: /SIGNALIS/ })
+    > 285 |   await page.locator('#recommendations').getByRole('button', {name: /SIGNALIS/}).click();
+  2 failed
+
+trial-extra-storage.log
+  ✓  1 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:64:1 › browser-local updates sync across tabs, but a fresh browser context has no guest taste (3.7s)
+  ✓  2 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:75:1 › 20-item trial limit is visible and cannot silently add a 21st edition (2.0s)
+  ✓  3 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:86:2 › offline guest trial › locally cached trial can add a liked work offline and retain it after offline reload (1.2s)
+  3 passed (9.7s)

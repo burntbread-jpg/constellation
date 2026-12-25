@@ -1,0 +1,1702 @@
+[
+  {
+    "source": {
+      "id": "tmdb:movie:448491",
+      "title": "리틀 포레스트",
+      "originalTitle": "리틀 포레스트",
+      "year": 2018,
+      "mediaType": "FILM",
+      "creator": "임순례",
+      "description": "도시에서 지친 혜원이 고향으로 돌아와 친구와 농사를 짓고 계절마다 직접 키운 재료로 음식을 만듭니다.",
+      "tags": [
+        "드라마"
+      ]
+    },
+    "mode": "mood",
+    "items": [
+      {
+        "id": "fallback:film:in-the-mood",
+        "externalId": "843",
+        "title": "화양연화",
+        "originalTitle": "In the Mood for Love",
+        "creator": "왕가위",
+        "year": 2000,
+        "mediaType": "FILM",
+        "posterUrl": "https://image.tmdb.org/t/p/original/mjkr1IamzDiL5mLIbnuhiYOXLqg.jpg",
+        "description": "도시의 좁은 공간에서 사랑과 멜랑콜리, 선택하지 못한 운명을 담는 영화",
+        "editorialIntro": "좁은 복도에서 스친 두 사람이 평생 건너지 못한 문턱을 바라보는 작품.",
+        "tags": [
+          "도시",
+          "사랑",
+          "멜랑콜리",
+          "운명"
+        ],
+        "source": "Taste Constellation",
+        "type": "FILM",
+        "reviewedPosterUrl": "https://image.tmdb.org/t/p/original/mjkr1IamzDiL5mLIbnuhiYOXLqg.jpg",
+        "canonicalKey": "film:화양연화:2000",
+        "recognition": [
+          {
+            "kind": "selection",
+            "label": "BFI Sight and Sound 비평가 선정",
+            "url": "https://www.bfi.org.uk/sight-and-sound/greatest-films-all-time"
+          }
+        ],
+        "similarity": 0.482,
+        "sharedTags": [
+          "도시적 고독"
+        ],
+        "exploratory": false,
+        "reason": "〈리틀 포레스트〉과 〈화양연화〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+        "connectionBasis": "pending-reason",
+        "fromWorkId": "tmdb:movie:448491",
+        "mode": "mood",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:4c096063:ad15189b:53",
+        "reasonEvidence": {
+          "status": "needs-review",
+          "mode": "mood",
+          "citations": []
+        },
+        "fromMediaType": "FILM"
+      },
+      {
+        "id": "wikidata:Q117663112",
+        "title": "퍼펙트 데이즈",
+        "mediaType": "FILM",
+        "year": 2023,
+        "creator": "빔 벤더스",
+        "aliases": [],
+        "editorialIntro": "남의 흔적을 닦는 하루를 살아도 햇빛이 나뭇잎을 통과할 때면 발걸음을 멈추는 작품.",
+        "edited": true,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/tD5njVBxiDBEPmBiPOSnmP6AmNt.jpg",
+        "providerId": "tmdb:movie:976893",
+        "searchOnly": true,
+        "description": "남의 흔적을 닦는 하루를 살아도 햇빛이 나뭇잎을 통과할 때면 발걸음을 멈추는 작품.",
+        "source": "검수 카탈로그",
+        "editionVerified": false,
+        "similarity": 0.6178,
+        "sharedTags": [],
+        "exploratory": false,
+        "reason": "혜원이 직접 기른 제철 재료로 한 끼씩 만들어 먹으며 사계절의 평온을 되찾는다면, 히라야마는 출근길 자동차에서 카세트를 듣고 점심 무렵 나무 사이 햇빛을 사진으로 남깁니다. 귀향의 회복과 도시의 반복되는 일상에서 다른 방식으로 만나는 작은 즐거움입니다.",
+        "connectionBasis": "verified-pair",
+        "fromWorkId": "tmdb:movie:448491",
+        "mode": "mood",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:df15f3ee:35a9f776:141",
+        "reasonEvidence": {
+          "status": "source-checked",
+          "id": "415f2a1072725d2ba53d",
+          "mode": "mood",
+          "receipt": "M-independent:415f2a1072725d2ba53d",
+          "citations": [
+            {
+              "edition": "FILM|2018|리틀 포레스트",
+              "source": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?mode=INDEX_FILMS_LIST&movieCd=20170841&pageIndex=1",
+              "label": "영화진흥위원회 공식 작품 정보",
+              "facet": "mood",
+              "kind": "observed"
+            },
+            {
+              "edition": "FILM|2023|퍼펙트 데이즈",
+              "source": "https://eng.koreafilm.or.kr/cinematheque/programs/PI_01585",
+              "label": "한국영상자료원 시네마테크 해설",
+              "facet": "mood",
+              "kind": "observed"
+            }
+          ]
+        },
+        "fromMediaType": "FILM"
+      },
+      {
+        "title": "동경 이야기",
+        "mediaType": "FILM",
+        "year": 1953,
+        "creator": "오즈 야스지로",
+        "editorialIntro": "멀리서 부모가 오자 자식들이 부모와 함께할 곳보다 부모를 보낼 곳부터 찾는 작품.",
+        "description": "1953년 오즈 야스지로의 영화로, 부모가 자식의 집을 순례하는 동안 가족의 거리가 조용히 드러나는 작품.",
+        "posterUrl": "https://image.tmdb.org/t/p/original/aaPsYBcwgB0XmpVWrlYBbVLoSu3.jpg",
+        "canonicalKey": "film:동경이야기:1953",
+        "providerId": "tmdb:movie:18148",
+        "edited": true,
+        "id": "catalog:film:동경이야기:1953",
+        "editionVerified": false,
+        "source": "검수 카탈로그",
+        "similarity": 0.5396,
+        "sharedTags": [
+          "도시적 고독"
+        ],
+        "exploratory": false,
+        "reason": "〈리틀 포레스트〉과 〈동경 이야기〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+        "connectionBasis": "pending-reason",
+        "fromWorkId": "tmdb:movie:448491",
+        "mode": "mood",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:20b82a73:300f20eb:51",
+        "reasonEvidence": {
+          "status": "needs-review",
+          "mode": "mood",
+          "citations": []
+        },
+        "fromMediaType": "FILM"
+      }
+    ]
+  },
+  {
+    "source": {
+      "id": "tmdb:movie:448491",
+      "title": "리틀 포레스트",
+      "originalTitle": "리틀 포레스트",
+      "year": 2018,
+      "mediaType": "FILM",
+      "creator": "임순례",
+      "description": "도시에서 지친 혜원이 고향으로 돌아와 친구와 농사를 짓고 계절마다 직접 키운 재료로 음식을 만듭니다.",
+      "tags": [
+        "드라마"
+      ]
+    },
+    "mode": "story",
+    "items": [
+      {
+        "title": "NANA",
+        "mediaType": "MANGA",
+        "year": 2000,
+        "creator": "야자와 아이",
+        "editorialIntro": "같은 이름으로 만난 두 여자가 사랑과 꿈의 다른 열차를 함께 타는 작품.",
+        "description": "2000년 야자와 아이의 만화로, 같은 이름으로 만난 두 여자가 사랑과 꿈의 다른 열차를 함께 타는 작품.",
+        "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30028-VJqBC1ar6AxE.png",
+        "canonicalKey": "manga:nana:series",
+        "providerId": "anilist:30028",
+        "id": "catalog:manga:nana:series",
+        "editionVerified": false,
+        "source": "검수 카탈로그",
+        "similarity": 0.426,
+        "sharedTags": [
+          "도시적 고독"
+        ],
+        "exploratory": false,
+        "reason": "〈리틀 포레스트〉과 〈NANA〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+        "connectionBasis": "pending-reason",
+        "fromWorkId": "tmdb:movie:448491",
+        "mode": "story",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:25fe1eb4:d180528c:51",
+        "reasonEvidence": {
+          "status": "needs-review",
+          "mode": "story",
+          "citations": []
+        },
+        "fromMediaType": "FILM"
+      },
+      {
+        "title": "마녀 배달부 키키",
+        "mediaType": "ANIME",
+        "year": 1989,
+        "creator": "미야자키 하야오",
+        "aliases": [
+          "Kiki's Delivery Service"
+        ],
+        "editorialIntro": "빗자루로 하늘을 나는 재주가 낯선 도시에서 먹고사는 기술이 되는 작품.",
+        "edited": true,
+        "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx512-UwP8X4BR8YoM.png",
+        "providerId": "anilist:512",
+        "searchOnly": true,
+        "id": "anilist:512",
+        "description": "빗자루로 하늘을 나는 재주가 낯선 도시에서 먹고사는 기술이 되는 작품.",
+        "source": "검수 카탈로그",
+        "editionVerified": false,
+        "similarity": 0.371,
+        "sharedTags": [
+          "도시적 고독"
+        ],
+        "exploratory": false,
+        "reason": "도시에서 하던 일이 뜻대로 되지 않자 고향으로 돌아가는 혜원과, 정반대로 고향을 떠나 바닷가 도시에서 배달 일을 시작했다가 자신감을 잃고 비행 능력마저 잃는 키키. 서로 다른 방향의 이동을 통해 일하는 방식과 자기 삶의 리듬을 다시 찾는 성장 구조를 비교할 수 있습니다.",
+        "connectionBasis": "verified-pair",
+        "fromWorkId": "tmdb:movie:448491",
+        "mode": "story",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:58439c73:d6c2adb:151",
+        "reasonEvidence": {
+          "status": "source-checked",
+          "id": "8f935628bcdd8de14340",
+          "mode": "story",
+          "receipt": "M-independent:8f935628bcdd8de14340",
+          "citations": [
+            {
+              "edition": "FILM|2018|리틀 포레스트",
+              "source": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?mode=INDEX_FILMS_LIST&movieCd=20170841&pageIndex=1",
+              "label": "영화진흥위원회 공식 작품 정보",
+              "facet": "story",
+              "kind": "observed"
+            },
+            {
+              "edition": "ANIME|1989|마녀 배달부 키키",
+              "source": "https://gkids.com/films/kikis-delivery-service/",
+              "label": "GKIDS 1989년 애니메이션 공식 시놉시스",
+              "facet": "story",
+              "kind": "observed"
+            }
+          ]
+        },
+        "fromMediaType": "FILM"
+      },
+      {
+        "title": "미나리",
+        "mediaType": "FILM",
+        "year": 2020,
+        "creator": "정이삭",
+        "aliases": [],
+        "editorialIntro": "아버지가 농장에 심을 작물을 고르는 동안 할머니는 개울가에 미나리를 심는 작품.",
+        "reviewStatus": "approved-edit",
+        "edited": true,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/yASG4vTcbjQv88ulrv2vIA6s8gg.jpg",
+        "providerId": "tmdb:movie:615643",
+        "searchOnly": true,
+        "id": "tmdb:movie:615643",
+        "description": "아버지가 농장에 심을 작물을 고르는 동안 할머니는 개울가에 미나리를 심는 작품.",
+        "source": "검수 카탈로그",
+        "editionVerified": false,
+        "similarity": 0.2659,
+        "sharedTags": [],
+        "exploratory": false,
+        "reason": "혜원은 도시에서 실패하고 고향 집으로 돌아가 직접 기른 재료로 살아갑니다. 제이컵은 반대로 가족을 데리고 낯선 아칸소 농장으로 옮겨 작물을 기르며 새 삶을 열려 합니다. 농사라는 행동은 같지만, 귀환을 통한 자기 회복과 이주를 통한 가족의 생계 기반 마련이라는 서로 다른 이야기의 출발점입니다.",
+        "connectionBasis": "verified-pair",
+        "fromWorkId": "tmdb:movie:448491",
+        "mode": "story",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:2c584fef:61083087:164",
+        "reasonEvidence": {
+          "status": "source-checked",
+          "id": "e390a17991ef88bac15e",
+          "mode": "story",
+          "receipt": "M-independent:e390a17991ef88bac15e",
+          "citations": [
+            {
+              "edition": "FILM|2018|리틀 포레스트",
+              "source": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?mode=INDEX_FILMS_LIST&movieCd=20170841&pageIndex=1",
+              "label": "영화진흥위원회 공식 작품 정보",
+              "facet": "story",
+              "kind": "observed"
+            },
+            {
+              "edition": "FILM|2020|미나리",
+              "source": "https://production.a24films.com/notes/2021/01/reclaiming-the-american-dream-with-steven-yeun",
+              "label": "A24 제작사·주연 배우 인터뷰",
+              "facet": "story",
+              "kind": "observed"
+            }
+          ]
+        },
+        "fromMediaType": "FILM"
+      }
+    ]
+  },
+  {
+    "source": {
+      "id": "tmdb:movie:448491",
+      "title": "리틀 포레스트",
+      "originalTitle": "리틀 포레스트",
+      "year": 2018,
+      "mediaType": "FILM",
+      "creator": "임순례",
+      "description": "도시에서 지친 혜원이 고향으로 돌아와 친구와 농사를 짓고 계절마다 직접 키운 재료로 음식을 만듭니다.",
+      "tags": [
+        "드라마"
+      ]
+    },
+    "mode": "idea",
+    "items": [
+      {
+        "title": "블레이드 러너",
+        "mediaType": "FILM",
+        "year": 1982,
+        "creator": "리들리 스콧",
+        "editorialIntro": "남의 기억을 갖고 태어난 존재가 자기 몫의 시간을 달라고 하는 작품.",
+        "description": "1982년 리들리 스콧의 영화로, 만들어진 기억을 가진 존재가 인간보다 더 간절하게 삶을 붙드는 작품.",
+        "posterUrl": "https://image.tmdb.org/t/p/original/iaEpeBZnFjJsuE95q3Ne1nSJ2Up.jpg",
+        "canonicalKey": "film:블레이드러너:1982",
+        "providerId": "tmdb:movie:78",
+        "edited": true,
+        "id": "catalog:film:블레이드러너:1982",
+        "editionVerified": false,
+        "source": "검수 카탈로그",
+        "similarity": 0.4435,
+        "sharedTags": [
+          "도시적 고독"
+        ],
+        "exploratory": false,
+        "reason": "〈리틀 포레스트〉과 〈블레이드 러너〉 사이의 가치와 질문은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+        "connectionBasis": "pending-reason",
+        "fromWorkId": "tmdb:movie:448491",
+        "mode": "idea",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:89d6386a:43417882:51",
+        "reasonEvidence": {
+          "status": "needs-review",
+          "mode": "idea",
+          "citations": []
+        },
+        "fromMediaType": "FILM"
+      },
+      {
+        "title": "소울",
+        "mediaType": "FILM",
+        "year": 2020,
+        "creator": "피트 닥터",
+        "aliases": [],
+        "editorialIntro": "무대에 설 날만 기다린 재즈 선생이 태어나기 싫은 영혼과 삶의 첫 박자를 맞추는 작품.",
+        "reviewStatus": "approved-3",
+        "edited": true,
+        "approvedEditorialIntro": "무대에 설 날만 기다리던 음악 선생이 태어날 마음부터 가르치게 되는 작품.",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/qJiaB4RJMM5Oh6A4rqrEOHQUJbu.jpg",
+        "providerId": "tmdb:movie:508442",
+        "searchOnly": true,
+        "id": "tmdb:movie:508442",
+        "description": "무대에 설 날만 기다린 재즈 선생이 태어나기 싫은 영혼과 삶의 첫 박자를 맞추는 작품.",
+        "source": "검수 카탈로그",
+        "editionVerified": false,
+        "similarity": 0.2584,
+        "sharedTags": [],
+        "exploratory": false,
+        "reason": "혜원이 취업·시험 실패로 도시에서 물러나 돌아온 마을에서 요리와 농사로 삶을 다시 생각한다면, 재즈 연주 일을 삶의 목표로 삼던 조는 지구에 가기 싫은 영혼 22를 만납니다. 직업적 성취가 삶의 의미를 독점할 수 있는지 두 인물의 다른 선택으로 읽을 수 있습니다.",
+        "connectionBasis": "verified-pair",
+        "fromWorkId": "tmdb:movie:448491",
+        "mode": "idea",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:23da49e:f94a76f6:147",
+        "reasonEvidence": {
+          "status": "source-checked",
+          "id": "a1013d3afc25415bd240",
+          "mode": "idea",
+          "receipt": "M-independent:a1013d3afc25415bd240",
+          "citations": [
+            {
+              "edition": "FILM|2018|리틀 포레스트",
+              "source": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?mode=INDEX_FILMS_LIST&movieCd=20170841&pageIndex=1",
+              "label": "영화진흥위원회 공식 작품 정보",
+              "facet": "idea",
+              "kind": "observed"
+            },
+            {
+              "edition": "FILM|2020|소울",
+              "source": "https://www.pixar.com/soul",
+              "label": "Pixar 공식 캐릭터·제작 소개",
+              "facet": "idea",
+              "kind": "observed"
+            }
+          ]
+        },
+        "fromMediaType": "FILM"
+      }
+    ]
+  },
+  {
+    "source": {
+      "id": "tmdb:movie:448491",
+      "title": "리틀 포레스트",
+      "originalTitle": "리틀 포레스트",
+      "year": 2018,
+      "mediaType": "FILM",
+      "creator": "임순례",
+      "description": "도시에서 지친 혜원이 고향으로 돌아와 친구와 농사를 짓고 계절마다 직접 키운 재료로 음식을 만듭니다.",
+      "tags": [
+        "드라마"
+      ]
+    },
+    "mode": "deep",
+    "items": [
+      {
+        "title": "눈먼 자들의 도시",
+        "mediaType": "BOOK",
+        "year": 1995,
+        "creator": "주제 사라마구",
+        "editorialIntro": "모두가 눈을 잃자 비로소 사회가 무엇을 보고도 외면했는지 드러나는 작품.",
+        "description": "1995년 주제 사라마구의 책으로, 모두가 눈을 잃자 비로소 사회가 무엇을 보고도 외면했는지 드러나는 작품.",
+        "posterUrl": "https://books.google.com/books/content?id=5iHEAwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+        "canonicalKey": "book:눈먼자들의도시:1995",
+        "providerId": "googlebooks:5iHEAwAAQBAJ",
+        "recognition": [
+          {
+            "kind": "selection",
+            "label": "노르웨이 북클럽 세계문학 100선",
+            "url": "https://www.theguardian.com/world/2002/may/08/books.booksnews"
+          }
+        ],
+        "id": "catalog:book:눈먼자들의도시:series",
+        "editionVerified": true,
+        "source": "검수 카탈로그",
+        "type": "BOOK",
+        "reviewedPosterUrl": "https://books.google.com/books/content?id=5iHEAwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+        "similarity": 0.4678,
+        "sharedTags": [
+          "도시적 고독"
+        ],
+        "exploratory": false,
+        "reason": "〈리틀 포레스트〉과 〈눈먼 자들의 도시〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+        "connectionBasis": "pending-reason",
+        "fromWorkId": "tmdb:movie:448491",
+        "mode": "deep",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:e3b24abb:45ec6fe3:52",
+        "reasonEvidence": {
+          "status": "needs-review",
+          "mode": "deep",
+          "citations": []
+        },
+        "fromMediaType": "FILM"
+      },
+      {
+        "title": "하이-라이즈",
+        "mediaType": "FILM",
+        "year": 2015,
+        "creator": "벤 웨틀리",
+        "aliases": [
+          "High-Rise"
+        ],
+        "id": "tmdb:movie:254302",
+        "posterUrl": "https://image.tmdb.org/t/p/w780/mEc5KbzVbOPDyZeWt9k0kWwyNnc.jpg",
+        "description": "계층별로 층이 나뉜 고급 아파트에서 편리한 생활이 무너지고 주민들의 적대감이 폭발하는 영화.",
+        "editorialIntro": "층수가 곧 신분인 아파트에서 엘리베이터 하나가 사회 전체를 오르내리는 작품.",
+        "evidenceUrl": "https://www.bfi.org.uk/film/cc7bb307-058b-53f4-98fd-a5f810a47313/high-rise",
+        "editionVerified": false,
+        "source": "검수 카탈로그",
+        "similarity": 0.6402,
+        "sharedTags": [
+          "도시적 고독"
+        ],
+        "exploratory": false,
+        "reason": "〈리틀 포레스트〉과 〈하이-라이즈〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+        "connectionBasis": "pending-reason",
+        "fromWorkId": "tmdb:movie:448491",
+        "mode": "deep",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:7fab649f:908ca307:52",
+        "reasonEvidence": {
+          "status": "needs-review",
+          "mode": "deep",
+          "citations": []
+        },
+        "fromMediaType": "FILM"
+      },
+      {
+        "title": "도쿄 갓파더즈",
+        "mediaType": "ANIME",
+        "year": 2003,
+        "creator": "곤 사토시",
+        "aliases": [
+          "Tokyo Godfathers"
+        ],
+        "id": "anilist:759",
+        "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx759-XSKBju6xutdR.jpg",
+        "description": "크리스마스이브의 도쿄에서 버려진 아기를 발견한 세 사람이 친부모를 찾아 나서는 애니메이션.",
+        "editorialIntro": "성탄절에 갈 데 없던 세 사람이 갈 데 없는 아기에게 돌아갈 집을 찾아 주는 작품.",
+        "countries": [
+          "일본"
+        ],
+        "recognition": [
+          {
+            "kind": "award",
+            "label": "일본 미디어 예술제 애니메이션 부문 우수상",
+            "url": "https://www.bunka.go.jp/j-mediaarts-festival/award/single/tokyo-god-fathers/"
+          }
+        ],
+        "edited": true,
+        "editionVerified": false,
+        "source": "검수 카탈로그",
+        "similarity": 0.4776,
+        "sharedTags": [
+          "도시적 고독"
+        ],
+        "exploratory": false,
+        "reason": "〈리틀 포레스트〉과 〈도쿄 갓파더즈〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+        "connectionBasis": "pending-reason",
+        "fromWorkId": "tmdb:movie:448491",
+        "mode": "deep",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:d75f1f56:f28a77e:56",
+        "reasonEvidence": {
+          "status": "needs-review",
+          "mode": "deep",
+          "citations": []
+        },
+        "fromMediaType": "FILM"
+      }
+    ]
+  },
+  {
+    "source": {
+      "id": "tmdb:movie:448491",
+      "title": "리틀 포레스트",
+      "originalTitle": "리틀 포레스트",
+      "year": 2018,
+      "mediaType": "FILM",
+      "creator": "임순례",
+      "description": "도시에서 지친 혜원이 고향으로 돌아와 친구와 농사를 짓고 계절마다 직접 키운 재료로 음식을 만듭니다.",
+      "tags": [
+        "드라마"
+      ]
+    },
+    "mode": "visual",
+    "items": [
+      {
+        "title": "로스트 인 트랜슬레이션",
+        "mediaType": "FILM",
+        "year": 2003,
+        "creator": "소피아 코폴라",
+        "aliases": [
+          "Lost in Translation",
+          "사랑도 통역이 되나요?"
+        ],
+        "id": "tmdb:movie:153",
+        "posterUrl": "https://image.tmdb.org/t/p/w780/rGyDyUyepFIdFQLnzBelp3vsSaB.jpg",
+        "description": "도쿄 호텔에서 우연히 만난 두 미국인이 시차와 낯선 도시 속에서 잠시 서로의 외로움을 이해하는 영화.",
+        "editorialIntro": "말이 통하지 않는 도시에서 자기 외로움만은 통역 없이 알아듣는 사람을 만나는 작품.",
+        "recognition": [
+          {
+            "kind": "award",
+            "label": "아카데미 각본상",
+            "url": "https://www.oscars.org/oscars/ceremonies/2004/T"
+          }
+        ],
+        "editionVerified": false,
+        "source": "검수 카탈로그",
+        "similarity": 0.7326,
+        "sharedTags": [
+          "도시적 고독"
+        ],
+        "exploratory": false,
+        "reason": "〈리틀 포레스트〉과 〈로스트 인 트랜슬레이션〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+        "connectionBasis": "pending-reason",
+        "fromWorkId": "tmdb:movie:448491",
+        "mode": "visual",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:831fb325:af75671d:53",
+        "reasonEvidence": {
+          "status": "needs-review",
+          "mode": "visual",
+          "citations": []
+        },
+        "fromMediaType": "FILM"
+      },
+      {
+        "id": "fallback:film:her",
+        "externalId": "152601",
+        "title": "Her",
+        "originalTitle": "Her",
+        "creator": "스파이크 존즈",
+        "year": 2013,
+        "mediaType": "FILM",
+        "posterUrl": "https://image.tmdb.org/t/p/original/tK1ybNdv4A3zuJkpvVKrslvAhEN.jpg",
+        "description": "기술이 매개한 사랑을 통해 연결과 고독의 새로운 형태를 탐색하는 영화",
+        "editorialIntro": "남의 사랑을 대필하던 남자가 목소리 하나에 자기 연애의 빈칸을 내주는 작품.",
+        "tags": [
+          "연결",
+          "고독",
+          "기술"
+        ],
+        "source": "Taste Constellation",
+        "quote": null,
+        "type": "FILM",
+        "reviewedPosterUrl": "https://image.tmdb.org/t/p/original/tK1ybNdv4A3zuJkpvVKrslvAhEN.jpg",
+        "canonicalKey": "film:her:2013",
+        "recognition": [
+          {
+            "kind": "award",
+            "label": "아카데미 각본상",
+            "url": "https://www.oscars.org/oscars/ceremonies/2014"
+          }
+        ],
+        "similarity": 0.632,
+        "sharedTags": [
+          "도시적 고독"
+        ],
+        "exploratory": false,
+        "reason": "〈리틀 포레스트〉과 〈Her〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+        "connectionBasis": "pending-reason",
+        "fromWorkId": "tmdb:movie:448491",
+        "mode": "visual",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:33f04fb2:9f8a7da:50",
+        "reasonEvidence": {
+          "status": "needs-review",
+          "mode": "visual",
+          "citations": []
+        },
+        "fromMediaType": "FILM"
+      },
+      {
+        "title": "시네도키, 뉴욕",
+        "mediaType": "FILM",
+        "year": 2008,
+        "creator": "찰리 카우프먼",
+        "aliases": [
+          "Synecdoche, New York"
+        ],
+        "id": "tmdb:movie:4960",
+        "posterUrl": "https://image.tmdb.org/t/p/w780/5UwdhrjXhUgsiDhe1dpS9z4yj7q.jpg",
+        "description": "한 연극 연출가가 창고 안에 자기 삶을 재현할 도시를 만들고 연극과 현실의 경계를 잃어가는 영화.",
+        "editorialIntro": "자기 인생을 재현하느라 무대에 도시를 세운 남자가 그 도시 밖에서 살 시간을 잃는 작품.",
+        "countries": [
+          "미국"
+        ],
+        "recognition": [
+          {
+            "kind": "selection",
+            "label": "칸 영화제 경쟁 부문 초청",
+            "url": "https://www.festival-cannes.com/en/f/synecdoche-new-york/"
+          }
+        ],
+        "edited": true,
+        "editionVerified": false,
+        "source": "검수 카탈로그",
+        "similarity": 0.5027,
+        "sharedTags": [
+          "도시적 고독"
+        ],
+        "exploratory": false,
+        "reason": "〈리틀 포레스트〉과 〈시네도키, 뉴욕〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+        "connectionBasis": "pending-reason",
+        "fromWorkId": "tmdb:movie:448491",
+        "mode": "visual",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:781f5663:3e66078b:56",
+        "reasonEvidence": {
+          "status": "needs-review",
+          "mode": "visual",
+          "citations": []
+        },
+        "fromMediaType": "FILM"
+      }
+    ]
+  },
+  {
+    "source": {
+      "id": "tmdb:movie:448491",
+      "title": "리틀 포레스트",
+      "originalTitle": "리틀 포레스트",
+      "year": 2018,
+      "mediaType": "FILM",
+      "creator": "임순례",
+      "description": "도시에서 지친 혜원이 고향으로 돌아와 친구와 농사를 짓고 계절마다 직접 키운 재료로 음식을 만듭니다.",
+      "tags": [
+        "드라마"
+      ]
+    },
+    "mode": "discovery",
+    "items": [
+      {
+        "title": "텍스놀라이즈",
+        "mediaType": "ANIME",
+        "year": 2003,
+        "creator": "하마사키 히로시",
+        "editorialIntro": "도시가 썩어 가는 속도와 인간의 몸이 기계가 되는 속도를 맞춘 작품.",
+        "description": "2003년 하마사키 히로시의 애니메이션로, 도시가 썩어 가는 속도와 인간의 몸이 기계가 되는 속도를 맞춘 작품.",
+        "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx26-ADSztyHBNO39.jpg",
+        "canonicalKey": "anime:텍스놀라이즈:2003",
+        "id": "catalog:anime:텍스놀라이즈:2003",
+        "editionVerified": false,
+        "source": "검수 카탈로그",
+        "similarity": 0.4883,
+        "sharedTags": [
+          "도시적 고독"
+        ],
+        "exploratory": false,
+        "reason": "〈리틀 포레스트〉과 〈텍스놀라이즈〉 사이의 새롭게 발견할 구체적인 지점은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+        "connectionBasis": "pending-reason",
+        "fromWorkId": "tmdb:movie:448491",
+        "mode": "deep",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:f48df408:d343fe30:51",
+        "reasonEvidence": {
+          "status": "needs-review",
+          "mode": "discovery",
+          "citations": []
+        },
+        "fromMediaType": "FILM"
+      },
+      {
+        "title": "고독한 군중",
+        "mediaType": "BOOK",
+        "year": 1950,
+        "creator": "데이비드 리스먼",
+        "aliases": [
+          "The Lonely Crowd"
+        ],
+        "posterUrl": "https://books.google.com/books/content?id=Dg7UDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+        "description": "데이비드 리스먼과 네이선 글레이저, 루얼 데니가 미국 사회의 변화와 타인의 기대에 민감해지는 성격을 분석한 책.",
+        "editorialIntro": "자기 안의 나침반이 남의 시선을 탐지하는 레이더로 바뀌는 순간을 읽는 작품.",
+        "evidenceUrl": "https://yalebooks.yale.edu/book/9780300174144/the-lonely-crowd/",
+        "edited": true,
+        "id": "catalog:book:고독한군중:series",
+        "editionVerified": true,
+        "source": "검수 카탈로그",
+        "similarity": 0.4776,
+        "sharedTags": [
+          "도시적 고독"
+        ],
+        "exploratory": false,
+        "reason": "〈리틀 포레스트〉과 〈고독한 군중〉 사이의 새롭게 발견할 구체적인 지점은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+        "connectionBasis": "pending-reason",
+        "fromWorkId": "tmdb:movie:448491",
+        "mode": "deep",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:92f0c3dd:d47ae575:56",
+        "reasonEvidence": {
+          "status": "needs-review",
+          "mode": "discovery",
+          "citations": []
+        },
+        "fromMediaType": "FILM"
+      }
+    ]
+  },
+  {
+    "source": {
+      "title": "월-E",
+      "mediaType": "FILM",
+      "year": 2008,
+      "creator": "앤드루 스탠턴",
+      "aliases": [
+        "WALL-E",
+        "월이"
+      ],
+      "editorialIntro": "지구의 쓰레기를 치우라는 명령을 받은 로봇이 버리기 아까운 것부터 골라 모으는 작품.",
+      "edited": true,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/skTzymk67FfQSfGvwp4JSAqje4Z.jpg",
+      "providerId": "tmdb:movie:10681",
+      "searchOnly": true,
+      "id": "catalog:film:월e:2008"
+    },
+    "mode": "visual",
+    "items": [
+      {
+        "title": "코코",
+        "mediaType": "FILM",
+        "year": 2017,
+        "creator": "리 언크리치",
+        "aliases": [],
+        "editorialIntro": "가족사진이 저승의 통행증인 날에 금지된 음악을 따라 집안의 과거로 건너가는 작품.",
+        "reviewStatus": "approved-3",
+        "edited": true,
+        "approvedEditorialIntro": "가족이 금지한 음악을 따라가다 가족의 오래된 사연에 귀를 기울이는 작품.",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/pQu93NuwR90AaCULzglVD5Ge4Ml.jpg",
+        "providerId": "tmdb:movie:354912",
+        "searchOnly": true,
+        "id": "tmdb:movie:354912",
+        "description": "가족사진이 저승의 통행증인 날에 금지된 음악을 따라 집안의 과거로 건너가는 작품.",
+        "source": "검수 카탈로그",
+        "editionVerified": false,
+        "similarity": 0.7871,
+        "sharedTags": [],
+        "exploratory": false,
+        "reason": "《월-E》가 트럭 안에 미리 매달아 둔 전구를 켜는 순간 기계의 생활 공간이 아늑한 만남의 장소가 됩니다. 《코코》 제작진은 멕시코에서 죽은 자의 날에 밝아진 묘지를 관찰하고 그곳의 축제 장식을 조명 설계에 반영했습니다. 광원이 장소에 원래 속해 있는 듯 보이는 연출로, 적막한 트럭과 묘지의 정서를 다르게 바꿉니다.",
+        "connectionBasis": "verified-pair",
+        "fromWorkId": "catalog:film:월e:2008",
+        "mode": "visual",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:6f55891f:f70fca77:177",
+        "reasonEvidence": {
+          "status": "source-checked",
+          "id": "8fe5f5b538f9e663c3cc",
+          "mode": "visual",
+          "receipt": "M-independent:8fe5f5b538f9e663c3cc",
+          "citations": [
+            {
+              "edition": "FILM|2008|월-E",
+              "source": "https://www.pixar.com/wall-e",
+              "label": "Pixar 공식 제작 기록",
+              "facet": "form",
+              "kind": "observed"
+            },
+            {
+              "edition": "FILM|2017|코코",
+              "source": "https://www.pixar.com/coco",
+              "label": "Pixar 공식 제작 기록",
+              "facet": "form",
+              "kind": "observed"
+            }
+          ]
+        },
+        "fromMediaType": "FILM"
+      },
+      {
+        "title": "그래비티",
+        "mediaType": "FILM",
+        "year": 2013,
+        "creator": "알폰소 쿠아론",
+        "aliases": [
+          "Gravity"
+        ],
+        "editorialIntro": "망원경을 고치러 간 우주에서 두 사람을 붙드는 건 서로의 목소리뿐인 작품.",
+        "edited": true,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/u8ffl7CRAS12KA8eQEtkLuHg8Fm.jpg",
+        "providerId": "tmdb:movie:49047",
+        "searchOnly": true,
+        "id": "tmdb:movie:49047",
+        "description": "망원경을 고치러 간 우주에서 두 사람을 붙드는 건 서로의 목소리뿐인 작품.",
+        "source": "검수 카탈로그",
+        "editionVerified": false,
+        "similarity": 0.7782,
+        "sharedTags": [
+          "종말과 재난"
+        ],
+        "exploratory": false,
+        "reason": "《월-E》의 우주를 떠다니는 인물은 배경의 별이 실제보다 카메라 가까이에 놓여 있기 때문에 별의 상대적인 움직임으로 이동을 읽을 수 있습니다. 《그래비티》는 반대로 디지털 우주 환경에 맞춘 빛을 거대한 LED 상자로 실제 배우에게 비춥니다. 둘 다 컴퓨터로 만든 우주에서 몸과 공간의 관계를 체감시키되, 한쪽은 배경의 거리, 다른 쪽은 몸에 닿는 빛을 조절하는 차이가 있습니다.",
+        "connectionBasis": "verified-pair",
+        "fromWorkId": "catalog:film:월e:2008",
+        "mode": "visual",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:77d79245:e88a90dd:211",
+        "reasonEvidence": {
+          "status": "source-checked",
+          "id": "9b6adbb4dbacc05f707b",
+          "mode": "visual",
+          "receipt": "M-independent:9b6adbb4dbacc05f707b",
+          "citations": [
+            {
+              "edition": "FILM|2008|월-E",
+              "source": "https://www.pixar.com/wall-e",
+              "label": "Pixar 공식 제작 기록",
+              "facet": "form",
+              "kind": "observed"
+            },
+            {
+              "edition": "FILM|2013|그래비티",
+              "source": "https://theasc.com/post/parallax-view/emmanuel-lubezki-ponders-virtual-cinematography/",
+              "label": "촬영감독 에마누엘 루베스키 ASC 인터뷰",
+              "facet": "form",
+              "kind": "observed"
+            }
+          ]
+        },
+        "fromMediaType": "FILM"
+      },
+      {
+        "id": "fallback:book:klara-and-the-sun",
+        "title": "클라라와 태양",
+        "creator": "가즈오 이시구로",
+        "year": 2021,
+        "mediaType": "BOOK",
+        "posterUrl": "https://books.google.com/books/content?id=SFgmEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+        "description": "인공지능의 시선으로 사랑과 기억, 인간다움의 경계를 바라보는 소설",
+        "editorialIntro": "햇빛으로 움직이는 로봇이 햇빛으로 사람도 살릴 수 있다고 믿는 작품.",
+        "tags": [
+          "기술",
+          "기억",
+          "윤리"
+        ],
+        "source": "Taste Constellation",
+        "quote": null,
+        "type": "BOOK",
+        "reviewedPosterUrl": "https://books.google.com/books/content?id=SFgmEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+        "canonicalKey": "book:클라라와태양:2021",
+        "similarity": 0.772,
+        "sharedTags": [
+          "인간과 비인간"
+        ],
+        "exploratory": false,
+        "reason": "〈월-E〉과 〈클라라와 태양〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+        "connectionBasis": "pending-reason",
+        "fromWorkId": "catalog:film:월e:2008",
+        "mode": "visual",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:ba9d6993:a60389cb:71",
+        "reasonEvidence": {
+          "status": "needs-review",
+          "mode": "visual",
+          "citations": []
+        },
+        "fromMediaType": "FILM"
+      }
+    ]
+  },
+  {
+    "source": {
+      "title": "월-E",
+      "mediaType": "FILM",
+      "year": 2008,
+      "creator": "앤드루 스탠턴",
+      "aliases": [
+        "WALL-E",
+        "월이"
+      ],
+      "editorialIntro": "지구의 쓰레기를 치우라는 명령을 받은 로봇이 버리기 아까운 것부터 골라 모으는 작품.",
+      "edited": true,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/skTzymk67FfQSfGvwp4JSAqje4Z.jpg",
+      "providerId": "tmdb:movie:10681",
+      "searchOnly": true,
+      "id": "catalog:film:월e:2008"
+    },
+    "mode": "story",
+    "items": [
+      {
+        "title": "눈먼 자들의 도시",
+        "mediaType": "BOOK",
+        "year": 1995,
+        "creator": "주제 사라마구",
+        "editorialIntro": "모두가 눈을 잃자 비로소 사회가 무엇을 보고도 외면했는지 드러나는 작품.",
+        "description": "1995년 주제 사라마구의 책으로, 모두가 눈을 잃자 비로소 사회가 무엇을 보고도 외면했는지 드러나는 작품.",
+        "posterUrl": "https://books.google.com/books/content?id=5iHEAwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+        "canonicalKey": "book:눈먼자들의도시:1995",
+        "providerId": "googlebooks:5iHEAwAAQBAJ",
+        "recognition": [
+          {
+            "kind": "selection",
+            "label": "노르웨이 북클럽 세계문학 100선",
+            "url": "https://www.theguardian.com/world/2002/may/08/books.booksnews"
+          }
+        ],
+        "id": "catalog:book:눈먼자들의도시:series",
+        "editionVerified": true,
+        "source": "검수 카탈로그",
+        "type": "BOOK",
+        "reviewedPosterUrl": "https://books.google.com/books/content?id=5iHEAwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+        "similarity": 0.3869,
+        "sharedTags": [
+          "종말과 재난"
+        ],
+        "exploratory": false,
+        "reason": "〈월-E〉과 〈눈먼 자들의 도시〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+        "connectionBasis": "pending-reason",
+        "fromWorkId": "catalog:film:월e:2008",
+        "mode": "story",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:b6d77746:6d6cdf2e:63",
+        "reasonEvidence": {
+          "status": "needs-review",
+          "mode": "story",
+          "citations": []
+        },
+        "fromMediaType": "FILM"
+      },
+      {
+        "id": "fallback:anime:gunbuster",
+        "externalId": "949",
+        "title": "건버스터",
+        "originalTitle": "Top wo Nerae! GunBuster",
+        "creator": "안노 히데아키",
+        "year": 1988,
+        "mediaType": "ANIME",
+        "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx949-LDCFxDufSwTQ.png",
+        "description": "성장과 희생, 시간의 단절을 거대한 우주 서사에 담은 애니메이션",
+        "editorialIntro": "조종석의 시계와 지구의 달력이 서로 다른 속도로 전쟁을 치르는 작품.",
+        "tags": [
+          "성장",
+          "상실",
+          "연결"
+        ],
+        "source": "Taste Constellation",
+        "quote": null,
+        "type": "ANIME",
+        "reviewedPosterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx949-LDCFxDufSwTQ.png",
+        "canonicalKey": "anime:건버스터:1988",
+        "similarity": 0.6168,
+        "sharedTags": [
+          "종말과 재난"
+        ],
+        "exploratory": false,
+        "reason": "인류가 버리고 간 지구에서 월이는 영화를 함께 볼 짝을 기다린다. 노리코는 자기가 돌아갈 날을 지워 가며 지구의 내일을 번다.",
+        "connectionBasis": "bilateral-observation-hypothesis",
+        "fromWorkId": "catalog:film:월e:2008",
+        "mode": "story",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:7611991f:f496937:70",
+        "reasonEvidence": {
+          "status": "editorial-hypothesis",
+          "mode": "story",
+          "citations": [],
+          "legacyBasis": "parallel",
+          "modeFitUnverified": true
+        },
+        "fromMediaType": "FILM"
+      },
+      {
+        "title": "프랑켄슈타인",
+        "mediaType": "BOOK",
+        "year": 1818,
+        "creator": "메리 셸리",
+        "editorialIntro": "생명을 만든 사람이 아버지가 되는 책임만은 버리고 도망치는 작품.",
+        "description": "1818년 메리 셸리의 책으로, 생명을 만든 사람이 아버지가 되는 책임만은 버리고 도망치는 작품.",
+        "posterUrl": "https://covers.openlibrary.org/b/id/15266215-L.jpg",
+        "canonicalKey": "book:프랑켄슈타인:1818",
+        "providerId": "openlibrary:/works/OL26860869W",
+        "recognition": [
+          {
+            "kind": "selection",
+            "label": "WorldCat Library 100",
+            "url": "https://www.oclc.org/en/worldcat/library100.html"
+          }
+        ],
+        "id": "catalog:book:프랑켄슈타인:series",
+        "editionVerified": true,
+        "source": "검수 카탈로그",
+        "type": "BOOK",
+        "reviewedPosterUrl": "https://covers.openlibrary.org/b/id/15266215-L.jpg",
+        "similarity": 0.33,
+        "sharedTags": [
+          "인간과 비인간"
+        ],
+        "exploratory": false,
+        "reason": "청소 로봇 월이는 버리라는 물건 중에서 소장품부터 골라낸다. 빅터가 조립한 몸은 설계에 없던 외로움을 호소한다.",
+        "connectionBasis": "bilateral-observation-hypothesis",
+        "fromWorkId": "catalog:film:월e:2008",
+        "mode": "story",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:310c9b41:e3944419:62",
+        "reasonEvidence": {
+          "status": "editorial-hypothesis",
+          "mode": "story",
+          "citations": [],
+          "legacyBasis": "parallel",
+          "modeFitUnverified": true
+        },
+        "fromMediaType": "FILM"
+      }
+    ]
+  },
+  {
+    "source": {
+      "title": "월-E",
+      "mediaType": "FILM",
+      "year": 2008,
+      "creator": "앤드루 스탠턴",
+      "aliases": [
+        "WALL-E",
+        "월이"
+      ],
+      "editorialIntro": "지구의 쓰레기를 치우라는 명령을 받은 로봇이 버리기 아까운 것부터 골라 모으는 작품.",
+      "edited": true,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/skTzymk67FfQSfGvwp4JSAqje4Z.jpg",
+      "providerId": "tmdb:movie:10681",
+      "searchOnly": true,
+      "id": "catalog:film:월e:2008"
+    },
+    "mode": "mood",
+    "items": [
+      {
+        "title": "SIGNALIS",
+        "mediaType": "GAME",
+        "year": 2022,
+        "creator": "rose-engine",
+        "id": "static:game:SIGNALIS",
+        "posterUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1262350/library_600x900.jpg",
+        "description": "복제인간 엘스터가 기억이 뒤엉키는 폐허에서 사라진 사람과 자신이 한 약속을 찾아가는 서바이벌 호러.",
+        "editorialIntro": "기억이 녹아내리는 몸으로 약속 하나만은 끝까지 지키려는 작품.",
+        "tags": [
+          "기억",
+          "정체성",
+          "상실",
+          "신체"
+        ],
+        "countries": [
+          "독일"
+        ],
+        "source": "검수 카탈로그",
+        "evidenceUrl": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+        "recognition": [
+          {
+            "kind": "award",
+            "label": "독일 게임상 · 신인 데뷔상",
+            "url": "https://deutscher-computerspielpreis.de/strahlende-gewinnerinnen-und-gewinner-beim-deutschen-computerspielpreis-2023-13413/"
+          },
+          {
+            "kind": "award",
+            "label": "독일 게임상 · 오디오 디자인상",
+            "url": "https://deutscher-computerspielpreis.de/strahlende-gewinnerinnen-und-gewinner-beim-deutschen-computerspielpreis-2023-13413/"
+          }
+        ],
+        "editionVerified": false,
+        "similarity": 0.6567,
+        "sharedTags": [
+          "인간과 비인간"
+        ],
+        "exploratory": false,
+        "reason": "월 E와 엘스터는 버려진 일터에서 명령에 없던 한 사람을 발견하고 그때부터 이동 경로를 바꾼다.",
+        "connectionBasis": "editorial-pair-hypothesis",
+        "fromWorkId": "catalog:film:월e:2008",
+        "mode": "mood",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:bf92b6fe:66264186:53",
+        "reasonEvidence": {
+          "status": "editorial-hypothesis",
+          "mode": "mood",
+          "citations": [],
+          "legacyBasis": "pair",
+          "modeFitUnverified": true
+        },
+        "fromMediaType": "FILM"
+      },
+      {
+        "title": "로드",
+        "mediaType": "BOOK",
+        "year": 2006,
+        "creator": "코맥 매카시",
+        "editorialIntro": "세상이 재가 된 뒤에도 아버지와 아들이 불씨 하나를 사람답게 지키는 작품.",
+        "description": "2006년 코맥 매카시의 책으로, 세상이 재가 된 뒤에도 아버지와 아들이 불씨 하나를 사람답게 지키는 작품.",
+        "posterUrl": "https://covers.openlibrary.org/b/id/198120-L.jpg",
+        "canonicalKey": "book:로드:2006",
+        "providerId": "openlibrary:/works/OL40873W",
+        "id": "catalog:book:로드:series",
+        "editionVerified": true,
+        "source": "검수 카탈로그",
+        "similarity": 0.5895,
+        "sharedTags": [
+          "종말과 재난"
+        ],
+        "exploratory": false,
+        "reason": "〈월-E〉과 〈로드〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+        "connectionBasis": "pending-reason",
+        "fromWorkId": "catalog:film:월e:2008",
+        "mode": "mood",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:8ee48a12:441d11ea:82",
+        "reasonEvidence": {
+          "status": "needs-review",
+          "mode": "mood",
+          "citations": []
+        },
+        "fromMediaType": "FILM"
+      },
+      {
+        "title": "진격의 거인",
+        "mediaType": "ANIME",
+        "year": 2013,
+        "creator": "아라키 테츠로",
+        "editorialIntro": "벽 밖의 적을 쫓던 소년이 자유라는 말 안에 더 큰 벽을 발견하는 작품.",
+        "description": "2013년 아라키 테츠로의 애니메이션로, 벽 밖의 적을 쫓던 소년이 자유라는 말 안에 더 큰 벽을 발견하는 작품.",
+        "posterUrl": "https://image.tmdb.org/t/p/original/kTYFXRdvo7GZWULKjeD4YZ929NC.jpg",
+        "canonicalKey": "anime:진격의거인:2013",
+        "id": "catalog:anime:진격의거인:2013",
+        "editionVerified": false,
+        "source": "검수 카탈로그",
+        "similarity": 0.3704,
+        "sharedTags": [
+          "종말과 재난"
+        ],
+        "exploratory": false,
+        "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈월-E〉 해석 단서: 홀로 쓰던 트럭에 이브가 들어오자 월-E가 크리스마스 전구를 켠다. 폐품 사이에 둘만의 온기가 생긴다.\n〈진격의 거인〉 해석 단서: 언제나 안전의 기준이던 벽이 상대의 크기를 가늠하는 자가 되는 순간, 안도감은 공포로 뒤집힌다.",
+        "connectionBasis": "facet-leads",
+        "fromWorkId": "catalog:film:월e:2008",
+        "mode": "mood",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:7c2e204b:d32f52e3:60",
+        "reasonEvidence": {
+          "status": "facet-leads",
+          "mode": "mood",
+          "citations": [
+            {
+              "edition": "FILM|2008|월-E",
+              "source": "https://www.pixar.com/wall-e",
+              "label": "Pixar Animation Studios · 제작진 인물/세계 자료",
+              "facet": "mood",
+              "kind": "inference"
+            },
+            {
+              "edition": "ANIME|2013|진격의 거인",
+              "source": "https://www.witstudio.co.jp/works/shingeki",
+              "label": "WIT STUDIO · 2013년 TV판 작품 기록",
+              "facet": "mood",
+              "kind": "inference"
+            }
+          ]
+        },
+        "fromMediaType": "FILM"
+      }
+    ]
+  },
+  {
+    "source": {
+      "title": "월-E",
+      "mediaType": "FILM",
+      "year": 2008,
+      "creator": "앤드루 스탠턴",
+      "aliases": [
+        "WALL-E",
+        "월이"
+      ],
+      "editorialIntro": "지구의 쓰레기를 치우라는 명령을 받은 로봇이 버리기 아까운 것부터 골라 모으는 작품.",
+      "edited": true,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/skTzymk67FfQSfGvwp4JSAqje4Z.jpg",
+      "providerId": "tmdb:movie:10681",
+      "searchOnly": true,
+      "id": "catalog:film:월e:2008"
+    },
+    "mode": "idea",
+    "items": [
+      {
+        "id": "fallback:anime:ghost-in-the-shell",
+        "externalId": "43",
+        "title": "공각기동대",
+        "originalTitle": "GHOST IN THE SHELL: Koukaku Kidoutai",
+        "creator": "오시이 마모루",
+        "year": 1995,
+        "mediaType": "ANIME",
+        "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx43-Y6EjeEMM14dj.png",
+        "description": "기계화된 신체와 기억 속에서 인간 정체성과 윤리의 경계를 묻는 애니메이션",
+        "editorialIntro": "몸을 부품처럼 갈아 끼우는 세상에서 영혼만 주소 불명으로 남는 작품.",
+        "tags": [
+          "기술",
+          "정체성",
+          "윤리"
+        ],
+        "source": "Taste Constellation",
+        "quote": null,
+        "type": "ANIME",
+        "reviewedPosterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx43-Y6EjeEMM14dj.png",
+        "canonicalKey": "anime:공각기동대:1995",
+        "evidenceUrl": "https://anilist.co/anime/43/",
+        "similarity": 0.6521,
+        "sharedTags": [
+          "인간과 비인간"
+        ],
+        "exploratory": false,
+        "reason": "청소 로봇 월이는 버리라는 물건 중에서 소장품부터 골라낸다. 정보 수집용 프로그램이 국가에 정보를 주기는커녕 망명을 신청한다.",
+        "connectionBasis": "bilateral-observation-hypothesis",
+        "fromWorkId": "catalog:film:월e:2008",
+        "mode": "idea",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:fa0b9dea:49905822:70",
+        "reasonEvidence": {
+          "status": "editorial-hypothesis",
+          "mode": "idea",
+          "citations": [],
+          "legacyBasis": "parallel",
+          "modeFitUnverified": true
+        },
+        "fromMediaType": "FILM"
+      },
+      {
+        "id": "fallback:book:childhoods-end",
+        "title": "유년기의 끝",
+        "creator": "아서 C. 클라크",
+        "year": 1953,
+        "mediaType": "BOOK",
+        "posterUrl": "https://books.google.com/books/content?id=uQKKDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+        "description": "인류의 성장과 종말, 초월의 대가를 묻는 과학소설",
+        "editorialIntro": "인류를 지켜 준다는 외계인들이 정작 자기 얼굴은 보여 주지 않는 작품.",
+        "tags": [
+          "성장",
+          "종말",
+          "초월"
+        ],
+        "source": "Taste Constellation",
+        "quote": null,
+        "type": "BOOK",
+        "reviewedPosterUrl": "https://books.google.com/books/content?id=uQKKDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+        "canonicalKey": "book:유년기의끝:1953",
+        "similarity": 0.33,
+        "sharedTags": [
+          "종말과 재난"
+        ],
+        "exploratory": false,
+        "reason": "인류가 버리고 간 지구에서 월이는 영화를 함께 볼 짝을 기다린다. 지구에 평화가 찾아오자 부모들은 처음으로 아이들과 같은 미래를 꿈꿀 수 없게 된다.",
+        "connectionBasis": "bilateral-observation-hypothesis",
+        "fromWorkId": "catalog:film:월e:2008",
+        "mode": "idea",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:35befaf5:86053f9d:83",
+        "reasonEvidence": {
+          "status": "editorial-hypothesis",
+          "mode": "idea",
+          "citations": [],
+          "legacyBasis": "parallel",
+          "modeFitUnverified": true
+        },
+        "fromMediaType": "FILM"
+      },
+      {
+        "title": "오징어 게임",
+        "mediaType": "TV",
+        "year": 2021,
+        "creator": "황동혁",
+        "externalId": "93405",
+        "id": "tmdb:tv:93405",
+        "posterUrl": "https://image.tmdb.org/t/p/w780/yACIAqAkSLkX4coHafpyLWAtQjw.jpg",
+        "editorialIntro": "어릴 적 놀이터에선 탈락하면 집에 갈 수 있었던 작품.",
+        "edited": true,
+        "description": "빚에 몰린 참가자들이 거액의 상금을 걸고 어린 시절의 놀이를 다시 시작한다.",
+        "evidenceUrl": "https://www.netflix.com/title/81040344",
+        "aliases": [
+          "Squid Game"
+        ],
+        "editionVerified": false,
+        "source": "검수 카탈로그",
+        "similarity": 0.32,
+        "sharedTags": [
+          "종말과 재난"
+        ],
+        "exploratory": false,
+        "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈월-E〉 해석 단서: 원래의 일을 벗어나 이브를 좇는 월-E와 명령을 끝까지 실행하려는 자동항법장치 중 누가 더 책임 있게 행동할까?\n〈오징어 게임〉 해석 단서: 참가자들은 투표로 퇴장할 수 있지만 바깥에서는 경제적 곤경을 마주한다. 생존 자원이 부족한 상황에서 이 선택은 얼마나 자유로운가?",
+        "connectionBasis": "facet-leads",
+        "fromWorkId": "catalog:film:월e:2008",
+        "mode": "idea",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:fc915659:ee26be91:59",
+        "reasonEvidence": {
+          "status": "facet-leads",
+          "mode": "idea",
+          "citations": [
+            {
+              "edition": "FILM|2008|월-E",
+              "source": "https://www.pixar.com/wall-e",
+              "label": "Pixar Animation Studios · 제작진 인물/세계 자료",
+              "facet": "idea",
+              "kind": "inference"
+            },
+            {
+              "edition": "TV|2021|오징어 게임",
+              "source": "https://www.netflix.com/title/81040344",
+              "label": "Netflix 1시즌 회차 소개",
+              "facet": "idea",
+              "kind": "inference"
+            }
+          ]
+        },
+        "fromMediaType": "FILM"
+      }
+    ]
+  },
+  {
+    "source": {
+      "title": "월-E",
+      "mediaType": "FILM",
+      "year": 2008,
+      "creator": "앤드루 스탠턴",
+      "aliases": [
+        "WALL-E",
+        "월이"
+      ],
+      "editorialIntro": "지구의 쓰레기를 치우라는 명령을 받은 로봇이 버리기 아까운 것부터 골라 모으는 작품.",
+      "edited": true,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/skTzymk67FfQSfGvwp4JSAqje4Z.jpg",
+      "providerId": "tmdb:movie:10681",
+      "searchOnly": true,
+      "id": "catalog:film:월e:2008"
+    },
+    "mode": "deep",
+    "items": [
+      {
+        "title": "플루토",
+        "mediaType": "ANIME",
+        "year": 2023,
+        "creator": "카와구치 토시오",
+        "editorialIntro": "로봇의 죽음을 조사하는 형사가 자기 안에도 살의를 품을 자리가 있는지 의심하는 작품.",
+        "description": "2023년 카와구치 토시오의 애니메이션로, 로봇 연쇄 살인 사건을 따라가며 증오가 인간만의 특권인지 묻는 작품.",
+        "posterUrl": "https://image.tmdb.org/t/p/original/slKxVp3rGwUFQNglVi5oKx6ICjg.jpg",
+        "canonicalKey": "anime:플루토:2023",
+        "edited": true,
+        "id": "catalog:anime:플루토:2023",
+        "editionVerified": false,
+        "source": "검수 카탈로그",
+        "similarity": 0.4826,
+        "sharedTags": [
+          "인간과 비인간"
+        ],
+        "exploratory": false,
+        "reason": "청소 로봇 월이는 버리라는 물건 중에서 소장품부터 골라낸다. 게지히트는 범인의 동기를 추적하다 자기 안에도 낯선 슬픔이 있음을 감지한다.",
+        "connectionBasis": "bilateral-observation-hypothesis",
+        "fromWorkId": "catalog:film:월e:2008",
+        "mode": "deep",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:12d232ac:a9dd6ab4:76",
+        "reasonEvidence": {
+          "status": "editorial-hypothesis",
+          "mode": "deep",
+          "citations": [],
+          "legacyBasis": "parallel",
+          "modeFitUnverified": true
+        },
+        "fromMediaType": "FILM"
+      },
+      {
+        "title": "신세기 에반게리온",
+        "mediaType": "ANIME",
+        "year": 1995,
+        "aliases": [
+          "에반게리온",
+          "Neon Genesis Evangelion",
+          "新世紀エヴァンゲリオン"
+        ],
+        "creator": "안노 히데아키",
+        "editorialIntro": "고슴도치의 딜레마를 세계의 종말까지 밀어붙인 작품.",
+        "description": "1995년 안노 히데아키의 애니메이션로, 고슴도치의 딜레마를 세계의 종말까지 밀어붙인 작품.",
+        "posterUrl": "https://image.tmdb.org/t/p/original/k3NQ7gVfnNPWbdCgg0x0Tv8CNNN.jpg",
+        "canonicalKey": "anime:신세기에반게리온:1995",
+        "id": "catalog:anime:신세기에반게리온:1995",
+        "editionVerified": false,
+        "source": "검수 카탈로그",
+        "similarity": 0.33,
+        "sharedTags": [
+          "종말과 재난"
+        ],
+        "exploratory": false,
+        "reason": "인류가 버리고 간 지구에서 월이는 영화를 함께 볼 짝을 기다린다. 어른들이 짜 놓은 인류 구원 계획은 아버지에게 상처받은 중학생의 대답을 기다린다.",
+        "connectionBasis": "bilateral-observation-hypothesis",
+        "fromWorkId": "catalog:film:월e:2008",
+        "mode": "deep",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:feeb8fc1:a2dce789:82",
+        "reasonEvidence": {
+          "status": "editorial-hypothesis",
+          "mode": "deep",
+          "citations": [],
+          "legacyBasis": "parallel",
+          "modeFitUnverified": true
+        },
+        "fromMediaType": "FILM"
+      },
+      {
+        "title": "바람계곡의 나우시카",
+        "mediaType": "MANGA",
+        "year": 1982,
+        "creator": "미야자키 하야오",
+        "editorialIntro": "사람을 죽인다고 믿어 온 숲의 흙을 소녀가 조심스레 퍼다 들여다보는 작품.",
+        "description": "1982년 미야자키 하야오의 만화로, 멸망한 세계의 독 숲을 적이 아니라 상처를 씻는 생명으로 읽어 내는 작품.",
+        "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30651-xLufeLnDPqpn.jpg",
+        "canonicalKey": "manga:바람계곡의나우시카:series",
+        "providerId": "anilist:30651",
+        "edited": true,
+        "id": "catalog:manga:바람계곡의나우시카:series",
+        "editionVerified": false,
+        "source": "검수 카탈로그",
+        "similarity": 0.32,
+        "sharedTags": [
+          "종말과 재난"
+        ],
+        "exploratory": false,
+        "reason": "연결 적합성은 미검증이에요. 기존 매체를 건너 잇는 구조 출처 조사에서 찾은 비교용 단서입니다.\n〈월-E〉 지구에서 쓰레기를 정리하던 월-E는 이브가 조사 결과를 전하러 우주로 떠나자 그녀를 뒤쫓는다.\n〈바람계곡의 나우시카〉 나우시카는 거대 곤충 오무와 교감하며 남쪽 숲에 대한 긴급한 경고를 이해하려 하고 자원을 두고 다투는 제국 사이의 평화를 추구한다.",
+        "connectionBasis": "facet-leads",
+        "fromWorkId": "catalog:film:월e:2008",
+        "mode": "deep",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:c13db26b:489ebcd3:63",
+        "reasonEvidence": {
+          "status": "facet-leads",
+          "mode": "deep",
+          "citations": [
+            {
+              "edition": "FILM|2008|월-E",
+              "source": "https://www.pixar.com/wall-e",
+              "label": "Pixar Animation Studios · 제작진 인물/세계 자료",
+              "facet": "story",
+              "kind": "observed"
+            },
+            {
+              "edition": "MANGA|1982|바람계곡의 나우시카",
+              "source": "https://www.viz.com/manga-books/manga/nausicaa-of-the-valley-of-the-wind-volume-2-0/product/177",
+              "label": "공식 출판사·배급사·제작사 작품 안내",
+              "facet": "story",
+              "kind": "observed"
+            }
+          ]
+        },
+        "fromMediaType": "FILM"
+      }
+    ]
+  },
+  {
+    "source": {
+      "title": "월-E",
+      "mediaType": "FILM",
+      "year": 2008,
+      "creator": "앤드루 스탠턴",
+      "aliases": [
+        "WALL-E",
+        "월이"
+      ],
+      "editorialIntro": "지구의 쓰레기를 치우라는 명령을 받은 로봇이 버리기 아까운 것부터 골라 모으는 작품.",
+      "edited": true,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/skTzymk67FfQSfGvwp4JSAqje4Z.jpg",
+      "providerId": "tmdb:movie:10681",
+      "searchOnly": true,
+      "id": "catalog:film:월e:2008"
+    },
+    "mode": "discovery",
+    "items": [
+      {
+        "id": "fallback:book:never-let-me-go",
+        "title": "나를 보내지 마",
+        "creator": "가즈오 이시구로",
+        "year": 2005,
+        "mediaType": "BOOK",
+        "posterUrl": "https://books.google.com/books/content?id=CAFDEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+        "description": "복제된 아이들의 성장과 사랑을 통해 존재와 죽음, 운명과 선택을 묻는 소설",
+        "editorialIntro": "빌려 쓴 인생에서도 사랑만큼은 자기 것이 될 수 있는지 묻는 작품.",
+        "tags": [
+          "성장",
+          "사랑",
+          "존재",
+          "운명"
+        ],
+        "source": "Taste Constellation",
+        "type": "BOOK",
+        "reviewedPosterUrl": "https://books.google.com/books/content?id=CAFDEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+        "canonicalKey": "book:나를보내지마:2005",
+        "similarity": 0.7714,
+        "sharedTags": [
+          "인간과 비인간"
+        ],
+        "exploratory": false,
+        "reason": "청소 로봇 월이는 버리라는 물건 중에서 소장품부터 골라낸다. 헤일셤에서는 남의 몸을 살리도록 길러진 아이들이 제 마음을 그림으로 남긴다.",
+        "connectionBasis": "bilateral-observation-hypothesis",
+        "fromWorkId": "catalog:film:월e:2008",
+        "mode": "deep",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:2e620574:e6528fac:76",
+        "reasonEvidence": {
+          "status": "editorial-hypothesis",
+          "mode": "discovery",
+          "citations": [],
+          "legacyBasis": "parallel",
+          "modeFitUnverified": true
+        },
+        "fromMediaType": "FILM"
+      },
+      {
+        "title": "서니 보이",
+        "mediaType": "ANIME",
+        "year": 2021,
+        "creator": "나츠메 신고",
+        "editorialIntro": "학교째 다른 차원에 표류한 아이들이 규칙 없는 세계에서 자기 규칙을 고르는 작품.",
+        "description": "2021년 나츠메 신고의 애니메이션로, 학교째 다른 차원에 표류한 아이들이 규칙 없는 세계에서 자기 규칙을 고르는 작품.",
+        "posterUrl": "https://image.tmdb.org/t/p/original/ukteW4H2dfPqDHU8tEcaC7g1pnv.jpg",
+        "canonicalKey": "anime:서니보이:2021",
+        "id": "catalog:anime:서니보이:2021",
+        "editionVerified": false,
+        "source": "검수 카탈로그",
+        "similarity": 0.5562,
+        "sharedTags": [
+          "종말과 재난"
+        ],
+        "exploratory": false,
+        "reason": "연결 적합성은 미검증이에요. 기존 새롭게 발견할 구체적인 지점 출처 조사에서 찾은 비교용 단서입니다.\n〈월-E〉 지구에서 쓰레기를 정리하던 월-E는 이브가 조사 결과를 전하러 우주로 떠나자 그녀를 뒤쫓는다.\n〈서니 보이〉 나가라의 학교가 다른 차원으로 이동하자 학생들은 낯선 세계에서 살아갈 방법을 찾아야 한다.",
+        "connectionBasis": "facet-leads",
+        "fromWorkId": "catalog:film:월e:2008",
+        "mode": "deep",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:eda1a25d:d21f8775:61",
+        "reasonEvidence": {
+          "status": "facet-leads",
+          "mode": "discovery",
+          "citations": [
+            {
+              "edition": "FILM|2008|월-E",
+              "source": "https://www.pixar.com/wall-e",
+              "label": "Pixar Animation Studios · 제작진 인물/세계 자료",
+              "facet": "story",
+              "kind": "observed"
+            },
+            {
+              "edition": "ANIME|2021|서니 보이",
+              "source": "https://www.crunchyroll.com/series/G4PH0WZDD/sonny-boy",
+              "label": "공식 출판사·배급사·제작사 작품 안내",
+              "facet": "story",
+              "kind": "observed"
+            }
+          ]
+        },
+        "fromMediaType": "FILM"
+      },
+      {
+        "title": "마법소녀 마도카 마기카",
+        "mediaType": "ANIME",
+        "year": 2011,
+        "creator": "신보 아키유키",
+        "editorialIntro": "소원을 이루는 계약서의 뒷면에 절망의 이자가 적혀 있는 작품.",
+        "description": "2011년 신보 아키유키의 애니메이션로, 소원을 이루는 계약서의 뒷면에 절망의 이자가 적혀 있는 작품.",
+        "posterUrl": "https://image.tmdb.org/t/p/original/fEFnb9VKG6JNKi6G8xqRdu7HhPw.jpg",
+        "canonicalKey": "anime:마법소녀마도카마기카:2011",
+        "id": "catalog:anime:마법소녀마도카마기카:2011",
+        "editionVerified": false,
+        "source": "검수 카탈로그",
+        "similarity": 0.538,
+        "sharedTags": [
+          "종말과 재난"
+        ],
+        "exploratory": false,
+        "reason": "인류가 버리고 간 지구에서 월이는 영화를 함께 볼 짝을 기다린다. 도시를 한입에 삼킬 마녀 앞에서 호무라는 한 아이와의 약속을 지키려 한다.",
+        "connectionBasis": "bilateral-observation-hypothesis",
+        "fromWorkId": "catalog:film:월e:2008",
+        "mode": "deep",
+        "feedback": 0,
+        "persisted": false,
+        "personalization": 0,
+        "reasonToken": "rk1:f62ad03a:c9891032:78",
+        "reasonEvidence": {
+          "status": "editorial-hypothesis",
+          "mode": "discovery",
+          "citations": [],
+          "legacyBasis": "parallel",
+          "modeFitUnverified": true
+        },
+        "fromMediaType": "FILM"
+      }
+    ]
+  }
+]

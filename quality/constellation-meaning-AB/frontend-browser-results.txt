@@ -1,0 +1,16 @@
+  ✓   1 [desktop-chromium] › tests/e2e/archive-meaning-ab.spec.mjs:18:1 › guest saved exact pairs, 0/1/4, source disclosure, stale association response and reload (7.2s)
+  ✘   2 [desktop-chromium] › tests/e2e/archive-meaning-ab.spec.mjs:32:1 › synthetic account authenticates through actual handlers; saved graph shows checked vs unverified details, switches owner safely (2.5s)
+  ✓   3 [desktop-chromium] › tests/e2e/archive-meaning-ab.spec.mjs:45:1 › stale guest response cannot repaint removed work; unavailable state preserves saved list and can retry (4.3s)
+  ✓   4 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:38:1 › guest actual search, keyboard add, 1/3/5 trial signals, persistence, exact edition list and clear (16.4s)
+  ✓   5 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:64:1 › browser-local updates sync across tabs, but a fresh browser context has no guest taste (3.6s)
+  ✓   6 [mobile-chromium] › tests/e2e/archive-meaning-ab.spec.mjs:18:1 › guest saved exact pairs, 0/1/4, source disclosure, stale association response and reload (5.4s)
+  ✘   7 [mobile-chromium] › tests/e2e/archive-meaning-ab.spec.mjs:32:1 › synthetic account authenticates through actual handlers; saved graph shows checked vs unverified details, switches owner safely (2.2s)
+  ✓   8 [mobile-chromium] › tests/e2e/archive-meaning-ab.spec.mjs:45:1 › stale guest response cannot repaint removed work; unavailable state preserves saved list and can retry (4.9s)
+  ✓   9 [mobile-chromium] › tests/e2e/guest-trial.spec.mjs:38:1 › guest actual search, keyboard add, 1/3/5 trial signals, persistence, exact edition list and clear (6.4s)
+  ✓  10 [mobile-chromium] › tests/e2e/guest-trial.spec.mjs:64:1 › browser-local updates sync across tabs, but a fresh browser context has no guest taste (3.8s)
+  2 failed
+  8 passed (1.1m)
+--- Exact selector corrected, both affected tests rerun, final build ---
+  ✓  1 [desktop-chromium] › tests/e2e/archive-meaning-ab.spec.mjs:32:1 › synthetic account authenticates through actual handlers; saved graph shows checked vs unverified details, switches owner safely (4.4s)
+  ✓  2 [mobile-chromium] › tests/e2e/archive-meaning-ab.spec.mjs:32:1 › synthetic account authenticates through actual handlers; saved graph shows checked vs unverified details, switches owner safely (4.8s)
+  2 passed (17.0s)

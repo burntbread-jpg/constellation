@@ -1,0 +1,76 @@
+{
+  "baseServer": "7e39126e5cf0ea23297e25108dd3d3d93380c9f3747b3ea454cff01346e3f609",
+  "candidateServer": "1272bc75cf051ef443c82a6b6868eed1f829d6fe0cf27713072d8838d1f63176",
+  "originalMissing": 352,
+  "originalServed": 204,
+  "canonicalNew": 204,
+  "exactSearchServed": 247,
+  "originalWAlreadyServedWithSearchId": 2,
+  "prior204PayloadIdentical": 204,
+  "previewDecksIdentical": 3336,
+  "statusCounts": {
+    "newly-served": 246,
+    "legacy-not-served": 10,
+    "research-or-audit-hold": 79,
+    "identity-conflict": 3,
+    "policy-hold": 7,
+    "admitted-not-displayed": 5,
+    "identity-unresolved": 1,
+    "already-served-with-exact-search-id": 1
+  },
+  "newEvidenceAdmitted": 209,
+  "totalCanonicalCards": 10007,
+  "totalCanonicalChecked": 456,
+  "totalExactSearchCards": 10007,
+  "totalExactSearchChecked": 500,
+  "averageUniqueCanonical": 17.944244604316548,
+  "averageUniqueExactSearch": 17.947841726618705,
+  "discoveryNoNewCanonical": 4,
+  "discoveryNoNewExactSearch": 4,
+  "repeatReasonCanonical": 0,
+  "repeatReasonExactSearch": 0,
+  "byCohort": {
+    "A": {
+      "assigned": 45,
+      "strict": 40,
+      "admitted": 38,
+      "actualDisplayed": 37
+    },
+    "B": {
+      "assigned": 45,
+      "strict": 33,
+      "admitted": 32,
+      "actualDisplayed": 31
+    },
+    "C": {
+      "assigned": 45,
+      "strict": 24,
+      "admitted": 24,
+      "actualDisplayed": 23
+    },
+    "D": {
+      "assigned": 45,
+      "strict": 22,
+      "admitted": 22,
+      "actualDisplayed": 21
+    },
+    "E": {
+      "assigned": 44,
+      "strict": 32,
+      "admitted": 32,
+      "actualDisplayed": 31
+    },
+    "F": {
+      "assigned": 45,
+      "strict": 42,
+      "admitted": 42,
+      "actualDisplayed": 42
+    },
+    "G": {
+      "assigned": 22,
+      "strict": 19,
+      "admitted": 19,
+      "actualDisplayed": 19
+    }
+  }
+}

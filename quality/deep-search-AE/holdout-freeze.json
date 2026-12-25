@@ -1,0 +1,22 @@
+{
+  "schema": "AE-mixed-paired-blind/1",
+  "baselineSha": "223d7c00c39eea8648bcfdc551a1da76ac008e83610bc48e871ca81f728a6377",
+  "candidateSha": "96e970b43c959048ed0e5bcb086349b29a33338f584765167d2101ea75d383e0",
+  "cases": 60,
+  "bothDenominators": 60,
+  "distinctDisplayedCards": 60,
+  "panelCounts": [
+    15,
+    15,
+    15,
+    15
+  ],
+  "files": {
+    "holdout-plan.json": "819210b2a3b51ea0d6ac0d7602873d2be95926cec717f3a72f997e19731ca795",
+    "holdout-mapping.json": "a32ce6ec1c4e0861c656dd956902c846e8772159eb57ae01d60c5f80e96ece2f",
+    "holdout-panel-1.json": "064f3cd7eb32079792e443ba1ec67aca7e010f4398078e4c37bd4bc551529226",
+    "holdout-panel-2.json": "f41cdf4e03b5228b1944b791890be1a999fda81ccb4a30bd35c41ca6e6f9e0bd",
+    "holdout-panel-3.json": "2d0d815f232e90432895f9dd50b07a25ff269c374339dbf9ac254aaf615a735b",
+    "holdout-panel-4.json": "585aa083332f80f64c9d5e3136fe704cbc8444ecf2315f5b1f2489b68a232538"
+  }
+}

@@ -1,0 +1,53 @@
+[
+  {
+    "seedIndex": 149,
+    "source": "BOOK|2026|처음 만나는 엔드게임 이론",
+    "sourceId": "googlebooks:hOTIEQAAQBAJ",
+    "reason": "정확한 2026년 지식이야기 교양심리팀 판본은 Google Books 및 Play 직접 링크 모두 실패; 제목으로도 출판 본문 근거가 발견되지 않음",
+    "attempts": [
+      "https://books.google.com/books?id=hOTIEQAAQBAJ",
+      "https://play.google.com/store/books/details?id=hOTIEQAAQBAJ"
+    ]
+  },
+  {
+    "seedIndex": 168,
+    "source": "BOOK|2016|강철의 기사들",
+    "sourceId": "googlebooks:wEdTDwAAQBAJ",
+    "reason": "이주용 작품 소개는 확인했으나 유통 판본이 2013년과 2017년을 가리키고 2016년 정확한 ID의 직접 자료가 열리지 않아 판본 일치 확인 불가",
+    "attempts": [
+      "https://books.google.com/books?id=wEdTDwAAQBAJ",
+      "https://play.google.com/store/books/details?id=wEdTDwAAQBAJ",
+      "https://ridibooks.com/books/2093008094"
+    ]
+  },
+  {
+    "seedIndex": 373,
+    "source": "BOOK|1967|They Came from the Sky",
+    "sourceId": "googlebooks:F99BAAAAIAAJ",
+    "reason": "정확한 1967년 Cookridge 판본은 중고 거래 목록에만 확인되며 1965/1966 판본과 겹침. 1967 원문·출판사 자료 열리지 않음",
+    "attempts": [
+      "https://books.google.com/books?id=F99BAAAAIAAJ",
+      "https://books.google.com/books/about/They_Came_from_the_Sky.html?id=F99BAAAAIAAJ"
+    ]
+  },
+  {
+    "seedIndex": 389,
+    "source": "BOOK|1994|The woman who fell from the sky",
+    "sourceId": "openlibrary:/works/OL18165838W",
+    "reason": "Barbara Riefe 1994년 원작의 내용은 Publishers Weekly 서평에서 확인했지만 원작 또는 출판사 1차 근거에 접근하지 못함",
+    "attempts": [
+      "https://openlibrary.org/works/OL18165838W",
+      "https://www.publishersweekly.com/9780312854461"
+    ]
+  },
+  {
+    "seedIndex": 434,
+    "source": "TV|1956|제인 에어",
+    "sourceId": "tmdb:tv:43520",
+    "reason": "1956년 BBC TV판의 원본 영상·공식 회차 줄거리 출처는 접근하지 못함. 다른 제인 에어 판본의 내용을 대신 적용할 수 없음",
+    "attempts": [
+      "https://en.wikipedia.org/wiki/Jane_Eyre_%281956_TV_series%29",
+      "https://janeeyre.net/1956-BBC-series.html"
+    ]
+  }
+]

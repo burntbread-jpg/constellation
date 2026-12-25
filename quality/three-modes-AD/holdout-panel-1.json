@@ -1,0 +1,328 @@
+[
+  {
+    "id": "48dceaf3f6a124d35903",
+    "source": "MANGA|1985|시티헌터",
+    "sourceId": "catalog:manga:시티헌터:series",
+    "sourceCreator": "호조 츠카사",
+    "mode": "story",
+    "slot": 1,
+    "target": "FILM|2001|릴리 슈슈의 모든 것",
+    "targetId": "tmdb:movie:16664",
+    "targetCreator": "이와이 슌지",
+    "reason": "〈시티헌터〉과 〈릴리 슈슈의 모든 것〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "dff8260be952e560d341",
+    "source": "MANGA|2013|블루 자이언트",
+    "sourceId": "wikidata:Q21019487",
+    "sourceCreator": "이시즈카 신이치",
+    "mode": "mood",
+    "slot": 1,
+    "target": "BOOK|1952|노인과 바다",
+    "targetId": "catalog:book:노인과바다:series",
+    "targetCreator": "어니스트 헤밍웨이",
+    "reason": "다이가 강가의 소음과 겨루며 키운 숨이 재즈 클럽에서 첫 음으로 터진다. 산티아고의 손에 깊이 팬 자국은 낚싯줄을 놓지도 끊지도 않은 시간의 기록이다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "2e5e0b8ec8b4e7b3944f",
+    "source": "BOOK|1987|노르웨이의 숲",
+    "sourceId": "catalog:book:노르웨이의숲:series",
+    "sourceCreator": "무라카미 하루키",
+    "mode": "deep",
+    "slot": 1,
+    "target": "FILM|1958|현기증",
+    "targetId": "catalog:film:현기증:1958",
+    "targetCreator": "앨프리드 히치콕",
+    "reason": "스코티는 눈앞의 사람을 기억에 맞춰 고치고 와타나베는 기억 속 나오코의 얼굴이 바뀔까 봐 문장을 고친다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "9d418d6ae1f7ab9b04e6",
+    "source": "BOOK|2022|우리는 아름답게 어긋나지",
+    "sourceId": "googlebooks:9GZ3EAAAQBAJ",
+    "sourceCreator": "노지양, 홍한별",
+    "mode": "mood",
+    "slot": 1,
+    "target": "FILM|2013|Her",
+    "targetId": "fallback:film:her",
+    "targetCreator": "스파이크 존즈",
+    "reason": "남의 말을 옮기는 두 번역가는 서로의 말이 막힐 때 편지를 쓴다. 시어도어는 귀에 바짝 붙어 있는 사만다와 손 한번 잡을 수 없다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "091cf32e0de9ecfe55c3",
+    "source": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+    "sourceId": "tmdb:tv:62070",
+    "sourceCreator": "키세 카즈치카",
+    "mode": "story",
+    "slot": 1,
+    "target": "BOOK|1847|제인 에어",
+    "targetId": "catalog:book:제인에어:series",
+    "targetCreator": "샬럿 브론테",
+    "reason": "소령은 명령받던 자리에서 벗어나 자기 판단을 믿어 줄 대원부터 직접 찾는다. 시키는 대로 살도록 교육받은 제인이 평생 함께할 상대만은 자기 뜻으로 고르려 한다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "ac608ce06065dd91ec0c",
+    "source": "FILM|2023|퍼펙트 데이즈",
+    "sourceId": "wikidata:Q117663112",
+    "sourceCreator": "빔 벤더스",
+    "mode": "deep",
+    "slot": 1,
+    "target": "BOOK|2026|철학은 어떻게 인생의 길이 되는가",
+    "targetId": "googlebooks:VtfOEQAAQBAJ",
+    "targetCreator": "모기 겐이치로",
+    "reason": "〈철학은 어떻게 인생의 길이 되는가〉에서 호화 크루즈의 노신사는 마음껏 누릴 수 있는 술과 파티 대신 새벽 달리기와 규칙적인 하루를 스스로 택한다. 〈퍼펙트 데이즈〉는 도쿄 공중화장실 청소부 히라야마의 작은 만남과 나뭇잎 사이 햇빛을 담는다. 전자는 풍요에서 자발적으로 덜어 내는 선택을 논증하고, 후자는 사회가 낮게 평가하는 노동의 반복 속에서도 풍부한 내면이 성립함을 영화의 절제된 표현으로 체감시킨다.",
+    "citations": [
+      {
+        "edition": "BOOK|2026|철학은 어떻게 인생의 길이 되는가",
+        "source": "https://www.kobic.net/book/bookInfo/view.do?isbn=9791130675312",
+        "label": "다산초당 제공 KOBIC 책소개",
+        "facet": "deep",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2023|퍼펙트 데이즈",
+        "source": "https://www.criterion.com/films/34274-perfect-days",
+        "label": "Criterion 감독 승인 판본",
+        "facet": "deep",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "27005fce6c7dac7f9759",
+    "source": "MANGA|2007|3월의 라이온",
+    "sourceId": "catalog:manga:3월의라이온:series",
+    "sourceCreator": "우미노 치카",
+    "mode": "deep",
+    "slot": 1,
+    "target": "ANIME|2016|모브 사이코 100",
+    "targetId": "catalog:anime:모브사이코100:2016",
+    "targetCreator": "타치카와 유즈루",
+    "reason": "〈3월의 라이온〉과 〈모브 사이코 100〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "fa7ed67738957f05e8d5",
+    "source": "ANIME|2011|치하야후루",
+    "sourceId": "tmdb:tv:45247",
+    "sourceCreator": "아사카 모리오",
+    "mode": "deep",
+    "slot": 1,
+    "target": "TV|2025|아마데우스",
+    "targetId": "tmdb:tv:246864",
+    "targetCreator": "줄리안 파리노·Alice Seabright",
+    "reason": "타인이 보여 준 탁월한 능력이 자기 목표를 재편한다는 점에서 대비된다. 아라타의 실력은 치하야에게 직접 해 보고 싶은 꿈을 열어 주지만 모차르트의 재능은 살리에리의 기존 목표를 위협한다.\n〈아마데우스〉 살리에리는 빈에서 창작의 자유를 찾는 모차르트의 천재성을 자신의 명성과 신앙에 대한 위협으로 받아들인다.\n〈치하야후루〉 언니의 성공을 꿈꾸던 치하야는 아라타가 카루타 패를 쳐 내는 모습을 보고 경기에 마음을 빼앗긴다.",
+    "citations": [
+      {
+        "edition": "TV|2025|아마데우스",
+        "source": "https://www.sky.com/watch/amadeus",
+        "label": "Sky Original 공식 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "TV|2025|아마데우스",
+        "source": "https://www.sky.com/watch/amadeus",
+        "label": "Sky Original 공식 소개",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "ANIME|2011|치하야후루",
+        "source": "https://www.vap.co.jp/chihayafuru/story.html",
+        "label": "VAP · 2011년 TV 1기 줄거리 및 1~4화",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2011|치하야후루",
+        "source": "https://www.vap.co.jp/chihayafuru/story.html",
+        "label": "VAP · 2011년 TV 1기 줄거리 및 1~4화",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "ceef57dde9d37cb16643",
+    "source": "FILM|2011|U2: From the Sky Down",
+    "sourceId": "tmdb:movie:78056",
+    "sourceCreator": "데이비스 구겐하임",
+    "mode": "story",
+    "slot": 1,
+    "target": "ANIME|1988|은하영웅전설",
+    "targetId": "tmdb:tv:27660",
+    "targetCreator": "이시구로 노보루",
+    "reason": "〈U2: From the Sky Down〉과 〈은하영웅전설〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "c31b0bdeccc8b24740eb",
+    "source": "BOOK|1994|The woman who fell from the sky",
+    "sourceId": "openlibrary:/works/OL18165838W",
+    "sourceCreator": "Barbara Riefe",
+    "mode": "story",
+    "slot": 1,
+    "target": "ANIME|2006|시간을 달리는 소녀",
+    "targetId": "tmdb:movie:14069",
+    "targetCreator": "호소다 마모루",
+    "reason": "구조된 여자의 과거보다 그를 기다리던 이들이 오래 간직한 이야기가 먼저 자리를 잡는다. 마코토는 남에게 평생 한 번일 고백을 시간을 돌려 몇 번이고 피한다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "814542670e9ab023903d",
+    "source": "BOOK|1990|Sexual Personae",
+    "sourceId": "openlibrary:/works/OL15839803W",
+    "sourceCreator": "Camille Paglia",
+    "mode": "story",
+    "slot": 1,
+    "target": "FILM|2016|문라이트",
+    "targetId": "catalog:film:문라이트:2016",
+    "targetCreator": "배리 젱킨스",
+    "reason": "메두사와 도리언의 얼굴에서 보는 사람이 감추고 싶던 욕망을 읽는다. 샤이론은 아무도 건드릴 수 없는 몸을 만들어 겁먹은 소년을 그 안에 숨긴다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "b8018f1bedaf16b30d6b",
+    "source": "FILM|2023|퍼펙트 데이즈",
+    "sourceId": "wikidata:Q117663112",
+    "sourceCreator": "빔 벤더스",
+    "mode": "deep",
+    "slot": 1,
+    "target": "BOOK|1909|Personae",
+    "targetId": "openlibrary:/works/OL7023201W",
+    "targetCreator": "Ezra Pound",
+    "reason": "사회적 평판으로 설명되지 않는 행복을 특정한 일상의 장소와 자연 감각에서 발견한다. 시인은 한 화자의 사회 이탈과 독백, 영화는 공공장소에서 일하며 반복되는 삶을 배치한다.\n〈Personae〉 La Fraisne의 화자는 사회의 조언자였던 위치를 떠나 물푸레나무 숲을 자기 평온의 자리로 선택한다. 다른 시에서는 다른 화자와 장소를 취한다.\n〈퍼펙트 데이즈〉 히라야마는 청소라는 반복 노동을 하며 작은 교류를 경험하고, 나뭇잎 사이 햇살이 되풀이해 화면에 들어온다.",
+    "citations": [
+      {
+        "edition": "BOOK|1909|Personae",
+        "source": "https://www.gutenberg.org/cache/epub/41162/pg41162-images.html",
+        "label": "Elkin Mathews 1909년판 실제 디지털 본문",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1909|Personae",
+        "source": "https://www.gutenberg.org/cache/epub/41162/pg41162-images.html",
+        "label": "Elkin Mathews 1909년판 실제 디지털 본문",
+        "facet": "mood",
+        "kind": "inference"
+      },
+      {
+        "edition": "BOOK|1909|Personae",
+        "source": "https://www.gutenberg.org/cache/epub/41162/pg41162-images.html",
+        "label": "Elkin Mathews 1909년판 실제 디지털 본문",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "FILM|2023|퍼펙트 데이즈",
+        "source": "https://www.criterion.com/films/34274-perfect-days",
+        "label": "Criterion 감독 승인 판본",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2023|퍼펙트 데이즈",
+        "source": "https://www.criterion.com/films/34274-perfect-days",
+        "label": "Criterion 감독 승인 판본",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2023|퍼펙트 데이즈",
+        "source": "https://www.criterion.com/films/34274-perfect-days",
+        "label": "Criterion 감독 승인 판본",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "836ccaa85ff5714001ac",
+    "source": "FILM|1994|쇼생크 탈출",
+    "sourceId": "catalog:film:쇼생크탈출:1994",
+    "sourceCreator": "프랭크 다라본트",
+    "mode": "mood",
+    "slot": 1,
+    "target": "ANIME|2011|슈타인즈 게이트",
+    "targetId": "catalog:anime:슈타인즈게이트:2011",
+    "targetCreator": "사토 타쿠야·하마사키 히로시",
+    "reason": "〈쇼생크 탈출〉과 〈슈타인즈 게이트〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "f85bbd96bf543face837",
+    "source": "BOOK|2025|초록을 지닌 채 우리는",
+    "sourceId": "googlebooks:acKAEQAAQBAJ",
+    "sourceCreator": "이주영",
+    "mode": "deep",
+    "slot": 1,
+    "target": "FILM|2003|로스트 인 트랜슬레이션",
+    "targetId": "tmdb:movie:153",
+    "targetCreator": "소피아 코폴라",
+    "reason": "〈초록을 지닌 채 우리는〉과 〈로스트 인 트랜슬레이션〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "860100680da566c64e1e",
+    "source": "BOOK|1890|도리언 그레이의 초상",
+    "sourceId": "catalog:book:도리언그레이의초상:series",
+    "sourceCreator": "오스카 와일드",
+    "mode": "mood",
+    "slot": 1,
+    "target": "FILM|1966|퍼소나",
+    "targetId": "tmdb:movie:797",
+    "targetCreator": "잉마르 베리만",
+    "reason": "〈도리언 그레이의 초상〉과 〈퍼소나〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "4804263e93e12e627437",
+    "source": "ANIME|2011|강철의 연금술사: 미로스의 성스러운 별",
+    "sourceId": "tmdb:movie:80518",
+    "sourceCreator": "무라타 카즈야",
+    "mode": "mood",
+    "slot": 1,
+    "target": "MANGA|1996|도박묵시록 카이지",
+    "targetId": "catalog:manga:도박묵시록카이지:series",
+    "targetCreator": "후쿠모토 노부유키",
+    "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈강철의 연금술사: 미로스의 성스러운 별〉 해석 단서: 연금술 기술을 좇던 형제에게 과거 폭력의 피해를 안고 살아가는 지역 주민의 역사가 드러나면서 호기심은 비애로 달라진다.\n〈도박묵시록 카이지〉 해석 단서: 경제적 궁핍을 벗어나려는 욕구가 생명의 위험으로 되돌아올 때 한 선택의 대가를 두려워하게 된다.",
+    "citations": [
+      {
+        "edition": "ANIME|2011|강철의 연금술사: 미로스의 성스러운 별",
+        "source": "https://www.aniplex.co.jp/lineup/hagaren-movie/",
+        "label": "공식 출판사·배급사 작품 안내",
+        "facet": "mood",
+        "kind": "inference"
+      },
+      {
+        "edition": "MANGA|1996|도박묵시록 카이지",
+        "source": "https://denpa.pub/manga/gambling-apocalypse-kaiji-volume-1",
+        "label": "공식 출판사·배급사·제작사 작품 안내",
+        "facet": "mood",
+        "kind": "inference"
+      }
+    ],
+    "entry": "actual exact local search"
+  }
+]

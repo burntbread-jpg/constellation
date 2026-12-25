@@ -1,0 +1,40 @@
+[
+  {
+    "id": "80d8172957cafc547672",
+    "seed": "parasite",
+    "source": "FILM|2019|기생충",
+    "sourceCreator": "봉준호",
+    "sourceIds": [
+      "parasite"
+    ],
+    "target": "BOOK|1915|변신",
+    "targetCreator": "프란츠 카프카",
+    "targetIds": [
+      "catalog:book:변신:1915",
+      "catalog:book:변신:series",
+      "googlebooks:Bo7VDwAAQBAJ"
+    ],
+    "mode": "idea",
+    "reason": "〈기생충〉에서 기우의 가족은 자기 생계를 확보하기 위해 기존 운전기사와 가정부의 일자리를 빼앗는다. 〈변신〉의 그레고르는 벌레가 된 아침에도 놓친 출근 열차와 회사부터 걱정하지만, 더 이상 돈을 벌 수 없게 된 뒤 가족의 경제적 짐으로 취급받는다. 생존을 위해 타인을 밀어내는 가족과, 생계를 책임지지 못하게 된 구성원을 밀어내는 가족을 맞대어 인간의 가치가 노동 능력으로 환원되어도 되는지 묻게 한다.",
+    "citations": [
+      {
+        "edition": "FILM|2019|기생충",
+        "source": "https://en.yna.co.kr/view/AEN20190529009500315",
+        "label": "봉준호 감독 인터뷰·연합뉴스",
+        "anchor": "기우 가족이 기존 운전기사와 가정부를 밀어내 일자리를 확보; 윤 기사의 구체 재산 상태는 주장하지 않음",
+        "facet": "idea",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1915|변신",
+        "source": "https://www.kafka.org/translations/english/the-metamorphosis/",
+        "label": "Kafka Project 원작 영문 번역",
+        "anchor": "1부 변신 직후 출근·회사 걱정, 2~3부 가족 부양과 일자리·방 청소·퇴거 논의",
+        "facet": "idea",
+        "kind": "observed"
+      }
+    ],
+    "priorId": "68782e4817d1bdee0213",
+    "actualReviewId": "fa58decf213a86e7"
+  }
+]

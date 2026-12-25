@@ -1,0 +1,182 @@
+diff --git a/dist/server/index.js b/dist/server/index.js
+index 2df3eb4..c14f07d 100644
+--- a/dist/server/index.js
++++ b/dist/server/index.js
+@@ -8354,7 +8354,7 @@ function archiveFit(taste,tags,mode){
+ async function recommendationStamp(user,source,mode,archiveRows,feedback,taste,sourceAnalysis){
+   // Store one opaque freshness stamp on the existing per-user edge. Keeping
+   // the PK unchanged avoids creating a new graph edge on every rating edit.
+-  const data=['edition-diversity-v129-reason-S',user.id,source.id,source.title,source.original_title,source.media_type,source.release_year||source.year,mode,
++  const data=['edition-diversity-v129-reason-AA',user.id,source.id,source.title,source.original_title,source.media_type,source.release_year||source.year,mode,
+     archiveRows.map(r=>[r.work_id,r.work_json?.title,r.work_json?.original_title,r.rating,r.archive_state]).sort(),
+     [...taste.weights].sort(),sourceAnalysis.tags.map(t=>[t.tag,t.category,t.score]),
+     feedback.map(f=>[f.from_work_id,f.to_work_id,f.to_work_title_key,f.connection_mode,f.value,f.shared_tags]).sort()];
+@@ -8455,6 +8455,12 @@ if(stamp){
+       const match=archiveFit(taste,evidence,mode);
+       return present({...item,exploratory:false,mode,feedback:sourceFeedback.get(item.id)||0},match);
+     }).sort(compareConnectionRank);
++    // An AA source-checked personal lead is encoded only in the existing
++    // opaque cache-order field, never in public metadata or a taste profile.
++    // The freshness stamp already binds the current archive and feedback.
++    const lead=fresh.find(row=>row.work_json?._rankIndex===-1)?.work_json?.id;
++    const index=lead?items.findIndex(item=>item.id===lead):-1;
++    if(index>0)items.unshift(items.splice(index,1)[0]);
+     return json({items,mode,scope:'featured',engine:'pgvector-catalog-feedback-v1',cached:true,
+       diagnostics:{...diagnostics,pgvectorCandidates:items.length,catalogCache:true}});
+   }
+@@ -8692,10 +8698,47 @@ if(wideEligibleW){
+   }
+  }
+ }
++// AA: only established taste signals may prefer a corroborated direct
++// relationship. An observed preference is not itself evidence that two
++// works are meaningfully connected. Keep the existing ranker and vetoes;
++// replace at most one *unverified*, less personally matched candidate.
++const personalPromotedAA=new Set();let personalLeadAA=null;
++if(taste.count>=2&&taste.weights.size&&archiveRows.length){
++ const strength=x=>x?.match?.boost||0;
++ const confirmed=x=>!!x&&catalogProofW(proofFor(x))&&freshGrounded(x);
++ const positiveVote=x=>Number(sourceFeedback.get(x?.work.id)||0)>0;
++ const repeatedPreference=x=>x.match&&strength(x)>=.055&&(taste.counts.get(x.match.tag)||0)>=2;
++ // A shared taste tag is not a sufficient reason for changing a reader's
++ // order: require a real, independent direct relationship with at least
++ // one *other* high-rated saved work in this exact lens as corroboration.
++ const likedWorks=archiveRows.filter(r=>r.archive_state==='completed'&&[4,5].includes(Number(r.rating))&&r.work_json?.title).map(r=>normalizeWork({...r.work_json,id:r.work_id}));
++ const tasteBridge=x=>{
++  const lens=proofFor(x)?.discoveryFrom||activeReasonMode;
++  return likedWorks.some(saved=>editionKey(saved)!==editionKey(source)&&editionKey(saved)!==editionKey(x.work)&&[exactReasonM(saved,x.work,lens),exactReasonM(x.work,saved,lens)].some(p=>p&&!p.discoveryFrom&&catalogProofW(p)));
++ };
++ const allCross=chosen.length>=2&&chosen.every(cross),sameTitle=(a,b)=>cardKey(a.work.title)===cardKey(b.work.title);
++ const pool=rank(exactReasonCandidatesM(source,activeReasonMode)).filter(x=>confirmed(x)&&repeatedPreference(x)&&tasteBridge(x)&&(!allCross||cross(x))&&(!discovery||!hasWorkRecognition(x.work)))
++   .sort((a,b)=>strength(b)-strength(a)||b.score-a.score);
++ for(const candidate of pool){
++  const index=chosen.findIndex(x=>sameTitle(x,candidate));
++  if(index>=0){
++   if(chosen[index].work.id===candidate.work.id&&index>0&&!proofFor(chosen[0])&&!positiveVote(chosen[0])&&strength(candidate)>=strength(chosen[0])+.025){
++    personalLeadAA=candidate.work.id;personalPromotedAA.add(candidate.work.id);
++   }
++   if(index===0||personalLeadAA)break;
++   continue;
++  }
++  const slot=chosen.map((x,i)=>({x,i})).reverse().find(({x})=>!proofFor(x)&&!positiveVote(x)&&strength(candidate)>=strength(x)+.025&&(!cross(x)||cross(candidate)));
++  if(!slot)continue;
++  chosen[slot.i]=candidate;personalPromotedAA.add(candidate.work.id);
++  if(slot.i===0||!proofFor(chosen[0])&&!positiveVote(chosen[0])&&strength(candidate)>=strength(chosen[0])+.025)personalLeadAA=candidate.work.id;
++  break;
++ }
++}
+ const usedLenses=new Set(),directReasons=new Set(),usedTitles=new Set();
+ function compose(item){
+   let reason,basis;
+-  const verified=proofFor(item);if(verified&&(newlyVerified(item.work)||item.work.id===homeLeadIdV&&isHomeFirstProofV(verified)||widePromotedW.has(item.work.id)&&catalogProofW(verified))&&!item.exploratory){if(reasonWasSeenM(previousReasons.get(cardKey(item.work.title)),verified.reason))return null;return {reason:verified.reason,basis:'pair'};}
++  const verified=proofFor(item);if(verified&&(newlyVerified(item.work)||item.work.id===homeLeadIdV&&isHomeFirstProofV(verified)||(widePromotedW.has(item.work.id)||personalPromotedAA.has(item.work.id))&&catalogProofW(verified))&&!item.exploratory){if(reasonWasSeenM(previousReasons.get(cardKey(item.work.title)),verified.reason))return null;return {reason:verified.reason,basis:'pair'};}
+   if(item.exploratory)return {reason:'공통 주제를 확인하기 어려워 둘러볼 작품을 제안합니다.',basis:'browse'};
+   let scene=item.scene;
+   const sourceId=linkIdentity(source),targetId=linkIdentity(item.work);
+@@ -8761,13 +8804,14 @@ if(userPersistence&&!discovery&&baseItems.length&&!baseItems.some(item=>item.exp
+       // catalog-only evidence. Never persist the reader profile or explanation.
+       p_connections:baseItems.map((item,i)=>({from_work_id:source.id,to_work_id:item.id,connection_type:cacheKey,
+         reason:item.reason,score:item.similarity,shared_tags:item.sharedTags,work_json:{...item,
+-          _rankKey:stamp,_rankTags:stamp?byId.get(item.id).evidence:[],_rankIndex:i}}))}});
++          _rankKey:stamp,_rankTags:stamp?byId.get(item.id).evidence:[],_rankIndex:item.id===personalLeadAA?-1:i}}))}});
+     persisted=true;
+   }catch(error){console.error('Catalog recommendation graph persistence unavailable',error)}
+ }
+ const items=baseItems.map((item,i)=>present({...item,persisted},byId.get(item.id).match)).sort(compareConnectionRank);
+ const leadIndexV=homeLeadIdV?items.findIndex(item=>item.id===homeLeadIdV):-1;if(leadIndexV>0)items.unshift(items.splice(leadIndexV,1)[0]);
+ const leadIndexW=wideLeadIdW?items.findIndex(item=>item.id===wideLeadIdW):-1;if(leadIndexW>0)items.unshift(items.splice(leadIndexW,1)[0]);
++const personalIndexAA=personalLeadAA?items.findIndex(item=>item.id===personalLeadAA):-1;if(personalIndexAA>0)items.unshift(items.splice(personalIndexAA,1)[0]);
+ return json({items,mode,scope:discovery?'discovery':'featured',
+   engine:catalog.length?'pgvector-catalog-feedback-v1':'metadata-catalog-safety-net-v1',cached:false,
+   diagnostics:{...diagnostics,queries:catalogFirst?[]:queries,candidates:ranked.length,pgvectorCandidates:catalog.length,
+diff --git a/src/server/05-recommendations.js b/src/server/05-recommendations.js
+index 324d188..8712e15 100644
+--- a/src/server/05-recommendations.js
++++ b/src/server/05-recommendations.js
+@@ -202,7 +202,7 @@ function archiveFit(taste,tags,mode){
+ async function recommendationStamp(user,source,mode,archiveRows,feedback,taste,sourceAnalysis){
+   // Store one opaque freshness stamp on the existing per-user edge. Keeping
+   // the PK unchanged avoids creating a new graph edge on every rating edit.
+-  const data=['edition-diversity-v129-reason-S',user.id,source.id,source.title,source.original_title,source.media_type,source.release_year||source.year,mode,
++  const data=['edition-diversity-v129-reason-AA',user.id,source.id,source.title,source.original_title,source.media_type,source.release_year||source.year,mode,
+     archiveRows.map(r=>[r.work_id,r.work_json?.title,r.work_json?.original_title,r.rating,r.archive_state]).sort(),
+     [...taste.weights].sort(),sourceAnalysis.tags.map(t=>[t.tag,t.category,t.score]),
+     feedback.map(f=>[f.from_work_id,f.to_work_id,f.to_work_title_key,f.connection_mode,f.value,f.shared_tags]).sort()];
+@@ -303,6 +303,12 @@ if(stamp){
+       const match=archiveFit(taste,evidence,mode);
+       return present({...item,exploratory:false,mode,feedback:sourceFeedback.get(item.id)||0},match);
+     }).sort(compareConnectionRank);
++    // An AA source-checked personal lead is encoded only in the existing
++    // opaque cache-order field, never in public metadata or a taste profile.
++    // The freshness stamp already binds the current archive and feedback.
++    const lead=fresh.find(row=>row.work_json?._rankIndex===-1)?.work_json?.id;
++    const index=lead?items.findIndex(item=>item.id===lead):-1;
++    if(index>0)items.unshift(items.splice(index,1)[0]);
+     return json({items,mode,scope:'featured',engine:'pgvector-catalog-feedback-v1',cached:true,
+       diagnostics:{...diagnostics,pgvectorCandidates:items.length,catalogCache:true}});
+   }
+@@ -540,10 +546,47 @@ if(wideEligibleW){
+   }
+  }
+ }
++// AA: only established taste signals may prefer a corroborated direct
++// relationship. An observed preference is not itself evidence that two
++// works are meaningfully connected. Keep the existing ranker and vetoes;
++// replace at most one *unverified*, less personally matched candidate.
++const personalPromotedAA=new Set();let personalLeadAA=null;
++if(taste.count>=2&&taste.weights.size&&archiveRows.length){
++ const strength=x=>x?.match?.boost||0;
++ const confirmed=x=>!!x&&catalogProofW(proofFor(x))&&freshGrounded(x);
++ const positiveVote=x=>Number(sourceFeedback.get(x?.work.id)||0)>0;
++ const repeatedPreference=x=>x.match&&strength(x)>=.055&&(taste.counts.get(x.match.tag)||0)>=2;
++ // A shared taste tag is not a sufficient reason for changing a reader's
++ // order: require a real, independent direct relationship with at least
++ // one *other* high-rated saved work in this exact lens as corroboration.
++ const likedWorks=archiveRows.filter(r=>r.archive_state==='completed'&&[4,5].includes(Number(r.rating))&&r.work_json?.title).map(r=>normalizeWork({...r.work_json,id:r.work_id}));
++ const tasteBridge=x=>{
++  const lens=proofFor(x)?.discoveryFrom||activeReasonMode;
++  return likedWorks.some(saved=>editionKey(saved)!==editionKey(source)&&editionKey(saved)!==editionKey(x.work)&&[exactReasonM(saved,x.work,lens),exactReasonM(x.work,saved,lens)].some(p=>p&&!p.discoveryFrom&&catalogProofW(p)));
++ };
++ const allCross=chosen.length>=2&&chosen.every(cross),sameTitle=(a,b)=>cardKey(a.work.title)===cardKey(b.work.title);
++ const pool=rank(exactReasonCandidatesM(source,activeReasonMode)).filter(x=>confirmed(x)&&repeatedPreference(x)&&tasteBridge(x)&&(!allCross||cross(x))&&(!discovery||!hasWorkRecognition(x.work)))
++   .sort((a,b)=>strength(b)-strength(a)||b.score-a.score);
++ for(const candidate of pool){
++  const index=chosen.findIndex(x=>sameTitle(x,candidate));
++  if(index>=0){
++   if(chosen[index].work.id===candidate.work.id&&index>0&&!proofFor(chosen[0])&&!positiveVote(chosen[0])&&strength(candidate)>=strength(chosen[0])+.025){
++    personalLeadAA=candidate.work.id;personalPromotedAA.add(candidate.work.id);
++   }
++   if(index===0||personalLeadAA)break;
++   continue;
++  }
++  const slot=chosen.map((x,i)=>({x,i})).reverse().find(({x})=>!proofFor(x)&&!positiveVote(x)&&strength(candidate)>=strength(x)+.025&&(!cross(x)||cross(candidate)));
++  if(!slot)continue;
++  chosen[slot.i]=candidate;personalPromotedAA.add(candidate.work.id);
++  if(slot.i===0||!proofFor(chosen[0])&&!positiveVote(chosen[0])&&strength(candidate)>=strength(chosen[0])+.025)personalLeadAA=candidate.work.id;
++  break;
++ }
++}
+ const usedLenses=new Set(),directReasons=new Set(),usedTitles=new Set();
+ function compose(item){
+   let reason,basis;
+-  const verified=proofFor(item);if(verified&&(newlyVerified(item.work)||item.work.id===homeLeadIdV&&isHomeFirstProofV(verified)||widePromotedW.has(item.work.id)&&catalogProofW(verified))&&!item.exploratory){if(reasonWasSeenM(previousReasons.get(cardKey(item.work.title)),verified.reason))return null;return {reason:verified.reason,basis:'pair'};}
++  const verified=proofFor(item);if(verified&&(newlyVerified(item.work)||item.work.id===homeLeadIdV&&isHomeFirstProofV(verified)||(widePromotedW.has(item.work.id)||personalPromotedAA.has(item.work.id))&&catalogProofW(verified))&&!item.exploratory){if(reasonWasSeenM(previousReasons.get(cardKey(item.work.title)),verified.reason))return null;return {reason:verified.reason,basis:'pair'};}
+   if(item.exploratory)return {reason:'공통 주제를 확인하기 어려워 둘러볼 작품을 제안합니다.',basis:'browse'};
+   let scene=item.scene;
+   const sourceId=linkIdentity(source),targetId=linkIdentity(item.work);
+@@ -609,13 +652,14 @@ if(userPersistence&&!discovery&&baseItems.length&&!baseItems.some(item=>item.exp
+       // catalog-only evidence. Never persist the reader profile or explanation.
+       p_connections:baseItems.map((item,i)=>({from_work_id:source.id,to_work_id:item.id,connection_type:cacheKey,
+         reason:item.reason,score:item.similarity,shared_tags:item.sharedTags,work_json:{...item,
+-          _rankKey:stamp,_rankTags:stamp?byId.get(item.id).evidence:[],_rankIndex:i}}))}});
++          _rankKey:stamp,_rankTags:stamp?byId.get(item.id).evidence:[],_rankIndex:item.id===personalLeadAA?-1:i}}))}});
+     persisted=true;
+   }catch(error){console.error('Catalog recommendation graph persistence unavailable',error)}
+ }
+ const items=baseItems.map((item,i)=>present({...item,persisted},byId.get(item.id).match)).sort(compareConnectionRank);
+ const leadIndexV=homeLeadIdV?items.findIndex(item=>item.id===homeLeadIdV):-1;if(leadIndexV>0)items.unshift(items.splice(leadIndexV,1)[0]);
+ const leadIndexW=wideLeadIdW?items.findIndex(item=>item.id===wideLeadIdW):-1;if(leadIndexW>0)items.unshift(items.splice(leadIndexW,1)[0]);
++const personalIndexAA=personalLeadAA?items.findIndex(item=>item.id===personalLeadAA):-1;if(personalIndexAA>0)items.unshift(items.splice(personalIndexAA,1)[0]);
+ return json({items,mode,scope:discovery?'discovery':'featured',
+   engine:catalog.length?'pgvector-catalog-feedback-v1':'metadata-catalog-safety-net-v1',cached:false,
+   diagnostics:{...diagnostics,queries:catalogFirst?[]:queries,candidates:ranked.length,pgvectorCandidates:catalog.length,

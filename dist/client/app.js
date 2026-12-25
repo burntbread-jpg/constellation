@@ -1,7 +1,7 @@
 let instantReferences = [{"title":"Her","mediaType":"FILM","year":2013,"creator":"스파이크 존즈","posterUrl":"https://image.tmdb.org/t/p/original/tK1ybNdv4A3zuJkpvVKrslvAhEN.jpg","aliases":["그녀"],"editorialIntro":"남의 사랑을 대필하던 남자가 목소리 하나에 자기 연애의 빈칸을 내주는 작품."},{"title":"컨택트","mediaType":"FILM","year":2016,"creator":"드니 빌뇌브","posterUrl":"https://image.tmdb.org/t/p/original/yHEMUTIYZFHN3jjkKmTFrvhj64a.jpg","aliases":["Arrival"],"editorialIntro":"말이 통하지 않는 외계인 앞에서 인류의 첫 무기가 질문이 되는 작품."},{"title":"기생충","mediaType":"FILM","year":2019,"creator":"봉준호","posterUrl":"https://image.tmdb.org/t/p/original/jjHccoFjbqlfr4VGLVLT7yek0Xn.jpg","aliases":["Parasite"],"editorialIntro":"한 집의 잔디를 적신 비가 다른 집의 안방을 삼키는 작품."},{"title":"신세기 에반게리온","mediaType":"ANIME","year":1995,"creator":"안노 히데아키","posterUrl":"https://image.tmdb.org/t/p/original/k3NQ7gVfnNPWbdCgg0x0Tv8CNNN.jpg","aliases":["에반게리온","Neon Genesis Evangelion","新世紀エヴァンゲリオン"],"editorialIntro":"고슴도치의 딜레마를 세계의 종말까지 밀어붙인 작품."}];
 const AUTH_STORAGE_KEY='taste-constellation.supabase-session.v1';
 const nativeFetch=window.fetch.bind(window);
-let authConfig=null,authSession=null,authUser=null,authReadyPromise=null;
+let authConfig=null,authSession=null,authUser=null,authReadyPromise=null,authResolved=false;
 let canReviewMetadata=false, googleReturn=null, refreshJob=null, accountEpoch=0;
 
 function readStoredAuth(){try{return JSON.parse(localStorage.getItem(AUTH_STORAGE_KEY)||'null')}catch{return null}}
@@ -238,11 +238,6 @@ const works={
  parasite:{externalId:'496243',title:'기생충',creator:'봉준호',type:'FILM',year:'2019',award:'🏆 Cannes · Oscar',quote:'“한 집의 잔디를 적신 비가 다른 집의 안방을 삼키는 작품.”',tags:['계급','공간','상승 욕망','침입'],score:91,posterUrl:'https://image.tmdb.org/t/p/w500/jjHccoFjbqlfr4VGLVLT7yek0Xn.jpg',poster:'poster-parasite',posterText:'PARA<br><b>SITE</b>'},
  her:{externalId:'152601',title:'Her',creator:'스파이크 존즈',type:'FILM',year:'2013',award:'🏆 Academy',quote:'“남의 사랑을 대필하던 남자가 목소리 하나에 자기 연애의 빈칸을 내주는 작품.”',tags:['외로움','인간과 비인간','친밀감','상실'],score:88,posterUrl:'https://image.tmdb.org/t/p/w500/tK1ybNdv4A3zuJkpvVKrslvAhEN.jpg',poster:'poster-her',posterText:'A SPIKE JONZE<br><b>HER</b>'}
 };
-const recs={
- evangelion:{deep:[['BOOK','노르웨이의 숲','무라카미 하루키','신지는 테이프를 되감고 와타나베는 도쿄를 걷는다. 상실을 견디는 반복이다.'],['FILM','시네도키, 뉴욕','찰리 카우프먼','신지의 내면은 세계만큼, 케이든의 무대는 도시만큼 커진다.'],['ANIME','Serial Experiments Lain','나카무라 류타로','신지가 마음의 벽을 허문 자리에 레인은 전선을 깐다.']],story:[['FILM','멜랑콜리아','라스 폰 트리에','지구보다 먼저 저스틴과 신지의 하루가 무너진다.','Melancholia'],['BOOK','유년기의 끝','아서 C. 클라크','인류가 하나가 되면 어제까지 내 아이였던 얼굴은 어디서 찾을까?',"Childhood's End"],['ANIME','건버스터','안노 히데아키','신지와 노리코가 지구를 지키는 동안 두 아이의 학창 시절이 사라진다.','Top wo Nerae! Gunbuster']],mood:[['FILM','릴리 슈슈의 모든 것','이와이 슌지','두 소년의 이어폰은 교실에서 혼자 닫을 수 있는 문이다.'],['BOOK','인간 실격','다자이 오사무','미움받지 않으려고 신지는 에바에 타고 요조는 모두를 웃긴다.'],['GAME','SIGNALIS','rose-engine','에바와 엘스터의 몸에 명령보다 오래된 기억이 깃든다.']],idea:[['BOOK','고독한 군중','데이비드 리스먼','조종석에서조차 남의 눈을 살피는 신지에게 리스먼이 이름을 붙인다.'],['FILM','퍼소나','잉마르 베리만','신지의 머릿속에 뒤섞인 목소리가 두 여자의 겹친 얼굴로 보인다.'],['MANGA','오야스미 푼푼','아사노 이니오','신지는 거인이 되고 푼푼은 새가 된다. 제 얼굴로 살기가 그만큼 어렵다.']],visual:[['FILM','2001: 스페이스 오디세이','스탠리 큐브릭','에바의 입과 HAL의 눈. 기계에 표정이 생기는 순간이 섬뜩하다.'],['ANIME','천사의 알','오시이 마모루','종말의 폐허에 한쪽은 십자가를, 한쪽은 알을 남긴다.'],['FILM','더 폴','타셈 싱','신지의 빈 무대와 병실 소녀의 모험은 아이의 마음을 빌린 세트다.']]},
- parasite:{deep:[['BOOK','위대한 개츠비','F. 스콧 피츠제럴드','기우가 올려다본 저택을 개츠비는 물 건너 초록 불빛으로 바라본다.'],['FILM','하이-라이즈','벤 웨틀리','반지하와 저택을 한 건물에 포개자 층수가 계급이 된다.'],['MANGA','도박묵시록 카이지','후쿠모토 노부유키','기우의 가짜 재학증명서와 카이지의 카드 한 장에 온 식구의 생계와 빚이 걸린다.']],story:[['FILM','어스','조던 필','계단을 내려가면 지상 가족의 삶을 흉내 내는 지하 가족이 기다린다.'],['BOOK','하녀','프리다 맥파든','고용주의 비밀을 알 때마다 집 안의 서열이 뒤집힌다.'],['ANIME','도쿄 갓파더즈','곤 사토시','폭우와 폭설에 밀려난 사람들이 가족의 경계를 다시 긋는다.']]},
- her:{deep:[['BOOK','클라라와 태양','가즈오 이시구로','사만다는 귀로, 클라라는 창문으로 주인의 외로움을 배운다.'],['ANIME','공각기동대','오시이 마모루','사만다에게 없는 몸을 소령은 옷처럼 바꿔 입는다.'],['FILM','로스트 인 트랜슬레이션','소피아 코폴라','이어폰을 빼거나 도쿄를 떠나면 끝날 대화라서 더 솔직해진다.']]}
-};
 let current='evangelion', mode='deep';
 let searchTimer=0, searchController=null, recAbort=null, deckCache=new Map, culturalContextCache=new Map, publisherCache=new Map, editorialCache=new Map, artworkCache=new Map, metadataProvenanceCache=new Map;
 let archive=[], archiveReady=false, archiveError='', tasteProfile={tags:[],statement:''}, similarityEdges=[], connectionGraph=[], constellationGraph=null, graphFilter='all', archiveQuery='', archiveType='all', archiveState='all', archiveSort='updated', toastTimer=0, pendingArchiveRestore=null, archiveRestoreInFlight=false;
@@ -297,7 +292,7 @@ function paintBridgeContext(w) {
   const retry=$('#contextRetry');
   if(retry)retry.onclick=()=>{retry.disabled=true;retry.textContent='확인 중…';loadCulturalContext(current,w)};
 }
-async function loadCulturalContext(id,w){if(w.mediaType==='GAME'&&w.evidenceUrl||w.wikidata?.matched&&w.wikidata.catalogVersion===2)return;if(culturalContextCache.has(id)){await culturalContextCache.get(id);return}const params=new URLSearchParams({title:w.title||'',originalTitle:w.originalTitle||'',year:w.year||'',mediaType:w.type||w.mediaType||'OTHER'}),job=fetch(`/api/cultural-context?${params}`).then(async r=>{const data=await r.json();if(!r.ok)throw new Error(data.error||'Wikidata');if(works[id]){
+async function loadCulturalContext(id,w){if(w.searchIdentityVerifiedAE||w.mediaType==='GAME'&&w.evidenceUrl||w.wikidata?.matched&&w.wikidata.catalogVersion===2)return;if(culturalContextCache.has(id)){await culturalContextCache.get(id);return}const params=new URLSearchParams({title:w.title||'',originalTitle:w.originalTitle||'',year:w.year||'',mediaType:w.type||w.mediaType||'OTHER'}),job=fetch(`/api/cultural-context?${params}`).then(async r=>{const data=await r.json();if(!r.ok)throw new Error(data.error||'Wikidata');if(works[id]){
     delete works[id].contextUnavailable;
     if(data.matched)works[id].wikidata=data;
     if(current===id)paintBridgeContext(works[id]);
@@ -307,8 +302,8 @@ async function loadCulturalContext(id,w){if(w.mediaType==='GAME'&&w.evidenceUrl|
     culturalContextCache.delete(id);
     if(works[id]){works[id].contextUnavailable=true;if(current===id)paintBridgeContext(works[id])}
     return null});culturalContextCache.set(id,job);await job}
-function paintPublishers(w){const box=$('#publisherContext'),type=w.type||w.mediaType||'OTHER';if(type!=='BOOK'){box.hidden=true;box.innerHTML='';return}const publishers=(w.publishers||[]).map(item=>typeof item==='string'?item:item.name).filter(Boolean);box.hidden=false;box.innerHTML=publishers.length?`<strong>한국어판 출판사</strong><div>${publishers.map(name=>`<span>▣ ${esc(name)}</span>`).join('')}</div><small>Google Books·Open Library에서 확인된 판본</small>`:'<small>한국어판 출판사 정보를 확인하고 있습니다.</small>'}
-async function loadBookPublishers(id,w){const type=w.type||w.mediaType||'OTHER';if(type!=='BOOK'||w._publishersLoaded)return;if(publisherCache.has(id)){await publisherCache.get(id);return}const params=new URLSearchParams({title:w.title||'',creator:w.creator||''}),job=fetch(`/api/book-publishers?${params}`).then(async r=>{const data=await r.json();if(!r.ok)throw new Error(data.error||'publishers');works[id].publishers=data.publishers||[];works[id]._publishersLoaded=true;if(current===id)paintPublishers(works[id]);return data}).catch(()=>{works[id]._publishersLoaded=true;if(current===id)paintPublishers(works[id]);return null});publisherCache.set(id,job);await job}
+function paintPublishers(w){const box=$('#publisherContext'),type=w.type||w.mediaType||'OTHER';if(type!=='BOOK'){box.hidden=true;box.innerHTML='';return}const publishers=(w.publishers||[]).map(item=>typeof item==='string'?item:item.name).filter(Boolean);box.hidden=false;box.innerHTML=publishers.length?`<strong>한국어판 출판사</strong><div>${publishers.map(name=>`<span>▣ ${esc(name)}</span>`).join('')}</div><small>Google Books·Open Library에서 확인된 판본</small>`:(w.searchIdentityVerifiedAE?'<small>판본 출판사 미표기</small>':'<small>한국어판 출판사 정보를 확인하고 있습니다.</small>')}
+async function loadBookPublishers(id,w){const type=w.type||w.mediaType||'OTHER';if(type!=='BOOK'||w.searchIdentityVerifiedAE||w._publishersLoaded)return;if(publisherCache.has(id)){await publisherCache.get(id);return}const params=new URLSearchParams({title:w.title||'',creator:w.creator||''}),job=fetch(`/api/book-publishers?${params}`).then(async r=>{const data=await r.json();if(!r.ok)throw new Error(data.error||'publishers');works[id].publishers=data.publishers||[];works[id]._publishersLoaded=true;if(current===id)paintPublishers(works[id]);return data}).catch(()=>{works[id]._publishersLoaded=true;if(current===id)paintPublishers(works[id]);return null});publisherCache.set(id,job);await job}
 async function loadEditorialIntro(id,w){if(w.quote||(w.editorialIntro&&!isGenericEditorial(w.editorialIntro)))return;if(editorialCache.has(id)){await editorialCache.get(id);return}const job=fetch('/api/editorial-intro',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({work:{...w,id}})}).then(async r=>{const data=await r.json();if(!r.ok)throw new Error(data.error||'editorial');if(data.text&&data.engine!=='metadata-editorial-v2'&&!isGenericEditorial(data.text)){works[id].editorialIntro=data.text;if(current===id&&!works[id].quote){const quote=$('#workQuote');quote.textContent=`“${data.text}”`;quote.hidden=false;quote.dataset.editorialEngine=data.engine||''}}return data}).catch(()=>null);editorialCache.set(id,job);await job}
 const compatibleMedia=(wanted,item)=>item.mediaType===wanted||(wanted==='BOOK'&&item.mediaType==='MANGA')||(wanted==='MANGA'&&item.mediaType==='BOOK')||(wanted==='ANIME'&&item.mediaType==='TV');
 function bestMetadataMatch(items,w){const normalized=value=>String(value||'').normalize('NFKC').toLowerCase().replace(/[^a-z0-9가-힣]/g,''),titles=[w.title,w.originalTitle].map(normalized).filter(Boolean),creator=normalized(w.creator),wantedYear=Number(w.year)||0,compatible=(items||[]).filter(item=>compatibleMedia(w.mediaType||w.type||'OTHER',item)),ranked=compatible.map(item=>{const aliases=[item.title,item.originalTitle,...(item.identityAliases||[])].map(normalized).filter(Boolean),itemCreator=normalized(item.creator),exact=titles.some(value=>aliases.includes(value)),creatorMatch=creator&&itemCreator&&(creator.includes(itemCreator)||itemCreator.includes(creator)),itemYear=Number(item.year)||0,yearDistance=wantedYear&&itemYear?Math.abs(wantedYear-itemYear):null,yearScore=yearDistance===0?35:yearDistance===1?12:yearDistance===null?0:-Math.min(120,yearDistance*18);return{item,score:(exact?100:0)+(creatorMatch?25:0)+yearScore+(item.posterUrl?4:0),yearDistance}}).filter(match=>!(wantedYear&&match.yearDistance!==null&&match.yearDistance>1&&!creator)).sort((a,b)=>b.score-a.score)[0];return ranked&&ranked.score>=20?ranked.item:null}
@@ -345,24 +340,29 @@ async function suggestMetadataRepair(button){const id=button.dataset.qualityId,f
 async function reviewMetadata(button){const item=button.closest('[data-report-id]'),decision=button.dataset.reviewDecision,note=item.querySelector('[data-resolution-note]').value;button.disabled=true;try{const r=await fetch(`/api/metadata-reports/${item.dataset.reportId}`,{method:'PATCH',headers:{'content-type':'application/json'},body:JSON.stringify({decision,resolutionNote:note})}),data=await r.json();if(!r.ok)throw new Error(data.error||'검수 결과를 저장하지 못했습니다.');await loadMetadataReviewQueue();toast(decision==='accepted'?`작품 정보를 반영했어요.${data.relatedResolved?` 관련 제안 ${data.relatedResolved}건도 함께 정리했습니다.`:''}`:'수정 제안을 반려했어요.')}catch(error){toast(error.message)}finally{button.disabled=false}}
 const metadataFieldLabels={poster_url:'포스터·표지',release_year:'발표 연도',creator:'창작자',title:'작품 제목',media_type:'매체 구분'};
 function metadataCompleteness(w){const text=value=>String(value||'').trim(),creator=text(w.creator),media=text(w.type||w.mediaType).toUpperCase(),checks=[{label:'발표 연도',issue:'year',ok:/^(18|19|20|21)\d{2}$/.test(text(w.year))},{label:'창작자',issue:'creator',ok:!missingCreator(creator)},{label:'포스터·표지',issue:'poster',ok:Boolean(safeUrl(w.posterUrl)||w.poster)},{label:'작품 소개',issue:'other',ok:Boolean(text(w.quote||w.editorialIntro||w.aiComment||w.description).length>=12)},{label:'매체 구분',issue:'media_type',ok:Boolean(media&&media!=='OTHER')},{label:'정보 출처',issue:'other',ok:Boolean(text(w.source||w.artwork?.source)||(w.wikidata?.matched===true))}],missing=checks.filter(item=>!item.ok);return{score:Math.round((checks.length-missing.length)/checks.length*100),missing}}
-function paintMetadataProvenance(w){const box=$('#metadataProvenance'),items=Array.isArray(w._metadataProvenance)?w._metadataProvenance:[],confidence=w._metadataConfidence,quality=metadataCompleteness(w);if(!box)return;const tierLabels={high:'높음',medium:'보통',basic:'기본'},score=Math.max(0,Math.min(100,Number(confidence?.score)||0)),missing=quality.missing.length?`<div class="metadata-missing">${quality.missing.map(item=>`<button type="button" data-metadata-missing="${esc(item.issue)}">＋ ${esc(item.label)} 보완</button>`).join('')}</div><small>비어 있거나 확인이 필요한 항목을 선택하면 수정 제안으로 이어집니다.</small>`:'<small class="metadata-complete">기본 작품 정보가 모두 채워졌습니다.</small>',verified=items.length?`<section class="metadata-verification"><header><strong>✓ 검증된 작품 정보</strong>${confidence?`<em class="${esc(confidence.tier)}">근거 신뢰도 ${esc(tierLabels[confidence.tier]||'기본')} · ${score}</em>`:''}</header>${confidence?`<i class="metadata-confidence"><b style="width:${score}%"></b></i>`:''}<div>${items.map(item=>{const label=metadataFieldLabels[item.field]||item.field,type=metadataEvidenceLabels[item.evidenceType]||'검증 자료',url=safeUrl(item.sourceUrl);return url?`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer nofollow" title="근거 신뢰도 ${esc(item.confidence||0)}">${esc(label)} · ${esc(type)} ↗</a>`:`<span title="근거 신뢰도 ${esc(item.confidence||0)}">${esc(label)} · ${esc(type)}</span>`}).join('')}</div><small>출처 권위와 원문 연결 여부를 기준으로 계산하며, 작품의 가치 평가는 아닙니다.</small></section>`:'<section class="metadata-verification empty"><small>공개 검수를 마친 근거 출처는 아직 없습니다.</small></section>';box.hidden=false;box.innerHTML=`<header class="metadata-quality-header"><strong>작품 정보 상태</strong><em>완성도 ${quality.score}%</em></header><i class="metadata-completeness"><b style="width:${quality.score}%"></b></i>${missing}${verified}`}
+function paintMetadataProvenance(w){const box=$('#metadataProvenance'),items=[...(Array.isArray(w._metadataProvenance)?w._metadataProvenance:[]),...(w.searchIdentityVerifiedAE?[{field:'정확한 판본',sourceUrl:w.evidenceUrl}]:[])],confidence=w._metadataConfidence,quality=metadataCompleteness(w);if(!box)return;const tierLabels={high:'높음',medium:'보통',basic:'기본'},score=Math.max(0,Math.min(100,Number(confidence?.score)||0)),missing=quality.missing.length?`<div class="metadata-missing">${quality.missing.map(item=>`<button type="button" data-metadata-missing="${esc(item.issue)}">＋ ${esc(item.label)} 보완</button>`).join('')}</div><small>비어 있거나 확인이 필요한 항목을 선택하면 수정 제안으로 이어집니다.</small>`:'<small class="metadata-complete">기본 작품 정보가 모두 채워졌습니다.</small>',verified=items.length?`<section class="metadata-verification"><header><strong>✓ 검증된 작품 정보</strong>${confidence?`<em class="${esc(confidence.tier)}">근거 신뢰도 ${esc(tierLabels[confidence.tier]||'기본')} · ${score}</em>`:''}</header>${confidence?`<i class="metadata-confidence"><b style="width:${score}%"></b></i>`:''}<div>${items.map(item=>{const label=metadataFieldLabels[item.field]||item.field,type=metadataEvidenceLabels[item.evidenceType]||'검증 자료',url=safeUrl(item.sourceUrl);return url?`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer nofollow" title="근거 신뢰도 ${esc(item.confidence||0)}">${esc(label)} · ${esc(type)} ↗</a>`:`<span title="근거 신뢰도 ${esc(item.confidence||0)}">${esc(label)} · ${esc(type)}</span>`}).join('')}</div><small>출처 권위와 원문 연결 여부를 기준으로 계산하며, 작품의 가치 평가는 아닙니다.</small></section>`:'<section class="metadata-verification empty"><small>공개 검수를 마친 근거 출처는 아직 없습니다.</small></section>';box.hidden=false;box.innerHTML=`<header class="metadata-quality-header"><strong>작품 정보 상태</strong><em>완성도 ${quality.score}%</em></header><i class="metadata-completeness"><b style="width:${quality.score}%"></b></i>${missing}${verified}`}
 async function loadMetadataProvenance(id,w){paintMetadataProvenance(w);if(w._metadataProvenanceLoaded)return;if(metadataProvenanceCache.has(id)){await metadataProvenanceCache.get(id);return}const job=fetch(`/api/metadata-provenance?workId=${encodeURIComponent(id)}`).then(async response=>{const data=await response.json();if(!response.ok)throw new Error(data.error||'provenance');works[id]._metadataProvenance=Array.isArray(data.items)?data.items:[];works[id]._metadataConfidence=data.confidence||null;works[id]._metadataProvenanceLoaded=true;if(current===id)paintMetadataProvenance(works[id]);return data}).catch(()=>{works[id]._metadataProvenance=[];works[id]._metadataConfidence=null;works[id]._metadataProvenanceLoaded=true;if(current===id)paintMetadataProvenance(works[id]);return null});metadataProvenanceCache.set(id,job);await job}
 const metadataValue=value=>value===null||value===undefined||value===''?'정보 없음':String(value);
 async function loadMetadataChangeHistory(){try{const r=await fetch('/api/metadata-changes'),data=await r.json();if(r.status===403||r.status===401)return;if(!r.ok)throw new Error(data.error||'변경 이력을 불러오지 못했습니다.');$('#metadataChangeList').innerHTML=data.items.length?data.items.map(item=>`<article class="metadata-review-item metadata-change-item" data-change-id="${item.id}"><header><strong>${esc(item.work_title)}</strong><span>${esc(metadataFieldLabels[item.field_name]||item.field_name)}</span></header><dl><dt>변경 전</dt><dd>${esc(metadataValue(item.previous_value))}</dd><dt>변경 후</dt><dd>${esc(metadataValue(item.new_value))}</dd>${item.source_url?`<dt>근거</dt><dd>${metadataSourceLink(item)}</dd>`:''}</dl><p>${new Date(item.changed_at).toLocaleString('ko-KR')} · ${item.status==='rolled_back'?'되돌림 완료':'반영됨'}</p>${item.status==='applied'?`<label>되돌림 메모<input data-rollback-note maxlength="2000" placeholder="되돌리는 이유(선택)" /></label><div><button type="button" data-rollback-change>이 변경 되돌리기</button></div>`:''}</article>`).join(''):'<p class="review-empty">아직 반영된 변경 이력이 없습니다.</p>'}catch(error){$('#metadataChangeList').innerHTML=`<p class="review-empty">${esc(error.message)}</p>`}}
 async function rollbackMetadata(button){const item=button.closest('[data-change-id]'),note=item.querySelector('[data-rollback-note]').value;if(!confirm('이 변경 전 값으로 복구할까요? 공용 작품 정보와 저장된 성좌에 함께 반영됩니다.'))return;button.disabled=true;try{const r=await fetch(`/api/metadata-changes/${item.dataset.changeId}`,{method:'PATCH',headers:{'content-type':'application/json'},body:JSON.stringify({note})}),data=await r.json();if(!r.ok)throw new Error(data.error||'변경을 되돌리지 못했습니다.');await Promise.all([loadMetadataChangeHistory(),loadMetadataReviewQueue()]);toast('작품 정보를 변경 전 값으로 복구했어요.')}catch(error){toast(error.message)}finally{button.disabled=false}}
+let operationalStylesReady;
 function loadOperationalStyles() {
-  if ($('#metadataOperationsStyles')) return;
+  if (operationalStylesReady) return operationalStylesReady;
   const stylesheet = document.createElement('link');
   stylesheet.id = 'metadataOperationsStyles';
   stylesheet.rel = 'stylesheet';
-  stylesheet.href = '/metadata-operations.css?v=1';
-  stylesheet.onerror = () => stylesheet.remove();
-  document.head.append(stylesheet);
+  stylesheet.href = '/metadata-operations.css?v=3';
+  operationalStylesReady = new Promise(resolve=>{
+    stylesheet.onload=resolve;
+    stylesheet.onerror=()=>{stylesheet.remove();operationalStylesReady=null;resolve()};
+    document.head.append(stylesheet);
+  });
+  return operationalStylesReady;
 }
-async function openMetadataReview(){const dialog=$('#metadataReviewDialog');dialog.showModal();loadOperationalStyles();try{await loadAiEditorialAbModule()}catch(error){toast(error.message);return}if(!canReviewMetadata||!dialog.open)return;await loadAiEditorialAb();void Promise.allSettled([loadOperationalHealth(),loadRecommendationMetrics(),loadAiAssistStatus(),loadMetadataReviewQueue(),loadMetadataChangeHistory(),loadMetadataQuality(),loadDuplicateCandidates(),loadIdentityExceptions(),loadDuplicateMergeHistory()]);scheduleOperationalHealth()}
+async function openMetadataReview(){const dialog=$('#metadataReviewDialog');await Promise.race([loadOperationalStyles(),new Promise(resolve=>setTimeout(resolve,1500))]);if(!canReviewMetadata||dialog.open)return;dialog.showModal();try{await loadAiEditorialAbModule()}catch(error){toast(error.message);return}if(!canReviewMetadata||!dialog.open)return;await loadAiEditorialAb();void Promise.allSettled([loadOperationalHealth(),loadRecommendationMetrics(),loadAiAssistStatus(),loadMetadataReviewQueue(),loadMetadataChangeHistory(),loadMetadataQuality(),loadDuplicateCandidates(),loadIdentityExceptions(),loadDuplicateMergeHistory()]);scheduleOperationalHealth()}
 async function searchMetadata(w){const queries=[w.originalTitle,w.title].filter((value,index,list)=>value&&list.indexOf(value)===index),responses=await Promise.allSettled(queries.map(query=>fetch(`/api/search?q=${encodeURIComponent(query)}`).then(async response=>{const data=await response.json();if(!response.ok)throw new Error('metadata');return data.items||[]}))),items=responses.flatMap(result=>result.status==='fulfilled'?result.value:[]);return bestMetadataMatch(items,w)}
-async function resolveWorkMetadata(id,w){if(w.year||w._metadataResolving||w._metadataResolved)return;w._metadataResolving=true;try{const matched=await searchMetadata(w);works[id]=matched?{...w,...matched,id,title:w.title||matched.title,creator:w.creator&&w.creator!=='작자 미상'?w.creator:matched.creator,_metadataResolved:true,_metadataResolving:false}:{...w,_metadataResolved:true,_metadataResolving:false};if(current===id)renderWork()}catch{works[id]={...w,_metadataResolved:true,_metadataResolving:false};if(current===id)$('#workYear').textContent='연도 정보 확인 불가'}}
-async function loadArtwork(id,w){if(w.reviewedPosterUrl && w.posterUrl === w.reviewedPosterUrl || w._artworkLoaded || w.mediaType==='GAME'&&w.posterUrl)return;if(artworkCache.has(id)){await artworkCache.get(id);return}const params=new URLSearchParams({title:w.title||'',originalTitle:w.originalTitle||'',creator:w.creator||'',mediaType:w.type||w.mediaType||'OTHER',year:w.year||'',externalId:w.id?.match(/^tmdb:(?:movie|tv):(\d+)$/)?.[1]||(/^wiki/i.test(w.id)?'':w.externalId||'')}),job=fetch(`/api/artwork?${params}`).then(async r=>{const data=await r.json();if(!r.ok)throw new Error(data.error||'artwork');works[id]._artworkLoaded=true;if(data.posterUrl && !works[id].reviewedPosterUrl){works[id].posterUrl=data.posterUrl;works[id].artwork={source:data.source,kind:data.kind,selection:data.selection,publisher:data.publisher||null,isbn:data.isbn||null,alternatives:data.alternatives||[]};if(current===id)paintPoster(works[id])}return data}).catch(()=>{works[id]._artworkLoaded=true;return null});artworkCache.set(id,job);await job}
+async function resolveWorkMetadata(id,w){if(w.searchIdentityVerifiedAE||w.year||w._metadataResolving||w._metadataResolved)return;w._metadataResolving=true;try{const matched=await searchMetadata(w);works[id]=matched?{...w,...matched,id,title:w.title||matched.title,creator:w.creator&&w.creator!=='작자 미상'?w.creator:matched.creator,_metadataResolved:true,_metadataResolving:false}:{...w,_metadataResolved:true,_metadataResolving:false};if(current===id)renderWork()}catch{works[id]={...w,_metadataResolved:true,_metadataResolving:false};if(current===id)$('#workYear').textContent='연도 정보 확인 불가'}}
+async function loadArtwork(id,w){if(w.searchIdentityVerifiedAE||w.reviewedPosterUrl && w.posterUrl === w.reviewedPosterUrl || w._artworkLoaded || w.mediaType==='GAME'&&w.posterUrl)return;if(artworkCache.has(id)){await artworkCache.get(id);return}const params=new URLSearchParams({title:w.title||'',originalTitle:w.originalTitle||'',creator:w.creator||'',mediaType:w.type||w.mediaType||'OTHER',year:w.year||'',externalId:w.id?.match(/^tmdb:(?:movie|tv):(\d+)$/)?.[1]||(/^wiki/i.test(w.id)?'':w.externalId||'')}),job=fetch(`/api/artwork?${params}`).then(async r=>{const data=await r.json();if(!r.ok)throw new Error(data.error||'artwork');works[id]._artworkLoaded=true;if(data.posterUrl && !works[id].reviewedPosterUrl){works[id].posterUrl=data.posterUrl;works[id].artwork={source:data.source,kind:data.kind,selection:data.selection,publisher:data.publisher||null,isbn:data.isbn||null,alternatives:data.alternatives||[]};if(current===id)paintPoster(works[id])}return data}).catch(()=>{works[id]._artworkLoaded=true;return null});artworkCache.set(id,job);await job}
 function paintPosterOrbit(work, items = []) {
   const seen = new Set([referenceKey(work.title)]);
   const picks = items.filter(pick => {
@@ -371,7 +371,6 @@ function paintPosterOrbit(work, items = []) {
     seen.add(key);
     return true;
   });
-  $('.nebula-featured').setAttribute('aria-label', `${work.title} 작품 정보`);
   $$('[data-orbit-pick]').forEach((button, index) => {
     const pick = picks[index];
     button.hidden = !pick;
@@ -432,7 +431,7 @@ function paintDetailPoster(w, poster, base) {
   else image.removeAttribute('src');
 }
 function paintPoster(w){
-  const cover=verifiedCover({...w,mediaType:w.mediaType||w.type},w);
+  const cover=w.searchIdentityVerifiedAE?'':verifiedCover({...w,mediaType:w.mediaType||w.type},w);
   if(!w.posterUrl&&cover)w.posterUrl=w.reviewedPosterUrl=cover;
   const p=$('#workPoster'),base=safeUrl(w.posterUrl),poster=safeUrl(detailArt[base])||base;
   if (base&&!navigator.connection?.saveData) artJob||=fetch('/detail-posters.json?v=4')
@@ -443,195 +442,189 @@ function paintPoster(w){
     }).catch(()=>{});
   paintDetailPoster(w,poster,base);
   p.className='poster '+(poster?'poster-live':(w.poster||'type-cover'));p.style.backgroundImage=poster?`linear-gradient(0deg,rgba(8,10,14,.36),rgba(8,10,14,.02)),url("${poster}")`:'';p.innerHTML=poster?`<span></span><i>${esc(w.year||'')}</i>`:`<span>${esc(w.posterText||w.title)}</span><i>${esc(w.year||'')}</i>`;p.title=w.artwork?.selection||'';p.setAttribute('aria-label',poster?`${w.title} 대표 이미지. ${w.artwork?.selection||'공식 데이터 제공처 이미지'}`:`${w.title} 이미지 준비 중`)}
-function renderWork(){$('#saveAuthCard').hidden=true;const w=works[current];paintPoster(w);$('#workType').textContent=w.type||w.mediaType;$('#workYear').textContent=w.year||'연도 확인 중';paintBridgeContext(w);paintPublishers(w);paintMetadataProvenance(w);const source=$('#workSource');source.textContent=w.source||'';source.hidden=!w.source;$('#workTitle').textContent=w.title;$('#workCreator').textContent=[w.creator,w.editionLabel].filter(Boolean).join(' · ');const intro=w.quote||(!isGenericEditorial(w.editorialIntro)&&w.editorialIntro),quote=$('#workQuote');quote.textContent=intro?`“${intro.replace(/^[“"]|[”"]$/g,'')}”`:w.description?'줄거리 · '+w.description.slice(0,180):'';quote.hidden=!quote.textContent;delete quote.dataset.editorialEngine;const dna=w.analysis?.tags?.map(t=>t.tag)||w.tags||[];$('#tasteTags').innerHTML=(dna.length?dna:['Taste DNA 분석 전']).map(t=>`<span class="tag">#${esc(t)}</span>`).join('');$('#saveBtn').classList.toggle('saved',archive.includes(current));$('#saveBtn').innerHTML=archive.includes(current)?'<span>✓</span> 내 성좌에서 빼기':'<span>＋</span> 내 성좌에 담기';renderRecs();loadArtwork(current,w);loadCulturalContext(current,w);loadBookPublishers(current,w);loadMetadataProvenance(current,w);loadEditorialIntro(current,w);resolveWorkMetadata(current,w)}
+function renderWork(){$('#saveAuthCard').hidden=true;const w=works[current];paintPoster(w);$('#workType').textContent=w.type||w.mediaType;$('#workYear').textContent=w.year||(w.searchIdentityVerifiedAE?'연도 미상':'연도 확인 중');paintBridgeContext(w);paintPublishers(w);paintMetadataProvenance(w);const source=$('#workSource');source.textContent=w.source||'';source.hidden=!w.source;$('#workTitle').textContent=w.title;$('#workCreator').textContent=[w.creator,w.editionLabel].filter(Boolean).join(' · ');const intro=w.quote||(!isGenericEditorial(w.editorialIntro)&&w.editorialIntro),quote=$('#workQuote');quote.textContent=intro?`“${intro.replace(/^[“"]|[”"]$/g,'')}”`:w.description?'줄거리 · '+w.description.slice(0,180):'';quote.hidden=!quote.textContent;delete quote.dataset.editorialEngine;const dna=w.analysis?.tags?.map(t=>t.tag)||w.tags||[];$('#tasteTags').innerHTML=(dna.length?dna:['Taste DNA 분석 전']).map(t=>`<span class="tag">#${esc(t)}</span>`).join('');$('#saveBtn').classList.toggle('saved',archive.includes(current));$('#saveBtn').innerHTML=archive.includes(current)?'<span>✓</span> 내 성좌에서 빼기':'<span>＋</span> 내 성좌에 담기';window.trial?.paintButton();renderRecs();loadArtwork(current,w);loadCulturalContext(current,w);loadBookPublishers(current,w);loadMetadataProvenance(current,w);loadEditorialIntro(current,w);resolveWorkMetadata(current,w)}
 async function batchMetadataRepair(){const button=$('#metadataQualityBatch'),selected=metadataQualityItems.filter(item=>metadataQualitySelected.has(item.work.id)).slice(0,10);if(!selected.length)return;if(!confirm(`선택한 ${selected.length}개 작품의 누락 정보를 조사해 검수 대기에 등록할까요? 작품 정보는 자동 변경되지 않습니다.`))return;button.disabled=true;button.textContent='무료 데이터 조사 중…';let submitted=0,skipped=0;try{for(const entry of selected){const w=entry.work,r=await fetch(`/api/search?q=${encodeURIComponent(w.originalTitle||w.title||'')}`),data=await r.json();if(!r.ok){skipped++;continue}const best=(data.items||[]).map(item=>({item,assessment:scoreMetadataCandidate(item,w)})).sort((a,b)=>b.assessment.score-a.assessment.score)[0];if(!best||best.assessment.score<55){skipped++;continue}let usedOther=false;for(const field of entry.missing){if(submitted>=20)break;const issue={year:'year',creator:'creator',poster:'poster',media_type:'media_type',intro:'other',source:'other'}[field]||'other';if(issue==='other'&&usedOther)continue;const value=metadataCandidateValue(best.item,field);if(value===null||value===undefined||String(value).trim()==='')continue;if(issue==='other')usedOther=true;const response=await fetch('/api/metadata-reports',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({work:{...w,id:w.id},issueType:issue,suggestedValue:String(value),evidenceType:'authority_database',sourceUrl:metadataCandidateUrl(best.item),note:`${best.item.source||'무료 메타데이터'} 일괄 보강 후보 · 작품 일치 참고 점수 ${best.assessment.score}점. 원문 확인 후 승인해 주세요.`})});if(response.ok)submitted++;else skipped++}}metadataQualitySelected.clear();renderMetadataQuality();await loadMetadataReviewQueue();toast(`${submitted}건을 검수 대기에 등록했어요.${skipped?` ${skipped}건은 근거 부족으로 건너뛰었습니다.`:''}`)}catch{toast('일괄 보강 중 일부 데이터를 불러오지 못했습니다.')}finally{button.textContent='선택 작품 일괄 보강';paintMetadataQualitySelection()}}
 const modePreview=new URLSearchParams(location.search).get('modePreview')==='130'?'v130':undefined;
-modePreview&&import('/e.js?v=130.1');
+modePreview&&import('/e.js?v=130.7');
 const instantJob=fetch('/search-catalog.json?v=3')
-  .then(r=>r.ok?r.json():Promise.reject())
-  .then(refs=>instantReferences=Array.isArray(refs)&&refs.length?refs:instantReferences)
-  .catch(()=>loadWorkReferences().then(refs=>instantReferences=refs.length?refs.filter(w=>w.posterUrl&&w.year&&!w.directOnly&&w.catalogStatus!=='quarantined'):instantReferences));
+.then(r=>r.ok?r.json():Promise.reject())
+.then(refs=>instantReferences=Array.isArray(refs)&&refs.length?refs:instantReferences)
+.catch(()=>loadWorkReferences().then(refs=>instantReferences=refs.length?refs.filter(w=>w.posterUrl&&w.year&&!w.directOnly&&w.catalogStatus!=='quarantined'):instantReferences));
 let refsJob;
 const hiddenTitles = new Set();
 let recentTitles=[],cardKey=referenceKey;
 const recTrail=[];
 function noteDeck(key,items){
-  for(const w of items){
-    const title=w.title, reason=w.curatedReason||w.reason||'';
-    if(recTrail.some(e=>e.key===key&&e.title===title&&e.reason===reason))continue;
-    recTrail.push({key,title,reason});
-  }
-  if(recTrail.length>90)recTrail.splice(0,recTrail.length-90);
+for(const w of items){
+const title=w.title, reason=w.reasonToken||w.curatedReason||w.reason||'';
+if(recTrail.some(e=>e.key===key&&e.title===title&&e.reason===reason))continue;
+recTrail.push({key,title,reason});
+}
+if(recTrail.length>90)recTrail.splice(0,recTrail.length-90);
 }
 let alreadyArchived=()=>false;
 function refreshArchiveTitles(){
-  alreadyArchived=archiveTitleIndex(archive.map(id=>works[id]),cardKey).has;
+alreadyArchived=archiveTitleIndex([...archive.map(id=>works[id]),...(window.trial?.activeWorks()||[])],cardKey).has;
 }
 function invalidateRecommendations(){
-  recAbort?.abort();
-  deckCache.clear();
-  refreshArchiveTitles();
+recAbort?.abort();
+deckCache.clear();
+refreshArchiveTitles();
 }
 instantJob.then(refs=>{cardKey=cardTitleKey(refs);refreshArchiveTitles()});
 const canSuggest = work => ![works[current].title,...recentTitles].some(t=>cardKey(t)===cardKey(work.title)) && !archive.includes(work.id) && !alreadyArchived(work) && !hiddenTitles.has(cardKey(work.title));
 function loadWorkReferences() {
-  return refsJob ||= fetch('/work-reference.json?v=17')
-    .then(response => response.ok ? response.json() : Promise.reject())
-    .then(items => Array.isArray(items) ? items : [])
-    .catch(() => { refsJob = null; return []; });
-}
-
-function guestDeck(id, connectionMode, references) {
-  const list = recs[id]?.[connectionMode] || recs[id]?.deep || [];
-  const reviewed=references.filter(ref=>!ref.searchOnly);
-  return list.map(([mediaType,title,creator,reason,originalTitle]) => {
-    const key = `static:${mediaType.toLowerCase()}:${encodeURIComponent(title)}`;
-    const work = withWorkReference({id:key, title, creator, mediaType, originalTitle, source:'Connection Mode'}, reviewed);
-    return {...work, id:work.referenceId || key, curatedReason:reason};
-  }).filter(work => work.year && work.posterUrl && work.editorialIntro && canSuggest(work))
-    .sort((a,b) => Number(hasWorkRecognition(b)) - Number(hasWorkRecognition(a)));
+return refsJob ||= fetch('/work-reference.json?v=17')
+.then(response => response.ok ? response.json() : Promise.reject())
+.then(items => Array.isArray(items) ? items : [])
+.catch(() => { refsJob = null; return []; });
 }
 
 let arrival=null, observationKey='', observer;
 const seenCards=new Set(), eventQueue=[];
 function flushRecEvents(){
-  while(eventQueue.length){
-    const events=eventQueue.splice(0,6);
-    void nativeFetch('/api/recommendation-events',{method:'POST',keepalive:true,credentials:'omit',
-      headers:{'content-type':'application/json',...(checkTraffic?{'x-taste-check':'1'}:{})},body:JSON.stringify({events})}).catch(()=>{});
-  }
+while(eventQueue.length){
+const events=eventQueue.splice(0,6);
+void nativeFetch('/api/recommendation-events',{method:'POST',keepalive:true,credentials:'omit',
+headers:{'content-type':'application/json',...(checkTraffic?{'x-taste-check':'1'}:{})},body:JSON.stringify({events})}).catch(()=>{});
+}
 }
 function queueRecEvent(eventType,dimensions){
-  if(modePreview)return;
-  if(!eventQueue.length)setTimeout(flushRecEvents,50);
-  eventQueue.push({eventType,...dimensions});
+if(modePreview||window.trial?.activeWorks().length)return;
+if(!eventQueue.length)setTimeout(flushRecEvents,50);
+eventQueue.push({eventType,...dimensions});
 }
 window.addEventListener('pagehide',flushRecEvents);
 const cardMedia=work=>work.mediaType||work.type||'OTHER';
 const dimensionsFor=id=>({mode,sourceMediaType:cardMedia(works[current]),targetMediaType:cardMedia(works[id])});
 function markSeen(id){
-  if(seenCards.has(id))return;
-  seenCards.add(id);
-  queueRecEvent('impression',dimensionsFor(id));
+if(seenCards.has(id))return;
+seenCards.add(id);
+queueRecEvent('impression',dimensionsFor(id));
 }
 function observeCards(){
-  observer?.disconnect();
-  if(!window.IntersectionObserver||document.hidden)return;
-  observer=new IntersectionObserver(entries=>{
-    for(const {target,intersectionRatio} of entries){
-      if(!target.isConnected||document.hidden||intersectionRatio<0.5)continue;
-      markSeen(target.dataset.recommendation);
-      observer.unobserve(target);
-    }
-  },{threshold:0.5});
-  for(const card of document.querySelectorAll('#recommendations [data-recommendation]'))observer.observe(card);
+observer?.disconnect();
+if(!window.IntersectionObserver||document.hidden)return;
+observer=new IntersectionObserver(entries=>{
+for(const {target,intersectionRatio} of entries){
+if(!target.isConnected||document.hidden||intersectionRatio<0.5)continue;
+markSeen(target.dataset.recommendation);
+observer.unobserve(target);
+}
+},{threshold:0.5});
+for(const card of document.querySelectorAll('#recommendations [data-recommendation]'))observer.observe(card);
 }
 document.addEventListener('visibilitychange',()=>{
-  if(document.hidden)flushRecEvents();
-  else observeCards();
+if(document.hidden)flushRecEvents();
+else observeCards();
 });
 async function openRecommendation(card){
-  const id=card.dataset.recommendation;
-  if(!works[id]||current===id||card.disabled)return;
-  card.disabled=true;
-  const dimensions=dimensionsFor(id);
-  markSeen(id);
-  queueRecEvent('click',dimensions);
-  const origin={mode,sourceMediaType:dimensions.sourceMediaType,fromWorkId:current};
-  await selectWork(id,{origin});
-  if(current===id&&arrival===origin)queueRecEvent('open',dimensions);
+const id=card.dataset.recommendation;
+if(!works[id]||current===id||card.disabled)return;
+card.disabled=true;
+const dimensions=dimensionsFor(id);
+markSeen(id);
+queueRecEvent('click',dimensions);
+const origin={mode,sourceMediaType:dimensions.sourceMediaType,fromWorkId:current};
+await selectWork(id,{origin});
+if(current===id&&arrival===origin)queueRecEvent('open',dimensions);
 }
+let reasonCardJob;
+function loadReasonCards(){return reasonCardJob ||= import('/reason-cards.js?v=1').catch(error=>{reasonCardJob=null;throw error})}
 async function renderRecs(){
-  const box=$('#recommendations'), selected=current, tabId=mode, key=`${current}:${mode}`;
-  observer?.disconnect();
-  if(observationKey!==key){observationKey=key;seenCards.clear()}
-  const scope=mode==='discovery'?'discovery':'featured';
-  const tab=$('#modeTabs [aria-selected="true"]');
-  $('#connectionIntro').textContent=tab.dataset.intro;
-  box.setAttribute('aria-labelledby',tab.id);
-  recAbort?.abort();
-  recAbort=new AbortController();const signal=recAbort.signal;
-  const cached=deckCache.get(key);
-  if(cached?.length&&cached.every(canSuggest)){paintDeck(cached);box.setAttribute('aria-busy','false');return;}
-  paintPosterOrbit(works[selected]);
-  box.setAttribute('aria-busy','true');
-  box.innerHTML='<p class="recommendation-loading">작품을 찾는 중…</p>';
-  let rescue=[];
-  try {
-    const own=recTrail.filter(e=>e.key.slice(0,e.key.lastIndexOf(':'))===selected);
-    const shown=own.slice(-18).map(e=>e.title);
-    const rest=recTrail.filter(e=>!own.includes(e)).map(e=>e.title);
-    const rs=recTrail.map(e=>[e.title,e.reason]);
-    if(!modePreview&&!authUser&&scope==='featured'&&recs[selected]){rescue=guestDeck(selected,mode,await instantJob).filter(w=>!recTrail.some(e=>cardKey(e.title)===cardKey(w.title)));if(signal.aborted)return;if(!recTrail.length&&rescue.length>=3){deckCache.set(key,rescue);paintDeck(rescue);return}}
-    const response=await fetch('/api/recommendations',{
-      method:'POST',headers:{'content-type':'application/json'},signal,
-      body:JSON.stringify({modePreview,work:{...works[selected],id:selected},mode:scope==='discovery'?'deep':tabId,scope,recent:recentTitles,shown,exposed:rest,previousReasons:rs})
-    });
-    const data=await response.json();
-    if(!response.ok)throw new Error(data.error);
-    if(signal.aborted || selected!==current || tabId!==mode)return;
-    const items=[];
-    for(const item of data.items||[])if(items.length<3&&canSuggest(item)&&!items.some(work=>cardKey(work.title)===cardKey(item.title)))items.push(item);
+const box=$('#recommendations'), selected=current, tabId=mode, key=`${current}:${mode}`;
+observer?.disconnect();
+if(observationKey!==key){observationKey=key;seenCards.clear()}
+const scope=mode==='discovery'?'discovery':'featured';
+const tab=$('#modeTabs [aria-selected="true"]');
+$('#connectionIntro').textContent=tab.dataset.intro;
+box.setAttribute('aria-labelledby',tab.id);
+if(!navReady||!$('#archiveView').hidden||(!authResolved&&(authSession?.access_token||readStoredAuth()?.access_token))||(authUser&&!archiveReady&&!archiveError)){recAbort?.abort();box.setAttribute('aria-busy','true');box.innerHTML='<p class="recommendation-loading">내 취향을 불러오는 중…</p>';return;}
+recAbort?.abort();
+recAbort=new AbortController();const signal=recAbort.signal;
+const cached=deckCache.get(key);
+if(cached?.length&&cached.every(canSuggest)){try{await paintDeck(cached,signal)}catch{if(!signal.aborted)box.textContent='추천 화면을 불러오지 못했습니다. 다시 시도해 주세요.'}finally{if(!signal.aborted)box.setAttribute('aria-busy','false')}return;}
+paintPosterOrbit(works[selected]);
+box.setAttribute('aria-busy','true');
+box.innerHTML='<p class="recommendation-loading">작품을 찾는 중…</p>';
+try {
+const ctx=await navContext(signal);if(!ctx)return;
+const trail=ctx.trail,own=trail.filter(e=>e.key.slice(0,e.key.lastIndexOf(':'))===selected);
+const shown=own.slice(-18).map(e=>e.title);
+const rest=trail.filter(e=>!own.includes(e)).map(e=>e.title);
+const rs=trail.map(e=>[e.title,e.reason]);
+const response=await fetch('/api/recommendations',{
+method:'POST',headers:{'content-type':'application/json'},signal,
+body:JSON.stringify({modePreview,work:{...works[selected],id:selected},mode:scope==='discovery'?'deep':tabId,scope,recent:ctx.recent,shown,exposed:rest,previousReasons:rs,...window.trial?.payload()})
+});
+const data=await response.json();
+if(!response.ok)throw new Error(data.error);
+if(signal.aborted || selected!==current || tabId!==mode)return;
+if(window.trial?.active())window.trial.summary(data.trial);
+const items=[];
+for(const item of data.items||[])if(items.length<3&&canSuggest(item)&&!items.some(work=>cardKey(work.title)===cardKey(item.title)))items.push(item);
 
-    if(items.length===3||modePreview&&/^(deep|visual)$/.test(mode))deckCache.set(key,items);
-    const persisted=items.filter(item=>item.persisted);
-    connectionGraph=[...persisted,...connectionGraph.filter(x=>!persisted.some(y=>y.fromWorkId===x.fromWorkId&&y.id===x.id&&String(y.mode).split(':')[0]===String(x.mode).split(':')[0]))];
-    paintDeck(items);
-    if(!items.length)box.textContent=mode==='visual'?'이 판본은 비교할 화면 구성이나 연출 근거가 아직 부족해요. 다른 탭을 살펴보세요.':'지금 이 관점으로 추천할 근거가 충분한 작품이 없어요.';
-  } catch(error) {
-    if(!signal.aborted&&rescue.length)paintDeck(rescue.slice(0,3));
-    else if(!signal.aborted)box.textContent='연결 작품을 불러오지 못했습니다. 다시 시도해 주세요.';
-  } finally {
-    if(!signal.aborted)box.setAttribute('aria-busy','false');
-  }
+if(items.length===3||modePreview&&/^(deep|visual)$/.test(mode))deckCache.set(key,items);
+const persisted=items.filter(item=>item.persisted);
+connectionGraph=[...persisted,...connectionGraph.filter(x=>!persisted.some(y=>y.fromWorkId===x.fromWorkId&&y.id===x.id&&String(y.mode).split(':')[0]===String(x.mode).split(':')[0]))];
+await paintDeck(items,signal);
+if(signal.aborted)return;
+if(!items.length)box.textContent=mode==='visual'?'이 판본은 비교할 화면 구성이나 연출 근거가 아직 부족해요. 다른 탭을 살펴보세요.':'지금 이 관점으로 추천할 근거가 충분한 작품이 없어요.';
+} catch(error) {
+if(!signal.aborted){if(window.trial?.active())window.trial.summary({unavailable:true});let rescue=[];if(!modePreview&&!authUser&&!window.trial?.activeWorks().length&&scope==='featured')try{rescue=(await import('/reason-evidence.js?v=3')).fallbackDeck(selected,tabId,await instantJob,withWorkReference,canSuggest,hasWorkRecognition).filter(w=>!recTrail.some(e=>cardKey(e.title)===cardKey(w.title)))}catch{}if(signal.aborted)return;if(rescue.length)try{await paintDeck(rescue.slice(0,3),signal)}catch{if(!signal.aborted)box.textContent='추천 화면을 불러오지 못했습니다.'}else box.textContent='연결 작품을 불러오지 못했습니다. 다시 시도해 주세요.';}
+} finally {
+if(!signal.aborted)box.setAttribute('aria-busy','false');
 }
-function paintDeck(items){
-  noteDeck(`${current}:${mode}`,items);
-  const intro=$('#modeTabs [aria-selected="true"]').dataset.intro;
-  $('#connectionIntro').textContent=items.some(w=>w.archiveMatch)
-    ?intro+' · 내 성좌에서 별점 4점 이상을 준 작품의 특징도 반영했어요.' : intro;
-  items.forEach(({archiveMatch,personalization,...w})=>works[w.id]={...works[w.id],...w});
-  paintPosterOrbit(works[current],items);$('#recommendations').innerHTML=items.length?items.map(w=>{
-  if(w.curatedReason)return`<article class="rec-card rec-action"><button class="rec-open" data-recommendation="${esc(w.id)}"><span class="type">${esc(w.mediaType)}</span><h4>${esc(w.title)}</h4><span class="creator">${esc(w.creator)}</span><p class="reason">“${esc(w.editorialIntro||w.curatedReason)}”</p><small>${esc(w.recognition?.[0]?.label||'')}</small></button></article>`;
-  const fallback=String(w.description||'').split(/[.!?。]\s*/)[0].slice(0,120),intro=isGenericEditorial(w.editorialIntro)?'':w.editorialIntro,sourceMedia=w.fromMediaType||works[w.fromWorkId||current]?.mediaType||works[w.fromWorkId||current]?.type||'OTHER',metric=`data-source-media="${esc(sourceMedia)}" data-target-media="${esc(w.mediaType||w.type||'OTHER')}"`;return`<article class="rec-card rec-action" data-card-id="${esc(w.id)}"><button class="rec-open" data-recommendation="${esc(w.id)}"><span class="type">${esc(w.mediaType)}</span>${w.exploratory?'<span class="match-score">연결 근거 부족 · 둘러보기</span>':Number.isFinite(w.similarity)?`<span class="match-score" title="기준 작품과의 연결 점수">작품 연결 ${Math.round(w.similarity*100)}/100</span>`:''}<h4>${esc(w.title)}</h4><span class="creator">${esc(w.creator)}</span><p class="reason">${intro?`“${esc(intro)}”`:esc(fallback)}</p>${w.connectionBasis&&!w.exploratory?`<p class="bridge-note">${esc(w.reason)}</p>`:''}<small>${w.recognition?.[0]?esc(w.recognition[0].label)+' · ':''}${(w.sharedTags||[]).map(t=>`#${esc(t)}`).join(' ')}${w.archiveMatch?' · 내 성좌와 닮은 점: '+esc(w.archiveMatch.tag):w.persisted?' · 성좌에 기록됨':''}</small></button><div ${modePreview?'style="display:none"':''} class="rec-feedback" aria-label="이 추천이 마음에 드나요?"><span>이 연결은 어때요?</span><button data-feedback="1" data-from="${esc(w.fromWorkId||current)}" data-to="${esc(w.id)}" data-mode="${esc(w.mode||mode)}" ${metric} data-shared="${esc(JSON.stringify(w.sharedTags||[]))}" class="${w.feedback===1?'selected':''}" aria-label="좋은 추천">♥</button><button data-feedback="-1" data-from="${esc(w.fromWorkId||current)}" data-to="${esc(w.id)}" data-mode="${esc(w.mode||mode)}" ${metric} data-shared="${esc(JSON.stringify(w.sharedTags||[]))}" aria-label="관심 없는 추천">숨기기</button></div></article>`}).join(''):'<div class="recommendation-loading">이 모드에서 충분히 닮은 작품을 찾지 못했습니다.</div>';observeCards()}
-async function sendRecommendationFeedback(button){const value=Number(button.dataset.feedback),card=button.closest('.rec-card');let sharedTags=[];try{sharedTags=JSON.parse(button.dataset.shared||'[]')}catch{}button.disabled=true;try{const r=await fetch('/api/recommendation-feedback',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({fromWorkId:button.dataset.from,toWorkId:button.dataset.to,mode:button.dataset.mode,value,sharedTags,discovery:mode==='discovery',sourceMediaType:button.dataset.sourceMedia,targetMediaType:button.dataset.targetMedia})}),data=await r.json();if(!r.ok)throw new Error(data.error||'feedback');if(value===-1){
-  hiddenTitles.add(cardKey(works[button.dataset.to].title));
-  const key=`${current}:${mode}`, visible=deckCache.get(key);
-  for(const [cachedKey,items] of deckCache){
-    if(items.some(item=>!canSuggest(item)))deckCache.delete(cachedKey);
-  }
-  card.remove();
-  paintPosterOrbit(works[current],visible?.filter(canSuggest));
-  if(!$('#recommendations .rec-card'))renderRecs();
-  toast('추천을 숨겼어요.');
-}else{deckCache.clear();button.classList.add('selected');toast(data.learnedTags?'이 취향의 결을 다음 추천에 반영할게요.':'좋은 연결로 기억했어요.')}}catch(error){button.disabled=false;toast(error.message||'반응을 저장하지 못했습니다.')}}
+}
+async function paintDeck(items,signal){
+const {renderRecCard}=await loadReasonCards();if(signal.aborted)return;
+noteDeck(`${current}:${mode}`,items);
+const intro=$('#modeTabs [aria-selected="true"]').dataset.intro;
+$('#connectionIntro').textContent=items.some(w=>w.archiveMatch)
+?intro+(window.trial?.active()?' · 임시 성좌에서 좋아한 작품의 특징도 반영했어요.':' · 내 성좌에서 별점 4점 이상을 준 작품의 특징도 반영했어요.') : intro;
+items.forEach(({archiveMatch,personalization,...w})=>works[w.id]={...works[w.id],...w});
+paintPosterOrbit(works[current],items);$('#recommendations').innerHTML=items.length?items.map(renderRecCard).join(''):'<div class="recommendation-loading">이 모드에서 충분히 닮은 작품을 찾지 못했습니다.</div>';observeCards()}
+async function sendRecommendationFeedback(button){if(window.trial?.feedback(button))return;const value=Number(button.dataset.feedback),card=button.closest('.rec-card');let sharedTags=[];try{sharedTags=JSON.parse(button.dataset.shared||'[]')}catch{}button.disabled=true;try{const r=await fetch('/api/recommendation-feedback',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({fromWorkId:button.dataset.from,toWorkId:button.dataset.to,mode:button.dataset.mode,value,sharedTags,discovery:mode==='discovery',sourceMediaType:button.dataset.sourceMedia,targetMediaType:button.dataset.targetMedia})}),data=await r.json();if(!r.ok)throw new Error(data.error||'feedback');if(value===-1){
+hiddenTitles.add(cardKey(works[button.dataset.to].title));
+const key=`${current}:${mode}`, visible=deckCache.get(key);
+for(const [cachedKey,items] of deckCache){
+if(items.some(item=>!canSuggest(item)))deckCache.delete(cachedKey);
+}
+card.remove();
+paintPosterOrbit(works[current],visible?.filter(canSuggest));
+if(!$('#recommendations .rec-card'))renderRecs();
+toast('추천을 숨겼어요.');
+}else{navReset();deckCache.clear();button.classList.add('selected');toast(data.learnedTags?'이 취향의 결을 다음 추천에 반영할게요.':'좋은 연결로 기억했어요.')}}catch(error){button.disabled=false;toast(error.message||'반응을 저장하지 못했습니다.')}}
 async function selectWork(id,{scrollToDetails=true,origin=null,restore=null}={}){
-  if(!Object.hasOwn(works,id))return;
-  const turn=++navigationTurn;
-  setSearchOpen(false);
-  if(restore)recentTitles=restore.recent||[];
-  else if(id!==current)recentTitles=origin||!scrollToDetails?[...recentTitles,works[current].title].slice(-10):[];
-  arrival=origin;
-  current=id;
-  mode=restore?.mode||'deep';
-  $$('#modeTabs button').forEach(b=>{
-    const active=b.dataset.mode===mode;
-    b.classList.toggle('active',active);
-    b.setAttribute('aria-selected',String(active));
-  });
-  const selected=works[id],reviewed=withWorkReference(selected,selected.searchOnly?[selected]:instantReferences);
-  if(reviewed.reviewedPosterUrl)works[id]=reviewed;
-  else{
-    const refs=await loadWorkReferences();
-    if(current!==id||turn!==navigationTurn)return;
-    works[id]=withWorkReference(works[id],refs);
-  }
-  renderWork();
-  saveWorkLocation(!!restore);
-  $('#searchInput').value='';
-  if(scrollToDetails)$('#workSection').scrollIntoView({
-    behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'
-  });
+if(!Object.hasOwn(works,id))return;
+const turn=++navigationTurn;
+setSearchOpen(false);
+recAbort?.abort();deckCache.clear();
+if(restore){recentTitles=[];recTrail.length=0;}
+else if(id!==current)recentTitles=origin||!scrollToDetails?[...recentTitles,works[current].title].slice(-10):[];
+arrival=origin;
+if(id!==current)$('#workDetails').open=false;
+current=id;
+mode=restore?.mode||'deep';
+$$('#modeTabs button').forEach(b=>{
+const active=b.dataset.mode===mode;
+b.classList.toggle('active',active);
+b.setAttribute('aria-selected',String(active));
+});
+const selected=works[id],reviewed=selected.searchIdentityVerifiedAE?selected:withWorkReference(selected,selected.searchOnly?[selected]:instantReferences);
+if(selected.searchIdentityVerifiedAE||reviewed.reviewedPosterUrl)works[id]=reviewed;
+else{
+const refs=await loadWorkReferences();
+if(current!==id||turn!==navigationTurn)return;
+works[id]=withWorkReference(works[id],refs);
+}
+showView(restore?.view||'discover',{restore:true,render:false});
+saveWorkLocation(!!restore);
+renderWork();
+$('#searchInput').value='';
+if(scrollToDetails)$('#workSection').scrollIntoView({
+behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'
+});
 }
 function toast(msg){const t=$('#toast');clearTimeout(toastTimer);t.textContent=msg;t.classList.add('show');toastTimer=setTimeout(()=>t.classList.remove('show'),2200)}
 function paintPreferenceSignals(){const box=$('#preferenceSignals');if(!box)return;const tags=tasteProfile.learnedTags||[];box.innerHTML=tags.length?`<div class="preference-title"><span>추천에서 학습한 취향</span><small>${Number(tasteProfile.feedbackCount)||0}개의 반응</small></div><div class="preference-tags">${tags.map(item=>`<span class="${item.sentiment==='more'?'more':'less'}">${item.sentiment==='more'?'＋':'−'} #${esc(item.tag)}</span>`).join('')}</div>`:'<p>추천에 반응하면 개인화된 취향 신호가 여기에 쌓입니다.</p>'}
@@ -639,17 +632,19 @@ function paintBridgeWork(){const box=$('#bridgeWork');if(!box)return;const items
 async function loadTasteProfile(){const owner=authUser;try{const r=await fetch('/api/taste-profile'),data=await r.json();if(owner===authUser&&r.ok){tasteProfile=data;$('#tasteStatement').textContent=data.statement;paintPreferenceSignals()}}catch{}}
 async function loadSimilarities(){const owner=authUser;try{const r=await fetch('/api/taste-similarities'),data=await r.json();if(owner===authUser)similarityEdges=r.ok?data.edges||[]:[]}catch{if(owner===authUser)similarityEdges=[]}}
 async function loadConnections(){const owner=authUser;try{const r=await fetch('/api/connections'),data=await r.json();if(owner!==authUser)return;connectionGraph=r.ok?(data.items||[]).filter(w=>w.mode!=='archive'):[];connectionGraph.forEach(w=>works[w.id]={...w,...works[w.id]})}catch{if(owner===authUser)connectionGraph=[]}}
-async function loadConstellationGraph(){const owner=authUser;try{const r=await fetch('/api/constellation'),data=await r.json();if(owner!==authUser)return null;if(!r.ok)throw new Error(data.error||'constellation');constellationGraph=data;(data.nodes||[]).forEach(w=>works[w.id]={...w,...works[w.id]});similarityEdges=(data.edges||[]).map(edge=>({sourceId:edge.sourceId,targetId:edge.targetId,similarity:edge.score}));return data}catch{if(owner===authUser){constellationGraph=null;await loadSimilarities()}return null}}
+let graphTurn=0,graphLoading=false,meaningJob;
+function openMeaning(){meaningJob||=import('/archive-meaning.js?v=1').catch(()=>{meaningJob=null});void meaningJob.then(()=>window.archiveMeaning?.sync())}
+async function loadConstellationGraph(){const owner=authUser,turn=++graphTurn,key=archive.join('|');graphLoading=true;window.archiveMeaning?.sync();try{const r=await fetch('/api/constellation'),data=await r.json();if(owner!==authUser||turn!==graphTurn||key!==archive.join('|'))return null;if(!r.ok)throw new Error(data.error||'constellation');constellationGraph={...data,archiveKey:key};(data.nodes||[]).forEach(w=>works[w.id]={...w,...works[w.id]});similarityEdges=(data.edges||[]).map(edge=>({sourceId:edge.sourceId,targetId:edge.targetId,similarity:edge.score}));return data}catch{if(owner===authUser&&turn===graphTurn){constellationGraph=null;await loadSimilarities()}return null}finally{if(owner===authUser&&turn===graphTurn){graphLoading=false;window.archiveMeaning?.sync()}}}
 const privateArchiveFields=['rating','myComment','aiComment','analysisStatus','analysis','archiveState','savedAt','updatedAt'];
 function clearArchiveSession(){
   for(const work of Object.values(works))for(const key of privateArchiveFields)delete work[key];
-  archive=[];archiveReady=false;archiveError='로그인이 필요합니다.';
+  archive=[];archiveReady=false;graphTurn++;graphLoading=false;window.archiveMeaning?.reset();archiveError='로그인이 필요합니다.';
   tasteProfile={tags:[],statement:''};similarityEdges=[];connectionGraph=[];constellationGraph=null;
   dismissUndo();archiveRestoreInFlight=false;
-  arrival=null;recentTitles=[];recTrail.length=0;hiddenTitles.clear();invalidateRecommendations();
+  arrival=null;recentTitles=[];recTrail.length=0;hiddenTitles.clear();navReset();invalidateRecommendations();
   observer?.disconnect();clearTimeout(toastTimer);
   $('#toast').textContent='';$('#toast').classList.remove('show');
-  $('#archiveCount').textContent='0';$('#archiveSearch').value='';archiveQuery='';
+  $('#archiveCount').textContent='0';$('#archiveSearch').value='';archiveQuery='';window.trial?.resetSummary();
   for(const id of ['#tasteStatement','#connectionDetail','#constellationStats','#dnaBars','#tasteTags','#recommendations','#connectionIntro'])$(id).textContent='';
   $('#constellation').onclick=null;
   for(const id of ['#saveDialog','#editArchiveDialog','#metadataReviewDialog']){
@@ -668,7 +663,7 @@ function mergeArchiveWork(w){
   for(const key of privateArchiveFields)if(Object.hasOwn(w,key))merged[key]=w[key];
   works[w.id]=merged;
 }
-async function loadArchive(){const owner=authUser;archiveError='';try{const r=await fetch('/api/archive');if(owner!==authUser)return;if(r.status===401&&!authUser){archiveReady=false;$('#archiveCount').textContent='0';paintArchiveAuth();return}const data=await r.json();if(owner!==authUser)return;if(!r.ok)throw new Error(data.error||'archive');const next=data.items.map(w=>w.id);archive=next;data.items.forEach(mergeArchiveWork);invalidateRecommendations();archiveReady=true;archiveError='';paintArchiveAuth();$('#archiveCount').textContent=archive.length;renderWork();if(!$('#archiveView').hidden){renderArchive();paintBridgeWork();renderTasteReport();renderArchiveManager()}await Promise.allSettled([loadTasteProfile(),loadConnections(),loadConstellationGraph()]);if(owner!==authUser)return;if(!$('#archiveView').hidden){renderArchive();paintBridgeWork();renderTasteReport();renderArchiveManager()}}catch(error){if(owner!==authUser)return;archiveReady=false;archiveError=error.message||'archive';$('#archiveCount').textContent='!';if(!$('#archiveView').hidden)$('#constellation').innerHTML='<div class="archive-empty">아카이브를 불러오지 못했습니다.<br><button class="archive-retry" data-retry-archive>다시 불러오기</button></div>';toast(error.message==='로그인이 필요합니다.'?'로그인 후 아카이브를 사용할 수 있어요.':'아카이브 연결을 확인해 주세요.')}}
+async function loadArchive(){const owner=authUser;archiveError='';try{const r=await fetch('/api/archive');if(owner!==authUser)return;if(r.status===401&&!authUser){archiveReady=false;paintArchiveAuth();return}const data=await r.json();if(owner!==authUser)return;if(!r.ok)throw new Error(data.error||'archive');const next=data.items.map(w=>w.id);archive=next;data.items.forEach(mergeArchiveWork);invalidateRecommendations();archiveReady=true;archiveError='';paintArchiveAuth();$('#archiveCount').textContent=archive.length;renderWork();if(!$('#archiveView').hidden){renderArchive();paintBridgeWork();renderTasteReport();renderArchiveManager()}await Promise.allSettled([loadTasteProfile(),loadConnections(),loadConstellationGraph()]);if(owner!==authUser)return;if(!$('#archiveView').hidden){renderArchive();paintBridgeWork();renderTasteReport();renderArchiveManager()}}catch(error){if(owner!==authUser)return;archiveReady=false;archiveError=error.message||'archive';$('#archiveCount').textContent='!';renderRecs();if(!$('#archiveView').hidden)$('#constellation').innerHTML='<div class="archive-empty">아카이브를 불러오지 못했습니다.<br><button class="archive-retry" data-retry-archive>다시 불러오기</button></div>';toast(error.message==='로그인이 필요합니다.'?'로그인 후 아카이브를 사용할 수 있어요.':'아카이브 연결을 확인해 주세요.')}}
 let tasteNoteStyles;
 function loadTasteNoteStyles(){
   return tasteNoteStyles ||= new Promise(resolve=>{
@@ -682,8 +677,9 @@ function loadTasteNoteStyles(){
 }
 function paintArchiveAuth(){
   const needsLogin=!archiveReady&&!authUser;
-  $('#archiveAuthCard').hidden=!needsLogin;
+  $('#archiveAuthCard').hidden=!needsLogin||window.trial?.active();
   $('#archiveContent').hidden=needsLogin;
+  window.trial?.paint();window.archiveMeaning?.sync();
 }
 async function openSaveNote(id){
   await loadTasteNoteStyles();
@@ -694,6 +690,8 @@ async function openSaveNote(id){
   dialog.showModal();
 }
 async function save(){
+  if(!authUser&&!window.trial)await import('/guest-trial.js?v=3').catch(()=>{});
+  if(window.trial?.active())return window.trial.toggle(current);
   if(!archiveReady){
     if(!authUser){
       const card=$('#saveAuthCard');
@@ -739,17 +737,21 @@ async function submitSave(){
     if(dialog.open&&dialog.dataset.workId===id)feedback.textContent=message;else toast(message);
   }finally{button.disabled=false;button.textContent='성좌에 담기'}
 }
-function showView(view){$('#discoverView').hidden=view!=='discover';$('#archiveView').hidden=view!=='archive';$$('[data-view]').forEach(b=>b.classList.toggle('active',b.dataset.view===view));if(view==='discover')renderRecs();if(view==='archive'){
+function showView(view,{restore=false,render=true}={}){
+ const changed=$('#archiveView').hidden===(view==='archive');
+ if(changed&&!restore&&navReady){saveWorkLocation(false,{view,keep:true});recAbort?.abort();deckCache.clear();}
+ $('#discoverView').hidden=view!=='discover';$('#archiveView').hidden=view!=='archive';$$('[data-view]').forEach(b=>b.classList.toggle('active',b.dataset.view===view));if(view==='discover'&&render)renderRecs();if(view==='archive'){
+  openMeaning();
   if(!$('#mapStyles')){
     const link=document.createElement('link');
     link.id='mapStyles';link.rel='stylesheet';link.href='/constellation-map.css?v=1';
     link.onerror=()=>link.remove();
     document.head.append(link);
   }
-  paintArchiveAuth();if(authUser&&!archiveReady&&archiveError)loadArchive();else{renderArchive();paintBridgeWork();renderTasteReport();renderArchiveManager()}}scrollTo({top:0,behavior:'smooth'})}
+  paintArchiveAuth();if(authUser&&!archiveReady&&archiveError)loadArchive();else{renderArchive();paintBridgeWork();renderTasteReport();renderArchiveManager()}}else window.archiveMeaning?.sync();if(changed||!restore)scrollTo({top:0,behavior:view==='archive'?'instant':'smooth'})}
 function constellationLayout(nodes,edges){if(nodes.length===1)return new Map([[nodes[0].id,[50,50]]]);const states=new Map(nodes.map((node,index)=>{const angle=-Math.PI/2+index*(Math.PI*2/nodes.length),radius=nodes.length<5?28:34;return[node.id,{x:50+Math.cos(angle)*radius,y:50+Math.sin(angle)*radius,vx:0,vy:0}]}));for(let step=0;step<64;step++){const list=[...states.entries()];for(let i=0;i<list.length;i++)for(let j=i+1;j<list.length;j++){const a=list[i][1],b=list[j][1],dx=a.x-b.x,dy=a.y-b.y,d2=Math.max(9,dx*dx+dy*dy),force=20/d2;a.vx+=dx*force;a.vy+=dy*force;b.vx-=dx*force;b.vy-=dy*force}for(const edge of edges){const a=states.get(edge.sourceId),b=states.get(edge.targetId);if(!a||!b)continue;const dx=b.x-a.x,dy=b.y-a.y,d=Math.max(1,Math.hypot(dx,dy)),target=18+(1-(Number(edge.score)||0))*28,force=(d-target)*(.004+(Number(edge.score)||0)*.006);a.vx+=dx/d*force;a.vy+=dy/d*force;b.vx-=dx/d*force;b.vy-=dy/d*force}for(const state of states.values()){state.vx+=(50-state.x)*.004;state.vy+=(50-state.y)*.004;state.vx*=.78;state.vy*=.78;state.x=Math.max(10,Math.min(90,state.x+state.vx));state.y=Math.max(13,Math.min(87,state.y+state.vy))}}return new Map([...states].map(([id,state])=>[id,[state.x,state.y]]))}
-function showConstellationNode(id){const w=works[id];if(!w)return;const node=(constellationGraph?.nodes||[]).find(item=>item.id===id),tags=w.analysis?.tags?.slice(0,4).map(t=>t.tag).join(' / ')||'Taste DNA 분석 전',links=(constellationGraph?.edges||[]).filter(edge=>edge.sourceId===id||edge.targetId===id),strongest=[...links].sort((a,b)=>b.score-a.score)[0],other=strongest&&(strongest.sourceId===id?strongest.targetId:strongest.sourceId),match=other&&works[other]?`<div class="vector-match">↔ ${esc(works[other].title)} · ${Math.round(strongest.score*100)}% 연결</div>`:'';$('#connectionDetail').innerHTML=`<strong>${esc(w.title)}</strong> — ${esc(tags)}${match}<div class="archive-review"><strong>${'★'.repeat(Math.max(0,Math.min(5,Number(w.rating)||0)))}</strong> ${esc(w.myComment||w.aiComment||'')}</div><small class="node-meta">${links.length}개 연결 · 성좌 중심도 ${Math.round((node?.centrality||0)*100)}</small>`}
-function showConstellationEdge(index){const edge=(constellationGraph?.edges||[])[index];if(!edge)return;const from=works[edge.sourceId],to=works[edge.targetId];if(!from||!to)return;$('#connectionDetail').innerHTML=`<div class="edge-detail-head"><strong>${esc(from.title)}</strong><span>↔</span><strong>${esc(to.title)}</strong><em>${Math.round(edge.score*100)}%</em></div><p>${esc(edge.reason||'Taste DNA가 닮은 작품입니다.')}</p><div class="edge-tags">${(edge.sharedTags||[]).map(tag=>`<span>#${esc(tag)}</span>`).join('')}</div><small>${edge.discovery?'추천에서 발견한 경로 · ':''}${esc((edge.mode||edge.type||'taste').toUpperCase())}</small>`}
+function showConstellationNode(id){window.archiveMeaning?.node(id)}
+function showConstellationEdge(edge){window.archiveMeaning?.edge(edge)}
 function starColumns(width){return Math.max(2,Math.floor(width/99))}
 function packedPositions(map,nodes){
   const cols=Math.min(starColumns(map.clientWidth),Math.ceil(Math.sqrt(nodes.length*1.3)));
@@ -779,7 +781,7 @@ function renderArchive(){if(!archiveReady){$('#constellation').innerHTML=archive
   const $map=$('#constellation'),dense=nodes.length>=5;
   $map.classList.toggle('dense',dense);
   if(!items.length){
-    $('#constellationStats').textContent='0개 작품 · 0개 연결';$('#constellation').innerHTML='<p class="archive-empty">아직 저장한 작품이 없습니다.<br>탐색에서 첫 작품을 성좌에 담아보세요.</p>';$('#connectionDetail').textContent='작품이 쌓이면 서로 닮은 이유를 연결해 드립니다.';$('#dnaBars').innerHTML='<p class="archive-empty">첫 작품을 저장하면 Taste DNA가 생성됩니다.</p>';return}let edges=(constellationGraph?.edges||similarityEdges.map((edge,index)=>({id:`legacy:${index}`,sourceId:edge.sourceId,targetId:edge.targetId,type:'taste',score:edge.similarity,reason:'Taste DNA가 닮은 작품입니다.',sharedTags:[]}))).filter(edge=>items.includes(edge.sourceId)&&items.includes(edge.targetId));if(graphFilter==='taste')edges=edges.filter(edge=>edge.type==='taste');if(graphFilter==='discovery')edges=edges.filter(edge=>edge.discovery||edge.type==='discovery');const positions=dense?packedPositions($map,nodes):constellationLayout(nodes,edges),positionById=new Map(items.map(id=>[id,positions.get(id)||[50,50]]));let lines=edges.map(edge=>{const a=positionById.get(edge.sourceId),b=positionById.get(edge.targetId),s=Math.max(0,Math.min(1,Number(edge.score)||0)),index=(constellationGraph?.edges||[]).indexOf(edge),kind=edge.discovery?'discovery':'taste';return`<line class="constellation-edge ${kind}" data-edge-index="${index}" x1="${a[0]}%" y1="${a[1]}%" x2="${b[0]}%" y2="${b[1]}%" stroke-opacity="${(.22+s*.72).toFixed(2)}" stroke-width="${(1+s*2.4).toFixed(2)}"/>`}).join('');const bridge=constellationGraph?.bridge;
+    $('#constellationStats').textContent='0개 작품 · 0개 연결';$('#constellation').innerHTML='<p class="archive-empty">아직 저장한 작품이 없습니다.<br>탐색에서 첫 작품을 성좌에 담아보세요.</p>';$('#connectionDetail').textContent='작품이 쌓이면 서로 닮은 이유를 연결해 드립니다.';$('#dnaBars').innerHTML='<p class="archive-empty">첫 작품을 저장하면 Taste DNA가 생성됩니다.</p>';return}let edges=(constellationGraph?.edges||similarityEdges.map((edge,index)=>({id:`legacy:${index}`,sourceId:edge.sourceId,targetId:edge.targetId,type:'taste',score:edge.similarity,reason:'Taste DNA가 닮은 작품입니다.',sharedTags:[]}))).filter(edge=>items.includes(edge.sourceId)&&items.includes(edge.targetId));if(graphFilter==='taste')edges=edges.filter(edge=>edge.type==='taste');if(graphFilter==='discovery')edges=edges.filter(edge=>edge.discovery||edge.type==='discovery');const positions=dense?packedPositions($map,nodes):constellationLayout(nodes,edges),positionById=new Map(items.map(id=>[id,positions.get(id)||[50,50]]));let lines=edges.map((edge,index)=>{const a=positionById.get(edge.sourceId),b=positionById.get(edge.targetId),s=Math.max(0,Math.min(1,Number(edge.score)||0)),kind=edge.discovery?'discovery':'taste';return`<line class="constellation-edge ${kind}" data-edge-index="${index}" tabindex="0" role="button" aria-label="${esc(works[edge.sourceId]?.title)} ↔ ${esc(works[edge.targetId]?.title)} 연결" x1="${a[0]}%" y1="${a[1]}%" x2="${b[0]}%" y2="${b[1]}%" stroke-opacity="${(.22+s*.72).toFixed(2)}" stroke-width="${(1+s*2.4).toFixed(2)}"/>`}).join('');const bridge=constellationGraph?.bridge;
   const stars=nodes.map(node=>{
     const p=positionById.get(node.id),w=works[node.id],type=String(w.type||w.mediaType||'OTHER').toLowerCase();
     const size=Math.min(1.45,1+Number(node.centrality||0)*.08);
@@ -799,14 +801,15 @@ function renderArchive(){if(!archiveReady){$('#constellation').innerHTML=archive
       return;
     }
     const edge=event.target.closest('[data-edge-index]');
-    if(edge)showConstellationEdge(Number(edge.dataset.edgeIndex));
+    if(edge)showConstellationEdge(edges[Number(edge.dataset.edgeIndex)]);
   };
+  $map.onkeydown=e=>{const line=e.target.closest('[data-edge-index]');if(line&&['Enter',' '].includes(e.key)){e.preventDefault();showConstellationEdge(edges[Number(line.dataset.edgeIndex)])}};
   const stats=constellationGraph?.stats;
   $('#constellationStats').textContent=stats?`${items.length}개 작품 · ${edges.length}개 연결 · ${stats.clusters}개 취향 군집`:`${items.length}개 작품 · 연결 분석 중`;
   const dna=tasteProfile.tags||[];$('#dnaBars').innerHTML=dna.length?dna.map(d=>`<div class="dna-row"><div class="dna-label"><span>${esc(d.tag)}</span><span>${Number(d.score)||0}</span></div><div class="dna-track"><i style="width:${Math.max(0,Math.min(100,Number(d.score)||0))}%"></i></div></div>`).join('')+`<small class="dna-engine">Taste DNA · ${edges.length}개의 현재 표시 연결 · ${stats?.discoveryConnections||0}개의 발견 연결</small>`:`<p class="archive-empty">${esc(tasteProfile.statement||'저장한 작품을 분석하고 있어요.')}</p>`}
 
-function tasteReportData(){const nodes=(constellationGraph?.nodes||archive.map(id=>works[id]).filter(Boolean)),edges=constellationGraph?.edges||[],media=new Map;for(const work of nodes){const type=String(work.mediaType||work.type||'OTHER').toUpperCase();media.set(type,(media.get(type)||0)+1)}const mediaItems=[...media.entries()].sort((a,b)=>b[1]-a[1]),topTags=(tasteProfile.tags||[]).slice(0,5),bridge=works[constellationGraph?.bridge]||nodes[0],strongest=[...edges].sort((a,b)=>Number(b.score)-Number(a.score))[0],from=strongest&&works[strongest.sourceId],to=strongest&&works[strongest.targetId],statement=tasteProfile.statement||'작품을 더 저장하면 취향을 설명하는 문장이 만들어집니다.',text=[`나의 취향 성좌 · ${nodes.length}개 작품`,statement,topTags.length?`핵심 취향: ${topTags.map(item=>`#${item.tag}`).join(' ')}`:'',bridge?`핵심 다리 작품: ${bridge.title}`:'',from&&to?`가장 강한 연결: ${from.title} ↔ ${to.title} (${Math.round(Number(strongest.score)*100)}%)`:'','취향 성좌에서 만들었습니다.'].filter(Boolean).join('\n');return{nodes,edges,mediaItems,topTags,bridge,strongest,from,to,statement,text}}
-function renderTasteReport(){const box=$('#tasteReportBody');if(!box)return;const report=tasteReportData();$('#shareTasteReport').disabled=!report.nodes.length;if(!report.nodes.length){box.innerHTML='<p class="report-empty">작품을 저장하면 취향 리포트가 만들어집니다.</p>';return}const maxMedia=Math.max(1,...report.mediaItems.map(([,count])=>count)),connection=report.from&&report.to?`<div class="report-block report-connection"><span>가장 강한 연결</span><strong>${esc(report.from.title)} <i>↔</i> ${esc(report.to.title)}</strong><small>${Math.round(Number(report.strongest.score)*100)}% · ${esc(report.strongest.reason||'Taste DNA가 닮은 작품')}</small></div>`:`<div class="report-block report-connection"><span>가장 강한 연결</span><strong>두 번째 작품을 기다리고 있어요</strong><small>작품이 둘 이상이면 연결의 강도를 분석합니다.</small></div>`;box.innerHTML=`<blockquote>${esc(report.statement)}</blockquote><div class="report-grid"><div class="report-block"><span>매체 구성</span><div class="media-mix">${report.mediaItems.map(([type,count])=>`<div><b>${esc(type)}</b><i><em style="width:${count/maxMedia*100}%"></em></i><small>${count}</small></div>`).join('')}</div></div><div class="report-block"><span>핵심 취향</span><div class="report-tags">${report.topTags.map(item=>`<b>#${esc(item.tag)} <small>${Math.round(Number(item.score)||0)}</small></b>`).join('')||'<small>분석 중</small>'}</div></div><div class="report-block"><span>핵심 다리 작품</span><strong>${esc(report.bridge?.title||'분석 중')}</strong><small>${report.bridge?`${Math.round(Number(report.bridge.centrality||0)*100)} 중심도 · ${report.edges.filter(edge=>edge.sourceId===report.bridge.id||edge.targetId===report.bridge.id).length}개 연결`:''}</small></div>${connection}</div>`}
+function tasteReportData(){const nodes=(constellationGraph?.nodes||archive.map(id=>works[id]).filter(Boolean)),edges=constellationGraph?.edges||[],media=new Map;for(const work of nodes){const type=String(work.mediaType||work.type||'OTHER').toUpperCase();media.set(type,(media.get(type)||0)+1)}const mediaItems=[...media.entries()].sort((a,b)=>b[1]-a[1]),topTags=(tasteProfile.tags||[]).slice(0,5),bridge=works[constellationGraph?.bridge]||nodes[0],strongest=[...edges].sort((a,b)=>Number(b.score)-Number(a.score))[0],from=strongest&&works[strongest.sourceId],to=strongest&&works[strongest.targetId],statement=tasteProfile.statement||'작품을 더 저장하면 취향을 설명하는 문장이 만들어집니다.',text=[`나의 취향 성좌 · ${nodes.length}개 작품`,statement,topTags.length?`핵심 취향: ${topTags.map(item=>`#${item.tag}`).join(' ')}`:'',bridge?`핵심 다리 작품: ${bridge.title}`:'',from&&to?`계산상 가까운 연결: ${from.title} ↔ ${to.title} (${Math.round(Number(strongest.score)*100)}%)`:'','취향 성좌에서 만들었습니다.'].filter(Boolean).join('\n');return{nodes,edges,mediaItems,topTags,bridge,strongest,from,to,statement,text}}
+function renderTasteReport(){const box=$('#tasteReportBody');if(!box)return;const report=tasteReportData();$('#shareTasteReport').disabled=!report.nodes.length;if(!report.nodes.length){box.innerHTML='<p class="report-empty">작품을 저장하면 취향 리포트가 만들어집니다.</p>';return}const maxMedia=Math.max(1,...report.mediaItems.map(([,count])=>count)),connection=report.from&&report.to?`<div class="report-block report-connection"><span>계산상 가까운 연결</span><strong>${esc(report.from.title)} <i>↔</i> ${esc(report.to.title)}</strong><small>${Math.round(Number(report.strongest.score)*100)}% · 유사도 계산 · 실제 연결 근거와 별도</small></div>`:`<div class="report-block report-connection"><span>계산상 가까운 연결</span><strong>두 번째 작품을 기다리고 있어요</strong><small>작품이 둘 이상이면 연결의 강도를 분석합니다.</small></div>`;box.innerHTML=`<blockquote>${esc(report.statement)}</blockquote><div class="report-grid"><div class="report-block"><span>매체 구성</span><div class="media-mix">${report.mediaItems.map(([type,count])=>`<div><b>${esc(type)}</b><i><em style="width:${count/maxMedia*100}%"></em></i><small>${count}</small></div>`).join('')}</div></div><div class="report-block"><span>핵심 취향</span><div class="report-tags">${report.topTags.map(item=>`<b>#${esc(item.tag)} <small>${Math.round(Number(item.score)||0)}</small></b>`).join('')||'<small>분석 중</small>'}</div></div><div class="report-block"><span>핵심 다리 작품</span><strong>${esc(report.bridge?.title||'분석 중')}</strong><small>${report.bridge?`${Math.round(Number(report.bridge.centrality||0)*100)} 중심도 · ${report.edges.filter(edge=>edge.sourceId===report.bridge.id||edge.targetId===report.bridge.id).length}개 연결`:''}</small></div>${connection}</div>`}
 async function shareTasteReport(){const report=tasteReportData();if(!report.nodes.length)return;try{if(navigator.share){await navigator.share({title:'나의 취향 성좌',text:report.text,url:location.origin});return}await navigator.clipboard.writeText(`${report.text}\n${location.origin}`);toast('개인 감상을 제외한 취향 요약을 복사했어요.')}catch(error){if(error.name!=='AbortError')toast('취향 요약을 공유하지 못했습니다.')}}
 async function archiveTool(action,file){
   const owner=authUser;
@@ -845,96 +848,120 @@ function offerUndo(work){
 }
 async function deleteArchiveItem(id){if(archiveRestoreInFlight)return;const owner=authUser,work=works[id]&&{...works[id]};if(!work||!confirm(`“${work.title}”을 내 성좌에서 삭제할까요?`))return;try{const r=await fetch(`/api/archive/${encodeURIComponent(id)}`,{method:'DELETE'}),data=await r.json();if(owner!==authUser)return;if(!r.ok)throw new Error(data.error||'delete');for(const key of privateArchiveFields)delete works[id][key];archive=archive.filter(item=>item!==id);invalidateRecommendations();$('#archiveCount').textContent=archive.length;await Promise.all([loadTasteProfile(),loadConstellationGraph()]);if(owner!==authUser)return;renderArchive();paintBridgeWork();renderTasteReport();renderArchiveManager();if(current===id)renderWork();offerUndo(work)}catch(error){if(owner===authUser)toast(error.message||'삭제하지 못했습니다.')}}
 async function restoreArchiveItem(work){if(!work||!authUser||archiveRestoreInFlight)return;const owner=authUser;archiveRestoreInFlight=true;clearTimeout(undoTimer);const button=$('[data-undo-archive-delete]');if(button){button.disabled=true;button.textContent='복원 중…'}try{const r=await fetch('/api/archive',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({work,rating:work.rating||5,myComment:work.myComment||'',archiveState:work.archiveState||'completed'})}),data=await r.json();if(owner!==authUser)return;if(!r.ok)throw new Error(data.error||'restore');works[work.id]={...work,...data.work};archive=[work.id,...archive.filter(id=>id!==work.id)];invalidateRecommendations();if(pendingArchiveRestore===work)dismissUndo();$('#archiveCount').textContent=archive.length;await Promise.all([loadTasteProfile(),loadConstellationGraph()]);if(owner!==authUser)return;renderArchive();paintBridgeWork();renderTasteReport();renderArchiveManager();if(current===work.id)renderWork();toast('작품을 다시 성좌에 복원했어요.')}catch(error){if(owner===authUser&&pendingArchiveRestore===work){offerUndo(work);$('#archiveUndo').firstChild.textContent='복원 실패. 다시 시도하세요. '}}finally{archiveRestoreInFlight=false}}
-async function deleteAllAccountData(){if(!confirm('저장한 작품, 감상, Taste DNA, 추천 반응과 성좌 연결을 모두 삭제합니다. 이 작업은 되돌릴 수 없습니다. 계속할까요?'))return;const phrase=prompt('최종 확인을 위해 DELETE를 입력해 주세요.');if(phrase!=='DELETE'){if(phrase!==null)toast('확인 문구가 일치하지 않아 삭제하지 않았습니다.');return}const button=$('#deleteAccountData');button.disabled=true;button.textContent='삭제하는 중…';try{const response=await fetch('/api/account-data',{method:'DELETE',headers:{'content-type':'application/json'},body:JSON.stringify({confirmation:phrase})}),data=await response.json();if(!response.ok)throw new Error(data.error||'delete');archive=[];archiveReady=true;invalidateRecommendations();archiveError='';tasteProfile={tags:[],statement:''};similarityEdges=[];connectionGraph=[];constellationGraph={nodes:[],edges:[],bridge:null};$('#archiveCount').textContent='0';renderArchive();paintPreferenceSignals();paintBridgeWork();renderTasteReport();renderArchiveManager();toast('개인 취향 데이터를 모두 삭제했습니다.')}catch(error){toast(error.message||'데이터를 삭제하지 못했습니다.')}finally{button.disabled=false;button.textContent='내 취향 데이터 모두 삭제'}}
-let navigationTurn=0;
+async function deleteAllAccountData(){if(!confirm('저장한 작품, 감상, Taste DNA, 추천 반응과 성좌 연결을 모두 삭제합니다. 이 작업은 되돌릴 수 없습니다. 계속할까요?'))return;const phrase=prompt('최종 확인을 위해 DELETE를 입력해 주세요.');if(phrase!=='DELETE'){if(phrase!==null)toast('확인 문구가 일치하지 않아 삭제하지 않았습니다.');return}const button=$('#deleteAccountData');button.disabled=true;button.textContent='삭제하는 중…';try{const response=await fetch('/api/account-data',{method:'DELETE',headers:{'content-type':'application/json'},body:JSON.stringify({confirmation:phrase})}),data=await response.json();if(!response.ok)throw new Error(data.error||'delete');archive=[];archiveReady=true;invalidateRecommendations();archiveError='';tasteProfile={tags:[],statement:''};similarityEdges=[];connectionGraph=[];constellationGraph={nodes:[],edges:[],bridge:null,associations:[],archiveKey:''};window.archiveMeaning?.sync();$('#archiveCount').textContent='0';renderArchive();paintPreferenceSignals();paintBridgeWork();renderTasteReport();renderArchiveManager();toast('개인 취향 데이터를 모두 삭제했습니다.')}catch(error){toast(error.message||'데이터를 삭제하지 못했습니다.')}finally{button.disabled=false;button.textContent='내 취향 데이터 모두 삭제'}}
+let navigationTurn=0,navReady=false;
+const navContexts=new Map(),navStorage='taste-nav-v1';
+let exactSearchEditionJobAE;
+const verifiedSearchEditionsAE=()=>exactSearchEditionJobAE||=(fetch('/search-editions-AE.json?v=1').then(r=>r.ok?r.json():[]).catch(()=>[]));
+let navSalt;
+function navSession(){
+if(!navSalt){try{navSalt=sessionStorage.getItem(navStorage)||crypto.randomUUID();sessionStorage.setItem(navStorage,navSalt)}catch{navSalt=crypto.randomUUID()}}
+return navSalt;
+}
+function navReset(){navSalt=null;navContexts.clear();try{sessionStorage.removeItem(navStorage);sessionStorage.removeItem(navStorage+'-hidden')}catch{}}
+function navHide(){try{sessionStorage.setItem(navStorage+'-hidden',JSON.stringify([...hiddenTitles].slice(-30)))}catch{}}
+function navUnhide(){if(!authUser)try{for(const t of JSON.parse(sessionStorage.getItem(navStorage+'-hidden')||'[]').slice(-30))if(typeof t==='string'&&t.length<=240)hiddenTitles.add(t)}catch{}}
+const routeKey=u=>u.pathname+u.search, navState=()=>history.state?.v===1&&history.state.path===routeKey(new URL(location.href))?history.state:null;
+const navStrings=(a,n,m=240)=>Array.isArray(a)?a.slice(-n).filter(t=>typeof t==='string'&&t.length<=m):[];
+function publicTrail(a,opaque=false){return Array.isArray(a)?a.slice(-90).filter(e=>e&&typeof e.key==='string'&&e.key.length<=520&&typeof e.title==='string'&&e.title.length<=240).map(e=>({key:e.key,title:e.title,reason:typeof e.reason==='string'&&e.reason.length<=500&&(!opaque||modePreview||/^rk1:[0-9a-f]+:[0-9a-f]+:[0-9]+$/.test(e.reason))?e.reason:''})):[]}
+async function navScope(){
+const saved=archive.map(id=>[id,works[id]?.rating,works[id]?.archiveState]).sort(),trial=(window.trial?.activeWorks()||[]).map(w=>w.id).sort();
+const key=JSON.stringify([navSession(),authUser?.id||authUser?.email||'guest',saved,trial,[...hiddenTitles].sort()]);
+const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(key));
+return Array.from(new Uint8Array(bytes),b=>b.toString(16).padStart(2,'0')).join('');
+}
+async function navContext(signal){
+const state=navState(),scope=await navScope();if(signal.aborted||state?.entry!==navState()?.entry)return false;
+const old=navContexts.get(state?.entry)||state?.context,modeKey='mode:'+current+':'+mode,prior=navContexts.get(modeKey);
+if(old?.scope===scope){recentTitles=navStrings(old.recent,10);recTrail.splice(0,recTrail.length,...publicTrail(old.trail));}
+else if(old){recentTitles=[];recTrail.length=0;}
+const ctx=!old&&prior?.scope===scope&&JSON.stringify(prior.recent)===JSON.stringify(recentTitles)?prior:{scope,recent:navStrings(recentTitles,10),trail:publicTrail(recTrail)};
+if(state){navContexts.set(state.entry,ctx);navContexts.set(modeKey,ctx);while(navContexts.size>48)navContexts.delete(navContexts.keys().next().value);history.replaceState({...state,context:{...ctx,trail:publicTrail(ctx.trail,true)}},'');}
+return ctx;
+}
 function localReference(item){
-  item=publicReference(item);
-  const key=[item.title,item.originalTitle].filter(Boolean).map(referenceKey).sort((a,b)=>a.length-b.length||a.localeCompare(b))[0];
-  const edition=['MANGA','BOOK'].includes(item.mediaType)?'series':item.year;
-  return {...item,id:item.id||['catalog',item.mediaType.toLowerCase(),key,edition].join(':'),source:item.source||'검수 카탈로그'};
+item=publicReference(item);
+const key=[item.title,item.originalTitle].filter(Boolean).map(referenceKey).sort((a,b)=>a.length-b.length||a.localeCompare(b))[0];
+const edition=['MANGA','BOOK'].includes(item.mediaType)?'series':item.year;
+return {...item,id:item.id||['catalog',item.mediaType.toLowerCase(),key,edition].join(':'),source:item.source||'검수 카탈로그'};
 }
 function navigationSnapshot(work){
-  const fields=['id','externalId','canonicalKey','title','originalTitle','mediaType','type',
-    'year','creator','editionLabel','source','posterUrl','description','editorialIntro','tags','recognition'];
-  const snapshot=Object.fromEntries(fields.filter(key=>Object.hasOwn(work,key)).map(key=>[key,work[key]]));
-  return JSON.stringify(snapshot).length<=32768?snapshot:null;
+const fields=['id','externalId','canonicalKey','title','originalTitle','mediaType','type',
+'year','creator','editionLabel','source','posterUrl','reviewedPosterUrl','description','editorialIntro','tags','recognition','searchIdentityVerifiedAE','searchOnly','directOnly','evidenceUrl'];
+const snapshot=Object.fromEntries(fields.filter(key=>Object.hasOwn(work,key)).map(key=>[key,work[key]]));
+return JSON.stringify(snapshot).length<=32768?snapshot:null;
 }
-function saveWorkLocation(replace){
-  const work=works[current],url=new URL(location.href);
-  if(url.searchParams.has('auth'))return;
-  const params=new URLSearchParams({work:current,title:work.title,media:cardMedia(work)});
-  if(work.year)params.set('year',work.year);
-  if(mode!=='deep')params.set('mode',mode);
-  modePreview&&params.set('modePreview','130');
-  const same=url.searchParams.get('work')===current;
-  url.search=params;
-  const state={recent:recentTitles,origin:arrival,work:navigationSnapshot(work)};
-  history[replace||same?'replaceState':'pushState'](state,'',url);
-  document.title=work.title+' · 취향 성좌';
+function saveWorkLocation(replace,{view=$('#archiveView').hidden?'discover':'archive',keep=false}={}){
+const work=works[current],url=new URL(location.href),old=navState();if(url.searchParams.has('auth'))return;
+if(!replace){const params=new URLSearchParams({work:current,title:work.title,media:cardMedia(work)});if(work.year)params.set('year',work.year);if(work.searchIdentityVerifiedAE&&work.editionLabel)params.set('edition',work.editionLabel);if(mode!=='deep')params.set('mode',mode);if(view==='archive')params.set('view','archive');if(modePreview)params.set('modePreview','130');url.search=params;}
+const same=routeKey(url)===routeKey(new URL(location.href)),previous=replace||same||keep?old:null;
+const state={v:1,path:routeKey(url),entry:(replace||same)&&old?.entry||crypto.randomUUID(),work:navigationSnapshot(work),origin:arrival,context:previous?.context||null};
+if(keep&&old&&navContexts.has(old.entry))navContexts.set(state.entry,navContexts.get(old.entry));
+history[replace||same?'replaceState':'pushState'](state,'',url);
+document.title=view==='archive'?'내 성좌 · 취향 성좌':url.searchParams.has('work')?work.title+' · 취향 성좌':'취향 성좌';
 }
 async function restoreWorkLocation(){
-  setSearchOpen(false);
-  $('#searchInput').value='';
-  const turn=++navigationTurn;
-  const params=new URLSearchParams(location.search),requestedId=params.get('work')||'evangelion';
-  const title=params.get('title'),media=params.get('media'),year=params.get('year');
-  const mode=Array.from(document.querySelectorAll('#modeTabs button')).find(b=>b.dataset.mode===params.get('mode'))?.dataset.mode||'deep';
-  const state=history.state||{};
-  if(!document.querySelector('#archiveView').hidden)showView('discover');
-  const matches=w=>(!media||cardMedia(w)===media)&&(!year||Number(w.year)===Number(year))&&
-    (!title||[w.title,w.originalTitle,...(w.aliases||[])].some(name=>name&&referenceKey(name)===referenceKey(title)));
-  let workId=Object.keys(works).find(key=>key===requestedId);
-  if(!workId&&requestedId.length<=500&&(!title||title.length<=500)){
-    const saved=state.work;
-    if(saved?.id===requestedId&&saved.title===title&&cardMedia(saved)===media&&String(saved.year||'')===(year||'')){
-      works[saved.id]=saved;
-      return selectWork(saved.id,{restore:{mode,recent:state.recent},origin:state.origin});
-    }
-    const byIdentity=references=>references.filter(w=>w.posterUrl&&w.catalogStatus!=='quarantined'&&matches(w)).map(localReference)
-      .filter(w=>w.id===requestedId||w.providerId===requestedId||(year&&title&&media&&w.legacyId===requestedId));
-    let exact=byIdentity(instantReferences);
-    if(!exact.length)exact=byIdentity(await instantJob);
-    if(!exact.length)exact=byIdentity(await loadWorkReferences());
-    if(turn!==navigationTurn)return;
-    let match=null;
-    if(exact.length===1){
-      const record=exact[0];
-      match=record.id===requestedId?record:{...record,id:record.providerId};
-    }
-    if(!match&&title&&media){
-      try{
-        const response=await fetch('/api/search?q='+encodeURIComponent(title));
-        const items=response.ok?(await response.json()).items||[]:[];
-        match=items.find(w=>w.id===requestedId&&matches(w));
-      }catch{}
-    }
-    if(turn!==navigationTurn)return;
-    if(match){
-      workId=match.id;
-      works[match.id]=match;
-    }
-  }
-  if(turn!==navigationTurn)return;
-  if(!workId||(params.has('work')&&!matches(works[workId]))){
-    toast('해당 작품을 찾지 못했습니다. 제목을 다시 검색해 주세요.');
-    renderWork();return;
-  }
-  if(!params.has('work')){
-    const home=location.href;
-    await selectWork('evangelion',{scrollToDetails:false,restore:{mode:'deep'}});
-    if(current==='evangelion'){history.replaceState(null,'',home);document.title='취향 성좌';scrollTo(0,0)}
-    return;
-  }
-  await selectWork(workId,{restore:{mode,recent:state.recent},origin:state.origin});
+setSearchOpen(false);
+$('#searchInput').value='';
+const turn=++navigationTurn;recAbort?.abort();deckCache.clear();
+const params=new URLSearchParams(location.search),requestedId=params.get('work')||'evangelion';
+const title=params.get('title'),media=params.get('media'),year=params.get('year'),edition=params.get('edition');
+const mode=Array.from(document.querySelectorAll('#modeTabs button')).find(b=>b.dataset.mode===params.get('mode'))?.dataset.mode||'deep';
+const state=navState()||{},view=params.get('view')==='archive'?'archive':'discover',trusted=state.context?.scope===await navScope();if(turn!==navigationTurn)return;
+const matches=w=>(!media||cardMedia(w)===media)&&(!year||Number(w.year)===Number(year))&&
+(!title||[w.title,w.originalTitle,...(w.aliases||[])].some(name=>name&&referenceKey(name)===referenceKey(title)))&&(!edition||w.editionLabel===edition);
+let workId=Object.keys(works).find(key=>key===requestedId);
+if(workId&&edition&&!matches(works[workId]))workId=null;
+if(!workId&&requestedId.length<=500&&(!title||title.length<=500)){
+const saved=trusted&&state.work;
+if(saved?.id===requestedId&&saved.title===title&&cardMedia(saved)===media&&String(saved.year||'')===(year||'')){
+works[saved.id]=saved;
+return selectWork(saved.id,{scrollToDetails:view==='discover',restore:{mode,view},origin:trusted?state.origin:null});
 }
-window.addEventListener('popstate',restoreWorkLocation);
+const byIdentity=references=>references.filter(w=>w.posterUrl&&w.catalogStatus!=='quarantined'&&matches(w)).map(localReference)
+.filter(w=>w.id===requestedId||w.providerId===requestedId||(year&&title&&media&&w.legacyId===requestedId));
+const recovery=await verifiedSearchEditionsAE();if(turn!==navigationTurn)return;
+let exact=recovery.filter(x=>x.record?.searchIdentityVerifiedAE&&x.record.id===requestedId&&matches(x.record)).map(x=>x.record);
+if(!exact.length)exact=byIdentity(instantReferences);
+if(!exact.length)exact=byIdentity(await instantJob);
+if(!exact.length)exact=byIdentity(await loadWorkReferences());
+if(turn!==navigationTurn)return;
+let match=null;
+if(exact.length===1){
+const record=exact[0];
+match=record.id===requestedId?record:{...record,id:record.providerId};
+}
+if(!match&&title&&media){
+try{
+const response=await fetch('/api/search?q='+encodeURIComponent(edition?title+' '+edition:title));
+const items=response.ok?(await response.json()).items||[]:[];
+match=items.find(w=>w.id===requestedId&&matches(w));
+}catch{}
+}
+if(turn!==navigationTurn)return;
+if(match){
+workId=match.id;
+works[match.id]={...works[match.id],...match};
+}
+}
+if(turn!==navigationTurn)return;
+if(!workId||(params.has('work')&&!matches(works[workId]))){
+toast('해당 작품을 찾지 못했습니다. 제목을 다시 검색해 주세요.');
+if(view==='archive')showView(view,{restore:true});else if($('#discoverView').hidden)showView('discover',{restore:true});else renderWork();return;
+}
+if(!params.has('work')){
+await selectWork('evangelion',{scrollToDetails:false,restore:{mode,view},origin:trusted?state.origin:null});scrollTo(0,0);return;
+}
+await selectWork(workId,{scrollToDetails:view==='discover',restore:{mode,view},origin:trusted?state.origin:null});
+}
+window.addEventListener('popstate',()=>{if(navReady)void restoreWorkLocation()});
 
 $('#graphFilters').onclick=e=>{const button=e.target.closest('[data-graph-filter]');if(!button)return;graphFilter=button.dataset.graphFilter;$$('#graphFilters button').forEach(item=>item.classList.toggle('active',item===button));renderArchive()};
 $('#shareTasteReport').onclick=shareTasteReport;
 $('#exportArchiveJson').onclick=()=>archiveTool('exportArchiveJson');$('#exportArchiveCsv').onclick=()=>archiveTool('exportArchiveCsv');$('#importArchiveButton').onclick=()=>$('#importArchiveFile').click();$('#importArchiveFile').onchange=e=>archiveTool('importArchiveJson',e.target.files?.[0]);
 $('#deleteAccountData').onclick=deleteAllAccountData;
-$('#archiveSearch').oninput=e=>{archiveQuery=e.target.value;renderArchiveManager()};$('#archiveTypeFilter').onchange=e=>{archiveType=e.target.value;renderArchiveManager()};$('#archiveStateFilter').onchange=e=>{archiveState=e.target.value;renderArchiveManager()};$('#archiveSort').onchange=e=>{archiveSort=e.target.value;renderArchiveManager()};$('#archiveLibrary').onclick=e=>{const open=e.target.closest('[data-library-open]'),edit=e.target.closest('[data-library-edit]'),remove=e.target.closest('[data-library-delete]');if(edit)return openArchiveEditor(edit.dataset.libraryEdit);if(remove)return deleteArchiveItem(remove.dataset.libraryDelete);if(open){showView('discover');selectWork(open.dataset.libraryOpen)}};$('#editArchiveForm').onsubmit=e=>{e.preventDefault();updateArchiveItem()};
-function selectConnectionMode(button){mode=button.dataset.mode;saveWorkLocation(true);$$('#modeTabs button').forEach(item=>{const active=item===button;item.classList.toggle('active',active);item.setAttribute('aria-selected',String(active))});renderRecs()}
+$('#archiveSearch').oninput=e=>{archiveQuery=e.target.value;renderArchiveManager()};$('#archiveTypeFilter').onchange=e=>{archiveType=e.target.value;renderArchiveManager()};$('#archiveStateFilter').onchange=e=>{archiveState=e.target.value;renderArchiveManager()};$('#archiveSort').onchange=e=>{archiveSort=e.target.value;renderArchiveManager()};$('#archiveLibrary').onclick=e=>{const open=e.target.closest('[data-library-open]'),edit=e.target.closest('[data-library-edit]'),remove=e.target.closest('[data-library-delete]');if(edit)return openArchiveEditor(edit.dataset.libraryEdit);if(remove)return deleteArchiveItem(remove.dataset.libraryDelete);if(open)selectWork(open.dataset.libraryOpen)};$('#editArchiveForm').onsubmit=e=>{e.preventDefault();updateArchiveItem()};
+function selectConnectionMode(button){if(mode===button.dataset.mode)return;mode=button.dataset.mode;recAbort?.abort();deckCache.clear();saveWorkLocation(false);$$('#modeTabs button').forEach(item=>{const active=item===button;item.classList.toggle('active',active);item.setAttribute('aria-selected',String(active))});renderRecs()}
 $('#modeTabs').onclick=e=>{const b=e.target.closest('button');if(b)selectConnectionMode(b)};
 $('#modeTabs').onkeydown=e=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;const tabs=$$('#modeTabs [role="tab"]'),currentIndex=tabs.indexOf(document.activeElement);if(currentIndex<0)return;e.preventDefault();const next=e.key==='Home'?0:e.key==='End'?tabs.length-1:(currentIndex+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length;tabs[next].focus();selectConnectionMode(tabs[next])};
 $('#recommendations').onclick=e=>{const feedback=e.target.closest('[data-feedback]');if(feedback){sendRecommendationFeedback(feedback);return}const card=e.target.closest('[data-recommendation]');if(card)void openRecommendation(card)};
@@ -943,150 +970,150 @@ $('#saveForm').onsubmit=e=>{e.preventDefault();submitSave()};
 const searchCache=new Map();
 let partialQuery=null;
 function previewFor(query){
-  const {key,mediaType}=reviewedQuery(query,new Set(instantReferences.map(w=>referenceKey(w.title))));
-  return instantReferences.filter(w=>(!mediaType||mediaType===w.mediaType)&&
-    [w.title,w.originalTitle,...(w.aliases||[])].some(t=>key&&reviewedTitleKey(t)===key)).map(localReference);
+const {key,mediaType}=reviewedQuery(query,new Set(instantReferences.map(w=>referenceKey(w.title))));
+return instantReferences.filter(w=>(!mediaType||mediaType===w.mediaType)&&
+[w.title,w.originalTitle,...(w.aliases||[])].some(t=>key&&reviewedTitleKey(t)===key)).map(localReference);
 }
 function sameSearchOption(a,b){
-  if(a.id===b.id||a.providerId===b.id||b.providerId===a.id)return true;
-  if(a.mediaType!==b.mediaType||!a.year||Number(a.year)!==Number(b.year))return false;
-  if(referenceKey(a.title)!==referenceKey(b.title))return false;
-  const left=referenceKey(a.creator),right=referenceKey(b.creator);
-  return left===right||(!['BOOK','MANGA'].includes(a.mediaType)&&(missingCreator(left)||missingCreator(right)));
+if(a.id===b.id||a.providerId===b.id||b.providerId===a.id)return true;
+if(a.mediaType!==b.mediaType||!a.year||Number(a.year)!==Number(b.year))return false;
+if(referenceKey(a.title)!==referenceKey(b.title))return false;
+const left=referenceKey(a.creator),right=referenceKey(b.creator);
+return left===right||(!['BOOK','MANGA'].includes(a.mediaType)&&(missingCreator(left)||missingCreator(right)));
 }
 function mergeSearch(preview,data){
-  const items=preview.map(work=>({...data.items.find(item=>sameSearchOption(work,item)),...work}));
-  const ids=new Set(items.map(work=>work.id));
-  for(const item of data.items){
-    if(item?.id&&item.title&&!ids.has(item.id)&&!preview.some(work=>sameSearchOption(work,item))){
-      items.push(item);
-      ids.add(item.id);
-    }
-  }
-  const sources={...data.sources};
-  if(preview.length)sources['검수 카탈로그']='ok';
-  return {...data,items:items.slice(0,18),sources};
+const items=preview.map(work=>({...data.items.find(item=>sameSearchOption(work,item)),...work}));
+const ids=new Set(items.map(work=>work.id));
+for(const item of data.items){
+if(item?.id&&item.title&&!ids.has(item.id)&&!preview.some(work=>sameSearchOption(work,item))){
+items.push(item);
+ids.add(item.id);
+}
+}
+const sources={...data.sources};
+if(preview.length)sources['검수 카탈로그']='ok';
+return {...data,items:items.slice(0,18),sources};
 }
 function addSearchOption(work){
-  const option=document.createElement('button');
-  option.type='button';
-  option.className='search-result';
-  option.setAttribute('role','option');
-  option.dataset.result=work.id;
-  option.innerHTML='<span class="result-thumb"></span><span><strong></strong><small></small></span>';
-  const poster=safeUrl(work.posterUrl).replace(/^https:\/\/image\.tmdb\.org\/t\/p\/(original|w\d+)\//,'https://image.tmdb.org/t/p/w92/');
-  if(poster)option.firstElementChild.style.backgroundImage='url('+JSON.stringify(poster)+')';
-  const label=option.querySelector('strong');
-  label.textContent=work.title;
-  if(work.source){
-    const source=document.createElement('em');
-    source.className='provider-pill';
-    source.textContent=work.source;
-    label.append(source);
-  }
-  option.querySelector('small').textContent=[work.mediaType,work.year||'연도 미상',work.creator,work.editionLabel].filter(Boolean).join(' · ');
-  $('#searchResults').append(option);
+const option=document.createElement('button');
+option.type='button';
+option.className='search-result';
+option.setAttribute('role','option');
+option.dataset.result=work.id;
+option.innerHTML='<span class="result-thumb"></span><span><strong></strong><small></small></span>';
+const poster=safeUrl(work.posterUrl).replace(/^https:\/\/image\.tmdb\.org\/t\/p\/(original|w\d+)\//,'https://image.tmdb.org/t/p/w92/');
+if(poster)option.firstElementChild.style.backgroundImage='url('+JSON.stringify(poster)+')';
+const label=option.querySelector('strong');
+label.textContent=work.title;
+if(work.source){
+const source=document.createElement('em');
+source.className='provider-pill';
+source.textContent=work.source;
+label.append(source);
+}
+option.querySelector('small').textContent=[work.mediaType,work.year||'연도 미상',work.creator,work.editionLabel].filter(Boolean).join(' · ');
+$('#searchResults').append(option);
 }
 function paintSearch(data,{pending=false,full=false}={}){
-  const list=$('#searchResults'),status=$('#sourceStatus');
-  list.querySelector('.search-message')?.remove();
-  const visible=new Set([...list.querySelectorAll('[data-result]')].map(option=>option.dataset.result));
-  for(const work of data.items){
-    if(typeof work.id!=='string'||!work.id||['__proto__','constructor','prototype'].includes(work.id))continue;
-    works[work.id]={...work,...works[work.id]};
-    if(!visible.has(work.id))addSearchOption(work);
-  }
-  partialQuery=data.partial?$('#searchInput').value.trim():null;
-  const active=Object.keys(data.sources).filter(key=>data.sources[key]==='ok');
-  let message='';
-  status.className='source-status';
-  if(pending){
-    status.classList.add('loading');
-    message=data.items.length?'검수한 작품을 먼저 표시했어요. 다른 결과도 찾는 중…'
-      :full?'전체 검색처의 응답을 기다리고 있어요…':'영화·책·애니를 함께 찾고 있어요…';
-    status.textContent=message;
-  }else if(data.partial){
-    status.classList.add('partial');
-    const note=data.failed?'검색 서비스에 연결하지 못했어요.':'일부 검색처에서 응답하지 않았어요.';
-    status.textContent=note+' 검색창에서 Enter로 다시 시도할 수 있어요.';
-    message=note+' 다시 검색하기';
-  }else{
-    status.textContent=active.length?active.join(' · ')+' 검색 완료':'검색 완료';
-    if(!data.items.length)message='검색 결과가 없습니다. 다른 제목으로 찾아보세요.';
-  }
-  if(message){
-    const note=document.createElement(data.partial?'button':'div');
-    note.className='search-message';
-    note.textContent=message;
-    if(data.partial){
-      note.type='button';
-      note.setAttribute('role','option');
-      note.classList.add('search-result');
-      note.dataset.retrySearch='';
-    }else note.setAttribute('role','presentation');
-    list.append(note);
-  }
+const list=$('#searchResults'),status=$('#sourceStatus');
+list.querySelector('.search-message')?.remove();
+const visible=new Set([...list.querySelectorAll('[data-result]')].map(option=>option.dataset.result));
+for(const work of data.items){
+if(typeof work.id!=='string'||!work.id||['__proto__','constructor','prototype'].includes(work.id))continue;
+works[work.id]=work.searchIdentityVerifiedAE?{...works[work.id],...work}:{...work,...works[work.id]};
+if(!visible.has(work.id))addSearchOption(work);
+}
+partialQuery=data.partial?$('#searchInput').value.trim():null;
+const active=Object.keys(data.sources).filter(key=>data.sources[key]==='ok');
+let message='';
+status.className='source-status';
+if(pending){
+status.classList.add('loading');
+message=data.items.length?'검수한 작품을 먼저 표시했어요. 다른 결과도 찾는 중…'
+:full?'전체 검색처의 응답을 기다리고 있어요…':'영화·책·애니를 함께 찾고 있어요…';
+status.textContent=message;
+}else if(data.partial){
+status.classList.add('partial');
+const note=data.failed?'검색 서비스에 연결하지 못했어요.':'일부 검색처에서 응답하지 않았어요.';
+status.textContent=note+' 검색창에서 Enter로 다시 시도할 수 있어요.';
+message=note+' 다시 검색하기';
+}else{
+status.textContent=active.length?active.join(' · ')+' 검색 완료':'검색 완료';
+if(!data.items.length)message='검색 결과가 없습니다. 다른 제목으로 찾아보세요.';
+}
+if(message){
+const note=document.createElement(data.partial?'button':'div');
+note.className='search-message';
+note.textContent=message;
+if(data.partial){
+note.type='button';
+note.setAttribute('role','option');
+note.classList.add('search-result');
+note.dataset.retrySearch='';
+}else note.setAttribute('role','presentation');
+list.append(note);
+}
 }
 $('#searchInput').oninput=e=>runSearch(e.target.value);
 $('#searchInput').onclick=e=>{
-  if($('#searchResults').hidden&&e.target.value.trim())runSearch(e.target.value);
+if($('#searchResults').hidden&&e.target.value.trim())runSearch(e.target.value);
 };
 $('#searchInput').onkeydown=e=>{
-  if(e.key==='Enter'&&!e.isComposing&&partialQuery===e.target.value.trim()){
-    e.preventDefault();runSearch(e.target.value,true);
-  }
+if(e.key==='Enter'&&!e.isComposing&&partialQuery===e.target.value.trim()){
+e.preventDefault();runSearch(e.target.value,true);
+}
 };
 function runSearch(value,full=false){
-  const q=value.trim();
-  setSearchOpen(false);
-  if(!referenceKey(q))return;
-  const controller=searchController=new AbortController();
-  setSearchOpen(true);
-  const cached=!full&&searchCache.get(q);
-  if(cached&&Date.now()-cached.at<120000){paintSearch(cached.data);return}
-  let preview=previewFor(q),result;
-  paintSearch({items:preview,sources:{}},{pending:true,full});
-  if(!preview.length)void instantJob.then(()=>{
-    if(controller!==searchController||result?.items.length)return;
-    preview=previewFor(q);
-    if(preview.length)paintSearch({...result,items:preview,sources:{}},{pending:!result,full});
-  });
-  searchTimer=setTimeout(async()=>{
-    const timeout=setTimeout(()=>controller.abort(),full?20000:12000);
-    try{
-      const r=await fetch('/api/search?q='+encodeURIComponent(q)+(full?'&full=1':''),{signal:controller.signal});
-      if(!r.ok)throw new Error('search');
-      const data=await r.json();
-      if(controller!==searchController)return;
-      if(!Array.isArray(data?.items)||data.items.some(item=>!item?.id||!item.title))throw new Error('invalid results');
-      const merged=result=mergeSearch(preview,data);
-      if(merged.items.length&&!merged.partial&&data.items.length){
-        if(searchCache.size>=30)searchCache.delete(searchCache.keys().next().value);
-        searchCache.set(q,{at:Date.now(),data:merged});
-      }
-      paintSearch(merged);
-    }catch{
-      if(controller!==searchController)return;
-      result={items:preview,sources:{},partial:true,failed:true};
-      paintSearch(result);
-    }finally{clearTimeout(timeout)}
-  },full?0:220);
+const q=value.trim();
+setSearchOpen(false);
+if(!referenceKey(q))return;
+const controller=searchController=new AbortController();
+setSearchOpen(true);
+const cached=!full&&searchCache.get(q);
+if(cached&&Date.now()-cached.at<120000){paintSearch(cached.data);return}
+let preview=previewFor(q),result;
+paintSearch({items:preview,sources:{}},{pending:true,full});
+if(!preview.length)void instantJob.then(()=>{
+if(controller!==searchController||result?.items.length)return;
+preview=previewFor(q);
+if(preview.length)paintSearch({...result,items:preview,sources:{}},{pending:!result,full});
+});
+searchTimer=setTimeout(async()=>{
+const timeout=setTimeout(()=>controller.abort(),full?20000:12000);
+try{
+const r=await fetch('/api/search?q='+encodeURIComponent(q)+(full?'&full=1':''),{signal:controller.signal});
+if(!r.ok)throw new Error('search');
+const data=await r.json();
+if(controller!==searchController)return;
+if(!Array.isArray(data?.items)||data.items.some(item=>!item?.id||!item.title))throw new Error('invalid results');
+const merged=result=mergeSearch(preview,data);
+if(merged.items.length&&!merged.partial&&data.items.length){
+if(searchCache.size>=30)searchCache.delete(searchCache.keys().next().value);
+searchCache.set(q,{at:Date.now(),data:merged});
+}
+paintSearch(merged);
+}catch{
+if(controller!==searchController)return;
+result={items:preview,sources:{},partial:true,failed:true};
+paintSearch(result);
+}finally{clearTimeout(timeout)}
+},full?0:220);
 }
 $('#searchResults').onclick=e=>{
-  const retry=e.target.closest('[data-retry-search]');
-  if(retry){
-    e.stopPropagation();
-    $('#searchInput').focus();
-    runSearch($('#searchInput').value,true);
-    return;
-  }
-  const option=e.target.closest('[data-result]');
-  if(option)void selectWork(option.dataset.result);
+const retry=e.target.closest('[data-retry-search]');
+if(retry){
+e.stopPropagation();
+$('#searchInput').focus();
+runSearch($('#searchInput').value,true);
+return;
+}
+const option=e.target.closest('[data-result]');
+if(option)void selectWork(option.dataset.result);
 };
 $('#searchResults').onkeydown=e=>{
-  const items=$$('#searchResults [role="option"]'),index=items.indexOf(document.activeElement);
-  if(e.key==='ArrowDown'&&items.length){e.preventDefault();items[(index+1)%items.length].focus()}
-  if(e.key==='ArrowUp'&&items.length){e.preventDefault();items[(index-1+items.length)%items.length].focus()}
+const items=$$('#searchResults [role="option"]'),index=items.indexOf(document.activeElement);
+if(e.key==='ArrowDown'&&items.length){e.preventDefault();items[(index+1)%items.length].focus()}
+if(e.key==='ArrowUp'&&items.length){e.preventDefault();items[(index-1+items.length)%items.length].focus()}
 };
 document.addEventListener('click',e=>{const undo=e.target.closest('[data-undo-archive-delete]');if(undo){restoreArchiveItem(pendingArchiveRestore);return}const retry=e.target.closest('[data-retry-archive]');if(retry){retry.disabled=true;retry.textContent='불러오는 중…';loadArchive();return}if(!e.target.closest('.search-wrap'))setSearchOpen(false)});
 document.addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&String(e.key).toLowerCase()==='k'){e.preventDefault();$('#searchInput').focus()}if(e.key==='Escape')setSearchOpen(false);if(e.key==='ArrowDown'&&document.activeElement===$('#searchInput')){const first=$('#searchResults [role="option"]');if(first){e.preventDefault();first.focus()}}});
@@ -1103,26 +1130,42 @@ $('#metadataQualitySearch').oninput=renderMetadataQuality;$('#metadataQualityMed
 $('#authButton').onclick=openAuthDialog;
 for(const button of $$('[data-google-sign-in]'))button.onclick=()=>startGoogleSignIn(button);
 $$('[data-orbit-pick]').forEach(button => {
-  button.addEventListener('click', () => {
-    const id = button.dataset.orbitPick;
-    if (!id) return;
-    selectWork(id, {scrollToDetails: false});
-    $('#orbitStatus').textContent = `${works[id].title} 선택됨`;
-  });
+button.addEventListener('click', () => {
+const id = button.dataset.orbitPick;
+if (!id) return;
+selectWork(id, {scrollToDetails: false});
+$('#orbitStatus').textContent = `${works[id].title} 선택됨`;
+});
 });
 $('#archiveCount').textContent='…';
-if(new URLSearchParams(location.search).has('work'))void restoreWorkLocation();else renderWork();
+const mobileFirstMediaY=window.matchMedia('(max-width: 800px)');
+const mobileFirstOverviewY=$('#mobileWorkOverview'),mobileFirstStageY=$('#nebulaStage'),mobileFirstQuoteY=$('#workQuote');
+const stageHomeY=document.createComment('poster stage home'),quoteHomeY=document.createComment('editorial introduction home');
+mobileFirstStageY.before(stageHomeY);mobileFirstQuoteY.before(quoteHomeY);
+function syncMobileFirstY(){
+if(mobileFirstMediaY.matches){
+mobileFirstOverviewY.append(mobileFirstQuoteY,mobileFirstStageY);
+}else{
+stageHomeY.after(mobileFirstStageY);quoteHomeY.after(mobileFirstQuoteY);
+}
+}
+syncMobileFirstY();mobileFirstMediaY.addEventListener('change',syncMobileFirstY);
+if(!new URLSearchParams(location.search).has('work'))renderWork();
 initializeAuth().then(async()=>{
-  paintArchiveAuth();
-  const archiveJob=loadArchive();
-  if(authUser&&googleReturn?.action==='archive')showView('archive');
-  const work=googleReturn?.work;
-  if(authUser&&googleReturn?.action==='save'&&work?.id&&work.title){
-    works[work.id]={...work,...works[work.id]};
-    await selectWork(work.id,{origin:work.fromWorkId?{fromWorkId:work.fromWorkId,sourceMediaType:work.fromMediaType,mode:work.mode}:null});
-    await archiveJob;
-    if(archiveReady&&!archive.includes(work.id))await openSaveNote(work.id);
-  }
-  if(canReviewMetadata)void loadMetadataReviewQueue();
+authResolved=true;
+if(authUser){recTrail.length=0;invalidateRecommendations();}
+await import('/guest-trial.js?v=3').catch(()=>{});
+paintArchiveAuth();
+const archiveJob=authUser||!window.trial?loadArchive():Promise.resolve();
+await archiveJob;navUnhide();navReady=true;await restoreWorkLocation();
+if(authUser&&googleReturn?.action==='archive')showView('archive');
+const work=googleReturn?.work;
+if(authUser&&googleReturn?.action==='save'&&work?.id&&work.title){
+works[work.id]=work.searchIdentityVerifiedAE?{...works[work.id],...work}:{...work,...works[work.id]};
+await selectWork(work.id,{origin:work.fromWorkId?{fromWorkId:work.fromWorkId,sourceMediaType:work.fromMediaType,mode:work.mode}:null});
+await archiveJob;
+if(archiveReady&&!archive.includes(work.id))await openSaveNote(work.id);
+}
+if(canReviewMetadata)void loadMetadataReviewQueue();
 });
 enableAppShell();

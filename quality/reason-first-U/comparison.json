@@ -1,0 +1,341 @@
+{
+  "comparison": "Controlled fresh history for before/after only; raw UI observedBody separately in both receipts. Actual worker API, fixed fixture metadata and blocked external artwork/providers; no real account. Responsive browser snapshots, not physical iPhone. Y is relative to selected work section top and first source-backed or first card.",
+  "baseline": "802f732c026b9e82d8e5f9649ec42804cc29908e",
+  "serverSha256": "615411e094401615847b965023173439c662965efdc90d3ffc81b1d58e371e42",
+  "caseCount": 8,
+  "cardsPerPhase": 24,
+  "beforeRawReceiptSha": "8163bb353f32c3da762a1b8c5c4d10a8642c65ce22a43e3bfaa2e55c854e7002",
+  "afterRawReceiptSha": "7f22a1b3cd8f96c8be9e6e36b7c1f4416c44e5f4112ee1e9b6b938d1c3b1551e",
+  "rows": [
+    {
+      "device": "desktop",
+      "seed": [
+        "tmdb:movie:448491",
+        "리틀 포레스트",
+        2018
+      ],
+      "example": "little-forest-story",
+      "mode": "story",
+      "preview": false,
+      "apiBodyEqual": true,
+      "apiResponseEqual": true,
+      "titles": [
+        "화양연화",
+        "NANA",
+        "마녀 배달부 키키"
+      ],
+      "before": {
+        "primaryReasonY": 820,
+        "cardTopY": 632,
+        "documentOverflow": false,
+        "viewport": [
+          1440,
+          1000
+        ]
+      },
+      "after": {
+        "primaryReasonY": 651,
+        "cardTopY": 502,
+        "documentOverflow": false,
+        "viewport": [
+          1440,
+          1000
+        ]
+      },
+      "reasonEarlierPx": 169,
+      "cardEarlierPx": 130
+    },
+    {
+      "device": "desktop",
+      "seed": [
+        "tmdb:movie:448491",
+        "리틀 포레스트",
+        2018
+      ],
+      "example": "little-forest-mood",
+      "mode": "mood",
+      "preview": false,
+      "apiBodyEqual": true,
+      "apiResponseEqual": true,
+      "titles": [
+        "화양연화",
+        "로스트 인 트랜슬레이션",
+        "동경 이야기"
+      ],
+      "before": {
+        "primaryReasonY": 820,
+        "cardTopY": 632,
+        "documentOverflow": false,
+        "viewport": [
+          1440,
+          1000
+        ]
+      },
+      "after": {
+        "primaryReasonY": 651,
+        "cardTopY": 502,
+        "documentOverflow": false,
+        "viewport": [
+          1440,
+          1000
+        ]
+      },
+      "reasonEarlierPx": 169,
+      "cardEarlierPx": 130
+    },
+    {
+      "device": "desktop",
+      "seed": [
+        "catalog:film:월e:2008",
+        "월-E",
+        2008
+      ],
+      "example": "wall-e-visual",
+      "mode": "visual",
+      "preview": false,
+      "apiBodyEqual": true,
+      "apiResponseEqual": true,
+      "titles": [
+        "코코",
+        "그래비티",
+        "클라라와 태양"
+      ],
+      "before": {
+        "primaryReasonY": 865,
+        "cardTopY": 637,
+        "documentOverflow": false,
+        "viewport": [
+          1440,
+          1000
+        ]
+      },
+      "after": {
+        "primaryReasonY": 651,
+        "cardTopY": 502,
+        "documentOverflow": false,
+        "viewport": [
+          1440,
+          1000
+        ]
+      },
+      "reasonEarlierPx": 214,
+      "cardEarlierPx": 135
+    },
+    {
+      "device": "desktop",
+      "seed": [
+        "tmdb:movie:244786",
+        "위플래쉬",
+        2014
+      ],
+      "example": "whiplash-preview-visual",
+      "mode": "visual",
+      "preview": true,
+      "apiBodyEqual": true,
+      "apiResponseEqual": true,
+      "titles": [
+        "레드라인",
+        "블랙 스완",
+        "버드맨"
+      ],
+      "before": {
+        "primaryReasonY": 825,
+        "cardTopY": 637,
+        "documentOverflow": false,
+        "viewport": [
+          1440,
+          1000
+        ]
+      },
+      "after": {
+        "primaryReasonY": 651,
+        "cardTopY": 502,
+        "documentOverflow": false,
+        "viewport": [
+          1440,
+          1000
+        ]
+      },
+      "reasonEarlierPx": 174,
+      "cardEarlierPx": 135
+    },
+    {
+      "device": "mobile",
+      "seed": [
+        "tmdb:movie:448491",
+        "리틀 포레스트",
+        2018
+      ],
+      "example": "little-forest-story",
+      "mode": "story",
+      "preview": false,
+      "apiBodyEqual": true,
+      "apiResponseEqual": true,
+      "titles": [
+        "화양연화",
+        "NANA",
+        "마녀 배달부 키키"
+      ],
+      "before": {
+        "primaryReasonY": 2111,
+        "cardTopY": 1923,
+        "documentOverflow": false,
+        "viewport": [
+          390,
+          844
+        ]
+      },
+      "after": {
+        "primaryReasonY": 1531,
+        "cardTopY": 1387,
+        "documentOverflow": false,
+        "viewport": [
+          390,
+          844
+        ]
+      },
+      "reasonEarlierPx": 580,
+      "cardEarlierPx": 536
+    },
+    {
+      "device": "mobile",
+      "seed": [
+        "tmdb:movie:448491",
+        "리틀 포레스트",
+        2018
+      ],
+      "example": "little-forest-mood",
+      "mode": "mood",
+      "preview": false,
+      "apiBodyEqual": true,
+      "apiResponseEqual": true,
+      "titles": [
+        "화양연화",
+        "로스트 인 트랜슬레이션",
+        "동경 이야기"
+      ],
+      "before": {
+        "primaryReasonY": 1303,
+        "cardTopY": 1116,
+        "documentOverflow": false,
+        "viewport": [
+          390,
+          844
+        ]
+      },
+      "after": {
+        "primaryReasonY": 796,
+        "cardTopY": 652,
+        "documentOverflow": false,
+        "viewport": [
+          390,
+          844
+        ]
+      },
+      "reasonEarlierPx": 507,
+      "cardEarlierPx": 464
+    },
+    {
+      "device": "mobile",
+      "seed": [
+        "catalog:film:월e:2008",
+        "월-E",
+        2008
+      ],
+      "example": "wall-e-visual",
+      "mode": "visual",
+      "preview": false,
+      "apiBodyEqual": true,
+      "apiResponseEqual": true,
+      "titles": [
+        "코코",
+        "그래비티",
+        "클라라와 태양"
+      ],
+      "before": {
+        "primaryReasonY": 1272,
+        "cardTopY": 1085,
+        "documentOverflow": false,
+        "viewport": [
+          390,
+          844
+        ]
+      },
+      "after": {
+        "primaryReasonY": 796,
+        "cardTopY": 652,
+        "documentOverflow": false,
+        "viewport": [
+          390,
+          844
+        ]
+      },
+      "reasonEarlierPx": 476,
+      "cardEarlierPx": 433
+    },
+    {
+      "device": "mobile",
+      "seed": [
+        "tmdb:movie:244786",
+        "위플래쉬",
+        2014
+      ],
+      "example": "whiplash-preview-visual",
+      "mode": "visual",
+      "preview": true,
+      "apiBodyEqual": true,
+      "apiResponseEqual": true,
+      "titles": [
+        "레드라인",
+        "블랙 스완",
+        "버드맨"
+      ],
+      "before": {
+        "primaryReasonY": 1272,
+        "cardTopY": 1085,
+        "documentOverflow": false,
+        "viewport": [
+          390,
+          844
+        ]
+      },
+      "after": {
+        "primaryReasonY": 796,
+        "cardTopY": 652,
+        "documentOverflow": false,
+        "viewport": [
+          390,
+          844
+        ]
+      },
+      "reasonEarlierPx": 476,
+      "cardEarlierPx": 433
+    }
+  ],
+  "initialBrowserRateLimitTrace": [
+    {
+      "file": "visual-replacement-k-rejec-0dfc0-orter-deck-explains-the-gap-mobile-chromium",
+      "statuses": [
+        429,
+        429,
+        429,
+        429,
+        429,
+        429,
+        429
+      ]
+    },
+    {
+      "file": "visual-replacement-k-rejec-0dfc0-orter-deck-explains-the-gap-desktop-chromium",
+      "statuses": [
+        429,
+        429,
+        429,
+        429,
+        429,
+        429,
+        429
+      ]
+    }
+  ]
+}

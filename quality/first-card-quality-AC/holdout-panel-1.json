@@ -1,0 +1,271 @@
+[
+  {
+    "id": "9dbd0df21dfab8eff3d6",
+    "source": "ANIME|2019|Sora no Aosa wo Shiru Hito yo",
+    "sourceId": "anilist:108577",
+    "sourceCreator": "나가이 타츠유키",
+    "mode": "story",
+    "slot": 1,
+    "target": "BOOK|1981|한밤의 아이들",
+    "targetId": "openlibrary:/works/OL457179W",
+    "targetCreator": "살만 루슈디",
+    "reason": "고향에 돌아온 남자 옆에 그 동네를 떠나지 않은 열일곱 살의 자신이 서 있다. 살림의 출생 시각이 곧 인도의 독립 시각이라 그의 나이가 나라의 나이다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "84b11cfadcaff31535c3",
+    "source": "FILM|2023|패스트 라이브즈",
+    "sourceId": "catalog:film:패스트라이브즈:2023",
+    "sourceCreator": "셀린 송",
+    "mode": "discovery",
+    "slot": 1,
+    "target": "BOOK|1989|남아 있는 나날",
+    "targetId": "catalog:book:남아있는나날:series",
+    "targetCreator": "가즈오 이시구로",
+    "reason": "스티븐스가 버스 정류장에서, 노라가 택시 앞에서 보내는 사람에게는 함께 살았을지도 모를 인생이 딸려 있다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "746c255b38723b39580d",
+    "source": "FILM|2022|제로 컨택트",
+    "sourceId": "tmdb:movie:872170",
+    "sourceCreator": "Rick Dugdale",
+    "mode": "visual",
+    "slot": 1,
+    "target": "FILM|1998|트루먼 쇼",
+    "targetId": "tmdb:movie:37165",
+    "targetCreator": "피터 위어",
+    "reason": "둘 다 생활 기기 한 대가 얼굴을 담는 각도를 정한다. 한쪽에서는 인물이 폰을 들어 시선을 움직이고, 다른 쪽에서는 숨은 렌즈가 운전자의 얼굴을 놓아주지 않는다.\n〈제로 컨택트〉 크리스 브로추의 장면에는 통화하듯 아이폰을 직접 들고 찍은 영상과 고정 숏이 섞인다. 카메라를 손에 쥐는 순간부터 인물과 화면 사이의 거리도 달라진다.\n〈트루먼 쇼〉 차 안의 트루먼은 대시보드 라디오 자리에 놓인 광각 렌즈에 잡힌다. 렌즈 앞 가림판 때문에 라디오 틈에서 들여다보는 듯하다.",
+    "citations": [
+      {
+        "edition": "FILM|2022|제로 컨택트",
+        "source": "https://www.shockya.com/news/2022/05/27/interview-chris-brochu-and-aleks-paunovic-talk-zero-contact-exclusive/",
+        "label": "크리스 브로추·알렉스 파우노비치 배우 인터뷰 · ShockYa!",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|1998|트루먼 쇼",
+        "source": "https://theasc.com/article/the-truman-show-cinematography/",
+        "label": "피터 비지우 촬영감독 인터뷰 · American Cinematographer",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "460356d7f76959d3a8bf",
+    "source": "BOOK|1953|유년기의 끝",
+    "sourceId": "catalog:book:유년기의끝:series",
+    "sourceCreator": "아서 C. 클라크",
+    "mode": "mood",
+    "slot": 1,
+    "target": "FILM|2016|컨택트",
+    "targetId": "fallback:film:arrival",
+    "targetCreator": "드니 빌뇌브",
+    "reason": "〈유년기의 끝〉과 〈컨택트〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "0d4d9128ae4fa6794c68",
+    "source": "BOOK|1967|They Came from the Sky",
+    "sourceId": "googlebooks:F99BAAAAIAAJ",
+    "sourceCreator": "E. H. Cookridge",
+    "mode": "visual",
+    "slot": 1,
+    "target": "FILM|2004|이터널 선샤인",
+    "targetId": "fallback:film:eternal-sunshine",
+    "targetCreator": "미셸 공드리",
+    "reason": "〈They Came from the Sky〉과 〈이터널 선샤인〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "ce2ee264a57fa51d2535",
+    "source": "FILM|2011|Everything, Everywhere, All the Time",
+    "sourceId": "tmdb:movie:1095219",
+    "sourceCreator": "Pierre-Alain Giraud",
+    "mode": "mood",
+    "slot": 1,
+    "target": "BOOK|1948|설국",
+    "targetId": "catalog:book:설국:series",
+    "targetCreator": "가와바타 야스나리",
+    "reason": "아이슬란드의 옛 노래가 네 음악가의 손을 거쳐 낯선 공연장에 다시 태어난다. 기차 유리에 비친 요코의 얼굴을 해 질 녘 눈 고장의 불빛이 지나간다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "b2d1483a68b358a0bfda",
+    "source": "MANGA|2008|신부 이야기",
+    "sourceId": "catalog:manga:신부이야기:series",
+    "sourceCreator": "모리 카오루",
+    "mode": "visual",
+    "slot": 1,
+    "target": "FILM|2004|이터널 선샤인",
+    "targetId": "fallback:film:eternal-sunshine",
+    "targetCreator": "미셸 공드리",
+    "reason": "〈신부 이야기〉과 〈이터널 선샤인〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "f2f2e23b85f19da123ee",
+    "source": "MANGA|1991|유리 가면",
+    "sourceId": null,
+    "sourceCreator": "美内すずえ",
+    "mode": "mood",
+    "slot": 1,
+    "target": null,
+    "targetId": null,
+    "targetCreator": null,
+    "reason": null,
+    "citations": [],
+    "entry": "exact search result unavailable or ambiguous"
+  },
+  {
+    "id": "31733f5fad180becaa96",
+    "source": "ANIME|2008|강철의 라인배럴",
+    "sourceId": "tmdb:tv:36248",
+    "sourceCreator": "히다카 마사미츠",
+    "mode": "idea",
+    "slot": 1,
+    "target": "ANIME|2016|모브 사이코 100",
+    "targetId": "catalog:anime:모브사이코100:2016",
+    "targetCreator": "타치카와 유즈루",
+    "reason": "《강철의 라인배럴》의 코이치는 정의를 동경하던 무력한 소년이었으나 거대 로봇을 얻고 지켜야 할 사람이 생긴다. 《모브 사이코 100》에서는 강한 초능력을 지닌 모브가 오히려 평범하게 살기 위해 힘을 억누른다. 힘을 얻어 정의를 실현하려는 소년과 힘을 되도록 사용하지 않으려는 소년을 통해 능력과 책임의 관계를 대비할 수 있다.",
+    "citations": [
+      {
+        "edition": "ANIME|2008|강철의 라인배럴",
+        "source": "https://www.gonzo.co.jp/works/kurogane/index.html",
+        "label": "GONZO 공식 작품 안내",
+        "facet": "idea",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2016|모브 사이코 100",
+        "source": "https://www.b-ch.com/titles/5242/",
+        "label": "반다이 채널 공식 2016년판 소개",
+        "facet": "idea",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "8c847f258bcb8226b65c",
+    "source": "ANIME|2026|장송의 프리렌 2기",
+    "sourceId": "catalog:anime:장송의프리렌2기:2026",
+    "sourceCreator": "기타가와 도모야",
+    "mode": "deep",
+    "slot": 1,
+    "target": "BOOK|1925|위대한 개츠비",
+    "targetId": "catalog:book:위대한개츠비:series",
+    "targetCreator": "F. 스콧 피츠제럴드",
+    "reason": "천 년을 산 프리렌은 페른의 생일 선물을 고르느라 하루가 짧다. 개츠비가 만 건너 데이지에게서 돌려받으려는 건 함께 살지 못한 오 년이다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "56f27f475ef682a24713",
+    "source": "BOOK|1851|모비 딕",
+    "sourceId": "catalog:book:모비딕:series",
+    "sourceCreator": "허먼 멜빌",
+    "mode": "idea",
+    "slot": 1,
+    "target": "ANIME|2011|슈타인즈 게이트",
+    "targetId": "catalog:anime:슈타인즈게이트:2011",
+    "targetCreator": "사토 타쿠야·하마사키 히로시",
+    "reason": "〈모비 딕〉과 〈슈타인즈 게이트〉 사이의 가치와 질문은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "9aa9381674c7c9652493",
+    "source": "BOOK|2019|이브, 너의 이름은 아내가 아니었다",
+    "sourceId": "googlebooks:oNuaDwAAQBAJ",
+    "sourceCreator": "윤옥순",
+    "mode": "deep",
+    "slot": 1,
+    "target": "FILM|1966|퍼소나",
+    "targetId": "tmdb:movie:797",
+    "targetCreator": "잉마르 베리만",
+    "reason": "아내라는 가장 가까운 호칭을 걷어 내자 남편에게도 낯선 사람이 보인다. 간호사가 배우의 침묵을 친밀함으로 받아들이고 자기 비밀까지 털어놓는다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "e85df676c012472f0530",
+    "source": "MANGA|2017|[고화질] 미드나이트 불새",
+    "sourceId": "googlebooks:6yo6DwAAQBAJ",
+    "sourceCreator": "안철주",
+    "mode": "discovery",
+    "slot": 1,
+    "target": "ANIME|1995|신세기 에반게리온",
+    "targetId": "catalog:anime:신세기에반게리온:1995",
+    "targetCreator": "안노 히데아키",
+    "reason": "〈[고화질] 미드나이트 불새〉과 〈신세기 에반게리온〉 사이의 새롭게 발견할 구체적인 지점은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "30f88667c374f7427b48",
+    "source": "BOOK|1982|Distrust Her Shadow",
+    "sourceId": "openlibrary:/works/OL3845131W",
+    "sourceCreator": "Jessica Steele",
+    "mode": "story",
+    "slot": 1,
+    "target": "MANGA|1989|베르세르크",
+    "targetId": "catalog:manga:베르세르크:series",
+    "targetCreator": "미우라 켄타로",
+    "reason": "〈Distrust Her Shadow〉과 〈베르세르크〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "85d53e3ce4687648b01c",
+    "source": "BOOK|2017|강철의 꽃",
+    "sourceId": "googlebooks:q_4xDwAAQBAJ",
+    "sourceCreator": "홍희수",
+    "mode": "discovery",
+    "slot": 1,
+    "target": "ANIME|2026|장송의 프리렌 2기",
+    "targetId": "catalog:anime:장송의프리렌2기:2026",
+    "targetCreator": "기타가와 도모야",
+    "reason": "첫사랑과 체스를 두던 소녀는 황성에서 제 마음을 들키지 않고 다음 수를 둬야 한다. 천 년을 산 프리렌은 페른의 생일 선물을 고르느라 하루가 짧다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "7f1a3ca9e4e400c7b146",
+    "source": "BOOK|1851|모비 딕",
+    "sourceId": "catalog:book:모비딕:series",
+    "sourceCreator": "허먼 멜빌",
+    "mode": "idea",
+    "slot": 1,
+    "target": "FILM|2014|위플래쉬",
+    "targetId": "tmdb:movie:244786",
+    "targetCreator": "데이미언 셔젤",
+    "reason": "《모비 딕》의 에이해브는 선원들의 공동 항해를 자신의 흰 고래에 대한 복수에 종속시킨다. 《위플래쉬》의 플레처는 뛰어난 연주자를 만들겠다는 목표 아래 학생 앤드루를 극한까지 몰아붙인다. 위대한 성취를 위한다는 명분이 다른 사람의 신체와 안전, 자기 선택을 희생시킬 권리를 주는지 두 작품이 대조한다.",
+    "citations": [
+      {
+        "edition": "BOOK|1851|모비 딕",
+        "source": "https://www.gutenberg.org/cache/epub/2701/pg2701-images.html",
+        "label": "Project Gutenberg 원문",
+        "facet": "idea",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2014|위플래쉬",
+        "source": "https://watch.afi.com/movie/whiplash",
+        "label": "AFI 장편 영화 소개",
+        "facet": "idea",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  }
+]

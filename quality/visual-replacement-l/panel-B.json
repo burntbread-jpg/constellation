@@ -1,0 +1,742 @@
+[
+  {
+    "id": "be2e13e2c368324a783c93d7",
+    "source": "FILM|1943|제인 에어",
+    "sourceId": "tmdb:movie:22744",
+    "target": "FILM|1982|블레이드 러너",
+    "targetId": "catalog:film:블레이드러너:1982",
+    "reason": "빛과 그림자의 배치 · 〈제인 에어〉: 흑백 화면에 깊은 그림자와 촛불 계열의 밝은 점을 대비. 〈블레이드 러너〉: 연기와 빗속을 비추는 역광과 네온 조명.",
+    "aEvidence": [
+      {
+        "text": "해당 스티븐슨 판본과 크레디트는 확인되나 촛불의 광원 배치까지 확인되지는 않는다.",
+        "url": "https://catalog.afi.com/Film/712-JANE-EYRE",
+        "label": "AFI 판본 원장",
+        "anchor": "Robert Stevenson·Joan Fontaine·George Barnes"
+      },
+      {
+        "text": "제인이 걷던 황야에서 말을 탄 인물이 안개 밖으로 나타난다. 실제 사람의 윤곽이 배경에서 늦게 분리되는 등장이다.",
+        "url": "https://catalog.afi.com/Film/712-JANE-EYRE",
+        "label": "AFI 판본 원장·줄거리와 크레디트",
+        "anchor": "황야에서 첫 만남: rider on horseback rises out of the mist"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "연기·역광을 활용해 빛의 기둥을 드러내고 인물을 배경에서 분리한다.",
+        "url": "https://theasc.com/article/blade-runner-cronenweths-photography/",
+        "label": "American Cinematographer / Jordan Cronenweth",
+        "anchor": "역광과 빛줄기 설명"
+      },
+      {
+        "text": "크로넨웨스는 연기 속 역광으로 빛줄기와 거리 깊이를 드러내는 방법을 설명한다.",
+        "url": "https://theasc.com/article/blade-runner-cronenweths-photography/",
+        "label": "ASC / 조던 크로넨웨스",
+        "anchor": "스모크를 통과하는 역광"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "acbc31ce5b5d0b424ff1c03e",
+    "source": "BOOK|2015|앵무새 죽이기",
+    "sourceId": "googlebooks:ZTqNCgAAQBAJ",
+    "target": "ANIME|2001|센과 치히로의 행방불명",
+    "targetId": "catalog:anime:센과치히로의행방불명:2001",
+    "reason": "공간을 나누는 방식 · 〈앵무새 죽이기〉: 동네 골목과 집 앞 계단과 법정의 이동을 중심으로 장면을 배치. 〈센과 치히로의 행방불명〉: 터널과 다리와 계단을 지나 공간의 층을 이동하는 구성.",
+    "aEvidence": [
+      {
+        "text": "하퍼 리의 번역 소설 전자판. 동네와 법정으로의 이동을 그림칸에 나눴다는 근거는 없다.",
+        "url": "https://books.google.com/books?id=ZTqNCgAAQBAJ",
+        "label": "Google Books 해당 판본 서지",
+        "anchor": "ISBN 9788932963952 / 열린책들 2015년"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "작품의 터널·다리·목욕탕은 실제로 그려진 공간이다. 책의 서술과 구분.",
+        "url": "https://www.ghibli.jp/works/chihiro/",
+        "label": "지브리 공식 작품·스틸",
+        "anchor": "2001년 미야자키 하야오 극장판"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "b2fcff24e61bee89f6459c44",
+    "source": "ANIME|2023|플루토",
+    "sourceId": "catalog:anime:플루토:2023",
+    "target": "MANGA|2013|블루 자이언트",
+    "targetId": "wikidata:Q21019487",
+    "reason": "함께 볼 지점 · 작은 손발·근육의 움직임을 강조\n〈플루토〉 설정표에서 키를 맞추느라 똑바로 서 있는 인물까지 자세를 다듬었다. 우라사와는 어떤 등은 더 굽히고, 어떤 얼굴은 덜 험하게 해 달라고 주문했다.\n〈블루 자이언트〉 소리가 없는 지면에서 색소폰을 드는 자세와 호흡, 피아노 건반을 누르는 손가락을 구체적으로 그려 연주의 감각을 만든다.",
+    "aEvidence": [
+      {
+        "text": "비교 설정표의 곧게 선 실루엣을 보고 등을 더 굽힐 인물, 덜 험한 표정이 필요한 인물을 짚었다.",
+        "url": "https://www.gigazine.net/gsc_news/en/20231026-pluto-naoki-urasawa-interview",
+        "label": "우라사와 나오키 인터뷰",
+        "anchor": "Creative Advisor / character height comparison chart"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "연주 장면을 그릴 때 손가락 형태와 손목 높이를 비교해 교정했다.",
+        "url": "https://www.1101.com/n/s/bluegiant_talk/2023-12-08.html",
+        "label": "작가 이시즈카 신이치·NUMBER 8 대담",
+        "anchor": "第2回 / 指のかたちや手首の高さ"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "50b8cd616568d5744da0f66d",
+    "source": "FILM|2008|월-E",
+    "sourceId": "tmdb:movie:10681",
+    "target": "BOOK|1953|유년기의 끝",
+    "targetId": "fallback:book:childhoods-end",
+    "reason": "인물과 배경의 크기 차이 · 〈월-E〉: 황량한 도시의 거대한 쓰레기 구조물과 작은 로봇의 대비. 〈유년기의 끝〉: 도시 상공에 떠 있는 거대한 외계 함선과 그 아래 지상을 대비하는 문장 이미지.",
+    "aEvidence": [
+      {
+        "text": "멀리서 마천루처럼 보인 것이 쓰레기 큐브 수천 개였음을 밝힌 뒤 더미의 발치에 작은 청소 로봇을 놓는다.",
+        "url": "https://assets.scriptslug.com/live/pdf/scripts/wall-e-2008.pdf#page=2",
+        "label": "앤드루 스탠턴·짐 리어던 각본",
+        "anchor": "도입부 EXT. SPACE / TRASH HEAP"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "발사 기지와 정체불명 우주선은 문장으로 규모를 전달한다. 어떤 그림의 원근 배치도 보여주지 않는다.",
+        "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780345444059",
+        "label": "출판사 원문과 발췌 / Arthur C. Clarke",
+        "anchor": "원작 Chapter 1, Reinhold 및 Overlords"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "180bf626e7d85d5cdc6f5c91",
+    "source": "BOOK|1967|백년의 고독",
+    "sourceId": "googlebooks:L8rcswEACAAJ",
+    "target": "FILM|2006|판의 미로",
+    "targetId": "catalog:film:판의미로:2006",
+    "reason": "공간을 나누는 방식 · 〈백년의 고독〉: 맑은 강과 희고 큰 돌이 놓인 마콘도 초입의 공간 묘사. 〈판의 미로〉: 둥근 구멍과 계단을 통해 아래로 진입하는 공간.",
+    "aEvidence": [
+      {
+        "text": "마콘도의 강·돌·흙집은 문장 속 공간 묘사다. 화면 속 배치는 아니다.",
+        "url": "https://people.duke.edu/~garci/garcitextos/bilingues/GARCIA-MARQUEZ-G/CIEN-ANOS-SOLEDAD/CAP01.HTM",
+        "label": "가르시아 마르케스 원문 1장",
+        "anchor": "río de aguas diáfanas / piedras pulidas"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "계단을 내려가 미로에 진입하는 것이 영화의 동선. 소설의 지면 배치 증거는 없다.",
+        "url": "https://cinephiliabeyond.org/guillermo-del-toros-pans-labyrinth/",
+        "label": "제작자료·각본 수록",
+        "anchor": "Ofelia / labyrinth descent"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "5a3b3a5d4ac792b67ceffb9d",
+    "source": "FILM|2008|월-E",
+    "sourceId": "tmdb:movie:10681",
+    "target": "FILM|2021|듄",
+    "targetId": "tmdb:movie:438631",
+    "reason": "쓰레기 탑의 발치에 로봇이 나타나는 순간과 아라킨의 사람을 비교해 보자. 구조물의 크기를 수치로 설명하지 않아도 화면 속 작은 몸이 자가 된다.\n〈월-E〉 멀리서 마천루처럼 보인 것이 쓰레기 큐브 수천 개였음을 밝힌 뒤 더미의 발치에 작은 청소 로봇을 놓는다.\n〈듄〉 아라킨에서는 끝이 잘 보이지 않는 큰 실내에 사람을 작게 두고, 문이 열릴 때 거대한 돌벽의 두께까지 보인다.",
+    "aEvidence": [
+      {
+        "text": "멀리서 마천루처럼 보인 것이 쓰레기 큐브 수천 개였음을 밝힌 뒤 더미의 발치에 작은 청소 로봇을 놓는다.",
+        "url": "https://assets.scriptslug.com/live/pdf/scripts/wall-e-2008.pdf#page=2",
+        "label": "앤드루 스탠턴·짐 리어던 각본",
+        "anchor": "도입부 EXT. SPACE / TRASH HEAP"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "아라킨에서는 끝이 잘 보이지 않는 큰 실내에 사람을 작게 두고, 문이 열릴 때 거대한 돌벽의 두께까지 보인다.",
+        "url": "https://www.fastcompany.com/90733790/how-did-patrice-vermette-design-dune-he-started-with-two-water-bottles",
+        "label": "파트리스 베르메트 미술감독의 아라킨 세트 인터뷰·화면",
+        "anchor": "Building a grand-scale, colonial city / Arrakeen interiors"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.pixar.com/wall-e",
+      "claim": "2008년 앤드루 스탠턴의 픽사 장편. Earth/The Walk Home 항목의 환경 작업."
+    },
+    "targetIdentity": {
+      "url": "https://www.youtube.com/watch?v=8g18jFHCLXk",
+      "claim": "Warner Bros.의 드니 빌뇌브 감독 Dune(2021) 공식 예고편. 린치판이나 소설이 아님."
+    }
+  },
+  {
+    "id": "f10ada1104cec18b80566a5d",
+    "source": "ANIME|2023|플루토",
+    "sourceId": "catalog:anime:플루토:2023",
+    "target": "ANIME|2016|목소리의 형태",
+    "targetId": "anilist:20954",
+    "reason": "함께 볼 지점 · 작은 손발·근육의 움직임을 강조\n〈플루토〉 설정표에서 키를 맞추느라 똑바로 서 있는 인물까지 자세를 다듬었다. 우라사와는 어떤 등은 더 굽히고, 어떤 얼굴은 덜 험하게 해 달라고 주문했다.\n〈목소리의 형태〉 손과 발, 눈의 작은 움직임을 화면의 중심에 두고 흔들리는 시야와 초점 흐림을 달리 구성해 인물의 말 없는 반응을 드러낸다.",
+    "aEvidence": [
+      {
+        "text": "비교 설정표의 곧게 선 실루엣을 보고 등을 더 굽힐 인물, 덜 험한 표정이 필요한 인물을 짚었다.",
+        "url": "https://www.gigazine.net/gsc_news/en/20231026-pluto-naoki-urasawa-interview",
+        "label": "우라사와 나오키 인터뷰",
+        "anchor": "Creative Advisor / character height comparison chart"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "손발과 눈의 움직임, 흔들리는 시야와 흐린 상을 활용했다.",
+        "url": "https://www.heyuguys.com/naoko-yamada-a-silent-voice-interview/",
+        "label": "야마다 나오코 감독 인터뷰",
+        "anchor": "손·발과 몸짓을 묻는 문답"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "92922dcf596716aad9ea5b2f",
+    "source": "MANGA|1984|드래곤볼",
+    "sourceId": "catalog:undefined",
+    "target": "BOOK|1953|유년기의 끝",
+    "targetId": "fallback:book:childhoods-end",
+    "reason": "함께 볼 지점 · 작은 인물과 큰 공간의 크기 대비\n〈드래곤볼〉 첫 등장 컬러 칸은 통나무를 타고 거대한 톱을 어깨에 멘 작은 손오공과 중국풍 산림 배경을 대비해 모험과 희극의 감각을 함께 드러낸다.\n〈유년기의 끝〉 첫 장은 우주 발사를 준비하는 라인홀트의 시점에서 냉전기의 경쟁을 먼저 서술한 뒤, 밤하늘을 뒤덮는 낯선 우주선으로 그 경쟁의 규모를 뒤집는다.",
+    "aEvidence": [
+      {
+        "text": "첫 컬러 칸에 통나무 위 작은 손오공과 어깨에 가볍게 걸친 몸집에 비해 큰 톱을 한 프레임에 넣었다.",
+        "url": "https://en.dragon-ball-official.com/news/01_672.html",
+        "label": "드래곤볼 공식 만화 원고·토리야마 코멘트",
+        "anchor": "Tale 1 / Son Goku’s first appearance in full color"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "발사 기지와 정체불명 우주선은 문장으로 규모를 전달한다. 어떤 그림의 원근 배치도 보여주지 않는다.",
+        "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780345444059",
+        "label": "출판사 원문과 발췌 / Arthur C. Clarke",
+        "anchor": "원작 Chapter 1, Reinhold 및 Overlords"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "c0be680dc4da2203b277be0f",
+    "source": "FILM|2013|어바웃 타임",
+    "sourceId": "tmdb:movie:122906",
+    "target": "FILM|2019|작은 아씨들",
+    "targetId": "tmdb:movie:331482",
+    "reason": "두 번째에 누가 보이는지 살펴보자. 커티스는 같은 일과의 배경에 있던 동료를 다시 보게 하고, 거윅은 같은 부엌에서 한 사람이 보이지 않게 해 시간이 달라졌음을 알린다.\n〈어바웃 타임〉 지친 팀의 하루를 보여준 뒤 같은 일과의 처음으로 돌아간다. 두 번째 회의에서는 전에 배경에 스쳤던 동료 쪽을 팀이 바라보는 행동을 더한다.\n〈작은 아씨들〉 조가 같은 계단을 내려와 부엌의 어머니를 만나는 구도를 두 번 놓았다. 한 번은 베스도 있고, 한 번은 어머니만 남는다.",
+    "aEvidence": [
+      {
+        "text": "지친 팀의 하루를 보여준 뒤 같은 일과의 처음으로 돌아간다. 두 번째 회의에서는 전에 배경에 스쳤던 동료 쪽을 팀이 바라보는 행동을 더한다.",
+        "url": "https://theromcomcatalog.com/wp-content/uploads/2023/01/script-abouttime.pdf#page=108",
+        "label": "리처드 커티스 각본",
+        "anchor": "107 INT/EXT. LONDON. DAY / 회의·점심·법정의 두 번째 패스"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "조가 같은 계단을 내려와 부엌의 어머니를 만나는 구도를 두 번 놓았다. 한 번은 베스도 있고, 한 번은 어머니만 남는다.",
+        "url": "https://lfq.salisbury.edu/_issues/51_4/eight_little_women_at_work_and_play.html",
+        "label": "두 장면 원본 프레임 대조 / Literature/Film Quarterly",
+        "anchor": "Figures 2 and 3: 두 번의 계단 하강"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.youtube.com/watch?v=T1uRDmrPbp4",
+      "claim": "2013 리처드 커티스 감독. Universal이 라이선스한 장면 Live Every Day Twice."
+    },
+    "targetIdentity": {
+      "url": "https://www.sonypictures.com/movies/littlewomen",
+      "claim": "소니의 2019년 그레타 거윅 영화, 1994년판이나 2022년 드라마가 아님."
+    }
+  },
+  {
+    "id": "5ea385b48007d7970e4a3852",
+    "source": "FILM|2013|어바웃 타임",
+    "sourceId": "tmdb:movie:122906",
+    "target": "FILM|2000|메멘토",
+    "targetId": "tmdb:movie:77",
+    "reason": "방금 본 일이 다시 나와도 똑같이 보이지 않는다. 팀의 하루에서는 지나친 동료 얼굴을 다시 보게 하고, 메멘토에서는 다음 장면의 끝이 방금 본 장면의 시작에 닿도록 접는다.\n〈어바웃 타임〉 지친 팀의 하루를 보여준 뒤 같은 일과의 처음으로 돌아간다. 두 번째 회의에서는 전에 배경에 스쳤던 동료 쪽을 팀이 바라보는 행동을 더한다.\n〈메멘토〉 역순 장면들의 이음매에서 앞서 본 행동을 겹쳐 보여준다. 놀런은 같은 상황이라도 장면을 시작할 때와 끝낼 때 문맥이 달라 표현을 조금씩 바꾸려 했다고 설명한다.",
+    "aEvidence": [
+      {
+        "text": "지친 팀의 하루를 보여준 뒤 같은 일과의 처음으로 돌아간다. 두 번째 회의에서는 전에 배경에 스쳤던 동료 쪽을 팀이 바라보는 행동을 더한다.",
+        "url": "https://theromcomcatalog.com/wp-content/uploads/2023/01/script-abouttime.pdf#page=108",
+        "label": "리처드 커티스 각본",
+        "anchor": "107 INT/EXT. LONDON. DAY / 회의·점심·법정의 두 번째 패스"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "역순 장면들의 이음매에서 앞서 본 행동을 겹쳐 보여준다. 놀런은 같은 상황이라도 장면을 시작할 때와 끝낼 때 문맥이 달라 표현을 조금씩 바꾸려 했다고 설명한다.",
+        "url": "https://creativescreenwriting.com/remembering-where-it-all-began-christopher-nolan-on-memento/",
+        "label": "크리스토퍼 놀런 감독 인터뷰",
+        "anchor": "repeat footage / beginning- and end-of-scene overlaps"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.youtube.com/watch?v=T1uRDmrPbp4",
+      "claim": "2013 리처드 커티스 감독. Universal이 라이선스한 장면 Live Every Day Twice."
+    },
+    "targetIdentity": {
+      "url": "https://creativescreenwriting.com/remembering-where-it-all-began-christopher-nolan-on-memento/",
+      "claim": "크리스토퍼 놀런 감독의 2000년 영화 Memento. 회고 인터뷰에서 반복된 연결부를 설명."
+    }
+  },
+  {
+    "id": "919e2482ba728f6e35298e88",
+    "source": "FILM|2013|어바웃 타임",
+    "sourceId": "tmdb:movie:122906",
+    "target": "MANGA|1999|20세기 소년",
+    "targetId": "catalog:manga:20세기소년:series",
+    "reason": "장면을 이어 붙이는 시간 · 〈어바웃 타임〉: 동일한 날짜의 장면을 세부를 바꿔서 반복 제시. 〈20세기 소년〉: 유년기의 장면과 성인기의 장면을 교차 배열.",
+    "aEvidence": [
+      {
+        "text": "지친 팀의 하루를 보여준 뒤 같은 일과의 처음으로 돌아간다. 두 번째 회의에서는 전에 배경에 스쳤던 동료 쪽을 팀이 바라보는 행동을 더한다.",
+        "url": "https://theromcomcatalog.com/wp-content/uploads/2023/01/script-abouttime.pdf#page=108",
+        "label": "리처드 커티스 각본",
+        "anchor": "107 INT/EXT. LONDON. DAY / 회의·점심·법정의 두 번째 패스"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "어린 시절 만든 표식이 성인이 된 시기에 다시 등장한다. 이 페이지는 특정 칸과 다음 칸의 연결 방법을 확정하지 않는다.",
+        "url": "https://www.viz.com/naoki-urasawa-s-20th-century-boys",
+        "label": "VIZ / 우라사와 만화 소개",
+        "anchor": "1969 symbol / 1997 return"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "04cef53852698c6add7c9001",
+    "source": "TV|2022|작은 아씨들",
+    "sourceId": "tmdb:tv:134675",
+    "target": "FILM|2006|판의 미로",
+    "targetId": "tmdb:movie:1417",
+    "reason": "꽃잎을 자세히 보면 사람 얼굴이고, 두 다리로 선 판은 나무껍질로 덮인 듯하다. 자연물에 인물을 숨기는 방식과 인물에 자연물을 입히는 방식을 나란히 보자.\n〈작은 아씨들〉 멀리서 예쁜 꽃으로, 가까이서 사람 얼굴처럼 읽히도록 푸른 난초의 꽃잎을 설계했다.\n〈판의 미로〉 판의 표면에는 이끼와 나무껍질의 질감, 다리에는 길고 비틀린 나무 같은 윤곽을 넣었다.",
+    "aEvidence": [
+      {
+        "text": "멀리서 예쁜 꽃으로, 가까이서 사람 얼굴처럼 읽히도록 푸른 난초의 꽃잎을 설계했다.",
+        "url": "https://www.artart.today/483/?bmode=view&idx=159516940",
+        "label": "류성희 미술감독 문답·디자인 시안",
+        "anchor": "푸른 난초 최종 후보 디자인 / Q. 상아의 집…"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "판의 표면에는 이끼와 나무껍질의 질감, 다리에는 길고 비틀린 나무 같은 윤곽을 넣었다.",
+        "url": "https://freshairarchive.org/segments/pans-labyrinth-director-guillermo-del-toro",
+        "label": "델 토로 감독 Fresh Air 인터뷰",
+        "anchor": "GROSS: how you physically created him / moss and bark"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://cine21.com/news/view/?mag_id=101714",
+      "claim": "2022년 TV 드라마. 김희원 연출·정서경 극본·류성희 미술감독이 제작 과정을 설명한다."
+    },
+    "targetIdentity": {
+      "url": "https://freshairarchive.org/segments/pans-labyrinth-director-guillermo-del-toro",
+      "claim": "기예르모 델 토로가 각본·연출한 2006년 극장 영화의 창조물 디자인 인터뷰."
+    }
+  },
+  {
+    "id": "331f5e5ad57dd0570894d424",
+    "source": "FILM|2013|어바웃 타임",
+    "sourceId": "tmdb:movie:122906",
+    "target": "ANIME|1997|퍼펙트 블루",
+    "targetId": "fallback:anime:perfect-blue",
+    "reason": "장면을 이어 붙이는 시간 · 〈어바웃 타임〉: 동일한 날짜의 장면을 세부를 바꿔서 반복 제시. 〈퍼펙트 블루〉: 꿈의 장면에서 촬영 중인 장면으로 경계 없이 넘어가는 컷.",
+    "aEvidence": [
+      {
+        "text": "지친 팀의 하루를 보여준 뒤 같은 일과의 처음으로 돌아간다. 두 번째 회의에서는 전에 배경에 스쳤던 동료 쪽을 팀이 바라보는 행동을 더한다.",
+        "url": "https://theromcomcatalog.com/wp-content/uploads/2023/01/script-abouttime.pdf#page=108",
+        "label": "리처드 커티스 각본",
+        "anchor": "107 INT/EXT. LONDON. DAY / 회의·점심·법정의 두 번째 패스"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "콘은 콘티에서 객관·주관을 구별했으나 완성 장면에서는 현실에서 환상으로 이동을 관객이 쉽게 구별할 수 없도록 했다.",
+        "url": "https://blog.alltheanime.com/interview-satoshi-kon/",
+        "label": "콘 사토시 감독 대담",
+        "anchor": "subjective and objective while making the storyboards"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "8eb9453f574fe43dddbbbd30",
+    "source": "MANGA|1984|드래곤볼",
+    "sourceId": "catalog:undefined",
+    "target": "MANGA|1989|베르세르크",
+    "targetId": "anilist:30002",
+    "reason": "손오공이 소품처럼 걸친 큰 톱은 웃음을 주고, 가츠 곁의 칼날은 무게부터 느끼게 한다. 둘 다 인물의 힘을 말 대신 몸과 도구 사이의 비례로 보여준다.\n〈드래곤볼〉 첫 컬러 칸에 통나무 위 작은 손오공과 어깨에 가볍게 걸친 몸집에 비해 큰 톱을 한 프레임에 넣었다.\n〈베르세르크〉 표지의 가츠와 거대한 넓은 칼날을 한 그림에 넣어, 인물 몸집을 기준으로 칼의 과장된 비례를 읽게 한다.",
+    "aEvidence": [
+      {
+        "text": "첫 컬러 칸에 통나무 위 작은 손오공과 어깨에 가볍게 걸친 몸집에 비해 큰 톱을 한 프레임에 넣었다.",
+        "url": "https://en.dragon-ball-official.com/news/01_672.html",
+        "label": "드래곤볼 공식 만화 원고·토리야마 코멘트",
+        "anchor": "Tale 1 / Son Goku’s first appearance in full color"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "표지의 가츠와 거대한 넓은 칼날을 한 그림에 넣어, 인물 몸집을 기준으로 칼의 과장된 비례를 읽게 한다.",
+        "url": "https://images.darkhorse.com/common/salestools/catalogs/DHManga_Readers_Guide_2013.pdf#page=8",
+        "label": "다크호스 공식 리더 가이드 · 단행본 1권 표지",
+        "anchor": "BERSERK / vol. 1 color cover"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://anilist.co/manga/30042/",
+      "claim": "1984년 시작 42권 원작 만화 Dragon Ball. 토리야마 아키라 글·그림. 애니와 다름. 실제 provider ID: anilist:30042."
+    },
+    "targetIdentity": {
+      "url": "https://anilist.co/manga/30002/Berserk",
+      "claim": "1989년 연재 시작한 미우라 켄타로 원작 만화. 1권은 미우라 글·그림."
+    }
+  },
+  {
+    "id": "9d3273e92fd08f4fe54e7abc",
+    "source": "TV|2022|작은 아씨들",
+    "sourceId": "tmdb:tv:134675",
+    "target": "FILM|2014|그랜드 부다페스트 호텔",
+    "targetId": "tmdb:movie:120467",
+    "reason": "그림을 세트에 들이는 두 방법이다. 한쪽은 산수화 자체를 벽에 다시 만들고, 다른 쪽은 루소의 화면을 참고해 사람이 걸어 들어갈 수 있는 실내 정원을 세웠다.\n〈작은 아씨들〉 재상·상아의 첫 거실에는 조선의 니금산수화를 다시 그려 인쇄하고 그 위에 채색하는 방식으로 옛 회화를 실내 벽면으로 옮겼다.\n〈그랜드 부다페스트 호텔〉 호텔의 팜 코트 세트는 루소 그림에서 조형의 실마리를 얻었다. 호텔 실내는 실제 백화점 안에 새로 지었다.",
+    "aEvidence": [
+      {
+        "text": "재상·상아의 첫 거실에는 조선의 니금산수화를 다시 그려 인쇄하고 그 위에 채색하는 방식으로 옛 회화를 실내 벽면으로 옮겼다.",
+        "url": "https://www.artart.today/483/?bmode=view&idx=159516940",
+        "label": "류성희 미술감독의 세트 사진과 기록",
+        "anchor": "재상·상아 집 제1 거실, 이징의 니금산수화"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "호텔의 팜 코트 세트는 루소 그림에서 조형의 실마리를 얻었다. 호텔 실내는 실제 백화점 안에 새로 지었다.",
+        "url": "https://www.dwell.com/article/behind-the-scenes-grand-budapest-hotel-65ab4652",
+        "label": "미술감독 애덤 스톡하우젠 세트 인터뷰",
+        "anchor": "palm court / Rousseau paintings"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://cine21.com/news/view/?mag_id=101714",
+      "claim": "2022년 TV 드라마. 김희원 연출·정서경 극본·류성희 미술감독이 제작 과정을 설명한다."
+    },
+    "targetIdentity": {
+      "url": "https://www.motionpictures.org/2014/03/the-grand-budapest-hotel-production-designer-adam-stockhausen-goes-handmade/",
+      "claim": "웨스 앤더슨·애덤 스톡하우젠의 2014년 장편. 호텔 실내 세트."
+    }
+  },
+  {
+    "id": "ffb9092a97d7ba41b5e3fdc9",
+    "source": "TV|2022|작은 아씨들",
+    "sourceId": "tmdb:tv:134675",
+    "target": "ANIME|2001|센과 치히로의 행방불명",
+    "targetId": "catalog:anime:센과치히로의행방불명:2001",
+    "reason": "색의 대비 · 〈작은 아씨들〉: 난초의 푸른빛을 제한된 강조 색으로 반복. 〈센과 치히로의 행방불명〉: 붉은 목욕탕과 푸른 물 위의 열차 풍경을 대비.",
+    "aEvidence": [
+      {
+        "text": "멀리서 예쁜 꽃으로, 가까이서 사람 얼굴처럼 읽히도록 푸른 난초의 꽃잎을 설계했다.",
+        "url": "https://www.artart.today/483/?bmode=view&idx=159516940",
+        "label": "류성희 미술감독 문답·디자인 시안",
+        "anchor": "푸른 난초 최종 후보 디자인 / Q. 상아의 집…"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "042는 객석 너머 푸른 수평선. 목욕탕 011의 외벽은 많은 금빛 창과 붉은 목재다.",
+        "url": "https://www.ghibli.jp/gallery/chihiro042.jpg",
+        "label": "지브리 공식 스틸 042",
+        "anchor": "차창의 파랑·빨간 좌석; 011은 별도 목욕탕 스틸"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "c554159ffc4512e0d9c58451",
+    "source": "BOOK|1967|백년의 고독",
+    "sourceId": "googlebooks:L8rcswEACAAJ",
+    "target": "ANIME|2001|센과 치히로의 행방불명",
+    "targetId": "catalog:anime:센과치히로의행방불명:2001",
+    "reason": "공간을 나누는 방식 · 〈백년의 고독〉: 맑은 강과 희고 큰 돌이 놓인 마콘도 초입의 공간 묘사. 〈센과 치히로의 행방불명〉: 터널과 다리와 계단을 지나 공간의 층을 이동하는 구성.",
+    "aEvidence": [
+      {
+        "text": "마콘도의 강·돌·흙집은 문장 속 공간 묘사다. 화면 속 배치는 아니다.",
+        "url": "https://people.duke.edu/~garci/garcitextos/bilingues/GARCIA-MARQUEZ-G/CIEN-ANOS-SOLEDAD/CAP01.HTM",
+        "label": "가르시아 마르케스 원문 1장",
+        "anchor": "río de aguas diáfanas / piedras pulidas"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "터널과 다리, 목욕탕을 실제 화면 공간으로 구성. 다른 작품 속 지리의 언어적 묘사와 구분.",
+        "url": "https://www.ghibli.jp/works/chihiro/",
+        "label": "스튜디오 지브리 공식 작품·스틸",
+        "anchor": "2001년 판본의 공개 스틸 모음"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "a31ec59a7f76e6de6c2a5dff",
+    "source": "ANIME|2023|플루토",
+    "sourceId": "catalog:anime:플루토:2023",
+    "target": "FILM|2015|인사이드 아웃",
+    "targetId": "tmdb:movie:150540",
+    "reason": "대사 전에 윤곽을 읽어 보자. 플루토는 반듯한 기준 자세에서 등을 조금 굽혀 개인차를 남기고, 인사이드 아웃은 인물들을 아예 다른 도형으로 설계한다.\n〈플루토〉 비교 설정표의 곧게 선 실루엣을 보고 등을 더 굽힐 인물, 덜 험한 표정이 필요한 인물을 짚었다.\n〈인사이드 아웃〉 감정별 캐릭터를 서로 다른 윤곽으로 스케치했다. 기쁨은 몸에서 빛이 뻗는 별, 슬픔은 물방울 형태에서 출발했다.",
+    "aEvidence": [
+      {
+        "text": "비교 설정표의 곧게 선 실루엣을 보고 등을 더 굽힐 인물, 덜 험한 표정이 필요한 인물을 짚었다.",
+        "url": "https://www.gigazine.net/gsc_news/en/20231026-pluto-naoki-urasawa-interview",
+        "label": "우라사와 나오키 인터뷰",
+        "anchor": "Creative Advisor / character height comparison chart"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "감정별 캐릭터를 서로 다른 윤곽으로 스케치했다. 기쁨은 몸에서 빛이 뻗는 별, 슬픔은 물방울 형태에서 출발했다.",
+        "url": "https://d23.com/the-inside-track-from-the-cast-and-filmmakers-of-inside-out/",
+        "label": "디즈니 D23 제작진 대담",
+        "anchor": "Characters took shape / Jonas Rivera"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.anici.co.jp/en/news/works/20231018/37322_1115441.html",
+      "claim": "2023 넷플릭스 애니메이션 시리즈. 가와구치 도시오 감독, 후지타 시게루 캐릭터 디자인, 스튜디오 M2."
+    },
+    "targetIdentity": {
+      "url": "https://www.pixar.com/inside-out",
+      "claim": "2015년 픽사 극장 장편, 피트 닥터 감독. 2014년 동명 실사 영화와 구분."
+    }
+  },
+  {
+    "id": "ca64cce5487a31da4eaaf289",
+    "source": "FILM|1943|제인 에어",
+    "sourceId": "tmdb:movie:22744",
+    "target": "FILM|1958|현기증",
+    "targetId": "tmdb:movie:426",
+    "reason": "모호한 윤곽이 한 사람의 얼굴이 되는 등장이다. 로체스터와 말은 황야의 안개에서 튀어나오고, 주디는 스코티의 기억처럼 녹색 안개 안에 나타났다가 다가오며 선명해진다.\n〈제인 에어〉 제인이 걷던 황야에서 말을 탄 인물이 안개 밖으로 나타난다. 실제 사람의 윤곽이 배경에서 늦게 분리되는 등장이다.\n〈현기증〉 주디가 욕실에서 나올 때 초록 네온과 포그 필터를 겹쳤다. 그녀가 다가와 얼굴이 가까워지면 부드러운 효과를 걷었다.",
+    "aEvidence": [
+      {
+        "text": "제인이 걷던 황야에서 말을 탄 인물이 안개 밖으로 나타난다. 실제 사람의 윤곽이 배경에서 늦게 분리되는 등장이다.",
+        "url": "https://catalog.afi.com/Film/712-JANE-EYRE",
+        "label": "AFI 판본 원장·줄거리와 크레디트",
+        "anchor": "황야에서 첫 만남: rider on horseback rises out of the mist"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "주디가 욕실에서 나올 때 초록 네온과 포그 필터를 겹쳤다. 그녀가 다가와 얼굴이 가까워지면 부드러운 효과를 걷었다.",
+        "url": "https://www.moma.org/interactives/exhibitions/1999/hitchcock/interview/interview_9.html",
+        "label": "MoMA / 앨프리드 히치콕 인터뷰",
+        "anchor": "Vertigo, Empire Hotel and soft fog lens"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.tcm.com/watchtcm/titles/79673",
+      "claim": "로버트 스티븐슨/조앤 폰테인/오슨 웰스 20세기폭스 판본. TCM의 1944는 미국 개봉 표기. 2분41초 클립 I’ve Never Seen Him에 같은 첫 등장."
+    },
+    "targetIdentity": {
+      "url": "https://www.moma.org/interactives/exhibitions/1999/hitchcock/interview/interview_9.html",
+      "claim": "히치콕 감독, 제임스 스튜어트·킴 노박의 Vertigo(1958)에 대한 감독 증언."
+    }
+  },
+  {
+    "id": "f406cb910e947dc4c1e30b31",
+    "source": "ANIME|2023|플루토",
+    "sourceId": "catalog:anime:플루토:2023",
+    "target": "ANIME|1997|모노노케 히메",
+    "targetId": "anilist:164",
+    "reason": "복잡하게 꿈틀거리는 형체를 어느 단계에서 손으로 그릴까? 회오리는 컴퓨터로 움직이고, 재앙신은 같은 장면 안에서도 컷별로 손그림과 디지털 채색의 경계를 다시 정했다.\n〈플루토〉 회오리의 복잡한 운동은 한 장씩 그리기 어려워 3DCG로 만들었다. 제작진은 손그림의 감촉에 가깝게 맞추는 일이 과제였다고 말한다.\n〈모노노케 히메〉 재앙신 컷 중 CG팀에서 아직 끝내지 않은 컷은 손그림으로 돌리고, 이미 디지털용으로 작화한 컷은 디지털로 채색하기로 했다.",
+    "aEvidence": [
+      {
+        "text": "회오리의 복잡한 운동은 한 장씩 그리기 어려워 3DCG로 만들었다. 제작진은 손그림의 감촉에 가깝게 맞추는 일이 과제였다고 말한다.",
+        "url": "https://ascii.jp/elem/000/004/133/4133077/3/",
+        "label": "스튜디오 M2 제작진 인터뷰",
+        "anchor": "PLUTO의 竜巻と3DCG 항목"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "재앙신 컷 중 CG팀에서 아직 끝내지 않은 컷은 손그림으로 돌리고, 이미 디지털용으로 작화한 컷은 디지털로 채색하기로 했다.",
+        "url": "https://www.ghibli.jp/diary_m/963.html",
+        "label": "스튜디오 지브리 제작일지",
+        "anchor": "1996-03-13 / タタリ神"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.anici.co.jp/en/news/works/20231018/37322_1115441.html",
+      "claim": "2023 넷플릭스 애니메이션 시리즈. 가와구치 도시오 감독, 후지타 시게루 캐릭터 디자인, 스튜디오 M2."
+    },
+    "targetIdentity": {
+      "url": "https://www.ghibli.jp/works/mononoke/",
+      "claim": "미야자키 하야오 원작·각본·감독의 1997년 극장 장편."
+    }
+  },
+  {
+    "id": "038bfa719b80a856bb07350a",
+    "source": "ANIME|2023|플루토",
+    "sourceId": "catalog:anime:플루토:2023",
+    "target": "MANGA|1990|슬램덩크",
+    "targetId": "catalog:manga:슬램덩크:series",
+    "reason": "함께 볼 지점 · 작은 손발·근육의 움직임을 강조\n〈플루토〉 설정표에서 키를 맞추느라 똑바로 서 있는 인물까지 자세를 다듬었다. 우라사와는 어떤 등은 더 굽히고, 어떤 얼굴은 덜 험하게 해 달라고 주문했다.\n〈슬램덩크〉 선수의 움직임과 근육의 형태, 경기 중 흐르는 땀을 그려 코트에서 몸이 겪는 긴장과 운동감을 지면에 전달한다.",
+    "aEvidence": [
+      {
+        "text": "비교 설정표의 곧게 선 실루엣을 보고 등을 더 굽힐 인물, 덜 험한 표정이 필요한 인물을 짚었다.",
+        "url": "https://www.gigazine.net/gsc_news/en/20231026-pluto-naoki-urasawa-interview",
+        "label": "우라사와 나오키 인터뷰",
+        "anchor": "Creative Advisor / character height comparison chart"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "경기 중 근육·땀·움직임이 드러나는 지면. 애니판 자료 아님.",
+        "url": "https://dictionary.sanseido-publ.co.jp/wordpress/wp-content/themes/dictionaryandbeyond/pdf/ssd16248.pdf#page=5",
+        "label": "산세이도 영국박물관 망가전 일본어 도록",
+        "anchor": "SLAM DUNK 원작 275화 게재 그림"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "d3566aad3511a994f0cce0c7",
+    "source": "MANGA|2020|장송의 프리렌",
+    "sourceId": "catalog:undefined",
+    "target": "MANGA|1999|20세기 소년",
+    "targetId": "catalog:manga:20세기소년:series",
+    "reason": "장면을 이어 붙이는 시간 · 〈장송의 프리렌〉: 현재의 장면에 과거의 소소한 일화가 짧게 삽입. 〈20세기 소년〉: 유년기의 장면과 성인기의 장면을 교차 배열.",
+    "aEvidence": [
+      {
+        "text": "야마다·아베 원작 제3화와 원정 이후라는 설정 확인. 페이지 뷰어가 반환한 본문에는 현재→회상 접합 칸이 없어 정확한 전환은 보류.",
+        "url": "https://www.sunday-webry.com/episode/3269754496548997918",
+        "label": "쇼가쿠칸 · 장송의 프리렌",
+        "anchor": "2020-05-20 원작 제3화 蒼月草"
+      },
+      {
+        "text": "야마다·아베 원작 제3화와 원정 이후라는 설정 확인. 페이지 뷰어가 반환한 본문에는 현재→회상 접합 칸이 없어 정확한 전환은 보류.",
+        "url": "https://www.sunday-webry.com/episode/3269754496548997918",
+        "label": "쇼가쿠칸 · 장송의 프리렌",
+        "anchor": "2020-05-20 원작 제3화 蒼月草"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "어린 시절 만든 손·눈 문양이 이후 여러 매체에 재등장하며 9권에는 눈·손 근접의 상호작용이 있다.",
+        "url": "https://imrc.jp/images/upload/lecture/data/08GIESA_MEINRENKEN_Cologne.pdf#page=10",
+        "label": "국제만화연구센터 · Giesa/Meinrenken 원연구",
+        "anchor": "그림 7 친구 표지·손과 눈의 근접 묘사, 단행본 9권 사례"
+      },
+      {
+        "text": "어린 시절 만든 표식이 성인이 된 시기에 다시 등장한다. 이 페이지는 특정 칸과 다음 칸의 연결 방법을 확정하지 않는다.",
+        "url": "https://www.viz.com/naoki-urasawa-s-20th-century-boys",
+        "label": "VIZ / 우라사와 만화 소개",
+        "anchor": "1969 symbol / 1997 return"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "a19a3229e59e036118592cfc",
+    "source": "ANIME|2023|플루토",
+    "sourceId": "catalog:anime:플루토:2023",
+    "target": "FILM|2008|월-E",
+    "targetId": "tmdb:movie:10681",
+    "reason": "정면의 곧은 자세를 기준으로 등을 굽히거나 목을 떨어뜨려 보자. 한쪽은 설정표에서 인물의 버릇을 잡고, 다른 쪽은 로봇이 다른 자세로 옮겨 가는 사이에 마음을 보인다.\n〈플루토〉 비교 설정표의 곧게 선 실루엣을 보고 등을 더 굽힐 인물, 덜 험한 표정이 필요한 인물을 짚었다.\n〈월-E〉 월-E는 머리 기울기·목의 처짐·어깨 위치만 바꿔도 태도가 달라 보인다. 나본은 한 자세에서 다음 자세로 넘어가는 순간도 설계했다.",
+    "aEvidence": [
+      {
+        "text": "비교 설정표의 곧게 선 실루엣을 보고 등을 더 굽힐 인물, 덜 험한 표정이 필요한 인물을 짚었다.",
+        "url": "https://www.gigazine.net/gsc_news/en/20231026-pluto-naoki-urasawa-interview",
+        "label": "우라사와 나오키 인터뷰",
+        "anchor": "Creative Advisor / character height comparison chart"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "월-E는 머리 기울기·목의 처짐·어깨 위치만 바꿔도 태도가 달라 보인다. 나본은 한 자세에서 다음 자세로 넘어가는 순간도 설계했다.",
+        "url": "https://animatedviews.com/2008/wall-e-victor-navone-on-wall-e-and-cars-toon/",
+        "label": "빅터 나본 애니메이터 인터뷰",
+        "anchor": "WALL•E’s attitude / tilt of his head, slump of his neck"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.anici.co.jp/en/news/works/20231018/37322_1115441.html",
+      "claim": "2023 넷플릭스 애니메이션 시리즈. 가와구치 도시오 감독, 후지타 시게루 캐릭터 디자인, 스튜디오 M2."
+    },
+    "targetIdentity": {
+      "url": "https://www.pixar.com/wall-e",
+      "claim": "픽사의 2008년 장편 WALL•E, 앤드루 스탠턴 감독."
+    }
+  },
+  {
+    "id": "847c6398cc14e2a4e9000f41",
+    "source": "MANGA|2020|장송의 프리렌",
+    "sourceId": "catalog:undefined",
+    "target": "FILM|2000|메멘토",
+    "targetId": "tmdb:movie:77",
+    "reason": "끝에서 처음 본 그림을 다시 읽게 하는 장치다. 프리렌은 표제 그림과 같은 회의 끝을 호응시키고, 메멘토는 서로 이웃한 시퀀스의 시작과 끝에 한 사건을 겹친다.\n〈장송의 프리렌〉 아베는 17화의 마지막 페이지와 연결되도록 그 회의 첫 그림을 설계했다. 첫 그림부터 끝 페이지의 인상을 먼저 보게 한다.\n〈메멘토〉 역순 장면들의 이음매에서 앞서 본 행동을 겹쳐 보여준다. 놀런은 같은 상황이라도 장면을 시작할 때와 끝낼 때 문맥이 달라 표현을 조금씩 바꾸려 했다고 설명한다.",
+    "aEvidence": [
+      {
+        "text": "아베는 17화의 마지막 페이지와 연결되도록 그 회의 첫 그림을 설계했다. 첫 그림부터 끝 페이지의 인상을 먼저 보게 한다.",
+        "url": "https://dime.jp/genre/2065524/",
+        "label": "작화 아베 츠카사 인터뷰·연재 지면",
+        "anchor": "제17화 표제화 / 단행본 2권 176쪽"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "역순 장면들의 이음매에서 앞서 본 행동을 겹쳐 보여준다. 놀런은 같은 상황이라도 장면을 시작할 때와 끝낼 때 문맥이 달라 표현을 조금씩 바꾸려 했다고 설명한다.",
+        "url": "https://creativescreenwriting.com/remembering-where-it-all-began-christopher-nolan-on-memento/",
+        "label": "크리스토퍼 놀런 감독 인터뷰",
+        "anchor": "repeat footage / beginning- and end-of-scene overlaps"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://anilist.co/manga/118586/Frieren-Beyond-Journeys-End/",
+      "claim": "2020년 연재 원작 만화, 야마다 카네히토 글·아베 츠카사 그림. 2023년 TV판 아님. 실제 provider ID: anilist:118586."
+    },
+    "targetIdentity": {
+      "url": "https://creativescreenwriting.com/remembering-where-it-all-began-christopher-nolan-on-memento/",
+      "claim": "크리스토퍼 놀런 감독의 2000년 영화 Memento. 회고 인터뷰에서 반복된 연결부를 설명."
+    }
+  },
+  {
+    "id": "0036a1abc8cb1c53f3bc0848",
+    "source": "TV|2022|작은 아씨들",
+    "sourceId": "tmdb:tv:134675",
+    "target": "BOOK|1965|듄",
+    "targetId": "catalog:book:듄:series",
+    "reason": "색의 대비 · 〈작은 아씨들〉: 난초의 푸른빛을 제한된 강조 색으로 반복. 〈듄〉: 홍채와 흰자 전체가 푸른 눈을 반복해서 묘사.",
+    "aEvidence": [
+      {
+        "text": "멀리서 예쁜 꽃으로, 가까이서 사람 얼굴처럼 읽히도록 푸른 난초의 꽃잎을 설계했다.",
+        "url": "https://www.artart.today/483/?bmode=view&idx=159516940",
+        "label": "류성희 미술감독 문답·디자인 시안",
+        "anchor": "푸른 난초 최종 후보 디자인 / Q. 상아의 집…"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "눈 색을 글로 묘사한다. 허버트 소설의 시각 제작 기법을 보여주는 삽화가 아니다.",
+        "url": "https://content.penguinrandomhouse.de/content/edition/excerpts_extended/Leseprobe_978-3-453-27446-4.pdf#page=69",
+        "label": "펭귄랜덤하우스 독일어판 소설 미리보기",
+        "anchor": "프레멘 눈에 관한 소설 본문 / 독일어 번역본"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  }
+]

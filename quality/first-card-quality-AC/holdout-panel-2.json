@@ -1,0 +1,286 @@
+[
+  {
+    "id": "17e7c4263feedf85ede5",
+    "source": "FILM|2021|드라이브 마이 카",
+    "sourceId": "catalog:film:드라이브마이카:2021",
+    "sourceCreator": "하마구치 류스케",
+    "mode": "idea",
+    "slot": 1,
+    "target": "BOOK|1987|노르웨이의 숲",
+    "targetId": "catalog:book:노르웨이의숲:series",
+    "targetCreator": "무라카미 하루키",
+    "reason": "《노르웨이의 숲》에서 와타나베는 나오코의 회복을 돕겠다는 약속과 미도리와 새 관계를 시작하고 싶은 마음 사이에서 망설인다. 《드라이브 마이 카》에서 아내를 잃은 가후쿠는 새로운 연극에 참여하면서 배우와 운전사와의 관계를 통해 상처에 직면한다. 과거의 사랑에 대한 책임감을 새 삶을 향한 선택과 어떻게 양립시킬 수 있는지, 연애의 선택과 창작·대화를 통한 회복이라는 서로 다른 접근으로 비춘다.",
+    "citations": [
+      {
+        "edition": "FILM|2021|드라이브 마이 카",
+        "source": "https://www.criterion.com/films/32441-drive-my-car",
+        "label": "Criterion 2021년 영화 소개",
+        "facet": "idea",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1987|노르웨이의 숲",
+        "source": "https://www.penguinrandomhouse.com/books/118720/norwegian-wood-by-haruki-murakami/9780804166652/readers-guide/",
+        "label": "PRH 1987년 소설 독서 가이드",
+        "facet": "idea",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "9d021c3568af90f9fbb3",
+    "source": "BOOK|2005|최수철 장편소설 페스트",
+    "sourceId": "googlebooks:Hs1KAQAAIAAJ",
+    "sourceCreator": "최수철",
+    "mode": "mood",
+    "slot": 1,
+    "target": "FILM|2003|로스트 인 트랜슬레이션",
+    "targetId": "tmdb:movie:153",
+    "targetCreator": "소피아 코폴라",
+    "reason": "절망이 번지는 도시에선 살아갈 이유를 찾는 사람이 오히려 유별나 보인다. 도쿄의 촬영장에서 밥은 감독의 긴 지시가 짧게 번역될 때마다 혼자가 된다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "b7d0ab37969d1708fc14",
+    "source": "FILM|1996|머펫의 보물섬",
+    "sourceId": "tmdb:movie:10874",
+    "sourceCreator": "브라이언 헨슨",
+    "mode": "deep",
+    "slot": 1,
+    "target": "ANIME|1997|소녀혁명 우테나",
+    "targetId": "catalog:anime:소녀혁명우테나:1997",
+    "targetCreator": "이쿠하라 쿠니히코",
+    "reason": "짐은 보물까지 함께 가야 하는 선원들 중 누가 도착 뒤에도 같은 편일지 가늠한다. 어린 우테나는 왕자가 건넨 반지를 간직하다가 아예 그 왕자가 되기로 한다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "96c2254e73b0d23b836d",
+    "source": "ANIME|1998|카우보이 비밥",
+    "sourceId": "catalog:anime:카우보이비밥:1998",
+    "sourceCreator": "와타나베 신이치로",
+    "mode": "mood",
+    "slot": 1,
+    "target": "ANIME|2021|오드 택시",
+    "targetId": "tmdb:tv:116727",
+    "targetCreator": "키노시타 바쿠",
+    "reason": "《카우보이 비밥》의 떠돌이 스파이크와 은퇴한 경찰 제트는 배를 개조한 비밥호로 우주 곳곳의 현상범을 추적한다. 《오드 택시》의 오도카와는 가족 없이 택시를 몰며 간호사, 대학생, 연예인 등 낯선 승객들의 대화로부터 실종 사건과 연결된다. 정착하지 못한 인물의 이동하는 일터가 기이한 사람들의 삶과 범죄를 만나는 통로가 되는 정서가 닮았다.",
+    "citations": [
+      {
+        "edition": "ANIME|1998|카우보이 비밥",
+        "source": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=41",
+        "label": "선라이즈 공식 1998년 작품 소개",
+        "facet": "mood",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2021|오드 택시",
+        "source": "https://www.pics.tokyo/news/2021/oddtaxi_0405/",
+        "label": "P.I.C.S. 공식 제작사 안내",
+        "facet": "mood",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "94661fb9f2fbff3a1a9b",
+    "source": "ANIME|2009|강철의 연금술사 BROTHERHOOD",
+    "sourceId": "tmdb:tv:31911",
+    "sourceCreator": "이리에 야스히로",
+    "mode": "discovery",
+    "slot": 1,
+    "target": "BOOK|1915|변신",
+    "targetId": "catalog:book:변신:series",
+    "targetCreator": "프란츠 카프카",
+    "reason": "에드는 잃어버린 살을 찾아 나설 때마다 강철 팔의 도움을 빌린다. 그레고르는 벌레의 등껍질로도 출근 시간을 맞추려 버둥거린다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "b6a8db5ae5e070956548",
+    "source": "TV|1972|시간을 달리는 소녀 (드라마)",
+    "sourceId": "tmdb:tv:300593",
+    "sourceCreator": "加藤和哉",
+    "mode": "discovery",
+    "slot": 1,
+    "target": "ANIME|2011|마법소녀 마도카 마기카",
+    "targetId": "catalog:anime:마법소녀마도카마기카:2011",
+    "targetCreator": "신보 아키유키",
+    "reason": "어제의 교실에 다시 선 소녀는 이미 아는 일이 그대로 일어나게 둘지 골라야 한다. 같은 한 달을 다시 살 기회가 호무라에게는 같은 친구를 다시 잃을 위험이다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "e2630810e64b6996e655",
+    "source": "ANIME|2024|Mayonaka Punch",
+    "sourceId": "anilist:174044",
+    "sourceCreator": "혼마 슈",
+    "mode": "visual",
+    "slot": 1,
+    "target": "MANGA|1998|배가본드",
+    "targetId": "catalog:manga:배가본드:series",
+    "targetCreator": "이노우에 다케히코",
+    "reason": "〈Mayonaka Punch〉과 〈배가본드〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "3cbf49bb376138a18d93",
+    "source": "BOOK|1981|한밤의 아이들",
+    "sourceId": "openlibrary:/works/OL457179W",
+    "sourceCreator": "살만 루슈디",
+    "mode": "discovery",
+    "slot": 1,
+    "target": "ANIME|2006|시간을 달리는 소녀",
+    "targetId": "tmdb:movie:14069",
+    "targetCreator": "호소다 마모루",
+    "reason": "살림의 출생 시각이 곧 인도의 독립 시각이라 그의 나이가 나라의 나이다. 마코토는 남에게 평생 한 번일 고백을 시간을 돌려 몇 번이고 피한다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "766a39406628b16fed13",
+    "source": "FILM|2014|위플래쉬",
+    "sourceId": "tmdb:movie:244786",
+    "sourceCreator": "데이미언 셔젤",
+    "mode": "story",
+    "slot": 1,
+    "target": "BOOK|1868|작은 아씨들",
+    "targetId": "catalog:book:작은아씨들:series",
+    "targetCreator": "루이자 메이 올컷",
+    "reason": "앤드루는 스승이 요구한 박자에, 조는 출판사가 요구한 결말에 자기 이름을 얼마나 남길 수 있을까?",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "2bc540d6caf9351abfd4",
+    "source": "MANGA|2008|바라카몬",
+    "sourceId": "wikidata:Q6579725",
+    "sourceCreator": "요시노 사츠키",
+    "mode": "deep",
+    "slot": 1,
+    "target": "ANIME|1997|소녀혁명 우테나",
+    "targetId": "catalog:anime:소녀혁명우테나:1997",
+    "targetCreator": "이쿠하라 쿠니히코",
+    "reason": "모범 답안 같은 글씨를 쓰던 한다는 섬 아이들이 어질러 놓은 방에서 자기 획을 찾는다. 우테나는 구해 준 왕자를 다시 만나는 꿈보다 직접 왕자가 되는 꿈을 고른다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "c5447b8133a9c1573381",
+    "source": "TV|2021|오징어 게임",
+    "sourceId": "tmdb:tv:93405",
+    "sourceCreator": "황동혁",
+    "mode": "mood",
+    "slot": 1,
+    "target": "BOOK|1954|파리대왕",
+    "targetId": "catalog:book:파리대왕:series",
+    "targetCreator": "윌리엄 골딩",
+    "reason": "《파리대왕》은 밝은 나비와 모래 해변이 있던 섬에 밤마다 괴물의 악몽이 찾아오고 어린 놀이가 잔혹한 사냥으로 변한다. 《오징어 게임》은 교과서 소녀를 닮은 인형이 등장하는 친숙한 무궁화꽃 놀이가 생존의 공포로 뒤집힌다. 어린 시절의 놀이에 안전하다는 기억이 깃들수록 그 기억이 망가지는 섬뜩함이 강하다.",
+    "citations": [
+      {
+        "edition": "BOOK|1954|파리대왕",
+        "source": "https://william-golding.co.uk/books/lord-of-the-flies/",
+        "label": "William Golding 공식 저작 사이트",
+        "facet": "mood",
+        "kind": "observed"
+      },
+      {
+        "edition": "TV|2021|오징어 게임",
+        "source": "https://about.netflix.com/en/news/the-making-of-a-global-sensation-the-journey-to-creating-squid-game?trk=public_post_comment-text",
+        "label": "Netflix 2021년 제작기와 황동혁·채경선 발언",
+        "facet": "mood",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "b2eb02457a90d96dea02",
+    "source": "MANGA|2003|데스노트",
+    "sourceId": "catalog:manga:데스노트:series",
+    "sourceCreator": "오바 쓰구미·오바타 다케시",
+    "mode": "story",
+    "slot": 1,
+    "target": "BOOK|1866|죄와 벌",
+    "targetId": "catalog:book:죄와벌:series",
+    "targetCreator": "표도르 도스토옙스키",
+    "reason": "〈데스노트〉 원작에서 라이트는 악을 없애려 죽음의 노트를 사용하기 시작하지만, 잇따른 범행으로 탐정 L의 추적을 받는다. 〈죄와 벌〉의 라스콜니코프도 더 높은 목적이면 도덕을 넘어설 수 있다고 여기며 살인을 저지른 뒤 경찰 수사관의 추궁과 죄책감에 직면한다. 자신에게 타인의 생사를 결정할 우월한 권한이 있다고 믿는 인물들이 수사를 받게 되는 이야기지만 후자의 갈등에는 자신의 양심이 작동한다.",
+    "citations": [
+      {
+        "edition": "MANGA|2003|데스노트",
+        "source": "https://www.viz.com/manga-books/death-note-digital-bundle-full-series/bundle/5182",
+        "label": "VIZ 원작 만화 전권 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1866|죄와 벌",
+        "source": "https://www.penguinrandomhouse.com/books/286337/crime-and-punishment-by-fyodor-dostoyevsky-translated-with-an-introduction-and-notes-by-david-mcduff-cover-illustrated-by-coralie-bickford-smith/9780241347683/",
+        "label": "Penguin Classics 원작 출판사 작품소개",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "163bbec7f424ec5115fd",
+    "source": "MANGA|2011|치하야후루",
+    "sourceId": null,
+    "sourceCreator": "스에츠구 유키",
+    "mode": "idea",
+    "slot": 1,
+    "target": null,
+    "targetId": null,
+    "targetCreator": null,
+    "reason": null,
+    "citations": [],
+    "entry": "exact search result unavailable or ambiguous"
+  },
+  {
+    "id": "5e4b35ee075d10211cb3",
+    "source": "TV|2021|오징어 게임",
+    "sourceId": "tmdb:tv:93405",
+    "sourceCreator": "황동혁",
+    "mode": "mood",
+    "slot": 1,
+    "target": "BOOK|1995|눈먼 자들의 도시",
+    "targetId": "catalog:book:눈먼자들의도시:series",
+    "targetCreator": "주제 사라마구",
+    "reason": "〈오징어 게임〉과 〈눈먼 자들의 도시〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "e5085cd3be62fd8e9222",
+    "source": "BOOK|2011|Persona normal",
+    "sourceId": "openlibrary:/works/OL19953446W",
+    "sourceCreator": "Benito Taibo",
+    "mode": "visual",
+    "slot": 1,
+    "target": "MANGA|2005|빈란드 사가",
+    "targetId": "catalog:manga:빈란드사가:series",
+    "targetCreator": "유키무라 마코토",
+    "reason": "〈Persona normal〉과 〈빈란드 사가〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "1542271abdd93f76a877",
+    "source": "TV|2016|시간을 달리는 소녀",
+    "sourceId": "tmdb:tv:67354",
+    "sourceCreator": "岩本仁志·茂山佳則",
+    "mode": "visual",
+    "slot": 1,
+    "target": "FILM|2008|시네도키, 뉴욕",
+    "targetId": "tmdb:movie:4960",
+    "targetCreator": "찰리 카우프먼",
+    "reason": "〈시간을 달리는 소녀〉과 〈시네도키, 뉴욕〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  }
+]

@@ -1,0 +1,951 @@
+[
+  {
+    "index": 38,
+    "edition": "FILM|1979|스토커",
+    "id": "tmdb:movie:1398",
+    "title": "스토커",
+    "year": 1979,
+    "mediaType": "FILM",
+    "creator": "안드레이 타르콥스키",
+    "providerId": "tmdb:movie:1398",
+    "canonicalKey": "film:스토커:1979",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "1979년 안드레이 타르콥스키의 영화로, 소원을 이룬다는 방 앞에서 누구도 자기 진짜 소원을 말하지 못하는 작품.",
+    "fields": {
+      "story": {
+        "text": "안내자는 작가와 교수를 제한 구역으로 이끌고 가장 깊은 욕망을 이루어 준다는 방을 찾아 이동한다.",
+        "kind": "observed",
+        "axis": "desire-quest",
+        "source": {
+          "url": "https://www.criterion.com/films/28150-stalker",
+          "label": "Criterion 배급 소개",
+          "anchor": "안내자가 작가와 교수 두 사람을 위험한 구역 안에 있는 소원을 이룬다는 방까지 인도한다."
+        }
+      },
+      "mood": {
+        "text": "오래전 재난이 발생한 제한 구역을 통과하며 소원을 들어준다는 방에 접근하는 데서 불확실한 긴장을 읽을 수 있다.",
+        "kind": "inference",
+        "axis": "uncertainty",
+        "source": {
+          "url": "https://www.criterion.com/films/28150-stalker",
+          "label": "Criterion 배급 소개",
+          "anchor": "안내자가 작가와 교수 두 사람을 위험한 구역 안에 있는 소원을 이룬다는 방까지 인도한다."
+        }
+      },
+      "idea": {
+        "text": "가장 깊은 욕망을 들어주는 방 앞에서 인간은 자신이 진정으로 무엇을 원하는지 확신할 수 있는가?",
+        "kind": "inference",
+        "axis": "knowledge-vs-desire",
+        "source": {
+          "url": "https://www.criterion.com/films/28150-stalker",
+          "label": "Criterion 배급 소개",
+          "anchor": "안내자가 작가와 교수 두 사람을 위험한 구역 안에 있는 소원을 이룬다는 방까지 인도한다."
+        }
+      },
+      "form": {
+        "text": "세피아의 낮은 밝기와 강한 명암의 인물 근접 화면 외에 녹색과 검정이 대비되는 공간 전신 구도를 사용한다.",
+        "kind": "observed",
+        "axis": "sepia-green-contrast",
+        "source": {
+          "url": "https://filmcolors.org/galleries/stalker-1979/",
+          "label": "BFI National Film Archive 프린트 사진 기록",
+          "anchor": "1979년 프린트의 기록 사진에서 세피아 저조도 근접 장면, 녹색과 검정 대비 전신 구도, 수면과 질감의 장면이 구분되어 기록되어 있다."
+        }
+      }
+    }
+  },
+  {
+    "index": 42,
+    "edition": "FILM|2001|멀홀랜드 드라이브",
+    "id": "tmdb:movie:1018",
+    "title": "멀홀랜드 드라이브",
+    "year": 2001,
+    "mediaType": "FILM",
+    "creator": "데이비드 린치",
+    "providerId": "tmdb:movie:1018",
+    "canonicalKey": "film:멀홀랜드드라이브:2001",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "2001년 데이비드 린치의 영화로, 할리우드의 꿈이 접히는 순간 한 사람의 욕망과 현실이 자리를 바꾸는 작품.",
+    "fields": {
+      "story": {
+        "text": "배우가 되고 싶어 할리우드에 온 베티는 기억을 잃은 여성을 만나 그녀의 정체를 찾고, 영화감독 애덤도 자신의 영화 배역을 정하는 과정에서 난관을 만난다.",
+        "kind": "observed",
+        "axis": "정체성과 비밀",
+        "source": {
+          "url": "https://www.criterion.com/films/28050-mulholland-dr",
+          "label": "Criterion 정식 배급판 소개",
+          "anchor": "Betty arrives seeking stardom, teams with amnesiac woman, director Adam faces casting difficulties"
+        }
+      },
+      "mood": {
+        "text": "영화 스타가 되겠다는 희망이 이름조차 모르는 사람의 비밀과 캐스팅의 위협 속에서 불길한 꿈으로 바뀐다.",
+        "kind": "inference",
+        "axis": "꿈과 불안",
+        "source": {
+          "url": "https://www.criterion.com/films/28050-mulholland-dr",
+          "label": "Criterion 정식 배급판 소개",
+          "anchor": "Betty arrives seeking stardom, teams with amnesiac woman, director Adam faces casting difficulties"
+        }
+      },
+      "idea": {
+        "text": "배우 지망생 베티의 욕망과 기억을 잃은 여성의 정체 찾기가 맞물린다. 내가 되고 싶은 모습과 실제로 살아온 나는 어떻게 구분할 수 있을까?",
+        "kind": "inference",
+        "axis": "꿈과 현실",
+        "source": {
+          "url": "https://www.criterion.com/films/28050-mulholland-dr",
+          "label": "Criterion 정식 배급판 소개",
+          "anchor": "Betty arrives seeking stardom, teams with amnesiac woman, director Adam faces casting difficulties"
+        }
+      },
+      "form": {
+        "text": "베티가 낯선 여성의 정체를 추적하는 사건과 애덤이 영화 배역을 정하는 과정에서 겪는 난관을 병렬로 배치한다.",
+        "kind": "observed",
+        "axis": "병렬 서사",
+        "source": {
+          "url": "https://www.criterion.com/films/28050-mulholland-dr",
+          "label": "Criterion 정식 배급판 소개",
+          "anchor": "Betty arrives seeking stardom, teams with amnesiac woman, director Adam faces casting difficulties"
+        }
+      }
+    }
+  },
+  {
+    "index": 101,
+    "edition": "FILM|2014|위플래쉬",
+    "id": "tmdb:movie:244786",
+    "title": "위플래쉬",
+    "year": 2014,
+    "mediaType": "FILM",
+    "creator": "데이미언 셔젤",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "재즈 드러머 지망생 앤드루는 음악원에서 학생을 극한으로 몰아붙이는 지휘자를 만난다.",
+    "fields": {
+      "story": {
+        "text": "앤드루가 플레처의 밴드에 들어가자 완벽을 향한 연습이 집착으로 변하고 가혹한 지도 아래 한계에 몰린다.",
+        "kind": "observed",
+        "axis": "mentor-pressure",
+        "source": {
+          "url": "https://watch.afi.com/movie/whiplash",
+          "label": "AFI 장편 영화 소개",
+          "anchor": "드러머 앤드루가 플레처 밴드에 들어간 뒤 완벽을 향한 열정이 집착이 되고 가혹한 지도자가 그를 한계로 몰아넣는다."
+        }
+      },
+      "mood": {
+        "text": "완벽한 연주를 요구하는 교사에게 평가받는 상황과 학생의 집착에서 압박감이 느껴진다.",
+        "kind": "inference",
+        "axis": "performance-anxiety",
+        "source": {
+          "url": "https://watch.afi.com/movie/whiplash",
+          "label": "AFI 장편 영화 소개",
+          "anchor": "드러머 앤드루가 플레처 밴드에 들어간 뒤 완벽을 향한 열정이 집착이 되고 가혹한 지도자가 그를 한계로 몰아넣는다."
+        }
+      },
+      "idea": {
+        "text": "최고의 연주를 위한 교육이 학생의 신체와 정신의 건강을 해칠 때 그 희생은 정당화될 수 있는가?",
+        "kind": "inference",
+        "axis": "excellence-vs-wellbeing",
+        "source": {
+          "url": "https://watch.afi.com/movie/whiplash",
+          "label": "AFI 장편 영화 소개",
+          "anchor": "드러머 앤드루가 플레처 밴드에 들어간 뒤 완벽을 향한 열정이 집착이 되고 가혹한 지도자가 그를 한계로 몰아넣는다."
+        }
+      },
+      "form": {
+        "text": "편집자는 마지막 연주에서 악기 쇼트와 인물의 감정적 반응을 음악에 동기화했다.",
+        "kind": "observed",
+        "axis": "rhythmic-edit",
+        "source": {
+          "url": "https://www.mzed.com/courses/the-art-technique-of-film-editing",
+          "label": "편집자 Tom Cross 직접 강의",
+          "anchor": "장편 영화 마지막 공연에서 음악과 드럼 쇼트, 인물의 감정 연기를 동기화하여 장면을 조립한다."
+        }
+      }
+    }
+  },
+  {
+    "index": 59,
+    "edition": "FILM|2011|트리 오브 라이프",
+    "id": "tmdb:movie:8967",
+    "title": "트리 오브 라이프",
+    "year": 2011,
+    "mediaType": "FILM",
+    "creator": "테런스 맬릭",
+    "providerId": "tmdb:movie:8967",
+    "canonicalKey": "film:트리오브라이프:2011",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "2011년 테런스 맬릭의 영화로, 한 가족의 기억을 우주의 탄생과 나란히 놓아 작은 상실을 별만큼 크게 만드는 작품.",
+    "fields": {
+      "story": {
+        "text": "1950년대 미국 중서부에서 자란 잭은 성인이 되어서도 아버지와의 복잡한 관계를 돌아보며 삶의 기원과 신앙에 대한 답을 찾는다.",
+        "kind": "observed",
+        "axis": "성장과 가족",
+        "source": {
+          "url": "https://www.searchlightpictures.com/thetreeoflife/",
+          "label": "Searchlight 작품 소개",
+          "anchor": "Jack grows up in Midwestern family in 1950s, disillusioned adulthood, complicated father relationship and faith"
+        }
+      },
+      "mood": {
+        "text": "어린 시절의 순수함과 성인이 된 뒤의 실망이 한 가족의 기억으로 맞물리면서 어릴 적 삶을 되짚는 애틋함이 생긴다.",
+        "kind": "inference",
+        "axis": "향수와 상실",
+        "source": {
+          "url": "https://www.searchlightpictures.com/thetreeoflife/",
+          "label": "Searchlight 작품 소개",
+          "anchor": "Jack grows up in Midwestern family in 1950s, disillusioned adulthood, complicated father relationship and faith"
+        }
+      },
+      "idea": {
+        "text": "잭은 아버지와의 관계를 이해하려 하면서 믿음 자체도 의심한다. 삶의 불완전한 경험을 받아들이는 것과 더 큰 의미를 찾으려는 욕망은 어떻게 공존하는가?",
+        "kind": "inference",
+        "axis": "가족과 신앙",
+        "source": {
+          "url": "https://www.searchlightpictures.com/thetreeoflife/",
+          "label": "Searchlight 작품 소개",
+          "anchor": "Jack grows up in Midwestern family in 1950s, disillusioned adulthood, complicated father relationship and faith"
+        }
+      },
+      "form": {
+        "text": "인물의 움직임을 손으로 든 카메라로 따라가고 조명을 고정하기보다 실제 햇빛과 바람, 비의 변화가 화면에 들어오도록 촬영한다.",
+        "kind": "observed",
+        "axis": "자연광과 카메라 움직임",
+        "source": {
+          "url": "https://britishcinematographer.co.uk/emmanuel-lubezki-amc-asc-the-tree-of-life/",
+          "label": "British Cinematographer 촬영감독 Emmanuel Lubezki 직접 인터뷰",
+          "anchor": "Real light, sun, wind, rain as part of story; Lubezki operates handheld material personally"
+        }
+      }
+    }
+  },
+  {
+    "index": 102,
+    "edition": "FILM|2000|메멘토",
+    "id": "tmdb:movie:77",
+    "title": "메멘토",
+    "year": 2000,
+    "mediaType": "FILM",
+    "creator": "크리스토퍼 놀런",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "새 기억을 오래 유지하지 못하는 레너드는 사진과 문신에 단서를 남기며 아내의 죽음을 추적한다.",
+    "fields": {
+      "story": {
+        "text": "새로운 기억을 저장하기 어려운 레너드는 메모와 즉석사진, 문신에 단서를 남기며 아내를 잃게 한 사람을 찾는다.",
+        "kind": "observed",
+        "axis": "기억과 추적",
+        "source": {
+          "url": "https://www.youtube.com/watch?v=OTKKjdjr-ds",
+          "label": "YouTube Movies 정식 영화 소개",
+          "anchor": "Leonard cannot retain new memories; notes Polaroids tattoos; seeks revenge; Natalie and Teddy help"
+        }
+      },
+      "mood": {
+        "text": "눈앞의 단서가 자신에게 왜 중요한지 기억할 수 없는 상황은 진실을 알고 싶은 절박함과 자기 판단을 믿기 어려운 불안을 만든다.",
+        "kind": "inference",
+        "axis": "혼란과 집착",
+        "source": {
+          "url": "https://www.youtube.com/watch?v=OTKKjdjr-ds",
+          "label": "YouTube Movies 정식 영화 소개",
+          "anchor": "Leonard cannot retain new memories; notes Polaroids tattoos; seeks revenge; Natalie and Teddy help"
+        }
+      },
+      "idea": {
+        "text": "레너드는 과거의 자신이 남긴 기록을 믿고 복수를 추구한다. 기억할 수 없는 과거의 판단을 그대로 따라야 할까, 지금의 근거로 다시 판단해야 할까?",
+        "kind": "inference",
+        "axis": "기억과 판단",
+        "source": {
+          "url": "https://www.youtube.com/watch?v=OTKKjdjr-ds",
+          "label": "YouTube Movies 정식 영화 소개",
+          "anchor": "Leonard cannot retain new memories; notes Polaroids tattoos; seeks revenge; Natalie and Teddy help"
+        }
+      },
+      "form": {
+        "text": "컬러 장면은 사건 순서를 거꾸로, 흑백 장면은 순서대로 진행하며 번갈아 편집해 관객이 서로 다른 시간 흐름을 색으로 구별하게 한다.",
+        "kind": "observed",
+        "axis": "편집과 시간",
+        "source": {
+          "url": "https://iamfilm.org/press/iamchristophernolan",
+          "label": "감독 Christopher Nolan 마스터클래스 직접 발언",
+          "anchor": "Alternate color reverse chronology with forward chronological black-and-white, adjust cut-block length in edit for audience orientation"
+        }
+      }
+    }
+  },
+  {
+    "index": 131,
+    "edition": "ANIME|1997|모노노케 히메",
+    "id": "anilist:164",
+    "title": "모노노케 히메",
+    "year": 1997,
+    "mediaType": "ANIME",
+    "creator": "미야자키 하야오",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "저주를 풀려고 서쪽으로 떠난 아시타카가 제철 마을과 늑대가 기른 소녀 산 사이에 선다.",
+    "fields": {
+      "story": {
+        "text": "아시타카는 철을 생산하는 마을의 에보시와 숲을 지키려는 산의 분쟁에 휘말린다.",
+        "kind": "observed",
+        "axis": "ecological-conflict",
+        "source": {
+          "url": "https://gkids.com/films/princess-mononoke/",
+          "label": "GKIDS 공식 배급작 소개",
+          "anchor": "철을 만드는 에보시의 마을과 늑대에게 자란 산의 숲 분쟁"
+        }
+      },
+      "mood": {
+        "text": "생계의 터전을 지키려는 마을 사람과 숲을 지키는 산의 대치에서 어느 한 편만 응원하기 어려운 비애가 남는다.",
+        "kind": "inference",
+        "axis": "conflicted-allegiance",
+        "source": {
+          "url": "https://gkids.com/films/princess-mononoke/",
+          "label": "GKIDS 공식 배급작 소개",
+          "anchor": "철을 만드는 에보시의 마을과 늑대에게 자란 산의 숲 분쟁"
+        }
+      },
+      "idea": {
+        "text": "사람들이 생계를 얻는 산업과 숲의 생명권이 충돌하면 누가 어떤 대가를 감당해야 할까?",
+        "kind": "inference",
+        "axis": "industry-ecology",
+        "source": {
+          "url": "https://gkids.com/films/princess-mononoke/",
+          "label": "GKIDS 공식 배급작 소개",
+          "anchor": "철을 만드는 에보시의 마을과 늑대에게 자란 산의 숲 분쟁"
+        }
+      },
+      "form": {
+        "text": "검고 푸른 숲 배경 한가운데에 붉고 흰 가면과 흰 털 장식을 한 산을 배치해 인물의 몸짓을 강조한다.",
+        "kind": "observed",
+        "axis": "color-emphasis",
+        "source": {
+          "url": "https://www.ghibli.jp/gallery/mononoke015.jpg",
+          "label": "Studio Ghibli 공식 작품 스틸 15",
+          "anchor": "어두운 숲 배경에서 붉고 흰 가면이 강조된 산"
+        }
+      }
+    }
+  },
+  {
+    "index": 555,
+    "edition": "ANIME|1988|은하영웅전설",
+    "id": "tmdb:tv:27660",
+    "title": "은하영웅전설",
+    "year": 1988,
+    "mediaType": "ANIME",
+    "creator": "이시구로 노보루",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "은하제국과 자유행성동맹의 두 지휘관이 전장에서 통치와 자유의 의미를 겨룬다.",
+    "fields": {
+      "story": {
+        "text": "제국 측에서 퇴각을 권하는 목소리가 나오는 가운데, 라인하르트는 전진을 택한다. 반대 진영에는 그의 의도를 알아보는 얀이 있다.",
+        "kind": "observed",
+        "axis": "opposed-interpretations-of-strength",
+        "source": {
+          "url": "https://www.ginei.jp/story1.php",
+          "label": "은하영웅전설 공식 · 이시구로판 OVA 본전 1기 1화",
+          "anchor": "병력에서 밀리는 제국의 라인하르트는 퇴각하자는 참모들의 제안과 달리 움직인다. 동맹의 얀은 상대의 의도를 읽는다. 1988년 영화나 2018년판이 아니다."
+        }
+      },
+      "mood": {
+        "text": "동맹의 승리를 당연하게 여기는 계산과, 그 계산에 기대지 않는 두 지휘관의 판단 사이에서 확신이 흔들린다.",
+        "kind": "inference",
+        "axis": "uncertainty-beneath-confidence",
+        "source": {
+          "url": "https://www.ginei.jp/story1.php",
+          "label": "은하영웅전설 공식 · 이시구로판 OVA 본전 1기 1화",
+          "anchor": "병력에서 밀리는 제국의 라인하르트는 퇴각하자는 참모들의 제안과 달리 움직인다. 동맹의 얀은 상대의 의도를 읽는다. 1988년 영화나 2018년판이 아니다."
+        }
+      },
+      "idea": {
+        "text": "숫자와 다수의 판단이 같은 결론을 가리킬 때에도 다른 해석을 들어야 하는 이유는 무엇일까?",
+        "kind": "inference",
+        "axis": "majority-versus-judgment",
+        "source": {
+          "url": "https://www.ginei.jp/story1.php",
+          "label": "은하영웅전설 공식 · 이시구로판 OVA 본전 1기 1화",
+          "anchor": "병력에서 밀리는 제국의 라인하르트는 퇴각하자는 참모들의 제안과 달리 움직인다. 동맹의 얀은 상대의 의도를 읽는다. 1988년 영화나 2018년판이 아니다."
+        }
+      },
+      "form": {
+        "text": "함선의 외형에도 진영 차이를 새겼다. 행성 대기권에 들어가는 제국 함과 달리, 우주용인 동맹 함에는 선체 밖으로 튀어나온 부분이 더 많다.",
+        "kind": "observed",
+        "axis": "fleet-silhouettes-by-environment",
+        "source": {
+          "url": "https://ginei.jp/interview4.php",
+          "label": "구 OVA 공식 · 다하라 마사키 프로듀서 인터뷰",
+          "anchor": "제국 함은 행성 대기권 진입을, 동맹 함은 우주 공간 항행을 전제해 조형. 동맹 함에는 제국 함보다 돌출 부위가 많다고 설명한다."
+        }
+      }
+    }
+  },
+  {
+    "index": 83,
+    "edition": "ANIME|2006|데스노트",
+    "id": "catalog:anime:데스노트:2006",
+    "title": "데스노트",
+    "year": 2006,
+    "mediaType": "ANIME",
+    "creator": "아라키 테츠로",
+    "canonicalKey": "anime:데스노트:2006",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "2006년 아라키 테츠로의 애니메이션로, 이름을 적으면 죽는 공책이 정의감 강한 학생을 심판받지 않는 신으로 바꾸는 작품.",
+    "fields": {
+      "story": {
+        "text": "라이토는 이름을 적으면 사람이 죽는 노트를 이용해 범죄자들을 처단한다. 사망이 잇따르자 탐정 L이 그를 찾기 시작한다.",
+        "kind": "observed",
+        "axis": "private-judgment-prompts-investigation",
+        "source": {
+          "url": "https://www.ntv.co.jp/deathnote/static/story.html",
+          "label": "니혼TV · 2006년 TV 애니메이션 1~19화 공식 소개",
+          "anchor": "라이토가 범죄자를 처단해 이상적인 세계를 만들겠다며 사신의 노트를 사용하고, L이 그를 막을 수사에 착수한다."
+        }
+      },
+      "mood": {
+        "text": "라이토가 자신의 판단을 확신할수록, 그를 찾아내려는 사람이 무엇을 눈치챌지 불안해진다.",
+        "kind": "inference",
+        "axis": "certainty-under-scrutiny",
+        "source": {
+          "url": "https://www.ntv.co.jp/deathnote/static/story.html",
+          "label": "니혼TV · 2006년 TV 애니메이션 1~19화 공식 소개",
+          "anchor": "라이토가 범죄자를 처단해 이상적인 세계를 만들겠다며 사신의 노트를 사용하고, L이 그를 막을 수사에 착수한다."
+        }
+      },
+      "idea": {
+        "text": "틀렸을 때 아무도 이의를 제기할 수 없다면 한 사람의 정의를 심판의 기준으로 삼을 수 있을까?",
+        "kind": "inference",
+        "axis": "justice-without-review",
+        "source": {
+          "url": "https://www.ntv.co.jp/deathnote/static/story.html",
+          "label": "니혼TV · 2006년 TV 애니메이션 1~19화 공식 소개",
+          "anchor": "라이토가 범죄자를 처단해 이상적인 세계를 만들겠다며 사신의 노트를 사용하고, L이 그를 막을 수사에 착수한다."
+        }
+      },
+      "form": {
+        "text": "2화의 대표 장면은 팔을 머리 뒤로 올리고 앉은 라이토를 앞에 두고 그 어깨 너머에 웃는 사신을 둔다. 두 표정이 한 화면 안에서 대비된다.",
+        "kind": "observed",
+        "axis": "foreground-human-background-shinigami",
+        "source": {
+          "url": "https://www.netflix.com/jp/title/70204970",
+          "label": "넷플릭스 · 2006년 애니메이션 회차 목록과 1·2화 장면 이미지",
+          "anchor": "1화 이미지에서 라이토는 고개를 숙여 손에 기대고 얼굴 상당 부분이 그늘에 잠긴다. 2화 이미지는 머리 뒤로 팔을 든 라이토와 그 뒤에서 웃는 사신을 앞뒤로 배치한다."
+        }
+      }
+    }
+  },
+  {
+    "index": 76,
+    "edition": "ANIME|2014|핑퐁",
+    "id": "catalog:anime:핑퐁:2014",
+    "title": "핑퐁",
+    "year": 2014,
+    "mediaType": "ANIME",
+    "creator": "유아사 마사아키",
+    "canonicalKey": "anime:핑퐁:2014",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "2014년 유아사 마사아키의 애니메이션로, 작은 탁구공에 재능과 우정과 패배의 무게를 모두 실어 보내는 작품.",
+    "fields": {
+      "story": {
+        "text": "스마일을 처음 탁구로 이끌었던 페코 앞에 다른 학교의 중국 유학생 쿵원거가 나타나며 두 친구 바깥의 실력 차가 문제가 된다.",
+        "kind": "observed",
+        "axis": "rivalry-changes-scale",
+        "source": {
+          "url": "https://www.pingpong-anime.tv/sp/story/introduction.html",
+          "label": "TV 애니메이션 공식 소개 · 2014년판",
+          "anchor": "어린 시절 페코를 따라 탁구를 시작한 스마일은 여전히 페코를 꺾기 어렵다. 페코 앞에는 중국 유학생 쿵원거가 나타난다."
+        }
+      },
+      "mood": {
+        "text": "나를 데려와 준 친구가 아직도 이기기 힘든 상대라는 점에서 친밀감과 거리감이 동시에 느껴진다.",
+        "kind": "inference",
+        "axis": "admiration-across-the-table",
+        "source": {
+          "url": "https://www.pingpong-anime.tv/sp/story/introduction.html",
+          "label": "TV 애니메이션 공식 소개 · 2014년판",
+          "anchor": "어린 시절 페코를 따라 탁구를 시작한 스마일은 여전히 페코를 꺾기 어렵다. 페코 앞에는 중국 유학생 쿵원거가 나타난다."
+        }
+      },
+      "idea": {
+        "text": "함께 치는 즐거움을 알려 준 친구가 상대일 때도 이기는 것이 좋은 경기의 유일한 기준일까?",
+        "kind": "inference",
+        "axis": "competition-and-friendship",
+        "source": {
+          "url": "https://www.pingpong-anime.tv/sp/story/introduction.html",
+          "label": "TV 애니메이션 공식 소개 · 2014년판",
+          "anchor": "어린 시절 페코를 따라 탁구를 시작한 스마일은 여전히 페코를 꺾기 어렵다. 페코 앞에는 중국 유학생 쿵원거가 나타난다."
+        }
+      },
+      "form": {
+        "text": "3화의 분할 화면은 동작이 끝난 칸을 지우거나 색을 빼서 아직 움직이는 칸으로 시선을 넘긴다.",
+        "kind": "observed",
+        "axis": "split-screen-gaze-transfer",
+        "source": {
+          "url": "https://www.pingpong-anime.tv/taaf/",
+          "label": "공식 사이트 · 유아사 마사아키 감독의 회차별 연출 대담",
+          "anchor": "3화의 분할 화면에서 동작을 마친 칸을 지우거나 탈색해 아직 움직이는 칸으로 눈길을 모으는 연출을 설명한다."
+        }
+      }
+    }
+  },
+  {
+    "index": 3,
+    "edition": "BOOK|1956|사랑의 기술",
+    "id": "googlebooks:iS2sDwAAQBAJ",
+    "title": "사랑의 기술",
+    "year": 1956,
+    "mediaType": "BOOK",
+    "creator": "에리히 프롬",
+    "providerId": "googlebooks:iS2sDwAAQBAJ",
+    "canonicalKey": "book:사랑의기술:1956",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "1956년 에리히 프롬의 책으로, 사랑을 번개처럼 기다리는 대신 근육처럼 단련하라고 말하는 작품.",
+    "fields": {
+      "idea": {
+        "text": "사랑을 상대를 만났을 때 생기는 감정으로만 볼 것인가, 자신이 배워 실천하는 능력으로 볼 것인가?",
+        "kind": "inference",
+        "axis": "love-as-practice",
+        "source": {
+          "url": "https://openroadmedia.com/ebook/the-art-of-loving/9781480402003",
+          "label": "Open Road 원작 소개",
+          "anchor": "형제애, 신에 대한 사랑, 낭만적 사랑 등 여러 형태의 사랑과 서구의 관습적 사랑 개념을 비판."
+        }
+      },
+      "form": {
+        "text": "낭만적 사랑뿐 아니라 형제애와 종교적 사랑 등 서로 다른 형태의 사랑을 비교해 공통의 문제를 살핀다.",
+        "kind": "observed",
+        "axis": "conceptual-lens-structure",
+        "source": {
+          "url": "https://openroadmedia.com/ebook/the-art-of-loving/9781480402003",
+          "label": "Open Road 원작 소개",
+          "anchor": "형제애, 신에 대한 사랑, 낭만적 사랑 등 여러 형태의 사랑과 서구의 관습적 사랑 개념을 비판."
+        }
+      }
+    }
+  },
+  {
+    "index": 0,
+    "edition": "BOOK|1948|인간 실격",
+    "id": "googlebooks:8DW4EAAAQBAJ",
+    "title": "인간 실격",
+    "year": 1948,
+    "mediaType": "BOOK",
+    "creator": "다자이 오사무",
+    "providerId": "googlebooks:8DW4EAAAQBAJ",
+    "canonicalKey": "book:인간실격:1948",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "1948년 다자이 오사무의 책으로, 웃는 얼굴을 가면으로 쓴 사람이 그 가면에 질식해 가는 작품.",
+    "fields": {
+      "story": {
+        "text": "다른 사람과 자연스럽게 어울리지 못하는 요조는 학창 시절 익살스러운 역할을 연기한다. 자신을 드러내기보다 남에게 맞추는 행동이 관계의 조건이 된다.",
+        "kind": "observed",
+        "axis": "role-and-alienation",
+        "source": {
+          "url": "https://www.ndbooks.com/book/no-longer-human/",
+          "label": "New Directions 원작 소개",
+          "anchor": "요조의 1인칭 서술, 학창 시절 익살꾼 역할과 인간을 이해하기 어렵다는 소외"
+        }
+      },
+      "mood": {
+        "text": "사람들 앞에서 웃긴 모습을 보여 주면서도 속으로는 인간을 이해할 수 없다고 느끼는 요조에게 깊은 소외감이 남는다.",
+        "kind": "inference",
+        "axis": "social-isolation",
+        "source": {
+          "url": "https://www.ndbooks.com/book/no-longer-human/",
+          "label": "New Directions 원작 소개",
+          "anchor": "요조의 1인칭 서술, 학창 시절 익살꾼 역할과 인간을 이해하기 어렵다는 소외"
+        }
+      },
+      "idea": {
+        "text": "주변에 어울리기 위해 계속 자신과 다른 모습을 보여 준다면 사회적 적응과 자신의 정체성을 지키는 일은 어디에서 갈라질까?",
+        "kind": "inference",
+        "axis": "conformity-and-autonomy",
+        "source": {
+          "url": "https://www.ndbooks.com/book/no-longer-human/",
+          "label": "New Directions 원작 소개",
+          "anchor": "요조의 1인칭 서술, 학창 시절 익살꾼 역할과 인간을 이해하기 어렵다는 소외"
+        }
+      },
+      "form": {
+        "text": "요조는 겉으로 정상적으로 보이는 자신의 삶을 1인칭으로 서술하면서 그 이면에서 느끼는 실패와 소외를 드러낸다.",
+        "kind": "observed",
+        "axis": "first-person-voice",
+        "source": {
+          "url": "https://www.ndbooks.com/book/no-longer-human/",
+          "label": "New Directions 원작 소개",
+          "anchor": "요조의 1인칭 서술, 학창 시절 익살꾼 역할과 인간을 이해하기 어렵다는 소외"
+        }
+      }
+    }
+  },
+  {
+    "index": 29,
+    "edition": "BOOK|1965|듄",
+    "id": "openlibrary:/works/OL893414W",
+    "title": "듄",
+    "year": 1965,
+    "mediaType": "BOOK",
+    "creator": "프랭크 허버트",
+    "providerId": "openlibrary:/works/OL893414W",
+    "canonicalKey": "book:듄:1965",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "1965년 프랭크 허버트의 책으로, 모래 한 알의 자원 위에 제국과 종교와 구원자의 위험을 쌓아 올린 작품.",
+    "fields": {
+      "story": {
+        "text": "폴 아트레이데스의 가문은 귀한 자원인 스파이스가 생산되는 혹독한 사막 행성을 통치하게 된다. 자원의 가치로 인해 가문의 정치적 역할과 생존이 연결된다.",
+        "kind": "observed",
+        "axis": "resource-and-power",
+        "source": {
+          "url": "https://www.penguinrandomhouse.com/books/352036/dune-movie-tie-in-by-frank-herbert/9780593099322/",
+          "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+          "anchor": "1965년 원작, 귀족 가문 후계자 폴과 아라키스·스파이스"
+        }
+      },
+      "mood": {
+        "text": "생명 유지가 어려운 사막 행성이 우주에서 매우 귀한 자원을 품고 있다는 상황에서 풍요의 가능성과 생존에 대한 불안이 교차한다.",
+        "kind": "inference",
+        "axis": "environmental-dread",
+        "source": {
+          "url": "https://www.penguinrandomhouse.com/books/352036/dune-movie-tie-in-by-frank-herbert/9780593099322/",
+          "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+          "anchor": "1965년 원작, 귀족 가문 후계자 폴과 아라키스·스파이스"
+        }
+      },
+      "idea": {
+        "text": "한 행성에서만 얻을 수 있는 희귀 자원을 여러 권력이 차지하려 할 때 그곳의 주민과 환경, 외부 통치자의 이해관계를 어떻게 조율해야 할까?",
+        "kind": "inference",
+        "axis": "resource-and-power",
+        "source": {
+          "url": "https://www.penguinrandomhouse.com/books/352036/dune-movie-tie-in-by-frank-herbert/9780593099322/",
+          "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+          "anchor": "1965년 원작, 귀족 가문 후계자 폴과 아라키스·스파이스"
+        }
+      },
+      "form": {
+        "text": "첫 장은 이룰란 공주의 가상 역사 기록을 제사로 앞세운 뒤 소년 폴의 현재로 돌아가, 아직 벌어지지 않은 일을 이미 기록된 역사처럼 비춘다.",
+        "kind": "observed",
+        "axis": "fictional-document-epigraph",
+        "source": {
+          "url": "https://sites.prh.com/dune/read-an-excerpt",
+          "label": "PRH 공식 원작 발췌",
+          "anchor": "1장 서두에 이룰란 공주가 작성한 무앗딥 관련 가상의 기록을 인용한 뒤 아라키스로 떠나기 전 소년 폴 아트레이데스의 장면으로 전환."
+        }
+      }
+    }
+  },
+  {
+    "index": 7,
+    "edition": "BOOK|1987|노르웨이의 숲",
+    "id": "catalog:book:노르웨이의숲:1987",
+    "title": "노르웨이의 숲",
+    "year": 1987,
+    "mediaType": "BOOK",
+    "creator": "무라카미 하루키",
+    "canonicalKey": "book:노르웨이의숲:1987",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "1987년 무라카미 하루키의 책으로, 스무 살의 사랑이 살아남은 사람에게 평생의 계절로 남는 작품.",
+    "fields": {
+      "story": {
+        "text": "와타나베는 친구를 잃은 경험을 나오코와 공유하면서 그와 가까워진다. 한편 미도리와의 만남은 과거에 얽힌 마음과 현재의 관계 사이에서 새로운 고민을 가져온다.",
+        "kind": "observed",
+        "axis": "grief-and-relationship",
+        "source": {
+          "url": "https://www.penguinrandomhouse.com/books/118720/norwegian-wood-by-haruki-murakami/9780804166652/readers-guide/",
+          "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+          "anchor": "1987 원작·1960년대 도쿄, 나오코와 미도리 사이의 와타나베, 상실의 후유증"
+        }
+      },
+      "mood": {
+        "text": "가까웠던 친구의 부재가 와타나베와 나오코의 관계에 오래 남는다. 잃어버린 사람과 지나간 젊은 날에 대한 애틋하고 쓸쓸한 여운이 강하다.",
+        "kind": "inference",
+        "axis": "bereavement",
+        "source": {
+          "url": "https://www.penguinrandomhouse.com/books/118720/norwegian-wood-by-haruki-murakami/9780804166652/readers-guide/",
+          "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+          "anchor": "1987 원작·1960년대 도쿄, 나오코와 미도리 사이의 와타나베, 상실의 후유증"
+        }
+      },
+      "idea": {
+        "text": "떠난 친구를 기억하는 마음과 현재에 새롭게 만난 관계를 받아들이는 일은 서로 양립할 수 있을까?",
+        "kind": "inference",
+        "axis": "memory-and-recovery",
+        "source": {
+          "url": "https://www.penguinrandomhouse.com/books/118720/norwegian-wood-by-haruki-murakami/9780804166652/readers-guide/",
+          "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+          "anchor": "1987 원작·1960년대 도쿄, 나오코와 미도리 사이의 와타나베, 상실의 후유증"
+        }
+      },
+      "form": {
+        "text": "서른일곱 살 와타나베가 비행기에서 듣는 비틀스의 음악을 서두에 놓아, 현재의 1인칭 서술을 청춘의 기억으로 옮겨 간다.",
+        "kind": "observed",
+        "axis": "music-triggered-retrospection",
+        "source": {
+          "url": "https://catdir.loc.gov/catdir/samples/random043/99053821.html",
+          "label": "미국 의회도서관 출판사 제공 원문 샘플",
+          "anchor": "1장, 37세 와타나베가 함부르크 공항에 착륙한 비행기 안에서 비틀스 곡의 연주를 듣고 과거를 떠올림."
+        }
+      }
+    }
+  },
+  {
+    "index": 98,
+    "edition": "MANGA|1954|불새",
+    "id": "anilist:31325",
+    "title": "불새",
+    "year": 1954,
+    "mediaType": "MANGA",
+    "creator": "데즈카 오사무",
+    "providerId": "anilist:31325",
+    "canonicalKey": "manga:불새:series",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "1954년 데즈카 오사무의 만화로, 영원한 생명을 좇는 인간들을 시대마다 다시 태어나게 해 같은 욕망을 비추는 작품.",
+    "fields": {
+      "story": {
+        "text": "이자나기와 이자나미는 불새의 피로 오랜 수명을 얻어 새 세계를 찾아가고, 여왕 히미코는 불새를 잡도록 지시한다.",
+        "kind": "observed",
+        "axis": "immortality-quest",
+        "source": {
+          "url": "https://tezukaosamu.net/en/manga/402.html",
+          "label": "공식 출판사·배급사·제작사 작품 안내",
+          "anchor": "1954년 미완 서장, 이자나기·이자나미의 3000년 수명과 야마타이 여왕 히미코의 불새 포획 명령"
+        }
+      },
+      "mood": {
+        "text": "자신의 수명을 넘어 영원에 가까운 삶을 기대하는 인간들이 신비한 생명체를 찾아 나서는 모습에는 경외와 욕망이 얽힌다.",
+        "kind": "inference",
+        "axis": "mortality-awe",
+        "source": {
+          "url": "https://tezukaosamu.net/en/manga/402.html",
+          "label": "공식 출판사·배급사·제작사 작품 안내",
+          "anchor": "1954년 미완 서장, 이자나기·이자나미의 3000년 수명과 야마타이 여왕 히미코의 불새 포획 명령"
+        }
+      },
+      "idea": {
+        "text": "자기 수명을 늘리기 위해 다른 생명을 포획하는 것이 정당할까, 유한한 삶 자체를 받아들여야 할까?",
+        "kind": "inference",
+        "axis": "immortality-vs-life",
+        "source": {
+          "url": "https://tezukaosamu.net/en/manga/402.html",
+          "label": "공식 출판사·배급사·제작사 작품 안내",
+          "anchor": "1954년 미완 서장, 이자나기·이자나미의 3000년 수명과 야마타이 여왕 히미코의 불새 포획 명령"
+        }
+      },
+      "form": {
+        "text": "연작의 「우주」편에는 네 구명정의 대화를 네 가로 칸에 동시에 배열하고 출발 전 장면으로 돌아가는 실험적 칸 구성이 등장한다.",
+        "kind": "observed",
+        "axis": "parallel-panel-layout",
+        "source": {
+          "url": "https://tezukaosamu.net/en/manga/393.html",
+          "label": "데즈카 오사무 공식 아카이브",
+          "anchor": "Phoenix: Space, DESCRIPTIONS: conversations between four lifeboats in four horizontal strips"
+        }
+      }
+    }
+  },
+  {
+    "index": 96,
+    "edition": "MANGA|1990|슬램덩크",
+    "id": "anilist:30051",
+    "title": "슬램덩크",
+    "year": 1990,
+    "mediaType": "MANGA",
+    "creator": "이노우에 다케히코",
+    "providerId": "anilist:30051",
+    "canonicalKey": "manga:슬램덩크:series",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "1990년 이노우에 다케히코의 만화로, 사랑 때문에 잡은 농구공이 한 불량학생의 세계를 팀의 크기로 넓히는 작품.",
+    "fields": {
+      "story": {
+        "text": "하나미치는 부상당한 주장 아카기의 대체 선수로 투입되어 경기장에서 강하게 존재감을 드러낸다.",
+        "kind": "observed",
+        "axis": "skill-growth",
+        "source": {
+          "url": "https://www.viz.com/manga-books/manga/slam-dunk-volume-5/product/1649",
+          "label": "VIZ 원작 만화 출판사 안내",
+          "anchor": "부상당한 주장 아카기 대신 투입되어 존재감을 보이는 하나미치"
+        }
+      },
+      "mood": {
+        "text": "아직 미숙한 하나미치가 교체 선수로 경기장에 들어와 존재감을 발휘할 때의 짜릿한 활기가 있다.",
+        "kind": "inference",
+        "axis": "competitive-exhilaration",
+        "source": {
+          "url": "https://www.viz.com/manga-books/manga/slam-dunk-volume-5/product/1649",
+          "label": "VIZ 원작 만화 출판사 안내",
+          "anchor": "부상당한 주장 아카기 대신 투입되어 존재감을 보이는 하나미치"
+        }
+      },
+      "idea": {
+        "text": "주목받고 싶은 욕구와 팀이 맡긴 역할을 제대로 수행하려는 책임 중 무엇이 선수를 성장하게 하는가?",
+        "kind": "inference",
+        "axis": "recognition-vs-discipline",
+        "source": {
+          "url": "https://www.viz.com/manga-books/manga/slam-dunk-volume-5/product/1649",
+          "label": "VIZ 원작 만화 출판사 안내",
+          "anchor": "부상당한 주장 아카기 대신 투입되어 존재감을 보이는 하나미치"
+        }
+      },
+      "form": {
+        "text": "선수의 움직임과 근육의 형태, 경기 중 흐르는 땀을 그려 코트에서 몸이 겪는 긴장과 운동감을 지면에 전달한다.",
+        "kind": "observed",
+        "axis": "embodied-motion",
+        "source": {
+          "url": "https://dictionary.sanseido-publ.co.jp/wordpress/wp-content/themes/dictionaryandbeyond/pdf/ssd16248.pdf#page=5",
+          "label": "산세이도 일본판 대영박물관 만화전 도록",
+          "anchor": "SLAM DUNK 만화 발췌 제275화 4페이지(1996), 인물의 움직임·근육 형태·경기 중 땀의 묘사"
+        }
+      }
+    }
+  },
+  {
+    "index": 97,
+    "edition": "MANGA|2000|NANA",
+    "id": "anilist:30028",
+    "title": "NANA",
+    "year": 2000,
+    "mediaType": "MANGA",
+    "creator": "야자와 아이",
+    "providerId": "anilist:30028",
+    "canonicalKey": "manga:nana:series",
+    "searchOnly": false,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "description": "2000년 야자와 아이의 만화로, 같은 이름으로 만난 두 여자가 사랑과 꿈의 다른 열차를 함께 타는 작품.",
+    "fields": {
+      "story": {
+        "text": "고마츠 나나는 연애의 어려움을 뒤로하고 도쿄로 향하며, 오사키 나나는 록 음악가의 꿈을 따라 같은 도시로 가 두 사람이 친구가 된다.",
+        "kind": "observed",
+        "axis": "urban-friendship",
+        "source": {
+          "url": "https://www.viz.com/nana",
+          "label": "공식 출판사·배급사·제작사 작품 안내",
+          "anchor": "같은 이름의 나나가 사랑과 록 음악이라는 서로 다른 꿈을 품고 도쿄에 가서 친구가 됨"
+        }
+      },
+      "mood": {
+        "text": "낯선 도시로 나아가는 두 친구의 서로 다른 바람에서 청춘의 희망과 소속되고 싶은 애정이 나타난다.",
+        "kind": "inference",
+        "axis": "aspirational-intimacy",
+        "source": {
+          "url": "https://www.viz.com/nana",
+          "label": "공식 출판사·배급사·제작사 작품 안내",
+          "anchor": "같은 이름의 나나가 사랑과 록 음악이라는 서로 다른 꿈을 품고 도쿄에 가서 친구가 됨"
+        }
+      },
+      "idea": {
+        "text": "사랑하는 사람과 함께하는 삶과 자신만의 직업적 꿈 둘 중 하나를 포기해야 할 때 무엇을 기준으로 정할까?",
+        "kind": "inference",
+        "axis": "love-vs-ambition",
+        "source": {
+          "url": "https://www.viz.com/nana",
+          "label": "공식 출판사·배급사·제작사 작품 안내",
+          "anchor": "같은 이름의 나나가 사랑과 록 음악이라는 서로 다른 꿈을 품고 도쿄에 가서 친구가 됨"
+        }
+      }
+    }
+  },
+  {
+    "index": 433,
+    "edition": "TV|2010|Him & Her",
+    "id": "tmdb:tv:33829",
+    "title": "Him & Her",
+    "year": 2010,
+    "mediaType": "TV",
+    "creator": "Richard Laxton",
+    "searchOnly": true,
+    "directOnly": false,
+    "quarantined": false,
+    "poster": true,
+    "recognition": false,
+    "fields": {
+      "story": {
+        "text": "직장 없이 함께 시간을 보내는 스티브와 베키는 둘만 있고 싶지만 위층 댄과 베키의 가족들이 계속 찾아온다.",
+        "kind": "observed",
+        "axis": "일상과 관계",
+        "source": {
+          "url": "https://www.sky.com/watch/him-her/series/82f535fc-e5e3-4be5-9bf3-d7841a005b69",
+          "label": "Sky BBC Three 2010 시리즈 소개",
+          "anchor": "Steve and Becky unemployed couple wish to be together, interrupted by Dan, Laura, Paul and parents"
+        }
+      },
+      "mood": {
+        "text": "연인과 보내는 시간이 소소한 방해로 반복해 흐트러지는 데서 거창하지 않은 관계의 정다움과 유머가 생긴다.",
+        "kind": "inference",
+        "axis": "다정함과 번거로움",
+        "source": {
+          "url": "https://www.sky.com/watch/him-her/series/82f535fc-e5e3-4be5-9bf3-d7841a005b69",
+          "label": "Sky BBC Three 2010 시리즈 소개",
+          "anchor": "Steve and Becky unemployed couple wish to be together, interrupted by Dan, Laura, Paul and parents"
+        }
+      },
+      "idea": {
+        "text": "둘만의 일상을 원하는 연인과 자주 들어오는 가족 및 이웃. 친밀한 관계의 경계와 다른 사람을 돌볼 의무 사이에 어느 정도 여백을 둘 수 있을까?",
+        "kind": "inference",
+        "axis": "사적 공간과 공동체",
+        "source": {
+          "url": "https://www.sky.com/watch/him-her/series/82f535fc-e5e3-4be5-9bf3-d7841a005b69",
+          "label": "Sky BBC Three 2010 시리즈 소개",
+          "anchor": "Steve and Becky unemployed couple wish to be together, interrupted by Dan, Laura, Paul and parents"
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,3260 @@
+{
+  "workerSha": "3e01a5025dbd741b9795b03733b8db388e22610cddfd2d351d561f31fc0924e4",
+  "receipts": [
+    {
+      "seedIndex": 43,
+      "mode": "deep",
+      "items": [
+        {
+          "id": "catalog:book:백년의고독:series",
+          "edition": "BOOK|1967|백년의 고독",
+          "reason": "비토가 지키려던 가문의 이름과 마콘도에서 되풀이되는 이름이 후손에게는 벗어나고 싶은 각본이 된다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "deep",
+            "citations": [],
+            "legacyBasis": "scene"
+          }
+        },
+        {
+          "id": "catalog:book:파친코:series",
+          "edition": "BOOK|2017|파친코",
+          "reason": "낯선 나라에서 가족을 지킨 생업이 자식 세대에게는 벗어나고 싶은 이름이 된다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "deep",
+            "citations": [],
+            "legacyBasis": "scene"
+          }
+        },
+        {
+          "id": "catalog:anime:소녀혁명우테나:1997",
+          "edition": "ANIME|1997|소녀혁명 우테나",
+          "reason": "대부의 서재와 학생회의 결투장에선 남자를 계승자로 정해놓고 그를 따를 사람들의 운명까지 건다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "deep",
+            "citations": [],
+            "legacyBasis": "pair"
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 43,
+      "mode": "story",
+      "items": [
+        {
+          "id": "catalog:book:빌러비드:series",
+          "edition": "BOOK|1987|빌러비드",
+          "reason": "비토는 가족을 지키려 권력을 쌓고 세서는 가족을 소유하려는 권력에서 달아난다. 보호와 소유가 갈리는 선은 어디일까?",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "story",
+            "citations": [],
+            "legacyBasis": "pair"
+          }
+        },
+        {
+          "id": "openlibrary:/works/OL457179W",
+          "edition": "BOOK|1981|한밤의 아이들",
+          "reason": "코를레오네의 딸이 결혼하는 날과 살림이 태어난 밤에 집안 행사의 문을 열면 나라의 권력 지도가 펼쳐진다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "story",
+            "citations": [],
+            "legacyBasis": "scene"
+          }
+        },
+        {
+          "id": "anilist:759",
+          "edition": "ANIME|2003|도쿄 갓파더즈",
+          "reason": "아버지처럼 살지 않겠다는 마이클이 아버지를 지키려고 집안일에 손을 댄다. 아기를 주운 세 사람은 집 한 채 없이도 하룻밤 새 한 가족처럼 움직인다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "story",
+            "citations": [],
+            "legacyBasis": "parallel"
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 43,
+      "mode": "mood",
+      "items": [
+        {
+          "id": "catalog:book:1984:series",
+          "edition": "BOOK|1949|1984",
+          "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈대부〉 해석 단서: 가족의 보호와 유대가 잔인한 사업과 나란히 놓이며 따뜻함도 권력에 의해 위협받는다는 공포를 낳는다.\n〈1984〉 해석 단서: 개인적 메모까지 위험할 수 있는 사회에서 윈스턴이 종이에 글을 적고 날짜를 떠올리려 한다. 가장 평범한 생각에도 감시의 불안이 깔린다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "mood",
+            "citations": [
+              {
+                "edition": "FILM|1972|대부",
+                "source": "https://www.paramountpictures.com/movies/the-godfather",
+                "label": "Paramount 작품 소개",
+                "facet": "mood",
+                "kind": "inference"
+              },
+              {
+                "edition": "BOOK|1949|1984",
+                "source": "https://www.orwellfoundation.com/wp-content/uploads/2010/09/Nineteen-Eighty-Four.pdf#page=7",
+                "label": "재단 공식 원작 제1장 발췌",
+                "facet": "mood",
+                "kind": "inference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "tmdb:tv:27660",
+          "edition": "ANIME|1988|은하영웅전설",
+          "reason": "〈대부〉과 〈은하영웅전설〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "mood",
+            "citations": []
+          }
+        },
+        {
+          "id": "catalog:manga:빈란드사가:series",
+          "edition": "MANGA|2005|빈란드 사가",
+          "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈대부〉 해석 단서: 가족의 보호와 유대가 잔인한 사업과 나란히 놓이며 따뜻함도 권력에 의해 위협받는다는 공포를 낳는다.\n〈빈란드 사가〉 해석 단서: 피로 얼룩진 과거를 지닌 사람이 전쟁과 노예가 없는 땅을 꿈꾸는 모습에는 후회와 회복에 대한 갈망이 담긴다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "mood",
+            "citations": [
+              {
+                "edition": "FILM|1972|대부",
+                "source": "https://www.paramountpictures.com/movies/the-godfather",
+                "label": "Paramount 작품 소개",
+                "facet": "mood",
+                "kind": "inference"
+              },
+              {
+                "edition": "MANGA|2005|빈란드 사가",
+                "source": "https://kodansha.us/series/Vinland-saga/volume-1/",
+                "label": "Kodansha 원작 만화 출판사 안내",
+                "facet": "mood",
+                "kind": "inference"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 43,
+      "mode": "idea",
+      "items": [
+        {
+          "id": "catalog:book:작은아씨들:series",
+          "edition": "BOOK|1868|작은 아씨들",
+          "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈대부〉 해석 단서: 가족을 위해 권력을 유지하려는 코를레오네 가문은 범죄로 타인의 삶을 해친다. 가족에게 충실하다는 것은 도덕적 책임의 면죄부가 될 수 있을까?\n〈작은 아씨들〉 해석 단서: 가까운 사람이 자신의 소중한 노력을 망가뜨렸을 때, 잘못에 책임을 묻는 것과 관계의 회복은 어떻게 함께 이루어질 수 있을까?",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "idea",
+            "citations": [
+              {
+                "edition": "FILM|1972|대부",
+                "source": "https://www.paramountpictures.com/movies/the-godfather",
+                "label": "Paramount 작품 소개",
+                "facet": "idea",
+                "kind": "inference"
+              },
+              {
+                "edition": "BOOK|1868|작은 아씨들",
+                "source": "https://www.gutenberg.org/cache/epub/514/pg514-images.html",
+                "label": "Project Gutenberg 원문",
+                "facet": "idea",
+                "kind": "inference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "tmdb:tv:204635",
+          "edition": "ANIME|2024|지. -지구의 운동에 대하여-",
+          "reason": "〈대부〉과 〈지. -지구의 운동에 대하여-〉 사이의 가치와 질문은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "idea",
+            "citations": []
+          }
+        },
+        {
+          "id": "catalog:anime:핑퐁:2014",
+          "edition": "ANIME|2014|핑퐁",
+          "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈대부〉 해석 단서: 가족을 위해 권력을 유지하려는 코를레오네 가문은 범죄로 타인의 삶을 해친다. 가족에게 충실하다는 것은 도덕적 책임의 면죄부가 될 수 있을까?\n〈핑퐁〉 해석 단서: 함께 치는 즐거움을 알려 준 친구가 상대일 때도 이기는 것이 좋은 경기의 유일한 기준일까?",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "idea",
+            "citations": [
+              {
+                "edition": "FILM|1972|대부",
+                "source": "https://www.paramountpictures.com/movies/the-godfather",
+                "label": "Paramount 작품 소개",
+                "facet": "idea",
+                "kind": "inference"
+              },
+              {
+                "edition": "ANIME|2014|핑퐁",
+                "source": "https://www.pingpong-anime.tv/sp/story/introduction.html",
+                "label": "TV 애니메이션 공식 소개 · 2014년판",
+                "facet": "idea",
+                "kind": "inference"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 43,
+      "mode": "visual",
+      "items": [
+        {
+          "id": "openlibrary:/works/OL27729743W",
+          "edition": "BOOK|2022|하녀",
+          "reason": "〈대부〉과 〈하녀〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "visual",
+            "citations": []
+          }
+        },
+        {
+          "id": "fallback:anime:perfect-blue",
+          "edition": "ANIME|1997|퍼펙트 블루",
+          "reason": "연결 적합성은 미검증이에요. 기존 영상·작화·화면 구성 출처 조사에서 찾은 비교용 단서입니다.\n〈대부〉 실내 벽을 밝히지 않는 조명으로 인물과 배경 사이의 어둠을 유지한다.\n〈퍼펙트 블루〉 극중 드라마 속 역할과 미마의 현실, 환상·사이버 공간을 서로 뒤섞는 극중극 구성으로 두 층위의 경계를 흐린다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "visual",
+            "citations": [
+              {
+                "edition": "FILM|1972|대부",
+                "source": "https://theasc.com/article/flashback-gordon-willis-asc-interview-at-afi-part-i/",
+                "label": "ASC 고든 윌리스 AFI 직접 인터뷰",
+                "facet": "form",
+                "kind": "observed"
+              },
+              {
+                "edition": "ANIME|1997|퍼펙트 블루",
+                "source": "https://gkids.com/films/perfect-blue/",
+                "label": "GKIDS 공식 배급작 소개",
+                "facet": "form",
+                "kind": "observed"
+              }
+            ]
+          }
+        },
+        {
+          "id": "catalog:manga:nana:series",
+          "edition": "MANGA|2000|NANA",
+          "reason": "〈대부〉과 〈NANA〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "visual",
+            "citations": []
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 43,
+      "mode": "discovery",
+      "items": [
+        {
+          "id": "catalog:book:소년이온다:series",
+          "edition": "BOOK|2014|소년이 온다",
+          "reason": "광주에서 사라진 이름을 지키는 사람들과 가문의 이름을 지키는 대부를 통해 가족의 의무와 권력의 경계를 본다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "discovery",
+            "citations": [],
+            "legacyBasis": "pair"
+          }
+        },
+        {
+          "id": "catalog:manga:불새:series",
+          "edition": "MANGA|1954|불새",
+          "reason": "비토는 가문을 통해, 불새를 쫓는 권력자는 제 몸으로 죽음 뒤까지 자기 이름을 지키려 한다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "discovery",
+            "citations": [],
+            "legacyBasis": "scene"
+          }
+        },
+        {
+          "id": "catalog:anime:신세기에반게리온:1995",
+          "edition": "ANIME|1995|신세기 에반게리온",
+          "reason": "마이클과 신지에게 아버지가 물려주려는 자리는 가족을 지키려면 먼저 누군가와 싸워야 하는 자리다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "discovery",
+            "citations": [],
+            "legacyBasis": "pair"
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 40,
+      "mode": "deep",
+      "items": [
+        {
+          "id": "catalog:book:노르웨이의숲:series",
+          "edition": "BOOK|1987|노르웨이의 숲",
+          "reason": "나오코와 걷던 도쿄 거리와 부모가 다녀간 도쿄 집에서 지나고 나서야 시간이 더 필요했던 사람이 누구인지 알게 된다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "deep",
+            "citations": [],
+            "legacyBasis": "scene"
+          }
+        },
+        {
+          "id": "catalog:manga:오야스미푼푼:series",
+          "edition": "MANGA|2007|오야스미 푼푼",
+          "reason": "〈동경 이야기〉과 〈오야스미 푼푼〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "deep",
+            "citations": []
+          }
+        },
+        {
+          "id": "catalog:anime:신세기에반게리온:1995",
+          "edition": "ANIME|1995|신세기 에반게리온",
+          "reason": "도쿄로 자식을 찾아간 노부부와 아버지가 불러 도착한 신지에게 가족이 내줄 수 있는 시간이 너무 짧다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "deep",
+            "citations": [],
+            "legacyBasis": "pair"
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 40,
+      "mode": "story",
+      "items": [
+        {
+          "id": "anilist:759",
+          "edition": "ANIME|2003|도쿄 갓파더즈",
+          "reason": "연결 적합성은 미검증이에요. 기존 사건 전개와 인물의 선택 출처 조사에서 찾은 비교용 단서입니다.\n〈동경 이야기〉 노부부가 도쿄에서 자녀들의 집을 차례로 찾아가면서 가족별로 서로 다른 일상과 세대 관계를 마주한다.\n〈도쿄 갓파더즈〉 사회의 주변부에 있는 세 사람은 버려진 아기를 발견한 뒤 아이의 부모를 찾아 함께 도시를 돌아다닌다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "story",
+            "citations": [
+              {
+                "edition": "FILM|1953|동경 이야기",
+                "source": "https://www.criterion.com/current/posts/301-tokyo-story",
+                "label": "Criterion 공식 수록 해설",
+                "facet": "story",
+                "kind": "observed"
+              },
+              {
+                "edition": "ANIME|2003|도쿄 갓파더즈",
+                "source": "https://store.gkids.com/collections/gkids-collection/products/tokyo-godfathers",
+                "label": "GKIDS 공식 배급판 소개",
+                "facet": "story",
+                "kind": "observed"
+              }
+            ]
+          }
+        },
+        {
+          "id": "catalog:book:작은아씨들:series",
+          "edition": "BOOK|1868|작은 아씨들",
+          "reason": "연결 적합성은 미검증이에요. 기존 사건 전개와 인물의 선택 출처 조사에서 찾은 비교용 단서입니다.\n〈동경 이야기〉 노부부가 도쿄에서 자녀들의 집을 차례로 찾아가면서 가족별로 서로 다른 일상과 세대 관계를 마주한다.\n〈작은 아씨들〉 에이미는 조의 원고를 두고 다툼을 일으킨다. 창작을 소중히 여기는 조에게 자매 사이의 갈등은 단순한 말다툼 이상의 상처가 된다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "story",
+            "citations": [
+              {
+                "edition": "FILM|1953|동경 이야기",
+                "source": "https://www.criterion.com/current/posts/301-tokyo-story",
+                "label": "Criterion 공식 수록 해설",
+                "facet": "story",
+                "kind": "observed"
+              },
+              {
+                "edition": "BOOK|1868|작은 아씨들",
+                "source": "https://www.gutenberg.org/cache/epub/514/pg514-images.html",
+                "label": "Project Gutenberg 원문",
+                "facet": "story",
+                "kind": "observed"
+              }
+            ]
+          }
+        },
+        {
+          "id": "catalog:book:채식주의자:series",
+          "edition": "BOOK|2007|채식주의자",
+          "reason": "연결 적합성은 미검증이에요. 기존 사건 전개와 인물의 선택 출처 조사에서 찾은 비교용 단서입니다.\n〈동경 이야기〉 노부부가 도쿄에서 자녀들의 집을 차례로 찾아가면서 가족별로 서로 다른 일상과 세대 관계를 마주한다.\n〈채식주의자〉 영혜는 끔찍한 꿈 이후 육식을 거부한다. 가족이 그 선택을 받아들이기보다 종전의 생활 방식으로 돌려놓으려 하면서 일상의 갈등이 심해진다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "story",
+            "citations": [
+              {
+                "edition": "FILM|1953|동경 이야기",
+                "source": "https://www.criterion.com/current/posts/301-tokyo-story",
+                "label": "Criterion 공식 수록 해설",
+                "facet": "story",
+                "kind": "observed"
+              },
+              {
+                "edition": "BOOK|2007|채식주의자",
+                "source": "https://www.changbi.com/BookDetail?bookid=1600",
+                "label": "창비 2007 원판 공식 소개",
+                "facet": "story",
+                "kind": "observed"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 40,
+      "mode": "mood",
+      "items": [
+        {
+          "id": "tmdb:tv:209867",
+          "edition": "ANIME|2023|장송의 프리렌",
+          "reason": "프리렌이 다음 유성우를 기다리는 오십 년과 자식들이 부모를 다음에 모시겠다고 넘긴 하루가 같은 크기의 후회가 된다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "mood",
+            "citations": [],
+            "legacyBasis": "scene"
+          }
+        },
+        {
+          "id": "fallback:book:never-let-me-go",
+          "edition": "BOOK|2005|나를 보내지 마",
+          "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈동경 이야기〉 해석 단서: 다 큰 자녀들을 만나러 여러 집을 방문해야 하는 부모의 여정은 가족 안에서도 느낄 수 있는 쓸쓸함을 떠올리게 한다.\n〈나를 보내지 마〉 해석 단서: 소중한 것들이 하나씩 사라지는 현재의 캐시는 친구들과 보냈던 학교 시절의 기억을 되돌아보며 위안을 얻는다. 젊은 날을 돌아보는 애틋한 그리움이 남는다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "mood",
+            "citations": [
+              {
+                "edition": "FILM|1953|동경 이야기",
+                "source": "https://www.criterion.com/current/posts/301-tokyo-story",
+                "label": "Criterion 공식 수록 해설",
+                "facet": "mood",
+                "kind": "inference"
+              },
+              {
+                "edition": "BOOK|2005|나를 보내지 마",
+                "source": "https://www.penguinrandomhouse.com/books/85609/never-let-me-go-by-kazuo-ishiguro-with-a-new-introduction/9781400078776/",
+                "label": "출판사 소개·이시구로 인터뷰",
+                "facet": "mood",
+                "kind": "inference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "catalog:manga:nana:series",
+          "edition": "MANGA|2000|NANA",
+          "reason": "부모가 자고 갈 자리도 빠듯한 도쿄에서 두 나나는 남끼리라도 한집을 구해 서로의 귀가를 기다린다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "mood",
+            "citations": [],
+            "legacyBasis": "pair"
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 40,
+      "mode": "idea",
+      "items": [
+        {
+          "id": "fallback:anime:lain",
+          "edition": "ANIME|1998|Serial Experiments Lain",
+          "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈동경 이야기〉 해석 단서: 전후 도시에서 자기 삶을 꾸리는 자녀의 독립과 노부모를 돌볼 책임은 어떻게 조화되어야 하는가?\n〈Serial Experiments Lain〉 해석 단서: 모든 의식이 연결되는 사회에서 개인이라는 경계를 유지하는 것이 더 중요한가, 서로를 이해하려는 연결을 확대하는 것이 더 중요한가?",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "idea",
+            "citations": [
+              {
+                "edition": "FILM|1953|동경 이야기",
+                "source": "https://www.criterion.com/films/284-tokyo-story",
+                "label": "Criterion 배급 소개",
+                "facet": "idea",
+                "kind": "inference"
+              },
+              {
+                "edition": "ANIME|1998|Serial Experiments Lain",
+                "source": "https://www.crunchyroll.com/series/G649DWXJY/serial-experiments-lain",
+                "label": "공식 출판사·배급사·제작사 작품 안내",
+                "facet": "idea",
+                "kind": "inference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "catalog:book:노인과바다:series",
+          "edition": "BOOK|1952|노인과 바다",
+          "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈동경 이야기〉 해석 단서: 전후 도시에서 자기 삶을 꾸리는 자녀의 독립과 노부모를 돌볼 책임은 어떻게 조화되어야 하는가?\n〈노인과 바다〉 해석 단서: 오래 노력해도 원하는 성과를 얻지 못한 사람의 가치와 존엄을 결과만으로 평가할 수 있을까?",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "idea",
+            "citations": [
+              {
+                "edition": "FILM|1953|동경 이야기",
+                "source": "https://www.criterion.com/films/284-tokyo-story",
+                "label": "Criterion 배급 소개",
+                "facet": "idea",
+                "kind": "inference"
+              },
+              {
+                "edition": "BOOK|1952|노인과 바다",
+                "source": "https://www.simonandschuster.com/books/Old-Man-and-the-Sea/Ernest-Hemingway/9780743237307",
+                "label": "출판사 공식 원작 소개·독서 자료",
+                "facet": "idea",
+                "kind": "inference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "static:game:SIGNALIS",
+          "edition": "GAME|2022|SIGNALIS",
+          "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈동경 이야기〉 해석 단서: 전후 도시에서 자기 삶을 꾸리는 자녀의 독립과 노부모를 돌볼 책임은 어떻게 조화되어야 하는가?\n〈SIGNALIS〉 해석 단서: 자신의 과거인지 알 수 없는 기억이 엘스터의 탐색에 끼어든다. 정체성은 경험한 기억에 있는가, 기억을 의심하는 판단에 있는가?",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "idea",
+            "citations": [
+              {
+                "edition": "FILM|1953|동경 이야기",
+                "source": "https://www.criterion.com/films/284-tokyo-story",
+                "label": "Criterion 배급 소개",
+                "facet": "idea",
+                "kind": "inference"
+              },
+              {
+                "edition": "GAME|2022|SIGNALIS",
+                "source": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+                "label": "rose-engine 개발사 프레스킷",
+                "facet": "idea",
+                "kind": "inference"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 40,
+      "mode": "visual",
+      "items": [
+        {
+          "id": "openlibrary:/works/OL27729743W",
+          "edition": "BOOK|2022|하녀",
+          "reason": "〈동경 이야기〉과 〈하녀〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "visual",
+            "citations": []
+          }
+        },
+        {
+          "id": "catalog:anime:하이바네연맹:2002",
+          "edition": "ANIME|2002|하이바네 연맹",
+          "reason": "연결 적합성은 미검증이에요. 기존 영상·작화·화면 구성 출처 조사에서 찾은 비교용 단서입니다.\n〈동경 이야기〉 다다미에 앉은 사람의 낮은 눈높이에서 정적으로 촬영하는 오즈의 구도와 여유로운 장면 전환이 특징이다.\n〈하이바네 연맹〉 라카의 머리카락은 둥근 고리에 끌려 올라가는 것처럼 삐쳐 있다. 빛고리가 인물의 윤곽까지 바꾸는 디자인이다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "visual",
+            "citations": [
+              {
+                "edition": "FILM|1953|동경 이야기",
+                "source": "https://www.criterion.com/films/284-tokyo-story",
+                "label": "Criterion 배급 소개",
+                "facet": "form",
+                "kind": "observed"
+              },
+              {
+                "edition": "ANIME|2002|하이바네 연맹",
+                "source": "https://www.nbcuni.co.jp/rondorobe/anime/haibane/about/rakka.html",
+                "label": "NBC유니버설 · 공식 캐릭터 사전 라카",
+                "facet": "form",
+                "kind": "observed"
+              }
+            ]
+          }
+        },
+        {
+          "id": "catalog:manga:불새:series",
+          "edition": "MANGA|1954|불새",
+          "reason": "연결 적합성은 미검증이에요. 기존 영상·작화·화면 구성 출처 조사에서 찾은 비교용 단서입니다.\n〈동경 이야기〉 다다미에 앉은 사람의 낮은 눈높이에서 정적으로 촬영하는 오즈의 구도와 여유로운 장면 전환이 특징이다.\n〈불새〉 연작의 「우주」편에는 네 구명정의 대화를 네 가로 칸에 동시에 배열하고 출발 전 장면으로 돌아가는 실험적 칸 구성이 등장한다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "visual",
+            "citations": [
+              {
+                "edition": "FILM|1953|동경 이야기",
+                "source": "https://www.criterion.com/films/284-tokyo-story",
+                "label": "Criterion 배급 소개",
+                "facet": "form",
+                "kind": "observed"
+              },
+              {
+                "edition": "MANGA|1954|불새",
+                "source": "https://tezukaosamu.net/en/manga/393.html",
+                "label": "데즈카 오사무 공식 아카이브",
+                "facet": "form",
+                "kind": "observed"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 40,
+      "mode": "discovery",
+      "items": [
+        {
+          "id": "catalog:book:고독한군중:series",
+          "edition": "BOOK|1950|고독한 군중",
+          "reason": "노부부를 온천에 보내는 자식들의 의논에선 부모의 바람보다 남 보기에 충분한 효도의 기준이 앞선다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "discovery",
+            "citations": [],
+            "legacyBasis": "pair"
+          }
+        },
+        {
+          "id": "catalog:book:로드:series",
+          "edition": "BOOK|2006|로드",
+          "reason": "〈동경 이야기〉과 〈로드〉 사이의 새롭게 발견할 구체적인 지점은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "discovery",
+            "citations": []
+          }
+        },
+        {
+          "id": "catalog:anime:슈타인즈게이트:2011",
+          "edition": "ANIME|2011|슈타인즈 게이트",
+          "reason": "부모가 먼 길을 다녀간 뒤에야 자식들과 한 방에 있을 시간이 얼마나 짧았는지 보인다. 오카베는 수신자가 이미 지나온 어제에 문자를 배달한다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "discovery",
+            "citations": [],
+            "legacyBasis": "parallel"
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 227,
+      "mode": "deep",
+      "items": [
+        {
+          "id": "catalog:book:남아있는나날:series",
+          "edition": "BOOK|1989|남아 있는 나날",
+          "reason": "에드는 동생의 몸을 되찾는 날까지 텅 빈 갑옷을 수선한다. 켄턴 양은 스티븐스의 품에 안긴 책 한 권을 보려다 포옹만큼 가까워진다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "deep",
+            "citations": [],
+            "legacyBasis": "parallel"
+          }
+        },
+        {
+          "id": "tmdb:tv:209867",
+          "edition": "ANIME|2023|장송의 프리렌",
+          "reason": "에드는 갑옷 속 동생에게 몸을 돌려주려 하고 프리렌은 돌이 된 용사의 얼굴 앞에서 그 목소리를 되찾으려 한다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "deep",
+            "citations": [],
+            "legacyBasis": "pair"
+          }
+        },
+        {
+          "id": "static:game:SIGNALIS",
+          "edition": "GAME|2022|SIGNALIS",
+          "reason": "알의 빈 갑옷과 엘스터의 기계 몸이 한 사람을 기억한다. 기억이 남았다면 몸을 어디까지 바꿔도 같은 사람일까?",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "deep",
+            "citations": [],
+            "legacyBasis": "pair"
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 227,
+      "mode": "story",
+      "items": [
+        {
+          "id": "catalog:book:설국:series",
+          "edition": "BOOK|1948|설국",
+          "reason": "연결 적합성은 미검증이에요. 기존 사건 전개와 인물의 선택 출처 조사에서 찾은 비교용 단서입니다.\n〈강철의 연금술사〉 에드워드와 알폰스가 어머니를 되살리려다가 실패하고 에드워드는 자신의 팔을 희생해 동생의 영혼을 갑옷에 붙든 뒤 여행을 시작한다.\n〈설국〉 부유한 시마무라는 눈 덮인 산간 온천 마을에서 고마코와 만난다. 서로의 생활 조건과 그곳에 머무는 이유가 다른 관계에서 가까움과 거리가 함께 생긴다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "story",
+            "citations": [
+              {
+                "edition": "FILM|2017|강철의 연금술사",
+                "source": "https://jfdb.jp/en/title/7925",
+                "label": "UNIJAPAN 2017 실사판 정보",
+                "facet": "story",
+                "kind": "observed"
+              },
+              {
+                "edition": "BOOK|1948|설국",
+                "source": "https://www.penguinrandomhouse.com/books/90459/snow-country-by-yasunari-kawabata/",
+                "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+                "facet": "story",
+                "kind": "observed"
+              }
+            ]
+          }
+        },
+        {
+          "id": "catalog:book:로드:series",
+          "edition": "BOOK|2006|로드",
+          "reason": "〈강철의 연금술사〉과 〈로드〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "story",
+            "citations": []
+          }
+        },
+        {
+          "id": "catalog:manga:아키라:series",
+          "edition": "MANGA|1982|아키라",
+          "reason": "〈강철의 연금술사〉과 〈아키라〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "story",
+            "citations": []
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 227,
+      "mode": "mood",
+      "items": [
+        {
+          "id": "catalog:book:노르웨이의숲:series",
+          "edition": "BOOK|1987|노르웨이의 숲",
+          "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈강철의 연금술사〉 해석 단서: 어머니를 되찾고 싶었던 시도가 동생을 잃을 위기로 이어지자 에드워드가 자신의 일부를 희생하는 선택에서 후회와 애틋함을 읽을 수 있다.\n〈노르웨이의 숲〉 해석 단서: 가까웠던 친구의 부재가 와타나베와 나오코의 관계에 오래 남는다. 잃어버린 사람과 지나간 젊은 날에 대한 애틋하고 쓸쓸한 여운이 강하다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "mood",
+            "citations": [
+              {
+                "edition": "FILM|2017|강철의 연금술사",
+                "source": "https://jfdb.jp/en/title/7925",
+                "label": "UNIJAPAN 2017 실사판 정보",
+                "facet": "mood",
+                "kind": "inference"
+              },
+              {
+                "edition": "BOOK|1987|노르웨이의 숲",
+                "source": "https://www.penguinrandomhouse.com/books/118720/norwegian-wood-by-haruki-murakami/9780804166652/readers-guide/",
+                "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+                "facet": "mood",
+                "kind": "inference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "anilist:759",
+          "edition": "ANIME|2003|도쿄 갓파더즈",
+          "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈강철의 연금술사〉 해석 단서: 어머니를 되찾고 싶었던 시도가 동생을 잃을 위기로 이어지자 에드워드가 자신의 일부를 희생하는 선택에서 후회와 애틋함을 읽을 수 있다.\n〈도쿄 갓파더즈〉 해석 단서: 아무도 돌봐 주지 않는 사람들이 아기를 외면하지 않고 힘을 합치는 모습에서 소외된 삶 속 다정한 희망이 느껴진다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "mood",
+            "citations": [
+              {
+                "edition": "FILM|2017|강철의 연금술사",
+                "source": "https://jfdb.jp/en/title/7925",
+                "label": "UNIJAPAN 2017 실사판 정보",
+                "facet": "mood",
+                "kind": "inference"
+              },
+              {
+                "edition": "ANIME|2003|도쿄 갓파더즈",
+                "source": "https://store.gkids.com/collections/gkids-collection/products/tokyo-godfathers",
+                "label": "GKIDS 공식 배급판 소개",
+                "facet": "mood",
+                "kind": "inference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "catalog:book:변신:series",
+          "edition": "BOOK|1915|변신",
+          "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈강철의 연금술사〉 해석 단서: 어머니를 되찾고 싶었던 시도가 동생을 잃을 위기로 이어지자 에드워드가 자신의 일부를 희생하는 선택에서 후회와 애틋함을 읽을 수 있다.\n〈변신〉 해석 단서: 가구와 창문이 그대로 있는 방에서 그레고르의 몸만 낯설게 바뀌어 있다. 너무 익숙한 장소에서 자기 몸을 이해할 수 없는 불안이 생긴다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "mood",
+            "citations": [
+              {
+                "edition": "FILM|2017|강철의 연금술사",
+                "source": "https://jfdb.jp/en/title/7925",
+                "label": "UNIJAPAN 2017 실사판 정보",
+                "facet": "mood",
+                "kind": "inference"
+              },
+              {
+                "edition": "BOOK|1915|변신",
+                "source": "https://www.gutenberg.org/cache/epub/5200/pg5200-images.html",
+                "label": "Project Gutenberg 원문",
+                "facet": "mood",
+                "kind": "inference"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 227,
+      "mode": "idea",
+      "items": [
+        {
+          "id": "catalog:book:위대한개츠비:series",
+          "edition": "BOOK|1925|위대한 개츠비",
+          "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈강철의 연금술사〉 해석 단서: 죽음을 받아들이지 못해 막대한 대가를 치르는 형제가 인간의 한계를 넘어서는 힘을 사용하는 기준은 어디에 둘 수 있는가?\n〈위대한 개츠비〉 해석 단서: 화려한 집과 재산을 통해 사랑하는 사람과의 관계를 다시 만들고 싶을 때, 물질적으로 갖춘 조건은 개인의 마음과 이전 시간을 어디까지 되돌릴 수 있을까?",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "idea",
+            "citations": [
+              {
+                "edition": "FILM|2017|강철의 연금술사",
+                "source": "https://jfdb.jp/en/title/7925",
+                "label": "UNIJAPAN 2017 실사판 정보",
+                "facet": "idea",
+                "kind": "inference"
+              },
+              {
+                "edition": "BOOK|1925|위대한 개츠비",
+                "source": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
+                "label": "Project Gutenberg 원문",
+                "facet": "idea",
+                "kind": "inference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fallback:anime:ghost-in-the-shell",
+          "edition": "ANIME|1995|공각기동대",
+          "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈강철의 연금술사〉 해석 단서: 죽음을 받아들이지 못해 막대한 대가를 치르는 형제가 인간의 한계를 넘어서는 힘을 사용하는 기준은 어디에 둘 수 있는가?\n〈공각기동대〉 해석 단서: 기억과 행동이 바깥에서 바뀔 수 있다면 어떤 것을 자기 의지라고 할 수 있을까?",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "idea",
+            "citations": [
+              {
+                "edition": "FILM|2017|강철의 연금술사",
+                "source": "https://jfdb.jp/en/title/7925",
+                "label": "UNIJAPAN 2017 실사판 정보",
+                "facet": "idea",
+                "kind": "inference"
+              },
+              {
+                "edition": "ANIME|1995|공각기동대",
+                "source": "https://productionig.com/contents/works_sp/16_/index.html",
+                "label": "Production I.G · 1995년 극장판",
+                "facet": "idea",
+                "kind": "inference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "catalog:anime:충사:2005",
+          "edition": "ANIME|2005|충사",
+          "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈강철의 연금술사〉 해석 단서: 죽음을 받아들이지 못해 막대한 대가를 치르는 형제가 인간의 한계를 넘어서는 힘을 사용하는 기준은 어디에 둘 수 있는가?\n〈충사〉 해석 단서: 누군가의 손에서 그려져 나왔다는 사실이 그 생명을 그린 사람의 소유로 만들까?",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "idea",
+            "citations": [
+              {
+                "edition": "FILM|2017|강철의 연금술사",
+                "source": "https://jfdb.jp/en/title/7925",
+                "label": "UNIJAPAN 2017 실사판 정보",
+                "facet": "idea",
+                "kind": "inference"
+              },
+              {
+                "edition": "ANIME|2005|충사",
+                "source": "https://www.marv.jp/special/mushishi/www/story/01.html",
+                "label": "마블러스 · 2005년 TV판 1화 〈녹색의 자리〉",
+                "facet": "idea",
+                "kind": "inference"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 227,
+      "mode": "visual",
+      "items": [
+        {
+          "id": "fallback:manga:parasite",
+          "edition": "MANGA|1988|기생수",
+          "reason": "〈강철의 연금술사〉과 〈기생수〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "visual",
+            "citations": []
+          }
+        },
+        {
+          "id": "tmdb:tv:208825",
+          "edition": "TV|2024|기생수: 더 그레이",
+          "reason": "사람의 연기와 화면에 생성된 비인간 존재가 맞물리는 순간에 집중한다. 알폰스는 실사 세계 안에서 CG 갑옷 인물로 지속해서 보이고, 기생수는 배우의 머리와 몸에서 디지털 형상이 튀어나오는 동작을 맞춘다.\n〈강철의 연금술사〉 사람 몸이 보이지 않는 갑옷 알폰스를 CG 캐릭터로 만들어 실사 배우들과 같은 화면에 놓았다.\n〈기생수: 더 그레이〉 실사 배우가 머리를 움직이는 타이밍과 몸이 뒤틀리는 반응을 미리 연습해 디지털 기생수의 움직임과 이어지게 했다.",
+          "reasonEvidence": {
+            "status": "source-checked",
+            "id": "feb6817c8e6d8c02c10c",
+            "mode": "visual",
+            "receipt": "L-actual:\"edition-form-contrast\"",
+            "citations": [
+              {
+                "edition": "FILM|2017|강철의 연금술사",
+                "source": "https://gigazine.net/news/20171204-hagarenmovie-fumihiko-sori-interview/",
+                "label": "소리 후미히코 감독 인터뷰",
+                "facet": "form",
+                "kind": "observed"
+              },
+              {
+                "edition": "TV|2024|기생수: 더 그레이",
+                "source": "https://about.netflix.com/en/news/behind-the-scenes-inside-the-immersive-universe-of-parasyte-the-grey",
+                "label": "Netflix 연상호 감독 제작기",
+                "facet": "form",
+                "kind": "observed"
+              }
+            ]
+          }
+        },
+        {
+          "id": "tmdb:movie:335984",
+          "edition": "FILM|2017|블레이드 러너 2049",
+          "reason": "신체가 아닌 존재를 실사 배우 곁에 두면서도 화면 속 인물로 자연스럽게 보이게 한다. 알폰스는 CG 갑옷의 불투명한 표면, 조이는 실사 인물에 얇은 투명도를 보탠 홀로그램이라는 차이.\n〈강철의 연금술사〉 사람 몸이 보이지 않는 갑옷 알폰스를 CG 캐릭터로 만들어 실사 배우들과 같은 화면에 놓았다.\n〈블레이드 러너 2049〉 실제 여배우를 세트에서 촬영하고 동일한 배경 플레이트를 따로 기록했다. 하이라이트에 겹칠 때 약한 투명도를 보여 홀로그램의 존재를 표현했다.",
+          "reasonEvidence": {
+            "status": "source-checked",
+            "id": "eafb8df665470bbd6536",
+            "mode": "visual",
+            "receipt": "L-actual:\"edition-form-contrast\"",
+            "citations": [
+              {
+                "edition": "FILM|2017|강철의 연금술사",
+                "source": "https://gigazine.net/news/20171204-hagarenmovie-fumihiko-sori-interview/",
+                "label": "소리 후미히코 감독 인터뷰",
+                "facet": "form",
+                "kind": "observed"
+              },
+              {
+                "edition": "FILM|2017|블레이드 러너 2049",
+                "source": "https://theasc.com/article/uncanny-valley-blade-runner-2049/",
+                "label": "Roger Deakins ASC 인터뷰",
+                "facet": "form",
+                "kind": "observed"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 227,
+      "mode": "discovery",
+      "items": [
+        {
+          "id": "fallback:book:never-let-me-go",
+          "edition": "BOOK|2005|나를 보내지 마",
+          "reason": "에드는 동생의 몸을 되찾는 날까지 텅 빈 갑옷을 수선한다. 캐시는 언젠가 자기도 누울 병상의 사람들을 돌보며 산다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "discovery",
+            "citations": [],
+            "legacyBasis": "parallel"
+          }
+        },
+        {
+          "id": "catalog:book:솔라리스:series",
+          "edition": "BOOK|1961|솔라리스",
+          "reason": "연결 적합성은 미검증이에요. 기존 새롭게 발견할 구체적인 지점 출처 조사에서 찾은 비교용 단서입니다.\n〈강철의 연금술사〉 에드워드와 알폰스가 어머니를 되살리려다가 실패하고 에드워드는 자신의 팔을 희생해 동생의 영혼을 갑옷에 붙든 뒤 여행을 시작한다.\n〈솔라리스〉 심리학자 켈빈은 낯선 바다를 연구하는 솔라리스의 우주 정거장에 도착한다. 그곳의 이상한 현상은 연구자들이 알고 있던 설명 방식에 새로운 의문을 제기한다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "discovery",
+            "citations": [
+              {
+                "edition": "FILM|2017|강철의 연금술사",
+                "source": "https://jfdb.jp/en/title/7925",
+                "label": "UNIJAPAN 2017 실사판 정보",
+                "facet": "story",
+                "kind": "observed"
+              },
+              {
+                "edition": "BOOK|1961|솔라리스",
+                "source": "https://www.lem.pl/en/works/novels/solaris",
+                "label": "스타니스와프 렘 공식 작품 해설",
+                "facet": "story",
+                "kind": "observed"
+              }
+            ]
+          }
+        },
+        {
+          "id": "catalog:anime:보석의나라:2017",
+          "edition": "ANIME|2017|보석의 나라",
+          "reason": "알의 갑옷은 빈속이라서 허기조차 느끼지 못한다. 포스는 부서진 몸을 새 광물로 메울 때마다 기억도 조금씩 잃는다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "discovery",
+            "citations": [],
+            "legacyBasis": "parallel"
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 131,
+      "mode": "deep",
+      "items": [
+        {
+          "id": "catalog:book:듄:series",
+          "edition": "BOOK|1965|듄",
+          "reason": "숲을 지키는 들개와 사막을 뒤흔드는 모래벌레 앞에서 두려움과 경외가 겹친다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "deep",
+            "citations": [],
+            "legacyBasis": "scene"
+          }
+        },
+        {
+          "id": "catalog:manga:바람계곡의나우시카:series",
+          "edition": "MANGA|1982|바람계곡의 나우시카",
+          "reason": "제철소의 불꽃과 부해를 태우는 화염은 사람에겐 살길이고 숲의 주인에겐 전쟁의 시작이다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "deep",
+            "citations": [],
+            "legacyBasis": "scene"
+          }
+        },
+        {
+          "id": "tmdb:movie:947",
+          "edition": "FILM|1962|아라비아의 로렌스",
+          "reason": "〈모노노케 히메〉과 〈아라비아의 로렌스〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "deep",
+            "citations": []
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 131,
+      "mode": "story",
+      "items": [
+        {
+          "id": "openlibrary:/works/OL457179W",
+          "edition": "BOOK|1981|한밤의 아이들",
+          "reason": "시시가미가 한 걸음 내디딘 자리에선 풀이 자라고 그 발이 지나면 다시 시든다. 살림은 자기 생일 이야기를 하려다 인도 독립사 전체를 불러낸다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "story",
+            "citations": [],
+            "legacyBasis": "parallel"
+          }
+        },
+        {
+          "id": "fallback:book:never-let-me-go",
+          "edition": "BOOK|2005|나를 보내지 마",
+          "reason": "아시타카는 싸움을 말리려는 순간에도 저주받은 팔의 살의를 견뎌야 한다. 헤일셤의 아이들은 남을 살릴 용도로 길러지면서도 자기 영혼이 있다는 증거를 내야 한다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "story",
+            "citations": [],
+            "legacyBasis": "parallel"
+          }
+        },
+        {
+          "id": "catalog:manga:베르세르크:series",
+          "edition": "MANGA|1989|베르세르크",
+          "reason": "연결 적합성은 미검증이에요. 기존 사건 전개와 인물의 선택 출처 조사에서 찾은 비교용 단서입니다.\n〈모노노케 히메〉 아시타카는 철을 생산하는 마을의 에보시와 숲을 지키려는 산의 분쟁에 휘말린다.\n〈베르세르크〉 악마와의 싸움을 겪은 구츠는 자신의 끔찍한 어린 시절과 잔혹했던 양부 감비노를 되돌아본다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "story",
+            "citations": [
+              {
+                "edition": "ANIME|1997|모노노케 히메",
+                "source": "https://gkids.com/films/princess-mononoke/",
+                "label": "GKIDS 공식 배급작 소개",
+                "facet": "story",
+                "kind": "observed"
+              },
+              {
+                "edition": "MANGA|1989|베르세르크",
+                "source": "https://images.darkhorse.com/common/salestools/catalogs/DH_Backlist_2011.pdf#page=12",
+                "label": "공식 출판사·배급사 작품 안내",
+                "facet": "story",
+                "kind": "observed"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 131,
+      "mode": "mood",
+      "items": [
+        {
+          "id": "catalog:book:설국:series",
+          "edition": "BOOK|1948|설국",
+          "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈모노노케 히메〉 해석 단서: 생계의 터전을 지키려는 마을 사람과 숲을 지키는 산의 대치에서 어느 한 편만 응원하기 어려운 비애가 남는다.\n〈설국〉 해석 단서: 눈에 덮인 외진 온천 마을의 고요함 속에서 시마무라와 고마코의 관계가 펼쳐진다. 아름다운 장소와 어긋나는 사랑의 쓸쓸함이 맞물린다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "mood",
+            "citations": [
+              {
+                "edition": "ANIME|1997|모노노케 히메",
+                "source": "https://gkids.com/films/princess-mononoke/",
+                "label": "GKIDS 공식 배급작 소개",
+                "facet": "mood",
+                "kind": "inference"
+              },
+              {
+                "edition": "BOOK|1948|설국",
+                "source": "https://www.penguinrandomhouse.com/books/90459/snow-country-by-yasunari-kawabata/",
+                "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+                "facet": "mood",
+                "kind": "inference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "catalog:manga:플루토:series",
+          "edition": "MANGA|2003|플루토",
+          "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈모노노케 히메〉 해석 단서: 생계의 터전을 지키려는 마을 사람과 숲을 지키는 산의 대치에서 어느 한 편만 응원하기 어려운 비애가 남는다.\n〈플루토〉 해석 단서: 사람을 지키도록 일하는 로봇 형사가 자신도 누군가의 표적이 되었다는 사실을 발견할 때 불안과 연민이 생긴다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "mood",
+            "citations": [
+              {
+                "edition": "ANIME|1997|모노노케 히메",
+                "source": "https://gkids.com/films/princess-mononoke/",
+                "label": "GKIDS 공식 배급작 소개",
+                "facet": "mood",
+                "kind": "inference"
+              },
+              {
+                "edition": "MANGA|2003|플루토",
+                "source": "https://www.viz.com/pluto-urasawa-x-tezuka",
+                "label": "VIZ 원작 만화 출판사 안내",
+                "facet": "mood",
+                "kind": "inference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "catalog:film:솔라리스:1972",
+          "edition": "FILM|1972|솔라리스",
+          "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈모노노케 히메〉 해석 단서: 생계의 터전을 지키려는 마을 사람과 숲을 지키는 산의 대치에서 어느 한 편만 응원하기 어려운 비애가 남는다.\n〈솔라리스〉 해석 단서: 우주 정거장 조사 중 과학적 판단으로 설명하기 어려운 기억과 현상이 나타나 혼란을 일으킨다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "mood",
+            "citations": [
+              {
+                "edition": "ANIME|1997|모노노케 히메",
+                "source": "https://gkids.com/films/princess-mononoke/",
+                "label": "GKIDS 공식 배급작 소개",
+                "facet": "mood",
+                "kind": "inference"
+              },
+              {
+                "edition": "FILM|1972|솔라리스",
+                "source": "https://www.criterion.com/films/553",
+                "label": "Criterion 배급 소개",
+                "facet": "mood",
+                "kind": "inference"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 131,
+      "mode": "idea",
+      "items": [
+        {
+          "id": "catalog:book:노인과바다:series",
+          "edition": "BOOK|1952|노인과 바다",
+          "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈모노노케 히메〉 해석 단서: 사람들이 생계를 얻는 산업과 숲의 생명권이 충돌하면 누가 어떤 대가를 감당해야 할까?\n〈노인과 바다〉 해석 단서: 오래 노력해도 원하는 성과를 얻지 못한 사람의 가치와 존엄을 결과만으로 평가할 수 있을까?",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "idea",
+            "citations": [
+              {
+                "edition": "ANIME|1997|모노노케 히메",
+                "source": "https://gkids.com/films/princess-mononoke/",
+                "label": "GKIDS 공식 배급작 소개",
+                "facet": "idea",
+                "kind": "inference"
+              },
+              {
+                "edition": "BOOK|1952|노인과 바다",
+                "source": "https://www.simonandschuster.com/books/Old-Man-and-the-Sea/Ernest-Hemingway/9780743237307",
+                "label": "출판사 공식 원작 소개·독서 자료",
+                "facet": "idea",
+                "kind": "inference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "catalog:book:어둠의왼손:series",
+          "edition": "BOOK|1969|어둠의 왼손",
+          "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈모노노케 히메〉 해석 단서: 사람들이 생계를 얻는 산업과 숲의 생명권이 충돌하면 누가 어떤 대가를 감당해야 할까?\n〈어둠의 왼손〉 해석 단서: 다른 문화에 협력을 요청할 때 자신이 가진 성별과 사회에 관한 관념을 상대에게 강요하지 않으려면 무엇을 먼저 바꿔야 할까?",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "idea",
+            "citations": [
+              {
+                "edition": "ANIME|1997|모노노케 히메",
+                "source": "https://gkids.com/films/princess-mononoke/",
+                "label": "GKIDS 공식 배급작 소개",
+                "facet": "idea",
+                "kind": "inference"
+              },
+              {
+                "edition": "BOOK|1969|어둠의 왼손",
+                "source": "https://www.ursulakleguin.com/left-hand-darkness",
+                "label": "르 귄 공식 작품 소개",
+                "facet": "idea",
+                "kind": "inference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "catalog:manga:빈란드사가:series",
+          "edition": "MANGA|2005|빈란드 사가",
+          "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈모노노케 히메〉 해석 단서: 사람들이 생계를 얻는 산업과 숲의 생명권이 충돌하면 누가 어떤 대가를 감당해야 할까?\n〈빈란드 사가〉 해석 단서: 가족을 위해 복수하는 의무와 더 이상 폭력을 반복하지 않겠다는 결심 중 어느 것이 가족의 뜻을 더 잘 이어갈까?",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "idea",
+            "citations": [
+              {
+                "edition": "ANIME|1997|모노노케 히메",
+                "source": "https://gkids.com/films/princess-mononoke/",
+                "label": "GKIDS 공식 배급작 소개",
+                "facet": "idea",
+                "kind": "inference"
+              },
+              {
+                "edition": "MANGA|2005|빈란드 사가",
+                "source": "https://kodansha.us/series/Vinland-saga/volume-1/",
+                "label": "Kodansha 원작 만화 출판사 안내",
+                "facet": "idea",
+                "kind": "inference"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 131,
+      "mode": "visual",
+      "items": [
+        {
+          "id": "catalog:book:작은아씨들:series",
+          "edition": "BOOK|1868|작은 아씨들",
+          "reason": "〈모노노케 히메〉과 〈작은 아씨들〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "visual",
+            "citations": []
+          }
+        },
+        {
+          "id": "googlebooks:uEslEQAAQBAJ",
+          "edition": "MANGA|2024|파리대왕: 그래픽 노블",
+          "reason": "두 제작 사례에서 손으로 그린 선을 디지털 색으로 옮기는 경계가 구체적으로 보인다. 잉크 선을 디지털 색과 글자로 마무리한 그래픽노블과 달리, 모노노케 히메는 특정 컷의 동화에서 스캔되는 불필요한 선 자체를 다시 정리했다.\n〈모노노케 히메〉 타타리가미 멧돼지가 부패하기 전의 컷을 디지털 채색으로 바꾸면서, 색연필의 그림자 선까지 스캔되는 문제를 피하려고 동화 작업을 다시 했다.\n〈파리대왕: 그래픽 노블〉 디지털 밑그림을 출력한 뒤 라이트 테이블에서 펜과 잉크로 다시 그렸다. 손으로 그린 선 위에 디지털 색과 글자를 얹었다.",
+          "reasonEvidence": {
+            "status": "source-checked",
+            "id": "8a7af4ba2813291414af",
+            "mode": "visual",
+            "receipt": "I-admitted-form-ledger",
+            "citations": [
+              {
+                "edition": "ANIME|1997|모노노케 히메",
+                "source": "https://www.ghibli.jp/diary_m/962.html",
+                "label": "스튜디오 지브리 1996년 2월 제작일지",
+                "facet": "form",
+                "kind": "observed"
+              },
+              {
+                "edition": "MANGA|2024|파리대왕: 그래픽 노블",
+                "source": "https://www.unitedbypop.com/books/author-interviews/aimee-de-jongh-lord-of-the-flies-graphic-novel/",
+                "label": "에메 드 용 작가 인터뷰",
+                "facet": "form",
+                "kind": "observed"
+              }
+            ]
+          }
+        },
+        {
+          "id": "catalog:manga:배가본드:series",
+          "edition": "MANGA|1998|배가본드",
+          "reason": "같은 정면 눈빛을 보자. 무사시의 광대는 여러 빛깔이 포개져 튀어나오고 아시타카의 뺨은 경계 하나로 꺾인다.\n〈배가본드〉 1권 표지에서 양옆 머리카락이 잘릴 만큼 얼굴을 크게 잡고, 콧등·광대·턱을 갈색과 청회색의 면으로 나눠 무게를 준다.\n〈모노노케 히메〉 아시타카의 눈썹을 코 쪽으로 기울이고 한쪽 뺨부터 턱까지 단단한 윤곽의 음영으로 나눈다. 그림자 안에서도 눈의 선은 선명하다.",
+          "reasonEvidence": {
+            "status": "source-checked",
+            "id": "823b97fe10834d39e36d",
+            "mode": "visual",
+            "receipt": "L-actual:{\"row\":249,\"id\":\"16a086c2fbfee36d448fcf92\",\"oldEdition\":\"FILM|2015|하이-라이즈\"}|same-two-facts-reverse",
+            "citations": [
+              {
+                "edition": "MANGA|1998|배가본드",
+                "source": "https://dvs-cover.kodansha.co.jp/0000007491/Wwa390jSuEQ7Hj7nZcFKqqc23zDVySpoVHBpQmyN.jpg",
+                "label": "고단샤 1권 서지에 연결된 실물 표지",
+                "facet": "form",
+                "kind": "observed"
+              },
+              {
+                "edition": "ANIME|1997|모노노케 히메",
+                "source": "https://www.ghibli.jp/gallery/mononoke030.jpg",
+                "label": "지브리 공식 장면사진",
+                "facet": "form",
+                "kind": "observed"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 131,
+      "mode": "discovery",
+      "items": [
+        {
+          "id": "catalog:film:스토커:1979",
+          "edition": "FILM|1979|스토커",
+          "reason": "구역에 들어간 작가와 신들의 숲에 들어간 아시타카는 발을 들이기 전 세운 계획대로 직진할 수 없다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "discovery",
+            "citations": [],
+            "legacyBasis": "pair"
+          }
+        },
+        {
+          "id": "fallback:manga:parasite",
+          "edition": "MANGA|1988|기생수",
+          "reason": "신이치의 오른손은 제 뜻대로 칼이 되고 아시타카의 오른팔은 주인의 뜻을 넘어 활시위를 당긴다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "discovery",
+            "citations": [],
+            "legacyBasis": "pair"
+          }
+        },
+        {
+          "id": "catalog:book:데미안:series",
+          "edition": "BOOK|1919|데미안",
+          "reason": "싱클레어와 아시타카는 선한 세계와 악한 세계를 가르는 선 위에 서자 양편 모두를 한눈에 보게 된다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "discovery",
+            "citations": [],
+            "legacyBasis": "pair"
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 197,
+      "mode": "deep",
+      "items": [
+        {
+          "id": "catalog:film:문라이트:2016",
+          "edition": "FILM|2016|문라이트",
+          "reason": "소령은 명령받던 자리에서 벗어나 자기 판단을 믿어 줄 대원부터 직접 찾는다. 샤이론은 남들이 붙인 이름들 사이에서 자신을 어떻게 부를지 직접 정해야 한다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "deep",
+            "citations": [],
+            "legacyBasis": "parallel"
+          }
+        },
+        {
+          "id": "catalog:manga:배가본드:series",
+          "edition": "MANGA|1998|배가본드",
+          "reason": "소령은 제 몸의 부품조차 마음대로 못 고르는 처지에서 등을 맡길 동료만은 직접 고른다. 무사시가 목검을 휘두를수록 천하무적이라는 네 글자의 뜻은 더 어려워진다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "deep",
+            "citations": [],
+            "legacyBasis": "parallel"
+          }
+        },
+        {
+          "id": "catalog:manga:슬램덩크:series",
+          "edition": "MANGA|1990|슬램덩크",
+          "reason": "소령이 직접 모으는 수사팀과 채치수가 이끄는 북산은 한 사람씩 따로 만나 보면 도저히 한편 같지 않다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "deep",
+            "citations": [],
+            "legacyBasis": "pair"
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 197,
+      "mode": "story",
+      "items": [
+        {
+          "id": "catalog:book:제인에어:series",
+          "edition": "BOOK|1847|제인 에어",
+          "reason": "소령은 명령받던 자리에서 벗어나 자기 판단을 믿어 줄 대원부터 직접 찾는다. 시키는 대로 살도록 교육받은 제인이 평생 함께할 상대만은 자기 뜻으로 고르려 한다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "story",
+            "citations": [],
+            "legacyBasis": "parallel"
+          }
+        },
+        {
+          "id": "catalog:film:대부:1972",
+          "edition": "FILM|1972|대부",
+          "reason": "연결 적합성은 미검증이에요. 기존 사건 전개와 인물의 선택 출처 조사에서 찾은 비교용 단서입니다.\n〈공각기동대 ARISE ALTERNATIVE ARCHITECTURE〉 젊은 쿠사나기 모토코가 훗날 공각기동대가 되는 특수부대를 창설하는 과정이 이어진다.\n〈대부〉 코를레오네 가문의 가장이 이끄는 가족은 미국에서 범죄 사업을 통해 권력을 얻지만 그 사업이 가문의 삶과 안전을 위협한다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "story",
+            "citations": [
+              {
+                "edition": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+                "source": "https://production-ig.co.jp/works/kokaku-a",
+                "label": "Production I.G 공식 작품 소개",
+                "facet": "story",
+                "kind": "observed"
+              },
+              {
+                "edition": "FILM|1972|대부",
+                "source": "https://www.paramountpictures.com/movies/the-godfather",
+                "label": "Paramount 작품 소개",
+                "facet": "story",
+                "kind": "observed"
+              }
+            ]
+          }
+        },
+        {
+          "id": "catalog:film:인터스텔라:2014",
+          "edition": "FILM|2014|인터스텔라",
+          "reason": "〈공각기동대 ARISE ALTERNATIVE ARCHITECTURE〉과 〈인터스텔라〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "story",
+            "citations": []
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 197,
+      "mode": "mood",
+      "items": [
+        {
+          "id": "catalog:book:노인과바다:series",
+          "edition": "BOOK|1952|노인과 바다",
+          "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈공각기동대 ARISE ALTERNATIVE ARCHITECTURE〉 해석 단서: 새로운 조직을 만들어가는 젊은 모토코의 여정에 기대와 긴장감이 겹친다.\n〈노인과 바다〉 해석 단서: 산티아고는 오랜 씨름 끝에 거대한 물고기를 잡지만 돌아오는 길에 상어 떼와 싸운다. 그를 믿고 돕는 소년 마놀린의 관계에서는 고독한 분투와 작지만 따뜻한 신뢰가 함께 느껴진다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "mood",
+            "citations": [
+              {
+                "edition": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+                "source": "https://production-ig.co.jp/works/kokaku-a",
+                "label": "Production I.G 공식 작품 소개",
+                "facet": "mood",
+                "kind": "inference"
+              },
+              {
+                "edition": "BOOK|1952|노인과 바다",
+                "source": "https://www.simonandschuster.com/books/Old-Man-and-the-Sea/Ernest-Hemingway/Hemingway-Library-Edition/9780684830490",
+                "label": "Simon & Schuster 공식 독서가이드",
+                "facet": "mood",
+                "kind": "inference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "catalog:film:트리오브라이프:2011",
+          "edition": "FILM|2011|트리 오브 라이프",
+          "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈공각기동대 ARISE ALTERNATIVE ARCHITECTURE〉 해석 단서: 새로운 조직을 만들어가는 젊은 모토코의 여정에 기대와 긴장감이 겹친다.\n〈트리 오브 라이프〉 해석 단서: 어린 시절의 순수함과 성인이 된 뒤의 실망이 한 가족의 기억으로 맞물리면서 어릴 적 삶을 되짚는 애틋함이 생긴다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "mood",
+            "citations": [
+              {
+                "edition": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+                "source": "https://production-ig.co.jp/works/kokaku-a",
+                "label": "Production I.G 공식 작품 소개",
+                "facet": "mood",
+                "kind": "inference"
+              },
+              {
+                "edition": "FILM|2011|트리 오브 라이프",
+                "source": "https://www.searchlightpictures.com/thetreeoflife/",
+                "label": "Searchlight 작품 소개",
+                "facet": "mood",
+                "kind": "inference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "catalog:film:드라이브마이카:2021",
+          "edition": "FILM|2021|드라이브 마이 카",
+          "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈공각기동대 ARISE ALTERNATIVE ARCHITECTURE〉 해석 단서: 새로운 조직을 만들어가는 젊은 모토코의 여정에 기대와 긴장감이 겹친다.\n〈드라이브 마이 카〉 해석 단서: 연극 작업을 이어가면서 죽은 아내에 대한 기억을 직면하는 상황에서 슬픔과 위안을 느낄 수 있다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "mood",
+            "citations": [
+              {
+                "edition": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+                "source": "https://production-ig.co.jp/works/kokaku-a",
+                "label": "Production I.G 공식 작품 소개",
+                "facet": "mood",
+                "kind": "inference"
+              },
+              {
+                "edition": "FILM|2021|드라이브 마이 카",
+                "source": "https://www.criterion.com/films/32441-drive-my-car",
+                "label": "Criterion 배급 소개",
+                "facet": "mood",
+                "kind": "inference"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 197,
+      "mode": "idea",
+      "items": [
+        {
+          "id": "tmdb:movie:244786",
+          "edition": "FILM|2014|위플래쉬",
+          "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈공각기동대 ARISE ALTERNATIVE ARCHITECTURE〉 해석 단서: 개인의 신념을 실현하기 위해 조직을 만들어야 하는 사람은 조직의 명령과 자율성을 어떻게 조율하는가?\n〈위플래쉬〉 해석 단서: 최고의 연주를 위한 교육이 학생의 신체와 정신의 건강을 해칠 때 그 희생은 정당화될 수 있는가?",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "idea",
+            "citations": [
+              {
+                "edition": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+                "source": "https://production-ig.co.jp/works/kokaku-a",
+                "label": "Production I.G 공식 작품 소개",
+                "facet": "idea",
+                "kind": "inference"
+              },
+              {
+                "edition": "FILM|2014|위플래쉬",
+                "source": "https://watch.afi.com/movie/whiplash",
+                "label": "AFI 장편 영화 소개",
+                "facet": "idea",
+                "kind": "inference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "catalog:manga:nana:series",
+          "edition": "MANGA|2000|NANA",
+          "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈공각기동대 ARISE ALTERNATIVE ARCHITECTURE〉 해석 단서: 개인의 신념을 실현하기 위해 조직을 만들어야 하는 사람은 조직의 명령과 자율성을 어떻게 조율하는가?\n〈NANA〉 해석 단서: 사랑하는 사람과 함께하는 삶과 자신만의 직업적 꿈 둘 중 하나를 포기해야 할 때 무엇을 기준으로 정할까?",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "idea",
+            "citations": [
+              {
+                "edition": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+                "source": "https://production-ig.co.jp/works/kokaku-a",
+                "label": "Production I.G 공식 작품 소개",
+                "facet": "idea",
+                "kind": "inference"
+              },
+              {
+                "edition": "MANGA|2000|NANA",
+                "source": "https://www.viz.com/nana",
+                "label": "공식 출판사·배급사·제작사 작품 안내",
+                "facet": "idea",
+                "kind": "inference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "tmdb:movie:279",
+          "edition": "FILM|1984|아마데우스",
+          "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈공각기동대 ARISE ALTERNATIVE ARCHITECTURE〉 해석 단서: 개인의 신념을 실현하기 위해 조직을 만들어야 하는 사람은 조직의 명령과 자율성을 어떻게 조율하는가?\n〈아마데우스〉 해석 단서: 살리에리에게 음악은 헌신의 대상이지만 모차르트의 재능이 그의 명성을 위협한다. 예술의 위대함을 사랑하면서 자신의 실패를 인정할 수 있을까?",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "idea",
+            "citations": [
+              {
+                "edition": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+                "source": "https://production-ig.co.jp/works/kokaku-a",
+                "label": "Production I.G 공식 작품 소개",
+                "facet": "idea",
+                "kind": "inference"
+              },
+              {
+                "edition": "FILM|1984|아마데우스",
+                "source": "https://milosforman.com/en/movies/amadeus",
+                "label": "감독 밀로시 포르만 공식 작품 소개",
+                "facet": "idea",
+                "kind": "inference"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 197,
+      "mode": "visual",
+      "items": [
+        {
+          "id": "tmdb:movie:714194",
+          "edition": "ANIME|2020|진격의 거인 ~크로니클~",
+          "reason": "이미 만들어진 에피소드나 영상 조각을 다시 골라 이어 붙여 시간과 관람 리듬을 재구성합니다. 〈공각기동대 ARISE ALTERNATIVE ARCHITECTURE〉: 기존 극장 공개 4편을 각각 두 편의 TV 에피소드로 나누고 후속 극장판과 연결되는 새 에피소드 두 편을 더한다. 〈진격의 거인 ~크로니클~〉: TV 시즌 1~3의 59개 에피소드를 한 편의 영화로 압축해 재배열한다.",
+          "reasonEvidence": {
+            "status": "source-checked",
+            "id": "4fb28bfadba9743a230c",
+            "mode": "visual",
+            "receipt": "L-actual:\"9a2908b6d75840bb\"",
+            "citations": [
+              {
+                "edition": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+                "source": "https://production-ig.co.jp/works/kokaku-a",
+                "label": "Production I.G 공식 작품 소개",
+                "kind": "observed"
+              },
+              {
+                "edition": "ANIME|2020|진격의 거인 ~크로니클~",
+                "source": "https://aot-portal.com/animation/movie-chronicle/",
+                "label": "진격의 거인 공식 포털",
+                "kind": "observed"
+              },
+              {
+                "edition": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+                "source": "https://production-ig.co.jp/works/kokaku-a",
+                "label": "Production I.G · ARISE ALTERNATIVE ARCHITECTURE",
+                "facet": "form",
+                "kind": "observed"
+              },
+              {
+                "edition": "ANIME|2020|진격의 거인 ~크로니클~",
+                "source": "https://shingeki.tv/movie_chronicle/introduction/",
+                "label": "진격의 거인 Chronicle 공식",
+                "facet": "form",
+                "kind": "observed"
+              }
+            ]
+          }
+        },
+        {
+          "id": "tmdb:movie:152042",
+          "edition": "ANIME|2012|마법소녀 마도카☆마기카 [전편] 시작의 이야기",
+          "reason": "이미 만들어진 에피소드나 영상 조각을 다시 골라 이어 붙여 시간과 관람 리듬을 재구성합니다. 〈공각기동대 ARISE ALTERNATIVE ARCHITECTURE〉: 기존 극장 공개 4편을 각각 두 편의 TV 에피소드로 나누고 후속 극장판과 연결되는 새 에피소드 두 편을 더한다. 〈마법소녀 마도카☆마기카 [전편] 시작의 이야기〉: TV판 초반부를 장편으로 재구성하고 새로 제작한 컷을 포함한 전후편의 첫 작품이다.",
+          "reasonEvidence": {
+            "status": "source-checked",
+            "id": "67e236c96fc88121c42c",
+            "mode": "visual",
+            "receipt": "L-actual:\"047565b168d517f2\"",
+            "citations": [
+              {
+                "edition": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+                "source": "https://production-ig.co.jp/works/kokaku-a",
+                "label": "Production I.G 공식 작품 소개",
+                "kind": "observed"
+              },
+              {
+                "edition": "ANIME|2012|마법소녀 마도카☆마기카 [전편] 시작의 이야기",
+                "source": "https://online.aniplex.co.jp/itemVaBhWPnG.html",
+                "label": "애니플렉스 공식 판매",
+                "kind": "observed"
+              },
+              {
+                "edition": "ANIME|2012|마법소녀 마도카☆마기카 [전편] 시작의 이야기",
+                "source": "https://online.aniplex.co.jp/itemVaBhWPnG.html",
+                "label": "Aniplex · 2012년 전후편 공식 안내",
+                "facet": "form",
+                "kind": "observed"
+              },
+              {
+                "edition": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+                "source": "https://production-ig.co.jp/works/kokaku-a",
+                "label": "Production I.G · ARISE ALTERNATIVE ARCHITECTURE",
+                "facet": "form",
+                "kind": "observed"
+              }
+            ]
+          }
+        },
+        {
+          "id": "catalog:anime:신세기에반게리온:1995",
+          "edition": "ANIME|1995|신세기 에반게리온",
+          "reason": "연결 적합성은 미검증이에요. 기존 영상·작화·화면 구성 출처 조사에서 찾은 비교용 단서입니다.\n〈공각기동대 ARISE ALTERNATIVE ARCHITECTURE〉 기존 극장 공개 4편을 각각 두 편의 TV 에피소드로 나누고 후속 극장판과 연결되는 새 에피소드 두 편을 더한다.\n〈신세기 에반게리온〉 1995년 시작한 TV판은 후반부 인물을 매끈하게 채색한 셀로만 보여 주지 않는다. 선과 미완성처럼 보이는 스케치 자체도 인물의 상태를 표현하는 화면으로 쓴다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "visual",
+            "citations": [
+              {
+                "edition": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+                "source": "https://production-ig.co.jp/works/kokaku-a",
+                "label": "Production I.G 공식 작품 소개",
+                "facet": "form",
+                "kind": "observed"
+              },
+              {
+                "edition": "ANIME|1995|신세기 에반게리온",
+                "source": "https://gwern.net/doc/anime/eva/tv/1996-newtype-anno-interview",
+                "label": "Newtype 1996년 6월 안노 히데아키 인터뷰 (영문 번역 보관본)",
+                "facet": "form",
+                "kind": "observed"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 197,
+      "mode": "discovery",
+      "items": [
+        {
+          "id": "catalog:book:데미안:series",
+          "edition": "BOOK|1919|데미안",
+          "reason": "소령은 명령받던 자리에서 벗어나 자기 판단을 믿어 줄 대원부터 직접 찾는다. 싱클레어는 알을 깨고 나오려면 자신을 지켜 준 세계부터 부숴야 한다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "discovery",
+            "citations": [],
+            "legacyBasis": "parallel"
+          }
+        },
+        {
+          "id": "catalog:manga:빈란드사가:series",
+          "edition": "MANGA|2005|빈란드 사가",
+          "reason": "연결 적합성은 미검증이에요. 기존 새롭게 발견할 구체적인 지점 출처 조사에서 찾은 비교용 단서입니다.\n〈공각기동대 ARISE ALTERNATIVE ARCHITECTURE〉 젊은 쿠사나기 모토코가 훗날 공각기동대가 되는 특수부대를 창설하는 과정이 이어진다.\n〈빈란드 사가〉 토르핀은 아버지의 복수를 위해 아셰라드를 좇다가 농장 노역을 겪으며 다른 방식으로 살아갈 가능성을 생각한다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "discovery",
+            "citations": [
+              {
+                "edition": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+                "source": "https://production-ig.co.jp/works/kokaku-a",
+                "label": "Production I.G 공식 작품 소개",
+                "facet": "story",
+                "kind": "observed"
+              },
+              {
+                "edition": "MANGA|2005|빈란드 사가",
+                "source": "https://kodansha.us/book/vinland-saga/",
+                "label": "Kodansha 원작 만화 출판사 안내",
+                "facet": "story",
+                "kind": "observed"
+              }
+            ]
+          }
+        },
+        {
+          "id": "catalog:film:타오르는여인의초상:2019",
+          "edition": "FILM|2019|타오르는 여인의 초상",
+          "reason": "소령은 제 몸의 부품조차 마음대로 못 고르는 처지에서 등을 맡길 동료만은 직접 고른다. 마리안느는 초상화를 완성하려고 관찰하던 눈이 자신도 똑같이 관찰하고 있음을 깨닫는다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "discovery",
+            "citations": [],
+            "legacyBasis": "parallel"
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 379,
+      "mode": "deep",
+      "items": [
+        {
+          "id": "fallback:anime:ghost-in-the-shell",
+          "edition": "ANIME|1995|공각기동대",
+          "reason": "인형사가 몸을 찾아 헤맨 사건에서 공안 9과가 주인을 잃고 움직이는 몸을 수사하는 사건으로 시선을 뒤집는다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "deep",
+            "citations": [],
+            "legacyBasis": "pair"
+          }
+        },
+        {
+          "id": "catalog:anime:플루토:2023",
+          "edition": "ANIME|2023|플루토",
+          "reason": "게지히트는 로봇의 죽음을 사람의 살인처럼 수사하고 공안 9과는 사람의 죽음을 기계의 오작동처럼 추적한다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "deep",
+            "citations": [],
+            "legacyBasis": "pair"
+          }
+        },
+        {
+          "id": "catalog:film:판의미로:2006",
+          "edition": "FILM|2006|판의 미로",
+          "reason": "개조한 신체에 남은 단서 하나를 두고 기계의 고장과 사람의 실수를 함께 조사한다. 오필리아가 미로 깊이 내려갈수록 지상에서 듣던 금지 명령이 다른 목소리로 돌아온다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "deep",
+            "citations": [],
+            "legacyBasis": "parallel"
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 379,
+      "mode": "story",
+      "items": [
+        {
+          "id": "catalog:book:프랑켄슈타인:series",
+          "edition": "BOOK|1818|프랑켄슈타인",
+          "reason": "〈Ghost in the Shell 1.5 - Human-Error Processor〉과 〈프랑켄슈타인〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "story",
+            "citations": []
+          }
+        },
+        {
+          "id": "catalog:film:마더:2009",
+          "edition": "FILM|2009|마더",
+          "reason": "〈Ghost in the Shell 1.5 - Human-Error Processor〉과 〈마더〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "story",
+            "citations": []
+          }
+        },
+        {
+          "id": "catalog:film:괴물:2006",
+          "edition": "FILM|2006|괴물",
+          "reason": "〈Ghost in the Shell 1.5 - Human-Error Processor〉과 〈괴물〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "story",
+            "citations": []
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 379,
+      "mode": "mood",
+      "items": [
+        {
+          "id": "catalog:book:변신:series",
+          "edition": "BOOK|1915|변신",
+          "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈Ghost in the Shell 1.5 - Human-Error Processor〉 해석 단서: 기술 범죄가 공안 9과의 일상 수사 대상이 된 사회에서는 특수한 위협이 평범하게 반복된다는 섬뜩함이 생긴다.\n〈변신〉 해석 단서: 가구와 창문이 그대로 있는 방에서 그레고르의 몸만 낯설게 바뀌어 있다. 너무 익숙한 장소에서 자기 몸을 이해할 수 없는 불안이 생긴다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "mood",
+            "citations": [
+              {
+                "edition": "MANGA|2016|Ghost in the Shell 1.5 - Human-Error Processor",
+                "source": "https://kodansha.us/series/the-ghost-in-the-shell/",
+                "label": "공식 출판사·배급사 작품 안내",
+                "facet": "mood",
+                "kind": "inference"
+              },
+              {
+                "edition": "BOOK|1915|변신",
+                "source": "https://www.gutenberg.org/cache/epub/5200/pg5200-images.html",
+                "label": "Project Gutenberg 원문",
+                "facet": "mood",
+                "kind": "inference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "catalog:film:현기증:1958",
+          "edition": "FILM|1958|현기증",
+          "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈Ghost in the Shell 1.5 - Human-Error Processor〉 해석 단서: 기술 범죄가 공안 9과의 일상 수사 대상이 된 사회에서는 특수한 위협이 평범하게 반복된다는 섬뜩함이 생긴다.\n〈현기증〉 해석 단서: 구해 주고 싶었던 상대에 대한 관심이 정체를 확신할 수 없는 집착과 불안으로 바뀐다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "mood",
+            "citations": [
+              {
+                "edition": "MANGA|2016|Ghost in the Shell 1.5 - Human-Error Processor",
+                "source": "https://kodansha.us/series/the-ghost-in-the-shell/",
+                "label": "공식 출판사·배급사 작품 안내",
+                "facet": "mood",
+                "kind": "inference"
+              },
+              {
+                "edition": "FILM|1958|현기증",
+                "source": "https://www.universalpicturesathome.com/movies/vertigo",
+                "label": "Universal 공식 작품 소개",
+                "facet": "mood",
+                "kind": "inference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fallback:anime:angels-egg",
+          "edition": "ANIME|1985|천사의 알",
+          "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈Ghost in the Shell 1.5 - Human-Error Processor〉 해석 단서: 기술 범죄가 공안 9과의 일상 수사 대상이 된 사회에서는 특수한 위협이 평범하게 반복된다는 섬뜩함이 생긴다.\n〈천사의 알〉 해석 단서: 침수된 도시에서 알 하나를 품은 소녀의 모습은 믿음을 놓기 두려워하는 고독을 남긴다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "mood",
+            "citations": [
+              {
+                "edition": "MANGA|2016|Ghost in the Shell 1.5 - Human-Error Processor",
+                "source": "https://kodansha.us/series/the-ghost-in-the-shell/",
+                "label": "공식 출판사·배급사 작품 안내",
+                "facet": "mood",
+                "kind": "inference"
+              },
+              {
+                "edition": "ANIME|1985|천사의 알",
+                "source": "https://gkids.com/films/angels-egg/",
+                "label": "GKIDS 공식 배급작 소개",
+                "facet": "mood",
+                "kind": "inference"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 379,
+      "mode": "idea",
+      "items": [
+        {
+          "id": "catalog:book:빌러비드:series",
+          "edition": "BOOK|1987|빌러비드",
+          "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈Ghost in the Shell 1.5 - Human-Error Processor〉 해석 단서: 기술 때문에 발생한 범죄를 해결할 때 사용자의 의도, 만든 사람의 책임, 시스템의 허점 가운데 무엇을 판단의 핵심으로 보아야 할까?\n〈빌러비드〉 해석 단서: 세서에게 과거는 자신의 가족을 지키려 했던 선택과 깊이 결부되어 있다. 과거에 대한 책임을 다하는 일과 살아남은 자신과 가족의 삶을 이어 가는 일은 어떻게 양립할 수 있을까?",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "idea",
+            "citations": [
+              {
+                "edition": "MANGA|2016|Ghost in the Shell 1.5 - Human-Error Processor",
+                "source": "https://kodansha.us/series/the-ghost-in-the-shell/",
+                "label": "공식 출판사·배급사 작품 안내",
+                "facet": "idea",
+                "kind": "inference"
+              },
+              {
+                "edition": "BOOK|1987|빌러비드",
+                "source": "https://www.penguinrandomhouse.com/books/117647/beloved-by-toni-morrison/readers-guide",
+                "label": "출판사 독서 가이드",
+                "facet": "idea",
+                "kind": "inference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "static:game:SIGNALIS",
+          "edition": "GAME|2022|SIGNALIS",
+          "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈Ghost in the Shell 1.5 - Human-Error Processor〉 해석 단서: 기술 때문에 발생한 범죄를 해결할 때 사용자의 의도, 만든 사람의 책임, 시스템의 허점 가운데 무엇을 판단의 핵심으로 보아야 할까?\n〈SIGNALIS〉 해석 단서: 자신의 과거인지 알 수 없는 기억이 엘스터의 탐색에 끼어든다. 정체성은 경험한 기억에 있는가, 기억을 의심하는 판단에 있는가?",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "idea",
+            "citations": [
+              {
+                "edition": "MANGA|2016|Ghost in the Shell 1.5 - Human-Error Processor",
+                "source": "https://kodansha.us/series/the-ghost-in-the-shell/",
+                "label": "공식 출판사·배급사 작품 안내",
+                "facet": "idea",
+                "kind": "inference"
+              },
+              {
+                "edition": "GAME|2022|SIGNALIS",
+                "source": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+                "label": "rose-engine 개발사 프레스킷",
+                "facet": "idea",
+                "kind": "inference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "catalog:film:올드보이:2003",
+          "edition": "FILM|2003|올드보이",
+          "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈Ghost in the Shell 1.5 - Human-Error Processor〉 해석 단서: 기술 때문에 발생한 범죄를 해결할 때 사용자의 의도, 만든 사람의 책임, 시스템의 허점 가운데 무엇을 판단의 핵심으로 보아야 할까?\n〈올드보이〉 해석 단서: 오대수는 자신의 고통을 일으킨 사람을 찾으려 한다. 복수는 빼앗긴 삶을 되찾는 일인가, 과거의 고통에 계속 얽매이는 일인가?",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "idea",
+            "citations": [
+              {
+                "edition": "MANGA|2016|Ghost in the Shell 1.5 - Human-Error Processor",
+                "source": "https://kodansha.us/series/the-ghost-in-the-shell/",
+                "label": "공식 출판사·배급사 작품 안내",
+                "facet": "idea",
+                "kind": "inference"
+              },
+              {
+                "edition": "FILM|2003|올드보이",
+                "source": "https://www.neonrated.com/film/oldboy",
+                "label": "NEON 2003년 오리지널 한국 영화 재개봉 배급 소개",
+                "facet": "idea",
+                "kind": "inference"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 379,
+      "mode": "visual",
+      "items": [
+        {
+          "id": "catalog:book:채식주의자:series",
+          "edition": "BOOK|2007|채식주의자",
+          "reason": "〈Ghost in the Shell 1.5 - Human-Error Processor〉과 〈채식주의자〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "visual",
+            "citations": []
+          }
+        },
+        {
+          "id": "catalog:book:눈먼자들의도시:series",
+          "edition": "BOOK|1995|눈먼 자들의 도시",
+          "reason": "〈Ghost in the Shell 1.5 - Human-Error Processor〉과 〈눈먼 자들의 도시〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "visual",
+            "citations": []
+          }
+        },
+        {
+          "id": "catalog:film:멀홀랜드드라이브:2001",
+          "edition": "FILM|2001|멀홀랜드 드라이브",
+          "reason": "연결 적합성은 미검증이에요. 기존 영상·작화·화면 구성 출처 조사에서 찾은 비교용 단서입니다.\n〈Ghost in the Shell 1.5 - Human-Error Processor〉 원작 제1권 이후 제2권 이전에 제작된 미수록 사건들을 모은 수사극 중심 단편 모음.\n〈멀홀랜드 드라이브〉 베티가 낯선 여성의 정체를 추적하는 사건과 애덤이 영화 배역을 정하는 과정에서 겪는 난관을 병렬로 배치한다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "visual",
+            "citations": [
+              {
+                "edition": "MANGA|2016|Ghost in the Shell 1.5 - Human-Error Processor",
+                "source": "https://kodansha.us/series/the-ghost-in-the-shell/",
+                "label": "공식 출판사·배급사 작품 안내",
+                "facet": "form",
+                "kind": "observed"
+              },
+              {
+                "edition": "FILM|2001|멀홀랜드 드라이브",
+                "source": "https://www.criterion.com/films/28050-mulholland-dr",
+                "label": "Criterion 정식 배급판 소개",
+                "facet": "form",
+                "kind": "observed"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 379,
+      "mode": "discovery",
+      "items": [
+        {
+          "id": "catalog:anime:텍스놀라이즈:2003",
+          "edition": "ANIME|2003|텍스놀라이즈",
+          "reason": "이치세가 뜻대로 움직이지 않는 팔을 달고 공안 9과가 주인 없이 움직이는 몸을 쫓을 때 기계의 명령권이 문제가 된다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "discovery",
+            "citations": [],
+            "legacyBasis": "pair"
+          }
+        },
+        {
+          "id": "tmdb:movie:77",
+          "edition": "FILM|2000|메멘토",
+          "reason": "레너드는 낯선 필적이 자기 것인지 확인하고 공안 9과는 익숙한 몸이 본인의 뜻대로 움직이는지 확인한다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "discovery",
+            "citations": [],
+            "legacyBasis": "pair"
+          }
+        },
+        {
+          "id": "openlibrary:/works/OL27729743W",
+          "edition": "BOOK|2022|하녀",
+          "reason": "〈Ghost in the Shell 1.5 - Human-Error Processor〉과 〈하녀〉 사이의 새롭게 발견할 구체적인 지점은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "discovery",
+            "citations": []
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 499,
+      "mode": "deep",
+      "items": [
+        {
+          "id": "catalog:book:어둠의왼손:series",
+          "edition": "BOOK|1969|어둠의 왼손",
+          "reason": "〈플라네테스〉과 〈어둠의 왼손〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "deep",
+            "citations": []
+          }
+        },
+        {
+          "id": "catalog:book:위대한개츠비:series",
+          "edition": "BOOK|1925|위대한 개츠비",
+          "reason": "〈플라네테스〉과 〈위대한 개츠비〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "deep",
+            "citations": []
+          }
+        },
+        {
+          "id": "catalog:film:에브리씽에브리웨어올앳원스:2022",
+          "edition": "FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+          "reason": "〈플라네테스〉과 〈에브리씽 에브리웨어 올 앳 원스〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "deep",
+            "citations": []
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 499,
+      "mode": "story",
+      "items": [
+        {
+          "id": "fallback:film:arrival",
+          "edition": "FILM|2016|컨택트",
+          "reason": "〈플라네테스〉과 〈컨택트〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "story",
+            "citations": []
+          }
+        },
+        {
+          "id": "catalog:book:제인에어:series",
+          "edition": "BOOK|1847|제인 에어",
+          "reason": "〈플라네테스〉과 〈제인 에어〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "story",
+            "citations": []
+          }
+        },
+        {
+          "id": "catalog:anime:센과치히로의행방불명:2001",
+          "edition": "ANIME|2001|센과 치히로의 행방불명",
+          "reason": "〈플라네테스〉과 〈센과 치히로의 행방불명〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "story",
+            "citations": []
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 499,
+      "mode": "mood",
+      "items": [
+        {
+          "id": "fallback:film:her",
+          "edition": "FILM|2013|Her",
+          "reason": "〈플라네테스〉과 〈Her〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "mood",
+            "citations": []
+          }
+        },
+        {
+          "id": "tmdb:movie:458723",
+          "edition": "FILM|2019|어스",
+          "reason": "〈플라네테스〉과 〈어스〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "mood",
+            "citations": []
+          }
+        },
+        {
+          "id": "fallback:anime:gunbuster",
+          "edition": "ANIME|1988|건버스터",
+          "reason": "〈플라네테스〉과 〈건버스터〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "mood",
+            "citations": []
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 499,
+      "mode": "idea",
+      "items": [
+        {
+          "id": "fallback:film:2001",
+          "edition": "FILM|1968|2001 스페이스 오디세이",
+          "reason": "〈플라네테스〉과 〈2001 스페이스 오디세이〉 사이의 가치와 질문은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "idea",
+            "citations": []
+          }
+        },
+        {
+          "id": "fallback:book:never-let-me-go",
+          "edition": "BOOK|2005|나를 보내지 마",
+          "reason": "〈플라네테스〉과 〈나를 보내지 마〉 사이의 가치와 질문은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "idea",
+            "citations": []
+          }
+        },
+        {
+          "id": "catalog:anime:진격의거인:2013",
+          "edition": "ANIME|2013|진격의 거인",
+          "reason": "〈플라네테스〉과 〈진격의 거인〉 사이의 가치와 질문은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "idea",
+            "citations": []
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 499,
+      "mode": "visual",
+      "items": [
+        {
+          "id": "tmdb:movie:438631",
+          "edition": "FILM|2021|듄",
+          "reason": "〈플라네테스〉과 〈듄〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "visual",
+            "citations": []
+          }
+        },
+        {
+          "id": "openlibrary:/works/OL27729743W",
+          "edition": "BOOK|2022|하녀",
+          "reason": "〈플라네테스〉과 〈하녀〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "visual",
+            "citations": []
+          }
+        },
+        {
+          "id": "tmdb:movie:254302",
+          "edition": "FILM|2015|하이-라이즈",
+          "reason": "〈플라네테스〉과 〈하이-라이즈〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "visual",
+            "citations": []
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 499,
+      "mode": "discovery",
+      "items": [
+        {
+          "id": "catalog:book:솔라리스:series",
+          "edition": "BOOK|1961|솔라리스",
+          "reason": "〈플라네테스〉과 〈솔라리스〉 사이의 새롭게 발견할 구체적인 지점은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "discovery",
+            "citations": []
+          }
+        },
+        {
+          "id": "catalog:film:드라이브마이카:2021",
+          "edition": "FILM|2021|드라이브 마이 카",
+          "reason": "〈플라네테스〉과 〈드라이브 마이 카〉 사이의 새롭게 발견할 구체적인 지점은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "discovery",
+            "citations": []
+          }
+        },
+        {
+          "id": "tmdb:tv:93405",
+          "edition": "TV|2021|오징어 게임",
+          "reason": "〈플라네테스〉과 〈오징어 게임〉 사이의 새롭게 발견할 구체적인 지점은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "discovery",
+            "citations": []
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 15,
+      "mode": "deep",
+      "items": [
+        {
+          "id": "tmdb:movie:153",
+          "edition": "FILM|2003|로스트 인 트랜슬레이션",
+          "reason": "저택에서 매일 마주친 두 사람보다 도쿄에서 며칠 스친 두 사람이 먼저 속내를 털어놓는다. 다시 볼 내일이 짧아서일까?",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "deep",
+            "citations": [],
+            "legacyBasis": "scene"
+          }
+        },
+        {
+          "id": "tmdb:movie:37165",
+          "edition": "FILM|1998|트루먼 쇼",
+          "reason": "달링턴 홀의 집사는 주인을 위해 질서를 유지한 사람이지만 방송 세트의 트루먼은 자기 주변의 질서를 남들이 유지해 준 사람이다. 남이 짜 놓은 삶이 보이는 순간, 전자는 자기 책임을, 후자는 자기 몫의 선택을 돌아봐야 한다.\n〈남아 있는 나날〉 집사 스티븐스는 달링턴 홀에서 일한 시간을 증명하고 싶어 자동차 여행 중 과거를 돌아본다. 그 과정에서 주인과 자신의 삶을 대하는 판단이 흔들린다.\n〈트루먼 쇼〉 트루먼은 평범하게 살아왔다고 믿었던 고향이 거대한 방송 세트이며 아내와 이웃도 배우라는 사실을 알게 되면서 삶의 전제를 의심한다.",
+          "reasonEvidence": {
+            "status": "source-checked",
+            "id": "5d410ad3e4219d028e28",
+            "mode": "deep",
+            "receipt": "v130-deep-f-panel-r/v130-deep-f-ratings-r#70c08687d0df",
+            "citations": [
+              {
+                "edition": "BOOK|1989|남아 있는 나날",
+                "source": "https://www.penguinrandomhouse.com/books/85611/the-remains-of-the-day-by-kazuo-ishiguro-introduction-by-salman-rushdie/9780679731726/",
+                "label": "출판사 원작 소개",
+                "facet": "story",
+                "kind": "observed"
+              },
+              {
+                "edition": "BOOK|1989|남아 있는 나날",
+                "source": "https://www.penguinrandomhouse.com/books/85611/the-remains-of-the-day-by-kazuo-ishiguro-introduction-by-salman-rushdie/9780679731726/",
+                "label": "출판사 원작 소개",
+                "facet": "idea",
+                "kind": "inference"
+              },
+              {
+                "edition": "FILM|1998|트루먼 쇼",
+                "source": "https://www.paramount.com/movies/the-truman-show",
+                "label": "Paramount 작품 소개",
+                "facet": "story",
+                "kind": "observed"
+              },
+              {
+                "edition": "FILM|1998|트루먼 쇼",
+                "source": "https://www.paramount.com/movies/the-truman-show",
+                "label": "Paramount 작품 소개",
+                "facet": "idea",
+                "kind": "inference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "catalog:anime:카우보이비밥:1998",
+          "edition": "ANIME|1998|카우보이 비밥",
+          "reason": "집사가 옛 동료의 편지를 품고 떠난 도로와 스파이크가 옛 연인의 소식을 좇는 항로는 과거로 향한다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "deep",
+            "citations": [],
+            "legacyBasis": "pair"
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 15,
+      "mode": "story",
+      "items": [
+        {
+          "id": "fallback:film:in-the-mood",
+          "edition": "FILM|2000|화양연화",
+          "reason": "연결 적합성은 미검증이에요. 기존 사건 전개와 인물의 선택 출처 조사에서 찾은 비교용 단서입니다.\n〈남아 있는 나날〉 집사 스티븐스는 달링턴 홀에서 일한 시간을 증명하고 싶어 자동차 여행 중 과거를 돌아본다. 그 과정에서 주인과 자신의 삶을 대하는 판단이 흔들린다.\n〈화양연화〉 이웃이 된 차우와 수리전은 서로의 배우자가 외도한다는 의심을 나누며 가까워지지만 관계의 경계를 지키려 한다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "story",
+            "citations": [
+              {
+                "edition": "BOOK|1989|남아 있는 나날",
+                "source": "https://www.penguinrandomhouse.com/books/85611/the-remains-of-the-day-by-kazuo-ishiguro-introduction-by-salman-rushdie/9780679731726/",
+                "label": "출판사 원작 소개",
+                "facet": "story",
+                "kind": "observed"
+              },
+              {
+                "edition": "FILM|2000|화양연화",
+                "source": "https://www.criterion.com/films/198-in-the-mood-for-love",
+                "label": "Criterion 배급 소개",
+                "facet": "story",
+                "kind": "observed"
+              }
+            ]
+          }
+        },
+        {
+          "id": "tmdb:tv:209867",
+          "edition": "ANIME|2023|장송의 프리렌",
+          "reason": "집사는 저택을 떠나고 프리렌은 모험을 끝낸다. 해야 할 일을 다 마치고서야 해 줄 수 있었던 일이 떠오른다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "story",
+            "citations": [],
+            "legacyBasis": "pair"
+          }
+        },
+        {
+          "id": "catalog:manga:오야스미푼푼:series",
+          "edition": "MANGA|2007|오야스미 푼푼",
+          "reason": "〈남아 있는 나날〉과 〈오야스미 푼푼〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "story",
+            "citations": []
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 15,
+      "mode": "mood",
+      "items": [
+        {
+          "id": "tmdb:movie:16664",
+          "edition": "FILM|2001|릴리 슈슈의 모든 것",
+          "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈남아 있는 나날〉 해석 단서: 평생 헌신해 온 일이 훌륭했다는 확신을 얻으려는 여정이 오히려 지나간 삶에 대한 의구심을 열어 놓는다. 돌이키기 어려운 시간에 대한 후회가 남는다.\n〈릴리 슈슈의 모든 것〉 해석 단서: 현실이 힘들어 온라인과 음악 속에만 안식처를 찾는 유이치의 모습에는 외로움과 위안에 대한 갈망이 느껴진다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "mood",
+            "citations": [
+              {
+                "edition": "BOOK|1989|남아 있는 나날",
+                "source": "https://www.penguinrandomhouse.com/books/85611/the-remains-of-the-day-by-kazuo-ishiguro-introduction-by-salman-rushdie/9780679731726/",
+                "label": "출판사 원작 소개",
+                "facet": "mood",
+                "kind": "inference"
+              },
+              {
+                "edition": "FILM|2001|릴리 슈슈의 모든 것",
+                "source": "https://www.filmmovementplus.com/packages/all-about-lily-chou-chou/videos/all-about-lily-chou-chou",
+                "label": "Film Movement 공식 배급",
+                "facet": "mood",
+                "kind": "inference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "catalog:film:타오르는여인의초상:2019",
+          "edition": "FILM|2019|타오르는 여인의 초상",
+          "reason": "집사가 끝내 입 밖에 못 낸 사랑을 마리안느는 그림 한쪽의 책 페이지에 남긴다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "mood",
+            "citations": [],
+            "legacyBasis": "pair"
+          }
+        },
+        {
+          "id": "catalog:anime:슈타인즈게이트:2011",
+          "edition": "ANIME|2011|슈타인즈 게이트",
+          "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈남아 있는 나날〉 해석 단서: 평생 헌신해 온 일이 훌륭했다는 확신을 얻으려는 여정이 오히려 지나간 삶에 대한 의구심을 열어 놓는다. 돌이키기 어려운 시간에 대한 후회가 남는다.\n〈슈타인즈 게이트〉 해석 단서: 발명을 함께 시험할 때의 들뜬 기분이, 그 결과를 혼자 감당하는 오카베의 고립감으로 바뀐다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "mood",
+            "citations": [
+              {
+                "edition": "BOOK|1989|남아 있는 나날",
+                "source": "https://www.penguinrandomhouse.com/books/85611/the-remains-of-the-day-by-kazuo-ishiguro-introduction-by-salman-rushdie/9780679731726/",
+                "label": "출판사 원작 소개",
+                "facet": "mood",
+                "kind": "inference"
+              },
+              {
+                "edition": "ANIME|2011|슈타인즈 게이트",
+                "source": "https://www.bs11.jp/anime/steinsgate/",
+                "label": "BS11 · 2011년 TV 애니메이션 프로그램 소개",
+                "facet": "mood",
+                "kind": "inference"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 15,
+      "mode": "idea",
+      "items": [
+        {
+          "id": "fallback:film:eternal-sunshine",
+          "edition": "FILM|2004|이터널 선샤인",
+          "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈남아 있는 나날〉 해석 단서: 존경하는 주인을 충실히 섬겼다는 직업적 자부심이 그 주인의 행동에 대한 자신의 도덕적 판단을 대신할 수 있는가?\n〈이터널 선샤인〉 해석 단서: 조엘은 상처를 없애기 위해 기억을 지우다가 사랑까지 사라짐을 느낀다. 고통을 덜기 위해 삶의 소중한 경험까지 버려도 되는가?",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "idea",
+            "citations": [
+              {
+                "edition": "BOOK|1989|남아 있는 나날",
+                "source": "https://www.penguinrandomhouse.com/books/85611/the-remains-of-the-day-by-kazuo-ishiguro-introduction-by-salman-rushdie/9780679731726/",
+                "label": "출판사 원작 소개",
+                "facet": "idea",
+                "kind": "inference"
+              },
+              {
+                "edition": "FILM|2004|이터널 선샤인",
+                "source": "https://www.focusfeatures.com/eternal_sunshine_of_the_spotless_mind",
+                "label": "Focus Features 공식 소개",
+                "facet": "idea",
+                "kind": "inference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "static:game:SIGNALIS",
+          "edition": "GAME|2022|SIGNALIS",
+          "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈남아 있는 나날〉 해석 단서: 존경하는 주인을 충실히 섬겼다는 직업적 자부심이 그 주인의 행동에 대한 자신의 도덕적 판단을 대신할 수 있는가?\n〈SIGNALIS〉 해석 단서: 자신의 과거인지 알 수 없는 기억이 엘스터의 탐색에 끼어든다. 정체성은 경험한 기억에 있는가, 기억을 의심하는 판단에 있는가?",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "idea",
+            "citations": [
+              {
+                "edition": "BOOK|1989|남아 있는 나날",
+                "source": "https://www.penguinrandomhouse.com/books/85611/the-remains-of-the-day-by-kazuo-ishiguro-introduction-by-salman-rushdie/9780679731726/",
+                "label": "출판사 원작 소개",
+                "facet": "idea",
+                "kind": "inference"
+              },
+              {
+                "edition": "GAME|2022|SIGNALIS",
+                "source": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+                "label": "rose-engine 개발사 프레스킷",
+                "facet": "idea",
+                "kind": "inference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "catalog:film:인터스텔라:2014",
+          "edition": "FILM|2014|인터스텔라",
+          "reason": "〈남아 있는 나날〉과 〈인터스텔라〉 사이의 가치와 질문은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "idea",
+            "citations": []
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 15,
+      "mode": "visual",
+      "items": [
+        {
+          "id": "tmdb:movie:4960",
+          "edition": "FILM|2008|시네도키, 뉴욕",
+          "reason": "〈남아 있는 나날〉과 〈시네도키, 뉴욕〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "visual",
+            "citations": []
+          }
+        },
+        {
+          "id": "catalog:manga:nana:series",
+          "edition": "MANGA|2000|NANA",
+          "reason": "〈남아 있는 나날〉과 〈NANA〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "visual",
+            "citations": []
+          }
+        },
+        {
+          "id": "catalog:anime:센과치히로의행방불명:2001",
+          "edition": "ANIME|2001|센과 치히로의 행방불명",
+          "reason": "〈남아 있는 나날〉과 〈센과 치히로의 행방불명〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "visual",
+            "citations": []
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 15,
+      "mode": "discovery",
+      "items": [
+        {
+          "id": "catalog:film:패스트라이브즈:2023",
+          "edition": "FILM|2023|패스트 라이브즈",
+          "reason": "스티븐스가 버스 정류장에서, 노라가 택시 앞에서 보내는 사람에게는 함께 살았을지도 모를 인생이 딸려 있다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "discovery",
+            "citations": [],
+            "legacyBasis": "scene"
+          }
+        },
+        {
+          "id": "catalog:film:드라이브마이카:2021",
+          "edition": "FILM|2021|드라이브 마이 카",
+          "reason": "첫 휴가에 운전대를 잡은 스티븐스와 매일 운전대를 남에게 넘기는 가후쿠는 차 안에서야 미뤄 둔 대화를 시작한다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "discovery",
+            "citations": [],
+            "legacyBasis": "pair"
+          }
+        },
+        {
+          "id": "catalog:manga:20세기소년:series",
+          "edition": "MANGA|1999|20세기 소년",
+          "reason": "스티븐스는 저택의 시계를 정확히 맞추며 정작 자기 인생의 적당한 때를 놓친다. 켄지의 옛 친구들은 자기들이 쓴 예언서의 빈칸에 저마다 다른 아이를 기억한다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "discovery",
+            "citations": [],
+            "legacyBasis": "parallel"
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 374,
+      "mode": "deep",
+      "items": [
+        {
+          "id": "catalog:manga:불새:series",
+          "edition": "MANGA|1954|불새",
+          "reason": "신화에서 신들이 내린 판결은 종종 당사자의 몸을 다른 생물로 바꿔 적힌다. 불새의 피를 마시려는 이들은 영원히 사는 일이 정말 축복인지 시험하게 된다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "deep",
+            "citations": [],
+            "legacyBasis": "parallel"
+          }
+        },
+        {
+          "id": "fallback:film:eternal-sunshine",
+          "edition": "FILM|2004|이터널 선샤인",
+          "reason": "〈변신 이야기〉과 〈이터널 선샤인〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "deep",
+            "citations": []
+          }
+        },
+        {
+          "id": "fallback:anime:ghost-in-the-shell",
+          "edition": "ANIME|1995|공각기동대",
+          "reason": "신화의 인물들이 사람의 형체를 잃은 뒤에도 어떤 욕망을 간직하는지 따라간다. 소령은 잠수를 하며 가라앉기 쉬운 기계 몸에서 잠시 벗어날 감각을 찾는다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "deep",
+            "citations": [],
+            "legacyBasis": "parallel"
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 374,
+      "mode": "story",
+      "items": [
+        {
+          "id": "catalog:anime:다다미넉장반세계일주:2010",
+          "edition": "ANIME|2010|다다미 넉 장 반 세계일주",
+          "reason": "〈변신 이야기〉과 〈다다미 넉 장 반 세계일주〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "story",
+            "citations": []
+          }
+        },
+        {
+          "id": "catalog:manga:아키라:series",
+          "edition": "MANGA|1982|아키라",
+          "reason": "〈변신 이야기〉과 〈아키라〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "story",
+            "citations": []
+          }
+        },
+        {
+          "id": "fallback:anime:angels-egg",
+          "edition": "ANIME|1985|천사의 알",
+          "reason": "〈변신 이야기〉과 〈천사의 알〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "story",
+            "citations": []
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 374,
+      "mode": "mood",
+      "items": [
+        {
+          "id": "tmdb:movie:797",
+          "edition": "FILM|1966|퍼소나",
+          "reason": "〈변신 이야기〉과 〈퍼소나〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "mood",
+            "citations": []
+          }
+        },
+        {
+          "id": "fallback:manga:parasite",
+          "edition": "MANGA|1988|기생수",
+          "reason": "〈변신 이야기〉과 〈기생수〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "mood",
+            "citations": []
+          }
+        },
+        {
+          "id": "catalog:anime:하이바네연맹:2002",
+          "edition": "ANIME|2002|하이바네 연맹",
+          "reason": "〈변신 이야기〉과 〈하이바네 연맹〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "mood",
+            "citations": []
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 374,
+      "mode": "idea",
+      "items": [
+        {
+          "id": "tmdb:movie:4960",
+          "edition": "FILM|2008|시네도키, 뉴욕",
+          "reason": "〈변신 이야기〉과 〈시네도키, 뉴욕〉 사이의 가치와 질문은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "idea",
+            "citations": []
+          }
+        },
+        {
+          "id": "catalog:manga:20세기소년:series",
+          "edition": "MANGA|1999|20세기 소년",
+          "reason": "〈변신 이야기〉과 〈20세기 소년〉 사이의 가치와 질문은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "idea",
+            "citations": []
+          }
+        },
+        {
+          "id": "catalog:anime:보석의나라:2017",
+          "edition": "ANIME|2017|보석의 나라",
+          "reason": "〈변신 이야기〉과 〈보석의 나라〉 사이의 가치와 질문은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "idea",
+            "citations": []
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 374,
+      "mode": "visual",
+      "items": [
+        {
+          "id": "catalog:film:판의미로:2006",
+          "edition": "FILM|2006|판의 미로",
+          "reason": "〈변신 이야기〉과 〈판의 미로〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "visual",
+            "citations": []
+          }
+        },
+        {
+          "id": "catalog:anime:텍스놀라이즈:2003",
+          "edition": "ANIME|2003|텍스놀라이즈",
+          "reason": "〈변신 이야기〉과 〈텍스놀라이즈〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "visual",
+            "citations": []
+          }
+        },
+        {
+          "id": "fallback:anime:perfect-blue",
+          "edition": "ANIME|1997|퍼펙트 블루",
+          "reason": "〈변신 이야기〉과 〈퍼펙트 블루〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "visual",
+            "citations": []
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 374,
+      "mode": "discovery",
+      "items": [
+        {
+          "id": "catalog:anime:마법소녀마도카마기카:2011",
+          "edition": "ANIME|2011|마법소녀 마도카 마기카",
+          "reason": "신화에서 신들이 내린 판결은 종종 당사자의 몸을 다른 생물로 바꿔 적힌다. 소녀가 꿈꾸던 기적이 계약서의 대가를 읽기도 전에 눈앞에 놓인다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "discovery",
+            "citations": [],
+            "legacyBasis": "parallel"
+          }
+        },
+        {
+          "id": "tmdb:movie:279",
+          "edition": "FILM|1984|아마데우스",
+          "reason": "〈변신 이야기〉과 〈아마데우스〉 사이의 새롭게 발견할 구체적인 지점은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "discovery",
+            "citations": []
+          }
+        },
+        {
+          "id": "tmdb:movie:331482",
+          "edition": "FILM|2019|작은 아씨들",
+          "reason": "〈변신 이야기〉과 〈작은 아씨들〉 사이의 새롭게 발견할 구체적인 지점은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "discovery",
+            "citations": []
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 430,
+      "mode": "deep",
+      "items": [
+        {
+          "id": "catalog:book:설국:series",
+          "edition": "BOOK|1948|설국",
+          "reason": "상점가의 피아노 한 대에 장을 보러 온 사람들이 잊고 살던 사연이 실린다. 기차 유리에 비친 요코의 얼굴을 해 질 녘 눈 고장의 불빛이 지나간다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "deep",
+            "citations": [],
+            "legacyBasis": "parallel"
+          }
+        },
+        {
+          "id": "fallback:film:her",
+          "edition": "FILM|2013|Her",
+          "reason": "장을 보러 온 사람들이 상점가 피아노 앞에서만큼은 서로의 관객이 된다. 시어도어의 퇴근길을 채운 사람들은 저마다 곁에 없는 상대와 이야기 중이다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "deep",
+            "citations": [],
+            "legacyBasis": "parallel"
+          }
+        },
+        {
+          "id": "catalog:manga:빈란드사가:series",
+          "edition": "MANGA|2005|빈란드 사가",
+          "reason": "연결 적합성은 미검증이에요. 기존 매체를 건너 잇는 구조 출처 조사에서 찾은 비교용 단서입니다.\n〈상점가의 피아니스트〉 아버지 회사의 부도로 피아노를 떠났던 렌은 전기 기술자로 상점가 악기점을 찾는다. 누구나 연주할 수 있는 피아노를 통해 다시 음악과 가까워진다.\n〈빈란드 사가〉 토르핀은 아버지의 복수를 위해 아셰라드를 좇다가 농장 노역을 겪으며 다른 방식으로 살아갈 가능성을 생각한다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "deep",
+            "citations": [
+              {
+                "edition": "TV|2022|상점가의 피아니스트",
+                "source": "https://member.jp.yamaha.com/topics/myujin/2022/wm-59459",
+                "label": "악기 협력사 Yamaha의 주연 배우 직접 인터뷰",
+                "facet": "story",
+                "kind": "observed"
+              },
+              {
+                "edition": "MANGA|2005|빈란드 사가",
+                "source": "https://kodansha.us/book/vinland-saga/",
+                "label": "Kodansha 원작 만화 출판사 안내",
+                "facet": "story",
+                "kind": "observed"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 430,
+      "mode": "story",
+      "items": [
+        {
+          "id": "catalog:book:빌러비드:series",
+          "edition": "BOOK|1987|빌러비드",
+          "reason": "연결 적합성은 미검증이에요. 기존 사건 전개와 인물의 선택 출처 조사에서 찾은 비교용 단서입니다.\n〈상점가의 피아니스트〉 아버지 회사의 부도로 피아노를 떠났던 렌은 전기 기술자로 상점가 악기점을 찾는다. 누구나 연주할 수 있는 피아노를 통해 다시 음악과 가까워진다.\n〈빌러비드〉 세서는 과거의 노예 생활을 떠올리게 하는 낯선 젊은 여성 빌러비드와 마주한다. 어렵게 이어 오던 현재의 가족 생활과 오래된 기억이 충돌한다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "story",
+            "citations": [
+              {
+                "edition": "TV|2022|상점가의 피아니스트",
+                "source": "https://member.jp.yamaha.com/topics/myujin/2022/wm-59459",
+                "label": "악기 협력사 Yamaha의 주연 배우 직접 인터뷰",
+                "facet": "story",
+                "kind": "observed"
+              },
+              {
+                "edition": "BOOK|1987|빌러비드",
+                "source": "https://www.penguinrandomhouse.com/books/117647/beloved-by-toni-morrison/readers-guide",
+                "label": "출판사 독서 가이드",
+                "facet": "story",
+                "kind": "observed"
+              }
+            ]
+          }
+        },
+        {
+          "id": "tmdb:movie:16664",
+          "edition": "FILM|2001|릴리 슈슈의 모든 것",
+          "reason": "연결 적합성은 미검증이에요. 기존 사건 전개와 인물의 선택 출처 조사에서 찾은 비교용 단서입니다.\n〈상점가의 피아니스트〉 아버지 회사의 부도로 피아노를 떠났던 렌은 전기 기술자로 상점가 악기점을 찾는다. 누구나 연주할 수 있는 피아노를 통해 다시 음악과 가까워진다.\n〈릴리 슈슈의 모든 것〉 괴로운 학교 생활을 견디는 유이치는 릴리 슈슈 음악을 듣고 가수의 온라인 채팅방을 운영하며 고립에서 벗어나려 한다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "story",
+            "citations": [
+              {
+                "edition": "TV|2022|상점가의 피아니스트",
+                "source": "https://member.jp.yamaha.com/topics/myujin/2022/wm-59459",
+                "label": "악기 협력사 Yamaha의 주연 배우 직접 인터뷰",
+                "facet": "story",
+                "kind": "observed"
+              },
+              {
+                "edition": "FILM|2001|릴리 슈슈의 모든 것",
+                "source": "https://www.filmmovementplus.com/packages/all-about-lily-chou-chou/videos/all-about-lily-chou-chou",
+                "label": "Film Movement 공식 배급",
+                "facet": "story",
+                "kind": "observed"
+              }
+            ]
+          }
+        },
+        {
+          "id": "catalog:film:버닝:2018",
+          "edition": "FILM|2018|버닝",
+          "reason": "연결 적합성은 미검증이에요. 기존 사건 전개와 인물의 선택 출처 조사에서 찾은 비교용 단서입니다.\n〈상점가의 피아니스트〉 아버지 회사의 부도로 피아노를 떠났던 렌은 전기 기술자로 상점가 악기점을 찾는다. 누구나 연주할 수 있는 피아노를 통해 다시 음악과 가까워진다.\n〈버닝〉 종수는 어린 시절 이웃 해미와 우연히 다시 만나고 그녀가 소개한 수수께끼 같은 벤을 통해 이전과 다른 관계에 얽힌다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "story",
+            "citations": [
+              {
+                "edition": "TV|2022|상점가의 피아니스트",
+                "source": "https://member.jp.yamaha.com/topics/myujin/2022/wm-59459",
+                "label": "악기 협력사 Yamaha의 주연 배우 직접 인터뷰",
+                "facet": "story",
+                "kind": "observed"
+              },
+              {
+                "edition": "FILM|2018|버닝",
+                "source": "https://www.festival-cannes.com/en/f/burning/",
+                "label": "칸 영화제 공식 소개",
+                "facet": "story",
+                "kind": "observed"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 430,
+      "mode": "mood",
+      "items": [
+        {
+          "id": "fallback:film:in-the-mood",
+          "edition": "FILM|2000|화양연화",
+          "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈상점가의 피아니스트〉 해석 단서: 포기했던 건반을 다시 만나는 렌과 제각기 사연을 안고 예전 상점가에 모인 사람들이 서로를 위로하는 따뜻함이 생긴다.\n〈화양연화〉 해석 단서: 좁은 계단에서 잠깐 교환하는 시선은 쉽게 표현하지 못하는 그리움을 드러낸다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "mood",
+            "citations": [
+              {
+                "edition": "TV|2022|상점가의 피아니스트",
+                "source": "https://member.jp.yamaha.com/topics/myujin/2022/wm-59459",
+                "label": "악기 협력사 Yamaha의 주연 배우 직접 인터뷰",
+                "facet": "mood",
+                "kind": "inference"
+              },
+              {
+                "edition": "FILM|2000|화양연화",
+                "source": "https://www.criterion.com/current/posts/2413-sight-sound-poll-2012-in-the-mood-for-love",
+                "label": "Criterion 감독 발언 포함",
+                "facet": "mood",
+                "kind": "inference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fallback:anime:lain",
+          "edition": "ANIME|1998|Serial Experiments Lain",
+          "reason": "장을 보러 온 사람들이 상점가 피아노 앞에서만큼은 서로의 관객이 된다. 레인이 혼자 걷는 통학로 위로 세상을 잇는 전선이 빈틈없이 뻗어 있다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "mood",
+            "citations": [],
+            "legacyBasis": "parallel"
+          }
+        },
+        {
+          "id": "catalog:book:1984:series",
+          "edition": "BOOK|1949|1984",
+          "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈상점가의 피아니스트〉 해석 단서: 포기했던 건반을 다시 만나는 렌과 제각기 사연을 안고 예전 상점가에 모인 사람들이 서로를 위로하는 따뜻함이 생긴다.\n〈1984〉 해석 단서: 개인적 메모까지 위험할 수 있는 사회에서 윈스턴이 종이에 글을 적고 날짜를 떠올리려 한다. 가장 평범한 생각에도 감시의 불안이 깔린다.",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "mood",
+            "citations": [
+              {
+                "edition": "TV|2022|상점가의 피아니스트",
+                "source": "https://member.jp.yamaha.com/topics/myujin/2022/wm-59459",
+                "label": "악기 협력사 Yamaha의 주연 배우 직접 인터뷰",
+                "facet": "mood",
+                "kind": "inference"
+              },
+              {
+                "edition": "BOOK|1949|1984",
+                "source": "https://www.orwellfoundation.com/wp-content/uploads/2010/09/Nineteen-Eighty-Four.pdf#page=7",
+                "label": "재단 공식 원작 제1장 발췌",
+                "facet": "mood",
+                "kind": "inference"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 430,
+      "mode": "idea",
+      "items": [
+        {
+          "id": "catalog:manga:20세기소년:series",
+          "edition": "MANGA|1999|20세기 소년",
+          "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈상점가의 피아니스트〉 해석 단서: 렌은 가족의 경제적 위기로 연주를 포기하고 다른 기술직에서 일한다. 생계와 개인적 꿈 사이에서 잃어버린 목표를 다시 선택할 수 있을까?\n〈20세기 소년〉 해석 단서: 어린 시절의 말과 상상력이 어른의 세계에서 위험한 결과와 연결될 때 과거의 자신에 대해서도 책임져야 할까?",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "idea",
+            "citations": [
+              {
+                "edition": "TV|2022|상점가의 피아니스트",
+                "source": "https://member.jp.yamaha.com/topics/myujin/2022/wm-59459",
+                "label": "악기 협력사 Yamaha의 주연 배우 직접 인터뷰",
+                "facet": "idea",
+                "kind": "inference"
+              },
+              {
+                "edition": "MANGA|1999|20세기 소년",
+                "source": "https://www.viz.com/naoki-urasawa-s-20th-century-boys",
+                "label": "VIZ 원작 만화 출판사 안내",
+                "facet": "idea",
+                "kind": "inference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fallback:film:eternal-sunshine",
+          "edition": "FILM|2004|이터널 선샤인",
+          "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈상점가의 피아니스트〉 해석 단서: 렌은 가족의 경제적 위기로 연주를 포기하고 다른 기술직에서 일한다. 생계와 개인적 꿈 사이에서 잃어버린 목표를 다시 선택할 수 있을까?\n〈이터널 선샤인〉 해석 단서: 조엘은 상처를 없애기 위해 기억을 지우다가 사랑까지 사라짐을 느낀다. 고통을 덜기 위해 삶의 소중한 경험까지 버려도 되는가?",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "idea",
+            "citations": [
+              {
+                "edition": "TV|2022|상점가의 피아니스트",
+                "source": "https://member.jp.yamaha.com/topics/myujin/2022/wm-59459",
+                "label": "악기 협력사 Yamaha의 주연 배우 직접 인터뷰",
+                "facet": "idea",
+                "kind": "inference"
+              },
+              {
+                "edition": "FILM|2004|이터널 선샤인",
+                "source": "https://www.focusfeatures.com/eternal_sunshine_of_the_spotless_mind",
+                "label": "Focus Features 공식 소개",
+                "facet": "idea",
+                "kind": "inference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "catalog:anime:카우보이비밥:1998",
+          "edition": "ANIME|1998|카우보이 비밥",
+          "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈상점가의 피아니스트〉 해석 단서: 렌은 가족의 경제적 위기로 연주를 포기하고 다른 기술직에서 일한다. 생계와 개인적 꿈 사이에서 잃어버린 목표를 다시 선택할 수 있을까?\n〈카우보이 비밥〉 해석 단서: 혼자 사는 자유와 신뢰할 만한 동료를 얻기 위해 감수해야 하는 책임은 어떻게 양립할 수 있을까?",
+          "reasonEvidence": {
+            "status": "facet-leads",
+            "mode": "idea",
+            "citations": [
+              {
+                "edition": "TV|2022|상점가의 피아니스트",
+                "source": "https://member.jp.yamaha.com/topics/myujin/2022/wm-59459",
+                "label": "악기 협력사 Yamaha의 주연 배우 직접 인터뷰",
+                "facet": "idea",
+                "kind": "inference"
+              },
+              {
+                "edition": "ANIME|1998|카우보이 비밥",
+                "source": "https://www.crunchyroll.com/series/GYVNXMVP6/cowboy-bebop",
+                "label": "공식 출판사·배급사·제작사 작품 안내",
+                "facet": "idea",
+                "kind": "inference"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 430,
+      "mode": "visual",
+      "items": [
+        {
+          "id": "catalog:book:백년의고독:series",
+          "edition": "BOOK|1967|백년의 고독",
+          "reason": "〈상점가의 피아니스트〉과 〈백년의 고독〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "visual",
+            "citations": []
+          }
+        },
+        {
+          "id": "tmdb:movie:254302",
+          "edition": "FILM|2015|하이-라이즈",
+          "reason": "〈상점가의 피아니스트〉과 〈하이-라이즈〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "visual",
+            "citations": []
+          }
+        },
+        {
+          "id": "tmdb:tv:209867",
+          "edition": "ANIME|2023|장송의 프리렌",
+          "reason": "〈상점가의 피아니스트〉과 〈장송의 프리렌〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "visual",
+            "citations": []
+          }
+        }
+      ]
+    },
+    {
+      "seedIndex": 430,
+      "mode": "discovery",
+      "items": [
+        {
+          "id": "tmdb:tv:204635",
+          "edition": "ANIME|2024|지. -지구의 운동에 대하여-",
+          "reason": "〈상점가의 피아니스트〉과 〈지. -지구의 운동에 대하여-〉 사이의 새롭게 발견할 구체적인 지점은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+          "reasonEvidence": {
+            "status": "needs-review",
+            "mode": "discovery",
+            "citations": []
+          }
+        },
+        {
+          "id": "catalog:book:노르웨이의숲:series",
+          "edition": "BOOK|1987|노르웨이의 숲",
+          "reason": "상점가의 피아노 한 대에 장을 보러 온 사람들이 잊고 살던 사연이 실린다. 비행기에서 흘러나온 비틀스 한 곡이 와타나베를 열여덟 해 전 초원에 내려놓는다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "discovery",
+            "citations": [],
+            "legacyBasis": "parallel"
+          }
+        },
+        {
+          "id": "catalog:film:패스트라이브즈:2023",
+          "edition": "FILM|2023|패스트 라이브즈",
+          "reason": "장을 보러 온 사람들이 상점가 피아노 앞에서만큼은 서로의 관객이 된다. 해성과 노라는 뉴욕을 걸으면서 둘만 알아볼 서울의 길을 하나 더 겹쳐 놓는다.",
+          "reasonEvidence": {
+            "status": "editorial-hypothesis",
+            "mode": "discovery",
+            "citations": [],
+            "legacyBasis": "parallel"
+          }
+        }
+      ]
+    }
+  ]
+}

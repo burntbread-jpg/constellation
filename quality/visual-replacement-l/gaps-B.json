@@ -1,0 +1,70 @@
+[
+  {
+    "row": 18,
+    "source": "BOOK|1967|백년의 고독",
+    "sourceId": "googlebooks:L8rcswEACAAJ",
+    "oldTarget": "FILM|2006|판의 미로",
+    "oldTargetId": "catalog:film:판의미로:2006",
+    "reason": "원출판년만으로 1967년 갈레온 표지나 2017년 리베라 삽화를 해당 Google Books 판본에 이식할 수 없다. 일치 판본의 내지 시각물이 확인되지 않아 VISUAL 보류.",
+    "sourceEvidence": [
+      {
+        "url": "https://people.duke.edu/~garci/garcitextos/bilingues/GARCIA-MARQUEZ-G/CIEN-ANOS-SOLEDAD/CAP01.HTM",
+        "label": "가르시아 마르케스 원문 1장",
+        "anchor": "río de aguas diáfanas / piedras pulidas",
+        "text": "마콘도의 강·돌·흙집은 문장 속 공간 묘사다. 화면 속 배치는 아니다."
+      },
+      {
+        "url": "https://www.penguinrandomhouse.com/books/196323/cien-anos-de-soledad-50-aniversario--one-hundred-years-of-solitude-by-gabriel-garcia-marquez/",
+        "label": "펭귄랜덤하우스 50주년판",
+        "anchor": "ISBN 9780525562443",
+        "text": "루이사 리베라의 삽화는 특정 50주년판에 붙은 새 그림이다."
+      }
+    ]
+  },
+  {
+    "row": 19,
+    "source": "BOOK|1967|백년의 고독",
+    "sourceId": "googlebooks:L8rcswEACAAJ",
+    "oldTarget": "ANIME|2001|센과 치히로의 행방불명",
+    "oldTargetId": "catalog:anime:센과치히로의행방불명:2001",
+    "reason": "원출판년만으로 1967년 갈레온 표지나 2017년 리베라 삽화를 해당 Google Books 판본에 이식할 수 없다. 일치 판본의 내지 시각물이 확인되지 않아 VISUAL 보류.",
+    "sourceEvidence": [
+      {
+        "url": "https://people.duke.edu/~garci/garcitextos/bilingues/GARCIA-MARQUEZ-G/CIEN-ANOS-SOLEDAD/CAP01.HTM",
+        "label": "가르시아 마르케스 원문 1장",
+        "anchor": "río de aguas diáfanas / piedras pulidas",
+        "text": "마콘도의 강·돌·흙집은 문장 속 공간 묘사다. 화면 속 배치는 아니다."
+      },
+      {
+        "url": "https://www.penguinrandomhouse.com/books/196323/cien-anos-de-soledad-50-aniversario--one-hundred-years-of-solitude-by-gabriel-garcia-marquez/",
+        "label": "펭귄랜덤하우스 50주년판",
+        "anchor": "ISBN 9780525562443",
+        "text": "루이사 리베라의 삽화는 특정 50주년판에 붙은 새 그림이다."
+      }
+    ]
+  },
+  {
+    "row": 635,
+    "source": "BOOK|2015|앵무새 죽이기",
+    "sourceId": "googlebooks:ZTqNCgAAQBAJ",
+    "oldTarget": "ANIME|2001|센과 치히로의 행방불명",
+    "oldTargetId": "catalog:anime:센과치히로의행방불명:2001",
+    "reason": "이 ISBN은 소설 전자책이다. 타 판본의 그래픽 노블 또는 1962년 영화 기법을 2015년 소설에 옮기지 않았다. 본문 해당 장면의 도상·면 구성을 확인하기 전에는 VISUAL로 추천하지 않는다.",
+    "sourceEvidence": [
+      {
+        "url": "https://books.google.com/books?id=ZTqNCgAAQBAJ",
+        "label": "Google Books 해당 판본 서지",
+        "anchor": "ISBN 9788932963952 / 열린책들 2015년",
+        "text": "하퍼 리의 번역 소설 전자판. 동네와 법정으로의 이동을 그림칸에 나눴다는 근거는 없다.",
+        "verifiedClaim": "하퍼 리의 번역 소설 전자판. 동네와 법정으로의 이동을 그림칸에 나눴다는 근거는 없다.",
+        "claim": "하퍼 리의 번역 소설 전자판. 동네와 법정으로의 이동을 그림칸에 나눴다는 근거는 없다."
+      },
+      {
+        "url": "https://www.yes24.com/Product/Goods/20460766",
+        "label": "YES24 동일 전자판 ISBN",
+        "anchor": "EPUB·2015-09-17·열린책들",
+        "text": "동명 그래픽 노블이 아니라 열린책들 전자책임을 대조."
+      }
+    ]
+  }
+]

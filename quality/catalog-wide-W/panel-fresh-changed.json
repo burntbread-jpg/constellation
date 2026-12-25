@@ -1,0 +1,1086 @@
+[
+  {
+    "id": "572b29ad571459ed",
+    "source": "FILM|2017|더 하우스 - 인형의 집",
+    "sourceId": "tmdb:movie:481866",
+    "sourceCreator": "마이클 크럼",
+    "mode": "deep",
+    "target": "ANIME|2006|파프리카",
+    "targetId": "fallback:anime:paprika",
+    "targetCreator": "콘 사토시",
+    "reason": "다른 사람이 가진 사물이나 기술을 자신의 목적을 위해 가져온 행동이 주변 사람을 통제할 수 없는 위험에 노출시킨다. 더 하우스는 촬영을 통한 관심 추구가 실험의 한계를 넘는 경우이고 파프리카는 치료를 위한 기술이 악용되어 사적 내면을 침해할 가능성을 여는 경우다.\n〈더 하우스 - 인형의 집〉 두 친구는 초자연적 사건을 촬영해 관심을 얻으려 박물관 인형을 가져와 실험하지만 위험을 마주한다.\n〈파프리카〉 치료를 위한 꿈속 진입 기기가 도난되자 치료사와 형사는 기기를 되찾으려 한다.",
+    "sources": [
+      {
+        "edition": "FILM|2017|더 하우스 - 인형의 집",
+        "source": "https://www.tving.com/contents/M000364040",
+        "label": "TVING 공식 영화 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2017|더 하우스 - 인형의 집",
+        "source": "https://www.tving.com/contents/M000364040",
+        "label": "TVING 공식 영화 소개",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "ANIME|2006|파프리카",
+        "source": "https://www.sonypictures.com/movies/paprika",
+        "label": "Sony Pictures · 2006년 극장판",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2006|파프리카",
+        "source": "https://www.sonypictures.com/movies/paprika",
+        "label": "Sony Pictures · 2006년 극장판",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "fa76a8e8e6adf14a",
+    "source": "FILM|2026|동물농장",
+    "sourceId": "tmdb:movie:539745",
+    "sourceCreator": "앤디 서키스",
+    "mode": "deep",
+    "target": "BOOK|1954|파리대왕",
+    "targetId": "catalog:book:파리대왕:series",
+    "targetCreator": "윌리엄 골딩",
+    "reason": "기존 권력에서 벗어난 공동체가 자기 규칙을 만드는 과정에서 강한 집단이 생기는 역설을 보여 준다. 혁명의 평등 약속과 생존의 안전 명분은 서로 다른 권력 집중의 출발점이다.\n〈동물농장〉 농장을 바꾸려는 동물들의 혁명에서 돼지들이 권력을 집중시킨다.\n〈파리대왕〉 무인도 소년들은 생존 질서를 만들지만 위협이 가까워지면서 관계가 변한다.",
+    "sources": [
+      {
+        "edition": "FILM|2026|동물농장",
+        "source": "https://www.angel.com/movies/animal-farm",
+        "label": "Angel 공식 2026년 배급 정보",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2026|동물농장",
+        "source": "https://www.angel.com/movies/animal-farm",
+        "label": "Angel 공식 2026년 배급 정보",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "BOOK|1954|파리대왕",
+        "source": "https://www.faber.co.uk/product/9780571191475-lord-of-the-flies/",
+        "label": "Faber 공식 원작 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1954|파리대왕",
+        "source": "https://www.faber.co.uk/product/9780571295715-lord-of-the-flies/",
+        "label": "Faber 원작 교육판 소개",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "37ca7421c992cd79",
+    "source": "FILM|2009|마더",
+    "sourceId": "tmdb:movie:30018",
+    "sourceCreator": "봉준호",
+    "mode": "deep",
+    "target": "BOOK|2015|앵무새 죽이기",
+    "targetId": "googlebooks:ZTqNCgAAQBAJ",
+    "targetCreator": "하퍼 리 Harper Lee",
+    "reason": "사랑하거나 지켜야 할 사람의 무죄를 판단하는 문제를 법적 절차와 가족의 확신으로 뒤집어 읽는다. 어린 관찰자가 목격하는 편견과 성인 조사자가 가진 편견이 대조된다.\n〈앵무새 죽이기〉 스카웃은 애티커스가 차별받는 피고인을 변호하는 모습을 지켜본다.\n〈마더〉 어머니는 아들의 혐의를 벗기려고 직접 사건의 진실을 조사한다.",
+    "sources": [
+      {
+        "edition": "BOOK|2015|앵무새 죽이기",
+        "source": "https://www.yes24.com/Product/Goods/18757278",
+        "label": "해당 판본 출판사 제공 소개",
+        "facet": "story",
+        "kind": "inference"
+      },
+      {
+        "edition": "BOOK|2015|앵무새 죽이기",
+        "source": "https://www.yes24.com/Product/Goods/18757278",
+        "label": "해당 판본 출판사 제공 소개",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "FILM|2009|마더",
+        "source": "https://koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20090248",
+        "label": "KOFIC 영화 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2009|마더",
+        "source": "https://koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20090248",
+        "label": "KOFIC 영화 소개",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "e1e7f23ff260d024",
+    "source": "FILM|2009|엔드게임",
+    "sourceId": "tmdb:movie:15102",
+    "sourceCreator": "피트 트래비스",
+    "mode": "deep",
+    "target": "ANIME|1984|바람계곡의 나우시카",
+    "targetId": "catalog:anime:바람계곡의나우시카:1984",
+    "targetCreator": "미야자키 하야오",
+    "reason": "상대를 위협이라는 범주만으로 다루면 갈등 해결의 다른 경로가 보이지 않는다. 협상 영화는 서로 말할 수 있는 정치적 당사자 사이의 신뢰를, 애니메이션은 인간과 말이 통하지 않는 자연에 대한 이해까지 대화의 범위를 넓힌다.\n〈엔드게임〉 마이클 영은 남아공의 폭력과 억압의 역사를 공유하는 상반된 정치 세력 사이에 비공식 대화를 주선한다.\n〈바람계곡의 나우시카〉 나우시카는 위험한 거대 곤충과 독이 지배하는 세계에서 생명을 없애는 것보다 그 생물이 존재하는 이유를 이해하려 한다.",
+    "sources": [
+      {
+        "edition": "FILM|2009|엔드게임",
+        "source": "https://ff.hrw.org/film/endgame/",
+        "label": "Human Rights Watch Film Festival 공식 프로그램",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2009|엔드게임",
+        "source": "https://ff.hrw.org/film/endgame/",
+        "label": "Human Rights Watch Film Festival 공식 프로그램",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "ANIME|1984|바람계곡의 나우시카",
+        "source": "https://gkids.com/films/nausicaa-of-the-valley-of-the-wind/",
+        "label": "GKIDS 공식 배급작 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|1984|바람계곡의 나우시카",
+        "source": "https://gkids.com/films/nausicaa-of-the-valley-of-the-wind/",
+        "label": "GKIDS 공식 배급작 소개",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "93b83a03bc7d3f47",
+    "source": "TV|2024|페스트",
+    "sourceId": "tmdb:tv:219133",
+    "sourceCreator": "Antoine Garceau",
+    "mode": "deep",
+    "target": "BOOK|1953|유년기의 끝",
+    "targetId": "fallback:book:childhoods-end",
+    "targetCreator": "아서 C. 클라크",
+    "reason": "안전을 보장한다는 강력한 집단의 결정이 결정 대상인 사람들에게 다른 불확실성을 낳는다. 외계의 오버로드는 인류 전체의 평화를 제시하고 정부의 도시 봉쇄는 타 지역의 보호라는 목적 아래 주민의 자유를 제한한다.\n〈페스트〉 정부는 2030년 한 도시에서 페스트의 변종이 발견되자 다른 지역을 지키려고 봉쇄하고 주민들은 정체불명의 D계획을 마주한다.\n〈유년기의 끝〉 오버로드가 인류에 평화와 통일을 요구하면서 안정이 찾아오지만 아이들의 낯선 현상이 새 질서에 의문을 제기한다.",
+    "sources": [
+      {
+        "edition": "TV|2024|페스트",
+        "source": "https://www.francetvpro.fr/contenu-de-presse/65087827",
+        "label": "France Télévisions 2024 보도자료",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "TV|2024|페스트",
+        "source": "https://www.francetvpro.fr/contenu-de-presse/65087827",
+        "label": "France Télévisions 2024 보도자료",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "BOOK|1953|유년기의 끝",
+        "source": "https://store.gollancz.co.uk/products/childhoods-end",
+        "label": "Gollancz 공식 원작 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1953|유년기의 끝",
+        "source": "https://www.penguinrandomhouse.com/books/28158/childhoods-end-by-arthur-c-clarke/",
+        "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "4dcfa94ac59b81f9",
+    "source": "BOOK|1909|Personae",
+    "sourceId": "openlibrary:/works/OL7023201W",
+    "sourceCreator": "Ezra Pound",
+    "mode": "deep",
+    "target": "FILM|2023|퍼펙트 데이즈",
+    "targetId": "wikidata:Q117663112",
+    "targetCreator": "빔 벤더스",
+    "reason": "사회적 평판으로 설명되지 않는 행복을 특정한 일상의 장소와 자연 감각에서 발견한다. 시인은 한 화자의 사회 이탈과 독백, 영화는 공공장소에서 일하며 반복되는 삶을 배치한다.\n〈Personae〉 La Fraisne의 화자는 사회의 조언자였던 위치를 떠나 물푸레나무 숲을 자기 평온의 자리로 선택한다. 다른 시에서는 다른 화자와 장소를 취한다.\n〈퍼펙트 데이즈〉 히라야마는 청소라는 반복 노동을 하며 작은 교류를 경험하고, 나뭇잎 사이 햇살이 되풀이해 화면에 들어온다.",
+    "sources": [
+      {
+        "edition": "BOOK|1909|Personae",
+        "source": "https://www.gutenberg.org/cache/epub/41162/pg41162-images.html",
+        "label": "Elkin Mathews 1909년판 실제 디지털 본문",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1909|Personae",
+        "source": "https://www.gutenberg.org/cache/epub/41162/pg41162-images.html",
+        "label": "Elkin Mathews 1909년판 실제 디지털 본문",
+        "facet": "mood",
+        "kind": "inference"
+      },
+      {
+        "edition": "BOOK|1909|Personae",
+        "source": "https://www.gutenberg.org/cache/epub/41162/pg41162-images.html",
+        "label": "Elkin Mathews 1909년판 실제 디지털 본문",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "FILM|2023|퍼펙트 데이즈",
+        "source": "https://www.criterion.com/films/34274-perfect-days",
+        "label": "Criterion 감독 승인 판본",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2023|퍼펙트 데이즈",
+        "source": "https://www.criterion.com/films/34274-perfect-days",
+        "label": "Criterion 감독 승인 판본",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2023|퍼펙트 데이즈",
+        "source": "https://www.criterion.com/films/34274-perfect-days",
+        "label": "Criterion 감독 승인 판본",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "1c3fc0b78e8e44b7",
+    "source": "BOOK|2022|하녀",
+    "sourceId": "openlibrary:/works/OL27729743W",
+    "sourceCreator": "프리다 맥파든",
+    "mode": "story",
+    "target": "FILM|2016|아가씨",
+    "targetId": "catalog:film:아가씨:2016",
+    "targetCreator": "박찬욱",
+    "reason": "〈하녀〉에서 밀리는 새 출발을 위해 윈체스터가의 가정부가 되어 자신의 과거를 숨긴 채 일하다 집안의 위험한 비밀을 알게 된다. 〈아가씨〉에서도 숙희가 히데코의 저택에 자신의 진짜 목적을 감추고 하녀로 들어갔다가 두 사람 사이의 감정이 예상과 다른 국면을 만든다. 저택의 고용 관계가 처음 숨긴 의도와 예상하지 못한 주인의 사정 때문에 뒤집히는 전개다.",
+    "sources": [
+      {
+        "edition": "BOOK|2022|하녀",
+        "source": "https://bookouture.com/books/2616/",
+        "label": "Bookouture 원작 초판 출판사 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2016|아가씨",
+        "source": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20144444",
+        "label": "KOFIC 공식 영화 등록 배급자료",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "2962ffb4b56be9bd",
+    "source": "MANGA|1982|바람계곡의 나우시카",
+    "sourceId": "anilist:30651",
+    "sourceCreator": "미야자키 하야오",
+    "mode": "story",
+    "target": "ANIME|1997|모노노케 히메",
+    "targetId": "anilist:164",
+    "targetCreator": "미야자키 하야오",
+    "reason": "원작 만화 〈바람계곡의 나우시카〉 2권에서 나우시카는 거대 곤충 오무와 교감하면서 천연자원을 두고 싸우는 제국들 사이에 평화를 만들려 하지만 숲에 대한 경고를 받는다. 〈모노노케 히메〉에서는 저주를 치료하러 떠난 아시타카가 제철 마을과 숲의 생명을 지키려는 산 사이의 분쟁에 들어선다. 자원과 자연 생명을 둘러싼 대립에 주인공이 직접 들어가면서 여행의 목적이 갈등의 한가운데로 확장된다.",
+    "sources": [
+      {
+        "edition": "MANGA|1982|바람계곡의 나우시카",
+        "source": "https://www.viz.com/manga-books/manga/nausicaa-of-the-valley-of-the-wind-volume-2-0/product/177",
+        "label": "VIZ 원작 만화 2권 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|1997|모노노케 히메",
+        "source": "https://gkids.com/films/princess-mononoke/",
+        "label": "GKIDS 공식 애니 배급 소개",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "276450a35bfec6ff",
+    "source": "MANGA|2003|데스노트",
+    "sourceId": "anilist:30021",
+    "sourceCreator": "오바 쓰구미·오바타 다케시",
+    "mode": "story",
+    "target": "BOOK|1866|죄와 벌",
+    "targetId": "catalog:book:죄와벌:series",
+    "targetCreator": "표도르 도스토옙스키",
+    "reason": "〈데스노트〉 원작에서 라이트는 악을 없애려 죽음의 노트를 사용하기 시작하지만, 잇따른 범행으로 탐정 L의 추적을 받는다. 〈죄와 벌〉의 라스콜니코프도 더 높은 목적이면 도덕을 넘어설 수 있다고 여기며 살인을 저지른 뒤 경찰 수사관의 추궁과 죄책감에 직면한다. 자신에게 타인의 생사를 결정할 우월한 권한이 있다고 믿는 인물들이 수사를 받게 되는 이야기지만 후자의 갈등에는 자신의 양심이 작동한다.",
+    "sources": [
+      {
+        "edition": "MANGA|2003|데스노트",
+        "source": "https://www.viz.com/manga-books/death-note-digital-bundle-full-series/bundle/5182",
+        "label": "VIZ 원작 만화 전권 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1866|죄와 벌",
+        "source": "https://www.penguinrandomhouse.com/books/286337/crime-and-punishment-by-fyodor-dostoyevsky-translated-with-an-introduction-and-notes-by-david-mcduff-cover-illustrated-by-coralie-bickford-smith/9780241347683/",
+        "label": "Penguin Classics 원작 출판사 작품소개",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "378eb51c74edf88d",
+    "source": "ANIME|2024|지. -지구의 운동에 대하여-",
+    "sourceId": "tmdb:tv:204635",
+    "sourceCreator": "시미즈 켄이치",
+    "mode": "story",
+    "target": "BOOK|1961|솔라리스",
+    "targetId": "catalog:book:솔라리스:series",
+    "targetCreator": "스타니스와프 렘",
+    "reason": "함께 볼 지점 · 새로운 사실이나 관찰 앞에서 기존의 믿음을 다시 검토한다\n〈지. -지구의 운동에 대하여-〉 천문학에 마음이 가면서도 신학 전공을 선언한 라파우가, 금지된 우주 가설 때문에 옥에 갇혔던 학자 후베르트를 만난다.\n〈솔라리스〉 심리학자 켈빈은 낯선 바다를 연구하는 솔라리스의 우주 정거장에 도착한다. 그곳의 이상한 현상은 연구자들이 알고 있던 설명 방식에 새로운 의문을 제기한다.",
+    "sources": [
+      {
+        "edition": "ANIME|2024|지. -지구의 운동에 대하여-",
+        "source": "https://www.anime-chi.jp/story/detail.php?id=1",
+        "label": "2024년 TV판 공식 · 1화",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1961|솔라리스",
+        "source": "https://www.lem.pl/en/works/novels/solaris",
+        "label": "스타니스와프 렘 공식 작품 해설",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "54edbc462035aed0",
+    "source": "FILM|2020|향수: 파리의 조향사",
+    "sourceId": "tmdb:movie:658905",
+    "sourceCreator": "Grégory Magne",
+    "mode": "story",
+    "target": "BOOK|2021|클라라와 태양",
+    "targetId": "fallback:book:klara-and-the-sun",
+    "targetCreator": "가즈오 이시구로",
+    "reason": "함께 볼 지점 · 혼자 지내던 인물이 새로운 역할이나 사람을 만나 생활에 변화가 생긴다\n〈클라라와 태양〉 매장에서 사람들을 유심히 관찰하던 인공 친구 클라라는 병약한 소녀의 동반자로 구매되면서 관찰하는 존재에서 누군가의 일상에 참여하는 존재가 된다.\n〈향수: 파리의 조향사〉 완벽주의적 조향사 앤은 요구를 무조건 따르지 않는 운전기사와 만나면서 그를 자신의 생활에 조금씩 받아들인다.",
+    "sources": [
+      {
+        "edition": "BOOK|2021|클라라와 태양",
+        "source": "https://global.penguinrandomhouse.com/announcements/our-41-nytbr-notable-books-of-2021-2/",
+        "label": "출판사 원작 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2020|향수: 파리의 조향사",
+        "source": "https://icarusfilms.com/di-perfum",
+        "label": "Icarus Films 공식 배급 소개",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "40999b8972bf6ad7",
+    "source": "BOOK|1818|프랑켄슈타인",
+    "sourceId": "openlibrary:/works/OL26860869W",
+    "sourceCreator": "메리 셸리",
+    "mode": "mood",
+    "target": "ANIME|2021|오드 택시",
+    "targetId": "tmdb:tv:116727",
+    "targetCreator": "키노시타 바쿠",
+    "reason": "다른 사람 곁에 있어도 모두와 연결되어 있는 것은 아니라는 쓸쓸함입니다. 〈오드 택시〉: 하루 종일 사람을 태우지만 가족도 가까운 사람도 거의 없는 운전사의 일상에서 도시적 고독이 느껴진다. 〈프랑켄슈타인〉: 인간과 친해지고 싶다는 피조물의 말을 눈먼 노인은 들어 주지만, 빅터에게는 외면당한다. 받아들여지지 못한다는 외로움이 선명하다.",
+    "sources": [
+      {
+        "edition": "ANIME|2021|오드 택시",
+        "source": "https://www.crunchyroll.com/id/news/guides/2021/4/24/oddtaxi-crunchyroll-spring-2021-spotlight",
+        "label": "공식 스트리밍 배급사 소개",
+        "kind": "inference"
+      },
+      {
+        "edition": "BOOK|1818|프랑켄슈타인",
+        "source": "https://www.gutenberg.org/cache/epub/41445/pg41445-images.html",
+        "label": "Project Gutenberg 원문",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "ce2b9a8f749283a0",
+    "source": "ANIME|1995|신세기 에반게리온",
+    "sourceId": "catalog:anime:신세기에반게리온:1995",
+    "sourceCreator": "안노 히데아키",
+    "mode": "mood",
+    "target": "FILM|2003|로스트 인 트랜슬레이션",
+    "targetId": "tmdb:movie:153",
+    "targetCreator": "소피아 코폴라",
+    "reason": "〈신세기 에반게리온〉 4화에서 전투에 지친 신지는 거처를 떠나 도쿄-3을 헤매다가 켄스케를 만난다. 〈로스트 인 트랜슬레이션〉에서는 도쿄 호텔에서 잠 못 드는 밥과 샬럿이 밤의 바에서 마주친다. 혼자 도시에 떠 있다가 잠시 타인과 마주하는 순간의 고독과 미묘한 안도감을, 소년의 도피와 낯선 여행자의 밤으로 다르게 느껴 볼 수 있다.",
+    "sources": [
+      {
+        "edition": "ANIME|1995|신세기 에반게리온",
+        "source": "https://play.google.com/store/tv/show/NEON_GENESIS_EVANGELION?cdid=tvseason-yZO942nO5PE.P&gdid=tvepisode-mJenGZhHQnY.P&hl=en_GB&id=NIx85FAbFr4.P",
+        "label": "정식 유통 4화",
+        "facet": "mood",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2003|로스트 인 트랜슬레이션",
+        "source": "https://www.focusfeatures.com/lost_in_translation",
+        "label": "Focus Features 공식 작품 안내",
+        "facet": "mood",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|1995|신세기 에반게리온",
+        "source": "https://tv.apple.com/us/show/neon-genesis-evangelion/umc.cmc.1n6zcjgaq5uqg6vff21l0hvno?at=1001l3duQ&ct=PC&itscg=30200&itsct=plexinc&mttnsubad=umc.cmc.1n6zcjgaq5uqg6vff21l0hvno",
+        "label": "정식 유통 4화",
+        "facet": "mood",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "a2db9bef00239c17",
+    "source": "MANGA|2007|잘 자, 푼푼",
+    "sourceId": "anilist:34632",
+    "sourceCreator": "아사노 이니오",
+    "mode": "mood",
+    "target": "FILM|2001|릴리 슈슈의 모든 것",
+    "targetId": "tmdb:movie:16664",
+    "targetCreator": "이와이 슌지",
+    "reason": "《잘 자, 푼푼》에서 귀여운 새 모양의 소년이 짝사랑과 학교생활을 겪는 평범한 성장담처럼 보이다 절망으로 가라앉는 과정은 《릴리 슈슈의 모든 것》에서 유이치가 아름다운 가수의 음악과 채팅방을 위안으로 삼지만 현실의 괴롭힘에 눌리는 과정과 닮았다. 청춘의 순수한 기대를 잠깐 품게 한 뒤 그것이 피난처조차 되기 어렵다는 상실감이 선명하게 남는다.",
+    "sources": [
+      {
+        "edition": "MANGA|2007|잘 자, 푼푼",
+        "source": "https://www.viz.com/blog/posts/a-story-about-falling-down",
+        "label": "VIZ 편집부 원작 만화 해설",
+        "facet": "mood",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2001|릴리 슈슈의 모든 것",
+        "source": "https://www.filmmovementplus.com/packages/all-about-lily-chou-chou/videos/all-about-lily-chou-chou",
+        "label": "Film Movement 공식 배급 소개",
+        "facet": "mood",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "8d44a5bf724b5ec6",
+    "source": "FILM|2014|From the Sky",
+    "sourceId": "tmdb:movie:438177",
+    "sourceCreator": "Ian Ebright",
+    "mode": "mood",
+    "target": "ANIME|1978|미래소년 코난",
+    "targetId": "anilist:302",
+    "targetCreator": "미야자키 하야오",
+    "reason": "다른 사람을 지켜야 한다는 애정이 위협 앞에서 불안과 절박함으로 바뀝니다. 〈From the Sky〉: 평화를 바라는 아버지와 고통받는 아들이 계속 이동하며 생활해야 하는 상황에 불안과 연민을 느낄 수 있다. 〈미래소년 코난〉: 처음으로 만난 또래를 지킬 수 있을지 몰라 서두르는 마음에서 두려움과 용기가 함께 느껴진다.",
+    "sources": [
+      {
+        "edition": "FILM|2014|From the Sky",
+        "source": "https://vimeo.com/74548784",
+        "label": "감독 Ian Ebright 공개 공식 예고편",
+        "kind": "inference"
+      },
+      {
+        "edition": "ANIME|1978|미래소년 코난",
+        "source": "https://gkids.com/series/future-boy-conan/",
+        "label": "GKIDS · 미야자키 하야오 TV 시리즈, 회차별 줄거리",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "c80987f9a3b34b1c",
+    "source": "FILM|1972|솔라리스",
+    "sourceId": "tmdb:movie:593",
+    "sourceCreator": "안드레이 타르콥스키",
+    "mode": "mood",
+    "target": "BOOK|1987|빌러비드",
+    "targetId": "catalog:book:빌러비드:series",
+    "targetCreator": "토니 모리슨",
+    "reason": "《솔라리스》의 우주 정거장에 죽은 아내 하리가 현현하듯, 《빌러비드》에서는 죽은 딸을 떠올리게 하는 여인이 세서만 알던 과거를 알고 나타난다. 그리웠던 존재가 돌아오는 일이 안도보다 더 아픈 죄책감과 용서받고 싶은 마음을 되살리는 애도의 분위기를 두 작품이 공유한다.",
+    "sources": [
+      {
+        "edition": "FILM|1972|솔라리스",
+        "source": "https://www.criterion.com/current/posts/239-solaris-inner-space",
+        "label": "Criterion 정식 배급판 수록 해설",
+        "facet": "mood",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1987|빌러비드",
+        "source": "https://www.penguinrandomhouse.com/books/117647/beloved-by-toni-morrison/readers-guide",
+        "label": "Penguin Random House 독서 가이드",
+        "facet": "mood",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "7a115aabebb82292",
+    "source": "ANIME|2009|레드라인",
+    "sourceId": "anilist:6675",
+    "sourceCreator": "코이케 타케시",
+    "mode": "mood",
+    "target": "MANGA|1990|슬램덩크",
+    "targetId": "catalog:manga:슬램덩크:series",
+    "targetCreator": "이노우에 다케히코",
+    "reason": "동료와 함께 기술을 시험하는 순간, 혼자서는 느끼기 어려운 경기의 활기가 생깁니다. 〈슬램덩크〉: 아직 미숙한 하나미치가 교체 선수로 경기장에 들어와 존재감을 발휘할 때의 짜릿한 활기가 있다. 〈레드라인〉: 무장한 경쟁자보다 빨리 달리려는 JP의 고집이 위험한 경기의 긴장과 속도의 쾌감을 동시에 만든다.",
+    "sources": [
+      {
+        "edition": "MANGA|1990|슬램덩크",
+        "source": "https://www.viz.com/manga-books/manga/slam-dunk-volume-5/product/1649",
+        "label": "VIZ 원작 만화 출판사 안내",
+        "kind": "inference"
+      },
+      {
+        "edition": "ANIME|2009|레드라인",
+        "source": "https://madhouse.co.jp/english/works/movie_redline/",
+        "label": "MADHOUSE · 제작사 / 카탈로그 2009 영화제판, 일본 극장 2010",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "13abcfa11bca08be",
+    "source": "BOOK|1949|1984",
+    "sourceId": "catalog:book:1984:1949",
+    "sourceCreator": "조지 오웰",
+    "mode": "idea",
+    "target": "MANGA|2011|Ghost in the shell. Stand alone complex",
+    "targetId": "googlebooks:00bqygAACAAJ",
+    "targetCreator": "Yu Kinutani",
+    "reason": "비교해서 읽을 지점 · 권위가 승인한 설명과 불편한 증거를 직접 검토할 책임\n〈1984〉 권력이 과거의 기록을 현재의 판단에 맞춰 고칠 수 있을 때 개인이 경험한 사실과 기억을 지킬 권리는 어떻게 보장해야 할까?\n〈Ghost in the shell. Stand alone complex〉 정보망에 퍼진 단서를 통해 범죄를 추적할 때 같은 정보망 자체가 사건의 진실을 조작할 가능성에 어떻게 대응할까?",
+    "sources": [
+      {
+        "edition": "BOOK|1949|1984",
+        "source": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/books-by-orwell/nineteen-eighty-four/",
+        "label": "The Orwell Foundation 공식 작품 소개",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "MANGA|2011|Ghost in the shell. Stand alone complex",
+        "source": "https://kodansha.us/series/ghost-in-the-shell-stand-alone-complex/volume-1/",
+        "label": "공식 출판사·배급사 작품 안내",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "d8120451a732957d",
+    "source": "ANIME|1988|은하영웅전설",
+    "sourceId": "tmdb:tv:27660",
+    "sourceCreator": "이시구로 노보루",
+    "mode": "idea",
+    "target": "ANIME|2024|지. -지구의 운동에 대하여-",
+    "targetId": "tmdb:tv:204635",
+    "targetCreator": "시미즈 켄이치",
+    "reason": "《은하영웅전설》 본전 1화에서 동맹군의 승리를 확신하는 다수와 달리 얀은 상대 지휘관의 의도를 읽어낸다. 《지. -지구의 운동에 대하여-》 3화에서 라파우는 지동설을 포기하면 처벌받지 않는다는 제안을 법정에서 받는다. 군 지휘관이 통념을 벗어난 판단을 내리는 상황과 제도가 진실이라고 정한 믿음에 청소년이 이의를 제기하는 상황을 나란히 보며 권위나 다수 의견이 진실을 결정하는지를 묻는다.",
+    "sources": [
+      {
+        "edition": "ANIME|1988|은하영웅전설",
+        "source": "https://www.ginei.jp/story1.php",
+        "label": "이시구로판 OVA 본전 제1화 공식 소개",
+        "facet": "idea",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2024|지. -지구의 운동에 대하여-",
+        "source": "https://www.anime-chi.jp/story/detail.php?id=3",
+        "label": "2024년 TV 애니 공식 제3화",
+        "facet": "idea",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "b253b35e7384c94b",
+    "source": "FILM|2000|메멘토",
+    "sourceId": "tmdb:movie:77",
+    "sourceCreator": "크리스토퍼 놀런",
+    "mode": "idea",
+    "target": "BOOK|1949|1984",
+    "targetId": "catalog:book:1984:series",
+    "targetCreator": "조지 오웰",
+    "reason": "《메멘토》에서 레너드는 새로운 기억을 보존할 수 없어 메모, 사진, 문신으로 과거의 복수 목표를 이어 간다. 《1984》에서 윈스턴은 당이 원하는 현재에 맞춰 과거 신문 기록을 수정하는 일을 한다. 전자는 개인의 기억이 사라졌을 때 기록에 의지한다면, 후자는 권력이 그 기록 자체를 바꿀 수 있다는 사실을 통해 기록이 진실을 보증할 수 있는지를 묻는다.",
+    "sources": [
+      {
+        "edition": "FILM|2000|메멘토",
+        "source": "https://tv.apple.com/us/movie/memento/umc.cmc.331ztpz088uyhmqcxvkh0d9uy",
+        "label": "Apple TV 2000년 Christopher Nolan 영화 정식 소개",
+        "facet": "idea",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1949|1984",
+        "source": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/books-by-orwell/nineteen-eighty-four/",
+        "label": "Orwell Foundation 1949년 소설 소개",
+        "facet": "idea",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "165ea6b98ef4f45d",
+    "source": "FILM|2014|위플래쉬",
+    "sourceId": "tmdb:movie:244786",
+    "sourceCreator": "데이미언 셔젤",
+    "mode": "idea",
+    "target": "ANIME|1995|신세기 에반게리온",
+    "targetId": "catalog:anime:신세기에반게리온:1995",
+    "targetCreator": "안노 히데아키",
+    "reason": "《위플래쉬》의 앤드루는 최고의 드러머가 되기 위해 플레처의 가혹한 지도 아래 자신의 정신적 한계까지 밀려난다. 《신세기 에반게리온》에서 신지는 아버지 겐도에게 전투 임무를 맡으라는 요구를 받고 감당하기 벅차 한다. 한쪽은 스스로 세운 목표, 다른 쪽은 어른이 부여한 목표지만, 성과나 집단의 필요가 젊은 사람의 부담을 정당화하는 한계를 묻는다.",
+    "sources": [
+      {
+        "edition": "FILM|2014|위플래쉬",
+        "source": "https://www.sonypictures.com/movies/whiplash",
+        "label": "Sony Pictures 2014년 영화 공식 소개",
+        "facet": "idea",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|1995|신세기 에반게리온",
+        "source": "https://tv.apple.com/kr/episode/angel-attack/umc.cmc.3ntv18j5j8bv63h646clq1sx1?l=en&showId=umc.cmc.1n6zcjgaq5uqg6vff21l0hvno",
+        "label": "Apple TV 1995년 khara/Project Eva 정식 1화",
+        "facet": "idea",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "e74cdedb9d865e4e",
+    "source": "MANGA|1982|아키라",
+    "sourceId": "anilist:30664",
+    "sourceCreator": "오토모 가쓰히로",
+    "mode": "idea",
+    "target": "ANIME|1978|미래소년 코난",
+    "targetId": "anilist:302",
+    "targetCreator": "미야자키 하야오",
+    "reason": "여럿의 안전을 보장한다는 약속으로 한 사람의 행동을 어디까지 제한할 수 있을까요? 〈아키라〉: 도시를 지키겠다는 조직이 위험을 막기 위해 한 소년을 통제해도 될까? 〈미래소년 코난〉: 무너진 문명을 재건한다는 목표가 한 사람을 붙잡아 이용하는 일을 정당화할까?",
+    "sources": [
+      {
+        "edition": "MANGA|1982|아키라",
+        "source": "https://kodansha.us/series/akira/volume-1/",
+        "label": "고단샤 · 만화 1권 줄거리",
+        "kind": "inference"
+      },
+      {
+        "edition": "ANIME|1978|미래소년 코난",
+        "source": "https://gkids.com/series/future-boy-conan/",
+        "label": "GKIDS · 미야자키 하야오 TV 시리즈, 회차별 줄거리",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "5ec5e260c306acc7",
+    "source": "BOOK|1995|눈먼 자들의 도시",
+    "sourceId": "googlebooks:5iHEAwAAQBAJ",
+    "sourceCreator": "주제 사라마구",
+    "mode": "idea",
+    "target": "FILM|2006|칠드런 오브 맨",
+    "targetId": "catalog:film:칠드런오브맨:2006",
+    "targetCreator": "알폰소 쿠아론",
+    "reason": "비교해서 읽을 지점 · 위기에 처한 자기 자신을 보호할 일과 타인과의 신뢰·돌봄\n〈칠드런 오브 맨〉 사회가 무너져 가는 상황에서 자신의 안전보다 다른 사람의 생존과 미래를 우선할 수 있는가?\n〈눈먼 자들의 도시〉 다른 사람들이 자신의 힘으로 상황을 확인하기 어려워졌을 때, 여전히 상황을 볼 수 있는 사람은 어디까지 타인을 돌볼 책임을 지는가?",
+    "sources": [
+      {
+        "edition": "FILM|2006|칠드런 오브 맨",
+        "source": "https://www.universalpicturesathome.com/movies/children-of-men",
+        "label": "Universal 공식 배급 소개",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "BOOK|1995|눈먼 자들의 도시",
+        "source": "https://www.josesaramago.org/en/book/blindness-essay/",
+        "label": "José Saramago 재단 공식 작품 해설·작가 발언",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "93c015b586a0dd98",
+    "source": "FILM|1994|쇼생크 탈출",
+    "sourceId": "tmdb:movie:278",
+    "sourceCreator": "프랭크 다라본트",
+    "mode": "visual",
+    "target": "FILM|2004|이터널 선샤인",
+    "targetId": "fallback:film:eternal-sunshine",
+    "targetCreator": "미셸 공드리",
+    "reason": "어둠 속에서 무엇을 볼 수 있는지 작은 빛 하나가 정한다. 앤디의 손전등은 몸과 함께 흔들려 좁은 하수관을 조금씩 드러낸다. 조엘의 기억에서는 빛이 배우가 아닌 카메라에 붙어, 그 순간 떠올리는 부분만 관객 앞에 남긴다.\n〈쇼생크 탈출〉 하수관 안에서 앤디가 카메라를 향해 기어온다. 손전등으로 관 안을 비추고 몸을 움직일 때 얼굴에도 빛이 움직이게 했다.\n〈이터널 선샤인〉 조엘이 기억 속을 헤매는 추격에서 가까운 숏은 카메라 위 작은 클립 조명 하나로 비췄다. 넓은 숏에서는 같은 효과를 내는 파 라이트를 썼다.",
+    "sources": [
+      {
+        "edition": "FILM|1994|쇼생크 탈출",
+        "source": "https://www.dga.org/craft/dgaq/issues/1304-fall-2013/shot-to-remember-shawshank-redemption",
+        "label": "Frank Darabont 감독, DGA",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2004|이터널 선샤인",
+        "source": "https://theasc.com/article/forget-me-not-eternal-sunshine-of-the-spotless-mind/",
+        "label": "Ellen Kuras 촬영감독, American Cinematographer",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "83e57590a8d34f8e",
+    "source": "FILM|2014|위플래쉬",
+    "sourceId": "tmdb:movie:244786",
+    "sourceCreator": "데이미언 셔젤",
+    "mode": "visual",
+    "target": "TV|2010|피아니스트",
+    "targetId": "tmdb:tv:256839",
+    "targetCreator": "문준하",
+    "reason": "연주를 둘러싼 장면에서 얼굴로 시선을 모으는 방식은 다르다. 피아니스트는 가까운 얼굴 뒤 빛을 초점 밖의 빛망울로 처리해 배경을 읽지 않게 한다. 위플래쉬는 연주 중 얼굴의 빛을 점차 강하게 보정하고 마지막 눈 사이를 컷으로 잇는다.\n〈위플래쉬〉 연주 피날레에서 앤드루 얼굴 부분의 빛을 후반 색보정으로 점차 강화하고, 마지막에는 두 사람의 눈을 각각 클로즈업으로 연결했다.\n〈피아니스트〉 인사의 얼굴을 가까이 잡고, 뒤의 노란 조명은 동그란 빛망울로 흐린다. 화면에서 먼저 읽히는 것은 주변의 불빛이 아니라 눈가와 입매다.",
+    "sources": [
+      {
+        "edition": "FILM|2014|위플래쉬",
+        "source": "https://www.latimes.com/entertainment/envelope/la-et-mn-whiplash-scene-20141209-story.html",
+        "label": "감독 데이미언 셔젤·편집자 톰 크로스 등 제작진 인터뷰",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "TV|2010|피아니스트",
+        "source": "https://i.ytimg.com/vi/e3710zTO7f0/2.jpg",
+        "label": "KBS WORLD TV · 2010 단막극 공식 방송본 발췌",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "8aa9b273be005773",
+    "source": "MANGA|2020|카츠라 아키라",
+    "sourceId": "googlebooks:O5z6DwAAQBAJ",
+    "sourceCreator": "TORIYAMA Akira, KATSURA Masakazu",
+    "mode": "visual",
+    "target": "ANIME|2016|3학년 D반 유리가면",
+    "targetId": "tmdb:tv:68453",
+    "targetCreator": "마치다 미치오",
+    "reason": "같은 인물의 그리는 정도를 바꾸는 두 제작 사례다. 가쓰라가 한 단편에서 더 강한 데포르메를 의도한 것과, TV 애니메이션이 원작 등장인물의 외형을 3D 미니 캐릭터로 통째로 바꾼 방식을 비교한다.\n〈카츠라 아키라〉 합작 단편집 중 「さちえちゃんグー!!」에서 가쓰라 마사카즈는 토리야마 자신의 그림보다 더 강하게 데포르메하려 했다고 설명했다.\n〈3학년 D반 유리가면〉 마야, 아유미, 하야미 등 원작의 다섯 등장인물을 작게 과장한 3D 미니 캐릭터로 바꾸어 학교를 배경으로 등장시키는 스핀오프다.",
+    "sources": [
+      {
+        "edition": "MANGA|2020|카츠라 아키라",
+        "source": "https://news.livedoor.com/article/detail/27659753/",
+        "label": "가쓰라 마사카즈 작화 인터뷰 · Real Sound 전재",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2016|3학년 D반 유리가면",
+        "source": "https://miuchisuzue.com/news/announcements/3d_garakame/",
+        "label": "원작자 미우치 스즈에 공식 · 3ねんDぐみガラスの仮面",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "369c7ee750492e88",
+    "source": "FILM|2026|킴 노박의 현기증",
+    "sourceId": "tmdb:movie:1485975",
+    "sourceCreator": "Alexandre O. Philippe",
+    "mode": "visual",
+    "target": "FILM|1958|현기증",
+    "targetId": "catalog:film:현기증:1958",
+    "targetCreator": "앨프리드 히치콕",
+    "reason": "같은 회색 정장인데 1958년에는 여자를 다른 사람처럼 보이게 한다. 다큐에서는 배우가 그 옷을 돌아본다. 의상을 바라볼 권한이 누구에게 옮겨갔는지 비교해 보자.\n〈킴 노박의 현기증〉 기록 영상과 현재 노박의 회상을 엮으며, 매들린의 회색 정장과 불에 탄 촬영 대본처럼 손에 잡히는 물건으로 옛 영화에 다시 접근한다.\n〈현기증〉 꽃집의 다채로운 배경에 각이 선 회색 정장을 입은 매들린을 세운다. 나중에 같은 정장을 주디에게 입혀 관객에게 익숙한 실루엣을 다시 만든다.",
+    "sources": [
+      {
+        "edition": "FILM|2026|킴 노박의 현기증",
+        "source": "https://medianocheproductions.net/projects/kim_novaks_vertigo/",
+        "label": "Medianoche Productions · 필리프 감독 다큐 제작사",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|1958|현기증",
+        "source": "https://www.oscars.org/news/classic-costumes-vertigo",
+        "label": "미국영화예술과학아카데미 · 의상 컬렉션",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "5e42de000df631a5",
+    "source": "FILM|2017|공각기동대: 고스트 인 더 쉘",
+    "sourceId": "tmdb:movie:315837",
+    "sourceCreator": "루퍼트 샌더스",
+    "mode": "visual",
+    "target": "FILM|2017|블레이드 러너 2049",
+    "targetId": "tmdb:movie:335984",
+    "targetCreator": "드니 빌뇌브",
+    "reason": "도시 위에 거대한 사람 광고가 서 있다. 《공각기동대》는 여러 시점에서 촬영한 몸을 건물 사이에 놓고, 《블레이드 러너 2049》는 조이의 빛이 안개를 거쳐 K에게 닿는 거리로 광고의 크기를 체감시킨다.\n〈공각기동대: 고스트 인 더 쉘〉 80대 카메라로 배우를 여러 방향에서 동시에 찍어 입체 광고를 만들고 도시 전경에 배치했다.\n〈블레이드 러너 2049〉 조이 역 배우를 찍은 영상을 대형 비디오월에서 재생해 현장 안개와 K의 몸에 광고 빛이 실제로 번지게 했다.",
+    "sources": [
+      {
+        "edition": "FILM|2017|공각기동대: 고스트 인 더 쉘",
+        "source": "https://www.mpcvfx.com/en/filmography/ghost-shell-scarlett-johansson/",
+        "label": "MPC 시각효과팀",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2017|블레이드 러너 2049",
+        "source": "https://vfxblog.com/2017/10/24/more-joi-how-the-giant-blade-runner-2049-hologram-shot-was-pulled-off/",
+        "label": "시각효과 감독 John Nelson 인터뷰",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "5b1391ec4c3bf3d5",
+    "source": "FILM|2015|캐롤",
+    "sourceId": "tmdb:movie:258480",
+    "sourceCreator": "토드 헤인스",
+    "mode": "visual",
+    "target": "FILM|2014|매직 인 더 문라이트",
+    "targetId": "tmdb:movie:229297",
+    "targetCreator": "우디 앨런",
+    "reason": "두 촬영감독은 시대를 흉내 낼 의상보다 그 시대를 보던 사진가의 시선을 빌린다. 하나는 렌즈의 대비를 누그러뜨리고, 하나는 창유리를 인물과 관객 사이에 남긴다.\n〈매직 인 더 문라이트〉 다리우스 콘지는 자크 앙리 라르티그의 사진을 참고해 1970년대 시네마스코프 렌즈와 필름을 쓰고 대비를 낮춰 남프랑스의 햇빛을 부드럽게 했다.\n〈캐롤〉 에드 래크먼은 옛 엑타크롬의 색과 솔 라이터가 유리와 창문을 통과해 거리를 찍은 방식을 참고했다. 1950년대 화면을 투명한 쇼윈도처럼만 보이게 하지는 않았다.",
+    "sources": [
+      {
+        "edition": "FILM|2014|매직 인 더 문라이트",
+        "source": "https://emanuellevy.com/review/magic-in-the-moonlight-locations-and-visual-style/",
+        "label": "다리우스 콘지 촬영감독 · 작품 제작 해설",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2015|캐롤",
+        "source": "https://www.awardsdaily.com/2015/12/03/interview-edward-lachman-on-crafting-carol/",
+        "label": "Awards Daily · 에드 래크먼 촬영감독 인터뷰",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "5d1d9d73087319de",
+    "source": "FILM|2014|위플래쉬",
+    "sourceId": "tmdb:movie:244786",
+    "sourceCreator": "데이미언 셔젤",
+    "mode": "discovery",
+    "target": "MANGA|2017|[고화질] 미드나이트 불새",
+    "targetId": "googlebooks:6yo6DwAAQBAJ",
+    "targetCreator": "안철주",
+    "reason": "발견의 단서 (영상·작화·화면 구성) · 큰 투숏에서 좁은 얼굴 이미지로 내려오며 말을 대신하는 시선·표정의 시간에 집중한다. 만화는 아래 두 칸에서 남자의 눈이 열렸다 감기는 같은 사람의 변화를 지면에 한꺼번에 놓고, 위플래쉬는 두 음악가의 눈 사이를 번갈아 자르며 관객이 다음 컷의 반응을 기다리게 한다.\n〈위플래쉬〉 피날레에서 연주자와 지휘자가 주고받는 눈빛을 각각 가까운 쇼트로 잘라 이어 붙여, 마지막 신호 직전 두 사람의 반응을 차례로 보인다.\n〈[고화질] 미드나이트 불새〉 2017년 한국 전자책 13권 미리보기 PA8: 위쪽 큰 칸에는 포옹한 두 사람이 있고, 아래 왼쪽 작은 칸에는 여성과 놀라 눈을 뜬 남자의 반쪽 얼굴이 함께, 오른쪽 작은 칸에는 같은 남자가 눈을 감은 얼굴이 이어진다.",
+    "sources": [
+      {
+        "edition": "FILM|2014|위플래쉬",
+        "source": "https://www.latimes.com/entertainment/envelope/la-et-mn-whiplash-scene-20141209-story.html",
+        "label": "감독 데이미언 셔젤·편집자 톰 크로스 등 제작진 인터뷰",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "MANGA|2017|[고화질] 미드나이트 불새",
+        "source": "https://play.google.com/books/reader?id=6yo6DwAAQBAJ&hl=ko&pg=GBS.PA8",
+        "label": "울트라미디어 · Google Play 정식 13권 무료 미리보기",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "0406f3ff69e1a125",
+    "source": "FILM|2011|멜랑콜리아",
+    "sourceId": "tmdb:movie:62215",
+    "sourceCreator": "라스 폰 트리에",
+    "mode": "discovery",
+    "target": "ANIME|2016|PERSONA 3 THE MOVIE: #4 Winter of Rebirth",
+    "targetId": "anilist:21248",
+    "targetCreator": "타구치 토모히사",
+    "reason": "발견의 단서 (매체를 건너 잇는 구조) · 멸망이 통제할 수 없는 전제로 나타나면 행동의 의미를 생존 가능성만으로 판단하기 어려워진다. 유키 일행은 싸움을 계속할지 결정해야 하고 두 자매는 같은 재난 앞에서 서로 반대되는 정서를 보인다.\n〈PERSONA 3 THE MOVIE: #4 Winter of Rebirth〉 유키와 동료들은 친구였던 소년에게 피할 수 없는 멸망을 전해 듣고 새로운 결단을 내려야 한다.\n〈멜랑콜리아〉 행성 멜랑콜리아가 지구로 다가올수록 저스틴은 침착해지고 언니 클레어는 공포에 빠진다.",
+    "sources": [
+      {
+        "edition": "ANIME|2016|PERSONA 3 THE MOVIE: #4 Winter of Rebirth",
+        "source": "https://online.aniplex.co.jp/itemfNwelfCN.html",
+        "label": "Aniplex 극장판 공식 박스 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2016|PERSONA 3 THE MOVIE: #4 Winter of Rebirth",
+        "source": "https://online.aniplex.co.jp/itemfNwelfCN.html",
+        "label": "Aniplex 극장판 공식 박스 소개",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "FILM|2011|멜랑콜리아",
+        "source": "https://zentropa.dk/melancholia/",
+        "label": "Zentropa 제작사 공식 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2011|멜랑콜리아",
+        "source": "https://zentropa.dk/melancholia/",
+        "label": "Zentropa 제작사 공식 소개",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "e7c317f58308ac9b",
+    "source": "TV|2006|제인 에어",
+    "sourceId": "tmdb:tv:13851",
+    "sourceCreator": "수재나 화이트",
+    "mode": "discovery",
+    "target": "FILM|2013|스토커",
+    "targetId": "tmdb:movie:86825",
+    "targetCreator": "박찬욱",
+    "reason": "발견의 단서 (매체를 건너 잇는 구조) · 인디아에게 의심은 낯선 친척을 피할 이유인 동시에 그에게 마음이 기우는 이유다. 제인에게 감춰진 과거는 반대로, 이미 믿고 싶은 사람 앞에서 발을 멈출 이유가 된다. 비밀이 친밀함을 낳는 순간과 친밀함만으로 비밀을 넘길 수 없는 순간이 마주 선다.\n〈스토커〉 아버지가 죽은 뒤 함께 살게 된 찰리 삼촌에게 다른 속셈이 있다고 느끼는 인디아는 경계하는 만큼 그에게 끌린다.\n〈제인 에어〉 로체스터와 가까워진 제인은 그와 혼인하려면 그가 감춘 과거를 마주해야 한다. 서로 사랑하는지 확인하는 것만으로는 충분하지 않다.",
+    "sources": [
+      {
+        "edition": "FILM|2013|스토커",
+        "source": "https://www.searchlightpictures.com/stoker",
+        "label": "Searchlight 공식 배급 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2013|스토커",
+        "source": "https://www.searchlightpictures.com/stoker",
+        "label": "Searchlight 공식 배급 소개",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "TV|2006|제인 에어",
+        "source": "https://www.youtube.com/watch?v=c4Cftl0urUs",
+        "label": "BBC Playback 공식 2006년 영상 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "TV|2006|제인 에어",
+        "source": "https://www.youtube.com/watch?v=c4Cftl0urUs",
+        "label": "BBC Playback 공식 2006년 영상 소개",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "cf0f2ad0ecb8f8e5",
+    "source": "ANIME|1995|공각기동대",
+    "sourceId": "catalog:anime:공각기동대:1995",
+    "sourceCreator": "오시이 마모루",
+    "mode": "discovery",
+    "target": "MANGA|2003|플루토",
+    "targetId": "catalog:manga:플루토:series",
+    "targetCreator": "우라사와 나오키",
+    "reason": "발견의 단서 (사건 전개와 인물의 선택) · 〈공각기동대〉의 쿠사나기는 정체불명의 해커 인형사를 수사하다 상대 역시 자신에게 접근하고 있었음을 알아낸다. 〈플루토〉의 로봇 수사관 게지히트는 위대한 로봇들을 노린 사건을 조사하다 본인 역시 표적이라는 사실을 발견한다. 수사자가 사건 바깥의 관찰자에서 정체를 알 수 없는 상대의 직접적인 관심 대상으로 바뀌는 반전이 닮았다.",
+    "sources": [
+      {
+        "edition": "ANIME|1995|공각기동대",
+        "source": "https://productionig.com/contents/works_sp/16_/index.html",
+        "label": "Production I.G. 제작사 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "MANGA|2003|플루토",
+        "source": "https://www.viz.com/pluto-urasawa-x-tezuka",
+        "label": "VIZ 원작 만화 공식 소개",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "9f50627b5dafd068",
+    "source": "TV|2022|작은 아씨들",
+    "sourceId": "tmdb:tv:134675",
+    "sourceCreator": "김희원",
+    "mode": "discovery",
+    "target": "FILM|2014|그랜드 부다페스트 호텔",
+    "targetId": "tmdb:movie:120467",
+    "targetCreator": "웨스 앤더슨",
+    "reason": "발견의 단서 (영상·작화·화면 구성) · 그림을 세트에 들이는 두 방법이다. 한쪽은 산수화 자체를 벽에 다시 만들고, 다른 쪽은 루소의 화면을 참고해 사람이 걸어 들어갈 수 있는 실내 정원을 세웠다.\n〈작은 아씨들〉 재상·상아의 첫 거실에는 조선의 니금산수화를 다시 그려 인쇄하고 그 위에 채색하는 방식으로 옛 회화를 실내 벽면으로 옮겼다.\n〈그랜드 부다페스트 호텔〉 호텔의 팜 코트 세트는 루소 그림에서 조형의 실마리를 얻었다. 호텔 실내는 실제 백화점 안에 새로 지었다.",
+    "sources": [
+      {
+        "edition": "TV|2022|작은 아씨들",
+        "source": "https://www.artart.today/483/?bmode=view&idx=159516940",
+        "label": "류성희 미술감독의 세트 사진과 기록",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2014|그랜드 부다페스트 호텔",
+        "source": "https://www.dwell.com/article/behind-the-scenes-grand-budapest-hotel-65ab4652",
+        "label": "미술감독 애덤 스톡하우젠 세트 인터뷰",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "3fedb85a40d0b77d",
+    "source": "TV|2021|오징어 게임",
+    "sourceId": "tmdb:tv:93405",
+    "sourceCreator": "황동혁",
+    "mode": "discovery",
+    "target": "ANIME|2012|마법소녀 마도카☆마기카 [전편] 시작의 이야기",
+    "targetId": "tmdb:movie:152042",
+    "targetCreator": "신보 아키유키 · 미야모토 유키히로",
+    "reason": "발견의 단서 (매체를 건너 잇는 구조) · 매력적인 보상이 위험한 의무에 대한 동의를 이끌어내는 장치다. 마법소녀 제안은 대가를 충분히 알기 전에 주어지고 게임 참가자들은 첫 경기를 경험한 뒤에도 바깥의 곤경과 비교해야 한다.\n〈마법소녀 마도카☆마기카 [전편] 시작의 이야기〉 마도카와 사야카는 낯선 공간에 갇힌 뒤 소원을 들어주는 대가로 마법소녀가 되라는 제안을 받는다.\n〈오징어 게임〉 생활고의 기훈은 상금 때문에 게임에 들어가고 참가자들은 첫 경기 뒤 계속 참가할지 투표한다.",
+    "sources": [
+      {
+        "edition": "ANIME|2012|마법소녀 마도카☆마기카 [전편] 시작의 이야기",
+        "source": "https://www.wowow.co.jp/detail/105729",
+        "label": "WOWOW 방송 작품 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2012|마법소녀 마도카☆마기카 [전편] 시작의 이야기",
+        "source": "https://www.wowow.co.jp/detail/105729",
+        "label": "WOWOW 방송 작품 소개",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "TV|2021|오징어 게임",
+        "source": "https://www.netflix.com/title/81040344",
+        "label": "Netflix 1시즌 회차 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "TV|2021|오징어 게임",
+        "source": "https://www.netflix.com/title/81040344",
+        "label": "Netflix 1시즌 회차 소개",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  }
+]

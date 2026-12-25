@@ -1,0 +1,21 @@
+[WebServer] (node:37) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 10 tests using 2 workers
+
+(node:49) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:50) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 [desktop-chromium] › tests/e2e/taste-constellation.spec.mjs:332:1 › save, archive, delete, and undo keep the constellation in sync (10.9s)
+  ✓   2 [mobile-chromium] › tests/e2e/taste-constellation.spec.mjs:332:1 › save, archive, delete, and undo keep the constellation in sync (11.3s)
+  ✓   3 [desktop-chromium] › tests/e2e/taste-constellation.spec.mjs:404:1 › keyboard search and responsive layout remain usable (969ms)
+  ✓   4 [mobile-chromium] › tests/e2e/taste-constellation.spec.mjs:404:1 › keyboard search and responsive layout remain usable (1.4s)
+  ✓   5 [desktop-chromium] › tests/e2e/taste-constellation.spec.mjs:444:1 › primary screens meet WCAG A and AA without serious violations (5.1s)
+  ✓   6 [mobile-chromium] › tests/e2e/taste-constellation.spec.mjs:444:1 › primary screens meet WCAG A and AA without serious violations (4.9s)
+  ✓   7 [desktop-chromium] › tests/e2e/taste-constellation.spec.mjs:470:1 › visible cards, click, cross-media open and save carry the selected mode (2.0s)
+  ✓   8 [mobile-chromium] › tests/e2e/taste-constellation.spec.mjs:470:1 › visible cards, click, cross-media open and save carry the selected mode (2.5s)
+  ✓   9 [desktop-chromium] › tests/e2e/taste-constellation.spec.mjs:726:1 › verified film to recommended book survives save and reload without counting test traffic (2.1s)
+  ✓  10 [mobile-chromium] › tests/e2e/taste-constellation.spec.mjs:726:1 › verified film to recommended book survives save and reload without counting test traffic (2.8s)
+
+  10 passed (24.9s)

@@ -1,0 +1,437 @@
+{
+  "schema": "AD-three-mode-60-holdout/1",
+  "baselineCommit": "93568cda07cd1420fe210677db97833bc056e068",
+  "baselineServerSha": "fbc96d464a247c89e25f5181fc4428a72e93d21e7bc19b06b62a80f99d3f003b",
+  "order": "discovery-story-mood-idea-visual-deep",
+  "seed": "constellation-AD-preregister-20261225T1403-KST-93568cd",
+  "excludePriorYACSeedCount": 120,
+  "quotas": {
+    "BOOK": 6,
+    "FILM": 4,
+    "ANIME": 4,
+    "MANGA": 4,
+    "TV": 2
+  },
+  "plan": [
+    {
+      "id": "010baa2af3ccc503c2",
+      "seedIndex": 389,
+      "source": "BOOK|1994|The woman who fell from the sky",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "02b3a742db6b4c6e06",
+      "seedIndex": 171,
+      "source": "BOOK|2022|불완전 채식주의자",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "03750ded1e52e28349",
+      "seedIndex": 367,
+      "source": "BOOK|2020|페스트",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "04c777f133eeccd1f4",
+      "seedIndex": 378,
+      "source": "BOOK|1999|현대시학의두구도",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "0964d7e6b920a11e15",
+      "seedIndex": 386,
+      "source": "BOOK|1990|Sexual Personae",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "09cfd54891cb0bea79",
+      "seedIndex": 480,
+      "source": "BOOK|1886|이반 일리치의 죽음",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "012f936a8743c1975a",
+      "seedIndex": 182,
+      "source": "FILM|1962|사랑, 너의 이름은 슬픔",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "013888242056ac7644",
+      "seedIndex": 457,
+      "source": "FILM|2019|퍼펙트 데이트",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "0380826d2d92ec3bba",
+      "seedIndex": 262,
+      "source": "FILM|2011|U2: From the Sky Down",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "0561251ff0088b4716",
+      "seedIndex": 420,
+      "source": "FILM|2026|동물농장",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "08a55061eb7433bb7e",
+      "seedIndex": 362,
+      "source": "ANIME|1998|Kareshi Kanojo no Jijou",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "0e529cba4715e59b7a",
+      "seedIndex": 510,
+      "source": "ANIME|2009|레드라인",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "1035a3d1f69dd9f5ea",
+      "seedIndex": 197,
+      "source": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "154447341c0f9d969f",
+      "seedIndex": 473,
+      "source": "ANIME|2016|이 세상의 한구석에",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "06f3fb160831ffe3e0",
+      "seedIndex": 97,
+      "source": "MANGA|2000|NANA",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "0c995c1090918d2254",
+      "seedIndex": 525,
+      "source": "MANGA|1990|유유백서",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "0e90177a54a6e6601a",
+      "seedIndex": 496,
+      "source": "MANGA|1985|시티헌터",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "0fcbf95684be96f49e",
+      "seedIndex": 376,
+      "source": "MANGA|2015|From the Sky",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "04500ffb0dc2757ce0",
+      "seedIndex": 239,
+      "source": "TV|2009|인형의 집",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "1b8632782d9b031492",
+      "seedIndex": 429,
+      "source": "TV|2012|유리가면",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "02ede4e94178c66e08",
+      "seedIndex": 507,
+      "source": "BOOK|1890|도리언 그레이의 초상",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "0376e4369890ad679b",
+      "seedIndex": 475,
+      "source": "BOOK|1977|눈길",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "080a1ae3b1e2757b5d",
+      "seedIndex": 23,
+      "source": "BOOK|1919|데미안",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "08a619d0cb52b9f504",
+      "seedIndex": 136,
+      "source": "BOOK|2016|서민의 기생충 콘서트",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "09f4583bab30aa78ad",
+      "seedIndex": 303,
+      "source": "BOOK|2022|우리는 아름답게 어긋나지",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "0a0735d98234ebde56",
+      "seedIndex": 406,
+      "source": "BOOK|1987|Star Trek - Strangers From the Sky",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "00eec069d4b5077a11",
+      "seedIndex": 296,
+      "source": "FILM|2002|문라이트",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "025ecde026263c0254",
+      "seedIndex": 544,
+      "source": "FILM|2019|버닝",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "03eb5bd8988739f8e8",
+      "seedIndex": 487,
+      "source": "FILM|1994|쇼생크 탈출",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "08db313517438e0a71",
+      "seedIndex": 49,
+      "source": "FILM|2003|살인의 추억",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "019b250e7024758460",
+      "seedIndex": 71,
+      "source": "ANIME|2011|슈타인즈 게이트",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "04fcb5421448ca0deb",
+      "seedIndex": 453,
+      "source": "ANIME|2006|공각기동대 S.A.C. Solid State Society",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "08042889cd7ab9fcfd",
+      "seedIndex": 208,
+      "source": "ANIME|2011|강철의 연금술사: 미로스의 성스러운 별",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "092376dcb6f761351a",
+      "seedIndex": 72,
+      "source": "ANIME|2011|마법소녀 마도카 마기카",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "003c200049d3256fa4",
+      "seedIndex": 305,
+      "source": "MANGA|2020|카츠라 아키라",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "0fadb063cf26c4c9ac",
+      "seedIndex": 368,
+      "source": "MANGA|2011|Ghost in the shell. Stand alone complex",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "18e23106cd4a2c00ec",
+      "seedIndex": 273,
+      "source": "MANGA|2013|블루 자이언트",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "1f74dd23296865c945",
+      "seedIndex": 92,
+      "source": "MANGA|2007|잘 자, 푼푼",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "27425f8ececbd50efb",
+      "seedIndex": 433,
+      "source": "TV|2010|Him & Her",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "2cec56f280c878fe54",
+      "seedIndex": 243,
+      "source": "TV|2018|시크릿 마더",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "0039953416b842b801",
+      "seedIndex": 7,
+      "source": "BOOK|1987|노르웨이의 숲",
+      "mode": "deep",
+      "slot": 1
+    },
+    {
+      "id": "015636410b1b6f09f6",
+      "seedIndex": 28,
+      "source": "BOOK|1961|솔라리스",
+      "mode": "deep",
+      "slot": 1
+    },
+    {
+      "id": "01d14db3bf412be2c6",
+      "seedIndex": 250,
+      "source": "BOOK|2020|향수",
+      "mode": "deep",
+      "slot": 1
+    },
+    {
+      "id": "06d697fe0e54c2ada9",
+      "seedIndex": 388,
+      "source": "BOOK|2017|the sun and her flowers",
+      "mode": "deep",
+      "slot": 1
+    },
+    {
+      "id": "0a2ffca93ad79448c5",
+      "seedIndex": 137,
+      "source": "BOOK|2025|초록을 지닌 채 우리는",
+      "mode": "deep",
+      "slot": 1
+    },
+    {
+      "id": "0cf3eb95551d492e5e",
+      "seedIndex": 399,
+      "source": "BOOK|1991|페스트 ; 이방인",
+      "mode": "deep",
+      "slot": 1
+    },
+    {
+      "id": "000a91c1878c0c3b60",
+      "seedIndex": 415,
+      "source": "FILM|2014|From the Sky",
+      "mode": "deep",
+      "slot": 1
+    },
+    {
+      "id": "005bb60230aea6c513",
+      "seedIndex": 44,
+      "source": "FILM|2016|문라이트",
+      "mode": "deep",
+      "slot": 1
+    },
+    {
+      "id": "0304629274558e803b",
+      "seedIndex": 235,
+      "source": "FILM|2023|퍼펙트 데이즈",
+      "mode": "deep",
+      "slot": 1
+    },
+    {
+      "id": "041e999aa3775e2405",
+      "seedIndex": 511,
+      "source": "FILM|2006|리틀 미스 선샤인",
+      "mode": "deep",
+      "slot": 1
+    },
+    {
+      "id": "03137ea2913c815b39",
+      "seedIndex": 217,
+      "source": "ANIME|2014|캡틴 어스",
+      "mode": "deep",
+      "slot": 1
+    },
+    {
+      "id": "04927028aa9935275d",
+      "seedIndex": 201,
+      "source": "ANIME|2025|극장판 도라에몽: 진구의 그림이야기",
+      "mode": "deep",
+      "slot": 1
+    },
+    {
+      "id": "0d69717b35af35a4ae",
+      "seedIndex": 356,
+      "source": "ANIME|2011|치하야후루",
+      "mode": "deep",
+      "slot": 1
+    },
+    {
+      "id": "0dee8431e5a5b94453",
+      "seedIndex": 207,
+      "source": "ANIME|2020|극장판 도라에몽: 진구의 신공룡",
+      "mode": "deep",
+      "slot": 1
+    },
+    {
+      "id": "046f4f67f9745b19d7",
+      "seedIndex": 85,
+      "source": "MANGA|1988|기생수",
+      "mode": "deep",
+      "slot": 1
+    },
+    {
+      "id": "097ab3b6704f5c09bd",
+      "seedIndex": 98,
+      "source": "MANGA|1954|불새",
+      "mode": "deep",
+      "slot": 1
+    },
+    {
+      "id": "14770cdb20b1d4c3d0",
+      "seedIndex": 501,
+      "source": "MANGA|2007|3월의 라이온",
+      "mode": "deep",
+      "slot": 1
+    },
+    {
+      "id": "242675380724ec5bb2",
+      "seedIndex": 96,
+      "source": "MANGA|1990|슬램덩크",
+      "mode": "deep",
+      "slot": 1
+    },
+    {
+      "id": "0311299362bc6b594b",
+      "seedIndex": 265,
+      "source": "TV|2006|제인 에어",
+      "mode": "deep",
+      "slot": 1
+    },
+    {
+      "id": "09c87b138609f6859d",
+      "seedIndex": 238,
+      "source": "TV|2022|작은 아씨들",
+      "mode": "deep",
+      "slot": 1
+    }
+  ]
+}

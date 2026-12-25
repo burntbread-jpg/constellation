@@ -1,0 +1,443 @@
+[
+  {
+    "seedIndex": 11,
+    "source": "BOOK|1995|눈먼 자들의 도시",
+    "sourceId": "googlebooks:5iHEAwAAQBAJ",
+    "sourceCreator": "주제 사라마구",
+    "target": "BOOK|1954|파리대왕",
+    "targetId": "catalog:book:파리대왕:1954",
+    "targetCreator": "윌리엄 골딩",
+    "mode": "story",
+    "reason": "〈눈먼 자들의 도시〉에서는 격리소의 일부가 식량을 독점하자 시력을 잃지 않은 여성이 사람들을 이끌고 나선다. 〈파리대왕〉에서는 잭의 무리가 불을 피울 수 있는 피기의 안경을 훔치면서 피기는 볼 수 없게 되고 랠프의 질서 유지도 어려워진다. 생존에 필요한 물건을 빼앗는 선택이 공동체를 무너뜨리는 전개가 만난다.",
+    "sourceEvidence": {
+      "url": "https://www.josesaramago.org/en/book/blindness-essay/",
+      "label": "사라마구 재단",
+      "anchor": "L856: 격리소에서 범죄자들의 식량 독점, 목격자가 일곱 명 안내"
+    },
+    "targetEvidence": {
+      "url": "https://william-golding.co.uk/resources/piggys-glasses/",
+      "label": "William Golding 공식 원작 자료",
+      "anchor": "L28–30: 잭의 집단 안경 탈취, 피기 시력 상실과 랠프 지원 불가"
+    }
+  },
+  {
+    "seedIndex": 507,
+    "source": "BOOK|1890|도리언 그레이의 초상",
+    "sourceId": "catalog:book:도리언그레이의초상:series",
+    "sourceCreator": "오스카 와일드",
+    "target": "ANIME|2006|시간을 달리는 소녀",
+    "targetId": "tmdb:movie:14069",
+    "targetCreator": "호소다 마모루",
+    "mode": "story",
+    "reason": "〈도리언 그레이의 초상〉 1890년 계열에서는 도리언이 자신 대신 초상화가 늙기를 바라자 소망이 이루어지지만 악행의 흔적이 초상화에 축적된다. 〈시간을 달리는 소녀〉에서 마코토는 시간 도약으로 시험 결과나 고백을 되돌리다가 돌이킬 수 없는 미래를 막아야 한다. 시간을 거스르는 편의가 선택의 대가를 없애 주지 않는다는 사건 구조를 공유한다.",
+    "sourceEvidence": {
+      "url": "https://sibf.minumsa.com/book/%EB%8F%84%EB%A6%AC%EC%96%B8-%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%9D%98-%EC%B4%88%EC%83%81-1890/",
+      "label": "민음사 1890판 공식 소개",
+      "anchor": "L46,50–52: 초상화 대신 늙기를 바라는 소망 성취, 죄악의 흔적이 초상화에 축적"
+    },
+    "targetEvidence": {
+      "url": "https://gkids.com/films/the-girl-who-leapt-through-time/",
+      "label": "GKIDS 공식 배급 소개",
+      "anchor": "L9–11: 시간 되돌리기로 시험, 고백 등 수정, 돌이킬 수 없는 미래의 위험"
+    }
+  },
+  {
+    "seedIndex": 540,
+    "source": "BOOK|1884|허클베리 핀의 모험",
+    "sourceId": "catalog:book:허클베리핀의모험:series",
+    "sourceCreator": "마크 트웨인",
+    "target": "FILM|2006|칠드런 오브 맨",
+    "targetId": "tmdb:movie:9693",
+    "targetCreator": "알폰소 쿠아론",
+    "mode": "story",
+    "reason": "〈허클베리 핀의 모험〉에서 허크는 도망친 짐을 주인에게 알리는 편지를 써 놓고도 그를 버리지 않기로 결심해 편지를 찢는다. 〈칠드런 오브 맨〉에서 테오는 난민 키의 임신 사실을 알자 직접 Human Project로 데려가기로 결심하고 배에 이른다. 사회가 배척하는 사람을 보호하려는 선택이 위험한 동행을 이어 가게 만든다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/76/pg76-images.html",
+      "label": "Mark Twain 원문 Gutenberg",
+      "anchor": "제31장 L3326–3328: 짐의 소재를 알릴 편지를 찢는 결정"
+    },
+    "targetEvidence": {
+      "url": "https://s1.thcdn.com/design-assets/documents/arrowfilms/Children%20of%20Men.pdf#page=15",
+      "label": "Arrow Films 배급판 해설",
+      "anchor": "L189–195: 임신을 밝히는 키, 테오가 Human Project에 직접 데려가기로 결심, 보트 도착"
+    }
+  },
+  {
+    "seedIndex": 476,
+    "source": "BOOK|1945|동물농장",
+    "sourceId": "catalog:book:동물농장:series",
+    "sourceCreator": "조지 오웰",
+    "target": "FILM|1984|듄",
+    "targetId": "tmdb:movie:841",
+    "targetCreator": "데이비드 린치",
+    "mode": "story",
+    "reason": "〈동물농장〉에서 돼지들은 존스를 몰아내고 평등한 질서를 만들지만 법 위에 서며 기존 주인과 닮아 간다. 1984년 영화 〈듄〉에서는 황제와 하코넨의 음모로 아버지를 잃은 폴이 프레멘에 합류해 메시아로 인정받으며 지배자에 맞선다. 억압받는 집단의 저항에서 새로운 지도자가 부상하는 서사이되, 한쪽은 배신을, 다른 쪽은 해방의 가능성을 보여 준다.",
+    "sourceEvidence": {
+      "url": "https://www.orwellfoundation.com/wp-content/uploads/2021/01/EconomistFoundation_OYP_Creative-Conversations.pdf#page=9",
+      "label": "Orwell 재단 원작 교육 자료",
+      "anchor": "L139–140: 존스 축출, 동물주의 법과 평등 사회, 돼지의 권력 독점"
+    },
+    "targetEvidence": {
+      "url": "https://catalog.afi.com/Catalog/moviedetails/67647",
+      "label": "AFI 1984년 영화 카탈로그",
+      "anchor": "L1635–1641,1694–1712: 프레멘 해방 예언, 황제와 하코넨의 음모, 폴이 프레멘 합류"
+    }
+  },
+  {
+    "seedIndex": 481,
+    "source": "BOOK|1879|인형의 집",
+    "sourceId": "catalog:book:인형의집:series",
+    "sourceCreator": "헨리크 입센",
+    "target": "BOOK|1847|제인 에어",
+    "targetId": "catalog:book:제인에어:series",
+    "targetCreator": "샬럿 브론테",
+    "mode": "story",
+    "reason": "〈인형의 집〉에서 노라는 남편에게 금지당하더라도 자신을 이해하려 집을 떠나기로 결심한다. 〈제인 에어〉에서 제인은 결혼식에서 로체스터의 아내가 살아 있음을 알게 된 뒤 그의 정부로 사는 길을 거절하고 빈손으로 손필드를 떠난다. 관계에서 자신을 잃지 않기 위해 집이라는 안전한 장소를 버리는 선택이 새 삶의 계기가 된다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/2542/pg2542-images.html",
+      "label": "입센 희곡 원문",
+      "anchor": "Act III L3447–3460: 노라는 자기 자신을 이해하려 집을 떠나기로 결정"
+    },
+    "targetEvidence": {
+      "url": "https://www.penguinrandomhouse.com/books/18823/9780307455192/readers-guide",
+      "label": "PRH 출판사 원작 가이드",
+      "anchor": "L163,177–178: 로체스터 기존 아내의 존재, 정부로 살기 거부, 손필드 떠남"
+    }
+  },
+  {
+    "seedIndex": 524,
+    "source": "BOOK|1861|위대한 유산",
+    "sourceId": "catalog:book:위대한유산:series",
+    "sourceCreator": "찰스 디킨스",
+    "target": "BOOK|1847|제인 에어",
+    "targetId": "catalog:book:제인에어:series",
+    "targetCreator": "샬럿 브론테",
+    "mode": "story",
+    "reason": "〈위대한 유산〉의 핍은 자신을 신사로 만들어 준 사람이 미스 해비셤이 아니라 매그위치임을 알게 된다. 〈제인 에어〉의 제인은 가난한 교사로 살다가 자신이 유산의 상속인임을 알게 되고 새로 찾은 세 사촌과 재산을 나눈다. 뜻밖의 후원과 상속으로 신분이 바뀐 뒤, 그 돈이 누구와 연결되어 있으며 어떻게 사용되어야 하는지가 새롭게 드러난다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/1400/pg1400-images.html",
+      "label": "디킨스 원문 1867 인쇄판(1861년 원작)",
+      "anchor": "제39장 L4418–4424: 매그위치가 핍을 신사로 만들기 위해 재산을 마련했음을 밝힘; 제57장 L6341: 조의 간호"
+    },
+    "targetEvidence": {
+      "url": "https://www.penguinrandomhouse.com/books/18823/9780307455192/readers-guide",
+      "label": "PRH 출판사 원작 가이드",
+      "anchor": "L179: 제인이 친족 관계와 상속을 발견하고 세 사촌과 재산을 나눔"
+    }
+  },
+  {
+    "seedIndex": 290,
+    "source": "FILM|2010|오퍼레이션 엔드게임",
+    "sourceId": "tmdb:movie:41135",
+    "sourceCreator": "포아드 미카티",
+    "target": "BOOK|1995|눈먼 자들의 도시",
+    "targetId": "googlebooks:5iHEAwAAQBAJ",
+    "targetCreator": "주제 사라마구",
+    "mode": "story",
+    "reason": "〈오퍼레이션 엔드게임〉에서 상관이 죽고 지하 본부가 봉쇄되자 두 비밀조직 팀은 서로 제거하려 든다. 〈눈먼 자들의 도시〉에서는 전염병으로 격리시설에 갇힌 사람들 가운데 일부가 식량을 빼앗고 다른 이들을 지배한다. 밖으로 나갈 길이 막힌 사건 이후 같은 공간의 사람들이 서로를 더 위험하게 만드는 선택을 하는 이야기다.",
+    "sourceEvidence": {
+      "url": "https://www.starz.com/us/en/movies/operation-endgame-29766",
+      "label": "STARZ 공식 2010 영화 소개",
+      "anchor": "L39,110: 상관 사망, 지하 본부 봉쇄 후 두 조직의 서로 제거 시도"
+    },
+    "targetEvidence": {
+      "url": "https://www.josesaramago.org/en/book/blindness-essay/",
+      "label": "사라마구 재단",
+      "anchor": "L856–867: 격리소 갇힌 사람들, 범죄자들의 식량 독점; 시력을 잃지 않은 인물의 안내"
+    }
+  },
+  {
+    "seedIndex": 38,
+    "source": "FILM|1979|스토커",
+    "sourceId": "tmdb:movie:1398",
+    "sourceCreator": "안드레이 타르콥스키",
+    "target": "FILM|1972|솔라리스",
+    "targetId": "tmdb:movie:593",
+    "targetCreator": "안드레이 타르콥스키",
+    "mode": "story",
+    "reason": "〈스토커〉에서 교수는 소원을 실현한다는 방에 다다르자 오히려 그 힘이 잘못 쓰일 것을 걱정한다. 타르콥스키의 〈솔라리스〉에서는 켈빈이 정거장에서 다시 나타난 하리가 실재하는 아내가 아님을 알고도 곁에 붙잡아 두려 한다. 미지의 장소에서 열망이 현실에 영향을 미치는 순간, 그 힘을 거부하는 선택과 사랑하는 기억을 붙드는 선택이 서로 대조된다.",
+    "sourceEvidence": {
+      "url": "https://www.bfi.org.uk/features/andrei-tarkovsky-solaris-stalker",
+      "label": "BFI 영화 해설",
+      "anchor": "L97–103: 방 접근 후 작가와 교수 망설임, 방의 권력이 타인에게 악용될 것을 두려워한 교수"
+    },
+    "targetEvidence": {
+      "url": "https://www.criterion.com/current/posts/239",
+      "label": "Criterion 1972년 영화 해설",
+      "anchor": "L40–48: 켈빈이 하리가 실재하지 않음을 알고도 붙잡으려 함"
+    }
+  },
+  {
+    "seedIndex": 222,
+    "source": "FILM|1954|동물농장",
+    "sourceId": "tmdb:movie:11848",
+    "sourceCreator": "Joy Batchelor·John Halas",
+    "target": "BOOK|1995|눈먼 자들의 도시",
+    "targetId": "googlebooks:5iHEAwAAQBAJ",
+    "targetCreator": "주제 사라마구",
+    "mode": "story",
+    "reason": "1954년 애니메이션 〈동물농장〉에서 동물들이 존스를 몰아내고 공평한 세상을 만들려고 하지만 새로운 질서가 독재로 변한다. 〈눈먼 자들의 도시〉에서는 격리소에 갇힌 일부 범죄자들이 식량 배급을 독점하면서 나머지 환자들을 통제한다. 기존 질서가 사라졌을 때 권력을 쥔 이들이 다른 사람들의 생존조건을 좌우하게 되는 과정이 두 사건의 핵심이다.",
+    "sourceEvidence": {
+      "url": "https://www.bfi.org.uk/bfi-film-releases/animal-farm-4k-restoration",
+      "label": "BFI 1954년 극장판 복원 배급",
+      "anchor": "L17–26: 농장주 존스 축출, 평등 사회의 꿈이 독재로 변질"
+    },
+    "targetEvidence": {
+      "url": "https://www.josesaramago.org/en/book/blindness-essay/",
+      "label": "사라마구 재단",
+      "anchor": "L856–867: 격리소 갇힌 사람들, 범죄자들의 식량 독점; 시력을 잃지 않은 인물의 안내"
+    }
+  },
+  {
+    "seedIndex": 554,
+    "source": "FILM|1962|아라비아의 로렌스",
+    "sourceId": "tmdb:movie:947",
+    "sourceCreator": "데이비드 린",
+    "target": "ANIME|1997|모노노케 히메",
+    "targetId": "anilist:164",
+    "targetCreator": "미야자키 하야오",
+    "mode": "story",
+    "reason": "〈아라비아의 로렌스〉에서 아랍 반란에 파견된 로렌스는 사막에서 낙오된 사람을 구해 알리의 신뢰를 얻지만, 부족 사이 갈등으로 자신이 구했던 사람을 직접 처형하게 된다. 〈모노노케 히메〉의 아시타카는 저주의 원인을 찾아 떠나 숲을 지키는 산과 동맹을 맺고 에보시와 숲 사이의 갈등에 관여한다. 외부에서 들어온 주인공이 서로 적대하는 집단을 이해하고 그 사이의 관계에 책임을 져야 하는 사건 전개가 연결된다.",
+    "sourceEvidence": {
+      "url": "https://catalog.afi.com/Film/23993-LAWRENCE-OFARABIA",
+      "label": "AFI 1962년 영화 카탈로그",
+      "anchor": "L1150–1154: 실종자 구조로 알리 신뢰, 아랍 연합 붕괴 위험, 아랍 평의회에 도시 권한 양도"
+    },
+    "targetEvidence": {
+      "url": "https://www.bfi.org.uk/features/five-reasons-princess-mononoke-hayao-miyazaki-ghibli",
+      "label": "BFI 1997년 영화 해설",
+      "anchor": "L27–31,41–46: 저주를 받아 서쪽 간 아시타카가 숲의 산과 동맹, 에보시와 갈등의 양면성"
+    }
+  },
+  {
+    "seedIndex": 230,
+    "source": "ANIME|2017|블레이드 러너: 블랙 아웃 2022",
+    "sourceId": "tmdb:movie:475946",
+    "sourceCreator": "와타나베 신이치로",
+    "target": "ANIME|1995|공각기동대",
+    "targetId": "catalog:anime:공각기동대:1995",
+    "targetCreator": "오시이 마모루",
+    "mode": "story",
+    "reason": "〈블레이드 러너: 블랙 아웃 2022〉의 이기와 트릭시는 레플리컨트 박해를 피하려 등록 정보를 말소하는 계획에 참가한다. 1995년 〈공각기동대〉에서 인형사는 정보 수집 프로그램으로 만들어졌지만 자아를 얻은 뒤 이를 오류로 구분하는 공안 6과를 피해 쿠사나기에게 다가가 완전한 생명체가 되려 한다. 인공 존재가 자신을 관리하는 체제에서 탈출하기 위한 선택이 각 이야기의 사건을 이끈다.",
+    "sourceEvidence": {
+      "url": "https://mediag.bunka.go.jp/article/article-11898/",
+      "label": "일본 문화청 미디어예술 공식 작품 해설",
+      "anchor": "L24–25,56–64: 이기·트릭시가 레플리컨트 박해 속 등록 정보 말소를 위한 저항에 참여"
+    },
+    "targetEvidence": {
+      "url": "https://theghostintheshell.jp/en/series/ghostintheshell-innocence",
+      "label": "공각기동대 공식 1995년 작품 인형사 설명",
+      "anchor": "L84–86: 정보 수집 프로그램이 자아 형성, 공안 6과 추적을 벗어나 쿠사나기와 접촉"
+    }
+  },
+  {
+    "seedIndex": 84,
+    "source": "ANIME|1984|바람계곡의 나우시카",
+    "sourceId": "catalog:anime:바람계곡의나우시카:1984",
+    "sourceCreator": "미야자키 하야오",
+    "target": "ANIME|1997|모노노케 히메",
+    "targetId": "anilist:164",
+    "targetCreator": "미야자키 하야오",
+    "mode": "story",
+    "reason": "〈바람계곡의 나우시카〉에서 나우시카는 부해의 수수께끼를 연구하다 운송기 추락을 계기로 인간들의 분쟁에 얽히고, 두려움의 대상인 거대 곤충과 마음을 나누려 한다. 〈모노노케 히메〉에서 아시타카는 마을을 지키다 저주를 받고 그 원인을 찾으면서 숲의 산과 동맹을 맺는다. 마을을 보호하던 인물이 익숙한 적의 관점에서 벗어나 위협으로 여겨진 자연과의 관계를 새롭게 선택하는 전개다.",
+    "sourceEvidence": {
+      "url": "https://kinro.ntv.co.jp/article/detail/20260717",
+      "label": "니혼TV 1984년 노컷 방송 소개",
+      "anchor": "L56–63: 부해 수수께끼 조사, 운송기 추락 이후 분쟁, 곤충과 마음을 나눔"
+    },
+    "targetEvidence": {
+      "url": "https://www.bfi.org.uk/features/five-reasons-princess-mononoke-hayao-miyazaki-ghibli",
+      "label": "BFI 1997년 영화 해설",
+      "anchor": "L27–31,41–46: 마을을 보호하려다 저주받은 아시타카, 산과 동맹, 에보시의 철 생산 및 갈등"
+    }
+  },
+  {
+    "seedIndex": 199,
+    "source": "ANIME|2014|Kanojo ga Flag wo Oraretara",
+    "sourceId": "anilist:19685",
+    "sourceCreator": "와타나베 아유무",
+    "target": "ANIME|2011|슈타인즈 게이트",
+    "targetId": "catalog:anime:슈타인즈게이트:2011",
+    "targetCreator": "사토 타쿠야·하마사키 히로시",
+    "mode": "story",
+    "reason": "〈Kanojo ga Flag wo Oraretara〉 1화에서 소타는 사람의 운명 분기점을 조작하는 능력으로 통학 중 사고를 막고, 이를 눈치챈 나나미가 그의 비밀을 캐묻는다. 〈슈타인즈 게이트〉 13화에서는 오카베가 최악의 결말을 피하기 위해 타임리프를 반복하지만 같은 결과에 이른다. 예측하거나 바꿀 수 있는 운명이 개입의 동기가 되면서, 한쪽은 성공으로 비밀이 드러나고 다른 쪽은 실패로 능력의 한계를 알게 된다.",
+    "sourceEvidence": {
+      "url": "https://www.b-ch.com/titles/4056/001",
+      "label": "Bandai Channel 2014년 1화 공식 소개",
+      "anchor": "L396–410: 소타 깃발 조작 능력으로 사고 예방, 나나미가 비밀 조사"
+    },
+    "targetEvidence": {
+      "url": "https://www.b-ch.com/titles/2985/013",
+      "label": "Bandai Channel 2011년 13화 공식 소개",
+      "anchor": "L406–433: 오카베 최악의 결말을 피하려 과거를 바꿈, 반복해도 같은 결과"
+    }
+  },
+  {
+    "seedIndex": 216,
+    "source": "ANIME|1979|도라에몽",
+    "sourceId": "tmdb:tv:57911",
+    "sourceCreator": "후지코 F. 후지오 (원작)",
+    "target": "ANIME|2021|서니 보이",
+    "targetId": "catalog:anime:서니보이:2021",
+    "targetCreator": "나츠메 신고",
+    "mode": "story",
+    "reason": "1979년 〈도라에몽〉 1화에서 진구는 놀 곳이 부족해 어린이들만의 미니어처 마을을 만든다. 〈서니 보이〉 1화에서는 표류한 학교에 갇힌 아이들이 특별한 능력으로 놀기 시작하자 학생회가 규칙을 정하고 반발하는 학생을 처벌한다. 어른 없는 별도의 공간에서 자유를 얻으려는 아이들이 스스로 그 공간을 만들거나 운영하면서 전혀 다른 문제를 겪는다.",
+    "sourceEvidence": {
+      "url": "https://post.tv-asahi.co.jp/post-80075/",
+      "label": "TV Asahi 공식 1979년 1화 회고",
+      "anchor": "L45–53: 1979-04-02 첫화 꿈의 마을 노비타랜드, 놀이 공간 부족해 어린이들 미니어처 마을 창조"
+    },
+    "targetEvidence": {
+      "url": "https://www.b-ch.com/titles/7395/001",
+      "label": "Bandai Channel 2021년 1화 공식 소개",
+      "anchor": "L396–411: 학교가 표류, 학생들 능력으로 놀이, 학생회 규칙과 반발·처벌 발생"
+    }
+  },
+  {
+    "seedIndex": 119,
+    "source": "MANGA|1996|도박묵시록 카이지",
+    "sourceId": "catalog:manga:도박묵시록카이지:series",
+    "sourceCreator": "후쿠모토 노부유키",
+    "target": "BOOK|2022|하녀",
+    "targetId": "openlibrary:/works/OL27729743W",
+    "targetCreator": "프리다 맥파든",
+    "mode": "story",
+    "reason": "〈도박묵시록 카이지〉에서는 빚을 진 카이지가 야쿠자의 방문 뒤 목숨을 건 도박에 내몰린다. 〈하녀〉에서 밀리는 새 출발의 마지막 기회라고 여긴 윈체스터 집의 일자리를 받아들였다가 다락방 문이 바깥에서만 잠긴다는 사실을 알게 된다. 절박한 상황 때문에 빠져나오기 어려운 위험에 들어서고, 벗어날 방법을 찾아야 하는 사건 구조를 공유한다.",
+    "sourceEvidence": {
+      "url": "https://denpa.pub/manga/gambling-apocalypse-kaiji-volume-1",
+      "label": "Denpa 원작 1권 출판사 소개",
+      "anchor": "L3–7: 빚을 진 카이지가 야쿠자의 방문 뒤 목숨을 건 도박에 강제로 내몰림"
+    },
+    "targetEvidence": {
+      "url": "https://www.freidamcfadden.com/books/the-housemaid-series/the-housemaid/",
+      "label": "프리다 맥파든 작가 공식 원작 소개",
+      "anchor": "L15–24,133: 새 출발을 위한 취업, 이상행동, 다락 침실 문 외부 잠금 발견"
+    }
+  },
+  {
+    "seedIndex": 512,
+    "source": "MANGA|1994|명탐정 코난",
+    "sourceId": "catalog:manga:명탐정코난:series",
+    "sourceCreator": "아오야마 고쇼",
+    "target": "FILM|2001|멀홀랜드 드라이브",
+    "targetId": "tmdb:movie:1018",
+    "targetCreator": "데이비드 린치",
+    "mode": "story",
+    "reason": "〈명탐정 코난〉에서 신이치는 용의자에게 습격당해 어린아이로 변하자 코난이라는 가명을 쓰고 자신에게 일어난 사건의 배후를 추적한다. 〈멀홀랜드 드라이브〉에서는 배우 지망생 베티가 기억을 잃은 리타를 만나 그녀가 누구인지 함께 조사한다. 인물의 정체성이 흔들리는 사건이 새로운 이름과 비밀을 둘러싼 추적을 시작하게 한다.",
+    "sourceEvidence": {
+      "url": "https://www.viz.com/manga-books/manga/case-closed-volume-1/product/198",
+      "label": "VIZ 원작 1권 출판사 소개",
+      "anchor": "L46–50: 습격 후 유년 모습 변환, 코난 에도가와 가명, 가해자 추적"
+    },
+    "targetEvidence": {
+      "url": "https://www.criterion.com/films/28050-mulholland-dr",
+      "label": "Criterion 2001년 영화 배급사 소개",
+      "anchor": "L20–27,65–72: 배우 지망생 베티와 기억상실 리타의 정체 탐색"
+    }
+  },
+  {
+    "seedIndex": 501,
+    "source": "MANGA|2007|3월의 라이온",
+    "sourceId": "catalog:manga:3월의라이온:series",
+    "sourceCreator": "우미노 치카",
+    "target": "FILM|2018|어느 가족",
+    "targetId": "tmdb:movie:505192",
+    "targetCreator": "고레에다 히로카즈",
+    "mode": "story",
+    "reason": "〈3월의 라이온〉에서 어린 시절 가족을 잃은 레이는 카와모토 세 자매와 만나 대인 관계의 온기를 서서히 되찾는다. 〈어느 가족〉에서는 오사무가 추위에 떠는 소녀를 데려오고 노부요가 몸에 난 상처를 보고 딸처럼 기르기로 한다. 기존 가정에서 상처 입거나 가족을 잃은 아이에게 새로운 관계가 삶의 방향을 바꾸는 계기가 된다.",
+    "sourceEvidence": {
+      "url": "https://3lion.younganimal.com/story.html",
+      "label": "하쿠센샤 원작 만화 소개",
+      "anchor": "L14–16: 사고로 가족 잃은 레이, 카와모토 세 자매 만나 따뜻한 감정 회복"
+    },
+    "targetEvidence": {
+      "url": "https://www.aoi-pro.com/en/work/20180608/5719/",
+      "label": "AOI Pro 2018년 제작사 소개",
+      "anchor": "L39–42: 오사무가 소녀를 집에 데려오고 노부요 상처를 보고 딸로 키우기로 결정"
+    }
+  },
+  {
+    "seedIndex": 89,
+    "source": "MANGA|1982|아키라",
+    "sourceId": "anilist:30664",
+    "sourceCreator": "오토모 가쓰히로",
+    "target": "BOOK|1818|프랑켄슈타인",
+    "targetId": "openlibrary:/works/OL26860869W",
+    "targetCreator": "메리 셸리",
+    "mode": "story",
+    "reason": "〈아키라〉 원작 만화에서 테츠오의 힘이 깨어나자 비밀 기관은 과거 도쿄의 재난이 반복되는 것을 막기 위해 그를 추적한다. 1818년판 〈프랑켄슈타인〉에서는 빅터가 인간에게 위험한 존재가 늘어날 것을 두려워하여 만들던 두 번째 피조물을 파괴하자 첫 번째 피조물이 복수를 예고한다. 비범한 존재를 통제하려는 선택이 오히려 새로운 갈등을 불러오는 흐름이 닮았다.",
+    "sourceEvidence": {
+      "url": "https://kodansha.us/series/akira/volume-1/",
+      "label": "Kodansha 원작 1권 소개",
+      "anchor": "L28–32: 테츠오 초능력 발생, 과거 도쿄 재난 반복 막으려 기관 추적"
+    },
+    "targetEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/41445/pg41445-images.html",
+      "label": "메리 셸리 1818년 초판 원문",
+      "anchor": "L1213–1225: 인간 종의 위험을 우려한 빅터의 동반 피조물 제작 중단, 복수 예고"
+    }
+  },
+  {
+    "seedIndex": 351,
+    "source": "TV|2013|더 폴",
+    "sourceId": "tmdb:tv:49010",
+    "sourceCreator": "Allan Cubitt",
+    "target": "MANGA|2003|데스노트",
+    "targetId": "anilist:30021",
+    "targetCreator": "오바 쓰구미·오바타 다케시",
+    "mode": "story",
+    "reason": "2013년 〈더 폴〉의 스텔라 깁슨은 사건을 연쇄범죄로 보고 수사를 맡으려 하지만 범인 스펙터는 일상 뒤에 숨어 자신의 흔적을 감춘다. 원작 만화 〈데스노트〉에서 L은 범인이라 의심하는 라이토를 수사본부에 들여 가까이서 파악하려 하고, 라이토는 수사 정보에 접근하기 위해 응한다. 범행의 정체를 아는 독자·시청자가 추적하는 수사관과 범인이 서로 가까워지는 과정을 관찰하게 된다.",
+    "sourceEvidence": {
+      "url": "https://tv.apple.com/us/show/the-fall/umc.cmc.6jzfte9sa8kyrc2k05zikflvk?ctx_at=2&ctx_brand=tvs.sbd.1000383",
+      "label": "Apple TV 권리사 제공 2013 시즌1 소개",
+      "anchor": "L26–32: 스텔라가 사건 연쇄 확신해 수사 주도, 스펙터의 일상과 증거 은폐"
+    },
+    "targetEvidence": {
+      "url": "https://www.viz.com/manga-books/manga/death-note-volume-4-0/product/765",
+      "label": "VIZ 원작 만화 4권 출판사 소개",
+      "anchor": "L47–48: L이 라이토를 의심한 채 수사본부 합류 제안, 라이토는 수사정보 확보를 위해 동의"
+    }
+  },
+  {
+    "seedIndex": 350,
+    "source": "TV|2024|기생수: 더 그레이",
+    "sourceId": "tmdb:tv:208825",
+    "sourceCreator": "연상호",
+    "target": "FILM|1982|블레이드 러너",
+    "targetId": "tmdb:movie:78",
+    "targetCreator": "리들리 스콧",
+    "mode": "story",
+    "reason": "〈기생수: 더 그레이〉에서 수인과 하이디는 함께 살아남게 되지만 기생체를 없애려는 정부 조직의 추적을 피해야 한다. 1982년판 〈블레이드 러너〉에서는 추적 대상이 된 레이첼이 오히려 수사관 데커드를 구하고, 데커드는 그녀를 추적하지 않겠다고 약속하며 함께 떠난다. 인간을 위협한다고 규정된 존재가 인간을 살리는 사건 때문에 주인공이 공존의 관계를 선택하는 이야기다.",
+    "sourceEvidence": {
+      "url": "https://www.netflix.com/tudum/articles/parasyte-the-gray-release-date-news",
+      "label": "Netflix 2024년 공식 작품 소개",
+      "anchor": "L66–70: 수인과 하이디 상호 생존, 그레이 정부조직의 모든 기생체 제거 방침"
+    },
+    "targetEvidence": {
+      "url": "https://catalog.afi.com/Film/68260-BLADE-RUNNER",
+      "label": "AFI 1982년 극장판 영화 카탈로그",
+      "anchor": "L1056–1057,1061–1062: 레이첼 데커드 구함, 데커드 추적하지 않겠다고 말함, 함께 떠남"
+    }
+  },
+  {
+    "seedIndex": 348,
+    "source": "TV|2023|더 라스트 오브 어스",
+    "sourceId": "tmdb:tv:100088",
+    "sourceCreator": "크레이그 메이진·닐 드럭만",
+    "target": "ANIME|2003|도쿄 갓파더즈",
+    "targetId": "anilist:759",
+    "targetCreator": "곤 사토시",
+    "mode": "story",
+    "reason": "2023년 드라마 〈더 라스트 오브 어스〉에서 조엘은 엘리를 격리구역 밖으로 데리고 나와 파이어플라이에 인도하는 일을 맡고, 함께 이동하는 가운데 자신의 과거가 드러난다. 〈도쿄 갓파더즈〉의 세 노숙인은 버려진 아기를 발견해 부모를 찾는 여정을 택하고 그 과정에서 각자 과거를 마주한다. 아이를 안전한 곳에 데려다주려는 일이 처음의 임무를 넘어 동행하는 어른 자신의 삶을 변화시킨다.",
+    "sourceEvidence": {
+      "url": "https://tv.apple.com/us/season/season-1/umc.cmc.4fjoix9tuwxl5yiwubazd10oo?showId=umc.cmc.7e9hkrxykst02txr4v6s0fbje",
+      "label": "HBO 권리사 제공 Apple TV 2023 시즌1 소개",
+      "anchor": "L12–30: 조엘이 엘리를 파이어플라이에 인도하는 임무, 여정에서 과거를 알게 됨"
+    },
+    "targetEvidence": {
+      "url": "https://gkids.com/films/tokyo-godfathers/",
+      "label": "GKIDS 2003년 애니메이션 공식 배급 소개",
+      "anchor": "L17–19: 노숙인 셋이 버려진 아기를 발견하고 부모를 찾으면서 과거를 마주함"
+    }
+  }
+]

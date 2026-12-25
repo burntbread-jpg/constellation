@@ -29,7 +29,7 @@ test('DEEP leads with a sourced comparison, opens both edition details, abstains
   await pick('메멘토',2000);
   const c=panel.locator('article[data-card-id]').first();await expect(c.locator('.match-score')).toHaveText('판본 대조');await expect(c.locator('.reason')).not.toBeEmpty();
   await expect(c.locator('.bridge-note')).toHaveCount(0);const d=c.locator('[data-facet-sources]');await d.locator('summary').click();
-  await expect(d.locator('p')).toHaveCount(2);await expect(d.locator('p').first()).toContainText('메멘토');expect(await d.getByRole('link').count()).toBeGreaterThanOrEqual(2);
+  await expect(d.locator('.rec-fact')).toHaveCount(2);await expect(d.locator('.rec-fact').first()).toContainText('메멘토');expect(await d.getByRole('link').count()).toBeGreaterThanOrEqual(2);
   const urls=await d.getByRole('link').evaluateAll(xs=>xs.map(a=>a.href));expect(urls.every(u=>u.startsWith('https://'))).toBe(true);
   await page.locator('#modeTabs [data-mode="story"]').click();await expect(panel).toHaveAttribute('aria-busy','false');
   await page.locator('#modeTabs [data-mode="deep"]').click();await expect(c.locator('.match-score')).toHaveText('판본 대조');

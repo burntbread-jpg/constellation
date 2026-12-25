@@ -1,0 +1,847 @@
+{
+  "baselineSHA": "fbc96d464a247c89e25f5181fc4428a72e93d21e7bc19b06b62a80f99d3f003b",
+  "candidateSHA": "223d7c00c39eea8648bcfdc551a1da76ac008e83610bc48e871ca81f728a6377",
+  "defaultBaseline": {
+    "fixedDecks": 3336,
+    "fixedSlots": 10008,
+    "cards": 10008,
+    "unique": 17.967625899280577,
+    "uniqueAmongExactSearch": null,
+    "exactStarts": null,
+    "unresolvedStarts": null,
+    "discoveryNoNew": 0,
+    "repeatSameReason": 0,
+    "checked": 930,
+    "firstChecked": 927,
+    "crossMedia": 9389,
+    "firstCrossMedia": 2950,
+    "byMode": {
+      "discovery": {
+        "slots": 1668,
+        "blankSlots": 0,
+        "checked": 135,
+        "firstChecked": 134,
+        "blankFirst": 0,
+        "crossMedia": 1603,
+        "firstCrossMedia": 491,
+        "checkedFirstCrossMedia": 72,
+        "firstStatuses": {
+          "needs-review": 109,
+          "editorial-hypothesis": 258,
+          "source-checked": 134,
+          "facet-leads": 55
+        }
+      },
+      "story": {
+        "slots": 1668,
+        "blankSlots": 0,
+        "checked": 124,
+        "firstChecked": 124,
+        "blankFirst": 0,
+        "crossMedia": 1621,
+        "firstCrossMedia": 510,
+        "checkedFirstCrossMedia": 78,
+        "firstStatuses": {
+          "editorial-hypothesis": 291,
+          "source-checked": 124,
+          "needs-review": 101,
+          "facet-leads": 40
+        }
+      },
+      "mood": {
+        "slots": 1668,
+        "blankSlots": 0,
+        "checked": 126,
+        "firstChecked": 126,
+        "blankFirst": 0,
+        "crossMedia": 1618,
+        "firstCrossMedia": 515,
+        "checkedFirstCrossMedia": 88,
+        "firstStatuses": {
+          "source-checked": 126,
+          "editorial-hypothesis": 285,
+          "needs-review": 69,
+          "facet-leads": 76
+        }
+      },
+      "idea": {
+        "slots": 1668,
+        "blankSlots": 0,
+        "checked": 218,
+        "firstChecked": 218,
+        "blankFirst": 0,
+        "crossMedia": 1586,
+        "firstCrossMedia": 510,
+        "checkedFirstCrossMedia": 184,
+        "firstStatuses": {
+          "source-checked": 218,
+          "editorial-hypothesis": 199,
+          "facet-leads": 74,
+          "needs-review": 65
+        }
+      },
+      "visual": {
+        "slots": 1668,
+        "blankSlots": 0,
+        "checked": 203,
+        "firstChecked": 201,
+        "blankFirst": 0,
+        "crossMedia": 1448,
+        "firstCrossMedia": 413,
+        "checkedFirstCrossMedia": 96,
+        "firstStatuses": {
+          "needs-review": 328,
+          "source-checked": 201,
+          "facet-leads": 27
+        }
+      },
+      "deep": {
+        "slots": 1668,
+        "blankSlots": 0,
+        "checked": 124,
+        "firstChecked": 124,
+        "blankFirst": 0,
+        "crossMedia": 1513,
+        "firstCrossMedia": 511,
+        "checkedFirstCrossMedia": 124,
+        "firstStatuses": {
+          "editorial-hypothesis": 237,
+          "source-checked": 124,
+          "needs-review": 113,
+          "facet-leads": 82
+        }
+      }
+    }
+  },
+  "defaultCandidate": {
+    "fixedDecks": 3336,
+    "fixedSlots": 10008,
+    "cards": 10008,
+    "unique": 17.969424460431654,
+    "uniqueAmongExactSearch": null,
+    "exactStarts": null,
+    "unresolvedStarts": null,
+    "discoveryNoNew": 0,
+    "repeatSameReason": 0,
+    "checked": 1115,
+    "firstChecked": 1112,
+    "crossMedia": 9392,
+    "firstCrossMedia": 2946,
+    "byMode": {
+      "discovery": {
+        "slots": 1668,
+        "blankSlots": 0,
+        "checked": 159,
+        "firstChecked": 158,
+        "blankFirst": 0,
+        "crossMedia": 1599,
+        "firstCrossMedia": 487,
+        "checkedFirstCrossMedia": 92,
+        "firstStatuses": {
+          "source-checked": 158,
+          "editorial-hypothesis": 241,
+          "facet-leads": 55,
+          "needs-review": 102
+        }
+      },
+      "story": {
+        "slots": 1668,
+        "blankSlots": 0,
+        "checked": 177,
+        "firstChecked": 177,
+        "blankFirst": 0,
+        "crossMedia": 1610,
+        "firstCrossMedia": 499,
+        "checkedFirstCrossMedia": 120,
+        "firstStatuses": {
+          "editorial-hypothesis": 262,
+          "source-checked": 177,
+          "needs-review": 79,
+          "facet-leads": 38
+        }
+      },
+      "mood": {
+        "slots": 1668,
+        "blankSlots": 0,
+        "checked": 184,
+        "firstChecked": 184,
+        "blankFirst": 0,
+        "crossMedia": 1617,
+        "firstCrossMedia": 512,
+        "checkedFirstCrossMedia": 143,
+        "firstStatuses": {
+          "source-checked": 184,
+          "editorial-hypothesis": 256,
+          "needs-review": 47,
+          "facet-leads": 69
+        }
+      },
+      "idea": {
+        "slots": 1668,
+        "blankSlots": 0,
+        "checked": 217,
+        "firstChecked": 217,
+        "blankFirst": 0,
+        "crossMedia": 1589,
+        "firstCrossMedia": 511,
+        "checkedFirstCrossMedia": 183,
+        "firstStatuses": {
+          "source-checked": 217,
+          "editorial-hypothesis": 206,
+          "facet-leads": 68,
+          "needs-review": 65
+        }
+      },
+      "visual": {
+        "slots": 1668,
+        "blankSlots": 0,
+        "checked": 203,
+        "firstChecked": 201,
+        "blankFirst": 0,
+        "crossMedia": 1455,
+        "firstCrossMedia": 416,
+        "checkedFirstCrossMedia": 96,
+        "firstStatuses": {
+          "needs-review": 330,
+          "source-checked": 201,
+          "facet-leads": 25
+        }
+      },
+      "deep": {
+        "slots": 1668,
+        "blankSlots": 0,
+        "checked": 175,
+        "firstChecked": 175,
+        "blankFirst": 0,
+        "crossMedia": 1522,
+        "firstCrossMedia": 521,
+        "checkedFirstCrossMedia": 175,
+        "firstStatuses": {
+          "editorial-hypothesis": 210,
+          "source-checked": 175,
+          "facet-leads": 80,
+          "needs-review": 91
+        }
+      }
+    }
+  },
+  "alternateOrderCandidate": {
+    "fixedDecks": 3336,
+    "fixedSlots": 10008,
+    "cards": 10007,
+    "unique": 17.96043165467626,
+    "uniqueAmongExactSearch": null,
+    "exactStarts": null,
+    "unresolvedStarts": null,
+    "discoveryNoNew": 3,
+    "repeatSameReason": 0,
+    "checked": 1025,
+    "firstChecked": 1021,
+    "crossMedia": 9539,
+    "firstCrossMedia": 3002,
+    "byMode": {
+      "discovery": {
+        "slots": 1667,
+        "blankSlots": 1,
+        "checked": 65,
+        "firstChecked": 64,
+        "blankFirst": 0,
+        "crossMedia": 1614,
+        "firstCrossMedia": 519,
+        "checkedFirstCrossMedia": 29,
+        "firstStatuses": {
+          "editorial-hypothesis": 336,
+          "source-checked": 64,
+          "needs-review": 124,
+          "facet-leads": 32
+        }
+      },
+      "story": {
+        "slots": 1668,
+        "blankSlots": 0,
+        "checked": 175,
+        "firstChecked": 175,
+        "blankFirst": 0,
+        "crossMedia": 1608,
+        "firstCrossMedia": 499,
+        "checkedFirstCrossMedia": 118,
+        "firstStatuses": {
+          "editorial-hypothesis": 248,
+          "facet-leads": 51,
+          "source-checked": 175,
+          "needs-review": 82
+        }
+      },
+      "mood": {
+        "slots": 1668,
+        "blankSlots": 0,
+        "checked": 184,
+        "firstChecked": 184,
+        "blankFirst": 0,
+        "crossMedia": 1613,
+        "firstCrossMedia": 509,
+        "checkedFirstCrossMedia": 142,
+        "firstStatuses": {
+          "source-checked": 184,
+          "editorial-hypothesis": 241,
+          "needs-review": 50,
+          "facet-leads": 81
+        }
+      },
+      "idea": {
+        "slots": 1668,
+        "blankSlots": 0,
+        "checked": 217,
+        "firstChecked": 217,
+        "blankFirst": 0,
+        "crossMedia": 1589,
+        "firstCrossMedia": 510,
+        "checkedFirstCrossMedia": 181,
+        "firstStatuses": {
+          "source-checked": 217,
+          "editorial-hypothesis": 198,
+          "facet-leads": 78,
+          "needs-review": 63
+        }
+      },
+      "visual": {
+        "slots": 1668,
+        "blankSlots": 0,
+        "checked": 203,
+        "firstChecked": 200,
+        "blankFirst": 0,
+        "crossMedia": 1447,
+        "firstCrossMedia": 409,
+        "checkedFirstCrossMedia": 93,
+        "firstStatuses": {
+          "needs-review": 326,
+          "source-checked": 200,
+          "facet-leads": 30
+        }
+      },
+      "deep": {
+        "slots": 1668,
+        "blankSlots": 0,
+        "checked": 181,
+        "firstChecked": 181,
+        "blankFirst": 0,
+        "crossMedia": 1668,
+        "firstCrossMedia": 556,
+        "checkedFirstCrossMedia": 181,
+        "firstStatuses": {
+          "editorial-hypothesis": 246,
+          "source-checked": 181,
+          "needs-review": 89,
+          "facet-leads": 40
+        }
+      }
+    }
+  },
+  "searchBaseline": {
+    "fixedDecks": 3336,
+    "fixedSlots": 10008,
+    "cards": 9684,
+    "unique": 17.386690647482013,
+    "uniqueAmongExactSearch": 17.96840148698885,
+    "exactStarts": 538,
+    "unresolvedStarts": 18,
+    "discoveryNoNew": 18,
+    "repeatSameReason": 0,
+    "checked": 810,
+    "firstChecked": 809,
+    "crossMedia": 9100,
+    "firstCrossMedia": 2873,
+    "byMode": {
+      "discovery": {
+        "slots": 1614,
+        "blankSlots": 54,
+        "checked": 115,
+        "firstChecked": 114,
+        "blankFirst": 18,
+        "crossMedia": 1559,
+        "firstCrossMedia": 483,
+        "checkedFirstCrossMedia": 62,
+        "firstStatuses": {
+          "needs-review": 137,
+          "source-checked": 114,
+          "editorial-hypothesis": 238,
+          "facet-leads": 49
+        }
+      },
+      "story": {
+        "slots": 1614,
+        "blankSlots": 54,
+        "checked": 110,
+        "firstChecked": 110,
+        "blankFirst": 18,
+        "crossMedia": 1570,
+        "firstCrossMedia": 495,
+        "checkedFirstCrossMedia": 67,
+        "firstStatuses": {
+          "needs-review": 129,
+          "editorial-hypothesis": 266,
+          "source-checked": 110,
+          "facet-leads": 33
+        }
+      },
+      "mood": {
+        "slots": 1614,
+        "blankSlots": 54,
+        "checked": 111,
+        "firstChecked": 111,
+        "blankFirst": 18,
+        "crossMedia": 1568,
+        "firstCrossMedia": 500,
+        "checkedFirstCrossMedia": 77,
+        "firstStatuses": {
+          "needs-review": 97,
+          "source-checked": 111,
+          "editorial-hypothesis": 259,
+          "facet-leads": 71
+        }
+      },
+      "idea": {
+        "slots": 1614,
+        "blankSlots": 54,
+        "checked": 190,
+        "firstChecked": 190,
+        "blankFirst": 18,
+        "crossMedia": 1534,
+        "firstCrossMedia": 494,
+        "checkedFirstCrossMedia": 159,
+        "firstStatuses": {
+          "needs-review": 95,
+          "source-checked": 190,
+          "editorial-hypothesis": 187,
+          "facet-leads": 66
+        }
+      },
+      "visual": {
+        "slots": 1614,
+        "blankSlots": 54,
+        "checked": 174,
+        "firstChecked": 174,
+        "blankFirst": 18,
+        "crossMedia": 1413,
+        "firstCrossMedia": 411,
+        "checkedFirstCrossMedia": 86,
+        "firstStatuses": {
+          "needs-review": 341,
+          "source-checked": 174,
+          "facet-leads": 23
+        }
+      },
+      "deep": {
+        "slots": 1614,
+        "blankSlots": 54,
+        "checked": 110,
+        "firstChecked": 110,
+        "blankFirst": 18,
+        "crossMedia": 1456,
+        "firstCrossMedia": 490,
+        "checkedFirstCrossMedia": 110,
+        "firstStatuses": {
+          "needs-review": 141,
+          "editorial-hypothesis": 215,
+          "facet-leads": 72,
+          "source-checked": 110
+        }
+      }
+    }
+  },
+  "searchCandidate": {
+    "fixedDecks": 3336,
+    "fixedSlots": 10008,
+    "cards": 9684,
+    "unique": 17.388489208633093,
+    "uniqueAmongExactSearch": 17.970260223048328,
+    "exactStarts": 538,
+    "unresolvedStarts": 18,
+    "discoveryNoNew": 18,
+    "repeatSameReason": 0,
+    "checked": 973,
+    "firstChecked": 972,
+    "crossMedia": 9101,
+    "firstCrossMedia": 2869,
+    "byMode": {
+      "discovery": {
+        "slots": 1614,
+        "blankSlots": 54,
+        "checked": 135,
+        "firstChecked": 134,
+        "blankFirst": 18,
+        "crossMedia": 1556,
+        "firstCrossMedia": 480,
+        "checkedFirstCrossMedia": 79,
+        "firstStatuses": {
+          "needs-review": 130,
+          "source-checked": 134,
+          "editorial-hypothesis": 225,
+          "facet-leads": 49
+        }
+      },
+      "story": {
+        "slots": 1614,
+        "blankSlots": 54,
+        "checked": 155,
+        "firstChecked": 155,
+        "blankFirst": 18,
+        "crossMedia": 1563,
+        "firstCrossMedia": 488,
+        "checkedFirstCrossMedia": 105,
+        "firstStatuses": {
+          "needs-review": 108,
+          "editorial-hypothesis": 241,
+          "source-checked": 155,
+          "facet-leads": 34
+        }
+      },
+      "mood": {
+        "slots": 1614,
+        "blankSlots": 54,
+        "checked": 163,
+        "firstChecked": 163,
+        "blankFirst": 18,
+        "crossMedia": 1564,
+        "firstCrossMedia": 496,
+        "checkedFirstCrossMedia": 125,
+        "firstStatuses": {
+          "needs-review": 77,
+          "source-checked": 163,
+          "editorial-hypothesis": 233,
+          "facet-leads": 65
+        }
+      },
+      "idea": {
+        "slots": 1614,
+        "blankSlots": 54,
+        "checked": 189,
+        "firstChecked": 189,
+        "blankFirst": 18,
+        "crossMedia": 1538,
+        "firstCrossMedia": 495,
+        "checkedFirstCrossMedia": 158,
+        "firstStatuses": {
+          "needs-review": 95,
+          "source-checked": 189,
+          "editorial-hypothesis": 191,
+          "facet-leads": 63
+        }
+      },
+      "visual": {
+        "slots": 1614,
+        "blankSlots": 54,
+        "checked": 174,
+        "firstChecked": 174,
+        "blankFirst": 18,
+        "crossMedia": 1416,
+        "firstCrossMedia": 412,
+        "checkedFirstCrossMedia": 86,
+        "firstStatuses": {
+          "needs-review": 342,
+          "source-checked": 174,
+          "facet-leads": 22
+        }
+      },
+      "deep": {
+        "slots": 1614,
+        "blankSlots": 54,
+        "checked": 157,
+        "firstChecked": 157,
+        "blankFirst": 18,
+        "crossMedia": 1464,
+        "firstCrossMedia": 498,
+        "checkedFirstCrossMedia": 157,
+        "firstStatuses": {
+          "needs-review": 120,
+          "editorial-hypothesis": 191,
+          "source-checked": 157,
+          "facet-leads": 70
+        }
+      }
+    }
+  },
+  "searchUnresolved": [
+    {
+      "index": 132,
+      "edition": "ANIME|2013|Mesu Saga: Persona",
+      "creator": "LINDA",
+      "status": "unresolved",
+      "matches": []
+    },
+    {
+      "index": 140,
+      "edition": "BOOK|2025|구조의 변신을 추구하는 폴리매스",
+      "creator": "김충진",
+      "status": "unresolved",
+      "matches": [
+        "googlebooks:B3eDEQAAQBAJ",
+        "googlebooks:vgWFEQAAQBAJ"
+      ]
+    },
+    {
+      "index": 165,
+      "edition": "BOOK|2025|구조의 변신을 추구하는 폴리매스",
+      "creator": "김충진",
+      "status": "unresolved",
+      "matches": [
+        "googlebooks:B3eDEQAAQBAJ",
+        "googlebooks:vgWFEQAAQBAJ"
+      ]
+    },
+    {
+      "index": 245,
+      "edition": "MANGA|2021|블루 자이언트 슈프림",
+      "creator": "Shinichi ISHIZUKA",
+      "status": "unresolved",
+      "matches": []
+    },
+    {
+      "index": 247,
+      "edition": "MANGA|1991|유리 가면",
+      "creator": "美内すずえ",
+      "status": "unresolved",
+      "matches": []
+    },
+    {
+      "index": 249,
+      "edition": "MANGA|2011|치하야후루",
+      "creator": "스에츠구 유키",
+      "status": "unresolved",
+      "matches": []
+    },
+    {
+      "index": 270,
+      "edition": "BOOK|2026|Freida McFadden Housemaid",
+      "creator": "Freida McFadden",
+      "status": "unresolved",
+      "matches": []
+    },
+    {
+      "index": 271,
+      "edition": "FILM|2017|눈길",
+      "creator": "이나정",
+      "status": "unresolved",
+      "matches": []
+    },
+    {
+      "index": 364,
+      "edition": "MANGA|2005|요츠바랑",
+      "creator": "아즈마키요히코",
+      "status": "unresolved",
+      "matches": []
+    },
+    {
+      "index": 379,
+      "edition": "MANGA|2016|Ghost in the Shell 1.5 - Human-Error Processor",
+      "creator": "시로 마사무네",
+      "status": "unresolved",
+      "matches": []
+    },
+    {
+      "index": 399,
+      "edition": "BOOK|1991|페스트 ; 이방인",
+      "creator": "알베르 카뮈 · 장 주네",
+      "status": "unresolved",
+      "matches": []
+    },
+    {
+      "index": 402,
+      "edition": "BOOK|1991|데미안 ; 향수",
+      "creator": "헤르만 헤세 · 라이너 마리아 릴케",
+      "status": "unresolved",
+      "matches": []
+    },
+    {
+      "index": 424,
+      "edition": "FILM|2021|피아니스트",
+      "creator": "조은선",
+      "status": "unresolved",
+      "matches": []
+    },
+    {
+      "index": 439,
+      "edition": "TV|1997|유리가면",
+      "creator": "今井和久·西前俊典",
+      "status": "unresolved",
+      "matches": []
+    },
+    {
+      "index": 441,
+      "edition": "ANIME|2013|공각기동대 ARISE",
+      "creator": "키세 카즈치카",
+      "status": "unresolved",
+      "matches": []
+    },
+    {
+      "index": 442,
+      "edition": "MANGA|null|인형의 집",
+      "creator": "이토 준지",
+      "status": "unresolved",
+      "matches": []
+    },
+    {
+      "index": 554,
+      "edition": "FILM|1962|아라비아의 로렌스",
+      "creator": "데이비드 린",
+      "status": "unresolved",
+      "matches": []
+    },
+    {
+      "index": 555,
+      "edition": "ANIME|1988|은하영웅전설",
+      "creator": "이시구로 노보루",
+      "status": "unresolved",
+      "matches": []
+    }
+  ],
+  "change": {
+    "firstChanged": 311,
+    "firstTargetChanged": 306,
+    "firstExactSame": 3025,
+    "firstCheckedGain": 187,
+    "firstCheckedLoss": 2,
+    "oldCheckedPairCount": 930,
+    "checkedPairRetained": 912,
+    "oldExactModePairCount": 930,
+    "checkedSameModeRetained": 902,
+    "checkedPairsMovedMode": 10,
+    "firstSameMediumNewChecked": 29,
+    "firstSameMediumNewUnverified": 1,
+    "lostOldPairs": [
+      {
+        "seedIndex": 5,
+        "target": "BOOK|2006|로드"
+      },
+      {
+        "seedIndex": 15,
+        "target": "FILM|2019|타오르는 여인의 초상"
+      },
+      {
+        "seedIndex": 17,
+        "target": "ANIME|2022|극장판 오드 택시 인 더 우즈"
+      },
+      {
+        "seedIndex": 34,
+        "target": "FILM|2000|메멘토"
+      },
+      {
+        "seedIndex": 34,
+        "target": "FILM|2021|드라이브 마이 카"
+      },
+      {
+        "seedIndex": 57,
+        "target": "FILM|2002|문라이트"
+      },
+      {
+        "seedIndex": 86,
+        "target": "MANGA|1989|공각기동대 (만화)"
+      },
+      {
+        "seedIndex": 99,
+        "target": "TV|2013|더 폴"
+      },
+      {
+        "seedIndex": 122,
+        "target": "TV|2023|더 라스트 오브 어스"
+      },
+      {
+        "seedIndex": 122,
+        "target": "TV|2024|기생수: 더 그레이"
+      },
+      {
+        "seedIndex": 129,
+        "target": "FILM|2010|인셉션"
+      },
+      {
+        "seedIndex": 235,
+        "target": "BOOK|1909|Personae"
+      },
+      {
+        "seedIndex": 465,
+        "target": "ANIME|1988|이웃집 토토로"
+      },
+      {
+        "seedIndex": 483,
+        "target": "FILM|2019|기생충"
+      },
+      {
+        "seedIndex": 485,
+        "target": "FILM|2014|인터스텔라"
+      },
+      {
+        "seedIndex": 486,
+        "target": "BOOK|2026|AI, 글쓰기, 저작권"
+      },
+      {
+        "seedIndex": 517,
+        "target": "BOOK|2003|A perfect day"
+      },
+      {
+        "seedIndex": 530,
+        "target": "FILM|2022|애프터썬"
+      }
+    ]
+  },
+  "development": {
+    "fixedRows": 150,
+    "byMode": {
+      "story": {
+        "fixed": 50,
+        "strict": 35,
+        "admitted": 34,
+        "first": 32,
+        "any": 32,
+        "actualCheckedFirst": 36,
+        "partial": 9,
+        "gap": 6
+      },
+      "mood": {
+        "fixed": 50,
+        "strict": 42,
+        "admitted": 42,
+        "first": 41,
+        "any": 41,
+        "actualCheckedFirst": 42,
+        "partial": 5,
+        "gap": 3
+      },
+      "deep": {
+        "fixed": 50,
+        "strict": 39,
+        "admitted": 38,
+        "first": 32,
+        "any": 32,
+        "actualCheckedFirst": 36,
+        "gap": 6,
+        "partial": 5
+      }
+    },
+    "newDirect": 114,
+    "newReverseReuse": 113,
+    "proposalGrades": {
+      "strict": 116,
+      "partial": 19,
+      "gap": 15
+    },
+    "admittedActualFirst": 105,
+    "admittedActualAny": 105
+  },
+  "previewExactDecks": 3336,
+  "previewExactCards": 6880,
+  "personalization": {
+    "comparisons": 576,
+    "rankingSame": 576,
+    "allSame": 576,
+    "trialSame": 576
+  },
+  "rawReplaySHA256": {
+    "/tmp/AC-final2-default.json": "33d03388d405926c845ef8566f7d87e1f75510ec7ac311d0ee0ce4c6b221613f",
+    "/tmp/AD-final-default.json": "b5d15da9dcec5bb3061f29b15de91428c29df5df909de1d7932967b00fe2c279",
+    "/tmp/AD-final-canonical.json": "bba21b791590aeb020cb7a212f7360233370c94cf42ce4bb7cb281cbaff79a07",
+    "/tmp/AD-baseline-search.json": "40bf4349fa9d49834bb36b8784dffd946d5ae892fa748e4e60492fb0d90aeef6",
+    "/tmp/AD-final-search.json": "70a67a8f7dd28753916d8ff106dbf284ea3c59137963624c1fd2e195490af82b",
+    "/tmp/AC-final2-preview.json": "7f4f021464735d34e203710bc94def3f7f09d87704eaaa2dad172c1e65fdc89e",
+    "/tmp/AD-final-preview.json": "fc8b86366c6c351a68f959e9c8a7aaf2c6ab945dcc5f18a6e1d0e210d87d0cb0"
+  }
+}

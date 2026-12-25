@@ -1,0 +1,155 @@
+[WebServer] (node:37) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 58 tests using 2 workers
+
+(node:50) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:49) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 [desktop-chromium] › tests/e2e/account-session.spec.mjs:55:1 › logout immediately hides private data and an already-open tab only uses the newly selected account (4.5s)
+  ✓   2 [desktop-chromium] › tests/e2e/deep-bridge.spec.mjs:9:1 › DEEP leads with a sourced comparison, opens both edition details, abstains without an actual bridge (5.1s)
+  ✓   3 [desktop-chromium] › tests/e2e/account-session.spec.mjs:90:1 › a same-login credential rotation is reused without reloading an open tab (2.3s)
+  ✓   5 [desktop-chromium] › tests/e2e/account-session.spec.mjs:105:1 › a token refresh already in flight cannot revive a logged-out session (2.1s)
+  ✓   6 [desktop-chromium] › tests/e2e/account-session.spec.mjs:127:1 › management loads operational health only after opening its lazy reviewer bundle (1.7s)
+  ✓   7 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:38:1 › guest actual search, keyboard add, 1/3/5 trial signals, persistence, exact edition list and clear (10.4s)
+  ✓   8 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:49:1 › authenticated browser trial stays separate and only explicitly selected entries are imported; prior note and browser list survive (1.6s)
+  ✓   9 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:59:1 › blocked browser storage is stated honestly and guest edits stay in memory (2.9s)
+  ✓  10 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:64:1 › browser-local updates sync across tabs, but a fresh browser context has no guest taste (3.0s)
+  ✓  11 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:75:1 › 20-item trial limit is visible and cannot silently add a 21st edition (1.5s)
+  ✓   4 [desktop-chromium] › tests/e2e/guest-trial-authenticated.spec.mjs:8:1 › isolated authenticated accounts use actual save and recommendation handlers: 0/1/3/5, contrasting profiles, explicit guest import (25.6s)
+  ✓  12 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:86:2 › offline guest trial › locally cached trial can add a liked work offline and retain it after offline reload (1.5s)
+  ✓  14 [desktop-chromium] › tests/e2e/offline-shell.spec.mjs:11:1 › offline navigation retains the privacy document instead of sending readers home (1.3s)
+  ✓  15 [desktop-chromium] › tests/e2e/offline-shell.spec.mjs:30:1 › install clears only older Constellation shell caches and keeps unrelated caches (656ms)
+  ✓  13 [desktop-chromium] › tests/e2e/mode-evidence.spec.mjs:8:1 › VISUAL shows concrete form for Whiplash and never passes a subject label off as camera evidence (5.3s)
+  ✓  16 [desktop-chromium] › tests/e2e/preview-address-k.spec.mjs:30:1 › explicit 130 preview persists in search, six tab URLs, work navigation, back/forward, refresh, shared fresh URL (3.8s)
+  ✓  18 [desktop-chromium] › tests/e2e/preview-address-k.spec.mjs:68:1 › stable access never inherits preview from a previously opened tab, even if same browser storage (2.1s)
+  ✓  17 [desktop-chromium] › tests/e2e/reason-first-u.spec.mjs:37:1 › reason-first actual default: verified and unverified cards stay truthful; one tap reveals exact links and internal score (5.0s)
+  ✓  19 [desktop-chromium] › tests/e2e/reason-grounding-m.spec.mjs:5:1 › ordinary default search suppresses the old generic MOOD question, and STORY shows an exact checked comparison and sources (3.7s)
+  ✓  20 [desktop-chromium] › tests/e2e/reason-first-u.spec.mjs:50:1 › work details collapse technical numbers by default; keyboard disclosure keeps metadata correction, sources and save controls usable (5.5s)
+  ✓  21 [desktop-chromium] › tests/e2e/recommendation-journey.spec.mjs:11:1 › the old Persona → Snow Country → Eternal Sunshine route cannot suggest a visited alias after refresh or changing mode (4.1s)
+  ✓  22 [desktop-chromium] › tests/e2e/reason-first-u.spec.mjs:67:1 › preview keeps exact comparative evidence and exposes source links without claiming source-checked default status (2.1s)
+  ✓  23 [desktop-chromium] › tests/e2e/visual-legacy-j.spec.mjs:29:1 › VISUAL exact legacy-attested receipt shows independent source links after ordinary tab navigation (2.3s)
+  ✓  24 [desktop-chromium] › tests/e2e/visual-repair-i.spec.mjs:9:1 › VISUAL additions reach an exact search-only edition without filling unrelated modes (2.6s)
+  ✓  25 [desktop-chromium] › tests/e2e/visual-legacy-j.spec.mjs:39:1 › VISUAL temporal fact correction shows accurate match cut and not repeated era switching (1.9s)
+  ✓  26 [desktop-chromium] › tests/e2e/visual-replacement-k.spec.mjs:6:1 › a new verified replacement is visibly evidence-linked and its preview address survives refresh (2.5s)
+  ✓  27 [desktop-chromium] › tests/e2e/visual-replacement-l.spec.mjs:23:1 › L checked visual replacement actually reaches the ordinary preview search, tabs, evidence foldout and refresh (2.4s)
+  ✓  29 [desktop-chromium] › tests/e2e/visual-replacement-l.spec.mjs:35:1 › L independently established nonvisual prose comparison no longer appears in the preview and has no automatic filler (2.0s)
+(node:814) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  30 [mobile-chromium] › tests/e2e/account-session.spec.mjs:55:1 › logout immediately hides private data and an already-open tab only uses the newly selected account (3.9s)
+  ✓  31 [mobile-chromium] › tests/e2e/account-session.spec.mjs:90:1 › a same-login credential rotation is reused without reloading an open tab (1.4s)
+  ✘  28 [desktop-chromium] › tests/e2e/visual-replacement-k.spec.mjs:39:1 › rejected non-visual prose comparison is held honestly and a shorter deck explains the gap (9.0s)
+(node:974) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  32 [mobile-chromium] › tests/e2e/account-session.spec.mjs:105:1 › a token refresh already in flight cannot revive a logged-out session (1.8s)
+  ✓  33 [mobile-chromium] › tests/e2e/account-session.spec.mjs:127:1 › management loads operational health only after opening its lazy reviewer bundle (2.8s)
+  ✓  34 [mobile-chromium] › tests/e2e/deep-bridge.spec.mjs:9:1 › DEEP leads with a sourced comparison, opens both edition details, abstains without an actual bridge (9.5s)
+  ✓  36 [mobile-chromium] › tests/e2e/guest-trial.spec.mjs:38:1 › guest actual search, keyboard add, 1/3/5 trial signals, persistence, exact edition list and clear (11.5s)
+  ✓  37 [mobile-chromium] › tests/e2e/guest-trial.spec.mjs:49:1 › authenticated browser trial stays separate and only explicitly selected entries are imported; prior note and browser list survive (1.9s)
+  ✓  38 [mobile-chromium] › tests/e2e/guest-trial.spec.mjs:59:1 › blocked browser storage is stated honestly and guest edits stay in memory (1.8s)
+  ✓  35 [mobile-chromium] › tests/e2e/guest-trial-authenticated.spec.mjs:8:1 › isolated authenticated accounts use actual save and recommendation handlers: 0/1/3/5, contrasting profiles, explicit guest import (24.1s)
+  ✓  39 [mobile-chromium] › tests/e2e/guest-trial.spec.mjs:64:1 › browser-local updates sync across tabs, but a fresh browser context has no guest taste (2.9s)
+  ✓  41 [mobile-chromium] › tests/e2e/guest-trial.spec.mjs:75:1 › 20-item trial limit is visible and cannot silently add a 21st edition (1.2s)
+  ✓  42 [mobile-chromium] › tests/e2e/guest-trial.spec.mjs:86:2 › offline guest trial › locally cached trial can add a liked work offline and retain it after offline reload (1.1s)
+  ✓  43 [mobile-chromium] › tests/e2e/offline-shell.spec.mjs:11:1 › offline navigation retains the privacy document instead of sending readers home (863ms)
+  ✓  44 [mobile-chromium] › tests/e2e/offline-shell.spec.mjs:30:1 › install clears only older Constellation shell caches and keeps unrelated caches (964ms)
+  ✓  40 [mobile-chromium] › tests/e2e/mode-evidence.spec.mjs:8:1 › VISUAL shows concrete form for Whiplash and never passes a subject label off as camera evidence (5.6s)
+  ✓  45 [mobile-chromium] › tests/e2e/preview-address-k.spec.mjs:30:1 › explicit 130 preview persists in search, six tab URLs, work navigation, back/forward, refresh, shared fresh URL (3.9s)
+  ✓  46 [mobile-chromium] › tests/e2e/reason-first-u.spec.mjs:37:1 › reason-first actual default: verified and unverified cards stay truthful; one tap reveals exact links and internal score (5.3s)
+  ✓  47 [mobile-chromium] › tests/e2e/preview-address-k.spec.mjs:68:1 › stable access never inherits preview from a previously opened tab, even if same browser storage (2.2s)
+  ✓  49 [mobile-chromium] › tests/e2e/reason-grounding-m.spec.mjs:5:1 › ordinary default search suppresses the old generic MOOD question, and STORY shows an exact checked comparison and sources (4.2s)
+  ✓  48 [mobile-chromium] › tests/e2e/reason-first-u.spec.mjs:50:1 › work details collapse technical numbers by default; keyboard disclosure keeps metadata correction, sources and save controls usable (4.7s)
+  ✓  51 [mobile-chromium] › tests/e2e/reason-first-u.spec.mjs:67:1 › preview keeps exact comparative evidence and exposes source links without claiming source-checked default status (2.2s)
+  ✓  52 [mobile-chromium] › tests/e2e/visual-legacy-j.spec.mjs:29:1 › VISUAL exact legacy-attested receipt shows independent source links after ordinary tab navigation (2.1s)
+  ✓  50 [mobile-chromium] › tests/e2e/recommendation-journey.spec.mjs:11:1 › the old Persona → Snow Country → Eternal Sunshine route cannot suggest a visited alias after refresh or changing mode (6.3s)
+  ✓  53 [mobile-chromium] › tests/e2e/visual-legacy-j.spec.mjs:39:1 › VISUAL temporal fact correction shows accurate match cut and not repeated era switching (2.2s)
+  ✓  55 [mobile-chromium] › tests/e2e/visual-replacement-k.spec.mjs:6:1 › a new verified replacement is visibly evidence-linked and its preview address survives refresh (2.4s)
+  ✓  54 [mobile-chromium] › tests/e2e/visual-repair-i.spec.mjs:9:1 › VISUAL additions reach an exact search-only edition without filling unrelated modes (2.8s)
+  ✓  57 [mobile-chromium] › tests/e2e/visual-replacement-l.spec.mjs:23:1 › L checked visual replacement actually reaches the ordinary preview search, tabs, evidence foldout and refresh (2.4s)
+  ✓  58 [mobile-chromium] › tests/e2e/visual-replacement-l.spec.mjs:35:1 › L independently established nonvisual prose comparison no longer appears in the preview and has no automatic filler (1.9s)
+  ✘  56 [mobile-chromium] › tests/e2e/visual-replacement-k.spec.mjs:39:1 › rejected non-visual prose comparison is held honestly and a shorter deck explains the gap (9.2s)
+
+
+  1) [desktop-chromium] › tests/e2e/visual-replacement-k.spec.mjs:39:1 › rejected non-visual prose comparison is held honestly and a shorter deck explains the gap
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  locator('#recommendations').locator('article[data-card-id]')
+    Expected: 2
+    Received: 0
+    Timeout:  7000ms
+
+    Call log:
+      - Expect "toHaveCount" locator('#recommendations').locator('article[data-card-id]') with timeout 7000ms
+      - waiting for locator('#recommendations').locator('article[data-card-id]')
+        17 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      51 |  const panel=page.locator('#recommendations');
+      52 |  for(const t of ['deep','story','mood','idea','visual']){await page.locator('#modeTabs [data-mode="'+t+'"]').click();await expect(panel).toHaveAttribute('aria-busy','false');}
+    > 53 |  await expect(panel.locator('article[data-card-id]')).toHaveCount(2);
+         |                                                       ^
+      54 |  await expect(panel.locator('article[data-card-id]').filter({hasText:'퍼소나'})).toHaveCount(0);
+      55 |  await expect(panel.locator('[data-held-k]')).toContainText('다른 연결 방식도 살펴보세요');
+      56 | });
+        at ./tests/e2e/visual-replacement-k.spec.mjs:53:55
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/visual-replacement-k-rejec-0dfc0-orter-deck-explains-the-gap-desktop-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/visual-replacement-k-rejec-0dfc0-orter-deck-explains-the-gap-desktop-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/visual-replacement-k-rejec-0dfc0-orter-deck-explains-the-gap-desktop-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results/visual-replacement-k-rejec-0dfc0-orter-deck-explains-the-gap-desktop-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [mobile-chromium] › tests/e2e/visual-replacement-k.spec.mjs:39:1 › rejected non-visual prose comparison is held honestly and a shorter deck explains the gap
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  locator('#recommendations').locator('article[data-card-id]')
+    Expected: 2
+    Received: 0
+    Timeout:  7000ms
+
+    Call log:
+      - Expect "toHaveCount" locator('#recommendations').locator('article[data-card-id]') with timeout 7000ms
+      - waiting for locator('#recommendations').locator('article[data-card-id]')
+        17 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      51 |  const panel=page.locator('#recommendations');
+      52 |  for(const t of ['deep','story','mood','idea','visual']){await page.locator('#modeTabs [data-mode="'+t+'"]').click();await expect(panel).toHaveAttribute('aria-busy','false');}
+    > 53 |  await expect(panel.locator('article[data-card-id]')).toHaveCount(2);
+         |                                                       ^
+      54 |  await expect(panel.locator('article[data-card-id]').filter({hasText:'퍼소나'})).toHaveCount(0);
+      55 |  await expect(panel.locator('[data-held-k]')).toContainText('다른 연결 방식도 살펴보세요');
+      56 | });
+        at ./tests/e2e/visual-replacement-k.spec.mjs:53:55
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/visual-replacement-k-rejec-0dfc0-orter-deck-explains-the-gap-mobile-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/visual-replacement-k-rejec-0dfc0-orter-deck-explains-the-gap-mobile-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/visual-replacement-k-rejec-0dfc0-orter-deck-explains-the-gap-mobile-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results/visual-replacement-k-rejec-0dfc0-orter-deck-explains-the-gap-mobile-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2 failed
+    [desktop-chromium] › tests/e2e/visual-replacement-k.spec.mjs:39:1 › rejected non-visual prose comparison is held honestly and a shorter deck explains the gap
+    [mobile-chromium] › tests/e2e/visual-replacement-k.spec.mjs:39:1 › rejected non-visual prose comparison is held honestly and a shorter deck explains the gap
+  56 passed (2.1m)

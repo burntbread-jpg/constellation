@@ -1,0 +1,410 @@
+[
+  {
+    "id": "7f8866f082c2176d69",
+    "source": "FILM|2006|신나는 동물농장",
+    "mode": "discovery",
+    "slot": 1,
+    "sourceId": "tmdb:movie:9907",
+    "sourceCreator": "스티브 오데커크",
+    "target": "BOOK|2007|채식주의자",
+    "targetId": "catalog:book:채식주의자:series",
+    "targetCreator": "한강",
+    "reason": "연결 적합성은 미검증이에요. 기존 새롭게 발견할 구체적인 지점 출처 조사에서 찾은 비교용 단서입니다.\n〈신나는 동물농장〉 자유롭게 노래하고 춤추며 장난치는 오티스의 생활 방식은 그를 못마땅하게 보는 아버지 벤의 기대와 충돌한다.\n〈채식주의자〉 영혜는 끔찍한 꿈 이후 육식을 거부한다. 가족이 그 선택을 받아들이기보다 종전의 생활 방식으로 돌려놓으려 하면서 일상의 갈등이 심해진다.",
+    "citations": [
+      {
+        "edition": "FILM|2006|신나는 동물농장",
+        "source": "https://www.paramount.com/movies/barnyard",
+        "label": "Paramount 공식 영화 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|2007|채식주의자",
+        "source": "https://www.changbi.com/BookDetail?bookid=1600",
+        "label": "창비 2007 원판 공식 소개",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "66015527722915aca1",
+    "source": "ANIME|2023|장송의 프리렌",
+    "mode": "discovery",
+    "slot": 1,
+    "sourceId": "tmdb:tv:209867",
+    "sourceCreator": "사이토 케이이치로",
+    "target": "FILM|2021|드라이브 마이 카",
+    "targetId": "catalog:film:드라이브마이카:2021",
+    "targetCreator": "하마구치 류스케",
+    "reason": "가후쿠가 매일 같은 대본을 듣고 프리렌이 같은 길을 다시 걷는 동안 달라지는 건 대답할 수 없는 상대를 이해하는 쪽이다.",
+    "citations": []
+  },
+  {
+    "id": "1b4174d2b41622c10e",
+    "source": "MANGA|2001|강철의 연금술사",
+    "mode": "discovery",
+    "slot": 1,
+    "sourceId": "anilist:30025",
+    "sourceCreator": "아라카와 히로무",
+    "target": "ANIME|2003|텍스놀라이즈",
+    "targetId": "catalog:anime:텍스놀라이즈:2003",
+    "targetCreator": "하마사키 히로시",
+    "reason": "에드의 의수에는 윈리와 자란 세월이, 이치세의 의수에는 그를 개조한 도시의 이해관계가 매달려 있다.",
+    "citations": []
+  },
+  {
+    "id": "9429d4f79fdb0ca0b5",
+    "source": "BOOK|1884|허클베리 핀의 모험",
+    "mode": "story",
+    "slot": 1,
+    "sourceId": "catalog:book:허클베리핀의모험:series",
+    "sourceCreator": "마크 트웨인",
+    "target": "ANIME|2011|마법소녀 마도카 마기카",
+    "targetId": "catalog:anime:마법소녀마도카마기카:2011",
+    "targetCreator": "신보 아키유키",
+    "reason": "〈허클베리 핀의 모험〉과 〈마법소녀 마도카 마기카〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": []
+  },
+  {
+    "id": "5b0361ef9112ae7783",
+    "source": "FILM|2000|메멘토",
+    "mode": "story",
+    "slot": 1,
+    "sourceId": "tmdb:movie:77",
+    "sourceCreator": "크리스토퍼 놀런",
+    "target": "GAME|2022|SIGNALIS",
+    "targetId": "static:game:SIGNALIS",
+    "targetCreator": "rose-engine",
+    "reason": "엘스터에게는 낡은 사진 한 장이, 레너드에게는 사진 밑의 몇 글자가 지금의 자신에게 내리는 과거의 명령이다.",
+    "citations": []
+  },
+  {
+    "id": "864ac85297bc2f9c9f",
+    "source": "ANIME|1995|신세기 에반게리온",
+    "mode": "story",
+    "slot": 1,
+    "sourceId": "catalog:anime:신세기에반게리온:1995",
+    "sourceCreator": "안노 히데아키",
+    "target": "BOOK|1868|작은 아씨들",
+    "targetId": "catalog:book:작은아씨들:series",
+    "targetCreator": "루이자 메이 올컷",
+    "reason": "겐도의 출격 명령은 신지가 기다려 온 아버지의 부름과 같은 목소리로 온다. 조는 원고를 처음 팔면서 돈을 벌기 위해 고칠 문장과 끝까지 지킬 문장을 가르기 시작한다.",
+    "citations": []
+  },
+  {
+    "id": "a9f1793bb243884d73",
+    "source": "BOOK|2012|Pianist Now(피아니스트 나우)",
+    "mode": "mood",
+    "slot": 1,
+    "sourceId": "googlebooks:F4amtgAACAAJ",
+    "sourceCreator": "김주영",
+    "target": "FILM|1966|퍼소나",
+    "targetId": "tmdb:movie:797",
+    "targetCreator": "잉마르 베리만",
+    "reason": "피아노의 건반만 보면 똑같아도 손끝을 따라 들으면 연주자의 차이가 선명하다. 엘리사베트가 아무 말도 하지 않자 상대는 그 얼굴에서 듣고 싶은 대답을 읽는다.",
+    "citations": []
+  },
+  {
+    "id": "243887140dfacc81a6",
+    "source": "FILM|1970|컨택트",
+    "mode": "mood",
+    "slot": 1,
+    "sourceId": "tmdb:movie:210275",
+    "sourceCreator": "파울리노 비오타",
+    "target": "BOOK|1925|위대한 개츠비",
+    "targetId": "catalog:book:위대한개츠비:series",
+    "targetCreator": "F. 스콧 피츠제럴드",
+    "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈컨택트〉 해석 단서: 비밀 활동을 하는 사람들과 일상을 공유하는 숙소에 불확실성이 더해지면서 압박감과 불안을 느끼게 한다.\n〈위대한 개츠비〉 해석 단서: 어두운 물 건너편의 작고 먼 초록색 불빛을 향해 팔을 뻗는 개츠비의 모습에는 쉽게 닿지 못하는 존재와 시간에 대한 그리움이 담긴다.",
+    "citations": [
+      {
+        "edition": "FILM|1970|컨택트",
+        "source": "https://filmotecadegalicia.xunta.gal/es/contactos",
+        "label": "갈리시아 영화자료원 공식 상영 기록",
+        "facet": "mood",
+        "kind": "inference"
+      },
+      {
+        "edition": "BOOK|1925|위대한 개츠비",
+        "source": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
+        "label": "Project Gutenberg 원문",
+        "facet": "mood",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "4eddf2b07b7ef82474",
+    "source": "ANIME|1999|소녀혁명 우테나 - Adolescence 묵시록",
+    "mode": "mood",
+    "slot": 1,
+    "sourceId": "tmdb:movie:19738",
+    "sourceCreator": "이쿠하라 쿠니히코",
+    "target": "BOOK|1995|눈먼 자들의 도시",
+    "targetId": "catalog:book:눈먼자들의도시:series",
+    "targetCreator": "주제 사라마구",
+    "reason": "〈소녀혁명 우테나 - Adolescence 묵시록〉과 〈눈먼 자들의 도시〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": []
+  },
+  {
+    "id": "0227964a10ea7bd87d",
+    "source": "MANGA|1996|도박묵시록 카이지",
+    "mode": "mood",
+    "slot": 1,
+    "sourceId": "catalog:manga:도박묵시록카이지:series",
+    "sourceCreator": "후쿠모토 노부유키",
+    "target": "BOOK|1985|시녀 이야기",
+    "targetId": "catalog:book:시녀이야기:series",
+    "targetCreator": "마거릿 애트우드",
+    "reason": "길리어드의 의식과 카이지의 도박에서 승낙을 받는 사람은 거절할 때의 벌까지 미리 정해 뒀다.",
+    "citations": []
+  },
+  {
+    "id": "e44eb593760dffab89",
+    "source": "BOOK|1967|시간을 달리는 소녀",
+    "mode": "idea",
+    "slot": 1,
+    "sourceId": "catalog:book:시간을달리는소녀:series",
+    "sourceCreator": "쓰쓰이 야스타카",
+    "target": "GAME|2022|SIGNALIS",
+    "targetId": "static:game:SIGNALIS",
+    "targetCreator": "rose-engine",
+    "reason": "실험실의 향과 라디오의 주파수는 두 소녀가 떠난 줄도 몰랐던 어제로 돌아가는 비밀 통로다.",
+    "citations": []
+  },
+  {
+    "id": "5a6af1d603ea484cab",
+    "source": "FILM|2008|다크 나이트",
+    "mode": "idea",
+    "slot": 1,
+    "sourceId": "tmdb:movie:155",
+    "sourceCreator": "크리스토퍼 놀런",
+    "target": "MANGA|1999|20세기 소년",
+    "targetId": "catalog:manga:20세기소년:series",
+    "targetCreator": "우라사와 나오키",
+    "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈다크 나이트〉 해석 단서: 타인을 보호하기 위한 행동이라도 스스로 정한 윤리적 한계를 넘어서면 정의라고 할 수 있는가?\n〈20세기 소년〉 해석 단서: 어린 시절의 말과 상상력이 어른의 세계에서 위험한 결과와 연결될 때 과거의 자신에 대해서도 책임져야 할까?",
+    "citations": [
+      {
+        "edition": "FILM|2008|다크 나이트",
+        "source": "https://watch.afi.com/movie/the-dark-knight",
+        "label": "AFI 공식 영화 소개",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "MANGA|1999|20세기 소년",
+        "source": "https://www.viz.com/naoki-urasawa-s-20th-century-boys",
+        "label": "VIZ 원작 만화 출판사 안내",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "5e5a9e4a7c40fb3929",
+    "source": "TV|2025|올 허 폴트: 그날의 책임",
+    "mode": "idea",
+    "slot": 1,
+    "sourceId": "tmdb:tv:246386",
+    "sourceCreator": "Megan Gallagher",
+    "target": "BOOK|1987|빌러비드",
+    "targetId": "catalog:book:빌러비드:series",
+    "targetCreator": "토니 모리슨",
+    "reason": "아이를 데리러 간 집에서 문을 연 사람이 약속 자체를 모른다고 한다. 124번지의 가족이 입을 다문 과거를 집 안의 유령이 온몸으로 떠든다.",
+    "citations": []
+  },
+  {
+    "id": "7c9ecc0b3df3209f84",
+    "source": "BOOK|1878|안나 카레니나",
+    "mode": "visual",
+    "slot": 1,
+    "sourceId": "catalog:book:안나카레니나:series",
+    "sourceCreator": "레프 톨스토이",
+    "target": "FILM|1972|솔라리스",
+    "targetId": "catalog:film:솔라리스:1972",
+    "targetCreator": "안드레이 타르콥스키",
+    "reason": "〈안나 카레니나〉과 〈솔라리스〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": []
+  },
+  {
+    "id": "0e00754fd05649b1ad",
+    "source": "FILM|2024|인사이드 아웃 2",
+    "mode": "visual",
+    "slot": 1,
+    "sourceId": "tmdb:movie:1022789",
+    "sourceCreator": "켈시 맨",
+    "target": "ANIME|2006|데스노트",
+    "targetId": "catalog:anime:데스노트:2006",
+    "targetCreator": "아라키 테츠로",
+    "reason": "붉은색과 푸른색을 먼저 보면 대사가 없어도 인물을 가를 수 있다. 데스노트는 대결 때 얼굴빛을 바꾸고, 픽사는 몸의 실루엣부터 두 색에 맞춘다.\n〈데스노트〉 라이토와 L을 대비시키는 장면에서 머리와 눈이 평소 색을 벗어나 각각 붉게, 푸르게 그려진다.\n〈인사이드 아웃 2〉 버럭은 빨갛고 모서리가 각진 직사각형, 슬픔은 푸른 물방울 꼴로 몸 전체를 설계했다.",
+    "citations": [
+      {
+        "edition": "ANIME|2006|데스노트",
+        "source": "https://opus.bibliothek.uni-augsburg.de/opus4/frontdoor/deliver/index/docId/110484/file/Genck_Diss.pdf#page=105",
+        "label": "아우크스부르크 대학 · TV 원화면 분석",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2024|인사이드 아웃 2",
+        "source": "https://lumiere-a.akamaihd.net/v1/documents/inside_out_2_production_notes_updated_final_05-23-2024_739b6142.pdf#page=11",
+        "label": "Disney/Pixar · 인사이드 아웃 2 제작노트",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "e469bb4633402566b0",
+    "source": "ANIME|2017|보석의 나라",
+    "mode": "visual",
+    "slot": 1,
+    "sourceId": "catalog:anime:보석의나라:2017",
+    "sourceCreator": "쿄고쿠 타카히코",
+    "target": "FILM|2020|소울",
+    "targetId": "tmdb:movie:508442",
+    "targetCreator": "피트 닥터",
+    "reason": "둘 다 투명도를 사실대로 놓지 않는다. 포스는 안쪽 면을 더해 단단해 보이고, 소울의 영혼은 흐린 부피 안에서 표정선만 또렷이 남는다.\n〈보석의 나라〉 포스의 머리 안에 반사·굴절용 모델을 넣고 투명도를 조절해 머리통이 비치지 않으면서 단단한 보석처럼 보이게 했다.\n〈소울〉 영혼은 후디니로 부드러운 반투명 볼륨을 만들고 그 안에서도 표정선을 읽을 수 있게 별도로 가공했다.",
+    "citations": [
+      {
+        "edition": "ANIME|2017|보석의 나라",
+        "source": "https://cgworld.jp/feature/201710-cgw231T2-houseki-3.html",
+        "label": "오렌지 제작진 · CGWORLD",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2020|소울",
+        "source": "https://history.siggraph.org/wp-content/uploads/2022/08/2020-Talks-Fong_Finding-the-Look-of-Souls.pdf",
+        "label": "픽사 제작진 SIGGRAPH 발표",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "f84e4341c45b1d011f",
+    "source": "BOOK|1898|나사의 회전",
+    "mode": "deep",
+    "slot": 1,
+    "sourceId": "catalog:book:나사의회전:series",
+    "sourceCreator": "헨리 제임스",
+    "target": "MANGA|1999|20세기 소년",
+    "targetId": "catalog:manga:20세기소년:series",
+    "targetCreator": "우라사와 나오키",
+    "reason": "〈나사의 회전〉과 〈20세기 소년〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": []
+  },
+  {
+    "id": "fa78a9f8d862904d5d",
+    "source": "FILM|2004|이터널 선샤인",
+    "mode": "deep",
+    "slot": 1,
+    "sourceId": "tmdb:movie:38",
+    "sourceCreator": "미셸 공드리",
+    "target": "BOOK|2017|the sun and her flowers",
+    "targetId": "openlibrary:/works/OL17800586W",
+    "targetCreator": "Rupi Kaur",
+    "reason": "상처를 삭제해야만 회복할 수 있다는 믿음을 다른 두 시간 구조로 시험한다. 시집은 시들어 가는 단계까지 성장의 일부로 배치하고, 영화는 기억이 지워지는 과정에서 그 기억의 가치를 확인시킨다.\n〈이터널 선샤인〉 조엘은 사랑의 아픈 기억을 지우는 시술을 택하지만 기억을 잃을수록 여전히 사랑함을 깨닫는다.\n〈the sun and her flowers〉 상실과 회복을 시들기·떨어지기·뿌리내리기·일어서기·피기라는 꽃의 다섯 단계로 배치해 상처를 생애 안에 놓는다.",
+    "citations": [
+      {
+        "edition": "FILM|2004|이터널 선샤인",
+        "source": "https://www.focusfeatures.com/eternal_sunshine_of_the_spotless_mind",
+        "label": "Focus Features 공식 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2004|이터널 선샤인",
+        "source": "https://www.focusfeatures.com/eternal_sunshine_of_the_spotless_mind",
+        "label": "Focus Features 공식 소개",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "BOOK|2017|the sun and her flowers",
+        "source": "https://rupikaur.com/pages/the-sun-and-her-flowers",
+        "label": "Rupi Kaur 공식 책 소개",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|2017|the sun and her flowers",
+        "source": "https://rupikaur.com/pages/the-sun-and-her-flowers",
+        "label": "Rupi Kaur 공식 책 소개",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "62fb22feac084215e1",
+    "source": "ANIME|2014|핑퐁",
+    "mode": "deep",
+    "slot": 1,
+    "sourceId": "catalog:anime:핑퐁:2014",
+    "sourceCreator": "유아사 마사아키",
+    "target": "ANIME|2016|모브 사이코 100",
+    "targetId": "catalog:anime:모브사이코100:2016",
+    "targetCreator": "타치카와 유즈루",
+    "reason": "연결 적합성은 미검증이에요. 기존 매체를 건너 잇는 구조 출처 조사에서 찾은 비교용 단서입니다.\n〈핑퐁〉 스마일을 처음 탁구로 이끌었던 페코 앞에 다른 학교의 중국 유학생 쿵원거가 나타나며 두 친구 바깥의 실력 차가 문제가 된다.\n〈모브 사이코 100〉 모브는 보통 학생으로 살겠다고 초능력을 눌러 둔다. 그러나 감정이 고조되어 100에 이르면 그 노력이 한계에 부딪힌다.",
+    "citations": [
+      {
+        "edition": "ANIME|2014|핑퐁",
+        "source": "https://www.pingpong-anime.tv/sp/story/introduction.html",
+        "label": "TV 애니메이션 공식 소개 · 2014년판",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2016|모브 사이코 100",
+        "source": "https://www.b-ch.com/titles/5242/",
+        "label": "반다이 채널 · 2016년 TV 1기",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "0e2797432feb5d6413",
+    "source": "MANGA|2022|데스노트 단편집",
+    "mode": "deep",
+    "slot": 1,
+    "sourceId": "googlebooks:0uVtEAAAQBAJ",
+    "sourceCreator": "Tsugumi Oba, Takeshi Obata",
+    "target": "ANIME|1997|신세기 에반게리온 극장판 사도신생",
+    "targetId": "tmdb:movie:21832",
+    "targetCreator": "안노 히데아키 · 마사유키 · 츠루마키 카즈야",
+    "reason": "기존 서사의 끝이 후속 판본에서 다시 열리는 방식이 다르다. 사도신생은 관객이 이미 본 사건을 정리한 뒤 결말 자체가 달라질 가능성을 열고, 데스노트 단편집은 다른 인물과 시기의 이야기로 끝났던 본편의 문제를 다시 검토하게 한다.\n〈신세기 에반게리온 극장판 사도신생〉 TV 1~24화의 재편집 뒤에 TV판과 다른 제25화의 일부를 붙여 두 부분을 구성한다.\n〈데스노트 단편집〉 C-Kira와 a-Kira의 별개 이야기, 파일럿 만화 및 L의 짧은 삽화를 한 권에 모았다.",
+    "citations": [
+      {
+        "edition": "ANIME|1997|신세기 에반게리온 극장판 사도신생",
+        "source": "https://gkids.com/films/evangelion-death-true2-rebirth/",
+        "label": "GKIDS · 1997년 최초 극장판 및 후대 편집본 구별",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|1997|신세기 에반게리온 극장판 사도신생",
+        "source": "https://gkids.com/films/evangelion-death-true2-rebirth/",
+        "label": "GKIDS 원편집 개봉 설명",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "MANGA|2022|데스노트 단편집",
+        "source": "https://www.viz.com/manga-books/manga/death-note-short-stories/product/7069/digital",
+        "label": "공식 출판사·배급사·제작사 작품 안내",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "MANGA|2022|데스노트 단편집",
+        "source": "https://www.viz.com/manga-books/manga/death-note-short-stories/product/7069/digital",
+        "label": "공식 출판사·배급사·제작사 작품 안내",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  }
+]

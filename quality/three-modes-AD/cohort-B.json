@@ -1,0 +1,4547 @@
+[
+  {
+    "seedIndex": 482,
+    "source": "BOOK|1847|폭풍의 언덕",
+    "sourceId": "catalog:book:폭풍의언덕:series",
+    "sourceCreator": "에밀리 브론테",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "캐서린이 히스클리프에 대한 마음을 이야기하지만 말을 듣는 사람들 사이에는 오해의 여지가 생긴다. 닿지 못한 마음의 불안과 그리움이 깔린다.",
+      "axis": "separation-longing",
+      "kind": "inference",
+      "url": "https://www.gutenberg.org/cache/epub/768/pg768-images.html",
+      "label": "Project Gutenberg 원문"
+    },
+    "baselineFirst": {
+      "target": "FILM|2000|화양연화",
+      "targetId": "fallback:film:in-the-mood",
+      "targetCreator": "왕가위",
+      "status": "needs-review",
+      "reason": "〈폭풍의 언덕〉과 〈화양연화〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+      "citations": []
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "FILM|2016|아가씨",
+        "id": "catalog:film:아가씨:2016",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "FILM|2015|하이-라이즈",
+        "id": "tmdb:movie:254302",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "FILM|2023|패스트 라이브즈",
+        "id": "catalog:film:패스트라이브즈:2023",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "BOOK|1847|제인 에어",
+        "id": "catalog:book:제인에어:series",
+        "status": "source-checked"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "FILM|2004|이터널 선샤인",
+        "id": "fallback:film:eternal-sunshine",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "ANIME|2001|센과 치히로의 행방불명",
+        "id": "catalog:anime:센과치히로의행방불명:2001",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "FILM|2000|화양연화",
+        "id": "fallback:film:in-the-mood",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "FILM|2019|어스",
+        "id": "tmdb:movie:458723",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "ANIME|1998|카우보이 비밥",
+        "id": "catalog:anime:카우보이비밥:1998",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "FILM|2015|캐롤",
+        "id": "tmdb:movie:258480",
+        "status": "source-checked"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "GAME|2022|SIGNALIS",
+        "id": "static:game:SIGNALIS",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "FILM|2019|기생충",
+        "id": "fallback:film:parasite",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "ANIME|2003|도쿄 갓파더즈",
+        "id": "anilist:759",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "FILM|2018|어느 가족",
+        "id": "catalog:film:어느가족:2018",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "MANGA|2001|강철의 연금술사",
+        "id": "fallback:manga:fullmetal-alchemist",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "ANIME|2026|장송의 프리렌 2기",
+        "id": "catalog:anime:장송의프리렌2기:2026",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "FILM|2019|타오르는 여인의 초상",
+        "id": "catalog:film:타오르는여인의초상:2019",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "TV|2021|오징어 게임",
+        "id": "tmdb:tv:93405",
+        "status": "needs-review"
+      }
+    ]
+  },
+  {
+    "seedIndex": 532,
+    "source": "BOOK|1886|지킬 박사와 하이드 씨",
+    "sourceId": "catalog:book:지킬박사와하이드씨:series",
+    "sourceCreator": "로버트 루이스 스티븐슨",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "변호사 어터슨은 하이드의 정체를 확인하기 위해 그가 드나드는 문을 지켜본다. 평범한 도시의 밤이 설명할 수 없는 불길함으로 바뀐다.",
+      "axis": "uncanny-dread",
+      "kind": "observed",
+      "url": "https://www.gutenberg.org/cache/epub/43/pg43-images.html",
+      "label": "Project Gutenberg 원문"
+    },
+    "baselineFirst": {
+      "target": "FILM|2008|시네도키, 뉴욕",
+      "targetId": "tmdb:movie:4960",
+      "targetCreator": "찰리 카우프먼",
+      "status": "needs-review",
+      "reason": "〈지킬 박사와 하이드 씨〉과 〈시네도키, 뉴욕〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+      "citations": []
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "MANGA|2007|오야스미 푼푼",
+        "id": "catalog:manga:오야스미푼푼:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "FILM|1958|현기증",
+        "id": "catalog:film:현기증:1958",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "ANIME|1995|공각기동대",
+        "id": "fallback:anime:ghost-in-the-shell",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "BOOK|1866|죄와 벌",
+        "id": "catalog:book:죄와벌:series",
+        "status": "source-checked"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "FILM|2019|타오르는 여인의 초상",
+        "id": "catalog:film:타오르는여인의초상:2019",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "FILM|2016|문라이트",
+        "id": "catalog:film:문라이트:2016",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "FILM|2008|시네도키, 뉴욕",
+        "id": "tmdb:movie:4960",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "FILM|1966|퍼소나",
+        "id": "tmdb:movie:797",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "MANGA|2001|강철의 연금술사",
+        "id": "fallback:manga:fullmetal-alchemist",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "FILM|2008|다크 나이트",
+        "id": "tmdb:movie:155",
+        "status": "source-checked"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "ANIME|1997|소녀혁명 우테나",
+        "id": "catalog:anime:소녀혁명우테나:1997",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "MANGA|1988|기생수",
+        "id": "fallback:manga:parasite",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "MANGA|1982|아키라",
+        "id": "catalog:manga:아키라:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "ANIME|1997|퍼펙트 블루",
+        "id": "fallback:anime:perfect-blue",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "FILM|2016|아가씨",
+        "id": "catalog:film:아가씨:2016",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "MANGA|2003|플루토",
+        "id": "catalog:manga:플루토:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "FILM|2001|멀홀랜드 드라이브",
+        "id": "catalog:film:멀홀랜드드라이브:2001",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "ANIME|2003|텍스놀라이즈",
+        "id": "catalog:anime:텍스놀라이즈:2003",
+        "status": "needs-review"
+      }
+    ]
+  },
+  {
+    "seedIndex": 11,
+    "source": "BOOK|1995|눈먼 자들의 도시",
+    "sourceId": "googlebooks:5iHEAwAAQBAJ",
+    "sourceCreator": "주제 사라마구",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "일상적인 교통 상황에서 아무 예고 없이 시력이 사라지는 사건은 평소 의지하던 감각과 안전을 상실할 수 있다는 공포와 무력감을 일으킨다.",
+      "axis": "helplessness",
+      "kind": "inference",
+      "url": "https://www.josesaramago.org/en/book/blindness-essay/",
+      "label": "José Saramago 재단 공식 작품 해설·작가 발언"
+    },
+    "baselineFirst": {
+      "target": "MANGA|1996|도박묵시록 카이지",
+      "targetId": "catalog:manga:도박묵시록카이지:series",
+      "targetCreator": "후쿠모토 노부유키",
+      "status": "needs-review",
+      "reason": "〈눈먼 자들의 도시〉과 〈도박묵시록 카이지〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+      "citations": []
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "FILM|2010|오퍼레이션 엔드게임",
+        "id": "tmdb:movie:41135",
+        "status": "source-checked"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "ANIME|2021|서니 보이",
+        "id": "catalog:anime:서니보이:2021",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "ANIME|2013|진격의 거인",
+        "id": "catalog:anime:진격의거인:2013",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "FILM|1954|동물농장",
+        "id": "tmdb:movie:11848",
+        "status": "source-checked"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "FILM|2011|멜랑콜리아",
+        "id": "fallback:film:melancholia",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "ANIME|1984|바람계곡의 나우시카",
+        "id": "catalog:anime:바람계곡의나우시카:1984",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "MANGA|1996|도박묵시록 카이지",
+        "id": "catalog:manga:도박묵시록카이지:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "FILM|2019|어스",
+        "id": "tmdb:movie:458723",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "ANIME|1997|퍼펙트 블루",
+        "id": "fallback:anime:perfect-blue",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "FILM|2006|칠드런 오브 맨",
+        "id": "catalog:film:칠드런오브맨:2006",
+        "status": "source-checked"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "TV|2021|오징어 게임",
+        "id": "tmdb:tv:93405",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "ANIME|2023|플루토",
+        "id": "catalog:anime:플루토:2023",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "FILM|2008|시네도키, 뉴욕",
+        "id": "tmdb:movie:4960",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "MANGA|1988|기생수",
+        "id": "fallback:manga:parasite",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "ANIME|1985|천사의 알",
+        "id": "fallback:anime:angels-egg",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "FILM|1966|퍼소나",
+        "id": "tmdb:movie:797",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "ANIME|1995|신세기 에반게리온",
+        "id": "catalog:anime:신세기에반게리온:1995",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "MANGA|1999|20세기 소년",
+        "id": "catalog:manga:20세기소년:series",
+        "status": "needs-review"
+      }
+    ]
+  },
+  {
+    "seedIndex": 478,
+    "source": "BOOK|1813|오만과 편견",
+    "sourceId": "catalog:book:오만과편견:series",
+    "sourceCreator": "제인 오스틴",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "다른 사람의 설명을 담은 편지를 읽으며 자신의 확신이 어긋날 가능성을 느끼는 순간, 부끄러움과 당혹감이 교차한다.",
+      "axis": "self-reproach",
+      "kind": "inference",
+      "url": "https://www.gutenberg.org/cache/epub/1342/pg1342-images.html",
+      "label": "Project Gutenberg 원문"
+    },
+    "baselineFirst": {
+      "target": "FILM|2003|로스트 인 트랜슬레이션",
+      "targetId": "tmdb:movie:153",
+      "targetCreator": "소피아 코폴라",
+      "status": "needs-review",
+      "reason": "〈오만과 편견〉과 〈로스트 인 트랜슬레이션〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+      "citations": []
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "FILM|2023|패스트 라이브즈",
+        "id": "catalog:film:패스트라이브즈:2023",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "FILM|2019|타오르는 여인의 초상",
+        "id": "catalog:film:타오르는여인의초상:2019",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "MANGA|2020|장송의 프리렌",
+        "id": "catalog:manga:장송의프리렌:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "BOOK|1847|제인 에어",
+        "id": "catalog:book:제인에어:series",
+        "status": "source-checked"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "FILM|2000|화양연화",
+        "id": "fallback:film:in-the-mood",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "ANIME|1997|소녀혁명 우테나",
+        "id": "catalog:anime:소녀혁명우테나:1997",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "FILM|2003|로스트 인 트랜슬레이션",
+        "id": "tmdb:movie:153",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "MANGA|2007|오야스미 푼푼",
+        "id": "catalog:manga:오야스미푼푼:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "ANIME|1997|퍼펙트 블루",
+        "id": "fallback:anime:perfect-blue",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "FILM|1989|해리가 샐리를 만났을 때",
+        "id": "tmdb:movie:639",
+        "status": "source-checked"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "FILM|2008|시네도키, 뉴욕",
+        "id": "tmdb:movie:4960",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "MANGA|2003|플루토",
+        "id": "catalog:manga:플루토:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "FILM|2004|이터널 선샤인",
+        "id": "fallback:film:eternal-sunshine",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "GAME|2022|SIGNALIS",
+        "id": "static:game:SIGNALIS",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "FILM|1966|퍼소나",
+        "id": "tmdb:movie:797",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "ANIME|1998|카우보이 비밥",
+        "id": "catalog:anime:카우보이비밥:1998",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "MANGA|2001|강철의 연금술사",
+        "id": "fallback:manga:fullmetal-alchemist",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "FILM|2003|살인의 추억",
+        "id": "catalog:film:살인의추억:2003",
+        "status": "needs-review"
+      }
+    ]
+  },
+  {
+    "seedIndex": 476,
+    "source": "BOOK|1945|동물농장",
+    "sourceId": "catalog:book:동물농장:series",
+    "sourceCreator": "조지 오웰",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "동물들이 열심히 일해도 자기 몫을 가질 수 없다고 말하는 연설에서 부당한 처지에 대한 분노와 변화를 바라는 기대가 드러난다.",
+      "axis": "collective-indignation",
+      "kind": "inference",
+      "url": "https://www.orwellfoundation.com/wp-content/uploads/2010/09/Animal-Farm1.pdf#page=4",
+      "label": "재단 공개 원작 제1장"
+    },
+    "baselineFirst": {
+      "target": "MANGA|1996|도박묵시록 카이지",
+      "targetId": "catalog:manga:도박묵시록카이지:series",
+      "targetCreator": "후쿠모토 노부유키",
+      "status": "needs-review",
+      "reason": "〈동물농장〉과 〈도박묵시록 카이지〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+      "citations": []
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "ANIME|2005|충사",
+        "id": "catalog:anime:충사:2005",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "MANGA|1999|20세기 소년",
+        "id": "catalog:manga:20세기소년:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "ANIME|1997|소녀혁명 우테나",
+        "id": "catalog:anime:소녀혁명우테나:1997",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "FILM|1984|듄",
+        "id": "tmdb:movie:841",
+        "status": "source-checked"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "MANGA|2001|강철의 연금술사",
+        "id": "fallback:manga:fullmetal-alchemist",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "TV|2021|오징어 게임",
+        "id": "tmdb:tv:93405",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "MANGA|1996|도박묵시록 카이지",
+        "id": "catalog:manga:도박묵시록카이지:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "FILM|2006|판의 미로",
+        "id": "catalog:film:판의미로:2006",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "ANIME|2021|서니 보이",
+        "id": "catalog:anime:서니보이:2021",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "FILM|2015|하이-라이즈",
+        "id": "tmdb:movie:254302",
+        "status": "source-checked"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "BOOK|2014|소년이 온다",
+        "id": "catalog:book:소년이온다:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "FILM|1999|매트릭스",
+        "id": "catalog:film:매트릭스:1999",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "BOOK|1995|눈먼 자들의 도시",
+        "id": "catalog:book:눈먼자들의도시:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "BOOK|1954|파리대왕",
+        "id": "catalog:book:파리대왕:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "BOOK|1985|시녀 이야기",
+        "id": "catalog:book:시녀이야기:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "ANIME|2013|진격의 거인",
+        "id": "catalog:anime:진격의거인:2013",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "ANIME|1988|은하영웅전설",
+        "id": "tmdb:tv:27660",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "ANIME|2024|지. -지구의 운동에 대하여-",
+        "id": "tmdb:tv:204635",
+        "status": "needs-review"
+      }
+    ]
+  },
+  {
+    "seedIndex": 481,
+    "source": "BOOK|1879|인형의 집",
+    "sourceId": "catalog:book:인형의집:series",
+    "sourceCreator": "헨리크 입센",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "겉으로는 평온해 보이는 집 안에서 노라의 선택과 남편의 기대가 맞지 않으며 익숙했던 관계에 불안과 실망이 스민다.",
+      "axis": "disillusionment",
+      "kind": "inference",
+      "url": "https://www.gutenberg.org/cache/epub/2542/pg2542-images.html",
+      "label": "Project Gutenberg 원문"
+    },
+    "baselineFirst": {
+      "target": "ANIME|2026|장송의 프리렌 2기",
+      "targetId": "catalog:anime:장송의프리렌2기:2026",
+      "targetCreator": "기타가와 도모야",
+      "status": "needs-review",
+      "reason": "〈인형의 집〉과 〈장송의 프리렌 2기〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+      "citations": []
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "FILM|1979|스토커",
+        "id": "catalog:film:스토커:1979",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "ANIME|2001|센과 치히로의 행방불명",
+        "id": "catalog:anime:센과치히로의행방불명:2001",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "FILM|2019|작은 아씨들",
+        "id": "tmdb:movie:331482",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "BOOK|1847|제인 에어",
+        "id": "catalog:book:제인에어:series",
+        "status": "source-checked"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "MANGA|1998|배가본드",
+        "id": "catalog:manga:배가본드:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "ANIME|2006|시간을 달리는 소녀",
+        "id": "tmdb:movie:14069",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "ANIME|2026|장송의 프리렌 2기",
+        "id": "catalog:anime:장송의프리렌2기:2026",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "MANGA|2000|NANA",
+        "id": "catalog:manga:nana:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "TV|2021|오징어 게임",
+        "id": "tmdb:tv:93405",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "FILM|1998|트루먼 쇼",
+        "id": "tmdb:movie:37165",
+        "status": "source-checked"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "FILM|2019|기생충",
+        "id": "fallback:film:parasite",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "ANIME|2006|데스노트",
+        "id": "catalog:anime:데스노트:2006",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "ANIME|2010|다다미 넉 장 반 세계일주",
+        "id": "catalog:anime:다다미넉장반세계일주:2010",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "FILM|2004|이터널 선샤인",
+        "id": "fallback:film:eternal-sunshine",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "ANIME|2003|도쿄 갓파더즈",
+        "id": "anilist:759",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "ANIME|1995|신세기 에반게리온",
+        "id": "catalog:anime:신세기에반게리온:1995",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "MANGA|1954|불새",
+        "id": "catalog:manga:불새:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "FILM|2018|어느 가족",
+        "id": "catalog:film:어느가족:2018",
+        "status": "needs-review"
+      }
+    ]
+  },
+  {
+    "seedIndex": 540,
+    "source": "BOOK|1884|허클베리 핀의 모험",
+    "sourceId": "catalog:book:허클베리핀의모험:series",
+    "sourceCreator": "마크 트웨인",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "다른 사람의 재산을 지켜 주려는 마음과 짐의 안전을 함께 생각해야 하는 허크의 망설임은 잘못된 선택에 대한 긴장감을 만든다.",
+      "axis": "moral-anxiety",
+      "kind": "inference",
+      "url": "https://www.gutenberg.org/cache/epub/76/pg76-images.html",
+      "label": "Project Gutenberg 원문"
+    },
+    "baselineFirst": {
+      "target": "FILM|2004|이터널 선샤인",
+      "targetId": "fallback:film:eternal-sunshine",
+      "targetCreator": "미셸 공드리",
+      "status": "needs-review",
+      "reason": "〈허클베리 핀의 모험〉과 〈이터널 선샤인〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+      "citations": []
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "ANIME|2026|장송의 프리렌 2기",
+        "id": "catalog:anime:장송의프리렌2기:2026",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "ANIME|1998|카우보이 비밥",
+        "id": "catalog:anime:카우보이비밥:1998",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "MANGA|2003|데스노트",
+        "id": "catalog:manga:데스노트:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "FILM|2006|칠드런 오브 맨",
+        "id": "catalog:film:칠드런오브맨:2006",
+        "status": "source-checked"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "ANIME|2011|마법소녀 마도카 마기카",
+        "id": "catalog:anime:마법소녀마도카마기카:2011",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "FILM|1962|아라비아의 로렌스",
+        "id": "tmdb:movie:947",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "FILM|2004|이터널 선샤인",
+        "id": "fallback:film:eternal-sunshine",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "ANIME|2011|슈타인즈 게이트",
+        "id": "catalog:anime:슈타인즈게이트:2011",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "FILM|2009|마더",
+        "id": "catalog:film:마더:2009",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "FILM|2019|조조 래빗",
+        "id": "tmdb:movie:515001",
+        "status": "source-checked"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "FILM|2008|시네도키, 뉴욕",
+        "id": "tmdb:movie:4960",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "ANIME|2004|몬스터",
+        "id": "catalog:anime:몬스터:2004",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "ANIME|2006|시간을 달리는 소녀",
+        "id": "tmdb:movie:14069",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "MANGA|2005|빈란드 사가",
+        "id": "catalog:manga:빈란드사가:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "FILM|1979|스토커",
+        "id": "catalog:film:스토커:1979",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "FILM|2023|패스트 라이브즈",
+        "id": "catalog:film:패스트라이브즈:2023",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "MANGA|1989|베르세르크",
+        "id": "catalog:manga:베르세르크:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "FILM|2003|살인의 추억",
+        "id": "catalog:film:살인의추억:2003",
+        "status": "needs-review"
+      }
+    ]
+  },
+  {
+    "seedIndex": 524,
+    "source": "BOOK|1861|위대한 유산",
+    "sourceId": "catalog:book:위대한유산:series",
+    "sourceCreator": "찰스 디킨스",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "에스텔라에게 낮은 대우를 받았던 핍은 자신을 부끄러워하고 좋은 기회가 찾아온 날에도 외로움을 느낀다.",
+      "axis": "shame-and-isolation",
+      "kind": "inference",
+      "url": "https://www.gutenberg.org/cache/epub/1400/pg1400-images.html",
+      "label": "Project Gutenberg 원문"
+    },
+    "baselineFirst": {
+      "target": "FILM|2013|Her",
+      "targetId": "fallback:film:her",
+      "targetCreator": "스파이크 존즈",
+      "status": "needs-review",
+      "reason": "〈위대한 유산〉과 〈Her〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+      "citations": []
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "ANIME|2010|다다미 넉 장 반 세계일주",
+        "id": "catalog:anime:다다미넉장반세계일주:2010",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "FILM|2013|위대한 개츠비",
+        "id": "tmdb:movie:64682",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "ANIME|1997|소녀혁명 우테나",
+        "id": "catalog:anime:소녀혁명우테나:1997",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "BOOK|1847|제인 에어",
+        "id": "catalog:book:제인에어:series",
+        "status": "source-checked"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "ANIME|1988|건버스터",
+        "id": "fallback:anime:gunbuster",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "MANGA|2005|빈란드 사가",
+        "id": "catalog:manga:빈란드사가:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "FILM|2013|Her",
+        "id": "fallback:film:her",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "MANGA|2000|NANA",
+        "id": "catalog:manga:nana:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "FILM|2019|어스",
+        "id": "tmdb:movie:458723",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "FILM|2014|그랜드 부다페스트 호텔",
+        "id": "tmdb:movie:120467",
+        "status": "source-checked"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "TV|2021|오징어 게임",
+        "id": "tmdb:tv:93405",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "FILM|1997|가타카",
+        "id": "catalog:film:가타카:1997",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "MANGA|1990|슬램덩크",
+        "id": "catalog:manga:슬램덩크:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "FILM|2015|하이-라이즈",
+        "id": "tmdb:movie:254302",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "ANIME|2001|센과 치히로의 행방불명",
+        "id": "catalog:anime:센과치히로의행방불명:2001",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "FILM|2019|타오르는 여인의 초상",
+        "id": "catalog:film:타오르는여인의초상:2019",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "ANIME|2014|핑퐁",
+        "id": "catalog:anime:핑퐁:2014",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "FILM|2019|기생충",
+        "id": "fallback:film:parasite",
+        "status": "needs-review"
+      }
+    ]
+  },
+  {
+    "seedIndex": 554,
+    "source": "FILM|1962|아라비아의 로렌스",
+    "sourceId": "tmdb:movie:947",
+    "sourceCreator": "데이비드 린",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "공적으로는 유명해질수록 정작 누구 곁에 속하는지 확신하기 어려워지는 엇갈림이 남는다.",
+      "axis": "ambition-and-alienation",
+      "kind": "inference",
+      "url": "https://catalog.afi.com/Film/23993-LAWRENCE-OFARABIA",
+      "label": "AFI Catalog · 1962년 극장판"
+    },
+    "baselineFirst": {
+      "target": "BOOK|1969|어둠의 왼손",
+      "targetId": "catalog:book:어둠의왼손:series",
+      "targetCreator": "어슐러 K. 르 귄",
+      "status": "needs-review",
+      "reason": "〈아라비아의 로렌스〉과 〈어둠의 왼손〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+      "citations": []
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "BOOK|1965|듄",
+        "id": "catalog:book:듄:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "ANIME|1988|은하영웅전설",
+        "id": "tmdb:tv:27660",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "BOOK|1919|데미안",
+        "id": "catalog:book:데미안:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "ANIME|1997|모노노케 히메",
+        "id": "anilist:164",
+        "status": "source-checked"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "BOOK|1981|한밤의 아이들",
+        "id": "openlibrary:/works/OL457179W",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "MANGA|1989|베르세르크",
+        "id": "catalog:manga:베르세르크:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "BOOK|1969|어둠의 왼손",
+        "id": "catalog:book:어둠의왼손:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "ANIME|1988|건버스터",
+        "id": "fallback:anime:gunbuster",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "MANGA|2020|장송의 프리렌",
+        "id": "catalog:manga:장송의프리렌:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "BOOK|1952|노인과 바다",
+        "id": "catalog:book:노인과바다:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "ANIME|2001|센과 치히로의 행방불명",
+        "id": "catalog:anime:센과치히로의행방불명:2001",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "MANGA|1999|20세기 소년",
+        "id": "catalog:manga:20세기소년:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "FILM|2006|더 폴",
+        "id": "tmdb:movie:14784",
+        "status": "source-checked"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "BOOK|1948|설국",
+        "id": "catalog:book:설국:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "ANIME|2010|다다미 넉 장 반 세계일주",
+        "id": "catalog:anime:다다미넉장반세계일주:2010",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "ANIME|2024|지. -지구의 운동에 대하여-",
+        "id": "tmdb:tv:204635",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "BOOK|2014|소년이 온다",
+        "id": "catalog:book:소년이온다:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "ANIME|2005|충사",
+        "id": "catalog:anime:충사:2005",
+        "status": "needs-review"
+      }
+    ]
+  },
+  {
+    "seedIndex": 418,
+    "source": "FILM|2018|프라잇 페스트",
+    "sourceId": "tmdb:movie:532653",
+    "sourceCreator": "Ante Novakovic",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "관객들이 꾸며진 공포와 실제 위험을 구별하기 어려워지는 데서 불안과 혼란이 생긴다.",
+      "axis": "unease-and-confusion",
+      "kind": "inference",
+      "url": "https://www.splendid-ag.com/american-fright-fest?view=home-entertainment",
+      "label": "Splendid Film 공식 배급 소개"
+    },
+    "baselineFirst": {
+      "target": "ANIME|2004|몬스터",
+      "targetId": "catalog:anime:몬스터:2004",
+      "targetCreator": "코지마 마사유키",
+      "status": "needs-review",
+      "reason": "〈프라잇 페스트〉과 〈몬스터〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+      "citations": []
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "BOOK|2006|로드",
+        "id": "catalog:book:로드:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "ANIME|2013|진격의 거인",
+        "id": "catalog:anime:진격의거인:2013",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "ANIME|1997|퍼펙트 블루",
+        "id": "fallback:anime:perfect-blue",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "FILM|2018|블러드 페스트",
+        "id": "tmdb:movie:472226",
+        "status": "source-checked"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "BOOK|1995|눈먼 자들의 도시",
+        "id": "catalog:book:눈먼자들의도시:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "BOOK|1925|위대한 개츠비",
+        "id": "catalog:book:위대한개츠비:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "ANIME|2004|몬스터",
+        "id": "catalog:anime:몬스터:2004",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "MANGA|1988|기생수",
+        "id": "fallback:manga:parasite",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "GAME|2022|SIGNALIS",
+        "id": "static:game:SIGNALIS",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "BOOK|1987|빌러비드",
+        "id": "catalog:book:빌러비드:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "MANGA|1999|20세기 소년",
+        "id": "catalog:manga:20세기소년:series",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "BOOK|1948|인간 실격",
+        "id": "fallback:book:human-disqualification",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "BOOK|2022|하녀",
+        "id": "openlibrary:/works/OL27729743W",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "ANIME|1997|소녀혁명 우테나",
+        "id": "catalog:anime:소녀혁명우테나:1997",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "BOOK|1915|변신",
+        "id": "catalog:book:변신:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "BOOK|1847|제인 에어",
+        "id": "catalog:book:제인에어:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "ANIME|2023|플루토",
+        "id": "catalog:anime:플루토:2023",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "MANGA|2007|오야스미 푼푼",
+        "id": "catalog:manga:오야스미푼푼:series",
+        "status": "needs-review"
+      }
+    ]
+  },
+  {
+    "seedIndex": 337,
+    "source": "FILM|1994|작은 아씨들",
+    "sourceId": "tmdb:movie:9587",
+    "sourceCreator": "질리언 암스트롱",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "함께 자라난 자매들이 즐거움과 슬픔을 공유하는 모습에서 가족의 따뜻함을 느낄 수 있다.",
+      "axis": "family-warmth",
+      "kind": "inference",
+      "url": "https://www.sonypictures.com/movies/littlewomen1994",
+      "label": "Sony Pictures 1994년 판본 공식 소개"
+    },
+    "baselineFirst": {
+      "target": "BOOK|1948|설국",
+      "targetId": "catalog:book:설국:series",
+      "targetCreator": "가와바타 야스나리",
+      "status": "editorial-hypothesis",
+      "reason": "네 자매에게 남북전쟁은 식탁에서 아버지의 자리가 비어 있는 날수다. 기차 유리에 비친 요코의 얼굴을 해 질 녘 눈 고장의 불빛이 지나간다.",
+      "citations": []
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "BOOK|2017|파친코",
+        "id": "catalog:book:파친코:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "ANIME|1995|신세기 에반게리온",
+        "id": "catalog:anime:신세기에반게리온:1995",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "MANGA|2000|NANA",
+        "id": "catalog:manga:nana:series",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "BOOK|1967|백년의 고독",
+        "id": "catalog:book:백년의고독:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "ANIME|1988|건버스터",
+        "id": "fallback:anime:gunbuster",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "ANIME|2016|모브 사이코 100",
+        "id": "catalog:anime:모브사이코100:2016",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "BOOK|1948|설국",
+        "id": "catalog:book:설국:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "BOOK|1987|빌러비드",
+        "id": "catalog:book:빌러비드:series",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "ANIME|1997|소녀혁명 우테나",
+        "id": "catalog:anime:소녀혁명우테나:1997",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "GAME|2022|SIGNALIS",
+        "id": "static:game:SIGNALIS",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "BOOK|1981|한밤의 아이들",
+        "id": "openlibrary:/works/OL457179W",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "MANGA|1954|불새",
+        "id": "catalog:manga:불새:series",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "FILM|2011|제인 에어",
+        "id": "tmdb:movie:38684",
+        "status": "source-checked"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "BOOK|2014|소년이 온다",
+        "id": "catalog:book:소년이온다:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "ANIME|1997|퍼펙트 블루",
+        "id": "fallback:anime:perfect-blue",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "ANIME|2026|장송의 프리렌 2기",
+        "id": "catalog:anime:장송의프리렌2기:2026",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "MANGA|1990|슬램덩크",
+        "id": "catalog:manga:슬램덩크:series",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "BOOK|1919|데미안",
+        "id": "catalog:book:데미안:series",
+        "status": "editorial-hypothesis"
+      }
+    ]
+  },
+  {
+    "seedIndex": 293,
+    "source": "FILM|2020|해리가 샘을 만났을 때",
+    "sourceId": "tmdb:movie:647325",
+    "sourceCreator": "피터 페이지",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "과거에 서로를 좋게 생각하지 않았던 두 인물이 어른이 되어 만나면서 새 감정이 싹틀 가능성은 어색함과 설렘을 함께 준다.",
+      "axis": "awkward-romantic-hope",
+      "kind": "inference",
+      "url": "https://www.detpress.com/storage/uploads/07/BE/07BEFE48-D5FD-5B7D-982C-236996A602C3/press-release-6-1136776.pdf#page=1",
+      "label": "Freeform 공식 편성 보도자료"
+    },
+    "baselineFirst": {
+      "target": "BOOK|2005|나를 보내지 마",
+      "targetId": "fallback:book:never-let-me-go",
+      "targetCreator": "가즈오 이시구로",
+      "status": "editorial-hypothesis",
+      "reason": "동창 둘이 약혼식에 가는 차 안에서 자기들 사이의 어색한 첫인사를 다시 한다. 캐시는 언젠가 자기도 누울 병상의 사람들을 돌보며 산다.",
+      "citations": []
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "BOOK|1989|남아 있는 나날",
+        "id": "catalog:book:남아있는나날:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "MANGA|2020|장송의 프리렌",
+        "id": "catalog:manga:장송의프리렌:series",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "ANIME|1998|카우보이 비밥",
+        "id": "catalog:anime:카우보이비밥:1998",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "BOOK|1925|위대한 개츠비",
+        "id": "catalog:book:위대한개츠비:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "BOOK|1948|설국",
+        "id": "catalog:book:설국:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "MANGA|2001|강철의 연금술사",
+        "id": "fallback:manga:fullmetal-alchemist",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "BOOK|2005|나를 보내지 마",
+        "id": "fallback:book:never-let-me-go",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "BOOK|2021|클라라와 태양",
+        "id": "fallback:book:klara-and-the-sun",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "ANIME|2003|도쿄 갓파더즈",
+        "id": "anilist:759",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "ANIME|1998|Kareshi Kanojo no Jijou",
+        "id": "anilist:145",
+        "status": "source-checked"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "FILM|2004|이터널 선샤인",
+        "id": "fallback:film:eternal-sunshine",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "FILM|2023|패스트 라이브즈",
+        "id": "catalog:film:패스트라이브즈:2023",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "FILM|2000|화양연화",
+        "id": "fallback:film:in-the-mood",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "FILM|1972|솔라리스",
+        "id": "catalog:film:솔라리스:1972",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "BOOK|2006|로드",
+        "id": "catalog:book:로드:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "FILM|2019|타오르는 여인의 초상",
+        "id": "catalog:film:타오르는여인의초상:2019",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "FILM|1958|현기증",
+        "id": "catalog:film:현기증:1958",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "FILM|2009|마더",
+        "id": "catalog:film:마더:2009",
+        "status": "needs-review"
+      }
+    ]
+  },
+  {
+    "seedIndex": 445,
+    "source": "FILM|1934|보물섬",
+    "sourceId": "wikidata:Q2634066",
+    "sourceCreator": "빅터 플레밍",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "여행에서 친구가 된 사람이 자신이 아끼는 사람들을 위험에 빠뜨릴 계획을 한다는 발견은 모험의 기대와 불안을 동시에 느끼게 한다.",
+      "axis": "adventure-and-distrust",
+      "kind": "inference",
+      "url": "https://catalog.afi.com/Film/4038-TREASURE-ISLAND?cxt=filmography",
+      "label": "AFI 1934 영화 카탈로그"
+    },
+    "baselineFirst": {
+      "target": "ANIME|2011|슈타인즈 게이트",
+      "targetId": "catalog:anime:슈타인즈게이트:2011",
+      "targetCreator": "사토 타쿠야·하마사키 히로시",
+      "status": "facet-leads",
+      "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈보물섬〉 해석 단서: 여행에서 친구가 된 사람이 자신이 아끼는 사람들을 위험에 빠뜨릴 계획을 한다는 발견은 모험의 기대와 불안을 동시에 느끼게 한다.\n〈슈타인즈 게이트〉 해석 단서: 발명을 함께 시험할 때의 들뜬 기분이, 그 결과를 혼자 감당하는 오카베의 고립감으로 바뀐다.",
+      "citations": [
+        {
+          "edition": "FILM|1934|보물섬",
+          "source": "https://catalog.afi.com/Film/4038-TREASURE-ISLAND?cxt=filmography",
+          "label": "AFI 1934 영화 카탈로그",
+          "facet": "mood",
+          "kind": "inference"
+        },
+        {
+          "edition": "ANIME|2011|슈타인즈 게이트",
+          "source": "https://www.bs11.jp/anime/steinsgate/",
+          "label": "BS11 · 2011년 TV 애니메이션 프로그램 소개",
+          "facet": "mood",
+          "kind": "inference"
+        }
+      ]
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "FILM|2013|컨택트 킬 좀비",
+        "id": "tmdb:movie:417147",
+        "status": "source-checked"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "ANIME|2023|장송의 프리렌",
+        "id": "tmdb:tv:209867",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "BOOK|2005|나를 보내지 마",
+        "id": "fallback:book:never-let-me-go",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "BOOK|2015|보물섬 의 비밀",
+        "id": "openlibrary:/works/OL43614034W",
+        "status": "source-checked"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "MANGA|2005|빈란드 사가",
+        "id": "catalog:manga:빈란드사가:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "ANIME|2013|진격의 거인",
+        "id": "catalog:anime:진격의거인:2013",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "ANIME|2011|슈타인즈 게이트",
+        "id": "catalog:anime:슈타인즈게이트:2011",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "BOOK|1952|노인과 바다",
+        "id": "catalog:book:노인과바다:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "BOOK|2006|로드",
+        "id": "catalog:book:로드:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "BOOK|1987|빌러비드",
+        "id": "catalog:book:빌러비드:series",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "BOOK|1969|어둠의 왼손",
+        "id": "catalog:book:어둠의왼손:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "ANIME|1985|천사의 알",
+        "id": "fallback:anime:angels-egg",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "BOOK|1995|눈먼 자들의 도시",
+        "id": "catalog:book:눈먼자들의도시:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "ANIME|2001|센과 치히로의 행방불명",
+        "id": "catalog:anime:센과치히로의행방불명:2001",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "MANGA|1998|배가본드",
+        "id": "catalog:manga:배가본드:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "ANIME|2004|몬스터",
+        "id": "catalog:anime:몬스터:2004",
+        "status": "source-checked"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "MANGA|2003|플루토",
+        "id": "catalog:manga:플루토:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "BOOK|1919|데미안",
+        "id": "catalog:book:데미안:series",
+        "status": "editorial-hypothesis"
+      }
+    ]
+  },
+  {
+    "seedIndex": 332,
+    "source": "FILM|2017|블레이드 러너 2049",
+    "sourceId": "tmdb:movie:335984",
+    "sourceCreator": "드니 빌뇌브",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "외진 곳에 숨어 지내는 데커드와 복제 인간 추적자의 만남은 고립감과 소속되지 못하는 느낌을 불러일으킨다.",
+      "axis": "alienation",
+      "kind": "inference",
+      "url": "https://theasc.com/article/blade-runner-2049-designing-the-future/",
+      "label": "ASC 제작 디자이너 인터뷰"
+    },
+    "baselineFirst": {
+      "target": "BOOK|1987|빌러비드",
+      "targetId": "catalog:book:빌러비드:series",
+      "targetCreator": "토니 모리슨",
+      "status": "editorial-hypothesis",
+      "reason": "K는 머릿속 나무 말이 실제로 존재한다는 걸 확인하고도 그 기억의 주인을 확신할 수 없다. 노예제에서 달아난 세서의 집 문턱을 과거가 제 발로 넘어온다.",
+      "citations": []
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "TV|2025|에이리언: 어스",
+        "id": "tmdb:tv:157239",
+        "status": "source-checked"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "ANIME|1997|퍼펙트 블루",
+        "id": "fallback:anime:perfect-blue",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "BOOK|1987|노르웨이의 숲",
+        "id": "catalog:book:노르웨이의숲:series",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "BOOK|1981|한밤의 아이들",
+        "id": "openlibrary:/works/OL457179W",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "ANIME|2024|지. -지구의 운동에 대하여-",
+        "id": "tmdb:tv:204635",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "MANGA|1999|20세기 소년",
+        "id": "catalog:manga:20세기소년:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "BOOK|1987|빌러비드",
+        "id": "catalog:book:빌러비드:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "GAME|2022|SIGNALIS",
+        "id": "static:game:SIGNALIS",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "ANIME|2023|플루토",
+        "id": "catalog:anime:플루토:2023",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "BOOK|1967|백년의 고독",
+        "id": "catalog:book:백년의고독:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "ANIME|1998|카우보이 비밥",
+        "id": "catalog:anime:카우보이비밥:1998",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "ANIME|2017|보석의 나라",
+        "id": "catalog:anime:보석의나라:2017",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "MANGA|2005|빈란드 사가",
+        "id": "catalog:manga:빈란드사가:series",
+        "status": "source-checked"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "BOOK|1949|1984",
+        "id": "catalog:book:1984:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "ANIME|2005|충사",
+        "id": "catalog:anime:충사:2005",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "BOOK|1948|설국",
+        "id": "catalog:book:설국:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "MANGA|1954|불새",
+        "id": "catalog:manga:불새:series",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "ANIME|2006|시간을 달리는 소녀",
+        "id": "tmdb:movie:14069",
+        "status": "facet-leads"
+      }
+    ]
+  },
+  {
+    "seedIndex": 100,
+    "source": "FILM|1984|아마데우스",
+    "sourceId": "tmdb:movie:279",
+    "sourceCreator": "밀로시 포르만",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "누구보다 아름다운 음악을 알아듣는 사람이 바로 그 재능 때문에 상처받는 상황이 씁쓸한 경탄을 남긴다.",
+      "axis": "감탄과 질투",
+      "kind": "inference",
+      "url": "https://milosforman.com/en/movies/amadeus",
+      "label": "감독 밀로시 포르만 공식 작품 소개"
+    },
+    "baselineFirst": {
+      "target": "BOOK|1967|백년의 고독",
+      "targetId": "catalog:book:백년의고독:series",
+      "targetCreator": "가브리엘 가르시아 마르케스",
+      "status": "editorial-hypothesis",
+      "reason": "부엔디아 집안의 백 년과 모차르트의 짧은 생애는 기록을 해독하는 사람과 고백하는 노인의 목소리로 뒤늦게 열린다.",
+      "citations": []
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "FILM|2014|위플래쉬",
+        "id": "tmdb:movie:244786",
+        "status": "source-checked"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "ANIME|2006|데스노트",
+        "id": "catalog:anime:데스노트:2006",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "MANGA|2007|잘 자, 푼푼",
+        "id": "catalog:manga:잘자푼푼:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "BOOK|1942|이방인",
+        "id": "catalog:book:이방인:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "BOOK|1952|노인과 바다",
+        "id": "catalog:book:노인과바다:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "ANIME|2010|다다미 넉 장 반 세계일주",
+        "id": "catalog:anime:다다미넉장반세계일주:2010",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "BOOK|1967|백년의 고독",
+        "id": "catalog:book:백년의고독:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "ANIME|1997|퍼펙트 블루",
+        "id": "fallback:anime:perfect-blue",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "ANIME|1995|신세기 에반게리온",
+        "id": "catalog:anime:신세기에반게리온:1995",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "ANIME|2014|핑퐁",
+        "id": "catalog:anime:핑퐁:2014",
+        "status": "source-checked"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "BOOK|1925|위대한 개츠비",
+        "id": "catalog:book:위대한개츠비:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "BOOK|2007|채식주의자",
+        "id": "catalog:book:채식주의자:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "FILM|2019|타오르는 여인의 초상",
+        "id": "catalog:film:타오르는여인의초상:2019",
+        "status": "source-checked"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "BOOK|1868|작은 아씨들",
+        "id": "catalog:book:작은아씨들:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "BOOK|1995|눈먼 자들의 도시",
+        "id": "catalog:book:눈먼자들의도시:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "ANIME|1988|은하영웅전설",
+        "id": "tmdb:tv:27660",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "MANGA|1990|슬램덩크",
+        "id": "catalog:manga:슬램덩크:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "BOOK|1948|인간 실격",
+        "id": "fallback:book:human-disqualification",
+        "status": "editorial-hypothesis"
+      }
+    ]
+  },
+  {
+    "seedIndex": 555,
+    "source": "ANIME|1988|은하영웅전설",
+    "sourceId": "tmdb:tv:27660",
+    "sourceCreator": "이시구로 노보루",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "동맹의 승리를 당연하게 여기는 계산과, 그 계산에 기대지 않는 두 지휘관의 판단 사이에서 확신이 흔들린다.",
+      "axis": "uncertainty-beneath-confidence",
+      "kind": "inference",
+      "url": "https://www.ginei.jp/story1.php",
+      "label": "은하영웅전설 공식 · 이시구로판 OVA 본전 1기 1화"
+    },
+    "baselineFirst": {
+      "target": "BOOK|1866|죄와 벌",
+      "targetId": "catalog:book:죄와벌:series",
+      "targetCreator": "표도르 도스토옙스키",
+      "status": "needs-review",
+      "reason": "〈은하영웅전설〉과 〈죄와 벌〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+      "citations": []
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "FILM|2021|듄",
+        "id": "tmdb:movie:438631",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "MANGA|2005|빈란드 사가",
+        "id": "catalog:manga:빈란드사가:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "MANGA|2001|강철의 연금술사",
+        "id": "fallback:manga:fullmetal-alchemist",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "FILM|1972|대부",
+        "id": "catalog:film:대부:1972",
+        "status": "source-checked"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "MANGA|1989|베르세르크",
+        "id": "catalog:manga:베르세르크:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "FILM|2014|인터스텔라",
+        "id": "catalog:film:인터스텔라:2014",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "BOOK|1866|죄와 벌",
+        "id": "catalog:book:죄와벌:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "FILM|2021|드라이브 마이 카",
+        "id": "catalog:film:드라이브마이카:2021",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "MANGA|2003|플루토",
+        "id": "catalog:manga:플루토:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "ANIME|2024|지. -지구의 운동에 대하여-",
+        "id": "tmdb:tv:204635",
+        "status": "source-checked"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "FILM|2003|올드보이",
+        "id": "catalog:film:올드보이:2003",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "BOOK|1932|멋진 신세계",
+        "id": "catalog:book:멋진신세계:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "FILM|1997|가타카",
+        "id": "catalog:film:가타카:1997",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "BOOK|1995|눈먼 자들의 도시",
+        "id": "catalog:book:눈먼자들의도시:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "MANGA|1994|몬스터",
+        "id": "catalog:manga:몬스터:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "FILM|1984|아마데우스",
+        "id": "tmdb:movie:279",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "BOOK|1949|1984",
+        "id": "catalog:book:1984:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "FILM|2009|마더",
+        "id": "catalog:film:마더:2009",
+        "status": "needs-review"
+      }
+    ]
+  },
+  {
+    "seedIndex": 341,
+    "source": "ANIME|2001|카우보이 비밥: 천국의 문",
+    "sourceId": "tmdb:movie:11299",
+    "sourceCreator": "와타나베 신이치로",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "천체를 오가는 현상금 사냥꾼들이 거대한 사건의 단서를 따라갈수록 위험에 빠지는 긴장감이 생긴다.",
+      "axis": "suspense",
+      "kind": "inference",
+      "url": "https://www.sunrise-inc.co.jp/work/detail.php?cid=42",
+      "label": "선라이즈 공식 작품 자료"
+    },
+    "baselineFirst": {
+      "target": "BOOK|1995|눈먼 자들의 도시",
+      "targetId": "catalog:book:눈먼자들의도시:series",
+      "targetCreator": "주제 사라마구",
+      "status": "needs-review",
+      "reason": "〈카우보이 비밥: 천국의 문〉과 〈눈먼 자들의 도시〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+      "citations": []
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "MANGA|1989|베르세르크",
+        "id": "catalog:manga:베르세르크:series",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+        "id": "catalog:film:에브리씽에브리웨어올앳원스:2022",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "MANGA|1994|몬스터",
+        "id": "catalog:manga:몬스터:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "MANGA|2011|Ghost in the shell. Stand alone complex",
+        "id": "googlebooks:00bqygAACAAJ",
+        "status": "source-checked"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "MANGA|1999|20세기 소년",
+        "id": "catalog:manga:20세기소년:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "BOOK|1953|유년기의 끝",
+        "id": "fallback:book:childhoods-end",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "BOOK|1995|눈먼 자들의 도시",
+        "id": "catalog:book:눈먼자들의도시:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "FILM|2011|멜랑콜리아",
+        "id": "fallback:film:melancholia",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "FILM|1958|현기증",
+        "id": "catalog:film:현기증:1958",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "BOOK|1987|빌러비드",
+        "id": "catalog:book:빌러비드:series",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "MANGA|2003|플루토",
+        "id": "catalog:manga:플루토:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "FILM|2006|칠드런 오브 맨",
+        "id": "catalog:film:칠드런오브맨:2006",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "FILM|2006|판의 미로",
+        "id": "catalog:film:판의미로:2006",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "FILM|2009|마더",
+        "id": "catalog:film:마더:2009",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "MANGA|1988|기생수",
+        "id": "fallback:manga:parasite",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "GAME|2022|SIGNALIS",
+        "id": "static:game:SIGNALIS",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "BOOK|1915|변신",
+        "id": "catalog:book:변신:series",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "FILM|2018|버닝",
+        "id": "catalog:film:버닝:2018",
+        "status": "editorial-hypothesis"
+      }
+    ]
+  },
+  {
+    "seedIndex": 78,
+    "source": "ANIME|2021|서니 보이",
+    "sourceId": "catalog:anime:서니보이:2021",
+    "sourceCreator": "나츠메 신고",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "일상의 학교가 낯선 차원으로 사라져 버리는 상황은 익숙한 소속을 잃고 다음 선택을 두려워하는 감정을 불러온다.",
+      "axis": "uncertain-belonging",
+      "kind": "inference",
+      "url": "https://www.crunchyroll.com/series/G4PH0WZDD/sonny-boy",
+      "label": "공식 출판사·배급사·제작사 작품 안내"
+    },
+    "baselineFirst": {
+      "target": "BOOK|1995|눈먼 자들의 도시",
+      "targetId": "catalog:book:눈먼자들의도시:series",
+      "targetCreator": "주제 사라마구",
+      "status": "needs-review",
+      "reason": "〈서니 보이〉과 〈눈먼 자들의 도시〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+      "citations": []
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "FILM|1979|스토커",
+        "id": "catalog:film:스토커:1979",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "BOOK|1985|시녀 이야기",
+        "id": "catalog:book:시녀이야기:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "FILM|2006|칠드런 오브 맨",
+        "id": "catalog:film:칠드런오브맨:2006",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "BOOK|1954|파리대왕",
+        "id": "catalog:book:파리대왕:series",
+        "status": "source-checked"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "MANGA|1982|바람계곡의 나우시카",
+        "id": "catalog:manga:바람계곡의나우시카:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "FILM|1999|매트릭스",
+        "id": "catalog:film:매트릭스:1999",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "BOOK|1995|눈먼 자들의 도시",
+        "id": "catalog:book:눈먼자들의도시:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "MANGA|1996|도박묵시록 카이지",
+        "id": "catalog:manga:도박묵시록카이지:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "FILM|2011|멜랑콜리아",
+        "id": "fallback:film:melancholia",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "BOOK|1932|멋진 신세계",
+        "id": "catalog:book:멋진신세계:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "MANGA|1999|20세기 소년",
+        "id": "catalog:manga:20세기소년:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "FILM|2014|인터스텔라",
+        "id": "catalog:film:인터스텔라:2014",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "ANIME|2015|충사 -방울 물방울-",
+        "id": "tmdb:movie:312966",
+        "status": "source-checked"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "TV|2021|오징어 게임",
+        "id": "tmdb:tv:93405",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "MANGA|2001|강철의 연금술사",
+        "id": "fallback:manga:fullmetal-alchemist",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+        "id": "catalog:film:에브리씽에브리웨어올앳원스:2022",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "BOOK|1953|유년기의 끝",
+        "id": "fallback:book:childhoods-end",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "FILM|2006|판의 미로",
+        "id": "catalog:film:판의미로:2006",
+        "status": "editorial-hypothesis"
+      }
+    ]
+  },
+  {
+    "seedIndex": 361,
+    "source": "ANIME|2019|Sora no Aosa wo Shiru Hito yo",
+    "sourceId": "anilist:108577",
+    "sourceCreator": "나가이 타츠유키",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "과거의 젊은 모습과 달라진 현재가 한곳에 나타나 청춘의 그리움이 생긴다.",
+      "axis": "nostalgia",
+      "kind": "inference",
+      "url": "https://www.fujitv.co.jp/movie/01movie/20190000_07_M00.html",
+      "label": "후지TV 영화 공식 자료"
+    },
+    "baselineFirst": {
+      "target": "BOOK|2006|로드",
+      "targetId": "catalog:book:로드:series",
+      "targetCreator": "코맥 매카시",
+      "status": "needs-review",
+      "reason": "〈Sora no Aosa wo Shiru Hito yo〉과 〈로드〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+      "citations": []
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "ANIME|2023|블루 자이언트",
+        "id": "tmdb:movie:887870",
+        "status": "source-checked"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "MANGA|2001|강철의 연금술사",
+        "id": "fallback:manga:fullmetal-alchemist",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "FILM|1958|현기증",
+        "id": "catalog:film:현기증:1958",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "BOOK|1981|한밤의 아이들",
+        "id": "openlibrary:/works/OL457179W",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "BOOK|1987|노르웨이의 숲",
+        "id": "catalog:book:노르웨이의숲:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "MANGA|2020|장송의 프리렌",
+        "id": "catalog:manga:장송의프리렌:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "BOOK|2006|로드",
+        "id": "catalog:book:로드:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "FILM|2004|이터널 선샤인",
+        "id": "fallback:film:eternal-sunshine",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "BOOK|1989|남아 있는 나날",
+        "id": "catalog:book:남아있는나날:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "GAME|2022|SIGNALIS",
+        "id": "static:game:SIGNALIS",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "BOOK|1987|빌러비드",
+        "id": "catalog:book:빌러비드:series",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "FILM|1962|아라비아의 로렌스",
+        "id": "tmdb:movie:947",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "TV|2010|강철의 여자",
+        "id": "tmdb:tv:111289",
+        "status": "source-checked"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "BOOK|1967|백년의 고독",
+        "id": "catalog:book:백년의고독:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "FILM|1972|솔라리스",
+        "id": "catalog:film:솔라리스:1972",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "FILM|2001|릴리 슈슈의 모든 것",
+        "id": "tmdb:movie:16664",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "BOOK|1925|위대한 개츠비",
+        "id": "catalog:book:위대한개츠비:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "MANGA|2005|빈란드 사가",
+        "id": "catalog:manga:빈란드사가:series",
+        "status": "facet-leads"
+      }
+    ]
+  },
+  {
+    "seedIndex": 219,
+    "source": "ANIME|2016|3학년 D반 유리가면",
+    "sourceId": "tmdb:tv:68453",
+    "sourceCreator": "마치다 미치오",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "과거의 열정 넘치는 연극인들이 현대의 무기력에 진지하게 대응하는 모습에서 과장의 웃음과 익살스러운 에너지가 생긴다.",
+      "axis": "playful-satire",
+      "kind": "inference",
+      "url": "https://miuchisuzue.com/news/announcements/3d_garakame/",
+      "label": "공식 출판사·배급사 작품 안내"
+    },
+    "baselineFirst": {
+      "target": "BOOK|1995|눈먼 자들의 도시",
+      "targetId": "catalog:book:눈먼자들의도시:series",
+      "targetCreator": "주제 사라마구",
+      "status": "needs-review",
+      "reason": "〈3학년 D반 유리가면〉과 〈눈먼 자들의 도시〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+      "citations": []
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "FILM|2001|멀홀랜드 드라이브",
+        "id": "catalog:film:멀홀랜드드라이브:2001",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "FILM|2016|문라이트",
+        "id": "catalog:film:문라이트:2016",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+        "id": "catalog:book:안드로이드는전기양의꿈을꾸는가:series",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "FILM|1966|퍼소나",
+        "id": "tmdb:movie:797",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "BOOK|2007|채식주의자",
+        "id": "catalog:book:채식주의자:series",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "MANGA|2007|잘 자, 푼푼",
+        "id": "catalog:manga:잘자푼푼:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "BOOK|1995|눈먼 자들의 도시",
+        "id": "catalog:book:눈먼자들의도시:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "FILM|2008|시네도키, 뉴욕",
+        "id": "tmdb:movie:4960",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "FILM|1984|아마데우스",
+        "id": "tmdb:movie:279",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "BOOK|1925|위대한 개츠비",
+        "id": "catalog:book:위대한개츠비:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "FILM|2016|아가씨",
+        "id": "catalog:film:아가씨:2016",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "MANGA|2003|플루토",
+        "id": "catalog:manga:플루토:series",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "MANGA|2020|카츠라 아키라",
+        "id": "googlebooks:O5z6DwAAQBAJ",
+        "status": "source-checked"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "BOOK|1989|남아 있는 나날",
+        "id": "catalog:book:남아있는나날:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "FILM|2018|버닝",
+        "id": "catalog:film:버닝:2018",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "BOOK|1942|이방인",
+        "id": "catalog:book:이방인:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "FILM|2019|타오르는 여인의 초상",
+        "id": "catalog:film:타오르는여인의초상:2019",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "FILM|2003|살인의 추억",
+        "id": "catalog:film:살인의추억:2003",
+        "status": "facet-leads"
+      }
+    ]
+  },
+  {
+    "seedIndex": 183,
+    "source": "ANIME|2015|충사 -방울 물방울-",
+    "sourceId": "tmdb:movie:312966",
+    "sourceCreator": "나가하마 히로시",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "인간으로 살 수 없는 존재의 닳아가는 마음에서 쓸쓸함이 밀려온다.",
+      "axis": "melancholy",
+      "kind": "inference",
+      "url": "https://www.mushishi-anime.com/story/",
+      "label": "애니메이션 공식 줄거리"
+    },
+    "baselineFirst": {
+      "target": "FILM|1966|퍼소나",
+      "targetId": "tmdb:movie:797",
+      "targetCreator": "잉마르 베리만",
+      "status": "facet-leads",
+      "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈충사 -방울 물방울-〉 해석 단서: 인간으로 살 수 없는 존재의 닳아가는 마음에서 쓸쓸함이 밀려온다.\n〈퍼소나〉 해석 단서: 고립된 공간에서 한 사람만 말하고 다른 사람은 침묵하는 비대칭이 불안을 일으킨다.",
+      "citations": [
+        {
+          "edition": "ANIME|2015|충사 -방울 물방울-",
+          "source": "https://www.mushishi-anime.com/story/",
+          "label": "애니메이션 공식 줄거리",
+          "facet": "mood",
+          "kind": "inference"
+        },
+        {
+          "edition": "FILM|1966|퍼소나",
+          "source": "https://www.criterion.com/films/28491-persona",
+          "label": "Criterion 배급 소개",
+          "facet": "mood",
+          "kind": "inference"
+        }
+      ]
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "MANGA|1954|불새",
+        "id": "catalog:manga:불새:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "FILM|1984|아마데우스",
+        "id": "tmdb:movie:279",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "BOOK|1919|데미안",
+        "id": "catalog:book:데미안:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "BOOK|1868|작은 아씨들",
+        "id": "catalog:book:작은아씨들:series",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "FILM|2008|시네도키, 뉴욕",
+        "id": "tmdb:movie:4960",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "BOOK|1965|듄",
+        "id": "catalog:book:듄:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "FILM|1966|퍼소나",
+        "id": "tmdb:movie:797",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "BOOK|1952|노인과 바다",
+        "id": "catalog:book:노인과바다:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "FILM|1979|스토커",
+        "id": "catalog:film:스토커:1979",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "BOOK|1981|한밤의 아이들",
+        "id": "openlibrary:/works/OL457179W",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "FILM|1972|솔라리스",
+        "id": "catalog:film:솔라리스:1972",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "MANGA|1999|20세기 소년",
+        "id": "catalog:manga:20세기소년:series",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "ANIME|2021|서니 보이",
+        "id": "catalog:anime:서니보이:2021",
+        "status": "source-checked"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "BOOK|1967|백년의 고독",
+        "id": "catalog:book:백년의고독:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "FILM|2004|이터널 선샤인",
+        "id": "fallback:film:eternal-sunshine",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "FILM|2001|멀홀랜드 드라이브",
+        "id": "catalog:film:멀홀랜드드라이브:2001",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "FILM|2006|더 폴",
+        "id": "tmdb:movie:14784",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "FILM|1999|매트릭스",
+        "id": "catalog:film:매트릭스:1999",
+        "status": "facet-leads"
+      }
+    ]
+  },
+  {
+    "seedIndex": 500,
+    "source": "MANGA|1998|히카루의 바둑",
+    "sourceId": "catalog:manga:히카루의바둑:series",
+    "sourceCreator": "홋타 유미 · 오바타 타케시",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "낡은 판을 발견한 순간부터 과거의 세계가 아이의 일상에 스며드는 신비로움이 느껴진다.",
+      "axis": "wonder-of-inheritance",
+      "kind": "inference",
+      "url": "https://www.viz.com/manga-books/manga/hikaru-no-go-volume-1/product/337",
+      "label": "VIZ 원작 만화 출판사 안내"
+    },
+    "baselineFirst": {
+      "target": "BOOK|1952|노인과 바다",
+      "targetId": "catalog:book:노인과바다:series",
+      "targetCreator": "어니스트 헤밍웨이",
+      "status": "needs-review",
+      "reason": "〈히카루의 바둑〉과 〈노인과 바다〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+      "citations": []
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "ANIME|2011|마법소녀 마도카 마기카",
+        "id": "catalog:anime:마법소녀마도카마기카:2011",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "ANIME|2014|핑퐁",
+        "id": "catalog:anime:핑퐁:2014",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "FILM|2019|타오르는 여인의 초상",
+        "id": "catalog:film:타오르는여인의초상:2019",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "MANGA|1990|슬램덩크",
+        "id": "catalog:manga:슬램덩크:series",
+        "status": "source-checked"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "ANIME|2010|다다미 넉 장 반 세계일주",
+        "id": "catalog:anime:다다미넉장반세계일주:2010",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "BOOK|1868|작은 아씨들",
+        "id": "catalog:book:작은아씨들:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "BOOK|1952|노인과 바다",
+        "id": "catalog:book:노인과바다:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "ANIME|1988|건버스터",
+        "id": "fallback:anime:gunbuster",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "FILM|1984|아마데우스",
+        "id": "tmdb:movie:279",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "FILM|2020|소울",
+        "id": "tmdb:movie:508442",
+        "status": "source-checked"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "BOOK|1919|데미안",
+        "id": "catalog:book:데미안:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "FILM|2011|트리 오브 라이프",
+        "id": "catalog:film:트리오브라이프:2011",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "BOOK|1847|제인 에어",
+        "id": "catalog:book:제인에어:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "ANIME|2016|모브 사이코 100",
+        "id": "catalog:anime:모브사이코100:2016",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "FILM|2021|드라이브 마이 카",
+        "id": "catalog:film:드라이브마이카:2021",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "FILM|2016|문라이트",
+        "id": "catalog:film:문라이트:2016",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "FILM|1997|가타카",
+        "id": "catalog:film:가타카:1997",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "ANIME|1988|은하영웅전설",
+        "id": "tmdb:tv:27660",
+        "status": "needs-review"
+      }
+    ]
+  },
+  {
+    "seedIndex": 539,
+    "source": "MANGA|2012|하이큐!!",
+    "sourceId": "catalog:manga:하이큐:series",
+    "sourceCreator": "후루다테 하루이치",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "작은 키로 높은 곳까지 뛰어오르려는 도전과 꺾고 싶던 상대가 동료가 되는 순간이 활기와 기대를 만든다.",
+      "axis": "competitive-exhilaration",
+      "kind": "inference",
+      "url": "https://www.viz.com/haikyu",
+      "label": "VIZ 원작 만화 출판사 안내"
+    },
+    "baselineFirst": {
+      "target": "BOOK|1952|노인과 바다",
+      "targetId": "catalog:book:노인과바다:series",
+      "targetCreator": "어니스트 헤밍웨이",
+      "status": "needs-review",
+      "reason": "〈하이큐!!〉과 〈노인과 바다〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+      "citations": []
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "ANIME|1995|신세기 에반게리온",
+        "id": "catalog:anime:신세기에반게리온:1995",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "BOOK|1919|데미안",
+        "id": "catalog:book:데미안:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "FILM|2019|작은 아씨들",
+        "id": "tmdb:movie:331482",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "ANIME|2016|모브 사이코 100",
+        "id": "catalog:anime:모브사이코100:2016",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "FILM|2014|위플래쉬",
+        "id": "tmdb:movie:244786",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "FILM|2014|인터스텔라",
+        "id": "catalog:film:인터스텔라:2014",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "BOOK|1952|노인과 바다",
+        "id": "catalog:book:노인과바다:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "BOOK|1847|제인 에어",
+        "id": "catalog:book:제인에어:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "FILM|2021|드라이브 마이 카",
+        "id": "catalog:film:드라이브마이카:2021",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "MANGA|1990|슬램덩크",
+        "id": "catalog:manga:슬램덩크:series",
+        "status": "source-checked"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "FILM|2016|문라이트",
+        "id": "catalog:film:문라이트:2016",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "FILM|1984|아마데우스",
+        "id": "tmdb:movie:279",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "FILM|2019|타오르는 여인의 초상",
+        "id": "catalog:film:타오르는여인의초상:2019",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "ANIME|2010|다다미 넉 장 반 세계일주",
+        "id": "catalog:anime:다다미넉장반세계일주:2010",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "ANIME|1988|은하영웅전설",
+        "id": "tmdb:tv:27660",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "ANIME|1997|소녀혁명 우테나",
+        "id": "catalog:anime:소녀혁명우테나:1997",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "FILM|1997|가타카",
+        "id": "catalog:film:가타카:1997",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "FILM|2011|트리 오브 라이프",
+        "id": "catalog:film:트리오브라이프:2011",
+        "status": "needs-review"
+      }
+    ]
+  },
+  {
+    "seedIndex": 498,
+    "source": "MANGA|1981|터치",
+    "sourceId": "catalog:manga:터치:series",
+    "sourceCreator": "아다치 미츠루",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "동생이 꿈꾸었던 경기장으로 대신 향하는 형의 모습에 상실과 남겨진 꿈의 무게가 함께 담긴다.",
+      "axis": "bereavement-and-growth",
+      "kind": "inference",
+      "url": "https://adpocket.shogakukan.co.jp/mangaplanning/detail/470ece82662f34902283de3bedcaf43b83c8c0168ed532ae386e9f6bf6b48879/",
+      "label": "공식 출판사·배급사 작품 안내"
+    },
+    "baselineFirst": {
+      "target": "BOOK|1952|노인과 바다",
+      "targetId": "catalog:book:노인과바다:series",
+      "targetCreator": "어니스트 헤밍웨이",
+      "status": "needs-review",
+      "reason": "〈터치〉과 〈노인과 바다〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+      "citations": []
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "ANIME|1995|신세기 에반게리온",
+        "id": "catalog:anime:신세기에반게리온:1995",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "BOOK|1987|노르웨이의 숲",
+        "id": "catalog:book:노르웨이의숲:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "ANIME|1998|카우보이 비밥",
+        "id": "catalog:anime:카우보이비밥:1998",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "MANGA|1990|슬램덩크",
+        "id": "catalog:manga:슬램덩크:series",
+        "status": "source-checked"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "FILM|2016|문라이트",
+        "id": "catalog:film:문라이트:2016",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "ANIME|2014|핑퐁",
+        "id": "catalog:anime:핑퐁:2014",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "BOOK|1952|노인과 바다",
+        "id": "catalog:book:노인과바다:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "ANIME|1988|건버스터",
+        "id": "fallback:anime:gunbuster",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "FILM|2022|애프터썬",
+        "id": "catalog:film:애프터썬:2022",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "ANIME|2023|장송의 프리렌",
+        "id": "tmdb:tv:209867",
+        "status": "source-checked"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "BOOK|1987|빌러비드",
+        "id": "catalog:book:빌러비드:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "FILM|2021|드라이브 마이 카",
+        "id": "catalog:film:드라이브마이카:2021",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "BOOK|1868|작은 아씨들",
+        "id": "catalog:book:작은아씨들:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "FILM|2014|인터스텔라",
+        "id": "catalog:film:인터스텔라:2014",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "ANIME|2003|강철의 연금술사",
+        "id": "tmdb:tv:37863",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "BOOK|1919|데미안",
+        "id": "catalog:book:데미안:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "BOOK|2014|소년이 온다",
+        "id": "catalog:book:소년이온다:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "ANIME|1988|은하영웅전설",
+        "id": "tmdb:tv:27660",
+        "status": "needs-review"
+      }
+    ]
+  },
+  {
+    "seedIndex": 115,
+    "source": "MANGA|2007|오야스미 푼푼",
+    "sourceId": "catalog:manga:오야스미푼푼:series",
+    "sourceCreator": "아사노 이니오",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "귀여운 새 형태의 주인공이 점점 어두운 사건을 겪는 대비가 어린 시절의 기대가 무너지는 상실감을 만든다.",
+      "axis": "crumbling-innocence",
+      "kind": "inference",
+      "url": "https://www.viz.com/blog/posts/a-story-about-falling-down",
+      "label": "공식 출판사·배급사 작품 안내"
+    },
+    "baselineFirst": {
+      "target": "FILM|2000|화양연화",
+      "targetId": "fallback:film:in-the-mood",
+      "targetCreator": "왕가위",
+      "status": "needs-review",
+      "reason": "〈오야스미 푼푼〉과 〈화양연화〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+      "citations": []
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "ANIME|1995|신세기 에반게리온",
+        "id": "catalog:anime:신세기에반게리온:1995",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "BOOK|1948|인간 실격",
+        "id": "fallback:book:human-disqualification",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "FILM|1953|동경 이야기",
+        "id": "catalog:film:동경이야기:1953",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "FILM|2001|릴리 슈슈의 모든 것",
+        "id": "tmdb:movie:16664",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "ANIME|1997|소녀혁명 우테나",
+        "id": "catalog:anime:소녀혁명우테나:1997",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "FILM|2016|문라이트",
+        "id": "catalog:film:문라이트:2016",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "FILM|2000|화양연화",
+        "id": "fallback:film:in-the-mood",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "FILM|2013|Her",
+        "id": "fallback:film:her",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "ANIME|1997|퍼펙트 블루",
+        "id": "fallback:anime:perfect-blue",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "ANIME|2016|목소리의 형태",
+        "id": "anilist:20954",
+        "status": "source-checked"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "BOOK|1925|위대한 개츠비",
+        "id": "catalog:book:위대한개츠비:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "BOOK|2007|채식주의자",
+        "id": "catalog:book:채식주의자:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "BOOK|1942|이방인",
+        "id": "catalog:book:이방인:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "FILM|1966|퍼소나",
+        "id": "tmdb:movie:797",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "ANIME|1998|Serial Experiments Lain",
+        "id": "fallback:anime:lain",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "FILM|2018|버닝",
+        "id": "catalog:film:버닝:2018",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "FILM|1984|아마데우스",
+        "id": "tmdb:movie:279",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "ANIME|2011|슈타인즈 게이트",
+        "id": "catalog:anime:슈타인즈게이트:2011",
+        "status": "needs-review"
+      }
+    ]
+  },
+  {
+    "seedIndex": 89,
+    "source": "MANGA|1982|아키라",
+    "sourceId": "anilist:30664",
+    "sourceCreator": "오토모 가쓰히로",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "익숙한 거리에서 깨어난 힘을 소년 자신도 도시의 권력자도 통제하지 못한다는 불안이 커진다.",
+      "axis": "escalation-beyond-control",
+      "kind": "inference",
+      "url": "https://kodansha.us/series/akira/",
+      "label": "고단샤 미국 지사 · 만화 연재 및 줄거리"
+    },
+    "baselineFirst": {
+      "target": "FILM|2013|Her",
+      "targetId": "fallback:film:her",
+      "targetCreator": "스파이크 존즈",
+      "status": "needs-review",
+      "reason": "〈아키라〉과 〈Her〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+      "citations": []
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "ANIME|2003|텍스놀라이즈",
+        "id": "catalog:anime:텍스놀라이즈:2003",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "BOOK|2007|채식주의자",
+        "id": "catalog:book:채식주의자:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "BOOK|2005|나를 보내지 마",
+        "id": "fallback:book:never-let-me-go",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "BOOK|1818|프랑켄슈타인",
+        "id": "catalog:book:프랑켄슈타인:series",
+        "status": "source-checked"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "GAME|2022|SIGNALIS",
+        "id": "static:game:SIGNALIS",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "FILM|2014|인터스텔라",
+        "id": "catalog:film:인터스텔라:2014",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "FILM|2013|Her",
+        "id": "fallback:film:her",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "FILM|1968|2001 스페이스 오디세이",
+        "id": "fallback:film:2001",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "BOOK|1915|변신",
+        "id": "catalog:book:변신:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "ANIME|1978|미래소년 코난",
+        "id": "anilist:302",
+        "status": "source-checked"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "BOOK|2021|클라라와 태양",
+        "id": "fallback:book:klara-and-the-sun",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "FILM|1999|매트릭스",
+        "id": "catalog:film:매트릭스:1999",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "MANGA|1982|바람계곡의 나우시카",
+        "id": "catalog:manga:바람계곡의나우시카:series",
+        "status": "source-checked"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "ANIME|1995|공각기동대",
+        "id": "fallback:anime:ghost-in-the-shell",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "ANIME|1998|Serial Experiments Lain",
+        "id": "fallback:anime:lain",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+        "id": "catalog:book:안드로이드는전기양의꿈을꾸는가:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "ANIME|2006|파프리카",
+        "id": "fallback:anime:paprika",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "FILM|1997|가타카",
+        "id": "catalog:film:가타카:1997",
+        "status": "needs-review"
+      }
+    ]
+  },
+  {
+    "seedIndex": 499,
+    "source": "MANGA|1999|플라네테스",
+    "sourceId": "catalog:manga:플라네테스:series",
+    "sourceCreator": "유키무라 마코토",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "거대한 우주의 일상에서도 꿈이 좌절되고 사랑하는 사람을 잃은 감정만큼은 달라지지 않는다는 쓸쓸함이 남는다.",
+      "axis": "cosmic-loneliness",
+      "kind": "inference",
+      "url": "https://www.kodansha.co.jp/comic/products/0000007603",
+      "label": "공식 출판사·배급사 작품 안내"
+    },
+    "baselineFirst": {
+      "target": "FILM|2013|Her",
+      "targetId": "fallback:film:her",
+      "targetCreator": "스파이크 존즈",
+      "status": "needs-review",
+      "reason": "〈플라네테스〉과 〈Her〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+      "citations": []
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "ANIME|1988|건버스터",
+        "id": "fallback:anime:gunbuster",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "BOOK|1953|유년기의 끝",
+        "id": "fallback:book:childhoods-end",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+        "id": "catalog:film:에브리씽에브리웨어올앳원스:2022",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "BOOK|1847|제인 에어",
+        "id": "catalog:book:제인에어:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "FILM|2016|컨택트",
+        "id": "fallback:film:arrival",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "ANIME|2001|센과 치히로의 행방불명",
+        "id": "catalog:anime:센과치히로의행방불명:2001",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "FILM|2013|Her",
+        "id": "fallback:film:her",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "BOOK|1969|어둠의 왼손",
+        "id": "catalog:book:어둠의왼손:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "FILM|2019|어스",
+        "id": "tmdb:movie:458723",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "FILM|1968|2001 스페이스 오디세이",
+        "id": "fallback:film:2001",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "BOOK|1925|위대한 개츠비",
+        "id": "catalog:book:위대한개츠비:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "BOOK|2005|나를 보내지 마",
+        "id": "fallback:book:never-let-me-go",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "FILM|2021|듄",
+        "id": "tmdb:movie:438631",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "ANIME|2013|진격의 거인",
+        "id": "catalog:anime:진격의거인:2013",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "BOOK|2022|하녀",
+        "id": "openlibrary:/works/OL27729743W",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "FILM|2013|그래비티",
+        "id": "tmdb:movie:49047",
+        "status": "source-checked"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "BOOK|1989|남아 있는 나날",
+        "id": "catalog:book:남아있는나날:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "TV|2021|오징어 게임",
+        "id": "tmdb:tv:93405",
+        "status": "needs-review"
+      }
+    ]
+  },
+  {
+    "seedIndex": 236,
+    "source": "TV|2025|에이리언: 어스",
+    "sourceId": "tmdb:tv:157239",
+    "sourceCreator": "노아 홀리",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "동생을 만나도 새 신체에서 그 사람을 알아보기 어렵기에 재회의 기쁨과 이질감이 뒤섞인다.",
+      "axis": "낯섦과 애착",
+      "kind": "inference",
+      "url": "https://www.fxnetworks.com/shows/alien-earth/podcast/episode-3",
+      "label": "FX 공식 제작진 팟캐스트"
+    },
+    "baselineFirst": {
+      "target": "BOOK|1995|눈먼 자들의 도시",
+      "targetId": "catalog:book:눈먼자들의도시:series",
+      "targetCreator": "주제 사라마구",
+      "status": "needs-review",
+      "reason": "〈에이리언: 어스〉과 〈눈먼 자들의 도시〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+      "citations": []
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "FILM|2013|그래비티",
+        "id": "tmdb:movie:49047",
+        "status": "source-checked"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "FILM|2003|살인의 추억",
+        "id": "catalog:film:살인의추억:2003",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "BOOK|1954|파리대왕",
+        "id": "catalog:book:파리대왕:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "BOOK|1987|빌러비드",
+        "id": "catalog:book:빌러비드:series",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "FILM|2019|어스",
+        "id": "tmdb:movie:458723",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "ANIME|1984|바람계곡의 나우시카",
+        "id": "catalog:anime:바람계곡의나우시카:1984",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "BOOK|1995|눈먼 자들의 도시",
+        "id": "catalog:book:눈먼자들의도시:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "ANIME|1995|신세기 에반게리온",
+        "id": "catalog:anime:신세기에반게리온:1995",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "FILM|2006|칠드런 오브 맨",
+        "id": "catalog:film:칠드런오브맨:2006",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "FILM|2009|마더",
+        "id": "catalog:film:마더:2009",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "GAME|2022|SIGNALIS",
+        "id": "static:game:SIGNALIS",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "ANIME|2021|서니 보이",
+        "id": "catalog:anime:서니보이:2021",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "FILM|2017|블레이드 러너 2049",
+        "id": "tmdb:movie:335984",
+        "status": "source-checked"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "BOOK|1847|제인 에어",
+        "id": "catalog:book:제인에어:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "FILM|2006|판의 미로",
+        "id": "catalog:film:판의미로:2006",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "BOOK|2007|채식주의자",
+        "id": "catalog:book:채식주의자:series",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "FILM|2003|올드보이",
+        "id": "catalog:film:올드보이:2003",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "MANGA|1989|베르세르크",
+        "id": "catalog:manga:베르세르크:series",
+        "status": "editorial-hypothesis"
+      }
+    ]
+  },
+  {
+    "seedIndex": 298,
+    "source": "TV|2025|보물섬",
+    "sourceId": "tmdb:tv:271309",
+    "sourceCreator": "진창규",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "압도적인 자금과 권력에 맞서 자신의 모든 것을 거는 서동주의 선택은 분노와 동시에 다음 대가에 대한 긴장을 만든다.",
+      "axis": "분노와 긴장",
+      "kind": "inference",
+      "url": "https://programs.sbs.co.kr/programTemplate/amp/vod/buriedhearts/OC473803005",
+      "label": "SBS 제작기·공식 소개"
+    },
+    "baselineFirst": {
+      "target": "FILM|2019|어스",
+      "targetId": "tmdb:movie:458723",
+      "targetCreator": "조던 필",
+      "status": "needs-review",
+      "reason": "〈보물섬〉과 〈어스〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+      "citations": []
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "ANIME|2006|데스노트",
+        "id": "catalog:anime:데스노트:2006",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "ANIME|2003|강철의 연금술사",
+        "id": "tmdb:tv:37863",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "FILM|2013|위대한 개츠비",
+        "id": "tmdb:movie:64682",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "FILM|2003|올드보이",
+        "id": "catalog:film:올드보이:2003",
+        "status": "source-checked"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "BOOK|1847|제인 에어",
+        "id": "catalog:book:제인에어:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "ANIME|2011|마법소녀 마도카 마기카",
+        "id": "catalog:anime:마법소녀마도카마기카:2011",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "FILM|2019|어스",
+        "id": "tmdb:movie:458723",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "BOOK|1989|남아 있는 나날",
+        "id": "catalog:book:남아있는나날:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "MANGA|1996|도박묵시록 카이지",
+        "id": "catalog:manga:도박묵시록카이지:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "BOOK|1969|어둠의 왼손",
+        "id": "catalog:book:어둠의왼손:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "FILM|2019|기생충",
+        "id": "fallback:film:parasite",
+        "status": "needs-review"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "MANGA|1989|베르세르크",
+        "id": "catalog:manga:베르세르크:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "ANIME|2026|장송의 프리렌 2기",
+        "id": "catalog:anime:장송의프리렌2기:2026",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "FILM|2015|하이-라이즈",
+        "id": "tmdb:movie:254302",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "MANGA|1954|불새",
+        "id": "catalog:manga:불새:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "MANGA|2005|빈란드 사가",
+        "id": "catalog:manga:빈란드사가:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "FILM|2018|어느 가족",
+        "id": "catalog:film:어느가족:2018",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "FILM|1979|스토커",
+        "id": "catalog:film:스토커:1979",
+        "status": "needs-review"
+      }
+    ]
+  },
+  {
+    "seedIndex": 446,
+    "source": "TV|1981|더 폴 가이",
+    "sourceId": "wikidata:Q2659146",
+    "sourceCreator": "글렌 A. 라슨",
+    "mode": "mood",
+    "sourceFacet": {
+      "text": "카메라 앞에서 연출되는 위험을 대신 수행하던 기술이 현실의 추적에 쓰이며 오락적 긴장과 활기가 생긴다.",
+      "axis": "위험과 유쾌함",
+      "kind": "inference",
+      "url": "https://www.primevideo.com/detail/0FJT8N0IHBIPMGKVTR6IH73ZH9",
+      "label": "Prime Video 1981년 시즌 1 소개"
+    },
+    "baselineFirst": {
+      "target": "BOOK|1847|제인 에어",
+      "targetId": "catalog:book:제인에어:series",
+      "targetCreator": "샬럿 브론테",
+      "status": "facet-leads",
+      "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈더 폴 가이〉 해석 단서: 카메라 앞에서 연출되는 위험을 대신 수행하던 기술이 현실의 추적에 쓰이며 오락적 긴장과 활기가 생긴다.\n〈제인 에어〉 해석 단서: 가난하고 평범하다는 이유로 자신의 감정이 무시될까 두려워하는 제인이 로체스터에게 동등한 존재로 대우하라고 항변한다.",
+      "citations": [
+        {
+          "edition": "TV|1981|더 폴 가이",
+          "source": "https://www.primevideo.com/detail/0FJT8N0IHBIPMGKVTR6IH73ZH9",
+          "label": "Prime Video 1981년 시즌 1 소개",
+          "facet": "mood",
+          "kind": "inference"
+        },
+        {
+          "edition": "BOOK|1847|제인 에어",
+          "source": "https://www.gutenberg.org/cache/epub/1260/pg1260-images.html",
+          "label": "Project Gutenberg 원문",
+          "facet": "mood",
+          "kind": "inference"
+        }
+      ]
+    },
+    "baselineDecks": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "edition": "ANIME|1997|소녀혁명 우테나",
+        "id": "catalog:anime:소녀혁명우테나:1997",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "discovery",
+        "slot": 2,
+        "edition": "MANGA|2007|오야스미 푼푼",
+        "id": "catalog:manga:오야스미푼푼:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "edition": "BOOK|2017|파친코",
+        "id": "catalog:book:파친코:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "story",
+        "slot": 1,
+        "edition": "BOOK|1925|위대한 개츠비",
+        "id": "catalog:book:위대한개츠비:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "story",
+        "slot": 2,
+        "edition": "FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+        "id": "catalog:film:에브리씽에브리웨어올앳원스:2022",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "story",
+        "slot": 3,
+        "edition": "ANIME|2013|진격의 거인",
+        "id": "catalog:anime:진격의거인:2013",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "mood",
+        "slot": 1,
+        "edition": "BOOK|1847|제인 에어",
+        "id": "catalog:book:제인에어:series",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "mood",
+        "slot": 2,
+        "edition": "FILM|2013|Her",
+        "id": "fallback:film:her",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "mood",
+        "slot": 3,
+        "edition": "BOOK|1948|인간 실격",
+        "id": "fallback:book:human-disqualification",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "idea",
+        "slot": 1,
+        "edition": "BOOK|2007|채식주의자",
+        "id": "catalog:book:채식주의자:series",
+        "status": "facet-leads"
+      },
+      {
+        "mode": "idea",
+        "slot": 2,
+        "edition": "FILM|2019|기생충",
+        "id": "fallback:film:parasite",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "idea",
+        "slot": 3,
+        "edition": "FILM|2008|시네도키, 뉴욕",
+        "id": "tmdb:movie:4960",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "visual",
+        "slot": 1,
+        "edition": "FILM|1966|퍼소나",
+        "id": "tmdb:movie:797",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 2,
+        "edition": "BOOK|1995|눈먼 자들의 도시",
+        "id": "catalog:book:눈먼자들의도시:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "visual",
+        "slot": 3,
+        "edition": "BOOK|2022|하녀",
+        "id": "openlibrary:/works/OL27729743W",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 1,
+        "edition": "BOOK|1950|고독한 군중",
+        "id": "catalog:book:고독한군중:series",
+        "status": "needs-review"
+      },
+      {
+        "mode": "deep",
+        "slot": 2,
+        "edition": "ANIME|1997|퍼펙트 블루",
+        "id": "fallback:anime:perfect-blue",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "mode": "deep",
+        "slot": 3,
+        "edition": "FILM|2016|아가씨",
+        "id": "catalog:film:아가씨:2016",
+        "status": "editorial-hypothesis"
+      }
+    ]
+  }
+]

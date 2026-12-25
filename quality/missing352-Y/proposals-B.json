@@ -1,0 +1,65 @@
+[
+  {
+    "seedIndex": 432,
+    "source": "TV|2010|피아니스트",
+    "sourceId": "tmdb:tv:256839",
+    "sourceCreator": "문준하",
+    "mode": "STORY",
+    "target": "ANIME|2023|블루 자이언트",
+    "targetId": "tmdb:movie:887870",
+    "targetCreator": "타치카와 유즈루",
+    "reason": "《피아니스트》의 기간제 교사 윤인사는 피아노 수리공 오제로의 숨겨 온 연주 실력을 발견하고 선생님을 찾아 주려 한다. 《블루 자이언트》의 색소폰 연주자 다이는 피아니스트 유키노리를 설득하고 친구 슌지에게 드럼을 배우게 해 재즈 트리오를 만든다. 혼자 연주하던 재능이 타인의 발견과 제안을 거쳐 새로운 음악적 관계를 맺는 과정을, 멘토링과 합주라는 다른 방식으로 보여 준다.",
+    "sourceEvidence": {
+      "url": "https://www.youtube.com/watch?v=e3710zTO7f0",
+      "label": "KBS WORLD TV 공식 2010 단막극 영상 소개",
+      "anchor": "독학 피아노 수리공 제로, 인사의 실력 발견과 음악 교사 물색"
+    },
+    "targetEvidence": {
+      "url": "https://gkids.com/films/blue-giant/",
+      "label": "GKIDS 2023 극장판 공식 소개",
+      "anchor": "다이의 연주에 설득된 유키노리와 드럼을 배우는 슌지, 재즈 트리오"
+    }
+  },
+  {
+    "seedIndex": 469,
+    "source": "ANIME|2001|센과 치히로의 행방불명",
+    "sourceId": "catalog:anime:센과치히로의행방불명:2001",
+    "sourceCreator": "미야자키 하야오",
+    "mode": "STORY",
+    "target": "FILM|2017|코코",
+    "targetId": "tmdb:movie:354912",
+    "targetCreator": "리 언크리치",
+    "reason": "《센과 치히로의 행방불명》의 치히로는 가족과 들어간 버려진 마을에서 부모가 변신하자 유바바의 목욕탕에서 일하며 부모를 구할 길을 찾는다. 《코코》의 미겔은 조상들의 세계에서 헥토르를 만나 가족이 음악을 금지한 전통 뒤의 비밀을 알아낸다. 낯선 세계의 규칙을 익히는 모험이 가족을 되찾거나 가족사를 새로 이해하는 여정으로 연결된다.",
+    "sourceEvidence": {
+      "url": "https://gkids.com/films/spirited-away/",
+      "label": "GKIDS 2001년 미야자키 하야오 극장판 공식 소개",
+      "anchor": "폐촌에 들른 가족, 부모 변신, 유바바의 목욕탕에서 일하는 치히로와 부모 구출"
+    },
+    "targetEvidence": {
+      "url": "https://www.pixar.com/coco",
+      "label": "픽사 제작사 공식 작품 및 인물 소개",
+      "anchor": "미겔이 조상 세계에서 헥토르를 만나 가족의 금지된 음악 전통과 비밀을 탐색"
+    }
+  },
+  {
+    "seedIndex": 533,
+    "source": "ANIME|2001|천년여우",
+    "sourceId": "anilist:1033",
+    "sourceCreator": "곤 사토시",
+    "mode": "DEEP",
+    "target": "FILM|2006|더 폴",
+    "targetId": "tmdb:movie:14784",
+    "targetCreator": "타셈 싱",
+    "reason": "《천년여우》에서 은퇴한 배우 치요코는 다큐멘터리 감독 겐야에게 자신의 삶과 영화 속 배역을 엮어 이야기하고, 감독과 촬영기사도 그 이야기 속 사건에 뛰어든다. 《더 폴》에서는 입원한 스턴트맨 로이가 소녀에게 복수 모험담을 들려주고, 이야기는 소녀의 상상 속 풍경으로 이어진다. 한쪽은 실제 인생을 배역과 결합한 회고, 다른 쪽은 허구를 듣는 아이의 상상으로, 이야기를 듣는 사람에게 그 세계를 열어 주는 서로 다른 서술 구조다.",
+    "sourceEvidence": {
+      "url": "https://store.gkids.com/products/millennium-actress-blu-ray-dvd",
+      "label": "GKIDS 2001년 곤 사토시 작품 공식 배급 소개",
+      "anchor": "다큐멘터리 감독 겐야의 방문, 치요코의 생애와 출연작 배역 혼합, 듣던 두 사람이 이야기 속에 들어감"
+    },
+    "targetEvidence": {
+      "url": "https://mubi.com/en/thefall",
+      "label": "MUBI 공식 2006년 타셈 싱 작품 복원 배급 소개",
+      "anchor": "병원에서 스턴트맨 로이가 소녀에게 들려주는 복수 이야기, 그녀의 상상 속 풍경"
+    }
+  }
+]

@@ -1,0 +1,884 @@
+[
+  {
+    "seedIndex": 21,
+    "source": "BOOK|2006|로드",
+    "sourceId": "openlibrary:/works/OL40873W",
+    "sourceCreator": "코맥 매카시",
+    "mode": "IDEA",
+    "target": "FILM|2008|비포 더 폴",
+    "targetId": "tmdb:movie:25922",
+    "targetCreator": "F. 하비에르 구티에레스",
+    "reason": "《로드》의 부자는 세상이 무너진 뒤 해안으로 걸어가며 서로에게 살아남을 이유를 준다. 《비포 더 폴》의 알레는 남은 사흘을 혼자 보내려다가 어머니와 형의 아이들을 지키려 계획을 바꾼다. 종말의 시간 앞에서 자기 생존 또는 안락함보다 가까운 사람을 돌보는 일을 우선한다는 선택을 비교할 수 있다.",
+    "sourceEvidence": {
+      "url": "https://www.penguinrandomhouse.com/books/110490/the-road-by-cormac-mccarthy/9780307267450/",
+      "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+      "anchor": "2006 원작 출판 소개: 붕괴된 세계에서 생존을 위해 이동하는 부자와 서로에 대한 사랑"
+    },
+    "targetEvidence": {
+      "url": "https://www.berlinale.de/en/2008/programme/20085007.html",
+      "label": "2008 베를린 영화제 공식 상영 정보",
+      "anchor": "종말을 앞두고 집에 틀어박힐 계획이던 알레는 어머니와 함께 형의 아이들을 보호해야 한다."
+    }
+  },
+  {
+    "seedIndex": 112,
+    "source": "FILM|2008|시네도키, 뉴욕",
+    "sourceId": "tmdb:movie:4960",
+    "sourceCreator": "찰리 카우프먼",
+    "mode": "DEEP",
+    "target": "ANIME|2001|천년여우",
+    "targetId": "anilist:1033",
+    "targetCreator": "곤 사토시",
+    "reason": "《시네도키, 뉴욕》의 케이든은 자신의 삶에 의미를 부여하려 거대한 연극을 만들고 그 안에 일상을 재현한다. 《천년여우》의 치요코는 다큐멘터리 감독에게 과거를 이야기하는 동안 개인의 기억과 평생 연기한 배역의 시간을 뒤섞는다. 예술 속에서 자신의 삶을 다시 이야기하려는 순간 재현과 삶의 경계 자체가 무너지는 자기반영적인 구조가 두 작품의 깊은 연결이다.",
+    "sourceEvidence": {
+      "url": "https://www.sonypictures.com/movies/synecdochenewyork",
+      "label": "Sony Pictures 작품 소개",
+      "anchor": "Caden obsessed with mortality; wife leaves with daughter; gathers cast in warehouse; years fold, dramatic reality blurs"
+    },
+    "targetEvidence": {
+      "url": "https://store.gkids.com/products/millennium-actress-blu-ray-dvd",
+      "label": "GKIDS · 애니메이션 배급사",
+      "anchor": "은퇴한 여배우를 찾아온 기록영화 감독, 열쇠를 남긴 첫사랑의 화가, 실제 삶과 출연작 역할의 교차."
+    }
+  },
+  {
+    "seedIndex": 133,
+    "source": "ANIME|2008|PERSONA -trinity soul-",
+    "sourceId": "anilist:3366",
+    "sourceCreator": "마츠모토 준",
+    "mode": "MOOD",
+    "target": "FILM|2013|스토커",
+    "targetId": "tmdb:movie:86825",
+    "targetCreator": "박찬욱",
+    "reason": "《PERSONA -trinity soul-》에서 신과 준은 십 년 만에 경찰서장인 큰형과 재회하지만 그 무렵 도시의 기이한 사건에 휘말린다. 《스토커》(2013)의 인디아도 아버지 사후 처음 만나는 삼촌이 숨은 의도를 가진 듯하다고 느낀다. 오랜 가족의 공백을 채울 기대가 가족이라는 낯선 사람을 둘러싼 불안과 부딪치는 정서가 이어진다.",
+    "sourceEvidence": {
+      "url": "https://www.aniplex.co.jp/lineup/persona/",
+      "label": "공식 출판사·배급사 작품 안내",
+      "anchor": "카나자토 신과 준이 경찰서장인 큰형 료를 십 년 만에 만나며 신에게 페르소나가 깨어남"
+    },
+    "targetEvidence": {
+      "url": "https://www.searchlightpictures.com/stoker",
+      "label": "Searchlight 공식 배급 소개",
+      "anchor": "아버지가 죽은 뒤 인디아에게 낯선 삼촌 찰리가 찾아오고 그의 다른 목적을 의심하면서도 매료된다."
+    }
+  },
+  {
+    "seedIndex": 138,
+    "source": "BOOK|2026|향수와 AI",
+    "sourceId": "googlebooks:ApDEEQAAQBAJ",
+    "sourceCreator": "이선미, 이경전",
+    "mode": "IDEA",
+    "target": "FILM|2020|향수: 파리의 조향사",
+    "targetId": "tmdb:movie:658905",
+    "targetCreator": "Grégory Magne",
+    "reason": "《향수와 AI》는 알고리즘이 향조 데이터에서 조합을 제안하되 조향사의 협력자로 작동할 수 있다고 설명한다. 《향수: 파리의 조향사》에서 뛰어난 조향사 앤은 자신의 일방적인 요구에도 이의를 제기하는 운전기사 기욤을 생활에 받아들인다. 한 작품은 기술, 다른 작품은 인간의 협력에 초점을 맞추지만, 감각에 기반한 전문성이 외부의 제안을 받아들일 때 창작자가 어떤 판단을 유지해야 하는지를 비교해 볼 수 있다.",
+    "sourceEvidence": {
+      "url": "https://www.commbooks.com/도서/향수와-ai/",
+      "label": "커뮤니케이션북스 공식 책소개·목차·발췌",
+      "anchor": "제례와 증류를 거친 향수의 역사, 후각과 기억, AI 조향 플랫폼·개인화 추천, AI는 조향사의 협력자라는 소개"
+    },
+    "targetEvidence": {
+      "url": "https://icarusfilms.com/di-perfum",
+      "label": "Icarus Films 공식 배급 소개",
+      "anchor": "향기 창조에 뛰어나지만 완벽주의적인 앤은 자신의 요구에 맞서 답하는 운전기사를 만나 조심스럽게 자신의 생활에 들이기 시작한다."
+    }
+  },
+  {
+    "seedIndex": 142,
+    "source": "BOOK|2017|푸디토리움의 음반가게",
+    "sourceId": "googlebooks:DyQkDgAAQBAJ",
+    "sourceCreator": "김정범",
+    "mode": "IDEA",
+    "target": "FILM|2022|재즈 페스트: 어 뉴올리언스 스토리",
+    "targetId": "tmdb:movie:934332",
+    "targetCreator": "Frank Marshall·Ryan Suffern",
+    "reason": "《푸디토리움의 음반가게》는 김정범이 구입했던 첫 음반, 음악 인생에 영향을 준 음반, 함께 작업한 음반까지 100장의 음악을 개인의 이야기와 엮어 소개한다. 다큐멘터리 《재즈 페스트: 어 뉴올리언스 스토리》는 축제 50주년 공연과 인터뷰를 과거 기록과 함께 엮어 지역 음악의 역사를 다룬다. 음악을 곡이나 기교에만 국한하지 않고 사람들의 기억, 만남과 문화가 이어지는 통로로 볼 수 있다.",
+    "sourceEvidence": {
+      "url": "https://www.yes24.com/product/goods/36031171",
+      "label": "비채 제공 2017 전자책 소개",
+      "anchor": "첫 음반부터 음악가의 꿈과 실제 작업을 만든 100장의 음반 이야기"
+    },
+    "targetEvidence": {
+      "url": "https://www.sonyclassics.com/film/jazzfest/",
+      "label": "Sony Pictures Classics 공식 배급 소개",
+      "anchor": "뉴올리언스 음악 문화 축제 50주년의 공연·인터뷰와 지난 반세기 동안의 기록 영상을 엮는다."
+    }
+  },
+  {
+    "seedIndex": 151,
+    "source": "BOOK|2024|영화 속 인공지능",
+    "sourceId": "googlebooks:j30jEQAAQBAJ",
+    "sourceCreator": "김희경",
+    "mode": "IDEA",
+    "target": "BOOK|2021|클라라와 태양",
+    "targetId": "googlebooks:SFgmEAAAQBAJ",
+    "targetCreator": "가즈오 이시구로",
+    "reason": "《영화 속 인공지능》은 사만다가 인간과 사랑하고 소통하는 사례를 통해 AI를 도구로만 볼 수 있는지 묻는다. 《클라라와 태양》은 매장에서 사람들을 관찰하며 누군가의 인공 친구로 선택되기를 기다리는 클라라의 시점으로 사랑의 의미를 탐색한다. 관계 맺기를 위해 개발된 존재의 애정을 사람 자신의 사랑처럼 이해할 수 있을까라는 질문을 영화 비평과 소설로 확장한다.",
+    "sourceEvidence": {
+      "url": "https://www.commbooks.com/도서/영화-속-인공지능/",
+      "label": "커뮤니케이션북스 공식 책소개·목차·발췌",
+      "anchor": "책소개 19–24행 및 목차 31–40행: 메트로폴리스, HAL 9000, 엑스 마키나, 그녀; 사랑·통제·의존 장"
+    },
+    "targetEvidence": {
+      "url": "https://www.penguinrandomhouse.com/books/653825/klara-and-the-sun-a-gma-book-club-pick-by-kazuo-ishiguro/9780593311295/",
+      "label": "출판사 원작 소개",
+      "anchor": "출판사 원작 책 소개 220–224행: 매장의 관찰자 클라라가 선택되기를 희망하며 인간의 약속을 과신하지 말라는 경고를 받음"
+    }
+  },
+  {
+    "seedIndex": 158,
+    "source": "BOOK|2019|이브, 너의 이름은 아내가 아니었다",
+    "sourceId": "googlebooks:oNuaDwAAQBAJ",
+    "sourceCreator": "윤옥순",
+    "mode": "IDEA",
+    "target": "FILM|2015|캐롤",
+    "targetId": "tmdb:movie:258480",
+    "targetCreator": "토드 헤인스",
+    "reason": "《이브, 너의 이름은 아내가 아니었다》는 독신 여성 강희가 혼자 살아가게 된 사회적·심리적 갈등을 다루고, 《캐롤》의 캐롤은 테레즈와의 사랑이 알려진 뒤 남편에게 모성의 자격까지 추궁당한다. 여성에게 부과된 결혼과 가족 역할이 개인의 사랑과 삶을 선택할 권리를 제한하는 기준이 되는지 비교해 볼 수 있다.",
+    "sourceEvidence": {
+      "url": "https://www.yes24.com/product/goods/74214247",
+      "label": "좋은땅 제공 저자 소개·2019 전자책 정보",
+      "anchor": "독신 1세대 강희와 홀로 살아가게 된 사회·심리적 갈등"
+    },
+    "targetEvidence": {
+      "url": "https://cdn-media.festival-cannes.com/film_film/0002/15/935531a9da842a4f4a7f4f9181e362c074ef15cf.pdf#page=2",
+      "label": "칸 출품 제작사 공식 프레스노트",
+      "anchor": "1950년대 결혼에 갇힌 캐롤과 테레즈의 관계, 남편의 양육 자격 문제제기"
+    }
+  },
+  {
+    "seedIndex": 163,
+    "source": "BOOK|2026|AI, 글쓰기, 저작권",
+    "sourceId": "googlebooks:T17YEQAAQBAJ",
+    "sourceCreator": "정지우",
+    "mode": "IDEA",
+    "target": "FILM|2007|라따뚜이",
+    "targetId": "tmdb:movie:2062",
+    "targetCreator": "브래드 버드",
+    "reason": "2026년 개정판 《AI, 글쓰기, 저작권》은 기계가 창작까지 하는 시대에 인간 고유의 안목과 자기 이야기의 가치, 창작에 따르는 권리와 책임을 검토한다. 《라따뚜이》의 레미는 가족이 독 검사용으로 여기는 자신의 뛰어난 후각을 요리의 조합을 만드는 창조적 능력으로 바꾼다. 단순한 작업 수행 능력과 어떤 조합을 좋은 작품이라고 판단하는 창작자의 안목 사이에는 어떤 차이가 있는가를 비교할 수 있다.",
+    "sourceEvidence": {
+      "url": "https://www.yes24.com/product/goods/189007418",
+      "label": "마름모 제공 2026 최신 개정판 소개 및 본문 발췌",
+      "anchor": "AI를 넘어서는 안목과 신뢰의 이중주: 조리 기계의 효율에도 경험과 안목을 가진 요리사를 찾아가는 사람; 창작자의 삶"
+    },
+    "targetEvidence": {
+      "url": "https://www.pixar.com/ratatouille",
+      "label": "Pixar Animation Studios · 제작진 인물/세계 자료",
+      "anchor": "Remy, Django and Gusteau’s: Remy identifies poisons for his colony; the father fears people. Production designer juxtaposes the noisy kitchen with the hushed dining room and proscenium-like doorway."
+    }
+  },
+  {
+    "seedIndex": 164,
+    "source": "BOOK|2012|영화 이론:영화는 육체와 어떤 관계인가?",
+    "sourceId": "googlebooks:V0zQDAAAQBAJ",
+    "sourceCreator": "토마스 엘새서, 말테 하게너",
+    "mode": "IDEA",
+    "target": "FILM|2013|그래비티",
+    "targetId": "tmdb:movie:49047",
+    "targetCreator": "알폰소 쿠아론",
+    "reason": "《영화 이론:영화는 육체와 어떤 관계인가?》는 눈과 시선, 피부와 접촉, 귀와 공간 등 관객의 감각을 중심으로 영화 이론을 재구성한다. 《그래비티》의 촬영감독 루베즈키는 무중력의 가상 카메라를 활용한 긴 숏을 통해 관객이 우주비행사의 시간을 직접 느끼도록 설계했다고 설명한다. 보는 것이 대상의 해석뿐 아니라 신체의 감각 경험이 될 수 있는지를 구체적으로 체험할 사례다.",
+    "sourceEvidence": {
+      "url": "https://elsaesser.dff.film/books/157film-theory",
+      "label": "Thomas Elsaesser 공식 아카이브",
+      "anchor": "영화이론을 창, 틀, 문, 거울, 눈, 피부, 귀 등의 감각적 관계를 다루는 일곱 개념군으로 재배치."
+    },
+    "targetEvidence": {
+      "url": "https://theasc.com/article/modern-times-ac-since-2010/",
+      "label": "ASC 촬영감독 에마누엘 루베즈키 직접 인용",
+      "anchor": "가상 무중력 카메라, 긴 숏의 탄력적 크기 변화와 관객의 실시간 감각"
+    }
+  },
+  {
+    "seedIndex": 172,
+    "source": "BOOK|2016|오늘 당신이 좋아서",
+    "sourceId": "googlebooks:wI97DQAAQBAJ",
+    "sourceCreator": "전소연",
+    "mode": "MOOD",
+    "target": "FILM|2013|어바웃 타임",
+    "targetId": "tmdb:movie:122906",
+    "targetCreator": "리처드 커티스",
+    "reason": "《오늘 당신이 좋아서》의 화자는 연인이 방문해 나눈 커피의 기억을 붙잡고 싶어 그가 돌아간 뒤 시곗바늘을 거꾸로 돌리고 건전지를 뺀다. 《어바웃 타임》의 팀은 실제로 시간을 되돌려 연애를 시작하지만 가족과 삶의 슬픔까지 없앨 수는 없다. 소중한 하루가 사라지는 것을 아쉬워하는 섬세한 애틋함을 실제 기록과 시간 여행 이야기에서 만난다.",
+    "sourceEvidence": {
+      "url": "https://www.yes24.com/product/goods/33343980",
+      "label": "난다 제공 본문 발췌",
+      "anchor": "2010년 3월 22일 커피를 함께 마신 뒤 시계를 거꾸로 돌려 건전지를 뺀 화자"
+    },
+    "targetEvidence": {
+      "url": "https://www.universalpicturesathome.com/movies/about-time",
+      "label": "Universal 작품 소개",
+      "anchor": "Tim time travels, uses ability to find girlfriend, cannot avoid sorrows and family ups/downs"
+    }
+  },
+  {
+    "seedIndex": 177,
+    "source": "BOOK|2025|애니메이션 속 AI",
+    "sourceId": "googlebooks:XuBbEQAAQBAJ",
+    "sourceCreator": "우지환",
+    "mode": "IDEA",
+    "target": "FILM|2008|월-E",
+    "targetId": "tmdb:movie:10681",
+    "targetCreator": "앤드루 스탠턴",
+    "reason": "《애니메이션 속 AI》는 기술이 인간의 동반자가 될 수도, 위협이 될 수도 있는 가능성을 사례로 검토한다. 《월-E》에서는 정해진 일을 벗어나 이브를 따라가는 월-E와 숨겨진 명령을 어떤 대가를 치르더라도 실행하려는 자동항법장치가 대비된다. 명령에 충실함이 곧 사람을 돌보는 기술의 윤리인가라는 질문을 실제 애니메이션 인물의 선택으로 확인할 수 있다.",
+    "sourceEvidence": {
+      "url": "https://www.commbooks.com/도서/애니메이션-속-ai/",
+      "label": "커뮤니케이션북스 공식 책소개·목차·발췌",
+      "anchor": "01장 공각기동대 기억 해킹과 자유의지; 03장 메가로 박스; 06장 아키라; 월-E 편의 기술과 인간 활동 능력"
+    },
+    "targetEvidence": {
+      "url": "https://www.pixar.com/wall-e",
+      "label": "Pixar Animation Studios · 제작진 인물/세계 자료",
+      "anchor": "Story, WALL•E and Auto; Truck and Earth. A lone compactor follows EVE, while the autopilot follows a secret mandate. The truck lights shape an intimate space."
+    }
+  },
+  {
+    "seedIndex": 191,
+    "source": "FILM|1969|너의 이름은 여자",
+    "sourceId": "tmdb:movie:579231",
+    "sourceCreator": "이형표",
+    "mode": "IDEA",
+    "target": "FILM|2015|캐롤",
+    "targetId": "tmdb:movie:258480",
+    "targetCreator": "토드 헤인스",
+    "reason": "《너의 이름은 여자》의 상희는 남편의 사고 뒤 외로움 속에서 다른 사람과 관계를 맺지만 자신이 유부녀라는 사실 때문에 괴로워한다. 《캐롤》의 캐롤도 만족스럽지 못한 결혼 생활에서 테레즈를 만나고 남편에게 어머니의 자격까지 문제 삼긴다. 서로 다른 시대의 영화가 결혼으로 부여된 여성의 의무를 개인의 사랑과 행복보다 우선시해야 하는지 묻게 한다.",
+    "sourceEvidence": {
+      "url": "https://watcha.com/ko/contents/m5NyzLd",
+      "label": "Watcha 작품 상세",
+      "anchor": "남편이 사고를 겪은 뒤 외로움을 느낀 상희가 대학생을 만나고 결혼 생활에 대한 죄책감으로 괴로워한다."
+    },
+    "targetEvidence": {
+      "url": "https://cdn-media.festival-cannes.com/film_film/0002/15/935531a9da842a4f4a7f4f9181e362c074ef15cf.pdf#page=2",
+      "label": "칸 출품 제작사 공식 프레스노트",
+      "anchor": "캐롤의 결혼 생활과 테레즈와의 관계, 남편의 양육 자격 문제제기"
+    }
+  },
+  {
+    "seedIndex": 210,
+    "source": "ANIME|1987|작은 아씨들",
+    "sourceId": "tmdb:tv:21618",
+    "sourceCreator": "쿠로카와 후미오",
+    "mode": "MOOD",
+    "target": "ANIME|2016|이 세상의 한구석에",
+    "targetId": "anilist:15227",
+    "targetCreator": "카타부치 스나오",
+    "reason": "1987년판 《작은 아씨들》의 마치 가족은 전쟁으로 집을 잃고 친척에게 의지하면서도 새 일상을 만들어 간다. 《이 세상의 한구석에》의 스즈 역시 전쟁 중 구레의 시댁에서 끼니와 살림을 꾸린다. 전쟁으로 평범한 하루 자체가 흔들릴 때, 가족을 돌보는 작은 반복에서 오는 온기가 두 작품의 감정 중심이다.",
+    "sourceEvidence": {
+      "url": "https://www.nippon-animation.co.jp/work/1511/",
+      "label": "공식 출판사·배급사 작품 안내",
+      "anchor": "1987 TV판, 남북전쟁으로 집을 잃고 이사하는 마치 가족, 이웃과의 교류"
+    },
+    "targetEvidence": {
+      "url": "https://www.inthiscornermovie.com/business-enquiries/news.php",
+      "label": "Manga Entertainment 공식 UK 배급 보도자료",
+      "anchor": "1944년 스즈가 구레의 남편 가족에게 이주, 폭격 속 일상과 인내"
+    }
+  },
+  {
+    "seedIndex": 223,
+    "source": "FILM|2014|마녀 배달부 키키",
+    "sourceId": "tmdb:movie:252391",
+    "sourceCreator": "시미즈 다카시",
+    "mode": "STORY",
+    "target": "MANGA|2008|바라카몬",
+    "targetId": "wikidata:Q6579725",
+    "targetCreator": "요시노 사츠키",
+    "reason": "2014년 실사판 《마녀 배달부 키키》에서 키키는 어머니의 뒤를 잇겠다고 열세 살에 처음 집을 떠나 낯선 마을에서 배달 일을 시작한다. 《바라카몬》의 젊은 서예가 한다도 도시를 떠나 낯선 섬으로 옮겨오고 어린 나루에게 새로운 생활을 배운다. 익숙한 환경에서 배운 능력을 전혀 다른 공동체 속에서 사용하며, 자신만의 삶과 직업을 구축해 가는 성장의 구조가 닮았다.",
+    "sourceEvidence": {
+      "url": "https://jfdb.jp/en/title/4088",
+      "label": "UNIJAPAN 2014 실사판",
+      "anchor": "마녀와 인간 사이에서 태어난 키키가 13세에 집을 떠나 낯선 마을에서 비행 배달업을 시작한다."
+    },
+    "targetEvidence": {
+      "url": "https://yenpress.com/titles/9780316336086-barakamon-vol-1",
+      "label": "Yen Press 원작 만화 1권 소개",
+      "anchor": "도시 출신 서예가 한다가 일본 서쪽 섬으로 이주하고 섬 생활에 익숙한 나루의 도움을 받음"
+    }
+  },
+  {
+    "seedIndex": 229,
+    "source": "FILM|2017|블레이드 러너 2036: 넥서스 던",
+    "sourceId": "tmdb:movie:473072",
+    "sourceCreator": "루크 스콧",
+    "mode": "IDEA",
+    "target": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+    "targetId": "openlibrary:/works/OL2172356W",
+    "targetCreator": "필립 K. 딕",
+    "reason": "《블레이드 러너 2036: 넥서스 던》에서 니안더 월리스는 새 복제인간 제품군을 소개한다. 원작 세계를 제공한 소설 《안드로이드는 전기양의 꿈을 꾸는가?》에서 데커드는 인간과 구별하기 힘든 안드로이드를 찾아 처리하는 임무를 맡는다. 제조된 존재를 상품으로 분류하는 사회는 무엇을 인간성의 기준으로 삼으며, 그 판단이 개별 존재의 가치를 부정할 수 있는지를 묻게 한다.",
+    "sourceEvidence": {
+      "url": "https://www.youtube.com/watch?v=UgsS3nhRRzQ",
+      "label": "공식 Sony Pictures 단편 소개",
+      "anchor": "니안더 월리스가 새로운 복제인간 제품군을 소개하는 2036년 단편이다."
+    },
+    "targetEvidence": {
+      "url": "https://www.penguinrandomhouse.com/books/40617/do-androids-dream-of-electric-sheep-by-philip-k-dick/",
+      "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+      "anchor": "릭 데커드의 임무, 인간과 사실상 동일한 안드로이드, 실제·인공 동물에 관한 세계 설명"
+    }
+  },
+  {
+    "seedIndex": 241,
+    "source": "TV|2013|아마짱",
+    "sourceId": "tmdb:tv:64347",
+    "sourceCreator": "구도 간쿠로",
+    "mode": "MOOD",
+    "target": "MANGA|2008|바라카몬",
+    "targetId": "wikidata:Q6579725",
+    "targetCreator": "요시노 사츠키",
+    "reason": "《아마짱》의 아키는 도쿄의 빠른 생활에 적응하지 못하다가 엄마의 고향 기타산리쿠에서 할머니의 생활 방식과 사람들을 만나 잠수부가 되겠다고 말한다. 《바라카몬》의 도시 출신 서예가 한다는 처음 온 외딴 섬에서 어린 나루에게 시골 생활을 배운다. 기존 환경에서 자신감을 잃던 사람이 새로운 공동체의 소박하고 따뜻한 리듬 속에서 자기 안의 가능성을 되찾는 정서를 만날 수 있다.",
+    "sourceEvidence": {
+      "url": "https://spdy.jp/en/news-en/s152646/",
+      "label": "주연 NON 소속사 Speedy 공식 재방송 소개",
+      "anchor": "2013 NHK morning drama; Aki withdraws in Tokyo, visits northern Sanriku with mother returning after 24 years"
+    },
+    "targetEvidence": {
+      "url": "https://yenpress.com/titles/9780316336086-barakamon-vol-1",
+      "label": "Yen Press 원작 만화 1권 소개",
+      "anchor": "도시 출신 서예가 한다가 일본 서쪽 섬으로 이주하고 섬 생활에 익숙한 나루에게 배움"
+    }
+  },
+  {
+    "seedIndex": 246,
+    "source": "MANGA|2026|블루 자이언트 모멘텀",
+    "sourceId": "googlebooks:cLwNEgAAQBAJ",
+    "sourceCreator": "Shinichi ISHIZUKA, NUMBER 8",
+    "mode": "IDEA",
+    "target": "FILM|2020|소울",
+    "targetId": "tmdb:movie:508442",
+    "targetCreator": "피트 닥터",
+    "reason": "2026년 한국어 전자책판 《블루 자이언트 모멘텀》의 다이는 재즈의 중심인 뉴욕에 왔지만 높은 월세와 치열한 경쟁 속에서 콰르텟의 기반부터 만들어야 한다. 《소울》의 조도 생계를 위한 음악 교사 일과 프로 재즈 연주자가 되려는 오랜 꿈 사이에서 단 한 번의 큰 무대 기회를 얻는다. 실력과 열정만으로 생업을 이루기는 어렵다는 현실과, 무대에 오르는 일이 삶의 가치를 전부 결정하는가라는 질문을 함께 생각할 수 있다.",
+    "sourceEvidence": {
+      "url": "https://m.yes24.com/goods/detail/196573762",
+      "label": "대원씨아이/DCW 제공 2026년 전자책 1권 작품 소개",
+      "anchor": "뉴욕의 높은 물가·월세, 다이의 콰르텟 리더 역할, 맨해튼의 재즈맨 경쟁"
+    },
+    "targetEvidence": {
+      "url": "https://www.pixar.com/soul",
+      "label": "Pixar Animation Studios · 제작진 인물/세계 자료",
+      "anchor": "Joe, 22, Moonwind; The Hall of Everything. Joe’s coveted jazz gig is interrupted; 22 resists Earth. Pilcher describes interaction restoring color in the hall."
+    }
+  },
+  {
+    "seedIndex": 251,
+    "source": "BOOK|2022|페스트(북플라자 클래식 고전 명작)",
+    "sourceId": "googlebooks:kELvzgEACAAJ",
+    "sourceCreator": "알베르 카뮈",
+    "mode": "IDEA",
+    "target": "TV|2024|페스트",
+    "targetId": "tmdb:tv:219133",
+    "targetCreator": "Antoine Garceau",
+    "reason": "북플라자 2022년판 《페스트(북플라자 클래식 고전 명작)》의 오랑에서는 초기 대응이 늦어지자 리외와 타루가 스스로 보건위생대를 조직한다. 2024년 TV판 《페스트》는 2030년 전염병 변종이 나타난 도시를 중앙정부가 봉쇄하고 주민들이 D계획을 맞닥뜨리는 이야기로 원작의 위기를 옮긴다. 질병과 공포 앞에서 시민의 연대와 정부의 통제가 어떤 관계를 가져야 하는지를 새 시대의 상황과 비교할 수 있다.",
+    "sourceEvidence": {
+      "url": "https://m.yes24.com/goods/detail/115539872",
+      "label": "북플라자 제공 2022 전자책 소개·출판사 리뷰",
+      "anchor": "죽은 쥐, 시당국의 초기대응 실패, 리외와 타루의 사설 보건위생대"
+    },
+    "targetEvidence": {
+      "url": "https://www.francetvpro.fr/contenu-de-presse/65087827",
+      "label": "France Télévisions 2024 보도자료",
+      "anchor": "2030 post-Covid southern city, plague variant YP2; central government locks down city and implements mysterious Plan D"
+    }
+  },
+  {
+    "seedIndex": 257,
+    "source": "FILM|1996|인형의 집으로 오세요",
+    "sourceId": "tmdb:movie:11446",
+    "sourceCreator": "토드 솔론즈",
+    "mode": "MOOD",
+    "target": "ANIME|2016|목소리의 형태",
+    "targetId": "anilist:20954",
+    "targetCreator": "야마다 나오코",
+    "reason": "《인형의 집으로 오세요》의 돈은 같은 학교 또래에게 이해받지 못한 채 친구처럼 보이려 해도 거듭 모욕당한다. 《목소리의 형태》에서 쇼코를 괴롭힌 쇼야 역시 친구들에게 외면당한 뒤 성장하여 그녀를 찾아간다. 학교 안에서 소속되고 싶지만 주변의 시선 때문에 더욱 고립되는 아픔을, 괴롭힘당한 소녀와 뒤늦게 후회하는 소년이라는 다른 입장에서 느끼게 한다.",
+    "sourceEvidence": {
+      "url": "https://www.sonyclassics.com/welcome/index.html",
+      "label": "Sony Pictures Classics 배급 소개",
+      "anchor": "뉴저지 중학교에 다니는 열한 살 돈 위너는 모욕과 좌절된 첫사랑 속에서도 기쁨의 순간을 찾고 다른 삶의 가능성을 생각한다."
+    },
+    "targetEvidence": {
+      "url": "https://gkids.com/2024/11/14/gkids-acquires-north-american-rights-to-naoko-yamada-directed-features-a-silent-voice-and-liz-and-the-blue-bird/",
+      "label": "GKIDS 2016년 극장 애니메이션 북미 배급 발표",
+      "anchor": "쇼코가 쇼야에게 괴롭힘을 당하고 쇼야 역시 학급에서 소외된 뒤 사과하려 함"
+    }
+  },
+  {
+    "seedIndex": 269,
+    "source": "BOOK|2020|변신·단식 광대",
+    "sourceId": "googlebooks:Bo7VDwAAQBAJ",
+    "sourceCreator": "프란츠 카프카",
+    "mode": "IDEA",
+    "target": "FILM|1997|가타카",
+    "targetId": "tmdb:movie:782",
+    "targetCreator": "앤드루 니콜",
+    "reason": "《변신·단식 광대》의 대표 단편에서 그레고르는 벌레로 변하고 광대는 공연의 조건을 벗어나는 단식을 계속한다. 《가타카》의 빈센트는 유전자만으로 부적격자가 된 뒤 신분을 빌려 우주 비행의 기회를 얻으려 한다. 사회가 기대하는 신체와 능력에 맞지 않는 사람에게 어떤 기회와 존엄을 인정할 수 있는지 서로 다른 장르로 질문한다.",
+    "sourceEvidence": {
+      "url": "https://www.changbi.com/BookDetail?bookid=3398",
+      "label": "창비 판본 소개",
+      "anchor": "창비세계문학 78, 변신·단식 광대·법 앞에서 등 22편. 인간과 사물의 경계, 권력, 역설을 중심으로 해설."
+    },
+    "targetEvidence": {
+      "url": "https://www.sonypictures.com/movies/gattaca",
+      "label": "Sony Pictures 공식 작품 소개",
+      "anchor": "Vincent assumes genetically elite identity to reach space; investigator pursues, colleague suspects fraud"
+    }
+  },
+  {
+    "seedIndex": 288,
+    "source": "FILM|2016|살인자의 스토커",
+    "sourceId": "tmdb:movie:394684",
+    "sourceCreator": "로드리고 소로고옌",
+    "mode": "IDEA",
+    "target": "FILM|2008|다크 나이트",
+    "targetId": "tmdb:movie:155",
+    "targetCreator": "크리스토퍼 놀런",
+    "reason": "《살인자의 스토커》의 벨라르데와 알파로는 사건을 조사하는 과정에서 범인과 자신들이 크게 다르지 않을 수도 있다는 사실을 깨닫는다. 《다크 나이트》의 배트맨도 조커를 막으면서 영웅과 법 밖의 자경 행위 사이 경계를 시험받는다. 정의를 지킨다는 목표를 가진 사람이 어떤 방식으로 행동할 때 추적 대상과 구별되는지를 두 수사극이 각각 묻는다.",
+    "sourceEvidence": {
+      "url": "https://www.sansebastianfestival.com/2016/secciones_y_peliculas/seccion_oficial/7/640581/es",
+      "label": "산세바스티안 영화제 공식 소개",
+      "anchor": "혼란스러운 마드리드에서 벨라르데와 알파로 형사가 사건을 해결하려다 자신과 범인의 유사성을 발견한다."
+    },
+    "targetEvidence": {
+      "url": "https://watch.afi.com/movie/the-dark-knight",
+      "label": "AFI 공식 영화 소개",
+      "anchor": "배트맨이 고든과 하비 덴트와 함께 범죄를 막으려 하지만 조커의 등장으로 스스로 지켜온 행동 기준이 위협받는다."
+    }
+  },
+  {
+    "seedIndex": 295,
+    "source": "FILM|2020|컨택트 2020",
+    "sourceId": "tmdb:movie:693158",
+    "sourceCreator": "Eric Demeusy",
+    "mode": "IDEA",
+    "target": "FILM|2022|애프터썬",
+    "targetId": "tmdb:movie:965150",
+    "targetCreator": "샬롯 웰스",
+    "reason": "《컨택트 2020》에서 아이작은 기억이 비어 있는 날의 사건이 카메라에 담겨 있음을 발견하고 영상의 증거를 알리려 한다. 《애프터썬》에서는 소피가 어린 시절 아버지와 함께 찍은 미니DV 영상 사이 빈틈을 기억과 상상으로 채운다. 한 작품은 외부 세계를 증명하려는 기록, 다른 한 작품은 가장 가까운 사람을 이해하려는 기록이지만 영상으로 남겨진 부분과 기억하지 못한 부분 사이에 진실의 문제가 생긴다는 구조가 이어진다.",
+    "sourceEvidence": {
+      "url": "https://gruv.com/collections/blu-ray-all-products/products/proximity-blu-ray-_1986212512",
+      "label": "GRUV 정식 배급 제품 정보",
+      "anchor": "사건 이후 기억을 잃은 주인공이 자신의 카메라에 기록된 영상을 통해 무슨 일이 있었는지 사람들에게 알리려 한다. Eric Demeusy 영화 Proximity 2020."
+    },
+    "targetEvidence": {
+      "url": "https://www.semainedelacritique.com/en/edition/2022/movie/aftersun",
+      "label": "칸 비평가주간 공식 소개",
+      "anchor": "소피가 20년 전 아버지와 보낸 휴가를 돌아보며 미니DV 영상 사이의 빈 곳을 실제 및 상상 기억으로 채운다."
+    }
+  },
+  {
+    "seedIndex": 299,
+    "source": "TV|2025|치하야후루: 메구리",
+    "sourceId": "tmdb:tv:284241",
+    "sourceCreator": "코이즈미 노리히로",
+    "mode": "IDEA",
+    "target": "ANIME|2014|핑퐁",
+    "targetId": "catalog:anime:핑퐁:2014",
+    "targetCreator": "유아사 마사아키",
+    "reason": "《치하야후루: 메구리》의 메구리는 내신을 위해 카루타부 명부에만 이름을 올려 두었다가 선배들이 패배 뒤 눈물 흘리는 모습을 본다. 《핑퐁》 2화의 스마일은 감독이 승부에 대한 집착을 키우라고 하자 강해지고 우승하기 위한 탁구는 하고 싶지 않다고 맞선다. 두 인물은 서로 다른 태도로 스포츠의 성과 중심 논리에 질문을 던진다. 승리나 평가로 환산되지 않는 경쟁의 경험은 어떤 가치를 가질까?",
+    "sourceEvidence": {
+      "url": "https://www.ntv.co.jp/chihayafuru-meguri/story/01.html",
+      "label": "닛폰TV 1화 줄거리",
+      "anchor": "Meguru joins for grades, sees seniors cry after loss; club nearly dissolves; Kana asks when she could cry similarly"
+    },
+    "targetEvidence": {
+      "url": "https://www.pingpong-anime.tv/story/02.html",
+      "label": "2014년 TV 애니메이션 공식 2화 이야기",
+      "anchor": "스마일은 고이즈미의 승부 집념 강화 훈련을 거부하고 우승만을 위한 탁구를 원하지 않는다고 말함"
+    }
+  },
+  {
+    "seedIndex": 307,
+    "source": "BOOK|2017|나를 보는 당신을 바라보았다",
+    "sourceId": "googlebooks:txNkDwAAQBAJ",
+    "sourceCreator": "김혜리",
+    "mode": "DEEP",
+    "target": "FILM|2022|애프터썬",
+    "targetId": "tmdb:movie:965150",
+    "targetCreator": "샬롯 웰스",
+    "reason": "《나를 보는 당신을 바라보았다》는 김혜리가 영화로 마주한 개인적인 기억과 감각을 자신의 관람 경험을 통해 기록한 영화 일기를 엮는다. 《애프터썬》에서 성인 소피는 아버지와 보낸 휴가의 미니DV 영상 사이에 실제 기억과 상상으로 빈틈을 채운다. 파편적 화면을 다시 바라보는 이의 경험으로 재구성한다는 공통된 구조가 비평 에세이와 기억의 영화라는 서로 다른 매체에서 드러난다.",
+    "sourceEvidence": {
+      "url": "https://acrossbook.com/upload/book/press/59-%EB%82%98%EB%A5%BC%20%EB%B3%B4%EB%8A%94%20%EB%8B%B9%EC%8B%A0%EC%9D%84%20%EB%B0%94%EB%9D%BC%EB%B3%B4%EC%95%98%EB%8B%A4-%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C.pdf#page=1",
+      "label": "어크로스 초판 공식 신간 소개 자료",
+      "anchor": "영화에서 느낀 촉각을 전달하고 영화로 만난 기억의 조각을 전하는 영화 일기"
+    },
+    "targetEvidence": {
+      "url": "https://www.semainedelacritique.com/en/edition/2022/movie/aftersun",
+      "label": "칸 비평가주간 공식 소개",
+      "anchor": "소피가 20년 전 아버지와 보낸 휴가를 돌아보며 미니DV 영상 사이의 빈 곳을 실제 및 상상 기억으로 채운다."
+    }
+  },
+  {
+    "seedIndex": 330,
+    "source": "FILM|1974|대부 2",
+    "sourceId": "tmdb:movie:240",
+    "sourceCreator": "프랜시스 포드 코폴라",
+    "mode": "IDEA",
+    "target": "FILM|2017|코코",
+    "targetId": "tmdb:movie:354912",
+    "targetCreator": "리 언크리치",
+    "reason": "《대부 2》는 가문의 권력을 세운 젊은 비토와 그 권력을 물려받은 마이클의 이야기를 나란히 배치한다. 《코코》의 미겔은 음악을 금지해 온 집안의 비밀을 조상 세계에서 추적한다. 앞세대의 삶에서 시작된 규칙과 다음 세대가 지켜야 한다고 여기는 의무가 어떻게 생겼는지 되돌아보게 하며, 가문의 전통을 존중하는 일과 이전 세대의 선택을 반복하는 일이 같지 않을 수 있다고 묻는다.",
+    "sourceEvidence": {
+      "url": "https://www.paramount.com/movies/the-godfather-part-ii",
+      "label": "Paramount 공식 1974년 영화 소개",
+      "anchor": "젊은 비토의 권력 획득과 새로운 돈 마이클의 집권이라는 두 세대의 이야기"
+    },
+    "targetEvidence": {
+      "url": "https://www.pixar.com/coco",
+      "label": "Pixar Animation Studios · 제작진 인물/세계 자료",
+      "anchor": "Miguel, Héctor, Imelda; Santa Cecilia Cemetery. The family’s ban begins when music and bringing up a family diverge. The crew lights the cemetery with marigolds and orange candlelight."
+    }
+  },
+  {
+    "seedIndex": 355,
+    "source": "ANIME|2003|강철의 연금술사",
+    "sourceId": "tmdb:tv:37863",
+    "sourceCreator": "미즈시마 세이지",
+    "mode": "IDEA",
+    "target": "FILM|2015|스포트라이트",
+    "targetId": "tmdb:movie:314365",
+    "targetCreator": "톰 매카시",
+    "reason": "2003년판 《강철의 연금술사》 1화의 에드와 알은 리올에서 태양신의 대리인을 자처하며 기적을 보이는 교주 코넬로를 만난다. 《스포트라이트》의 기자들은 신뢰받던 교구를 조사해 오랜 은폐를 폭로한다. 공동체가 존중하는 종교적 권위가 그 주장을 검증할 의무를 없애 주는가라는 질문을 판타지와 언론 수사극으로 나누어 살펴볼 수 있다.",
+    "sourceEvidence": {
+      "url": "https://www.hagaren.jp/story/01.html",
+      "label": "2003년 TV판 공식 · 1화 〈태양에 도전하는 자〉 소개 및 장면 사진",
+      "anchor": "현자의 돌을 찾는 형제가 리올에서 코넬로 교주의 기적을 목격한다. 1화 두 번째 공식 스틸은 빛줄기를 받는 교주를 아래에서 올려다본다."
+    },
+    "targetEvidence": {
+      "url": "https://www.universalpicturesathome.com/movies/spotlight",
+      "label": "Universal 공식 작품 소개",
+      "anchor": "Boston Globe journalists pursue allegations of child abuse in archdiocese, expose decades-long institutional coverup"
+    }
+  },
+  {
+    "seedIndex": 366,
+    "source": "BOOK|2013|보물섬",
+    "sourceId": "googlebooks:7IAaCgAAQBAJ",
+    "sourceCreator": "로버트 루이스 스티븐슨",
+    "mode": "STORY",
+    "target": "ANIME|1986|천공의 성 라퓨타",
+    "targetId": "anilist:513",
+    "targetCreator": "미야자키 하야오",
+    "reason": "2013년 열린책들 전자책판 《보물섬》에서 짐 호킨스는 우연히 얻은 지도를 따라 출항했다가 배에 함께 탄 존 실버의 속셈을 알게 된다. 《천공의 성 라퓨타》에서 파즈와 시타는 빛나는 펜던트를 단서로 전설 속 성을 찾으려 하지만 그 힘을 이용하려는 해적과 군대에 쫓긴다. 어린 주인공의 발견이 모험의 출발점이 되고, 어른들의 탐욕이 그 여정을 위협하면서 동료의 신뢰가 시험받는 구조가 닮았다.",
+    "sourceEvidence": {
+      "url": "https://www.yes24.com/product/goods/13517107",
+      "label": "열린책들 세계문학 135, 2013 전자책 출판사 소개",
+      "anchor": "짐 호킨스가 지도 입수 후 항해하고 사과 통에 숨어 존 실버의 반란 계획을 발견"
+    },
+    "targetEvidence": {
+      "url": "https://gkids.com/ghiblifest/?pubDate=20250803",
+      "label": "GKIDS 2026 Ghibli Fest 작품 소개(1986 초개봉 명시)",
+      "anchor": "시타의 펜던트와 파즈의 라퓨타 탐색, 해적·군·정부 요원의 추적"
+    }
+  },
+  {
+    "seedIndex": 380,
+    "source": "BOOK|1991|사랑의 기술:선과 정신분석(홍신사상신서 39)",
+    "sourceId": "googlebooks:UU51MQAACAAJ",
+    "sourceCreator": "에리히프롬",
+    "mode": "IDEA",
+    "target": "ANIME|2012|늑대아이",
+    "targetId": "anilist:12355",
+    "targetCreator": "호소다 마모루",
+    "reason": "1991년 홍신문화사판 《사랑의 기술:선과 정신분석(홍신사상신서 39)》에 수록된 프롬의 사랑론은 사랑을 성숙과 노력으로 길러야 하는 능력으로 본다. 《늑대아이》의 하나는 아이들이 인간과 늑대 중 어느 삶을 원하는지 스스로 선택하도록 시골로 이주한다. 자신의 기대를 상대에게 강요하지 않으면서 상대의 가능성을 키우는 일이 사랑의 실천이라는 관점에서 연결된다.",
+    "sourceEvidence": {
+      "url": "https://openroadmedia.com/ebook/the-art-of-loving/9781480402003",
+      "label": "원작 전자책 권리 출판사 소개",
+      "anchor": "사랑의 기술은 여러 형태의 사랑과 사랑을 실천하는 능력을 검토한다."
+    },
+    "targetEvidence": {
+      "url": "https://gkids.com/films/wolf-children/",
+      "label": "공식 출판사·배급사·제작사 작품 안내",
+      "anchor": "아버지 죽음 후 반인반늑대 자녀 아메·유키를 기르기 위해 시골로 이주하는 하나"
+    }
+  },
+  {
+    "seedIndex": 386,
+    "source": "BOOK|1990|Sexual Personae",
+    "sourceId": "openlibrary:/works/OL15839803W",
+    "sourceCreator": "Camille Paglia",
+    "mode": "IDEA",
+    "target": "ANIME|1999|소녀혁명 우테나 - Adolescence 묵시록",
+    "targetId": "tmdb:movie:19738",
+    "targetCreator": "이쿠하라 쿠니히코",
+    "reason": "《Sexual Personae》에서 파글리아는 양성성, 에로티시즘, 예술 속 인물 유형이 서구 문화에 반복되어 나타나는 방식을 살핀다. 1999년 극장판 《소녀혁명 우테나 - Adolescence 묵시록》에서는 왕자가 되려는 소녀 우테나와 결투의 보상 역할을 강요받는 장미의 신부 안시가 만난다. 왕자와 신부 같은 문화적 표상은 개인의 성별과 욕망을 어떻게 규정하고, 그 표상의 규칙을 거부하면 어떤 자유가 가능한지 함께 생각하게 한다.",
+    "sourceEvidence": {
+      "url": "https://yalebooks.yale.edu/book/9780300182132/sexual-personae/",
+      "label": "Yale University Press 원저 소개",
+      "anchor": "메두사/로런 버콜의 여성 뱀파이어 유형, 안티노우스/도리언 그레이의 아름다운 청년 유형 및 자연·성·이성 논의"
+    },
+    "targetEvidence": {
+      "url": "https://gkids.com/2026/05/28/gkids-acquires-north-american-theatrical-rights-and-sets-nationwide-release-for-adolescence-of-utena-in-theatres-for-two-nights-only-on-june-21-22/",
+      "label": "GKIDS 1999 극장판 공식 재개봉 발표",
+      "anchor": "왕자를 꿈꾸는 우테나와 결투의 장미 신부 안시, 1999년 일본 개봉, 사회적 역할을 깨뜨리는 작품"
+    }
+  },
+  {
+    "seedIndex": 393,
+    "source": "BOOK|2021|Encuentra tu persona vitamina",
+    "sourceId": "openlibrary:/works/OL24915410W",
+    "sourceCreator": "Marian Rojas Estapé",
+    "mode": "IDEA",
+    "target": "ANIME|2016|목소리의 형태",
+    "targetId": "anilist:20954",
+    "targetCreator": "야마다 나오코",
+    "reason": "《Encuentra tu persona vitamina》는 어떤 관계가 상처를 남기고 어떤 관계가 신뢰와 위안을 주는지, 자신이 받았던 사랑의 방식이 현재에 어떻게 이어지는지 묻는다. 《목소리의 형태》에서 쇼야는 쇼코를 괴롭힌 뒤 반 친구들에게 외면당하고 시간이 지나 그녀에게 사과하려 한다. 해로운 관계를 인식하고 이전의 패턴을 바꾸려면 자기 감정뿐 아니라 상대방의 고통을 돌아봐야 한다는 질문이 연결된다.",
+    "sourceEvidence": {
+      "url": "https://www.planetadelibros.com/libro-encuentra-tu-persona-vitamina/329152",
+      "label": "Planeta 공식 판본 소개",
+      "anchor": "2021년 발행, 가족·연인·친구·직장 관계와 자신의 감정사를 함께 검토하는 심리 자기계발서."
+    },
+    "targetEvidence": {
+      "url": "https://gkids.com/2024/11/14/gkids-acquires-north-american-rights-to-naoko-yamada-directed-features-a-silent-voice-and-liz-and-the-blue-bird/",
+      "label": "GKIDS 2016년 극장 애니메이션 북미 배급 발표",
+      "anchor": "쇼야가 쇼코를 괴롭히고 학급에서 소외되는 과정, 뒤늦게 관계를 회복하려는 시도"
+    }
+  },
+  {
+    "seedIndex": 403,
+    "source": "BOOK|2017|피아노 앞 에서 아름다운 피아니스트 김 예지",
+    "sourceId": "openlibrary:/works/OL45907876W",
+    "sourceCreator": "김예지",
+    "mode": "IDEA",
+    "target": "FILM|2026|왼손 피아니스트",
+    "targetId": "tmdb:movie:1743604",
+    "targetCreator": "김승주",
+    "reason": "《피아노 앞 에서 아름다운 피아니스트 김 예지》에서 시각장애 피아니스트 김예지는 미국 유학과 박사학위 취득 과정, 음악을 통해 사람들과 함께하고 싶은 바람을 기록한다. 《왼손 피아니스트》의 이훈은 오른손 마비 이후 스승과 어머니의 도움으로 왼손 연주를 다시 시작한다. 각자의 감각과 신체 조건을 있는 그대로 인정하면서도 음악가로서의 가능성을 열어 주는 지원이 무엇인지 묻게 한다.",
+    "sourceEvidence": {
+      "url": "https://dl.nanet.go.kr/detail/MONO1201804113",
+      "label": "국회도서관 서지·목차",
+      "anchor": "2017 솟대 김예지 지음. 미국에서의 도전, 박사학위 취득, 슈베르트와 나무, 음악으로 함께 행복하고 싶다는 장 수록."
+    },
+    "targetEvidence": {
+      "url": "https://sangsangmadang.com/movie/detail/M000122099",
+      "label": "KT&G 상상마당 영화 상영 소개",
+      "anchor": "미국 박사과정 중 오른손 마비를 겪은 이훈이 스승과 어머니 도움으로 왼손 연주 재개"
+    }
+  },
+  {
+    "seedIndex": 407,
+    "source": "FILM|2024|Persona",
+    "sourceId": "tmdb:movie:1259735",
+    "sourceCreator": "Mike Ho",
+    "mode": "MOOD",
+    "target": "FILM|2016|아가씨",
+    "targetId": "tmdb:movie:290098",
+    "targetCreator": "박찬욱",
+    "reason": "2024년판 《Persona》의 부상당한 두 여성은 외딴집에서 빠져나오려 협력해야 하지만 서로를 믿기 어렵다. 《아가씨》에서는 외딴 저택의 상속녀 히데코와 그녀를 속일 임무를 띤 숙희가 가까이 지낸다. 당장 의지해야 하는 사람이 자신의 안전을 해칠 수도 있다는 역설 때문에 친밀해질수록 불안이 깊어지는 긴장이 닮았다.",
+    "sourceEvidence": {
+      "url": "https://godspeedla.com/film",
+      "label": "Mike Ho 감독 제작사 GODSPEEDLA 공식 작품 소개",
+      "anchor": "기억과 신체가 손상된 여성이 잠긴 집에 깨어나 다른 방의 낯선 여성과 함께 상황을 해결하려 함"
+    },
+    "targetEvidence": {
+      "url": "https://www.festival-cannes.com/en/f/mademoiselle/",
+      "label": "칸 영화제 공식 출품작 소개",
+      "anchor": "Sookee hired as maid to isolated Hideko, recruited to help a fraudster seduce, rob and confine heiress"
+    }
+  },
+  {
+    "seedIndex": 414,
+    "source": "FILM|1976|맨발의 눈길",
+    "sourceId": "tmdb:movie:437701",
+    "sourceCreator": "임권택",
+    "mode": "IDEA",
+    "target": "FILM|2009|마더",
+    "targetId": "tmdb:movie:30018",
+    "targetCreator": "봉준호",
+    "reason": "《맨발의 눈길》의 혜선은 병든 아들의 병원비를 구하기 위해 자신의 신분을 속이고 결혼까지 한다. 《마더》의 어머니는 용의자로 붙잡힌 아들을 구하기 위해 정해진 수사 결과를 믿지 않고 직접 진실을 찾아 나선다. 아들을 구해야 한다는 돌봄 책임이 다른 사람에게 정직하고 공정해야 한다는 책임을 어디까지 넘어설 수 있는지를 비교할 수 있다.",
+    "sourceEvidence": {
+      "url": "https://www.koreafilm.or.kr/movie/PM_002658",
+      "label": "한국영상자료원 시네마테크 상영 소개",
+      "anchor": "혜선은 고아원 출신으로 명구와 희석에게 상처를 입고 아들의 치료비를 마련하려 거짓 결혼까지 한다. 여러 세월을 빠르게 전개한다."
+    },
+    "targetEvidence": {
+      "url": "https://koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20090248",
+      "label": "KOFIC 영화 소개",
+      "anchor": "어머니가 범행 혐의를 받는 아들의 무고함을 밝히기 위해 직접 조사에 나선다."
+    }
+  },
+  {
+    "seedIndex": 422,
+    "source": "FILM|2011|인사이드 아웃",
+    "sourceId": "tmdb:movie:70877",
+    "sourceCreator": "Artie Mandelberg",
+    "mode": "STORY",
+    "target": "FILM|1984|チ・ン・ピ・ラ",
+    "targetId": "tmdb:movie:495152",
+    "targetCreator": "카와시마 토루",
+    "reason": "2011년판 《인사이드 아웃》의 AJ는 오랜 수감 생활 뒤 평범하게 살고 싶지만 친구 잭이 범죄 조직과 얽혀 가족을 보호하려 과거로 다시 끌려간다. 《チ・ン・ピ・ラ》의 요이치와 미치오도 조직에 소속되지 않은 자유를 누리다가 조직의 선배에게 부탁받은 일로 관계에 휘말린다. 범죄 조직 바깥에서 자기 삶을 통제하려던 인물이 친분과 의리 때문에 선택을 다시 해야 하는 구조가 닮았다.",
+    "sourceEvidence": {
+      "url": "https://www.wwe.com/inside/overtheropes/wwestudios/news/tripleinsideout",
+      "label": "WWE Studios 공식 제작 발표",
+      "anchor": "수감 후 새 삶을 시작하려는 AJ가 친구 잭의 사건과 가족 보호 때문에 다시 수감될 위험을 감수"
+    },
+    "targetEvidence": {
+      "url": "https://www.fujitv.co.jp/movie/02sell/19840000_01_D01.html",
+      "label": "후지텔레비전 공식 1984 영화 DVD 페이지",
+      "anchor": "조직에 속하지 않은 요이치와 미치오는 자유롭게 지내다가 조직의 선배에게 물건을 보관하라는 부탁을 받는다."
+    }
+  },
+  {
+    "seedIndex": 429,
+    "source": "TV|2012|유리가면",
+    "sourceId": "tmdb:tv:195749",
+    "sourceCreator": "성도준 · 김용민",
+    "mode": "IDEA",
+    "target": "FILM|1997|가타카",
+    "targetId": "tmdb:movie:782",
+    "targetCreator": "앤드루 니콜",
+    "reason": "2012년판 《유리가면》의 주인공은 살인자의 딸로 태어났다는 이유로 고난을 겪고 복수하려 한다. 《가타카》의 빈센트는 유전 정보에 의해 부적격 판정을 받은 뒤 다른 사람의 신분으로 우주에 가려 한다. 본인이 선택하지 않은 출신과 신체 조건이 개인의 가능성이나 책임을 결정하도록 허용할 것인가를 묻는다.",
+    "sourceEvidence": {
+      "url": "https://www.studiodragon.net/en/works/portfolio/glass-mask/",
+      "label": "Studio Dragon 제작 포트폴리오",
+      "anchor": "2012 TV series follows a woman whose father is a murderer, hardship and revenge"
+    },
+    "targetEvidence": {
+      "url": "https://www.sonypictures.com/movies/gattaca",
+      "label": "Sony Pictures 공식 작품 소개",
+      "anchor": "Vincent assumes genetically elite identity to reach space; investigator pursues, colleague suspects fraud"
+    }
+  },
+  {
+    "seedIndex": 438,
+    "source": "TV|2018|향수",
+    "sourceId": "tmdb:tv:84052",
+    "sourceCreator": "Philipp Kadelbach",
+    "mode": "IDEA",
+    "target": "FILM|2006|향수: 어느 살인자의 이야기",
+    "targetId": "tmdb:movie:1427",
+    "targetCreator": "톰 티크베어",
+    "reason": "2018년 TV판 《향수》는 과거 기숙학교 학생 다섯 명이 사랑과 권력을 얻기 위해 사람의 향을 실험했던 사건을 추적한다. 영화 《향수: 어느 살인자의 이야기》는 뛰어난 후각을 가진 주인공이 한 여인의 향을 영원히 소유하겠다는 집착에 빠지는 과정을 그린다. 향이라는 매개로 다른 사람의 마음과 존재를 통제하려는 욕망이 사랑과 어떻게 다른지 같은 원작에서 출발한 두 판본을 비교하며 생각할 수 있다.",
+    "sourceEvidence": {
+      "url": "https://www.filmstiftung.de/news/filmstiftungsgefoerderte-serie-parfum-tv-premiere-14-november/",
+      "label": "제작지원기관 Filmstiftung NRW 공식 소개",
+      "anchor": "2018 Philipp Kadelbach adaptation, five boarding school students experiment with scent seeking power and love"
+    },
+    "targetEvidence": {
+      "url": "https://www.paramount.com/movies/perfume-the-story-of-a-murderer",
+      "label": "Paramount 공식 영화 소개",
+      "anchor": "예리한 후각을 지닌 주인공이 한 여인의 향기에 매혹된 뒤 그 향기를 보존하는 일에 위험한 집착을 보인다."
+    }
+  },
+  {
+    "seedIndex": 440,
+    "source": "TV|2014|인형의 집",
+    "sourceId": "tmdb:tv:88800",
+    "sourceCreator": "이규식",
+    "mode": "MOOD",
+    "target": "FILM|2024|Persona",
+    "targetId": "tmdb:movie:1259735",
+    "targetCreator": "Mike Ho",
+    "reason": "2014년판 《인형의 집》은 아름다운 집으로 초대된 소녀가 감춰진 비밀 때문에 그 집을 벗어나기 어려워지는 공포를 그린다. 《Persona》(2024)는 부상을 입고 잠긴 집에서 깨어난 여성이 다른 방의 낯선 여성을 만나 탈출 방법을 찾는 이야기다. 누군가의 보호와 휴식이 가능할 듯한 집이 오히려 자유를 빼앗는 공간으로 바뀌는 역설에서 발생하는 고립감과 두려움이 닮았다.",
+    "sourceEvidence": {
+      "url": "https://pickcon.co.kr/site/data/html_dir/2014/11/10/2014111000987.html",
+      "label": "가딘미디어 제작사 공식 포스터 공개 및 제작 관계자 설명을 인용한 보도",
+      "anchor": "2014년 이규식 연출, 제한된 아름다운 집과 탈출을 시도하는 소녀들, 제작 관계자의 밀실 공포 설명"
+    },
+    "targetEvidence": {
+      "url": "https://godspeedla.com/film",
+      "label": "Mike Ho 감독 제작사 GODSPEEDLA 공식 작품 소개",
+      "anchor": "부상당해 기억을 잃은 여성이 잠긴 집의 다른 방에 주어진 낯선 사람을 만나 함께 상황 해결을 시도"
+    }
+  },
+  {
+    "seedIndex": 453,
+    "source": "ANIME|2006|공각기동대 S.A.C. Solid State Society",
+    "sourceId": "wikidata:Q764897",
+    "sourceCreator": "카미야마 켄지",
+    "mode": "IDEA",
+    "target": "FILM|2008|다크 나이트",
+    "targetId": "tmdb:movie:155",
+    "targetCreator": "크리스토퍼 놀런",
+    "reason": "《공각기동대 S.A.C. Solid State Society》의 쿠사나기는 공안 9과가 통상적인 조직 절차로 다루기 어려운 사건에 독자적인 판단으로 개입한다. 《다크 나이트》의 배트맨은 검사와 경찰을 도우면서도 자경 행위의 경계를 시험받는다. 제도가 해결하지 못하는 문제에 개인이 나설 때 그 개인의 판단을 누가 감독하고 정당화할 수 있는지를 묻는다.",
+    "sourceEvidence": {
+      "url": "https://theghostintheshell.jp/en/series/stand_alone_complex",
+      "label": "공각기동대 공식 글로벌 사이트",
+      "anchor": "Solid State Society 절: 새 공안 9과의 연쇄 사건과 퍼페티어, 조직에서 떠난 쿠사나기의 복수 원격 신체 조사"
+    },
+    "targetEvidence": {
+      "url": "https://watch.afi.com/movie/the-dark-knight",
+      "label": "AFI 공식 영화 소개",
+      "anchor": "배트맨이 고든과 하비 덴트와 함께 범죄를 막으려 하지만 조커의 등장으로 스스로 지켜온 행동 기준이 위협받는다."
+    }
+  },
+  {
+    "seedIndex": 454,
+    "source": "FILM|2014|현기증 (2014년 영화)",
+    "sourceId": "wikipedia:1187820",
+    "sourceCreator": "이돈구",
+    "mode": "IDEA",
+    "target": "FILM|2018|어느 가족",
+    "targetId": "tmdb:movie:505192",
+    "targetCreator": "고레에다 히로카즈",
+    "reason": "2014년판 《현기증 (2014년 영화)》의 순임은 가족에게 닥친 돌이킬 수 없는 비극을 감추고, 가족의 고통은 서로를 향한 분노로 변한다. 《어느 가족》에서는 경제적 어려움에도 함께 살던 사람들이 뜻밖의 사건으로 숨겨진 비밀과 유대의 시험을 맞는다. 가족이라는 이름으로 감추어 온 사실이 밝혀지면 서로를 지키던 관계는 어떻게 달라지는가라는 질문을 공유한다.",
+    "sourceEvidence": {
+      "url": "https://www.koreafilm.or.kr/movie/PM_006834",
+      "label": "한국영상자료원 특별 상영 소개",
+      "anchor": "순임이 실수로 가족의 비극을 일으키고 죄책감과 두려움으로 침묵하자 가족들이 분노하며 서로의 고통을 돌보지 못한다."
+    },
+    "targetEvidence": {
+      "url": "https://www.festival-cannes.com/en/f/manbiki-kazoku/",
+      "label": "칸 영화제 공식 소개",
+      "anchor": "오사무 가족이 어려운 처지의 소녀를 맞아들이고 예상치 못한 사건으로 가족 내 비밀과 관계가 시험받는다."
+    }
+  },
+  {
+    "seedIndex": 527,
+    "source": "ANIME|1988|이웃집 토토로",
+    "sourceId": "anilist:523",
+    "sourceCreator": "미야자키 하야오",
+    "mode": "MOOD",
+    "target": "ANIME|2012|늑대아이",
+    "targetId": "anilist:12355",
+    "targetCreator": "호소다 마모루",
+    "reason": "《이웃집 토토로》에서 사츠키와 메이는 시골의 낯선 집과 숲에서 아이들에게만 보이는 정령을 발견한다. 《늑대아이》의 하나는 시골의 낡은 집에서 반은 늑대인 아메와 유키가 스스로 살아갈 길을 탐색하도록 돕는다. 숲과 낡은 집이 위험한 이질적 공간이 아니라 아이들이 자신의 방식으로 자랄 수 있는 다정한 터전으로 느껴진다는 점이 닮았다.",
+    "sourceEvidence": {
+      "url": "https://gkids.com/films/my-neighbor-totoro/",
+      "label": "GKIDS 공식 배급작 소개",
+      "anchor": "사츠키와 메이의 시골 이사, 아이에게 보이는 숲 정령 토토로와 고양이 버스"
+    },
+    "targetEvidence": {
+      "url": "https://gkids.com/films/wolf-children/",
+      "label": "공식 출판사·배급사·제작사 작품 안내",
+      "anchor": "아버지 죽음 후 반인반늑대 자녀 아메·유키를 기르기 위해 시골로 이주하는 하나"
+    }
+  },
+  {
+    "seedIndex": 543,
+    "source": "FILM|1981|버닝",
+    "sourceId": "tmdb:movie:24124",
+    "sourceCreator": "토니 메일럼",
+    "mode": "MOOD",
+    "target": "FILM|2018|프라잇 페스트",
+    "targetId": "tmdb:movie:532653",
+    "targetCreator": "Ante Novakovic",
+    "reason": "1981년판 《버닝》은 여름 캠프의 잘못된 장난이 시간이 흐른 뒤 실제 위협으로 돌아오는 이야기를 다룬다. 《프라잇 페스트》에서는 옛 병원에서 준비한 연출된 공포 체험이 실제 위험과 뒤섞인다. 즐길 수 있는 장소에서 안전하다고 여겼던 놀이가 현실의 위험으로 역전될 때 생기는 불안과 공포를 비교할 수 있다.",
+    "sourceEvidence": {
+      "url": "https://www.arrowfilms.com/p/the-burning-blu-ray/11336797/",
+      "label": "Arrow Films 정식 배급 소개",
+      "anchor": "Tony Maylam 1981 summer camp horror, past harm leads Cropsy seeking revenge on nearby camp"
+    },
+    "targetEvidence": {
+      "url": "https://www.splendid-ag.com/american-fright-fest?view=home-entertainment",
+      "label": "Splendid Film 공식 배급 소개",
+      "anchor": "과거 성공했던 공포 감독 스펜서가 오래된 정신병원에 마련된 공포 체험 행사를 연출하고 연출된 공포가 실제로 뒤바뀐다."
+    }
+  },
+  {
+    "seedIndex": 549,
+    "source": "BOOK|1880|Nana",
+    "sourceId": "openlibrary:/works/OL118984W",
+    "sourceCreator": "에밀 졸라",
+    "mode": "IDEA",
+    "target": "FILM|2019|퍼펙트 데이트",
+    "targetId": "wikipedia:2887904",
+    "targetCreator": "Chris Nelson",
+    "reason": "에밀 졸라의 《Nana》는 제2제정기의 극장과 사교계를 배경으로 남성들의 욕망이 나나의 사회적 지위와 부에 미치는 영향을 그린다. 《퍼펙트 데이트》의 브룩스는 대학 학비 때문에 고객이 원하는 남자친구의 역할을 팔기 시작하며 자기 모습에 의문을 품는다. 시대도 신분도 다르지만, 타인의 이상형을 연기하여 경제적 기회를 얻는 행동이 개인의 자유를 넓히는지 아니면 더 의존하게 하는지를 비교할 수 있다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/5250/pg5250-images.html",
+      "label": "프랑스국립도서관 소장 이미지 기반 원어 본문",
+      "anchor": "제1장 나나의 공연, 이후 사교계에서 맺는 경제적·애정적 관계들"
+    },
+    "targetEvidence": {
+      "url": "https://about.netflix.com/en/news/netflix-acquires-noah-centineo-laura-marano-and-camila-mendes-starrer-the-perfect-date-from-awesomeness-films-and-ace-entertainment",
+      "label": "Netflix 글로벌 배급권 공식 발표",
+      "anchor": "대학 자금을 마련할 목적으로 가짜 남자친구를 제공하는 앱을 만든 브룩스는 매일 다른 역할을 연기하다 자기 정체성을 의심한다."
+    }
+  }
+]

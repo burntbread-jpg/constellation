@@ -1,0 +1,620 @@
+[
+  {
+    "id": "d7493167cc5498c9959b3b73",
+    "source": "BOOK|1898|나사의 회전",
+    "sourceId": "catalog:undefined",
+    "target": "TV|2021|오징어 게임",
+    "targetId": "tmdb:tv:93405",
+    "reason": "공간을 나누는 방식 · 〈나사의 회전〉: 저택의 창과 탑의 형상을 멀리 바라보는 문장 이미지의 반복. 〈오징어 게임〉: 서로 엇갈리게 이어지는 계단 통로의 반복.",
+    "aEvidence": [
+      {
+        "text": "제3~4장의 탑·창문은 가정교사가 본 것을 묘사한 문장이다. 1898년 잡지의 삽화를 불특정 단행본에 전용하지 않았다.",
+        "url": "https://www.gutenberg.org/ebooks/209",
+        "label": "헨리 제임스 원문",
+        "anchor": "III–IV"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "채경선 미술감독이 3층 높이 미로형 계단 세트의 분절된 길을 설명한다. 반대편은 서술에 등장하는 창·탑이지 실제 조형이 아니다.",
+        "url": "https://www.architecturaldigest.com/story/squid-game-production-designer-shares-story-art-references",
+        "label": "채경선 미술감독 인터뷰",
+        "anchor": "오징어 게임 미술; 도판과 산문 구별"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "e12d2182e23eef697f86994f",
+    "source": "ANIME|1984|바람계곡의 나우시카",
+    "sourceId": "catalog:anime:바람계곡의나우시카:1984",
+    "target": "FILM|2014|인터스텔라",
+    "targetId": "catalog:film:인터스텔라:2014",
+    "reason": "크기는 큰 것 자체보다 작은 기준에서 느껴진다. 오무 앞에서는 메베의 날개폭을, 파도에서는 통째로 산처럼 보이는 표면에 남은 잔물결을 보자.\n〈바람계곡의 나우시카〉 메베가 오무의 얼굴 바로 앞에서 눈 하나만큼 작아 보인다. 화면 윗변은 오무의 몸을 다 담지 못하지만 하단의 탈것들은 통째로 들어온다.\n〈인터스텔라〉 밀러 행성 파도는 보통 물결이라면 눈에 띌 꼭대기의 말림과 부서지는 물결을 거대한 수면에 비해 아주 작게 처리해 움직이는 산처럼 읽히게 했다.",
+    "aEvidence": [
+      {
+        "text": "메베가 오무의 얼굴 바로 앞에서 눈 하나만큼 작아 보인다. 화면 윗변은 오무의 몸을 다 담지 못하지만 하단의 탈것들은 통째로 들어온다.",
+        "url": "https://www.ghibli.jp/gallery/nausicaa009.jpg",
+        "label": "지브리 공식 장면사진",
+        "anchor": "009 / 오무 앞 메베와 지면의 두 탈것"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "밀러 행성 파도는 보통 물결이라면 눈에 띌 꼭대기의 말림과 부서지는 물결을 거대한 수면에 비해 아주 작게 처리해 움직이는 산처럼 읽히게 했다.",
+        "url": "https://www.fxguide.com/fxfeatured/interstellar-inside-the-black-art/",
+        "label": "VFX 책임자 폴 프랭클린 인터뷰",
+        "anchor": "물 행성을 만드는 대목 / 쇄파와 꼭대기의 말림 크기"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.ghibli.jp/works/nausicaa/",
+      "claim": "미야자키 하야오의 1984년 극장 애니. 1982년 만화가 아니다."
+    },
+    "targetIdentity": {
+      "url": "https://www.acmi.net.au/works/104532--interstellar/",
+      "claim": "크리스토퍼 놀런 감독 2014년 극영화 Interstellar. ACMI 실물 서지에 tmdb-movie-157336이 명시된다."
+    }
+  },
+  {
+    "id": "79055e08febe11811471bccc",
+    "source": "MANGA|1998|배가본드",
+    "sourceId": "anilist:30656",
+    "target": "MANGA|2007|잘 자, 푼푼",
+    "targetId": "anilist:34632",
+    "reason": "얼마나 그려야 몸의 긴장이 보일까. 무사시의 얼굴은 광대의 면까지 쌓아 무게를 주고, 푼푼은 몸에서 덜어 두었던 세부를 포옹에 되돌린다.\n〈배가본드〉 1권 표지에서 양옆 머리카락이 잘릴 만큼 얼굴을 크게 잡고, 콧등·광대·턱을 갈색과 청회색의 면으로 나눠 무게를 준다.\n〈잘 자, 푼푼〉 평소 푼푼 가족의 몸은 기호에 가까운 선이지만 포옹에서 막대기 팔만으로 긴장이 나오지 않아, 신체 일부에 사실적인 형태를 보탰다고 작가가 설명한다.",
+    "aEvidence": [
+      {
+        "text": "1권 표지에서 양옆 머리카락이 잘릴 만큼 얼굴을 크게 잡고, 콧등·광대·턱을 갈색과 청회색의 면으로 나눠 무게를 준다.",
+        "url": "https://dvs-cover.kodansha.co.jp/0000007491/Wwa390jSuEQ7Hj7nZcFKqqc23zDVySpoVHBpQmyN.jpg",
+        "label": "고단샤 1권 서지에 연결된 실물 표지",
+        "anchor": "표지에 그려진 정면 얼굴의 눈썹·콧등·턱"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "평소 푼푼 가족의 몸은 기호에 가까운 선이지만 포옹에서 막대기 팔만으로 긴장이 나오지 않아, 신체 일부에 사실적인 형태를 보탰다고 작가가 설명한다.",
+        "url": "https://www.barnesandnoble.com/blog/the-strange-everyday-worlds-of-manga-creator-inio-asano",
+        "label": "아사노 이니오 작가 인터뷰",
+        "anchor": "Goodnight Punpun 문답 / 포옹과 막대기 팔"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://cstation.kodansha.co.jp/mangaip/database/0000007491",
+      "claim": "이노우에 다케히코, 1998년 연재를 시작한 만화 『バガボンド』. 그 만화 일본 단행본 1권의 표지이며 1998년 인쇄본이라는 뜻이 아니다."
+    },
+    "targetIdentity": {
+      "url": "https://www.viz.com/goodnight-punpun",
+      "claim": "아사노 이니오가 글·그림을 맡은 일본 만화 おやすみプンプン의 영문판. 연재작 키 anilist:34632."
+    }
+  },
+  {
+    "id": "ecc44050335c99e9f67b5d7a",
+    "source": "BOOK|1989|남아 있는 나날",
+    "sourceId": "openlibrary:/works/OL59048W",
+    "target": "BOOK|1925|위대한 개츠비",
+    "targetId": "catalog:book:위대한개츠비:series",
+    "reason": "공간을 나누는 방식 · 〈남아 있는 나날〉: 손님이 머무는 방과 집사가 이동하는 저택의 업무 공간을 구분해 묘사. 〈위대한 개츠비〉: 만 건너 부두 끝의 초록 불빛과 이를 바라보는 인물의 거리 묘사.",
+    "aEvidence": [
+      {
+        "text": "이시구로의 1989년 소설과 집사 시점은 식별되지만 저택 방 구분은 산문 서술이다. 특정 판본 도판이 아니다.",
+        "url": "https://thebookerprizes.com/the-booker-library/books/the-remains-of-the-day",
+        "label": "부커상·작가",
+        "anchor": "1989 수상작과 작가의 설명"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "개츠비의 부두 건너 작은 초록 불빛은 소설 1장에서 닉이 말로 그리는 거리감이다. 독자가 보는 화면 구성과 다르다.",
+        "url": "https://www.gutenberg.org/ebooks/64317",
+        "label": "피츠제럴드 원문",
+        "anchor": "1장 마지막"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "e4aaea2f0f8337d6473e1a37",
+    "source": "ANIME|1984|바람계곡의 나우시카",
+    "sourceId": "catalog:anime:바람계곡의나우시카:1984",
+    "target": "BOOK|1953|유년기의 끝",
+    "targetId": "fallback:book:childhoods-end",
+    "reason": "함께 볼 지점 · 작은 인물과 큰 공간의 크기 대비\n〈바람계곡의 나우시카〉 거대한 곤충의 붉은 눈과 옆의 작은 나우시카를 한 화면에 겹쳐 생명체의 압도적인 크기를 보여 준다.\n〈유년기의 끝〉 첫 장은 우주 발사를 준비하는 라인홀트의 시점에서 냉전기의 경쟁을 먼저 서술한 뒤, 밤하늘을 뒤덮는 낯선 우주선으로 그 경쟁의 규모를 뒤집는다.",
+    "aEvidence": [
+      {
+        "text": "메베가 오무의 얼굴 바로 앞에서 눈 하나만큼 작아 보인다. 화면 윗변은 오무의 몸을 다 담지 못하지만 하단의 탈것들은 통째로 들어온다.",
+        "url": "https://www.ghibli.jp/gallery/nausicaa009.jpg",
+        "label": "지브리 공식 장면사진",
+        "anchor": "009 / 오무 앞 메베와 지면의 두 탈것"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "배경이 바뀌어 크기를 달리 느낀다는 원래의 대조는 소설 속 서술이다. 후대 삽화판의 그림으로 1953년판을 증명하지 않는다.",
+        "url": "https://catalog.library.tamu.edu/Record/in00004131088/Description",
+        "label": "텍사스 A&M 도서관 소장 판본 서지",
+        "anchor": "1953 Ballantine 원작 / 데이비드 호 삽화는 2018년 판"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "a3a858320565e98e5ba471a1",
+    "source": "ANIME|2005|유리가면",
+    "sourceId": "tmdb:tv:35175",
+    "target": "ANIME|1989|마녀 배달부 키키",
+    "targetId": "anilist:512",
+    "reason": "감긴 눈은 같은 기호인데 느낌이 반대다. 한쪽은 닫힌 입과 텅 빈 하늘을, 다른 쪽은 다닥다닥 붙은 웃는 입들을 붙여 고요와 웃음을 가른다.\n〈유리가면〉 눈을 감은 옆얼굴을 화면 왼쪽에 두고, 닫힌 입과 긴 눈꺼풀 선 앞에는 빈 하늘을 남긴다. 머리칼만 오른쪽을 향해 길게 뻗는다.\n〈마녀 배달부 키키〉 키키와 친구들 네 사람의 눈꺼풀을 짧은 곡선으로 닫고 입을 활짝 벌린다. 서로를 향한 얼굴이 양옆에서 겹쳐 화면에 여백이 거의 없다.",
+    "aEvidence": [
+      {
+        "text": "눈을 감은 옆얼굴을 화면 왼쪽에 두고, 닫힌 입과 긴 눈꺼풀 선 앞에는 빈 하늘을 남긴다. 머리칼만 오른쪽을 향해 길게 뻗는다.",
+        "url": "https://www.tms-e.co.jp/alltitles/2000s/587101.html",
+        "label": "TMS 공식 제작사 장면 이미지",
+        "anchor": "작품정보 제목 아래 첫 그림 / 푸른 하늘과 분홍 상의의 옆얼굴"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "키키와 친구들 네 사람의 눈꺼풀을 짧은 곡선으로 닫고 입을 활짝 벌린다. 서로를 향한 얼굴이 양옆에서 겹쳐 화면에 여백이 거의 없다.",
+        "url": "https://www.ghibli.jp/gallery/majo008.jpg",
+        "label": "지브리 공식 장면사진",
+        "anchor": "008 / 빗자루를 쥔 키키 주위의 네 얼굴"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.tms-e.co.jp/alltitles/2000s/587101.html",
+      "claim": "하마츠 마모루 감독 2005–2006년 51부작 TV 애니 ガラスの仮面. 1984 TV판이나 원작 만화가 아니다."
+    },
+    "targetIdentity": {
+      "url": "https://www.ghibli.jp/works/majo/",
+      "claim": "미야자키 하야오 감독, 1989년 극장 애니 魔女の宅急便."
+    }
+  },
+  {
+    "id": "f9161c2d961fd2cec0f7c4ab",
+    "source": "MANGA|2021|블루 자이언트 슈프림",
+    "sourceId": "googlebooks:1TwpEAAAQBAJ",
+    "target": "ANIME|2001|센과 치히로의 행방불명",
+    "targetId": "anilist:199",
+    "reason": "상점가를 먼저, 낯선 방문객은 나중에 발견하게 한다. 표지의 다이는 건물 아래 혼자 서고, 영화의 가족은 사선으로 열리는 골목에 작게 묶인다.\n〈블루 자이언트 슈프림〉 2권 표지는 악기를 연주하는 실내 칸이 아니다. 건물과 돌바닥이 넓은 면적을 차지하고, 케이스를 든 다이가 상점들 아래에 작게 선다.\n〈센과 치히로의 행방불명〉 화면 아래의 세 사람은 가게 정면과 처마보다 훨씬 작다. 비스듬히 안쪽으로 꺾이는 빈 길이 가족보다 먼저 눈에 들어온다.",
+    "aEvidence": [
+      {
+        "text": "2권 표지는 악기를 연주하는 실내 칸이 아니다. 건물과 돌바닥이 넓은 면적을 차지하고, 케이스를 든 다이가 상점들 아래에 작게 선다.",
+        "url": "https://www.shogakukan.co.jp/thumbnail/snsbooks/09189585",
+        "label": "쇼가쿠칸 SUPREME 2권 표지",
+        "anchor": "한국어판 2권과 같은 그림 / 거리의 다이와 케이스"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "화면 아래의 세 사람은 가게 정면과 처마보다 훨씬 작다. 비스듬히 안쪽으로 꺾이는 빈 길이 가족보다 먼저 눈에 들어온다.",
+        "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+        "label": "지브리 공식 장면사진",
+        "anchor": "003 / 가게가 늘어선 길로 들어온 세 사람"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://play.google.com/store/books/details?id=1TwpEAAAQBAJ",
+      "claim": "이시즈카 신이치의 한국어 전자책 블루 자이언트 슈프림 02. 동일한 일본판 제2권 표지와 한국판 표지를 대조했으며 내지의 연주 장면을 뜻하지 않는다."
+    },
+    "targetIdentity": {
+      "url": "https://www.ghibli.jp/works/chihiro/",
+      "claim": "미야자키 하야오의 2001년 극장 애니메이션 千と千尋の神隠し. 별도 provider ID 확인: anilist:199."
+    }
+  },
+  {
+    "id": "1d6410afbe5e549aafebe800",
+    "source": "ANIME|2001|센과 치히로의 행방불명",
+    "sourceId": "catalog:undefined",
+    "target": "BOOK|1953|유년기의 끝",
+    "targetId": "fallback:book:childhoods-end",
+    "reason": "함께 볼 지점 · 작은 인물과 큰 공간의 크기 대비\n〈센과 치히로의 행방불명〉 과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.\n〈유년기의 끝〉 첫 장은 우주 발사를 준비하는 라인홀트의 시점에서 냉전기의 경쟁을 먼저 서술한 뒤, 밤하늘을 뒤덮는 낯선 우주선으로 그 경쟁의 규모를 뒤집는다.",
+    "aEvidence": [
+      {
+        "text": "시선은 화면 앞의 처마에서 알록달록한 상점 줄과 그 앞의 비스듬한 길을 따라 오른쪽 깊은 곳으로 들어간다. 가족 세 사람은 길에 작게 놓인다.",
+        "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+        "label": "지브리 공식 장면사진",
+        "anchor": "003 / 초입 상점가와 가족, 욕탕 건물이 아니다"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "배경이 바뀌어 크기를 달리 느낀다는 원래의 대조는 소설 속 서술이다. 후대 삽화판의 그림으로 1953년판을 증명하지 않는다.",
+        "url": "https://catalog.library.tamu.edu/Record/in00004131088/Description",
+        "label": "텍사스 A&M 도서관 소장 판본 서지",
+        "anchor": "1953 Ballantine 원작 / 데이비드 호 삽화는 2018년 판"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "89311db344a127f9b6348a0e",
+    "source": "TV|2024|기생수: 더 그레이",
+    "sourceId": "tmdb:tv:208825",
+    "target": "ANIME|2003|텍스놀라이즈",
+    "targetId": "catalog:anime:텍스놀라이즈:2003",
+    "reason": "화면과 지면의 질감 · 〈기생수: 더 그레이〉: 실사 피부의 질감에 기생 생물의 디지털 표면을 결합. 〈텍스놀라이즈〉: 낡고 부식된 도시 표면을 강조하는 배경 미술.",
+    "aEvidence": [
+      {
+        "text": "수인의 왼쪽 얼굴은 그대로 두고 오른쪽 피부만 당겨 한 얼굴에 숙주와 하이디가 함께 보이게 했다. 하이디 쪽 눈은 더 크고 어둡다.",
+        "url": "https://dexterstudios.com/netflix-releases-its-latest-original-series-parasyte-the-grey-dexter-studios-uses-its-own-tech-to-debut-a-new-masterpiece-sci-fi-creature/",
+        "label": "덱스터스튜디오 VFX 제작진",
+        "anchor": "수인의 얼굴에서 하이디를 구현한 VFX 설명"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "시리즈와 미술진은 식별하지만 특정 거리에서 녹을 어떻게 표현했는지 근거가 없다.",
+        "url": "https://madhouse.co.jp/works/tv_texhnolyze/",
+        "label": "매드하우스 작품 목록",
+        "anchor": "2003년 TV 애니 TEXHNOLYZE 제작진"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "71b7455b2a0ef0d3e103e872",
+    "source": "MANGA|1991|유리 가면",
+    "sourceId": "googlebooks:cleFzgEACAAJ",
+    "target": "BOOK|1919|데미안",
+    "targetId": "catalog:book:데미안:series",
+    "reason": "프레임 안의 배치 · 〈유리 가면〉: 무대 위 연기 장면과 관객들의 얼굴을 교대로 배치. 〈데미안〉: 알에서 나오는 새의 그림을 편지와 문장 속 이미지로 서술.",
+    "aEvidence": [
+      {
+        "text": "일본판 작품 소개다. 1991 한국판의 해당 공연·관객 연속 칸을 직접 보여 주지 않는다.",
+        "url": "https://www.hakusensha.co.jp/glass/",
+        "label": "하쿠센샤",
+        "anchor": "일본 발행본과 1991 등록본 구별"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "싱클레어가 새 그림을 보내고 답을 받았음을 문장으로 회고한다. 독자가 보는 만화 칸이나 1919년 판본의 실물 삽화가 아니다.",
+        "url": "https://www.agathonlibrary.com/wp-content/uploads/2022/06/Hesse-Herman-Demian-By-Hermann-Hesse-holybooks.com_.pdf#page=110",
+        "label": "헤세 소설 대조 텍스트",
+        "anchor": "자신이 보낸 그림을 설명하는 대목"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "301f3daa300607b96505ed87",
+    "source": "ANIME|2001|센과 치히로의 행방불명",
+    "sourceId": "catalog:undefined",
+    "target": "ANIME|1995|공각기동대",
+    "targetId": "anilist:43",
+    "reason": "낯선 도시로 눈을 끌어들이는 배경화 두 장. 지브리는 낮은 쪽의 비스듬한 빈 길을 열어 두고, 공각기동대는 빽빽한 광고판 너머에 빛 한 덩이를 남긴다.\n〈센과 치히로의 행방불명〉 시선은 화면 앞의 처마에서 알록달록한 상점 줄과 그 앞의 비스듬한 길을 따라 오른쪽 깊은 곳으로 들어간다. 가족 세 사람은 길에 작게 놓인다.\n〈공각기동대〉 도망자가 막 빠져나온 골목 벽을 광고판으로 뒤덮고, 그 끝을 터널 출구처럼 밝힌다. 배경화가는 출구의 햇빛에 닿게 식물을 더했다고 설명한다.",
+    "aEvidence": [
+      {
+        "text": "시선은 화면 앞의 처마에서 알록달록한 상점 줄과 그 앞의 비스듬한 길을 따라 오른쪽 깊은 곳으로 들어간다. 가족 세 사람은 길에 작게 놓인다.",
+        "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+        "label": "지브리 공식 장면사진",
+        "anchor": "003 / 초입 상점가와 가족, 욕탕 건물이 아니다"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "도망자가 막 빠져나온 골목 벽을 광고판으로 뒤덮고, 그 끝을 터널 출구처럼 밝힌다. 배경화가는 출구의 햇빛에 닿게 식물을 더했다고 설명한다.",
+        "url": "https://www.riekeles.com/shop/p/ghost-in-the-shell-cut240-solegraph",
+        "label": "고단샤 허가 원화 / 배경화가 구사모리 슈이치",
+        "anchor": "1995 원작 Cut 240의 배경 / 추격 골목 끝"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.ghibli.jp/works/chihiro/",
+      "claim": "미야자키 하야오, 2001년 일본 극장 애니메이션. 고유 ID anilist:199는 별도 원장에서 확인."
+    },
+    "targetIdentity": {
+      "url": "https://anilist.co/anime/43/Ghost-in-the-Shell/",
+      "claim": "오시이 마모루 감독 1995년 가을 극장 애니메이션, anilist:43. 2008년 2.0판과 독립된 판본."
+    }
+  },
+  {
+    "id": "bfbab3e1117ae5bf4c8fec24",
+    "source": "TV|2024|기생수: 더 그레이",
+    "sourceId": "tmdb:tv:208825",
+    "target": "FILM|2015|하이-라이즈",
+    "targetId": "tmdb:movie:254302",
+    "reason": "화면과 지면의 질감 · 〈기생수: 더 그레이〉: 실사 피부의 질감에 기생 생물의 디지털 표면을 결합. 〈하이-라이즈〉: 반듯한 콘크리트와 점차 어질러지는 실내 표면.",
+    "aEvidence": [
+      {
+        "text": "수인의 왼쪽 얼굴은 그대로 두고 오른쪽 피부만 당겨 한 얼굴에 숙주와 하이디가 함께 보이게 했다. 하이디 쪽 눈은 더 크고 어둡다.",
+        "url": "https://dexterstudios.com/netflix-releases-its-latest-original-series-parasyte-the-grey-dexter-studios-uses-its-own-tech-to-debut-a-new-masterpiece-sci-fi-creature/",
+        "label": "덱스터스튜디오 VFX 제작진",
+        "anchor": "수인의 얼굴에서 하이디를 구현한 VFX 설명"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "건물 내부의 콘크리트 지지물과 반복되는 세트는 확인되지만 실내 난잡화가 반대편의 작화·디지털 피부와 같은 방법은 아니다.",
+        "url": "https://filmmakermagazine.com/98082-tribeca-2016-five-questions-for-high-rise-dp-laurie-rose/",
+        "label": "촬영감독 로리 로즈 인터뷰",
+        "anchor": "콘크리트 지지 부재가 있는 아파트 공간"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "16a086c2fbfee36d448fcf92",
+    "source": "MANGA|1998|배가본드",
+    "sourceId": "anilist:30656",
+    "target": "ANIME|1997|모노노케 히메",
+    "targetId": "anilist:164",
+    "reason": "같은 정면 눈빛을 보자. 무사시의 광대는 여러 빛깔이 포개져 튀어나오고 아시타카의 뺨은 경계 하나로 꺾인다.\n〈배가본드〉 1권 표지에서 양옆 머리카락이 잘릴 만큼 얼굴을 크게 잡고, 콧등·광대·턱을 갈색과 청회색의 면으로 나눠 무게를 준다.\n〈모노노케 히메〉 아시타카의 눈썹을 코 쪽으로 기울이고 한쪽 뺨부터 턱까지 단단한 윤곽의 음영으로 나눈다. 그림자 안에서도 눈의 선은 선명하다.",
+    "aEvidence": [
+      {
+        "text": "1권 표지에서 양옆 머리카락이 잘릴 만큼 얼굴을 크게 잡고, 콧등·광대·턱을 갈색과 청회색의 면으로 나눠 무게를 준다.",
+        "url": "https://dvs-cover.kodansha.co.jp/0000007491/Wwa390jSuEQ7Hj7nZcFKqqc23zDVySpoVHBpQmyN.jpg",
+        "label": "고단샤 1권 서지에 연결된 실물 표지",
+        "anchor": "표지에 그려진 정면 얼굴의 눈썹·콧등·턱"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "아시타카의 눈썹을 코 쪽으로 기울이고 한쪽 뺨부터 턱까지 단단한 윤곽의 음영으로 나눈다. 그림자 안에서도 눈의 선은 선명하다.",
+        "url": "https://www.ghibli.jp/gallery/mononoke030.jpg",
+        "label": "지브리 공식 장면사진",
+        "anchor": "030 / 아시타카의 정면 어깨 위 숏"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://cstation.kodansha.co.jp/mangaip/database/0000007491",
+      "claim": "이노우에 다케히코, 1998년 연재를 시작한 만화 『バガボンド』. 그 만화 일본 단행본 1권의 표지이며 1998년 인쇄본이라는 뜻이 아니다."
+    },
+    "targetIdentity": {
+      "url": "https://www.ghibli.jp/works/mononoke/",
+      "claim": "미야자키 하야오 감독 1997년 극장 애니메이션 もののけ姫."
+    }
+  },
+  {
+    "id": "bd74f10faac5d7a152564de2",
+    "source": "ANIME|2005|유리가면",
+    "sourceId": "tmdb:tv:35175",
+    "target": "FILM|2019|기생충",
+    "targetId": "fallback:film:parasite",
+    "reason": "공간을 나누는 방식 · 〈유리가면〉: 무대의 객석과 분장실을 반복 배치해 연극의 공간 구성. 〈기생충〉: 반지하와 저택을 잇는 계단과 높낮이의 반복.",
+    "aEvidence": [
+      {
+        "text": "극의 무대와 대기 상황은 쓰여 있지만 공간이 어떻게 계속 교차 배치되는지 보여 주는 시퀀스는 아니다.",
+        "url": "https://www.tv-tokyo.co.jp/anime/garasunokamen/story.html",
+        "label": "TV도쿄 2005판",
+        "anchor": "회차별 줄거리 / 무대와 배후"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "두 집의 수직 배치가 계층을 표현하는 연출임을 감독이 설명한다.",
+        "url": "https://en.yna.co.kr/view/AEN20190522009100315",
+        "label": "봉준호 감독 칸 인터뷰",
+        "anchor": "반지하와 부잣집의 위·아래"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "4a6bf807ed45661f62cb68a5",
+    "source": "MANGA|1991|유리 가면",
+    "sourceId": "googlebooks:cleFzgEACAAJ",
+    "target": "ANIME|2016|모브 사이코 100",
+    "targetId": "catalog:anime:모브사이코100:2016",
+    "reason": "편집과 움직임의 박자 · 〈유리 가면〉: 연극에서 짧은 대사의 순간을 여러 표정 칸으로 늘림. 〈모브 사이코 100〉: 정적인 대화에서 폭발적으로 빠른 동작으로 전환.",
+    "aEvidence": [
+      {
+        "text": "미우치 스즈에 작품은 맞으나 목표 판본 cleFzgEACAAJ의 연극 표정 연속 칸을 이 재판 소개로 확정하지 않는다.",
+        "url": "https://m.yes24.com/goods/detail/3934061",
+        "label": "대조용 한국어판 서지(다른 판본)",
+        "anchor": "2010 대원 36권, 1991 소년문화사가 아님"
+      },
+      {
+        "text": "일본판 작품 소개다. 1991 한국판의 해당 공연·관객 연속 칸을 직접 보여 주지 않는다.",
+        "url": "https://www.hakusensha.co.jp/glass/",
+        "label": "하쿠센샤",
+        "anchor": "일본 발행본과 1991 등록본 구별"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "레이겐의 아침을 유리판 위 수채 물감으로 그리고 지워 다시 찍었다. 본편 액션으로 전환되는 컷 속도와는 다르다.",
+        "url": "https://animeanime.jp/article/2016/08/30/30246.html",
+        "label": "사토 미요 제작 인터뷰",
+        "anchor": "2016 제1기 엔딩"
+      },
+      {
+        "text": "사토 미요가 그린 유리판 위 물감 엔딩은 본편의 평온한 대화에서 고속 액션으로 넘어가는 특정 컷이 아니다.",
+        "url": "https://animeanime.jp/article/2016/08/30/30246.html",
+        "label": "사토 미요 제작 인터뷰",
+        "anchor": "1기 엔딩"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "f3319e2db972436d462276c0",
+    "source": "MANGA|1998|배가본드",
+    "sourceId": "anilist:30656",
+    "target": "FILM|1966|퍼소나",
+    "targetId": "tmdb:movie:797",
+    "reason": "화면과 지면의 질감 · 〈배가본드〉: 거친 먹선과 비워 둔 흰 종이 표면의 대비. 〈퍼소나〉: 흑백 필름과 영사기 이미지가 영화 표면을 드러내는 서막.",
+    "aEvidence": [
+      {
+        "text": "작가가 종이에 붓으로 그리는 실제 배가본드 제작 과정. 모든 컷의 종이 여백과 먹선 대조의 증거는 아니다.",
+        "url": "https://itplanning.co.jp/works/vb-jpn-draw/",
+        "label": "이노우에 다케히코 작업실",
+        "anchor": "DRAW / 배가본드 제작 작업"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "영사기와 손을 뻗는 소년이 등장하는 영화적 프롤로그를 설명한다. 종이 여백을 남기는 기법은 아니다.",
+        "url": "https://www.ingmarbergman.se/en/production/persona",
+        "label": "베리만 재단",
+        "anchor": "프롤로그 / 영사기"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "c89435779e6b25efa2d05e3f",
+    "source": "TV|2024|기생수: 더 그레이",
+    "sourceId": "tmdb:tv:208825",
+    "target": "FILM|2006|판의 미로",
+    "targetId": "tmdb:movie:1417",
+    "reason": "괴물의 시선이 어디서 오는지를 바꾼다. 하이디는 유독 커진 눈으로 수인과 시선을 나누고, 페일 맨은 눈 없는 얼굴 앞으로 손을 들어 시선을 만든다.\n〈기생수: 더 그레이〉 수인의 왼쪽 얼굴은 그대로 두고 오른쪽 피부만 당겨 한 얼굴에 숙주와 하이디가 함께 보이게 했다. 하이디 쪽 눈은 더 크고 어둡다.\n〈판의 미로〉 페일 맨은 얼굴에 눈이 없고 손바닥에 눈이 있다. 더그 존스는 괴물 얼굴의 콧구멍을 통해 앞을 보며 연기했다.",
+    "aEvidence": [
+      {
+        "text": "수인의 왼쪽 얼굴은 그대로 두고 오른쪽 피부만 당겨 한 얼굴에 숙주와 하이디가 함께 보이게 했다. 하이디 쪽 눈은 더 크고 어둡다.",
+        "url": "https://dexterstudios.com/netflix-releases-its-latest-original-series-parasyte-the-grey-dexter-studios-uses-its-own-tech-to-debut-a-new-masterpiece-sci-fi-creature/",
+        "label": "덱스터스튜디오 VFX 제작진",
+        "anchor": "수인의 얼굴에서 하이디를 구현한 VFX 설명"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "페일 맨은 얼굴에 눈이 없고 손바닥에 눈이 있다. 더그 존스는 괴물 얼굴의 콧구멍을 통해 앞을 보며 연기했다.",
+        "url": "https://www.chud.com/8772/interview-doug-jones-pans-labyrinth/",
+        "label": "페일 맨 역 더그 존스 인터뷰",
+        "anchor": "손의 눈과 얼굴 보철에서 배우가 앞을 보는 위치"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.netflix.com/kr-en/title/81194158",
+      "claim": "연상호의 2024년 실사 한국 시리즈 기생수: 더 그레이. 일본 원작 애니와 구별."
+    },
+    "targetIdentity": {
+      "url": "https://www.festival-cannes.com/en/f/el-laberinto-del-fauno/",
+      "claim": "기예르모 델 토로 감독, 2006년 극영화 El laberinto del fauno."
+    }
+  },
+  {
+    "id": "1c6daa9c3d63ae9aabd7d2a7",
+    "source": "MANGA|2021|블루 자이언트 슈프림",
+    "sourceId": "googlebooks:1TwpEAAAQBAJ",
+    "target": "FILM|2000|화양연화",
+    "targetId": "fallback:film:in-the-mood",
+    "reason": "프레임 안의 배치 · 〈블루 자이언트 슈프림〉: 연주자의 몸과 관악기를 넓은 칸에 배치. 〈화양연화〉: 문틀과 벽 모서리 뒤에 인물을 가두는 구도.",
+    "aEvidence": [
+      {
+        "text": "동일 권수 식별; 넓은 연주 칸 자체 미확인",
+        "url": "https://e-comi.shogakukan.co.jp/books/091895850000d0000000",
+        "label": "Shogakukan SUPREME 2권",
+        "anchor": "정확한 시리즈 2권 판매/미리읽기 안내"
+      },
+      {
+        "text": "2권 확정, 해당 연주자 가로 칸 미확인.",
+        "url": "https://e-comi.shogakukan.co.jp/books/091895850000d0000000",
+        "label": "쇼가쿠칸 SUPREME 2권",
+        "anchor": "전자책 서지"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "좁은 공간으로 인물을 제한하는 구도; 문틀 각각은 별도 확인 필요",
+        "url": "https://www.criterion.com/current/posts/7976-notes-on-in-the-mood-for-love",
+        "label": "Criterion: 작품 상세 장면 노트",
+        "anchor": "복도에서 매기 청이 프레임과 그림자에 갇힌 장면"
+      },
+      {
+        "text": "복도 인물을 프레임과 그림자로 묶는 화면이다. 반대편의 넓은 연주 만화 칸을 입증하지 못한다.",
+        "url": "https://www.criterion.com/current/posts/7976-notes-on-in-the-mood-for-love",
+        "label": "크라이테리언",
+        "anchor": "복도의 매기 청 / 제한된 프레임"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "331ff52f30a77f85feee8f04",
+    "source": "MANGA|1991|유리 가면",
+    "sourceId": "googlebooks:cleFzgEACAAJ",
+    "target": "FILM|1966|퍼소나",
+    "targetId": "tmdb:movie:797",
+    "reason": "프레임 안의 배치 · 〈유리 가면〉: 무대 위 연기 장면과 관객들의 얼굴을 교대로 배치. 〈퍼소나〉: 두 얼굴을 겹치거나 반씩 합쳐 한 얼굴처럼 배열.",
+    "aEvidence": [
+      {
+        "text": "일본판 작품 소개다. 1991 한국판의 해당 공연·관객 연속 칸을 직접 보여 주지 않는다.",
+        "url": "https://www.hakusensha.co.jp/glass/",
+        "label": "하쿠센샤",
+        "anchor": "일본 발행본과 1991 등록본 구별"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "두 배우의 반쪽 얼굴을 결합한 합성은 교차 편집으로 무대와 객석을 분리하는 것과 별도 기법이다.",
+        "url": "https://www.ingmarbergman.se/en/production/persona",
+        "label": "베리만 재단",
+        "anchor": "합성된 두 얼굴, Cinematography"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "321fbd86cd9019151045a5ec",
+    "source": "MANGA|1998|배가본드",
+    "sourceId": "anilist:30656",
+    "target": "FILM|2015|하이-라이즈",
+    "targetId": "tmdb:movie:254302",
+    "reason": "화면과 지면의 질감 · 〈배가본드〉: 거친 먹선과 비워 둔 흰 종이 표면의 대비. 〈하이-라이즈〉: 반듯한 콘크리트와 점차 어질러지는 실내 표면.",
+    "aEvidence": [
+      {
+        "text": "작가가 종이에 붓으로 그리는 실제 배가본드 제작 과정. 모든 컷의 종이 여백과 먹선 대조의 증거는 아니다.",
+        "url": "https://itplanning.co.jp/works/vb-jpn-draw/",
+        "label": "이노우에 다케히코 작업실",
+        "anchor": "DRAW / 배가본드 제작 작업"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "건물 내부의 콘크리트 지지물과 반복되는 세트는 확인되지만 실내 난잡화가 반대편의 작화·디지털 피부와 같은 방법은 아니다.",
+        "url": "https://filmmakermagazine.com/98082-tribeca-2016-five-questions-for-high-rise-dp-laurie-rose/",
+        "label": "촬영감독 로리 로즈 인터뷰",
+        "anchor": "콘크리트 지지 부재가 있는 아파트 공간"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "8c36498dfb7a9329a5113207",
+    "source": "TV|2024|기생수: 더 그레이",
+    "sourceId": "tmdb:tv:208825",
+    "target": "FILM|1966|퍼소나",
+    "targetId": "tmdb:movie:797",
+    "reason": "한 얼굴에 둘을 남기는 방법. 수인은 한 배우의 오른쪽 피부만 변형하고, 퍼소나는 서로 다른 배우의 반쪽 얼굴을 맞댄다.\n〈기생수: 더 그레이〉 수인의 왼쪽 얼굴은 그대로 두고 오른쪽 피부만 당겨 한 얼굴에 숙주와 하이디가 함께 보이게 했다. 하이디 쪽 눈은 더 크고 어둡다.\n〈퍼소나〉 클로즈업의 왼쪽과 오른쪽에 울만과 안데르손의 얼굴을 반씩 맞붙여 한 사람처럼 보이는 얼굴을 만든다.",
+    "aEvidence": [
+      {
+        "text": "수인의 왼쪽 얼굴은 그대로 두고 오른쪽 피부만 당겨 한 얼굴에 숙주와 하이디가 함께 보이게 했다. 하이디 쪽 눈은 더 크고 어둡다.",
+        "url": "https://dexterstudios.com/netflix-releases-its-latest-original-series-parasyte-the-grey-dexter-studios-uses-its-own-tech-to-debut-a-new-masterpiece-sci-fi-creature/",
+        "label": "덱스터스튜디오 VFX 제작진",
+        "anchor": "수인의 얼굴에서 하이디를 구현한 VFX 설명"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "클로즈업의 왼쪽과 오른쪽에 울만과 안데르손의 얼굴을 반씩 맞붙여 한 사람처럼 보이는 얼굴을 만든다.",
+        "url": "https://www.ingmarbergman.se/en/production/persona",
+        "label": "잉마르 베리만 재단",
+        "anchor": "Cinematography / 울만과 안데르손의 얼굴 절반"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.netflix.com/kr-en/title/81194158",
+      "claim": "연상호의 2024년 실사 한국 시리즈 기생수: 더 그레이. 일본 원작 애니와 구별."
+    },
+    "targetIdentity": {
+      "url": "https://www.ingmarbergman.se/en/production/persona",
+      "claim": "잉마르 베리만, 1966년 스웨덴 영화 Persona. 리메이크나 TV 작품이 아니다."
+    }
+  }
+]

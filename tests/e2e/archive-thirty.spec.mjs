@@ -61,6 +61,7 @@ test('30 works survive duplicate import and rate limiting with distinct visible 
   expect(new Set(writes).size).toBe(30);
   expect(writes.filter(id=>id===writes[2])).toHaveLength(2);
   const checkArchive=async()=>{
+    if(!await page.locator('#archiveAnalysisDetails').evaluate(e=>e.open))await page.locator('#archiveAnalysisDetails summary').click();
     const ids=rows.map(w=>w.id).sort();
     await expect(page.locator('#archiveCount')).toHaveText('30');
     await expect(page.locator('#archiveResultCount')).toHaveText('30개 작품');

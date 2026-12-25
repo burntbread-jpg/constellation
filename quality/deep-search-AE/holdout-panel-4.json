@@ -1,0 +1,302 @@
+[
+  {
+    "id": "eedf5c27cda6ba1b59f2",
+    "source": "MANGA|1984|드래곤볼",
+    "sourceId": "catalog:manga:드래곤볼:series",
+    "sourceCreator": "토리야마 아키라",
+    "mode": "deep",
+    "slot": 1,
+    "target": "BOOK|1952|노인과 바다",
+    "targetId": "catalog:book:노인과바다:series",
+    "targetCreator": "어니스트 헤밍웨이",
+    "reason": "〈드래곤볼〉과 〈노인과 바다〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "0f533a31d049910b1c42",
+    "source": "FILM|2008|월-E",
+    "sourceId": "catalog:film:월e:2008",
+    "sourceCreator": "앤드루 스탠턴",
+    "mode": "deep",
+    "slot": 1,
+    "target": "FILM|2014|인터스텔라",
+    "targetId": "catalog:film:인터스텔라:2014",
+    "targetCreator": "크리스토퍼 놀런",
+    "reason": "〈월-E〉과 〈인터스텔라〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "4b7499c081edffaa8826",
+    "source": "BOOK|2017|파친코",
+    "sourceId": "catalog:book:파친코:series",
+    "sourceCreator": "이민진",
+    "mode": "deep",
+    "slot": 1,
+    "target": "FILM|2022|애프터썬",
+    "targetId": "catalog:film:애프터썬:2022",
+    "targetCreator": "샬롯 웰스",
+    "reason": "선자가 새벽에 내다 판 김치와 칼럼이 무리해서 마련한 휴가의 값은 아이들이 자라야 제대로 보인다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "65fa9918bdc11b7a5eb0",
+    "source": "FILM|2015|눈길",
+    "sourceId": "tmdb:movie:439928",
+    "sourceCreator": "이나정",
+    "mode": "deep",
+    "slot": 1,
+    "target": "ANIME|1997|퍼펙트 블루",
+    "targetId": "fallback:anime:perfect-blue",
+    "targetCreator": "콘 사토시",
+    "reason": "연결 적합성은 미검증이에요. 기존 매체를 건너 잇는 구조 출처 조사에서 찾은 비교용 단서입니다.\n〈눈길〉 고향에서 서로 다른 삶을 살던 종분과 영애는 전쟁으로 강제로 끌려간 뒤 같은 상황에 놓이고 종분은 집에 돌아가겠다고 다짐한다.\n〈퍼펙트 블루〉 미마는 아이돌에서 배우로 전향하며 새로운 역할을 맡지만 팬들의 반발과 스토커의 접근, 주변의 살인 사건을 겪는다.",
+    "citations": [
+      {
+        "edition": "FILM|2015|눈길",
+        "source": "https://www.koreafilm.or.kr/movie/PM_006997",
+        "label": "한국영상자료원 2015 영화판",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|1997|퍼펙트 블루",
+        "source": "https://gkids.com/films/perfect-blue/",
+        "label": "GKIDS 공식 배급작 소개",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "9e4bac38b27b711f3555",
+    "source": "BOOK|2015|보물섬 의 비밀",
+    "sourceId": "openlibrary:/works/OL43614034W",
+    "sourceCreator": "유우석 (글) · 주성희 (그림)",
+    "mode": "deep",
+    "slot": 1,
+    "target": "MANGA|1954|불새",
+    "targetId": "catalog:manga:불새:series",
+    "targetCreator": "데즈카 오사무",
+    "reason": "연결 적합성은 미검증이에요. 기존 매체를 건너 잇는 구조 출처 조사에서 찾은 비교용 단서입니다.\n〈보물섬 의 비밀〉 꽃섬에 보물이 있다는 소문이 나자 현민이와 산호가 직접 보물을 찾으러 다니며 보물 사냥꾼들에게 쫓기는 위험까지 겪는다.\n〈불새〉 이자나기와 이자나미는 불새의 피로 오랜 수명을 얻어 새 세계를 찾아가고, 여왕 히미코는 불새를 잡도록 지시한다.",
+    "citations": [
+      {
+        "edition": "BOOK|2015|보물섬 의 비밀",
+        "source": "https://www.changbi.com/BookDetail?bookid=2592",
+        "label": "창비 공식 도서 소개·작가의 말",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "MANGA|1954|불새",
+        "source": "https://tezukaosamu.net/en/manga/402.html",
+        "label": "공식 출판사·배급사·제작사 작품 안내",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "26c0538dd0b6a6be8c8d",
+    "source": "FILM|2013|어바웃 타임",
+    "sourceId": "catalog:film:어바웃타임:2013",
+    "sourceCreator": "리처드 커티스",
+    "mode": "deep",
+    "slot": 1,
+    "target": "BOOK|1952|노인과 바다",
+    "targetId": "catalog:book:노인과바다:series",
+    "targetCreator": "어니스트 헤밍웨이",
+    "reason": "〈어바웃 타임〉과 〈노인과 바다〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "72d7e30a959fc19a98f7",
+    "source": "TV|2017|작은 아씨들",
+    "sourceId": "tmdb:tv:72340",
+    "sourceCreator": "하이디 토머스",
+    "mode": "deep",
+    "slot": 1,
+    "target": "FILM|2022|애프터썬",
+    "targetId": "catalog:film:애프터썬:2022",
+    "targetCreator": "샬롯 웰스",
+    "reason": "네 자매에게 남북전쟁은 식탁에서 아버지의 자리가 비어 있는 날수다. 캠코더 속 아버지는 그대로인데 영상을 보는 딸이 어느새 그 나이에 닿았다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "de38202c1ba98d458ed7",
+    "source": "ANIME|2023|플루토",
+    "sourceId": "catalog:anime:플루토:2023",
+    "sourceCreator": "카와구치 토시오",
+    "mode": "deep",
+    "slot": 1,
+    "target": "BOOK|2024|영화 속 인공지능",
+    "targetId": "googlebooks:j30jEQAAQBAJ",
+    "targetCreator": "김희경",
+    "reason": "《영화 속 인공지능》은 「블랙 미러」의 마사가 죽은 연인 애시와 비슷하게 말하고 행동하는 로봇을 주문한 뒤 진짜 애시와 같지 않다는 혼란에 놓이는 사례를 다룬다. 《플루토》(2023) 1화에서는 스위스 로봇의 파괴 소식이 사랑받던 존재의 죽음처럼 제시된다. 앞의 AI는 잃은 인간을 다시 구성하기 위한 매개이고, 뒤의 로봇은 그 자체가 상실의 대상이다. 인공지능에 대한 애착을 인간 관계의 대체 효과로만 설명할 수 있을지 다시 묻게 된다.",
+    "citations": [
+      {
+        "edition": "BOOK|2024|영화 속 인공지능",
+        "source": "https://www.commbooks.com/도서/영화-속-인공지능/",
+        "label": "커뮤니케이션북스 공식 책소개·목차·발췌",
+        "facet": "deep",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2023|플루토",
+        "source": "https://www.netflix.com/title/81281344",
+        "label": "넷플릭스 · 2023년 애니메이션 1화 및 시리즈 소개",
+        "facet": "deep",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "769cd0be3325628b4c1c",
+    "source": "BOOK|2005|나를 보내지 마",
+    "sourceId": "catalog:book:나를보내지마:series",
+    "sourceCreator": "가즈오 이시구로",
+    "mode": "deep",
+    "slot": 1,
+    "target": "FILM|2023|패스트 라이브즈",
+    "targetId": "catalog:film:패스트라이브즈:2023",
+    "targetCreator": "셀린 송",
+    "reason": "〈나를 보내지 마〉과 〈패스트 라이브즈〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "8778f4b2472d87a98041",
+    "source": "BOOK|2026|풍진동 시네마 천국",
+    "sourceId": "googlebooks:JSbSEQAAQBAJ",
+    "sourceCreator": "임진평, 고희은 ",
+    "mode": "deep",
+    "slot": 1,
+    "target": "FILM|2018|버닝",
+    "targetId": "catalog:film:버닝:2018",
+    "targetCreator": "이창동",
+    "reason": "풍진동 주민들은 제각기 다른 집에서 나와 극장이 어두워질 때 거실을 나눠 갖는다. 해미의 방에는 남산에서 반사된 빛이 하루에 잠깐만 찾아온다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "ef4a0725aca9a88bae37",
+    "source": "TV|2023|더 라스트 오브 어스",
+    "sourceId": "tmdb:tv:100088",
+    "sourceCreator": "크레이그 메이진·닐 드럭만",
+    "mode": "deep",
+    "slot": 1,
+    "target": "FILM|2004|이터널 선샤인",
+    "targetId": "fallback:film:eternal-sunshine",
+    "targetCreator": "미셸 공드리",
+    "reason": "연결 적합성은 미검증이에요. 기존 매체를 건너 잇는 구조 출처 조사에서 찾은 비교용 단서입니다.\n〈더 라스트 오브 어스〉 문명이 붕괴한 세계에서 생존자 조엘은 억압적인 격리 구역 밖으로 열네 살 엘리를 데리고 나가 달라는 일을 맡는다.\n〈이터널 선샤인〉 클레멘타인이 자신과의 기억을 지웠다는 사실에 충격받은 조엘은 같은 시술을 받지만 기억이 사라질수록 여전히 그녀를 사랑함을 깨닫는다.",
+    "citations": [
+      {
+        "edition": "TV|2023|더 라스트 오브 어스",
+        "source": "https://press.wbd.com/us/media-release/hbo-0/last-us/hbo-original-drama-series-last-us-debuts-january-15",
+        "label": "HBO 공식 시즌 1 보도자료",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2004|이터널 선샤인",
+        "source": "https://www.focusfeatures.com/eternal_sunshine_of_the_spotless_mind",
+        "label": "Focus Features 공식 소개",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "ed3469c4b5f46b7ea12f",
+    "source": "MANGA|1994|바람의 검심",
+    "sourceId": "catalog:manga:바람의검심:series",
+    "sourceCreator": "와츠키 노부히로",
+    "mode": "deep",
+    "slot": 1,
+    "target": "FILM|2009|마더",
+    "targetId": "catalog:film:마더:2009",
+    "targetCreator": "봉준호",
+    "reason": "〈바람의 검심〉과 〈마더〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "4c5c6f43a6c08e8c9142",
+    "source": "ANIME|2005|신 도라에몽",
+    "sourceId": "tmdb:tv:65733",
+    "sourceCreator": "쿠스바 코조 (초대 총감독)",
+    "mode": "deep",
+    "slot": 1,
+    "target": "FILM|1968|2001 스페이스 오디세이",
+    "targetId": "fallback:film:2001",
+    "targetCreator": "스탠리 큐브릭",
+    "reason": "진구가 주머니에서 꺼내 달라는 도구보다 도라에몽이 옆에 있어 주는 일이 더 절실해진다. 우주선의 안전을 맡은 HAL이 승무원을 위험 요소로 판단한다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "753bb07e39d157d5322b",
+    "source": "MANGA|2007|우주형제",
+    "sourceId": "catalog:manga:우주형제:series",
+    "sourceCreator": "코야마 츄야",
+    "mode": "deep",
+    "slot": 1,
+    "target": "FILM|2014|인터스텔라",
+    "targetId": "catalog:film:인터스텔라:2014",
+    "targetCreator": "크리스토퍼 놀런",
+    "reason": "〈우주형제〉에서 실직한 형 뭇타는 달 탐사에 나설 동생 히비토의 문자를 받고 어린 시절 약속을 따라 우주비행사 선발에 응시한다. 〈인터스텔라〉에서 농부가 된 전직 비행사 쿠퍼는 인류의 미래를 찾기 위해 가족과 지구를 남겨 두고 탐사에 나선다. 만화에서는 먼저 도달한 가족이 다시 꿈꾸게 하는 동력인 반면, SF 영화에서는 우주로 가는 임무가 가족과 함께 살 수 있는 시간을 포기하도록 요구한다. 같은 우주 진출이 관계를 잇는 약속과 관계의 분리라는 반대 비용을 갖는다.",
+    "citations": [
+      {
+        "edition": "MANGA|2007|우주형제",
+        "source": "https://kodansha.us/series/space-brothers/",
+        "label": "Kodansha 원작 소개",
+        "facet": "deep",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2014|인터스텔라",
+        "source": "https://www.paramount.com/movies/interstellar",
+        "label": "Paramount 2014 공식 영화 소개",
+        "facet": "deep",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "0670fe5f6fd4b540f829",
+    "source": "ANIME|2001|센과 치히로의 행방불명",
+    "sourceId": "catalog:anime:센과치히로의행방불명:2001",
+    "sourceCreator": "미야자키 하야오",
+    "mode": "deep",
+    "slot": 1,
+    "target": "TV|2025|올 허 폴트: 그날의 책임",
+    "targetId": "tmdb:tv:246386",
+    "targetCreator": "Megan Gallagher",
+    "reason": "《올 허 폴트: 그날의 책임》 1회에서 마리사는 아들을 데려오려 문을 두드렸지만 주소와 문자에 기대었던 약속이 거짓임을 알고, 2회에서는 수색을 위한 기자회견이 가족에게 의심을 불러온다. 《센과 치히로의 행방불명》에서는 치히로가 부모와 들어온 장소에서 부모의 변신으로 보호받는 위치를 잃고 목욕탕에서 일해 그들을 구할 방법을 찾는다. 일상적인 방문이 가족의 신뢰를 끊는 문턱이 되지만, 드라마는 부모가 사라진 아이의 보호 책임을, 애니메이션은 아이가 사라진 보호자의 구조 책임을 떠안는 구조로 서로를 뒤집는다.",
+    "citations": [
+      {
+        "edition": "TV|2025|올 허 폴트: 그날의 책임",
+        "source": "https://www.sky.com/watch/all-her-fault/series/a965be56-1bda-418b-953a-9a1800b08ed2/season-1",
+        "label": "Sky Atlantic 공식 시즌1 소개와 회차 목록",
+        "facet": "deep",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2001|센과 치히로의 행방불명",
+        "source": "https://gkids.com/films/spirited-away/",
+        "label": "GKIDS 공식 배급작 소개",
+        "facet": "deep",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  }
+]

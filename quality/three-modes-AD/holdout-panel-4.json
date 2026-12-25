@@ -1,0 +1,271 @@
+[
+  {
+    "id": "5562734d4226d3c567e3",
+    "source": "TV|2012|유리가면",
+    "sourceId": "tmdb:tv:195749",
+    "sourceCreator": "성도준 · 김용민",
+    "mode": "story",
+    "slot": 1,
+    "target": "BOOK|2007|채식주의자",
+    "targetId": "catalog:book:채식주의자:series",
+    "targetCreator": "한강",
+    "reason": "남이 정한 악역을 물려받은 딸이 제 이름으로 복수극을 시작한다. 영혜가 식탁에서 거부한 고기는 모두가 보지만 그가 꾼 꿈은 아무도 보지 못한다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "ac609997c2c7a8f7b056",
+    "source": "FILM|2016|문라이트",
+    "sourceId": "catalog:film:문라이트:2016",
+    "sourceCreator": "배리 젱킨스",
+    "mode": "deep",
+    "slot": 1,
+    "target": "MANGA|1998|배가본드",
+    "targetId": "catalog:manga:배가본드:series",
+    "targetCreator": "이노우에 다케히코",
+    "reason": "샤이론은 남들이 붙인 이름들 사이에서 자신을 어떻게 부를지 직접 정해야 한다. 무사시가 목검을 휘두를수록 천하무적이라는 네 글자의 뜻은 더 어려워진다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "9b7bb208b61601c21a07",
+    "source": "ANIME|2025|극장판 도라에몽: 진구의 그림이야기",
+    "sourceId": "tmdb:movie:1372489",
+    "sourceCreator": "테라모토 유키요",
+    "mode": "deep",
+    "slot": 1,
+    "target": "ANIME|1997|퍼펙트 블루",
+    "targetId": "fallback:anime:perfect-blue",
+    "targetCreator": "콘 사토시",
+    "reason": "연결 적합성은 미검증이에요. 기존 매체를 건너 잇는 구조 출처 조사에서 찾은 비교용 단서입니다.\n〈극장판 도라에몽: 진구의 그림이야기〉 진구와 친구들은 그림 속으로 들어가는 도구를 써서 아르토리아 공국을 방문하고 소녀 클레아의 부탁을 받아 위험에 얽힌다.\n〈퍼펙트 블루〉 미마는 아이돌에서 배우로 전향하며 새로운 역할을 맡지만 팬들의 반발과 스토커의 접근, 주변의 살인 사건을 겪는다.",
+    "citations": [
+      {
+        "edition": "ANIME|2025|극장판 도라에몽: 진구의 그림이야기",
+        "source": "https://dora-world.com/kids/contents/3571",
+        "label": "도라에몽 공식 영화 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|1997|퍼펙트 블루",
+        "source": "https://gkids.com/films/perfect-blue/",
+        "label": "GKIDS 공식 배급작 소개",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "43ac649a6f3937372692",
+    "source": "BOOK|2016|서민의 기생충 콘서트",
+    "sourceId": "googlebooks:05eZEQAAQBAJ",
+    "sourceCreator": "서민",
+    "mode": "mood",
+    "slot": 1,
+    "target": "FILM|2021|듄",
+    "targetId": "tmdb:movie:438631",
+    "targetCreator": "드니 빌뇌브",
+    "reason": "한 사람에게 병의 원인인 작은 생물에게는 그 사람이 온 세상이다. 제국이 채굴을 방해한다며 두려워하는 모래벌레 없이는 그토록 탐내는 향신료도 없다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "876a33f8adc715ce0b55",
+    "source": "FILM|2019|버닝",
+    "sourceId": "tmdb:movie:508138",
+    "sourceCreator": "마이크 갠",
+    "mode": "mood",
+    "slot": 1,
+    "target": "FILM|2000|화양연화",
+    "targetId": "fallback:film:in-the-mood",
+    "targetCreator": "왕가위",
+    "reason": "주유소의 밤이 너무 길어서 돈을 빼앗으러 온 사람에게도 말을 붙이고 싶어진다. 셋방 벽 너머로 남의 집 소리가 다 들리는데 가장 가까운 두 사람은 속삭여야 한다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "84af5771a45cabdb1a28",
+    "source": "TV|2022|작은 아씨들",
+    "sourceId": "tmdb:tv:134675",
+    "sourceCreator": "김희원",
+    "mode": "deep",
+    "slot": 1,
+    "target": "BOOK|2022|하녀",
+    "targetId": "openlibrary:/works/OL27729743W",
+    "targetCreator": "프리다 맥파든",
+    "reason": "〈작은 아씨들〉과 〈하녀〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "d250cf5264c4cda1e47c",
+    "source": "FILM|2019|퍼펙트 데이트",
+    "sourceId": "wikipedia:2887904",
+    "sourceCreator": "Chris Nelson",
+    "mode": "story",
+    "slot": 1,
+    "target": "BOOK|1925|위대한 개츠비",
+    "targetId": "catalog:book:위대한개츠비:series",
+    "targetCreator": "F. 스콧 피츠제럴드",
+    "reason": "데이트 대역을 맡은 소년은 대본에 없던 마음이 생기자 손님에게 할 말을 잃는다. 개츠비가 저택에 차린 화려한 무대는 건너편 부두의 단 한 사람을 위한 것이다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "d62057dc095e34bff44e",
+    "source": "BOOK|2017|the sun and her flowers",
+    "sourceId": "openlibrary:/works/OL17800586W",
+    "sourceCreator": "Rupi Kaur",
+    "mode": "deep",
+    "slot": 1,
+    "target": "FILM|2004|이터널 선샤인",
+    "targetId": "fallback:film:eternal-sunshine",
+    "targetCreator": "미셸 공드리",
+    "reason": "상처를 삭제해야만 회복할 수 있다는 믿음을 다른 두 시간 구조로 시험한다. 시집은 시들어 가는 단계까지 성장의 일부로 배치하고, 영화는 기억이 지워지는 과정에서 그 기억의 가치를 확인시킨다.\n〈이터널 선샤인〉 조엘은 사랑의 아픈 기억을 지우는 시술을 택하지만 기억을 잃을수록 여전히 사랑함을 깨닫는다.\n〈the sun and her flowers〉 상실과 회복을 시들기·떨어지기·뿌리내리기·일어서기·피기라는 꽃의 다섯 단계로 배치해 상처를 생애 안에 놓는다.",
+    "citations": [
+      {
+        "edition": "FILM|2004|이터널 선샤인",
+        "source": "https://www.focusfeatures.com/eternal_sunshine_of_the_spotless_mind",
+        "label": "Focus Features 공식 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2004|이터널 선샤인",
+        "source": "https://www.focusfeatures.com/eternal_sunshine_of_the_spotless_mind",
+        "label": "Focus Features 공식 소개",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "BOOK|2017|the sun and her flowers",
+        "source": "https://rupikaur.com/pages/the-sun-and-her-flowers",
+        "label": "Rupi Kaur 공식 책 소개",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|2017|the sun and her flowers",
+        "source": "https://rupikaur.com/pages/the-sun-and-her-flowers",
+        "label": "Rupi Kaur 공식 책 소개",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "53dc7e3f587fc86c77a2",
+    "source": "ANIME|2006|공각기동대 S.A.C. Solid State Society",
+    "sourceId": "wikidata:Q764897",
+    "sourceCreator": "카미야마 켄지",
+    "mode": "mood",
+    "slot": 1,
+    "target": "FILM|2019|어스",
+    "targetId": "tmdb:movie:458723",
+    "targetCreator": "조던 필",
+    "reason": "공안 9과가 범인을 한 명씩 붙잡을 때마다 지시를 내린 손이 더 멀어진다. 문 앞에 서 있는 낯선 가족의 얼굴이 집 안 식구들의 얼굴과 하나씩 들어맞는다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "bb9239ad12d9bce9e50c",
+    "source": "ANIME|2009|레드라인",
+    "sourceId": "catalog:anime:레드라인:2009",
+    "sourceCreator": "코이케 타케시",
+    "mode": "story",
+    "slot": 1,
+    "target": "BOOK|1818|프랑켄슈타인",
+    "targetId": "catalog:book:프랑켄슈타인:series",
+    "targetCreator": "메리 셸리",
+    "reason": "〈레드라인〉과 〈프랑켄슈타인〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "2942f1dee62eae29b323",
+    "source": "TV|2018|시크릿 마더",
+    "sourceId": "tmdb:tv:79321",
+    "sourceCreator": "박용순",
+    "mode": "mood",
+    "slot": 1,
+    "target": "BOOK|1915|변신",
+    "targetId": "catalog:book:변신:series",
+    "targetCreator": "프란츠 카프카",
+    "reason": "아이의 성적을 맡기려 집에 들인 사람이 엄마가 덮어 둔 과거에 다가간다. 그레고르가 평소에 방문을 잠그고 잔 습관 덕에 가족은 그 아침의 변화를 소리로 먼저 듣는다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "c5f8738209cb17d3756e",
+    "source": "MANGA|2011|Ghost in the shell. Stand alone complex",
+    "sourceId": "googlebooks:00bqygAACAAJ",
+    "sourceCreator": "Yu Kinutani",
+    "mode": "mood",
+    "slot": 1,
+    "target": "FILM|2013|Her",
+    "targetId": "fallback:film:her",
+    "targetCreator": "스파이크 존즈",
+    "reason": "인질을 구하러 건물에 들어간 수사관에게 기계로 바꾼 몸은 장비이자 공격 대상이다. 남의 연애편지를 대신 쓰던 시어도어가 자기 편지는 운영체제에게 읽어 달라고 한다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "475716aacdc54b37041f",
+    "source": "MANGA|1990|유유백서",
+    "sourceId": "catalog:manga:유유백서:series",
+    "sourceCreator": "토가시 요시히로",
+    "mode": "story",
+    "slot": 1,
+    "target": "FILM|2020|소울",
+    "targetId": "tmdb:movie:508442",
+    "targetCreator": "피트 닥터",
+    "reason": "《유유백서》의 유스케는 불량 학생으로 평가받다가 차에 치일 아이를 구하고 죽은 뒤 다시 살 기회를 받는다. 《소울》의 조 역시 꿈꾸던 무대를 앞두고 사고로 영혼의 세계에 간 다음 자신이 살던 세계로 돌아가려 한다. 뜻밖의 죽음에 가까운 사건으로 처음 세웠던 삶의 기준을 다시 살펴보게 되는 초자연적 성장담이다.",
+    "citations": [
+      {
+        "edition": "MANGA|1990|유유백서",
+        "source": "https://www.viz.com/manga-books/manga/yuyu-hakusho-volume-1-0/product/159",
+        "label": "공식 출판사·배급사·제작사 작품 안내",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2020|소울",
+        "source": "https://www.pixar.com/soul",
+        "label": "Pixar Animation Studios · 제작진 인물/세계 자료",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "dc8f6f5ca89eec77b088",
+    "source": "BOOK|1999|현대시학의두구도",
+    "sourceId": "googlebooks:r40UAQAAMAAJ",
+    "sourceCreator": "이은정",
+    "mode": "story",
+    "slot": 1,
+    "target": "ANIME|2011|마법소녀 마도카 마기카",
+    "targetId": "catalog:anime:마법소녀마도카마기카:2011",
+    "targetCreator": "신보 아키유키",
+    "reason": "〈현대시학의두구도〉과 〈마법소녀 마도카 마기카〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "e9dd4c8772dd07f04f5a",
+    "source": "MANGA|1954|불새",
+    "sourceId": "catalog:manga:불새:series",
+    "sourceCreator": "데즈카 오사무",
+    "mode": "deep",
+    "slot": 1,
+    "target": "BOOK|1967|백년의 고독",
+    "targetId": "catalog:book:백년의고독:series",
+    "targetCreator": "가브리엘 가르시아 마르케스",
+    "reason": "마콘도가 되풀이하는 백 년을 불새의 눈으로 보면 한 집안이 아니라 인류 전체의 버릇처럼 보인다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  }
+]

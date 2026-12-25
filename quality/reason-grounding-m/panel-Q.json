@@ -1,0 +1,1545 @@
+[
+  {
+    "id": "0ae6a5589ec76719",
+    "mode": "deep",
+    "slot": 1,
+    "source": "ANIME|2024|Mayonaka Punch",
+    "sourceId": "anilist:174044",
+    "sourceCreator": "혼마 슈",
+    "target": "FILM|2019|기생충",
+    "targetId": "fallback:film:parasite",
+    "targetCreator": "봉준호",
+    "reason": "연결 적합성은 미검증이에요. 기존 매체를 건너 잇는 구조 출처 조사에서 찾은 비교용 단서입니다.\n〈Mayonaka Punch〉 동영상 그룹에서 생방송 중 해고된 마사키는 초인적인 능력을 지닌 라이브와 힘을 합쳐 새 채널에 도전한다.\n〈기생충〉 반지하에 사는 가족과 도시를 내려다보는 저택의 가족이 서로 얽히며 두 집의 불평등이 위험한 관계로 이어진다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "ANIME|2024|Mayonaka Punch",
+        "source": "https://www.crunchyroll.com/series/GEXH3W28K",
+        "label": "공식 출판사·배급사 작품 안내",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2019|기생충",
+        "source": "https://www.criterion.com/films/30619-parasite",
+        "label": "Criterion 배급 소개",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "0b33e317e059968e",
+    "mode": "story",
+    "slot": 3,
+    "source": "MANGA|1990|슬램덩크",
+    "sourceId": "anilist:30051",
+    "sourceCreator": "이노우에 다케히코",
+    "target": "ANIME|1995|신세기 에반게리온",
+    "targetId": "catalog:anime:신세기에반게리온:1995",
+    "targetCreator": "안노 히데아키",
+    "reason": "연결 적합성은 미검증이에요. 기존 사건 전개와 인물의 선택 출처 조사에서 찾은 비교용 단서입니다.\n〈슬램덩크〉 하나미치는 부상당한 주장 아카기의 대체 선수로 투입되어 경기장에서 강하게 존재감을 드러낸다.\n〈신세기 에반게리온〉 겐도에게 불려 온 신지는 갑작스러운 사도의 공격 앞에서 초호기를 조종하라는 요구를 받는다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "MANGA|1990|슬램덩크",
+        "source": "https://www.viz.com/manga-books/manga/slam-dunk-volume-5/product/1649",
+        "label": "VIZ 원작 만화 출판사 안내",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|1995|신세기 에반게리온",
+        "source": "https://www.criterionchannel.com/neon-genesis-evangelion/season%3A1/videos/neon-genesis-evangelion-episode-1",
+        "label": "Criterion Channel · 1995년 TV판 제1화",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "19b1e570ad03f975",
+    "mode": "discovery",
+    "slot": 2,
+    "source": "ANIME|2005|충사",
+    "sourceId": "catalog:anime:충사:2005",
+    "sourceCreator": "나가하마 히로시",
+    "target": "FILM|2021|듄",
+    "targetId": "tmdb:movie:438631",
+    "targetCreator": "드니 빌뇌브",
+    "reason": "연결 적합성은 미검증이에요. 기존 새롭게 발견할 구체적인 지점 출처 조사에서 찾은 비교용 단서입니다.\n〈충사〉 긴코가 산속의 소년 신라를 찾아간다. 신라의 왼손으로 그린 그림은 종이 위에만 머물지 않고 생명을 얻는다.\n〈듄〉 폴 아트레이데스는 가족과 사람들의 미래를 위해 위험한 행성으로 향한다. 그 행성의 희귀 자원을 둘러싸고 강력한 세력들이 충돌한다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "ANIME|2005|충사",
+        "source": "https://www.marv.jp/special/mushishi/www/story/01.html",
+        "label": "마블러스 · 2005년 TV판 1화 〈녹색의 자리〉",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2021|듄",
+        "source": "https://www.legendary.com/film/dune/",
+        "label": "Legendary 제작사 공식 2021년작 소개",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "1b408f77c99236d6",
+    "mode": "idea",
+    "slot": 3,
+    "source": "ANIME|2024|Mayonaka Punch",
+    "sourceId": "anilist:174044",
+    "sourceCreator": "혼마 슈",
+    "target": "BOOK|1989|남아 있는 나날",
+    "targetId": "catalog:book:남아있는나날:series",
+    "targetCreator": "가즈오 이시구로",
+    "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈Mayonaka Punch〉 해석 단서: 시청자 수와 온라인 반응을 얻어야 성과가 생기는 활동에서 자신이 보여 주고 싶은 모습과 사람들이 보고 싶은 모습이 다르면 무엇을 선택할까?\n〈남아 있는 나날〉 해석 단서: 존경하는 주인을 충실히 섬겼다는 직업적 자부심이 그 주인의 행동에 대한 자신의 도덕적 판단을 대신할 수 있는가?",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "ANIME|2024|Mayonaka Punch",
+        "source": "https://www.crunchyroll.com/series/GEXH3W28K",
+        "label": "공식 출판사·배급사 작품 안내",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "BOOK|1989|남아 있는 나날",
+        "source": "https://www.penguinrandomhouse.com/books/85611/the-remains-of-the-day-by-kazuo-ishiguro-introduction-by-salman-rushdie/9780679731726/",
+        "label": "출판사 원작 소개",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "2149fd116e73eb8d",
+    "mode": "discovery",
+    "slot": 2,
+    "source": "FILM|2003|로스트 인 트랜슬레이션",
+    "sourceId": "tmdb:movie:153",
+    "sourceCreator": "소피아 코폴라",
+    "target": "BOOK|1950|고독한 군중",
+    "targetId": "catalog:book:고독한군중:series",
+    "targetCreator": "데이비드 리스먼",
+    "reason": "〈로스트 인 트랜슬레이션〉과 〈고독한 군중〉 사이의 새롭게 발견할 구체적인 지점은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "visibleLabel": "탐색 후보",
+    "sources": []
+  },
+  {
+    "id": "21c16f3c00f022e8",
+    "mode": "idea",
+    "slot": 1,
+    "source": "FILM|2006|칠드런 오브 맨",
+    "sourceId": "tmdb:movie:9693",
+    "sourceCreator": "알폰소 쿠아론",
+    "target": "FILM|2011|멜랑콜리아",
+    "targetId": "fallback:film:melancholia",
+    "targetCreator": "라스 폰 트리에",
+    "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈칠드런 오브 맨〉 해석 단서: 사회가 무너져 가는 상황에서 자신의 안전보다 다른 사람의 생존과 미래를 우선할 수 있는가?\n〈멜랑콜리아〉 해석 단서: 저스틴과 클레어는 피할 수 없는 위협을 정반대로 받아들인다. 통제할 수 없는 미래 앞에서 행동의 의미는 불안을 줄이는 데 있는가, 현실을 받아들이는 데 있는가?",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "FILM|2006|칠드런 오브 맨",
+        "source": "https://www.universalpicturesathome.com/movies/children-of-men",
+        "label": "Universal 공식 배급 소개",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "FILM|2011|멜랑콜리아",
+        "source": "https://zentropa.dk/melancholia/",
+        "label": "Zentropa 제작사 공식 소개",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "2684d782d6596cb8",
+    "mode": "deep",
+    "slot": 2,
+    "source": "ANIME|2024|Mayonaka Punch",
+    "sourceId": "anilist:174044",
+    "sourceCreator": "혼마 슈",
+    "target": "MANGA|1990|슬램덩크",
+    "targetId": "catalog:manga:슬램덩크:series",
+    "targetCreator": "이노우에 다케히코",
+    "reason": "연결 적합성은 미검증이에요. 기존 매체를 건너 잇는 구조 출처 조사에서 찾은 비교용 단서입니다.\n〈Mayonaka Punch〉 동영상 그룹에서 생방송 중 해고된 마사키는 초인적인 능력을 지닌 라이브와 힘을 합쳐 새 채널에 도전한다.\n〈슬램덩크〉 하나미치는 부상당한 주장 아카기의 대체 선수로 투입되어 경기장에서 강하게 존재감을 드러낸다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "ANIME|2024|Mayonaka Punch",
+        "source": "https://www.crunchyroll.com/series/GEXH3W28K",
+        "label": "공식 출판사·배급사 작품 안내",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "MANGA|1990|슬램덩크",
+        "source": "https://www.viz.com/manga-books/manga/slam-dunk-volume-5/product/1649",
+        "label": "VIZ 원작 만화 출판사 안내",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "305bb197e6abcbee",
+    "mode": "idea",
+    "slot": 3,
+    "source": "FILM|2006|칠드런 오브 맨",
+    "sourceId": "tmdb:movie:9693",
+    "sourceCreator": "알폰소 쿠아론",
+    "target": "FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+    "targetId": "catalog:film:에브리씽에브리웨어올앳원스:2022",
+    "targetCreator": "대니얼 콴·대니얼 샤이너트",
+    "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈칠드런 오브 맨〉 해석 단서: 사회가 무너져 가는 상황에서 자신의 안전보다 다른 사람의 생존과 미래를 우선할 수 있는가?\n〈에브리씽 에브리웨어 올 앳 원스〉 해석 단서: 무한한 가능성에 놓인 어머니는 눈앞의 세계를 구해야 한다. 더 많은 가능성을 쫓는 삶과 이미 맡은 책임을 지키는 삶은 어떻게 공존할까?",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "FILM|2006|칠드런 오브 맨",
+        "source": "https://www.universalpicturesathome.com/movies/children-of-men",
+        "label": "Universal 공식 배급 소개",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+        "source": "https://a24films.com/films/everything-everywhere-all-at-once",
+        "label": "A24 작품 소개",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "313c99b6d570543d",
+    "mode": "deep",
+    "slot": 1,
+    "source": "MANGA|2008|신부 이야기",
+    "sourceId": "catalog:undefined",
+    "sourceCreator": "모리 카오루",
+    "target": "BOOK|1948|설국",
+    "targetId": "catalog:book:설국:series",
+    "targetCreator": "가와바타 야스나리",
+    "reason": "〈신부 이야기〉과 〈설국〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "visibleLabel": "탐색 후보",
+    "sources": []
+  },
+  {
+    "id": "3303398e8ac8a7d1",
+    "mode": "story",
+    "slot": 1,
+    "source": "TV|2025|치하야후루: 메구리",
+    "sourceId": "tmdb:tv:284241",
+    "sourceCreator": "코이즈미 노리히로",
+    "target": "BOOK|1868|작은 아씨들",
+    "targetId": "catalog:book:작은아씨들:series",
+    "targetCreator": "루이자 메이 올컷",
+    "reason": "연결 적합성은 미검증이에요. 기존 사건 전개와 인물의 선택 출처 조사에서 찾은 비교용 단서입니다.\n〈치하야후루: 메구리〉 내신 점수 때문에 카루타부에 이름만 올렸던 메구리는 선배들의 은퇴 시합에 인원 보충으로 참가해 패배 후 우는 선배들을 본다. 선배가 떠나자 부는 폐부 위기에 놓인다.\n〈작은 아씨들〉 에이미는 조의 원고를 두고 다툼을 일으킨다. 창작을 소중히 여기는 조에게 자매 사이의 갈등은 단순한 말다툼 이상의 상처가 된다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "TV|2025|치하야후루: 메구리",
+        "source": "https://www.ntv.co.jp/chihayafuru-meguri/story/01.html",
+        "label": "닛폰TV 1화 줄거리",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1868|작은 아씨들",
+        "source": "https://www.gutenberg.org/cache/epub/514/pg514-images.html",
+        "label": "Project Gutenberg 원문",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "357a3b52236110cb",
+    "mode": "visual",
+    "slot": 1,
+    "source": "MANGA|1990|슬램덩크",
+    "sourceId": "anilist:30051",
+    "sourceCreator": "이노우에 다케히코",
+    "target": "BOOK|1919|데미안",
+    "targetId": "catalog:book:데미안:series",
+    "targetCreator": "헤르만 헤세",
+    "reason": "〈슬램덩크〉과 〈데미안〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "visibleLabel": "탐색 후보",
+    "sources": []
+  },
+  {
+    "id": "35a32a64dfd3ca21",
+    "mode": "story",
+    "slot": 3,
+    "source": "FILM|2019|타오르는 여인의 초상",
+    "sourceId": "tmdb:movie:531428",
+    "sourceCreator": "셀린 시아마",
+    "target": "ANIME|2023|장송의 프리렌",
+    "targetId": "tmdb:tv:209867",
+    "targetCreator": "사이토 케이이치로",
+    "reason": "연결 적합성은 미검증이에요. 기존 사건 전개와 인물의 선택 출처 조사에서 찾은 비교용 단서입니다.\n〈타오르는 여인의 초상〉 마리안이 결혼 초상화를 몰래 그리기 위해 엘로이즈를 관찰하다 두 사람 사이에 애정이 자라난다.\n〈장송의 프리렌〉 동료와 10년간의 모험을 마친 엘프 프리렌은 마법을 찾아 떠나고, 50년 뒤 약속을 지키려고 왕도로 돌아온다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "FILM|2019|타오르는 여인의 초상",
+        "source": "https://www.criterion.com/films/30469-portrait-of-a-lady-on-fire",
+        "label": "Criterion 배급 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2023|장송의 프리렌",
+        "source": "https://frieren-anime.jp/story/ep01/index.html",
+        "label": "공식 사이트 · 2023년 1기 1화 〈모험의 끝〉",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "44a80f40816b8d4e",
+    "mode": "mood",
+    "slot": 3,
+    "source": "MANGA|2008|신부 이야기",
+    "sourceId": "catalog:undefined",
+    "sourceCreator": "모리 카오루",
+    "target": "FILM|2019|기생충",
+    "targetId": "fallback:film:parasite",
+    "targetCreator": "봉준호",
+    "reason": "〈신부 이야기〉과 〈기생충〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "visibleLabel": "탐색 후보",
+    "sources": []
+  },
+  {
+    "id": "46e654f38e128e78",
+    "mode": "mood",
+    "slot": 2,
+    "source": "FILM|2006|칠드런 오브 맨",
+    "sourceId": "tmdb:movie:9693",
+    "sourceCreator": "알폰소 쿠아론",
+    "target": "BOOK|1954|파리대왕",
+    "targetId": "catalog:book:파리대왕:series",
+    "targetCreator": "윌리엄 골딩",
+    "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈칠드런 오브 맨〉 해석 단서: 새로운 세대가 태어나지 않는 상황에서 한 임신부의 안전을 확보해야 하는 일은 절박함을 느끼게 한다.\n〈파리대왕〉 해석 단서: 낮의 탐험과 아름다운 섬이라는 인상은 밤이 되면 알 수 없는 괴물에 대한 두려움으로 바뀐다. 놀이의 공간에 공포가 깃든다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "FILM|2006|칠드런 오브 맨",
+        "source": "https://www.universalpicturesathome.com/movies/children-of-men",
+        "label": "Universal 공식 배급 소개",
+        "facet": "mood",
+        "kind": "inference"
+      },
+      {
+        "edition": "BOOK|1954|파리대왕",
+        "source": "https://www.faber.co.uk/product/9780571191475-lord-of-the-flies/",
+        "label": "Faber 공식 원작 소개",
+        "facet": "mood",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "4a4bf0addf237cf5",
+    "mode": "mood",
+    "slot": 3,
+    "source": "FILM|2014|현기증 (2014년 영화)",
+    "sourceId": "wikipedia:1187820",
+    "sourceCreator": "이돈구",
+    "target": "ANIME|2013|진격의 거인",
+    "targetId": "catalog:anime:진격의거인:2013",
+    "targetCreator": "아라키 테츠로",
+    "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈현기증 (2014년 영화)〉 해석 단서: 돌이킬 수 없는 실수를 감춘 채 함께 살아가는 가족 사이에서 비극의 슬픔과 죄책감, 답답함이 겹친다.\n〈진격의 거인〉 해석 단서: 언제나 안전의 기준이던 벽이 상대의 크기를 가늠하는 자가 되는 순간, 안도감은 공포로 뒤집힌다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "FILM|2014|현기증 (2014년 영화)",
+        "source": "https://www.koreafilm.or.kr/movie/PM_006834",
+        "label": "한국영상자료원 특별 상영 소개",
+        "facet": "mood",
+        "kind": "inference"
+      },
+      {
+        "edition": "ANIME|2013|진격의 거인",
+        "source": "https://www.witstudio.co.jp/works/shingeki",
+        "label": "WIT STUDIO · 2013년 TV판 작품 기록",
+        "facet": "mood",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "4dff60f29b4bc2a8",
+    "mode": "visual",
+    "slot": 2,
+    "source": "FILM|2019|타오르는 여인의 초상",
+    "sourceId": "tmdb:movie:531428",
+    "sourceCreator": "셀린 시아마",
+    "target": "BOOK|1995|눈먼 자들의 도시",
+    "targetId": "catalog:book:눈먼자들의도시:series",
+    "targetCreator": "주제 사라마구",
+    "reason": "〈타오르는 여인의 초상〉과 〈눈먼 자들의 도시〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "visibleLabel": "탐색 후보",
+    "sources": []
+  },
+  {
+    "id": "536b2cc57acd0dd3",
+    "mode": "discovery",
+    "slot": 3,
+    "source": "BOOK|1965|듄",
+    "sourceId": "openlibrary:/works/OL893414W",
+    "sourceCreator": "프랭크 허버트",
+    "target": "MANGA|1954|불새",
+    "targetId": "catalog:manga:불새:series",
+    "targetCreator": "데즈카 오사무",
+    "reason": "연결 적합성은 미검증이에요. 기존 새롭게 발견할 구체적인 지점 출처 조사에서 찾은 비교용 단서입니다.\n〈듄〉 폴 아트레이데스의 가문은 귀한 자원인 스파이스가 생산되는 혹독한 사막 행성을 통치하게 된다. 자원의 가치로 인해 가문의 정치적 역할과 생존이 연결된다.\n〈불새〉 이자나기와 이자나미는 불새의 피로 오랜 수명을 얻어 새 세계를 찾아가고, 여왕 히미코는 불새를 잡도록 지시한다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "BOOK|1965|듄",
+        "source": "https://www.penguinrandomhouse.com/books/352036/dune-movie-tie-in-by-frank-herbert/9780593099322/",
+        "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "MANGA|1954|불새",
+        "source": "https://tezukaosamu.net/en/manga/402.html",
+        "label": "공식 출판사·배급사·제작사 작품 안내",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "54f1e02125848cb1",
+    "mode": "mood",
+    "slot": 1,
+    "source": "TV|2025|치하야후루: 메구리",
+    "sourceId": "tmdb:tv:284241",
+    "sourceCreator": "코이즈미 노리히로",
+    "target": "MANGA|1990|슬램덩크",
+    "targetId": "catalog:manga:슬램덩크:series",
+    "targetCreator": "이노우에 다케히코",
+    "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈치하야후루: 메구리〉 해석 단서: 시간 효율을 중시하던 메구리가 패배한 선배들이 주저앉아 우는 모습을 이해하려 하면서 처음으로 열정을 갈망하는 마음이 드러난다.\n〈슬램덩크〉 해석 단서: 아직 미숙한 하나미치가 교체 선수로 경기장에 들어와 존재감을 발휘할 때의 짜릿한 활기가 있다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "TV|2025|치하야후루: 메구리",
+        "source": "https://www.ntv.co.jp/chihayafuru-meguri/story/01.html",
+        "label": "닛폰TV 1화 줄거리",
+        "facet": "mood",
+        "kind": "inference"
+      },
+      {
+        "edition": "MANGA|1990|슬램덩크",
+        "source": "https://www.viz.com/manga-books/manga/slam-dunk-volume-5/product/1649",
+        "label": "VIZ 원작 만화 출판사 안내",
+        "facet": "mood",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "5934c6ecc47ceffa",
+    "mode": "visual",
+    "slot": 1,
+    "source": "ANIME|2005|충사",
+    "sourceId": "catalog:anime:충사:2005",
+    "sourceCreator": "나가하마 히로시",
+    "target": "BOOK|1969|어둠의 왼손",
+    "targetId": "catalog:book:어둠의왼손:series",
+    "targetCreator": "어슐러 K. 르 귄",
+    "reason": "〈충사〉과 〈어둠의 왼손〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "visibleLabel": "탐색 후보",
+    "sources": []
+  },
+  {
+    "id": "5d229bd95054ac84",
+    "mode": "discovery",
+    "slot": 2,
+    "source": "BOOK|1965|듄",
+    "sourceId": "openlibrary:/works/OL893414W",
+    "sourceCreator": "프랭크 허버트",
+    "target": "FILM|2014|인터스텔라",
+    "targetId": "catalog:film:인터스텔라:2014",
+    "targetCreator": "크리스토퍼 놀런",
+    "reason": "〈듄〉과 〈인터스텔라〉 사이의 새롭게 발견할 구체적인 지점은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "visibleLabel": "탐색 후보",
+    "sources": []
+  },
+  {
+    "id": "60cb517c9e21d386",
+    "mode": "deep",
+    "slot": 3,
+    "source": "ANIME|2024|Mayonaka Punch",
+    "sourceId": "anilist:174044",
+    "sourceCreator": "혼마 슈",
+    "target": "TV|2019|더 폴리티션",
+    "targetId": "wikidata:Q47814191",
+    "targetCreator": "라이언 머피·브래드 팰척·이언 브레넌",
+    "reason": "성과에 필요한 대중의 반응이 협력자를 선택하는 기준이 되는 구조다. 마사키는 채널을 다시 만들 파트너를 얻고 페이턴은 유권자에게 보일 자기 이미지에 맞는 파트너를 찾는다.\n〈Mayonaka Punch〉 생방송 중 해고된 마사키는 초인적인 능력을 지닌 라이브와 새 채널에 도전한다.\n〈더 폴리티션〉 페이턴은 선거 경쟁자가 등장하자 자신을 더 진실해 보이게 할 러닝메이트를 찾아 나선다.",
+    "visibleLabel": "양쪽 근거 확인",
+    "sources": [
+      {
+        "edition": "ANIME|2024|Mayonaka Punch",
+        "source": "https://www.crunchyroll.com/series/GEXH3W28K",
+        "label": "공식 출판사·배급사 작품 안내",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2024|Mayonaka Punch",
+        "source": "https://www.crunchyroll.com/series/GEXH3W28K",
+        "label": "공식 출판사·배급사 작품 안내",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "TV|2019|더 폴리티션",
+        "source": "https://www.netflix.com/kr-en/title/80241248",
+        "label": "Netflix 시즌 1 회차 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "TV|2019|더 폴리티션",
+        "source": "https://www.netflix.com/kr-en/title/80241248",
+        "label": "Netflix 시즌 1 회차 소개",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "61f68fea7fd802d0",
+    "mode": "deep",
+    "slot": 3,
+    "source": "FILM|2003|로스트 인 트랜슬레이션",
+    "sourceId": "tmdb:movie:153",
+    "sourceCreator": "소피아 코폴라",
+    "target": "ANIME|1998|카우보이 비밥",
+    "targetId": "catalog:anime:카우보이비밥:1998",
+    "targetCreator": "와타나베 신이치로",
+    "reason": "연결 적합성은 미검증이에요. 기존 매체를 건너 잇는 구조 출처 조사에서 찾은 비교용 단서입니다.\n〈로스트 인 트랜슬레이션〉 위스키 광고 촬영차 도쿄에 온 배우 밥과 일에 몰두하는 남편을 따라온 샬럿은 잠들지 못해 호텔 바에서 만나 친구가 된다.\n〈카우보이 비밥〉 스파이크와 제트, 페이, 에드와 아인은 비밥호에서 팀을 이뤄 현상범을 추적하러 행성 사이를 여행한다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "FILM|2003|로스트 인 트랜슬레이션",
+        "source": "https://www.focusfeatures.com/lost_in_translation",
+        "label": "Focus Features 공식 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|1998|카우보이 비밥",
+        "source": "https://www.crunchyroll.com/series/GYVNXMVP6/cowboy-bebop",
+        "label": "공식 출판사·배급사·제작사 작품 안내",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "73ac9eb13bec0533",
+    "mode": "discovery",
+    "slot": 1,
+    "source": "BOOK|1965|듄",
+    "sourceId": "openlibrary:/works/OL893414W",
+    "sourceCreator": "프랭크 허버트",
+    "target": "ANIME|1988|건버스터",
+    "targetId": "fallback:anime:gunbuster",
+    "targetCreator": "안노 히데아키",
+    "reason": "연결 적합성은 미검증이에요. 기존 새롭게 발견할 구체적인 지점 출처 조사에서 찾은 비교용 단서입니다.\n〈듄〉 폴 아트레이데스의 가문은 귀한 자원인 스파이스가 생산되는 혹독한 사막 행성을 통치하게 된다. 자원의 가치로 인해 가문의 정치적 역할과 생존이 연결된다.\n〈건버스터〉 함대가 사라진 지 15년 뒤, 함장의 딸 노리코는 아버지가 갔던 우주로 나가려고 조종사 학교의 특훈을 받는다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "BOOK|1965|듄",
+        "source": "https://www.penguinrandomhouse.com/books/352036/dune-movie-tie-in-by-frank-herbert/9780593099322/",
+        "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|1988|건버스터",
+        "source": "https://www.bnfw.co.jp/eye/works/789/",
+        "label": "반다이 남코 필름웍스 · 1988년 OVA 소개",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "7665083410a0643a",
+    "mode": "mood",
+    "slot": 1,
+    "source": "FILM|2006|칠드런 오브 맨",
+    "sourceId": "tmdb:movie:9693",
+    "sourceCreator": "알폰소 쿠아론",
+    "target": "TV|2021|오징어 게임",
+    "targetId": "tmdb:tv:93405",
+    "targetCreator": "황동혁",
+    "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈칠드런 오브 맨〉 해석 단서: 새로운 세대가 태어나지 않는 상황에서 한 임신부의 안전을 확보해야 하는 일은 절박함을 느끼게 한다.\n〈오징어 게임〉 해석 단서: 어린이 놀이의 즐거움이 죽음의 위험으로 뒤집히며 안전했던 기억마저 섬뜩해진다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "FILM|2006|칠드런 오브 맨",
+        "source": "https://www.universalpicturesathome.com/movies/children-of-men",
+        "label": "Universal 공식 배급 소개",
+        "facet": "mood",
+        "kind": "inference"
+      },
+      {
+        "edition": "TV|2021|오징어 게임",
+        "source": "https://www.netflix.com/title/81040344",
+        "label": "Netflix 1시즌 회차 소개",
+        "facet": "mood",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "784f029b25c81d2e",
+    "mode": "discovery",
+    "slot": 3,
+    "source": "FILM|2003|로스트 인 트랜슬레이션",
+    "sourceId": "tmdb:movie:153",
+    "sourceCreator": "소피아 코폴라",
+    "target": "ANIME|2002|하이바네 연맹",
+    "targetId": "catalog:anime:하이바네연맹:2002",
+    "targetCreator": "토코로 토모카즈",
+    "reason": "연결 적합성은 미검증이에요. 기존 새롭게 발견할 구체적인 지점 출처 조사에서 찾은 비교용 단서입니다.\n〈로스트 인 트랜슬레이션〉 위스키 광고 촬영차 도쿄에 온 배우 밥과 일에 몰두하는 남편을 따라온 샬럿은 잠들지 못해 호텔 바에서 만나 친구가 된다.\n〈하이바네 연맹〉 꿈에서 깬 라카는 머리 위에 고리가 달린 소녀들의 환영을 받고, 벽으로 둘러싸인 글리에서 사는 법을 배운다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "FILM|2003|로스트 인 트랜슬레이션",
+        "source": "https://www.focusfeatures.com/lost_in_translation",
+        "label": "Focus Features 공식 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2002|하이바네 연맹",
+        "source": "https://fod.fujitv.co.jp/title/5310/?genre=anime&shelf=category_AN0027",
+        "label": "후지TV FOD · 2002년 TV판 작품 개요",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "79455e70fb1c97ff",
+    "mode": "visual",
+    "slot": 3,
+    "source": "MANGA|1990|슬램덩크",
+    "sourceId": "anilist:30051",
+    "sourceCreator": "이노우에 다케히코",
+    "target": "FILM|2014|인터스텔라",
+    "targetId": "catalog:film:인터스텔라:2014",
+    "targetCreator": "크리스토퍼 놀런",
+    "reason": "〈슬램덩크〉과 〈인터스텔라〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "visibleLabel": "탐색 후보",
+    "sources": []
+  },
+  {
+    "id": "82458cca70c447a0",
+    "mode": "mood",
+    "slot": 3,
+    "source": "FILM|2006|칠드런 오브 맨",
+    "sourceId": "tmdb:movie:9693",
+    "sourceCreator": "알폰소 쿠아론",
+    "target": "ANIME|2021|서니 보이",
+    "targetId": "catalog:anime:서니보이:2021",
+    "targetCreator": "나츠메 신고",
+    "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈칠드런 오브 맨〉 해석 단서: 새로운 세대가 태어나지 않는 상황에서 한 임신부의 안전을 확보해야 하는 일은 절박함을 느끼게 한다.\n〈서니 보이〉 해석 단서: 일상의 학교가 낯선 차원으로 사라져 버리는 상황은 익숙한 소속을 잃고 다음 선택을 두려워하는 감정을 불러온다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "FILM|2006|칠드런 오브 맨",
+        "source": "https://www.universalpicturesathome.com/movies/children-of-men",
+        "label": "Universal 공식 배급 소개",
+        "facet": "mood",
+        "kind": "inference"
+      },
+      {
+        "edition": "ANIME|2021|서니 보이",
+        "source": "https://www.crunchyroll.com/series/G4PH0WZDD/sonny-boy",
+        "label": "공식 출판사·배급사·제작사 작품 안내",
+        "facet": "mood",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "86f9fb2af7235ce0",
+    "mode": "visual",
+    "slot": 1,
+    "source": "FILM|2019|타오르는 여인의 초상",
+    "sourceId": "tmdb:movie:531428",
+    "sourceCreator": "셀린 시아마",
+    "target": "BOOK|1868|작은 아씨들",
+    "targetId": "catalog:book:작은아씨들:series",
+    "targetCreator": "루이자 메이 올컷",
+    "reason": "〈타오르는 여인의 초상〉과 〈작은 아씨들〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "visibleLabel": "탐색 후보",
+    "sources": []
+  },
+  {
+    "id": "8d1258960db3f989",
+    "mode": "mood",
+    "slot": 2,
+    "source": "MANGA|2008|신부 이야기",
+    "sourceId": "catalog:undefined",
+    "sourceCreator": "모리 카오루",
+    "target": "BOOK|2021|클라라와 태양",
+    "targetId": "fallback:book:klara-and-the-sun",
+    "targetCreator": "가즈오 이시구로",
+    "reason": "〈신부 이야기〉과 〈클라라와 태양〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "visibleLabel": "탐색 후보",
+    "sources": []
+  },
+  {
+    "id": "9a79645d1f26e0ad",
+    "mode": "discovery",
+    "slot": 1,
+    "source": "ANIME|2005|충사",
+    "sourceId": "catalog:anime:충사:2005",
+    "sourceCreator": "나가하마 히로시",
+    "target": "MANGA|2003|플루토",
+    "targetId": "catalog:manga:플루토:series",
+    "targetCreator": "우라사와 나오키",
+    "reason": "연결 적합성은 미검증이에요. 기존 새롭게 발견할 구체적인 지점 출처 조사에서 찾은 비교용 단서입니다.\n〈충사〉 해석 단서: 누군가의 손에서 그려져 나왔다는 사실이 그 생명을 그린 사람의 소유로 만들까?\n〈플루토〉 해석 단서: 사회적 의무를 수행하는 로봇이 생명의 위협을 겪는다면 인간과 동일하게 보호받을 존재로 보아야 하지 않을까?",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "ANIME|2005|충사",
+        "source": "https://www.marv.jp/special/mushishi/www/story/01.html",
+        "label": "마블러스 · 2005년 TV판 1화 〈녹색의 자리〉",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "MANGA|2003|플루토",
+        "source": "https://www.viz.com/pluto-urasawa-x-tezuka",
+        "label": "VIZ 원작 만화 출판사 안내",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "a3b158ebfe38d30f",
+    "mode": "idea",
+    "slot": 1,
+    "source": "BOOK|1965|듄",
+    "sourceId": "openlibrary:/works/OL893414W",
+    "sourceCreator": "프랭크 허버트",
+    "target": "FILM|1968|2001 스페이스 오디세이",
+    "targetId": "fallback:film:2001",
+    "targetCreator": "스탠리 큐브릭",
+    "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈듄〉 해석 단서: 한 행성에서만 얻을 수 있는 희귀 자원을 여러 권력이 차지하려 할 때 그곳의 주민과 환경, 외부 통치자의 이해관계를 어떻게 조율해야 할까?\n〈2001 스페이스 오디세이〉 해석 단서: 우주를 개척하는 인간이 자신이 만든 기계와 갈등을 겪는다. 기술적 진보가 인간의 판단과 통제를 넘어설 때 발전의 목적은 무엇인가?",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "BOOK|1965|듄",
+        "source": "https://www.penguinrandomhouse.com/books/352036/dune-movie-tie-in-by-frank-herbert/9780593099322/",
+        "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "FILM|1968|2001 스페이스 오디세이",
+        "source": "https://app.powster.com/warnerbros/2001-a-space-odyssey/us/synopsis/",
+        "label": "Warner Bros 재개봉 공식 소개",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "a81342f0057b30f2",
+    "mode": "story",
+    "slot": 2,
+    "source": "MANGA|1990|슬램덩크",
+    "sourceId": "anilist:30051",
+    "sourceCreator": "이노우에 다케히코",
+    "target": "FILM|2016|문라이트",
+    "targetId": "catalog:film:문라이트:2016",
+    "targetCreator": "배리 젱킨스",
+    "reason": "연결 적합성은 미검증이에요. 기존 사건 전개와 인물의 선택 출처 조사에서 찾은 비교용 단서입니다.\n〈슬램덩크〉 하나미치는 부상당한 주장 아카기의 대체 선수로 투입되어 경기장에서 강하게 존재감을 드러낸다.\n〈문라이트〉 샤이론은 마이애미에서 성장하면서 주변 사람들의 친절과 사랑을 통해 성인으로 자라난다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "MANGA|1990|슬램덩크",
+        "source": "https://www.viz.com/manga-books/manga/slam-dunk-volume-5/product/1649",
+        "label": "VIZ 원작 만화 출판사 안내",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2016|문라이트",
+        "source": "https://a24films.com/films/moonlight",
+        "label": "A24 배급 소개",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "a949f5102113120e",
+    "mode": "mood",
+    "slot": 2,
+    "source": "FILM|2014|현기증 (2014년 영화)",
+    "sourceId": "wikipedia:1187820",
+    "sourceCreator": "이돈구",
+    "target": "BOOK|1915|변신",
+    "targetId": "catalog:book:변신:series",
+    "targetCreator": "프란츠 카프카",
+    "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈현기증 (2014년 영화)〉 해석 단서: 돌이킬 수 없는 실수를 감춘 채 함께 살아가는 가족 사이에서 비극의 슬픔과 죄책감, 답답함이 겹친다.\n〈변신〉 해석 단서: 가구와 창문이 그대로 있는 방에서 그레고르의 몸만 낯설게 바뀌어 있다. 너무 익숙한 장소에서 자기 몸을 이해할 수 없는 불안이 생긴다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "FILM|2014|현기증 (2014년 영화)",
+        "source": "https://www.koreafilm.or.kr/movie/PM_006834",
+        "label": "한국영상자료원 특별 상영 소개",
+        "facet": "mood",
+        "kind": "inference"
+      },
+      {
+        "edition": "BOOK|1915|변신",
+        "source": "https://www.gutenberg.org/cache/epub/5200/pg5200-images.html",
+        "label": "Project Gutenberg 원문",
+        "facet": "mood",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "aace15eb86e85d5b",
+    "mode": "idea",
+    "slot": 2,
+    "source": "BOOK|1965|듄",
+    "sourceId": "openlibrary:/works/OL893414W",
+    "sourceCreator": "프랭크 허버트",
+    "target": "ANIME|2005|충사",
+    "targetId": "catalog:anime:충사:2005",
+    "targetCreator": "나가하마 히로시",
+    "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈듄〉 해석 단서: 한 행성에서만 얻을 수 있는 희귀 자원을 여러 권력이 차지하려 할 때 그곳의 주민과 환경, 외부 통치자의 이해관계를 어떻게 조율해야 할까?\n〈충사〉 해석 단서: 누군가의 손에서 그려져 나왔다는 사실이 그 생명을 그린 사람의 소유로 만들까?",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "BOOK|1965|듄",
+        "source": "https://www.penguinrandomhouse.com/books/352036/dune-movie-tie-in-by-frank-herbert/9780593099322/",
+        "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "ANIME|2005|충사",
+        "source": "https://www.marv.jp/special/mushishi/www/story/01.html",
+        "label": "마블러스 · 2005년 TV판 1화 〈녹색의 자리〉",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "ab6a526f470db44d",
+    "mode": "mood",
+    "slot": 3,
+    "source": "TV|2025|치하야후루: 메구리",
+    "sourceId": "tmdb:tv:284241",
+    "sourceCreator": "코이즈미 노리히로",
+    "target": "ANIME|1997|소녀혁명 우테나",
+    "targetId": "catalog:anime:소녀혁명우테나:1997",
+    "targetCreator": "이쿠하라 쿠니히코",
+    "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈치하야후루: 메구리〉 해석 단서: 시간 효율을 중시하던 메구리가 패배한 선배들이 주저앉아 우는 모습을 이해하려 하면서 처음으로 열정을 갈망하는 마음이 드러난다.\n〈소녀혁명 우테나〉 해석 단서: 우테나에게 용기를 주던 왕자의 표식이 결투자들의 손에도 보인다. 반가워야 할 상징이 낯설어진다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "TV|2025|치하야후루: 메구리",
+        "source": "https://www.ntv.co.jp/chihayafuru-meguri/story/01.html",
+        "label": "닛폰TV 1화 줄거리",
+        "facet": "mood",
+        "kind": "inference"
+      },
+      {
+        "edition": "ANIME|1997|소녀혁명 우테나",
+        "source": "https://www.youtube.com/watch?v=bYIeiV6LDs0",
+        "label": "KING AMUSEMENT CREATIVE · 1997년 TV판 1화 공식 공개·본문 소개",
+        "facet": "mood",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "acb9e8500c418ae3",
+    "mode": "deep",
+    "slot": 3,
+    "source": "MANGA|2008|신부 이야기",
+    "sourceId": "catalog:undefined",
+    "sourceCreator": "모리 카오루",
+    "target": "ANIME|2002|하이바네 연맹",
+    "targetId": "catalog:anime:하이바네연맹:2002",
+    "targetCreator": "토코로 토모카즈",
+    "reason": "〈신부 이야기〉과 〈하이바네 연맹〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "visibleLabel": "탐색 후보",
+    "sources": []
+  },
+  {
+    "id": "ad9642ca6ed75359",
+    "mode": "story",
+    "slot": 2,
+    "source": "TV|2025|치하야후루: 메구리",
+    "sourceId": "tmdb:tv:284241",
+    "sourceCreator": "코이즈미 노리히로",
+    "target": "FILM|2014|인터스텔라",
+    "targetId": "catalog:film:인터스텔라:2014",
+    "targetCreator": "크리스토퍼 놀런",
+    "reason": "〈치하야후루: 메구리〉과 〈인터스텔라〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "visibleLabel": "탐색 후보",
+    "sources": []
+  },
+  {
+    "id": "b3de62e8acaf5324",
+    "mode": "deep",
+    "slot": 2,
+    "source": "MANGA|2008|신부 이야기",
+    "sourceId": "catalog:undefined",
+    "sourceCreator": "모리 카오루",
+    "target": "FILM|2004|이터널 선샤인",
+    "targetId": "fallback:film:eternal-sunshine",
+    "targetCreator": "미셸 공드리",
+    "reason": "〈신부 이야기〉과 〈이터널 선샤인〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "visibleLabel": "탐색 후보",
+    "sources": []
+  },
+  {
+    "id": "b5f792db7f0c51f9",
+    "mode": "idea",
+    "slot": 2,
+    "source": "ANIME|2024|Mayonaka Punch",
+    "sourceId": "anilist:174044",
+    "sourceCreator": "혼마 슈",
+    "target": "BOOK|1919|데미안",
+    "targetId": "catalog:book:데미안:series",
+    "targetCreator": "헤르만 헤세",
+    "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈Mayonaka Punch〉 해석 단서: 시청자 수와 온라인 반응을 얻어야 성과가 생기는 활동에서 자신이 보여 주고 싶은 모습과 사람들이 보고 싶은 모습이 다르면 무엇을 선택할까?\n〈데미안〉 해석 단서: 자라면서 배운 선과 악의 기준이 자신의 경험과 충돌할 때, 어른의 판단을 따르는 일과 자기 방식으로 생각하는 일은 어떻게 함께 이루어질까?",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "ANIME|2024|Mayonaka Punch",
+        "source": "https://www.crunchyroll.com/series/GEXH3W28K",
+        "label": "공식 출판사·배급사 작품 안내",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "BOOK|1919|데미안",
+        "source": "https://www.penguinrandomhouse.com/books/299804/demian-by-hermann-hesse-foreword-by-james-franco-introduction-by-ralph-freedman-translated-by-damion-searls/9780143106784/readers-guide/",
+        "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "bc6f9e4380443c39",
+    "mode": "visual",
+    "slot": 2,
+    "source": "ANIME|2005|충사",
+    "sourceId": "catalog:anime:충사:2005",
+    "sourceCreator": "나가하마 히로시",
+    "target": "MANGA|1988|기생수",
+    "targetId": "fallback:manga:parasite",
+    "targetCreator": "이와아키 히토시",
+    "reason": "연결 적합성은 미검증이에요. 기존 영상·작화·화면 구성 출처 조사에서 찾은 비교용 단서입니다.\n〈충사〉 첫 시리즈를 준비하며 제작진은 원작자가 실제로 찾던 계단식 논이 있는 산촌과 바닷가를 답사해 풍경의 참고로 삼았다.\n〈기생수〉 눈이 붙은 손이나 말을 하는 종양 같은 요괴 조형을 연상하며 신이치의 오른손에 다른 생명의 얼굴을 만들어 낸 만화적 신체 변형.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "ANIME|2005|충사",
+        "source": "https://www.mushishi-anime.com/special/03.html",
+        "label": "원작자 우루시바라 유키 기고 · 2005년 첫 애니메이션 취재에 관한 회고",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "MANGA|1988|기생수",
+        "source": "https://archive.kodansha.us/2016/11/02/creator-interview-hitoshi-iwaaki-parasyte/index.html",
+        "label": "코단샤 작가 인터뷰",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "c8d10f6c7a4a346c",
+    "mode": "idea",
+    "slot": 1,
+    "source": "ANIME|2024|Mayonaka Punch",
+    "sourceId": "anilist:174044",
+    "sourceCreator": "혼마 슈",
+    "target": "FILM|2016|문라이트",
+    "targetId": "catalog:film:문라이트:2016",
+    "targetCreator": "배리 젱킨스",
+    "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈Mayonaka Punch〉 해석 단서: 시청자 수와 온라인 반응을 얻어야 성과가 생기는 활동에서 자신이 보여 주고 싶은 모습과 사람들이 보고 싶은 모습이 다르면 무엇을 선택할까?\n〈문라이트〉 해석 단서: 성장하는 사람을 공동체가 정해 놓은 모습에 맞추기보다 스스로 정체성을 형성하도록 돕는다는 것은 무엇인가?",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "ANIME|2024|Mayonaka Punch",
+        "source": "https://www.crunchyroll.com/series/GEXH3W28K",
+        "label": "공식 출판사·배급사 작품 안내",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "FILM|2016|문라이트",
+        "source": "https://a24films.com/films/moonlight",
+        "label": "A24 배급 소개",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "cd1156c671105ddb",
+    "mode": "discovery",
+    "slot": 1,
+    "source": "FILM|2003|로스트 인 트랜슬레이션",
+    "sourceId": "tmdb:movie:153",
+    "sourceCreator": "소피아 코폴라",
+    "target": "BOOK|1989|남아 있는 나날",
+    "targetId": "catalog:book:남아있는나날:series",
+    "targetCreator": "가즈오 이시구로",
+    "reason": "연결 적합성은 미검증이에요. 기존 새롭게 발견할 구체적인 지점 출처 조사에서 찾은 비교용 단서입니다.\n〈로스트 인 트랜슬레이션〉 위스키 광고 촬영차 도쿄에 온 배우 밥과 일에 몰두하는 남편을 따라온 샬럿은 잠들지 못해 호텔 바에서 만나 친구가 된다.\n〈남아 있는 나날〉 집사 스티븐스는 달링턴 홀에서 일한 시간을 증명하고 싶어 자동차 여행 중 과거를 돌아본다. 그 과정에서 주인과 자신의 삶을 대하는 판단이 흔들린다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "FILM|2003|로스트 인 트랜슬레이션",
+        "source": "https://www.focusfeatures.com/lost_in_translation",
+        "label": "Focus Features 공식 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1989|남아 있는 나날",
+        "source": "https://www.penguinrandomhouse.com/books/85611/the-remains-of-the-day-by-kazuo-ishiguro-introduction-by-salman-rushdie/9780679731726/",
+        "label": "출판사 원작 소개",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "cd17d3544dcd4329",
+    "mode": "visual",
+    "slot": 3,
+    "source": "ANIME|2005|충사",
+    "sourceId": "catalog:anime:충사:2005",
+    "sourceCreator": "나가하마 히로시",
+    "target": "FILM|2006|판의 미로",
+    "targetId": "catalog:film:판의미로:2006",
+    "targetCreator": "기예르모 델 토로",
+    "reason": "연결 적합성은 미검증이에요. 기존 영상·작화·화면 구성 출처 조사에서 찾은 비교용 단서입니다.\n〈충사〉 첫 시리즈를 준비하며 제작진은 원작자가 실제로 찾던 계단식 논이 있는 산촌과 바닷가를 답사해 풍경의 참고로 삼았다.\n〈판의 미로〉 오필리아의 환상에는 짙은 진홍과 황금빛 호박색을 배치하고 다락방 등의 장면에서는 차가운 배경과 따뜻한 조명을 한 화면에 섞는다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "ANIME|2005|충사",
+        "source": "https://www.mushishi-anime.com/special/03.html",
+        "label": "원작자 우루시바라 유키 기고 · 2005년 첫 애니메이션 취재에 관한 회고",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2006|판의 미로",
+        "source": "https://theasc.com/post/historical-2/pans-labyrinth-cinematography-navarro/",
+        "label": "ASC 감독·촬영감독 제작 인터뷰",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "d01361b2932701ff",
+    "mode": "visual",
+    "slot": 2,
+    "source": "MANGA|1990|슬램덩크",
+    "sourceId": "anilist:30051",
+    "sourceCreator": "이노우에 다케히코",
+    "target": "ANIME|2016|모브 사이코 100",
+    "targetId": "catalog:anime:모브사이코100:2016",
+    "targetCreator": "타치카와 유즈루",
+    "reason": "연결 적합성은 미검증이에요. 기존 영상·작화·화면 구성 출처 조사에서 찾은 비교용 단서입니다.\n〈슬램덩크〉 선수의 움직임과 근육의 형태, 경기 중 흐르는 땀을 그려 코트에서 몸이 겪는 긴장과 운동감을 지면에 전달한다.\n〈모브 사이코 100〉 1기 엔딩은 레이겐의 평범한 아침을 유리판 위에 수채로 그렸다. 한 장면을 찍은 뒤 같은 판의 그림을 바꿔 다시 찍었다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "MANGA|1990|슬램덩크",
+        "source": "https://dictionary.sanseido-publ.co.jp/wordpress/wp-content/themes/dictionaryandbeyond/pdf/ssd16248.pdf#page=5",
+        "label": "산세이도 일본판 대영박물관 만화전 도록",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2016|모브 사이코 100",
+        "source": "https://animeanime.jp/article/2016/08/30/30246.html",
+        "label": "Anime! Anime! · 사토 미요의 1기 엔딩 작업 인터뷰",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "d195d3e82d8d6cb7",
+    "mode": "story",
+    "slot": 1,
+    "source": "FILM|2019|타오르는 여인의 초상",
+    "sourceId": "tmdb:movie:531428",
+    "sourceCreator": "셀린 시아마",
+    "target": "BOOK|1981|한밤의 아이들",
+    "targetId": "openlibrary:/works/OL457179W",
+    "targetCreator": "살만 루슈디",
+    "reason": "연결 적합성은 미검증이에요. 기존 사건 전개와 인물의 선택 출처 조사에서 찾은 비교용 단서입니다.\n〈타오르는 여인의 초상〉 마리안이 결혼 초상화를 몰래 그리기 위해 엘로이즈를 관찰하다 두 사람 사이에 애정이 자라난다.\n〈한밤의 아이들〉 해석 단서: 독립의 순간에 태어난 살림이 자신과 같은 시각에 태어난 아이들과 연결되면서 개인의 삶은 국가의 격변에 휘말린다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "FILM|2019|타오르는 여인의 초상",
+        "source": "https://www.criterion.com/films/30469-portrait-of-a-lady-on-fire",
+        "label": "Criterion 배급 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1981|한밤의 아이들",
+        "source": "https://www.penguinrandomhouse.com/books/158932/midnights-children-by-salman-rushdie/9780307744111/",
+        "label": "PRH 원작 소개",
+        "facet": "story",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "d3eb498193f5e21d",
+    "mode": "story",
+    "slot": 3,
+    "source": "TV|2025|치하야후루: 메구리",
+    "sourceId": "tmdb:tv:284241",
+    "sourceCreator": "코이즈미 노리히로",
+    "target": "MANGA|1998|배가본드",
+    "targetId": "catalog:manga:배가본드:series",
+    "targetCreator": "이노우에 다케히코",
+    "reason": "연결 적합성은 미검증이에요. 기존 사건 전개와 인물의 선택 출처 조사에서 찾은 비교용 단서입니다.\n〈치하야후루: 메구리〉 내신 점수 때문에 카루타부에 이름만 올렸던 메구리는 선배들의 은퇴 시합에 인원 보충으로 참가해 패배 후 우는 선배들을 본다. 선배가 떠나자 부는 폐부 위기에 놓인다.\n〈배가본드〉 다케조는 전쟁에서 패한 뒤 고향에서도 사냥당하는 처지가 되고 승려와 친구의 도움을 받아 다른 삶의 길을 모색한다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "TV|2025|치하야후루: 메구리",
+        "source": "https://www.ntv.co.jp/chihayafuru-meguri/story/01.html",
+        "label": "닛폰TV 1화 줄거리",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "MANGA|1998|배가본드",
+        "source": "https://www.viz.com/manga-books/manga/vagabond-vizbig-edition-volume-1-0/product/1507",
+        "label": "VIZ 원작 만화 출판사 안내",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "dc18957a317a7c88",
+    "mode": "story",
+    "slot": 2,
+    "source": "FILM|2019|타오르는 여인의 초상",
+    "sourceId": "tmdb:movie:531428",
+    "sourceCreator": "셀린 시아마",
+    "target": "MANGA|1954|불새",
+    "targetId": "catalog:manga:불새:series",
+    "targetCreator": "데즈카 오사무",
+    "reason": "연결 적합성은 미검증이에요. 기존 사건 전개와 인물의 선택 출처 조사에서 찾은 비교용 단서입니다.\n〈타오르는 여인의 초상〉 마리안이 결혼 초상화를 몰래 그리기 위해 엘로이즈를 관찰하다 두 사람 사이에 애정이 자라난다.\n〈불새〉 이자나기와 이자나미는 불새의 피로 오랜 수명을 얻어 새 세계를 찾아가고, 여왕 히미코는 불새를 잡도록 지시한다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "FILM|2019|타오르는 여인의 초상",
+        "source": "https://www.criterion.com/films/30469-portrait-of-a-lady-on-fire",
+        "label": "Criterion 배급 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "MANGA|1954|불새",
+        "source": "https://tezukaosamu.net/en/manga/402.html",
+        "label": "공식 출판사·배급사·제작사 작품 안내",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "ddd2d1cd7a0d6fa1",
+    "mode": "mood",
+    "slot": 1,
+    "source": "MANGA|2008|신부 이야기",
+    "sourceId": "catalog:undefined",
+    "sourceCreator": "모리 카오루",
+    "target": "FILM|2003|로스트 인 트랜슬레이션",
+    "targetId": "tmdb:movie:153",
+    "targetCreator": "소피아 코폴라",
+    "reason": "〈신부 이야기〉과 〈로스트 인 트랜슬레이션〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "visibleLabel": "탐색 후보",
+    "sources": []
+  },
+  {
+    "id": "de8646a6df475758",
+    "mode": "story",
+    "slot": 2,
+    "source": "FILM|2014|현기증 (2014년 영화)",
+    "sourceId": "wikipedia:1187820",
+    "sourceCreator": "이돈구",
+    "target": "BOOK|1847|제인 에어",
+    "targetId": "catalog:book:제인에어:series",
+    "targetCreator": "샬럿 브론테",
+    "reason": "연결 적합성은 미검증이에요. 기존 사건 전개와 인물의 선택 출처 조사에서 찾은 비교용 단서입니다.\n〈현기증 (2014년 영화)〉 순임이 자신의 실수로 생긴 비극을 감추자 가족들은 서로에게 분노하고 자신의 고통으로 인해 다른 가족을 돌보지 못한다.\n〈제인 에어〉 제인은 손필드의 가정교사로 지내면서 로체스터와 가까워진다. 그 관계는 사랑과 자신의 독립적 판단을 함께 지킬 수 있는지 시험한다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "FILM|2014|현기증 (2014년 영화)",
+        "source": "https://www.koreafilm.or.kr/movie/PM_006834",
+        "label": "한국영상자료원 특별 상영 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1847|제인 에어",
+        "source": "https://www.gutenberg.org/cache/epub/1260/pg1260-images.html",
+        "label": "Project Gutenberg 원문",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "e0ccb3683c05a2a7",
+    "mode": "mood",
+    "slot": 2,
+    "source": "TV|2025|치하야후루: 메구리",
+    "sourceId": "tmdb:tv:284241",
+    "sourceCreator": "코이즈미 노리히로",
+    "target": "BOOK|1952|노인과 바다",
+    "targetId": "catalog:book:노인과바다:series",
+    "targetCreator": "어니스트 헤밍웨이",
+    "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈치하야후루: 메구리〉 해석 단서: 시간 효율을 중시하던 메구리가 패배한 선배들이 주저앉아 우는 모습을 이해하려 하면서 처음으로 열정을 갈망하는 마음이 드러난다.\n〈노인과 바다〉 해석 단서: 물고기를 잡지 못한 채 빈 배로 돌아오는 노인과 여전히 그를 돕는 소년의 모습에서는 외로움과 작지만 따뜻한 신뢰가 느껴진다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "TV|2025|치하야후루: 메구리",
+        "source": "https://www.ntv.co.jp/chihayafuru-meguri/story/01.html",
+        "label": "닛폰TV 1화 줄거리",
+        "facet": "mood",
+        "kind": "inference"
+      },
+      {
+        "edition": "BOOK|1952|노인과 바다",
+        "source": "https://www.simonandschuster.com/books/Old-Man-and-the-Sea/Ernest-Hemingway/9780684801223",
+        "label": "Simon & Schuster 원작 소개와 발췌",
+        "facet": "mood",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "e73ae4e278304211",
+    "mode": "story",
+    "slot": 1,
+    "source": "MANGA|1990|슬램덩크",
+    "sourceId": "anilist:30051",
+    "sourceCreator": "이노우에 다케히코",
+    "target": "BOOK|1868|작은 아씨들",
+    "targetId": "catalog:book:작은아씨들:series",
+    "targetCreator": "루이자 메이 올컷",
+    "reason": "연결 적합성은 미검증이에요. 기존 사건 전개와 인물의 선택 출처 조사에서 찾은 비교용 단서입니다.\n〈슬램덩크〉 하나미치는 부상당한 주장 아카기의 대체 선수로 투입되어 경기장에서 강하게 존재감을 드러낸다.\n〈작은 아씨들〉 에이미는 조의 원고를 두고 다툼을 일으킨다. 창작을 소중히 여기는 조에게 자매 사이의 갈등은 단순한 말다툼 이상의 상처가 된다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "MANGA|1990|슬램덩크",
+        "source": "https://www.viz.com/manga-books/manga/slam-dunk-volume-5/product/1649",
+        "label": "VIZ 원작 만화 출판사 안내",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1868|작은 아씨들",
+        "source": "https://www.gutenberg.org/cache/epub/514/pg514-images.html",
+        "label": "Project Gutenberg 원문",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "eba6d170a8836f96",
+    "mode": "story",
+    "slot": 1,
+    "source": "FILM|2014|현기증 (2014년 영화)",
+    "sourceId": "wikipedia:1187820",
+    "sourceCreator": "이돈구",
+    "target": "BOOK|1987|빌러비드",
+    "targetId": "catalog:book:빌러비드:series",
+    "targetCreator": "토니 모리슨",
+    "reason": "연결 적합성은 미검증이에요. 기존 사건 전개와 인물의 선택 출처 조사에서 찾은 비교용 단서입니다.\n〈현기증 (2014년 영화)〉 순임이 자신의 실수로 생긴 비극을 감추자 가족들은 서로에게 분노하고 자신의 고통으로 인해 다른 가족을 돌보지 못한다.\n〈빌러비드〉 세서는 과거의 노예 생활을 떠올리게 하는 낯선 젊은 여성 빌러비드와 마주한다. 어렵게 이어 오던 현재의 가족 생활과 오래된 기억이 충돌한다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "FILM|2014|현기증 (2014년 영화)",
+        "source": "https://www.koreafilm.or.kr/movie/PM_006834",
+        "label": "한국영상자료원 특별 상영 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1987|빌러비드",
+        "source": "https://www.penguinrandomhouse.com/books/117647/beloved-by-toni-morrison/readers-guide",
+        "label": "출판사 독서 가이드",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "ebd296d6c32ac169",
+    "mode": "deep",
+    "slot": 1,
+    "source": "FILM|2003|로스트 인 트랜슬레이션",
+    "sourceId": "tmdb:movie:153",
+    "sourceCreator": "소피아 코폴라",
+    "target": "BOOK|1948|설국",
+    "targetId": "catalog:book:설국:series",
+    "targetCreator": "가와바타 야스나리",
+    "reason": "일시적 체류에서 생긴 친밀함은 관계의 지속을 보장하지 않는다. 밥과 샬럿은 둘 다 방문자이고 시마무라의 방문지는 고마코에게 삶의 터전이다.\n〈로스트 인 트랜슬레이션〉 밥과 샬럿은 각자의 이유로 온 도쿄에서 잠들지 못해 호텔 바에서 만나 친구가 된다.\n〈설국〉 부유한 시마무라는 눈 덮인 온천 마을에서 고마코를 만나 서로 다른 생활 조건 속 가까움과 거리를 함께 겪는다.",
+    "visibleLabel": "양쪽 근거 확인",
+    "sources": [
+      {
+        "edition": "FILM|2003|로스트 인 트랜슬레이션",
+        "source": "https://www.focusfeatures.com/lost_in_translation",
+        "label": "Focus Features 공식 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2003|로스트 인 트랜슬레이션",
+        "source": "https://www.focusfeatures.com/lost_in_translation",
+        "label": "Focus Features 공식 소개",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "BOOK|1948|설국",
+        "source": "https://www.penguinrandomhouse.com/books/90459/snow-country-by-yasunari-kawabata/",
+        "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1948|설국",
+        "source": "https://www.penguinrandomhouse.com/books/90459/snow-country-by-yasunari-kawabata/",
+        "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "ecea1aacb15ada1c",
+    "mode": "idea",
+    "slot": 2,
+    "source": "FILM|2006|칠드런 오브 맨",
+    "sourceId": "tmdb:movie:9693",
+    "sourceCreator": "알폰소 쿠아론",
+    "target": "FILM|2014|인터스텔라",
+    "targetId": "catalog:film:인터스텔라:2014",
+    "targetCreator": "크리스토퍼 놀런",
+    "reason": "〈칠드런 오브 맨〉과 〈인터스텔라〉 사이의 가치와 질문은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "visibleLabel": "탐색 후보",
+    "sources": []
+  },
+  {
+    "id": "ed07a09e14db3099",
+    "mode": "mood",
+    "slot": 1,
+    "source": "FILM|2014|현기증 (2014년 영화)",
+    "sourceId": "wikipedia:1187820",
+    "sourceCreator": "이돈구",
+    "target": "MANGA|2000|NANA",
+    "targetId": "catalog:manga:nana:series",
+    "targetCreator": "야자와 아이",
+    "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈현기증 (2014년 영화)〉 해석 단서: 돌이킬 수 없는 실수를 감춘 채 함께 살아가는 가족 사이에서 비극의 슬픔과 죄책감, 답답함이 겹친다.\n〈NANA〉 해석 단서: 낯선 도시로 나아가는 두 친구의 서로 다른 바람에서 청춘의 희망과 소속되고 싶은 애정이 나타난다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "FILM|2014|현기증 (2014년 영화)",
+        "source": "https://www.koreafilm.or.kr/movie/PM_006834",
+        "label": "한국영상자료원 특별 상영 소개",
+        "facet": "mood",
+        "kind": "inference"
+      },
+      {
+        "edition": "MANGA|2000|NANA",
+        "source": "https://www.viz.com/nana",
+        "label": "공식 출판사·배급사·제작사 작품 안내",
+        "facet": "mood",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "ed98054805f2e735",
+    "mode": "deep",
+    "slot": 2,
+    "source": "FILM|2003|로스트 인 트랜슬레이션",
+    "sourceId": "tmdb:movie:153",
+    "sourceCreator": "소피아 코폴라",
+    "target": "BOOK|1987|노르웨이의 숲",
+    "targetId": "catalog:book:노르웨이의숲:series",
+    "targetCreator": "무라카미 하루키",
+    "reason": "연결 적합성은 미검증이에요. 기존 매체를 건너 잇는 구조 출처 조사에서 찾은 비교용 단서입니다.\n〈로스트 인 트랜슬레이션〉 위스키 광고 촬영차 도쿄에 온 배우 밥과 일에 몰두하는 남편을 따라온 샬럿은 잠들지 못해 호텔 바에서 만나 친구가 된다.\n〈노르웨이의 숲〉 와타나베는 친구를 잃은 경험을 나오코와 공유하면서 그와 가까워진다. 한편 미도리와의 만남은 과거에 얽힌 마음과 현재의 관계 사이에서 새로운 고민을 가져온다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "FILM|2003|로스트 인 트랜슬레이션",
+        "source": "https://www.focusfeatures.com/lost_in_translation",
+        "label": "Focus Features 공식 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1987|노르웨이의 숲",
+        "source": "https://www.penguinrandomhouse.com/books/118720/norwegian-wood-by-haruki-murakami/9780804166652/readers-guide/",
+        "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "f057e6c3acaf7c37",
+    "mode": "visual",
+    "slot": 3,
+    "source": "FILM|2019|타오르는 여인의 초상",
+    "sourceId": "tmdb:movie:531428",
+    "sourceCreator": "셀린 시아마",
+    "target": "ANIME|1997|퍼펙트 블루",
+    "targetId": "fallback:anime:perfect-blue",
+    "targetCreator": "콘 사토시",
+    "reason": "연결 적합성은 미검증이에요. 기존 영상·작화·화면 구성 출처 조사에서 찾은 비교용 단서입니다.\n〈타오르는 여인의 초상〉 마리안이 그리는 그림을 실제 화가 엘렌 델메르가 제작해 영화 속 회화 작품으로 사용했다.\n〈퍼펙트 블루〉 극중 드라마 속 역할과 미마의 현실, 환상·사이버 공간을 서로 뒤섞는 극중극 구성으로 두 층위의 경계를 흐린다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "FILM|2019|타오르는 여인의 초상",
+        "source": "https://www.criterion.com/current/posts/7084-the-brush-behind-the-film-how-painter-hlne-delmaire-created-our-portrait-of-a-lady-on-fire-cover",
+        "label": "Criterion 실제 그림 제작자 인터뷰",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|1997|퍼펙트 블루",
+        "source": "https://gkids.com/films/perfect-blue/",
+        "label": "GKIDS 공식 배급작 소개",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "f3fe7f4957e6bce7",
+    "mode": "idea",
+    "slot": 3,
+    "source": "BOOK|1965|듄",
+    "sourceId": "openlibrary:/works/OL893414W",
+    "sourceCreator": "프랭크 허버트",
+    "target": "TV|2021|오징어 게임",
+    "targetId": "tmdb:tv:93405",
+    "targetCreator": "황동혁",
+    "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈듄〉 해석 단서: 한 행성에서만 얻을 수 있는 희귀 자원을 여러 권력이 차지하려 할 때 그곳의 주민과 환경, 외부 통치자의 이해관계를 어떻게 조율해야 할까?\n〈오징어 게임〉 해석 단서: 참가자들은 투표로 퇴장할 수 있지만 바깥에서는 경제적 곤경을 마주한다. 생존 자원이 부족한 상황에서 이 선택은 얼마나 자유로운가?",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "BOOK|1965|듄",
+        "source": "https://www.penguinrandomhouse.com/books/352036/dune-movie-tie-in-by-frank-herbert/9780593099322/",
+        "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "TV|2021|오징어 게임",
+        "source": "https://www.netflix.com/title/81040344",
+        "label": "Netflix 1시즌 회차 소개",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "f86745c7007096e2",
+    "mode": "discovery",
+    "slot": 3,
+    "source": "ANIME|2005|충사",
+    "sourceId": "catalog:anime:충사:2005",
+    "sourceCreator": "나가하마 히로시",
+    "target": "BOOK|2005|나를 보내지 마",
+    "targetId": "fallback:book:never-let-me-go",
+    "targetCreator": "가즈오 이시구로",
+    "reason": "연결 적합성은 미검증이에요. 기존 새롭게 발견할 구체적인 지점 출처 조사에서 찾은 비교용 단서입니다.\n〈충사〉 긴코가 산속의 소년 신라를 찾아간다. 신라의 왼손으로 그린 그림은 종이 위에만 머물지 않고 생명을 얻는다.\n〈나를 보내지 마〉 캐시는 헤일셤 친구들이 다시 삶에 들어오자 어린 시절의 기억을 돌아본다. 당시 이해하지 못했던 일들이 새로운 의미를 얻기 시작한다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "ANIME|2005|충사",
+        "source": "https://www.marv.jp/special/mushishi/www/story/01.html",
+        "label": "마블러스 · 2005년 TV판 1화 〈녹색의 자리〉",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|2005|나를 보내지 마",
+        "source": "https://www.penguinrandomhouse.com/books/85609/never-let-me-go-by-kazuo-ishiguro-with-a-new-introduction/9781400078776/",
+        "label": "출판사 소개·이시구로 인터뷰",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "f9c124e8b5e01b6e",
+    "mode": "story",
+    "slot": 3,
+    "source": "FILM|2014|현기증 (2014년 영화)",
+    "sourceId": "wikipedia:1187820",
+    "sourceCreator": "이돈구",
+    "target": "ANIME|1995|신세기 에반게리온",
+    "targetId": "catalog:anime:신세기에반게리온:1995",
+    "targetCreator": "안노 히데아키",
+    "reason": "연결 적합성은 미검증이에요. 기존 사건 전개와 인물의 선택 출처 조사에서 찾은 비교용 단서입니다.\n〈현기증 (2014년 영화)〉 순임이 자신의 실수로 생긴 비극을 감추자 가족들은 서로에게 분노하고 자신의 고통으로 인해 다른 가족을 돌보지 못한다.\n〈신세기 에반게리온〉 겐도에게 불려 온 신지는 갑작스러운 사도의 공격 앞에서 초호기를 조종하라는 요구를 받는다.",
+    "visibleLabel": "단서 · 연결 검토 중",
+    "sources": [
+      {
+        "edition": "FILM|2014|현기증 (2014년 영화)",
+        "source": "https://www.koreafilm.or.kr/movie/PM_006834",
+        "label": "한국영상자료원 특별 상영 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|1995|신세기 에반게리온",
+        "source": "https://www.criterionchannel.com/neon-genesis-evangelion/season%3A1/videos/neon-genesis-evangelion-episode-1",
+        "label": "Criterion Channel · 1995년 TV판 제1화",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  }
+]

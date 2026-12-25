@@ -1,0 +1,1047 @@
+{
+  "baselineSha": "90af3b3862a54e20fad5217a7226fa0e2e2202dc73b681b927c2b577833b3e7e",
+  "candidateSha": "fc2c9ecb2e8f2c3d7faa45c9fad4e1b7a7e70483ce8d6246a4ba87903a24d79a",
+  "planSha": "4950971a7fe69b5f68830de267e0b87c1fc9580ddb8ce2381d5ce3f17b6b976c",
+  "mapping": [
+    {
+      "id": "88627a2947111a727f77",
+      "profileId": "AA-01-A",
+      "mode": "idea",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "88627a2947111a727f77",
+      "profileId": "AA-01-A",
+      "mode": "idea",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "88627a2947111a727f77",
+      "profileId": "AA-01-A",
+      "mode": "idea",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "c159e88d3b3b2778c494",
+      "profileId": "AA-01-B",
+      "mode": "idea",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "470d08cf5717c1a114c9",
+      "profileId": "AA-01-B",
+      "mode": "idea",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "470d08cf5717c1a114c9",
+      "profileId": "AA-01-B",
+      "mode": "idea",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "b1074a2ea0ae0b1a8189",
+      "profileId": "AA-01-B",
+      "mode": "deep",
+      "kind": "changed-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "1f005bfb18b8ee8c7eaf",
+      "profileId": "AA-01-B",
+      "mode": "deep",
+      "kind": "changed-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "dde8d34991d6a435e83b",
+      "profileId": "AA-01-B",
+      "mode": "deep",
+      "kind": "changed-membership",
+      "condition": "baseline-liked",
+      "first": false
+    },
+    {
+      "id": "1f005bfb18b8ee8c7eaf",
+      "profileId": "AA-01-B",
+      "mode": "deep",
+      "kind": "changed-membership",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "c1232c446f06c5027db3",
+      "profileId": "AA-01-C",
+      "mode": "idea",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "c1232c446f06c5027db3",
+      "profileId": "AA-01-C",
+      "mode": "idea",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "c1232c446f06c5027db3",
+      "profileId": "AA-01-C",
+      "mode": "idea",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "0a354f52226aee64efc8",
+      "profileId": "AA-01-C",
+      "mode": "visual",
+      "kind": "changed-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "cf539a30901f4ee9bf52",
+      "profileId": "AA-01-C",
+      "mode": "visual",
+      "kind": "changed-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "6fd6dfb6e1dff36c24c9",
+      "profileId": "AA-01-C",
+      "mode": "visual",
+      "kind": "changed-membership",
+      "condition": "baseline-liked",
+      "first": false
+    },
+    {
+      "id": "cf539a30901f4ee9bf52",
+      "profileId": "AA-01-C",
+      "mode": "visual",
+      "kind": "changed-membership",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "00f31286c6a1bc33a6c7",
+      "profileId": "AA-02-A",
+      "mode": "story",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "00f31286c6a1bc33a6c7",
+      "profileId": "AA-02-A",
+      "mode": "story",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "00f31286c6a1bc33a6c7",
+      "profileId": "AA-02-A",
+      "mode": "story",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "e7b039cf7025a43c4af9",
+      "profileId": "AA-02-A",
+      "mode": "idea",
+      "kind": "changed-membership",
+      "condition": "baseline-liked",
+      "first": false
+    },
+    {
+      "id": "2a2146eda6573fac747f",
+      "profileId": "AA-02-A",
+      "mode": "idea",
+      "kind": "changed-membership",
+      "condition": "candidate-liked",
+      "first": false
+    },
+    {
+      "id": "26f868c03043eee5bdae",
+      "profileId": "AA-02-B",
+      "mode": "story",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "26f868c03043eee5bdae",
+      "profileId": "AA-02-B",
+      "mode": "story",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "26f868c03043eee5bdae",
+      "profileId": "AA-02-B",
+      "mode": "story",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "53b142449a89454840ab",
+      "profileId": "AA-02-B",
+      "mode": "idea",
+      "kind": "changed-membership",
+      "condition": "baseline-liked",
+      "first": false
+    },
+    {
+      "id": "7183fab0ac286ccf2be8",
+      "profileId": "AA-02-B",
+      "mode": "idea",
+      "kind": "changed-membership",
+      "condition": "candidate-liked",
+      "first": false
+    },
+    {
+      "id": "db2c01023239a4ce2341",
+      "profileId": "AA-02-B",
+      "mode": "visual",
+      "kind": "changed-membership",
+      "condition": "baseline-liked",
+      "first": false
+    },
+    {
+      "id": "3da147b8126d80594a6e",
+      "profileId": "AA-02-B",
+      "mode": "visual",
+      "kind": "changed-membership",
+      "condition": "candidate-liked",
+      "first": false
+    },
+    {
+      "id": "71aff7baae1a2fce420b",
+      "profileId": "AA-02-C",
+      "mode": "story",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "c8caba1a1ee98fe2fe36",
+      "profileId": "AA-02-C",
+      "mode": "story",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "c8caba1a1ee98fe2fe36",
+      "profileId": "AA-02-C",
+      "mode": "story",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "eef48fe1fadf09635eb9",
+      "profileId": "AA-03-A",
+      "mode": "mood",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "cb927a148f9ca09afc75",
+      "profileId": "AA-03-A",
+      "mode": "mood",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "cb927a148f9ca09afc75",
+      "profileId": "AA-03-A",
+      "mode": "mood",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "ab488a97e6deee87a42a",
+      "profileId": "AA-03-B",
+      "mode": "mood",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "ab488a97e6deee87a42a",
+      "profileId": "AA-03-B",
+      "mode": "mood",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "ab488a97e6deee87a42a",
+      "profileId": "AA-03-B",
+      "mode": "mood",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "4cd18233df7f49abe95c",
+      "profileId": "AA-03-B",
+      "mode": "deep",
+      "kind": "changed-membership",
+      "condition": "baseline-liked",
+      "first": false
+    },
+    {
+      "id": "1d584ef4fbe78b65c772",
+      "profileId": "AA-03-B",
+      "mode": "deep",
+      "kind": "changed-membership",
+      "condition": "candidate-liked",
+      "first": false
+    },
+    {
+      "id": "eb372520e052bcc3860b",
+      "profileId": "AA-03-C",
+      "mode": "mood",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "eb372520e052bcc3860b",
+      "profileId": "AA-03-C",
+      "mode": "mood",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "02ac2b90af68763b8c7c",
+      "profileId": "AA-03-C",
+      "mode": "mood",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "eb372520e052bcc3860b",
+      "profileId": "AA-03-C",
+      "mode": "mood",
+      "kind": "changed-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "02ac2b90af68763b8c7c",
+      "profileId": "AA-03-C",
+      "mode": "mood",
+      "kind": "changed-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "efec76f59d03ded4a54c",
+      "profileId": "AA-03-C",
+      "mode": "idea",
+      "kind": "changed-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "a6871b98bfbaac86fbbb",
+      "profileId": "AA-03-C",
+      "mode": "idea",
+      "kind": "changed-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "efec76f59d03ded4a54c",
+      "profileId": "AA-03-C",
+      "mode": "idea",
+      "kind": "changed-membership",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "a6871b98bfbaac86fbbb",
+      "profileId": "AA-03-C",
+      "mode": "idea",
+      "kind": "changed-membership",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "4e550e33e8fba7dbd66e",
+      "profileId": "AA-03-C",
+      "mode": "deep",
+      "kind": "changed-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "ee93c38435dc6da0a211",
+      "profileId": "AA-03-C",
+      "mode": "deep",
+      "kind": "changed-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "4e550e33e8fba7dbd66e",
+      "profileId": "AA-03-C",
+      "mode": "deep",
+      "kind": "changed-membership",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "0a1648bee4fb6e7647fc",
+      "profileId": "AA-03-C",
+      "mode": "deep",
+      "kind": "changed-membership",
+      "condition": "baseline-liked",
+      "first": false
+    },
+    {
+      "id": "ee93c38435dc6da0a211",
+      "profileId": "AA-03-C",
+      "mode": "deep",
+      "kind": "changed-membership",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "9ab127723f0f30a46624",
+      "profileId": "AA-03-C",
+      "mode": "deep",
+      "kind": "changed-membership",
+      "condition": "candidate-liked",
+      "first": false
+    },
+    {
+      "id": "caef5d9d67eb92cf5cb8",
+      "profileId": "AA-04-A",
+      "mode": "visual",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "caef5d9d67eb92cf5cb8",
+      "profileId": "AA-04-A",
+      "mode": "visual",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "caef5d9d67eb92cf5cb8",
+      "profileId": "AA-04-A",
+      "mode": "visual",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "d5923f5a238014b2a5a7",
+      "profileId": "AA-04-B",
+      "mode": "visual",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "d5923f5a238014b2a5a7",
+      "profileId": "AA-04-B",
+      "mode": "visual",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "d5923f5a238014b2a5a7",
+      "profileId": "AA-04-B",
+      "mode": "visual",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "8c9943ac2a7680cb6833",
+      "profileId": "AA-04-C",
+      "mode": "visual",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "8c9943ac2a7680cb6833",
+      "profileId": "AA-04-C",
+      "mode": "visual",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "8c9943ac2a7680cb6833",
+      "profileId": "AA-04-C",
+      "mode": "visual",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "4dbb492e8d59d2ef9f90",
+      "profileId": "AA-05-A",
+      "mode": "idea",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "56a771bd3d8372e5937a",
+      "profileId": "AA-05-A",
+      "mode": "idea",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "56a771bd3d8372e5937a",
+      "profileId": "AA-05-A",
+      "mode": "idea",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "57cad987f81dd310697d",
+      "profileId": "AA-05-B",
+      "mode": "idea",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "910cdd37657fcd48bf02",
+      "profileId": "AA-05-B",
+      "mode": "idea",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "910cdd37657fcd48bf02",
+      "profileId": "AA-05-B",
+      "mode": "idea",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "9626baba6af0b883eb61",
+      "profileId": "AA-05-C",
+      "mode": "idea",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "9626baba6af0b883eb61",
+      "profileId": "AA-05-C",
+      "mode": "idea",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "9626baba6af0b883eb61",
+      "profileId": "AA-05-C",
+      "mode": "idea",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "84c22cc8e99230e48879",
+      "profileId": "AA-06-A",
+      "mode": "story",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "84c22cc8e99230e48879",
+      "profileId": "AA-06-A",
+      "mode": "story",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "84c22cc8e99230e48879",
+      "profileId": "AA-06-A",
+      "mode": "story",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "ac2a3d4f0bfc2328f396",
+      "profileId": "AA-06-B",
+      "mode": "story",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "ac2a3d4f0bfc2328f396",
+      "profileId": "AA-06-B",
+      "mode": "story",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "ac2a3d4f0bfc2328f396",
+      "profileId": "AA-06-B",
+      "mode": "story",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "1271ce29ed78f53ac01d",
+      "profileId": "AA-06-C",
+      "mode": "story",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "1271ce29ed78f53ac01d",
+      "profileId": "AA-06-C",
+      "mode": "story",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "1271ce29ed78f53ac01d",
+      "profileId": "AA-06-C",
+      "mode": "story",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "d9dfe6b894d68f136d97",
+      "profileId": "AA-07-A",
+      "mode": "deep",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "92aca672537664e298c2",
+      "profileId": "AA-07-A",
+      "mode": "deep",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "92aca672537664e298c2",
+      "profileId": "AA-07-A",
+      "mode": "deep",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "b93bab8d05f0609e06b2",
+      "profileId": "AA-07-B",
+      "mode": "deep",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "b93bab8d05f0609e06b2",
+      "profileId": "AA-07-B",
+      "mode": "deep",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "b93bab8d05f0609e06b2",
+      "profileId": "AA-07-B",
+      "mode": "deep",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "10c0be2d96c5fe27ff71",
+      "profileId": "AA-07-C",
+      "mode": "deep",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "10262513acde588a5384",
+      "profileId": "AA-07-C",
+      "mode": "deep",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "10262513acde588a5384",
+      "profileId": "AA-07-C",
+      "mode": "deep",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "c032ed041ce46f32c120",
+      "profileId": "AA-08-A",
+      "mode": "discovery",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "c032ed041ce46f32c120",
+      "profileId": "AA-08-A",
+      "mode": "discovery",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "131de87f8184a5e2b669",
+      "profileId": "AA-08-A",
+      "mode": "discovery",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "c032ed041ce46f32c120",
+      "profileId": "AA-08-A",
+      "mode": "discovery",
+      "kind": "changed-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "131de87f8184a5e2b669",
+      "profileId": "AA-08-A",
+      "mode": "discovery",
+      "kind": "changed-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "dfc25900c8e79c84929b",
+      "profileId": "AA-08-A",
+      "mode": "discovery",
+      "kind": "changed-membership",
+      "condition": "baseline-liked",
+      "first": false
+    },
+    {
+      "id": "131de87f8184a5e2b669",
+      "profileId": "AA-08-A",
+      "mode": "discovery",
+      "kind": "changed-membership",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "077ff89f0a100c857f92",
+      "profileId": "AA-08-B",
+      "mode": "discovery",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "01cbca40d68d9e3a400b",
+      "profileId": "AA-08-B",
+      "mode": "discovery",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "01cbca40d68d9e3a400b",
+      "profileId": "AA-08-B",
+      "mode": "discovery",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "1e2fe4c482ef83b04ad5",
+      "profileId": "AA-08-C",
+      "mode": "discovery",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "17a196531c8508fed6d4",
+      "profileId": "AA-08-C",
+      "mode": "discovery",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "17a196531c8508fed6d4",
+      "profileId": "AA-08-C",
+      "mode": "discovery",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "5c52f02308a06ca131a1",
+      "profileId": "AA-09-A",
+      "mode": "mood",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "a7e5ccc231dd95f376fd",
+      "profileId": "AA-09-A",
+      "mode": "mood",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "a7e5ccc231dd95f376fd",
+      "profileId": "AA-09-A",
+      "mode": "mood",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "1403f011c382688dcfd7",
+      "profileId": "AA-09-A",
+      "mode": "deep",
+      "kind": "changed-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "30142689a23f1a811560",
+      "profileId": "AA-09-A",
+      "mode": "deep",
+      "kind": "changed-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "bd163e05fed3d764250a",
+      "profileId": "AA-09-A",
+      "mode": "deep",
+      "kind": "changed-membership",
+      "condition": "baseline-liked",
+      "first": false
+    },
+    {
+      "id": "30142689a23f1a811560",
+      "profileId": "AA-09-A",
+      "mode": "deep",
+      "kind": "changed-membership",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "e997149c33d64d3f24d7",
+      "profileId": "AA-09-B",
+      "mode": "mood",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "e997149c33d64d3f24d7",
+      "profileId": "AA-09-B",
+      "mode": "mood",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "e997149c33d64d3f24d7",
+      "profileId": "AA-09-B",
+      "mode": "mood",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "105b6ce8ba938de135b9",
+      "profileId": "AA-09-B",
+      "mode": "deep",
+      "kind": "changed-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "50af5f3fb99f48f50d16",
+      "profileId": "AA-09-B",
+      "mode": "deep",
+      "kind": "changed-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "105b6ce8ba938de135b9",
+      "profileId": "AA-09-B",
+      "mode": "deep",
+      "kind": "changed-membership",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "50af5f3fb99f48f50d16",
+      "profileId": "AA-09-B",
+      "mode": "deep",
+      "kind": "changed-membership",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "1b382f60fd694246404f",
+      "profileId": "AA-09-C",
+      "mode": "mood",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "1b382f60fd694246404f",
+      "profileId": "AA-09-C",
+      "mode": "mood",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "1b382f60fd694246404f",
+      "profileId": "AA-09-C",
+      "mode": "mood",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "4adbd5bd78d0afcf032e",
+      "profileId": "AA-10-A",
+      "mode": "visual",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "271ae14c90cb310123a8",
+      "profileId": "AA-10-A",
+      "mode": "visual",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "271ae14c90cb310123a8",
+      "profileId": "AA-10-A",
+      "mode": "visual",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "97f4f2cfe75f34010836",
+      "profileId": "AA-10-B",
+      "mode": "visual",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "de953d8988599f8fda0e",
+      "profileId": "AA-10-B",
+      "mode": "visual",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "de953d8988599f8fda0e",
+      "profileId": "AA-10-B",
+      "mode": "visual",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    },
+    {
+      "id": "7c5d4f92d8dbd356251d",
+      "profileId": "AA-10-C",
+      "mode": "visual",
+      "kind": "focus-first",
+      "condition": "neutral",
+      "first": true
+    },
+    {
+      "id": "b692a7fd3c5f0a173879",
+      "profileId": "AA-10-C",
+      "mode": "visual",
+      "kind": "focus-first",
+      "condition": "baseline-liked",
+      "first": true
+    },
+    {
+      "id": "b692a7fd3c5f0a173879",
+      "profileId": "AA-10-C",
+      "mode": "visual",
+      "kind": "focus-first",
+      "condition": "candidate-liked",
+      "first": true
+    }
+  ]
+}

@@ -1,0 +1,1673 @@
+[
+  {
+    "seedIndex": 28,
+    "edition": "BOOK|1961|솔라리스",
+    "priorStatus": "legacy-not-served",
+    "diagnosis": "X 새 노출의 독립 검수에서 부분 통과로 판정된 기존 관계를 의도적으로 보류, 랭커 문제 아님",
+    "previousProofs": [
+      {
+        "id": "069d950273a16adf77d3",
+        "mode": "story",
+        "registry": true,
+        "held": true,
+        "edgeMatches": false,
+        "rankEligible": true,
+        "candidate": false,
+        "candidateId": null,
+        "sameTitleFamily": false,
+        "targetReferenceReady": true,
+        "targetIds": [
+          "tmdb:tv:204635"
+        ],
+        "sourceIds": [
+          "openlibrary:/works/OL109524W",
+          "catalog:book:솔라리스:1961",
+          "catalog:book:솔라리스:series"
+        ],
+        "proofMatches": false,
+        "targetShownInPrior": false
+      }
+    ],
+    "baselineActualSearch": true,
+    "finalActualSearch": true,
+    "priorChecked": [],
+    "finalCanonicalChecked": [
+      {
+        "mode": "idea",
+        "slot": 1,
+        "target": "FILM|1979|스토커",
+        "id": "a46093680102d4fa7039",
+        "receipt": "Y-independent:a46093680102d4fa7039",
+        "sources": [
+          {
+            "edition": "BOOK|1961|솔라리스",
+            "source": "https://www.ullstein.de/werke/solaris/taschenbuch/9783548065298",
+            "label": "Ullstein 출판사 렘 원작 소설 소개",
+            "facet": "idea",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|1979|스토커",
+            "source": "https://www.criterion.com/films/28150-stalker",
+            "label": "Criterion 영화 소개",
+            "facet": "idea",
+            "kind": "observed"
+          }
+        ]
+      }
+    ],
+    "finalUserOrderChecked": [
+      {
+        "mode": "idea",
+        "slot": 1,
+        "target": "FILM|1979|스토커",
+        "id": "a46093680102d4fa7039",
+        "receipt": "Y-independent:a46093680102d4fa7039",
+        "sources": [
+          {
+            "edition": "BOOK|1961|솔라리스",
+            "source": "https://www.ullstein.de/werke/solaris/taschenbuch/9783548065298",
+            "label": "Ullstein 출판사 렘 원작 소설 소개",
+            "facet": "idea",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|1979|스토커",
+            "source": "https://www.criterion.com/films/28150-stalker",
+            "label": "Criterion 영화 소개",
+            "facet": "idea",
+            "kind": "observed"
+          }
+        ]
+      }
+    ],
+    "disposition": "recovered-displayed",
+    "proposal": {
+      "proposal": {
+        "id": "a46093680102d4fa7039",
+        "seedIndex": 28,
+        "source": "BOOK|1961|솔라리스",
+        "sourceId": "openlibrary:/works/OL109524W",
+        "sourceCreator": "스타니스와프 렘",
+        "mode": "IDEA",
+        "target": "FILM|1979|스토커",
+        "targetId": "tmdb:movie:1398",
+        "targetCreator": "안드레이 타르콥스키",
+        "reason": "《솔라리스》에서 심리학자 켈빈은 외계 바다를 연구하는 정거장에 파견되었다가 이미 사망한 연인을 마주하고, 바다가 왜 기억을 되살리는지 이해하지 못한다. 《스토커》에서는 안내자가 작가와 교수를 인간의 가장 깊은 욕망을 실현한다고 전해지는 방으로 이끈다. 인간의 내면을 마주하게 하는 낯선 장소를 통해, 자신의 기억이나 욕망을 눈앞에서 확인하는 일이 곧 그 장소의 진실을 이해한다는 뜻인지 묻는 비교다.",
+        "sourceEvidence": {
+          "url": "https://www.ullstein.de/werke/solaris/taschenbuch/9783548065298",
+          "label": "Ullstein 출판사 렘 원작 소설 소개",
+          "anchor": "켈빈이 정거장에서 죽은 연인을 마주하며 외계 바다가 고통스러운 기억을 되살리는 이유가 알려지지 않았다. 현대 독일어판의 원작 소개."
+        },
+        "targetEvidence": {
+          "url": "https://www.criterion.com/films/28150-stalker",
+          "label": "Criterion 영화 소개",
+          "anchor": "안내자와 작가·교수 일행이 Zone 안에서 깊은 욕망을 성취한다고 전해지는 방을 찾아간다."
+        }
+      },
+      "rating": {
+        "id": "a46093680102d4fa7039",
+        "grade": "strict",
+        "rationale": "Ullstein 독일어판의 원작 소개에서 심리학자 Kelvin의 파견과 죽은 연인 재현, 기억 재현의 목적은 알 수 없다는 질문 확인. Criterion 1979 영화 공식 소개는 안내자·작가·교수가 욕망 실현 소문이 있는 방으로 향함을 확인. 내면의 가시화와 외부 존재의 이해를 구분하는 질문은 구체적이다. 1961 원작임은 Lem 공식 사이트 출판 정보와도 일치.",
+        "checked": [
+          "https://www.ullstein.de/werke/solaris/taschenbuch/9783548065298",
+          "https://www.criterion.com/films/28150-stalker",
+          "https://lem.pl/ksiazki/beletrystyka/solaris"
+        ]
+      }
+    },
+    "gap": null
+  },
+  {
+    "seedIndex": 63,
+    "edition": "ANIME|1988|건버스터",
+    "priorStatus": "legacy-not-served",
+    "diagnosis": "X 새 노출의 독립 검수에서 부분 통과로 판정된 기존 관계를 의도적으로 보류, 랭커 문제 아님",
+    "previousProofs": [
+      {
+        "id": "d567fd916f88997dfd54",
+        "mode": "mood",
+        "registry": true,
+        "held": true,
+        "edgeMatches": false,
+        "rankEligible": true,
+        "candidate": false,
+        "candidateId": null,
+        "sameTitleFamily": false,
+        "targetReferenceReady": true,
+        "targetIds": [
+          "catalog:book:노르웨이의숲:1987",
+          "catalog:book:노르웨이의숲:series"
+        ],
+        "sourceIds": [
+          "catalog:anime:건버스터:1988",
+          "fallback:anime:gunbuster"
+        ],
+        "proofMatches": false,
+        "targetShownInPrior": false
+      }
+    ],
+    "baselineActualSearch": true,
+    "finalActualSearch": true,
+    "priorChecked": [],
+    "finalCanonicalChecked": [
+      {
+        "mode": "visual",
+        "slot": 1,
+        "target": "FILM|2014|그랜드 부다페스트 호텔",
+        "id": "e89eac30e0f0f10d333a",
+        "receipt": "Y-independent:e89eac30e0f0f10d333a",
+        "sources": [
+          {
+            "edition": "ANIME|1988|건버스터",
+            "source": "https://www.bnfw.co.jp/eye/articles/n26503/",
+            "label": "반다이남코필름웍스 공식 OVA 회고",
+            "facet": "form",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|2014|그랜드 부다페스트 호텔",
+            "source": "https://www.fastcompany.com/3042296/shooting-the-oscars-most-centered-movie-the-precision-filmmaking-behind-grand-budapest-hotel",
+            "label": "촬영감독 로버트 요먼 직접 인터뷰",
+            "facet": "form",
+            "kind": "observed"
+          }
+        ]
+      }
+    ],
+    "finalUserOrderChecked": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "target": "FILM|2014|그랜드 부다페스트 호텔",
+        "id": "e89eac30e0f0f10d333a",
+        "receipt": "Y-independent:e89eac30e0f0f10d333a",
+        "sources": [
+          {
+            "edition": "ANIME|1988|건버스터",
+            "source": "https://www.bnfw.co.jp/eye/articles/n26503/",
+            "label": "반다이남코필름웍스 공식 OVA 회고",
+            "facet": "form",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|2014|그랜드 부다페스트 호텔",
+            "source": "https://www.fastcompany.com/3042296/shooting-the-oscars-most-centered-movie-the-precision-filmmaking-behind-grand-budapest-hotel",
+            "label": "촬영감독 로버트 요먼 직접 인터뷰",
+            "facet": "form",
+            "kind": "observed"
+          }
+        ]
+      }
+    ],
+    "disposition": "recovered-displayed",
+    "proposal": {
+      "proposal": {
+        "id": "e89eac30e0f0f10d333a",
+        "seedIndex": 63,
+        "source": "ANIME|1988|건버스터",
+        "sourceId": "catalog:anime:건버스터:1988",
+        "sourceCreator": "안노 히데아키",
+        "mode": "VISUAL",
+        "target": "FILM|2014|그랜드 부다페스트 호텔",
+        "targetId": "tmdb:movie:120467",
+        "targetCreator": "웨스 앤더슨",
+        "reason": "《건버스터》는 OVA 최종 6화에서 흑백과 와이드 화면으로 영상의 외형을 전환해 은하계 규모의 결전을 보여 준다. 《그랜드 부다페스트 호텔》은 1930년대를 1.37:1 화면, 1960년대를 아나모픽 와이드 화면으로 구별한다. 전자는 최종 회차에서, 후자는 시대가 바뀔 때 화면의 가로세로 비 자체를 달리하는 연출을 비교할 수 있다.",
+        "sourceEvidence": {
+          "url": "https://www.bnfw.co.jp/eye/articles/n26503/",
+          "label": "반다이남코필름웍스 공식 OVA 회고",
+          "anchor": "6화의 색·화면 전환이 흑백 및 와이드라고 명시되어 있고, 은하계 규모의 전투를 그린다."
+        },
+        "targetEvidence": {
+          "url": "https://www.fastcompany.com/3042296/shooting-the-oscars-most-centered-movie-the-precision-filmmaking-behind-grand-budapest-hotel",
+          "label": "촬영감독 로버트 요먼 직접 인터뷰",
+          "anchor": "1930년대 1.37:1, 1960년대 2.40:1, 현대 1.85:1 프레임, 요먼의 구성 설명."
+        }
+      },
+      "rating": {
+        "id": "e89eac30e0f0f10d333a",
+        "grade": "strict",
+        "rationale": "Bandai Namco Filmworks 공식 6화 회고 L68은 흑백·와이드 화면 전환과 은하계 규모 총력전 명시. Yeoman 직접 인터뷰 L93–95는 1930년대 1.37:1/1960년대 2.40 CinemaScope, 제작 프레스북은 아나모픽 촬영을 명시. 회차 규모와 시대 변천을 실제 화면비 전환으로 구별하는 VISUAL 적합.",
+        "checked": [
+          "https://www.bnfw.co.jp/eye/articles/n26503/",
+          "https://www.fastcompany.com/3042296/shooting-the-oscars-most-centered-movie-the-precision-filmmaking-behind-grand-budapest-hotel",
+          "https://www.celluloidportraits.com/documenti/pressbook/The%20Grand%20Budapest%20Hotel%20-%20Pressbook%20inglese.pdf#page=15"
+        ]
+      }
+    },
+    "gap": null
+  },
+  {
+    "seedIndex": 104,
+    "edition": "FILM|2019|작은 아씨들",
+    "priorStatus": "legacy-not-served",
+    "diagnosis": "20세기 소년 원래 카드가 독립 partial로 보류됨; 남은 Solaris2002/Amadeus1984 두 이전 근거는 same medium 및 일반 slate 대체 제한으로 미노출. 이전 근거 유지, 독립 신규 IDEA만 적용",
+    "previousProofs": [
+      {
+        "id": "6ba34ac3a0af530ae5b1",
+        "mode": "visual",
+        "registry": true,
+        "held": true,
+        "edgeMatches": false,
+        "rankEligible": true,
+        "candidate": false,
+        "candidateId": null,
+        "sameTitleFamily": false,
+        "targetReferenceReady": true,
+        "targetIds": [
+          "anilist:30003",
+          "catalog:manga:20세기소년:series"
+        ],
+        "sourceIds": [
+          "tmdb:movie:331482"
+        ],
+        "proofMatches": false,
+        "targetShownInPrior": true
+      },
+      {
+        "id": "a433ee153a8687da8a7c",
+        "mode": "visual",
+        "registry": true,
+        "held": false,
+        "edgeMatches": true,
+        "rankEligible": true,
+        "candidate": true,
+        "candidateId": "tmdb:movie:2103",
+        "sameTitleFamily": false,
+        "targetReferenceReady": true,
+        "targetIds": [
+          "tmdb:movie:2103"
+        ],
+        "sourceIds": [
+          "tmdb:movie:331482"
+        ],
+        "proofMatches": true,
+        "targetShownInPrior": false
+      },
+      {
+        "id": "26415e5a19bc7af245b7",
+        "mode": "visual",
+        "registry": true,
+        "held": false,
+        "edgeMatches": true,
+        "rankEligible": true,
+        "candidate": true,
+        "candidateId": "tmdb:movie:279",
+        "sameTitleFamily": false,
+        "targetReferenceReady": true,
+        "targetIds": [
+          "tmdb:movie:279"
+        ],
+        "sourceIds": [
+          "tmdb:movie:331482"
+        ],
+        "proofMatches": true,
+        "targetShownInPrior": false
+      }
+    ],
+    "baselineActualSearch": true,
+    "finalActualSearch": true,
+    "priorChecked": [],
+    "finalCanonicalChecked": [
+      {
+        "mode": "idea",
+        "slot": 1,
+        "target": "FILM|2019|타오르는 여인의 초상",
+        "id": "6daf9cedb148d627b0e3",
+        "receipt": "Y-independent:6daf9cedb148d627b0e3",
+        "sources": [
+          {
+            "edition": "FILM|2019|작은 아씨들",
+            "source": "https://www.filmcomment.com/article/lifes-work/",
+            "label": "그레타 거윅 감독 직접 인터뷰",
+            "facet": "idea",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|2019|타오르는 여인의 초상",
+            "source": "https://www.criterion.com/films/30469-portrait-of-a-lady-on-fire",
+            "label": "Criterion 영화 소개",
+            "facet": "idea",
+            "kind": "observed"
+          }
+        ]
+      }
+    ],
+    "finalUserOrderChecked": [
+      {
+        "mode": "idea",
+        "slot": 1,
+        "target": "FILM|2019|타오르는 여인의 초상",
+        "id": "6daf9cedb148d627b0e3",
+        "receipt": "Y-independent:6daf9cedb148d627b0e3",
+        "sources": [
+          {
+            "edition": "FILM|2019|작은 아씨들",
+            "source": "https://www.filmcomment.com/article/lifes-work/",
+            "label": "그레타 거윅 감독 직접 인터뷰",
+            "facet": "idea",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|2019|타오르는 여인의 초상",
+            "source": "https://www.criterion.com/films/30469-portrait-of-a-lady-on-fire",
+            "label": "Criterion 영화 소개",
+            "facet": "idea",
+            "kind": "observed"
+          }
+        ]
+      }
+    ],
+    "disposition": "recovered-displayed",
+    "proposal": {
+      "proposal": {
+        "id": "6daf9cedb148d627b0e3",
+        "seedIndex": 104,
+        "source": "FILM|2019|작은 아씨들",
+        "sourceId": "tmdb:movie:331482",
+        "sourceCreator": "그레타 거윅",
+        "mode": "IDEA",
+        "target": "FILM|2019|타오르는 여인의 초상",
+        "targetId": "tmdb:movie:531428",
+        "targetCreator": "셀린 시아마",
+        "reason": "《작은 아씨들》에서 작가 조는 출판사와 원고료 및 저작권을 협상한다. 《타오르는 여인의 초상》의 마리안은 결혼을 거부하는 엘로이즈의 혼인용 초상화를 의뢰받아 몰래 그리지만 두 여성은 점차 함께 작품을 만드는 관계를 맺는다. 여성 예술가의 노동을 의뢰한 사람의 뜻에 종속시킬 것인지, 작품을 만드는 사람이 자기 권리를 가질 수 있는지 살피는 두 영화다.",
+        "sourceEvidence": {
+          "url": "https://www.filmcomment.com/article/lifes-work/",
+          "label": "그레타 거윅 감독 직접 인터뷰",
+          "anchor": "조가 출판사와 로열티·저작권을 협상하는 마지막 장면과 감독이 말한 예술 소유 및 수익의 문제."
+        },
+        "targetEvidence": {
+          "url": "https://www.criterion.com/films/30469-portrait-of-a-lady-on-fire",
+          "label": "Criterion 영화 소개",
+          "anchor": "결혼을 거부하는 엘로이즈의 혼인용 초상화를 몰래 제작하도록 의뢰받은 마리안, 이후 둘의 창조적 협업."
+        }
+      },
+      "rating": {
+        "id": "6daf9cedb148d627b0e3",
+        "grade": "strict",
+        "rationale": "Film Comment 감독 인터뷰 L109–110 및 Criterion 2019 공식 소개 L20–21에서 원고료·저작권 협상, 결혼 초상화 비밀 의뢰와 두 여성의 창조적 협업 모두 확인. 여성 작가의 경제적 권리와 여성 화가·피사체의 제작 자율성이라는 IDEA 대비는 구체적이며 동일 계약이라고 주장하지 않는다.",
+        "checked": [
+          "https://www.filmcomment.com/article/lifes-work/",
+          "https://www.criterion.com/films/30469-portrait-of-a-lady-on-fire"
+        ]
+      }
+    },
+    "gap": null
+  },
+  {
+    "seedIndex": 156,
+    "edition": "BOOK|2022|AnA Axt & ARKO vol.02 우리는 서로를 보살피며",
+    "priorStatus": "legacy-not-served",
+    "diagnosis": "X 새 노출의 독립 검수에서 부분 통과로 판정된 기존 관계를 의도적으로 보류, 랭커 문제 아님",
+    "previousProofs": [
+      {
+        "id": "0d58cafa656df4a6b8f9",
+        "mode": "deep",
+        "registry": true,
+        "held": true,
+        "edgeMatches": false,
+        "rankEligible": true,
+        "candidate": false,
+        "candidateId": null,
+        "sameTitleFamily": false,
+        "targetReferenceReady": true,
+        "targetIds": [
+          "anilist:20812"
+        ],
+        "sourceIds": [
+          "googlebooks:MKmTEAAAQBAJ"
+        ],
+        "proofMatches": false,
+        "targetShownInPrior": false
+      }
+    ],
+    "baselineActualSearch": true,
+    "finalActualSearch": true,
+    "priorChecked": [],
+    "finalCanonicalChecked": [
+      {
+        "mode": "idea",
+        "slot": 1,
+        "target": "FILM|2019|작은 아씨들",
+        "id": "068bec19f290fc4fd064",
+        "receipt": "Y-independent:068bec19f290fc4fd064",
+        "sources": [
+          {
+            "edition": "BOOK|2022|AnA Axt & ARKO vol.02 우리는 서로를 보살피며",
+            "source": "https://play.google.com/store/books/details/AnA_Axt_ARKO_vol_02_%EC%9A%B0%EB%A6%AC%EB%8A%94_%EC%84%9C%EB%A1%9C%EB%A5%BC_%EB%B3%B4%EC%82%B4%ED%94%BC%EB%A9%B0?hl=en_GB&id=MKmTEAAAQBAJ",
+            "label": "은행나무 제공 동일 Google Play 전자책 소개",
+            "facet": "idea",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|2019|작은 아씨들",
+            "source": "https://www.filmcomment.com/article/lifes-work/",
+            "label": "그레타 거윅 감독 직접 인터뷰",
+            "facet": "idea",
+            "kind": "observed"
+          }
+        ]
+      }
+    ],
+    "finalUserOrderChecked": [
+      {
+        "mode": "discovery",
+        "slot": 3,
+        "target": "FILM|2019|작은 아씨들",
+        "id": "068bec19f290fc4fd064",
+        "receipt": "Y-independent:068bec19f290fc4fd064",
+        "sources": [
+          {
+            "edition": "BOOK|2022|AnA Axt & ARKO vol.02 우리는 서로를 보살피며",
+            "source": "https://play.google.com/store/books/details/AnA_Axt_ARKO_vol_02_%EC%9A%B0%EB%A6%AC%EB%8A%94_%EC%84%9C%EB%A1%9C%EB%A5%BC_%EB%B3%B4%EC%82%B4%ED%94%BC%EB%A9%B0?hl=en_GB&id=MKmTEAAAQBAJ",
+            "label": "은행나무 제공 동일 Google Play 전자책 소개",
+            "facet": "idea",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|2019|작은 아씨들",
+            "source": "https://www.filmcomment.com/article/lifes-work/",
+            "label": "그레타 거윅 감독 직접 인터뷰",
+            "facet": "idea",
+            "kind": "observed"
+          }
+        ]
+      }
+    ],
+    "disposition": "recovered-displayed",
+    "proposal": {
+      "proposal": {
+        "id": "068bec19f290fc4fd064",
+        "seedIndex": 156,
+        "source": "BOOK|2022|AnA Axt & ARKO vol.02 우리는 서로를 보살피며",
+        "sourceId": "googlebooks:MKmTEAAAQBAJ",
+        "sourceCreator": "구혜경, 김건영, 김지연, 김홍, 박강산, 서호준, 육호수, 정은우",
+        "mode": "IDEA",
+        "target": "FILM|2019|작은 아씨들",
+        "targetId": "tmdb:movie:331482",
+        "targetCreator": "그레타 거윅",
+        "reason": "《AnA Axt & ARKO vol.02 우리는 서로를 보살피며》는 여덟 신인 문학 작가의 시·소설과 인터뷰 등을 한 권에 묶고, 그들이 창작으로 생계를 유지하는 방법을 함께 이야기한다. 《작은 아씨들》의 작가 조는 출판사와 로열티 및 저작권을 직접 협상한다. 현실 작가들의 대화와 허구의 계약 장면이라는 차이 속에서, 글을 쓰는 사람의 창작 권리와 생계 조건을 분리할 수 있는지 생각하게 한다.",
+        "sourceEvidence": {
+          "url": "https://play.google.com/store/books/details/AnA_Axt_ARKO_vol_02_%EC%9A%B0%EB%A6%AC%EB%8A%94_%EC%84%9C%EB%A1%9C%EB%A5%BC_%EB%B3%B4%EC%82%B4%ED%94%BC%EB%A9%B0?hl=en_GB&id=MKmTEAAAQBAJ",
+          "label": "은행나무 제공 동일 Google Play 전자책 소개",
+          "anchor": "2022년 6월 작가 8인의 시·소설 및 인터뷰·수필 등, 생계를 주제로 대화를 나눈다."
+        },
+        "targetEvidence": {
+          "url": "https://www.filmcomment.com/article/lifes-work/",
+          "label": "그레타 거윅 감독 직접 인터뷰",
+          "anchor": "조가 출판사와 로열티·저작권을 협상하는 마지막 장면과 감독이 말한 예술 소유 및 수익의 문제."
+        }
+      },
+      "rating": {
+        "id": "068bec19f290fc4fd064",
+        "grade": "strict",
+        "rationale": "Google Play 2022 은행나무 정확판 8인 작품집의 창작과 생계 대화, Gerwig 직접 인터뷰의 조 출판자 로열티·저작권 협상 및 예술 소유 질문 모두 확인. 창작 노동의 물질적 조건이라는 구체 IDEA 대응.",
+        "checked": [
+          "https://play.google.com/store/books/details/AnA_Axt_ARKO_vol_02_%EC%9A%B0%EB%A6%AC%EB%8A%94_%EC%84%9C%EB%A1%9C%EB%A5%BC_%EB%B3%B4%EC%82%B4%ED%94%BC%EB%A9%B0?hl=en_GB&id=MKmTEAAAQBAJ",
+          "https://www.filmcomment.com/article/lifes-work/"
+        ]
+      }
+    },
+    "gap": null
+  },
+  {
+    "seedIndex": 209,
+    "edition": "ANIME|2022|극장판 오드 택시 인 더 우즈",
+    "priorStatus": "legacy-not-served",
+    "diagnosis": "X 새 노출의 독립 검수에서 부분 통과로 판정된 기존 관계를 의도적으로 보류, 랭커 문제 아님",
+    "previousProofs": [
+      {
+        "id": "0173effc25b29ae9b079",
+        "mode": "deep",
+        "registry": true,
+        "held": true,
+        "edgeMatches": false,
+        "rankEligible": true,
+        "candidate": false,
+        "candidateId": null,
+        "sameTitleFamily": false,
+        "targetReferenceReady": false,
+        "targetIds": [
+          "catalog:book:1984:1949",
+          "catalog:book:1984:series"
+        ],
+        "sourceIds": [
+          "tmdb:movie:919609",
+          "anilist:143080"
+        ],
+        "proofMatches": false,
+        "targetShownInPrior": false
+      }
+    ],
+    "baselineActualSearch": true,
+    "finalActualSearch": true,
+    "priorChecked": [],
+    "finalCanonicalChecked": [
+      {
+        "mode": "idea",
+        "slot": 1,
+        "target": "FILM|2003|살인의 추억",
+        "id": "9755993afe2813f23045",
+        "receipt": "Y-independent:9755993afe2813f23045",
+        "sources": [
+          {
+            "edition": "ANIME|2022|극장판 오드 택시 인 더 우즈",
+            "source": "https://www.asmik-ace.co.jp/works/lineup/7422/",
+            "label": "아스믹 에이스 공식 2022년 극장판 작품 소개",
+            "facet": "idea",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|2003|살인의 추억",
+            "source": "https://www.criterion.com/films/31458",
+            "label": "Criterion 영화 소개",
+            "facet": "idea",
+            "kind": "observed"
+          }
+        ]
+      }
+    ],
+    "finalUserOrderChecked": [
+      {
+        "mode": "idea",
+        "slot": 1,
+        "target": "FILM|2003|살인의 추억",
+        "id": "9755993afe2813f23045",
+        "receipt": "Y-independent:9755993afe2813f23045",
+        "sources": [
+          {
+            "edition": "ANIME|2022|극장판 오드 택시 인 더 우즈",
+            "source": "https://www.asmik-ace.co.jp/works/lineup/7422/",
+            "label": "아스믹 에이스 공식 2022년 극장판 작품 소개",
+            "facet": "idea",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|2003|살인의 추억",
+            "source": "https://www.criterion.com/films/31458",
+            "label": "Criterion 영화 소개",
+            "facet": "idea",
+            "kind": "observed"
+          }
+        ]
+      }
+    ],
+    "disposition": "recovered-displayed",
+    "proposal": {
+      "proposal": {
+        "id": "9755993afe2813f23045",
+        "seedIndex": 209,
+        "source": "ANIME|2022|극장판 오드 택시 인 더 우즈",
+        "sourceId": "tmdb:movie:919609",
+        "sourceCreator": "키노시타 바쿠",
+        "mode": "IDEA",
+        "target": "FILM|2003|살인의 추억",
+        "targetId": "tmdb:movie:11423",
+        "targetCreator": "봉준호",
+        "reason": "《극장판 오드 택시 인 더 우즈》는 일단 끝난 듯한 여고생 실종 사건에 관련자들의 증언을 덧붙여 새로운 윤곽을 드러낸다. 《살인의 추억》은 시골 형사와 서울 형사가 함께 추적하지만 실마리를 모으는 과정이 오랫동안 실패로 이어진다. 여러 진술과 단서를 모으면 사건의 모습이 새롭게 드러날 수도, 수사의 확신이 무너질 수도 있다는 차이를 통해 단서의 축적과 진실의 관계를 묻는다.",
+        "sourceEvidence": {
+          "url": "https://www.asmik-ace.co.jp/works/lineup/7422/",
+          "label": "아스믹 에이스 공식 2022년 극장판 작품 소개",
+          "anchor": "오도카와가 얽힌 네리마구 여고생 실종 사건에 끝난 듯했던 일의 관련자별 증언을 연결해 사건의 새로운 윤곽을 드러낸다."
+        },
+        "targetEvidence": {
+          "url": "https://www.criterion.com/films/31458",
+          "label": "Criterion 영화 소개",
+          "anchor": "시골 지역 형사와 서울 형사가 사건을 함께 조사하지만 수년에 걸친 실패와 좌절을 겪는다."
+        }
+      },
+      "rating": {
+        "id": "9755993afe2813f23045",
+        "grade": "strict",
+        "rationale": "Asmik Ace 2022 줄거리 L48–52 관련자의 증언을 잇고 사건의 새 윤곽을 드러냄. Criterion 2003 소개는 지방 형사와 서울 형사의 장기 실패 확인, Criterion 배급판 제작자 글에 세 용의자 조사와 개별 단서의 서사 구조도 확인. 사건 재구성이 가능해지는 전자와 조사해도 확신이 무너지는 후자의 인식론적 대비가 충분하다.",
+        "checked": [
+          "https://www.asmik-ace.co.jp/works/lineup/7422/",
+          "https://www.criterion.com/films/31458",
+          "https://www.criterion.com/current/posts/7362-10-things-i-learned-memories-of-murder"
+        ]
+      }
+    },
+    "gap": null
+  },
+  {
+    "seedIndex": 251,
+    "edition": "BOOK|2022|페스트(북플라자 클래식 고전 명작)",
+    "priorStatus": "admitted-not-displayed",
+    "diagnosis": "동명 제목 가족은 다르지만 이전의 motif 양편 관찰 문장이 완전히 동일하여 adaptation/duplicate veto에서 차단; 기존 정책 유지",
+    "previousProofs": [
+      {
+        "id": "83bae38ed7923bd81484",
+        "mode": "idea",
+        "registry": true,
+        "held": false,
+        "edgeMatches": true,
+        "rankEligible": true,
+        "candidate": true,
+        "candidateId": "tmdb:tv:219133",
+        "sameTitleFamily": false,
+        "targetReferenceReady": true,
+        "targetIds": [
+          "tmdb:tv:219133"
+        ],
+        "sourceIds": [
+          "googlebooks:kELvzgEACAAJ"
+        ],
+        "proofMatches": true,
+        "targetShownInPrior": false
+      }
+    ],
+    "baselineActualSearch": true,
+    "finalActualSearch": true,
+    "priorChecked": [],
+    "finalCanonicalChecked": [
+      {
+        "mode": "idea",
+        "slot": 1,
+        "target": "FILM|2006|괴물",
+        "id": "798ca3346db828cb797a",
+        "receipt": "Y-independent:798ca3346db828cb797a",
+        "sources": [
+          {
+            "edition": "BOOK|2022|페스트(북플라자 클래식 고전 명작)",
+            "source": "https://www.yes24.com/product/goods/107510013",
+            "label": "북플라자 2022.02.17 종이책 공식 책소개 (ISBN 9791190157506)",
+            "facet": "idea",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|2006|괴물",
+            "source": "https://www.hostmovie.com/trailer/",
+            "label": "Magnolia Pictures 공식 4K 복원 배급 페이지의 원작 줄거리",
+            "facet": "idea",
+            "kind": "observed"
+          }
+        ]
+      }
+    ],
+    "finalUserOrderChecked": [
+      {
+        "mode": "idea",
+        "slot": 3,
+        "target": "FILM|2006|괴물",
+        "id": "798ca3346db828cb797a",
+        "receipt": "Y-independent:798ca3346db828cb797a",
+        "sources": [
+          {
+            "edition": "BOOK|2022|페스트(북플라자 클래식 고전 명작)",
+            "source": "https://www.yes24.com/product/goods/107510013",
+            "label": "북플라자 2022.02.17 종이책 공식 책소개 (ISBN 9791190157506)",
+            "facet": "idea",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|2006|괴물",
+            "source": "https://www.hostmovie.com/trailer/",
+            "label": "Magnolia Pictures 공식 4K 복원 배급 페이지의 원작 줄거리",
+            "facet": "idea",
+            "kind": "observed"
+          }
+        ]
+      }
+    ],
+    "disposition": "recovered-displayed",
+    "proposal": {
+      "proposal": {
+        "id": "798ca3346db828cb797a",
+        "seedIndex": 251,
+        "source": "BOOK|2022|페스트(북플라자 클래식 고전 명작)",
+        "sourceId": "googlebooks:kELvzgEACAAJ",
+        "sourceCreator": "알베르 카뮈",
+        "mode": "idea",
+        "target": "FILM|2006|괴물",
+        "targetId": "tmdb:movie:1255",
+        "targetCreator": "봉준호",
+        "reason": "《페스트(북플라자 클래식 고전 명작)》의 오랑에서는 시 당국의 초기 대응이 늦고 도시가 봉쇄되자 리외와 타루가 민간 보건위생대를 만들어 환자를 돌본다. 《괴물》에서는 정부가 바이러스를 우려해 한강 주변을 봉쇄한 뒤, 살아 있는 현서의 전화를 받은 강두 가족이 금지 구역에 들어가 그녀를 구하려 한다. 공공 방역 조치가 시행된 상황에서도 인간의 구원을 위해 무엇을 스스로 책임질지 묻는 두 작품이다.",
+        "sourceEvidence": {
+          "url": "https://www.yes24.com/product/goods/107510013",
+          "label": "북플라자 2022.02.17 종이책 공식 책소개 (ISBN 9791190157506)",
+          "anchor": "당국의 초기 대응 실패, 도지사의 도시 봉쇄, 리외·타루 사설 보건위생대 조직"
+        },
+        "targetEvidence": {
+          "url": "https://www.hostmovie.com/trailer/",
+          "label": "Magnolia Pictures 공식 4K 복원 배급 페이지의 원작 줄거리",
+          "anchor": "바이러스 우려로 구역 봉쇄, 현서가 살아 있다는 전화, 가족이 금지 구역 진입"
+        }
+      },
+      "rating": {
+        "id": "798ca3346db828cb797a",
+        "grade": "strict",
+        "rationale": "YES24 북플라자 2022.02.17판 ISBN9791190157506 L608–630의 초기 대응 실패·봉쇄·리외와 타루의 사설 위생대 조직, Magnolia 공식 4K 복원 소개 L29의 바이러스 우려 격리·현서의 생존 전화·가족의 금지구역 진입을 확인. 공공조치에 대한 두 개인적 대응(협력 조직과 가족 구조)이 구체적이며 방역과 자발적 책임의 질문을 명시한다. Google Books는 직접 재열람이 불가했으나 제공된 정확한 출판사·연도·ISBN의 출판사 소개는 정상 열람했다.",
+        "checked": [
+          "https://www.yes24.com/product/goods/107510013",
+          "https://www.hostmovie.com/trailer/"
+        ]
+      }
+    },
+    "gap": null
+  },
+  {
+    "seedIndex": 255,
+    "edition": "MANGA|2017|[고화질] 미드나이트 불새",
+    "priorStatus": "legacy-not-served",
+    "diagnosis": "X 새 노출의 독립 검수에서 부분 통과로 판정된 기존 관계를 의도적으로 보류, 랭커 문제 아님",
+    "previousProofs": [
+      {
+        "id": "718ecd6e0ac7ece615d3",
+        "mode": "visual",
+        "registry": true,
+        "held": true,
+        "edgeMatches": false,
+        "rankEligible": true,
+        "candidate": false,
+        "candidateId": null,
+        "sameTitleFamily": false,
+        "targetReferenceReady": true,
+        "targetIds": [
+          "tmdb:movie:244786"
+        ],
+        "sourceIds": [
+          "googlebooks:6yo6DwAAQBAJ"
+        ],
+        "proofMatches": false,
+        "targetShownInPrior": true
+      }
+    ],
+    "baselineActualSearch": true,
+    "finalActualSearch": true,
+    "priorChecked": [],
+    "finalCanonicalChecked": [],
+    "finalUserOrderChecked": [],
+    "disposition": "hold",
+    "proposal": null,
+    "gap": {
+      "seedIndex": 255,
+      "source": "MANGA|2017|[고화질] 미드나이트 불새",
+      "sourceId": "googlebooks:6yo6DwAAQBAJ",
+      "reason": "13권 PA8 미리보기 직접 열람 실패가 해소되지 않았다. 기존 구체 패널 설명 또는 표지나 임의 권차로 대체하지 않는다.",
+      "attempts": [
+        "https://play.google.com/books/reader?id=6yo6DwAAQBAJ&hl=ko&pg=GBS.PA8",
+        "https://www.googleapis.com/books/v1/volumes/6yo6DwAAQBAJ",
+        "https://www.latimes.com/entertainment/envelope/la-et-mn-whiplash-scene-20141209-story.html"
+      ]
+    }
+  },
+  {
+    "seedIndex": 368,
+    "edition": "MANGA|2011|Ghost in the shell. Stand alone complex",
+    "priorStatus": "legacy-not-served",
+    "diagnosis": "X 새 노출의 독립 검수에서 부분 통과로 판정된 기존 관계를 의도적으로 보류, 랭커 문제 아님",
+    "previousProofs": [
+      {
+        "id": "b3e472f4d9ca091af160",
+        "mode": "idea",
+        "registry": true,
+        "held": true,
+        "edgeMatches": false,
+        "rankEligible": true,
+        "candidate": false,
+        "candidateId": null,
+        "sameTitleFamily": false,
+        "targetReferenceReady": false,
+        "targetIds": [
+          "catalog:book:1984:1949",
+          "catalog:book:1984:series"
+        ],
+        "sourceIds": [
+          "googlebooks:00bqygAACAAJ"
+        ],
+        "proofMatches": false,
+        "targetShownInPrior": false
+      }
+    ],
+    "baselineActualSearch": true,
+    "finalActualSearch": true,
+    "priorChecked": [],
+    "finalCanonicalChecked": [],
+    "finalUserOrderChecked": [],
+    "disposition": "hold",
+    "proposal": null,
+    "gap": {
+      "seedIndex": 368,
+      "source": "MANGA|2011|Ghost in the shell. Stand alone complex",
+      "sourceId": "googlebooks:00bqygAACAAJ",
+      "reason": "공식 코단샤 2011.05.24 영어 인쇄본 1권(ISBN 9781935429852)의 고위 공직자 납치와 공안9과 수사 확인. 그러나 Google Books 키 00bqygAACAAJ가 정확히 1권인지 공개 서지 재접근 실패로 독립 입증되지 않아 해당 권의 사건을 임의 적용하지 않는다.",
+      "attempts": [
+        "https://kodansha.us/series/ghost-in-the-shell-stand-alone-complex/volume-1/",
+        "https://books.google.com/books?id=00bqygAACAAJ",
+        "https://www.googleapis.com/books/v1/volumes/00bqygAACAAJ"
+      ]
+    }
+  },
+  {
+    "seedIndex": 375,
+    "edition": "BOOK|1868|Scotland, Her Songs and Scenery",
+    "priorStatus": "admitted-not-displayed",
+    "diagnosis": "실물 인화 사진이 물리적 책의 표지/삽화 등 기존 단어 목록에 없어서 formal eligibility false. 관찰 근거에 붙인 인화 사진과 실제 책에 붙인 사진이라는 문장 모두 확인된 경우만 허용",
+    "previousProofs": [
+      {
+        "id": "81a69ea9454ac40418cb",
+        "mode": "visual",
+        "registry": true,
+        "held": false,
+        "edgeMatches": true,
+        "rankEligible": false,
+        "candidate": true,
+        "candidateId": "tmdb:movie:14784",
+        "sameTitleFamily": false,
+        "targetReferenceReady": true,
+        "targetIds": [
+          "tmdb:movie:14784"
+        ],
+        "sourceIds": [
+          "googlebooks:g4NxNOsBEv8C"
+        ],
+        "proofMatches": true,
+        "targetShownInPrior": false
+      }
+    ],
+    "baselineActualSearch": true,
+    "finalActualSearch": true,
+    "priorChecked": [],
+    "finalCanonicalChecked": [
+      {
+        "mode": "visual",
+        "slot": 1,
+        "target": "FILM|2006|더 폴",
+        "id": "81a69ea9454ac40418cb",
+        "receipt": "X-independent:81a69ea9454ac40418cb",
+        "sources": [
+          {
+            "edition": "BOOK|1868|Scotland, Her Songs and Scenery",
+            "source": "https://www.huntington.org/collections/lib-447015",
+            "label": "Huntington 도서관 소장 1868년 희귀본 447015",
+            "facet": "form",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|2006|더 폴",
+            "source": "https://mubi.com/en/notebook/posts/magical-mystery-tour-tarsem-on-the-fall",
+            "label": "공식 배급 MUBI 타셈 감독 인터뷰",
+            "facet": "form",
+            "kind": "observed"
+          }
+        ]
+      }
+    ],
+    "finalUserOrderChecked": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "target": "FILM|2006|더 폴",
+        "id": "81a69ea9454ac40418cb",
+        "receipt": "X-independent:81a69ea9454ac40418cb",
+        "sources": [
+          {
+            "edition": "BOOK|1868|Scotland, Her Songs and Scenery",
+            "source": "https://www.huntington.org/collections/lib-447015",
+            "label": "Huntington 도서관 소장 1868년 희귀본 447015",
+            "facet": "form",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|2006|더 폴",
+            "source": "https://mubi.com/en/notebook/posts/magical-mystery-tour-tarsem-on-the-fall",
+            "label": "공식 배급 MUBI 타셈 감독 인터뷰",
+            "facet": "form",
+            "kind": "observed"
+          }
+        ]
+      }
+    ],
+    "disposition": "recovered-displayed",
+    "proposal": null,
+    "gap": null
+  },
+  {
+    "seedIndex": 412,
+    "edition": "FILM|1997|시간을 달리는 소녀",
+    "priorStatus": "admitted-not-displayed",
+    "diagnosis": "동일 제목 cardKey hard veto, 기존 정책 유지",
+    "previousProofs": [
+      {
+        "id": "18032e9563d62bbfd43c",
+        "mode": "idea",
+        "registry": true,
+        "held": false,
+        "edgeMatches": true,
+        "rankEligible": true,
+        "candidate": true,
+        "candidateId": "tmdb:movie:14069",
+        "sameTitleFamily": true,
+        "targetReferenceReady": true,
+        "targetIds": [
+          "tmdb:movie:14069"
+        ],
+        "sourceIds": [
+          "tmdb:movie:339930"
+        ],
+        "proofMatches": true,
+        "targetShownInPrior": false
+      }
+    ],
+    "baselineActualSearch": true,
+    "finalActualSearch": true,
+    "priorChecked": [],
+    "finalCanonicalChecked": [
+      {
+        "mode": "story",
+        "slot": 1,
+        "target": "ANIME|2016|너의 이름은.",
+        "id": "1807ad819ac66b321653",
+        "receipt": "Y-independent:1807ad819ac66b321653",
+        "sources": [
+          {
+            "edition": "FILM|1997|시간을 달리는 소녀",
+            "source": "https://www.video.unext.jp/title/SID0018752",
+            "label": "U-NEXT 1997 실사판 공식 VOD",
+            "facet": "story",
+            "kind": "observed"
+          },
+          {
+            "edition": "ANIME|2016|너의 이름은.",
+            "source": "https://gkids.com/films/your-name/",
+            "label": "GKIDS 공식 배급 작품 소개",
+            "facet": "story",
+            "kind": "observed"
+          }
+        ]
+      }
+    ],
+    "finalUserOrderChecked": [
+      {
+        "mode": "story",
+        "slot": 1,
+        "target": "ANIME|2016|너의 이름은.",
+        "id": "1807ad819ac66b321653",
+        "receipt": "Y-independent:1807ad819ac66b321653",
+        "sources": [
+          {
+            "edition": "FILM|1997|시간을 달리는 소녀",
+            "source": "https://www.video.unext.jp/title/SID0018752",
+            "label": "U-NEXT 1997 실사판 공식 VOD",
+            "facet": "story",
+            "kind": "observed"
+          },
+          {
+            "edition": "ANIME|2016|너의 이름은.",
+            "source": "https://gkids.com/films/your-name/",
+            "label": "GKIDS 공식 배급 작품 소개",
+            "facet": "story",
+            "kind": "observed"
+          }
+        ]
+      }
+    ],
+    "disposition": "recovered-displayed",
+    "proposal": {
+      "proposal": {
+        "id": "1807ad819ac66b321653",
+        "seedIndex": 412,
+        "source": "FILM|1997|시간을 달리는 소녀",
+        "sourceId": "tmdb:movie:339930",
+        "sourceCreator": "가도카와 하루키",
+        "mode": "story",
+        "target": "ANIME|2016|너의 이름은.",
+        "targetId": "tmdb:movie:372058",
+        "targetCreator": "신카이 마코토",
+        "reason": "1997년 《시간을 달리는 소녀》의 가즈코는 실험실에서 라벤더 향을 맡고 쓰러진 뒤 같은 날을 반복하자 전학생 가즈오에게 상담한다. 《너의 이름은.》의 미쓰하와 타키는 어느 날 서로의 몸으로 깨어나 타인의 일상을 살아 보다가 직접 만나기로 결심한다. 일상을 뒤흔드는 기현상이 낯선 상대와 관계를 맺는 계기가 되고, 그 관계를 따라가야 기현상의 정체에 가까워지는 구조다.",
+        "sourceEvidence": {
+          "url": "https://www.video.unext.jp/title/SID0018752",
+          "label": "U-NEXT 1997 실사판 공식 VOD",
+          "anchor": "가도카와 하루키 감독, 라벤더 냄새, 반복되는 하루, 전학생 가즈오에게 상담; 가즈오의 정체"
+        },
+        "targetEvidence": {
+          "url": "https://gkids.com/films/your-name/",
+          "label": "GKIDS 공식 배급 작품 소개",
+          "anchor": "미쓰하와 타키가 몸을 바꿔 상대의 일상을 살고 직접 만나려 하자 연결의 실체가 운명을 위협"
+        }
+      },
+      "rating": {
+        "id": "1807ad819ac66b321653",
+        "grade": "strict",
+        "rationale": "U-NEXT 1997년판 L25–29에서 감독·실험실의 깨진 시험관과 라벤더·같은 날 반복·영국에서 돌아온 전학생 가즈오에게 상담한 사실을 확인했다. GKIDS L13에서 미쓰하와 타키의 서로 바뀐 몸, 서로의 삶을 경험함, 만나기로 한 결정과 연결의 진실이 운명을 위협함을 확인. 두 이야기에서 기현상이 인물 간 접촉을 유발하고 그 선택이 진실에 접근하게 한다는 명시적 사건 구조 비교가 성립한다.",
+        "checked": [
+          "https://www.video.unext.jp/title/SID0018752",
+          "https://gkids.com/films/your-name/"
+        ]
+      }
+    },
+    "gap": null
+  },
+  {
+    "seedIndex": 431,
+    "edition": "TV|2004|작은 아씨들",
+    "priorStatus": "admitted-not-displayed",
+    "diagnosis": "동일 제목 cardKey hard veto, 기존 정책 유지",
+    "previousProofs": [
+      {
+        "id": "9a391f5056e1943ae206",
+        "mode": "story",
+        "registry": true,
+        "held": false,
+        "edgeMatches": true,
+        "rankEligible": true,
+        "candidate": true,
+        "candidateId": "tmdb:tv:134675",
+        "sameTitleFamily": true,
+        "targetReferenceReady": true,
+        "targetIds": [
+          "tmdb:tv:134675"
+        ],
+        "sourceIds": [
+          "tmdb:tv:24924"
+        ],
+        "proofMatches": true,
+        "targetShownInPrior": false
+      }
+    ],
+    "baselineActualSearch": true,
+    "finalActualSearch": true,
+    "priorChecked": [],
+    "finalCanonicalChecked": [
+      {
+        "mode": "story",
+        "slot": 1,
+        "target": "FILM|2018|어느 가족",
+        "id": "167d37a84f92221a72a1",
+        "receipt": "Y-independent:167d37a84f92221a72a1",
+        "sources": [
+          {
+            "edition": "TV|2004|작은 아씨들",
+            "source": "https://programs.sbs.co.kr/programTemplate/amp/vod/littleladies/22000027482",
+            "label": "SBS 2004년 4월 25일 공식 2회 줄거리",
+            "facet": "story",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|2018|어느 가족",
+            "source": "https://www.gaga.co.jp/intls/shoplifters/",
+            "label": "GAGA 공식 해외 세일즈 소개",
+            "facet": "story",
+            "kind": "observed"
+          }
+        ]
+      }
+    ],
+    "finalUserOrderChecked": [
+      {
+        "mode": "story",
+        "slot": 1,
+        "target": "FILM|2018|어느 가족",
+        "id": "167d37a84f92221a72a1",
+        "receipt": "Y-independent:167d37a84f92221a72a1",
+        "sources": [
+          {
+            "edition": "TV|2004|작은 아씨들",
+            "source": "https://programs.sbs.co.kr/programTemplate/amp/vod/littleladies/22000027482",
+            "label": "SBS 2004년 4월 25일 공식 2회 줄거리",
+            "facet": "story",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|2018|어느 가족",
+            "source": "https://www.gaga.co.jp/intls/shoplifters/",
+            "label": "GAGA 공식 해외 세일즈 소개",
+            "facet": "story",
+            "kind": "observed"
+          }
+        ]
+      }
+    ],
+    "disposition": "recovered-displayed",
+    "proposal": {
+      "proposal": {
+        "id": "167d37a84f92221a72a1",
+        "seedIndex": 431,
+        "source": "TV|2004|작은 아씨들",
+        "sourceId": "tmdb:tv:24924",
+        "sourceCreator": "고흥식",
+        "mode": "story",
+        "target": "FILM|2018|어느 가족",
+        "targetId": "tmdb:movie:505192",
+        "targetCreator": "고레에다 히로카즈",
+        "reason": "2004년 《작은 아씨들》에서 미득은 아버지의 빚을 갚기 위해 채무 해결사 일을 맡았다가 선우의 어머니에게 빚을 요구하는 상황에 놓여 선우를 실망시킨다. 《어느 가족》에서는 빈곤 때문에 좀도둑질로 생계를 이어 가는 오사무의 가족이 추위에 떨던 소녀를 데려와 돌보고, 이후 예상치 못한 사건으로 가족의 비밀이 드러나 유대가 흔들린다. 경제적 곤궁 속에서 택한 생존 방식과 누군가를 돌보려는 마음이 충돌하면서 관계가 시험받는 이야기다.",
+        "sourceEvidence": {
+          "url": "https://programs.sbs.co.kr/programTemplate/amp/vod/littleladies/22000027482",
+          "label": "SBS 2004년 4월 25일 공식 2회 줄거리",
+          "anchor": "아버지 빚을 갚기 위한 해결사 노릇, 채무 독촉 상대가 선우 어머니, 선우의 실망"
+        },
+        "targetEvidence": {
+          "url": "https://www.gaga.co.jp/intls/shoplifters/",
+          "label": "GAGA 공식 해외 세일즈 소개",
+          "anchor": "빈곤한 가족, 소매치기가 아닌 상점 물건 훔치기, 추운 날 발견한 여자아이 보호, 사건으로 비밀 및 가족 유대 동요"
+        }
+      },
+      "rating": {
+        "id": "167d37a84f92221a72a1",
+        "grade": "strict",
+        "rationale": "SBS 2004.04.25 2회 L18–19에서 미득이 아버지 빚을 갚는 조건으로 해결사 일을 맡고, 선우의 어머니에게 돈을 요구하여 선우가 실망하는 연쇄를 확인. GAGA L91–93에서 빈곤 속 상점 물건 훔치기로 생활하는 가족이 추운 날 소녀를 돌보기로 하고 이후 비밀이 드러나 관계가 흔들림을 확인. 앞 작품의 돈 독촉으로 인한 관계 균열과 뒤 작품의 곤궁한 가족이 타인을 돌보는 결정으로 관계가 시험받는 구체적인 생존·관계 갈등 구조가 성립하며 소녀 구조가 후일 모든 비밀을 직접 폭로했다고 단정하지 않는다.",
+        "checked": [
+          "https://programs.sbs.co.kr/programTemplate/amp/vod/littleladies/22000027482",
+          "https://www.gaga.co.jp/intls/shoplifters/"
+        ]
+      }
+    },
+    "gap": null
+  },
+  {
+    "seedIndex": 432,
+    "edition": "TV|2010|피아니스트",
+    "priorStatus": "legacy-not-served",
+    "diagnosis": "X 새 노출의 독립 검수에서 부분 통과로 판정된 기존 관계를 의도적으로 보류, 랭커 문제 아님",
+    "previousProofs": [
+      {
+        "id": "28306e465da86edf9d9a",
+        "mode": "visual",
+        "registry": true,
+        "held": true,
+        "edgeMatches": false,
+        "rankEligible": true,
+        "candidate": false,
+        "candidateId": null,
+        "sameTitleFamily": false,
+        "targetReferenceReady": true,
+        "targetIds": [
+          "tmdb:movie:244786"
+        ],
+        "sourceIds": [
+          "tmdb:tv:256839"
+        ],
+        "proofMatches": false,
+        "targetShownInPrior": true
+      }
+    ],
+    "baselineActualSearch": true,
+    "finalActualSearch": true,
+    "priorChecked": [],
+    "finalCanonicalChecked": [],
+    "finalUserOrderChecked": [],
+    "disposition": "hold",
+    "proposal": {
+      "proposal": {
+        "id": "c4209eb5738b4ab5256b",
+        "seedIndex": 432,
+        "source": "TV|2010|피아니스트",
+        "sourceId": "tmdb:tv:256839",
+        "sourceCreator": "문준하",
+        "mode": "STORY",
+        "target": "ANIME|2023|블루 자이언트",
+        "targetId": "tmdb:movie:887870",
+        "targetCreator": "타치카와 유즈루",
+        "reason": "《피아니스트》의 기간제 교사 윤인사는 피아노 수리공 오제로의 숨겨 온 연주 실력을 발견하고 선생님을 찾아 주려 한다. 《블루 자이언트》의 색소폰 연주자 다이는 피아니스트 유키노리를 설득하고 친구 슌지에게 드럼을 배우게 해 재즈 트리오를 만든다. 혼자 연주하던 재능이 타인의 발견과 제안을 거쳐 새로운 음악적 관계를 맺는 과정을, 멘토링과 합주라는 다른 방식으로 보여 준다.",
+        "sourceEvidence": {
+          "url": "https://www.youtube.com/watch?v=e3710zTO7f0",
+          "label": "KBS WORLD TV 공식 2010 단막극 영상 소개",
+          "anchor": "독학 피아노 수리공 제로, 인사의 실력 발견과 음악 교사 물색"
+        },
+        "targetEvidence": {
+          "url": "https://gkids.com/films/blue-giant/",
+          "label": "GKIDS 2023 극장판 공식 소개",
+          "anchor": "다이의 연주에 설득된 유키노리와 드럼을 배우는 슌지, 재즈 트리오"
+        }
+      },
+      "rating": {
+        "id": "c4209eb5738b4ab5256b",
+        "grade": "partial",
+        "rationale": "GKIDS는 다이·유키노리·슌지 트리오 결성의 구체적 사실 확인. KBS World YouTube 원 링크 접근 불가, KBS 정식 24회 VOD는 페이지를 열었지만 상세 줄거리/실물 장면 미확인. 배급판 설명은 피아노 조율공과 초등 교사 만남만 확인하며 교사 물색의 인과는 입증 못 함. AsianWiki에 유사 내용 있으나 엄격 원자료 기준 미달.",
+        "checked": [
+          "https://www.youtube.com/watch?v=e3710zTO7f0",
+          "https://gkids.com/films/blue-giant/",
+          "https://vod.kbs.co.kr/index.html?broadcast_complete_yn=Y&local_station_code=00&program_code=T2010-0337&program_id=PS-0001116606-01-000&sname=vod&source=episode&stype=vod"
+        ]
+      }
+    },
+    "gap": null
+  },
+  {
+    "seedIndex": 469,
+    "edition": "ANIME|2001|센과 치히로의 행방불명",
+    "priorStatus": "legacy-not-served",
+    "diagnosis": "X 새 노출의 독립 검수에서 부분 통과로 판정된 기존 관계를 의도적으로 보류, 랭커 문제 아님",
+    "previousProofs": [
+      {
+        "id": "dfd4ddd579e82195aae5",
+        "mode": "visual",
+        "registry": true,
+        "held": true,
+        "edgeMatches": false,
+        "rankEligible": true,
+        "candidate": false,
+        "candidateId": null,
+        "sameTitleFamily": false,
+        "targetReferenceReady": true,
+        "targetIds": [
+          "tmdb:movie:527962"
+        ],
+        "sourceIds": [
+          "catalog:anime:센과치히로의행방불명:2001"
+        ],
+        "proofMatches": false,
+        "targetShownInPrior": false
+      }
+    ],
+    "baselineActualSearch": true,
+    "finalActualSearch": true,
+    "priorChecked": [],
+    "finalCanonicalChecked": [
+      {
+        "mode": "story",
+        "slot": 1,
+        "target": "FILM|2017|코코",
+        "id": "f0a7581db68afd224bf5",
+        "receipt": "Y-independent:f0a7581db68afd224bf5",
+        "sources": [
+          {
+            "edition": "ANIME|2001|센과 치히로의 행방불명",
+            "source": "https://gkids.com/films/spirited-away/",
+            "label": "GKIDS 2001년 미야자키 하야오 극장판 공식 소개",
+            "facet": "story",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|2017|코코",
+            "source": "https://www.pixar.com/coco",
+            "label": "픽사 제작사 공식 작품 및 인물 소개",
+            "facet": "story",
+            "kind": "observed"
+          }
+        ]
+      }
+    ],
+    "finalUserOrderChecked": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "target": "FILM|2017|코코",
+        "id": "f0a7581db68afd224bf5",
+        "receipt": "Y-independent:f0a7581db68afd224bf5",
+        "sources": [
+          {
+            "edition": "ANIME|2001|센과 치히로의 행방불명",
+            "source": "https://gkids.com/films/spirited-away/",
+            "label": "GKIDS 2001년 미야자키 하야오 극장판 공식 소개",
+            "facet": "story",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|2017|코코",
+            "source": "https://www.pixar.com/coco",
+            "label": "픽사 제작사 공식 작품 및 인물 소개",
+            "facet": "story",
+            "kind": "observed"
+          }
+        ]
+      }
+    ],
+    "disposition": "recovered-displayed",
+    "proposal": {
+      "proposal": {
+        "id": "f0a7581db68afd224bf5",
+        "seedIndex": 469,
+        "source": "ANIME|2001|센과 치히로의 행방불명",
+        "sourceId": "catalog:anime:센과치히로의행방불명:2001",
+        "sourceCreator": "미야자키 하야오",
+        "mode": "STORY",
+        "target": "FILM|2017|코코",
+        "targetId": "tmdb:movie:354912",
+        "targetCreator": "리 언크리치",
+        "reason": "《센과 치히로의 행방불명》의 치히로는 가족과 들어간 버려진 마을에서 부모가 변신하자 유바바의 목욕탕에서 일하며 부모를 구할 길을 찾는다. 《코코》의 미겔은 조상들의 세계에서 헥토르를 만나 가족이 음악을 금지한 전통 뒤의 비밀을 알아낸다. 낯선 세계의 규칙을 익히는 모험이 가족을 되찾거나 가족사를 새로 이해하는 여정으로 연결된다.",
+        "sourceEvidence": {
+          "url": "https://gkids.com/films/spirited-away/",
+          "label": "GKIDS 2001년 미야자키 하야오 극장판 공식 소개",
+          "anchor": "폐촌에 들른 가족, 부모 변신, 유바바의 목욕탕에서 일하는 치히로와 부모 구출"
+        },
+        "targetEvidence": {
+          "url": "https://www.pixar.com/coco",
+          "label": "픽사 제작사 공식 작품 및 인물 소개",
+          "anchor": "미겔이 조상 세계에서 헥토르를 만나 가족의 금지된 음악 전통과 비밀을 탐색"
+        }
+      },
+      "rating": {
+        "id": "f0a7581db68afd224bf5",
+        "grade": "strict",
+        "rationale": "GKIDS 원본 2001 소개와 Pixar 원작 공식 소개가 양측 사건 및 인물의 목표를 확인. 이세계의 규칙과 조력자를 통해 가족 구출/가족 음악 금지의 내력을 알아내는 구체적 서사 비교.",
+        "checked": [
+          "https://gkids.com/films/spirited-away/",
+          "https://www.pixar.com/coco"
+        ]
+      }
+    },
+    "gap": null
+  },
+  {
+    "seedIndex": 475,
+    "edition": "BOOK|1977|눈길",
+    "priorStatus": "identity-unresolved",
+    "diagnosis": "수정된 편집 원장에 안정 ID와 원표지 없음; search에는 포스터 있는 편집 작품만 들어옴. LTI 원작 기록+2012 대표 표지 명시 검색 전용 복구",
+    "previousProofs": [],
+    "baselineActualSearch": false,
+    "finalActualSearch": true,
+    "priorChecked": [],
+    "finalCanonicalChecked": [
+      {
+        "mode": "mood",
+        "slot": 1,
+        "target": "FILM|2022|애프터썬",
+        "id": "517805a95c7886b14fa8",
+        "receipt": "Y-independent:517805a95c7886b14fa8",
+        "sources": [
+          {
+            "edition": "BOOK|1977|눈길",
+            "source": "https://library.ltikorea.or.kr/originalworks/100762",
+            "label": "한국문학번역원 이청준 원작 정보",
+            "facet": "mood",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|2022|애프터썬",
+            "source": "https://a24films.com/films/aftersun",
+            "label": "A24 2022년 샬롯 웰스 작품 소개",
+            "facet": "mood",
+            "kind": "observed"
+          }
+        ]
+      }
+    ],
+    "finalUserOrderChecked": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "target": "FILM|2022|애프터썬",
+        "id": "517805a95c7886b14fa8",
+        "receipt": "Y-independent:517805a95c7886b14fa8",
+        "sources": [
+          {
+            "edition": "BOOK|1977|눈길",
+            "source": "https://library.ltikorea.or.kr/originalworks/100762",
+            "label": "한국문학번역원 이청준 원작 정보",
+            "facet": "mood",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|2022|애프터썬",
+            "source": "https://a24films.com/films/aftersun",
+            "label": "A24 2022년 샬롯 웰스 작품 소개",
+            "facet": "mood",
+            "kind": "observed"
+          }
+        ]
+      }
+    ],
+    "disposition": "recovered-displayed",
+    "proposal": {
+      "proposal": {
+        "id": "517805a95c7886b14fa8",
+        "seedIndex": 475,
+        "source": "BOOK|1977|눈길",
+        "sourceId": "catalog:book:눈길:1977",
+        "sourceCreator": "이청준",
+        "mode": "mood",
+        "target": "FILM|2022|애프터썬",
+        "targetId": "tmdb:movie:965150",
+        "targetCreator": "샬롯 웰스",
+        "reason": "이청준의 1977년 단편 《눈길》에서 아들은 어머니가 아내에게 옛 눈길의 사연을 들려주는 것을 엿듣고, 잠든 척한 채 눈물을 흘린다. 《애프터썬》에서는 성인이 된 소피가 아버지와의 마지막 휴가를 돌아보며 당시 자신이 몰랐던 그의 모습을 이해하려 한다. 자식이 뒤늦게 부모의 사연을 알아차리는 순간, 추억의 온기가 씁쓸한 애틋함으로 바뀌는 여운이 닮았다.",
+        "sourceEvidence": {
+          "url": "https://library.ltikorea.or.kr/originalworks/100762",
+          "label": "한국문학번역원 이청준 원작 정보",
+          "anchor": "1977 문예중앙 창간호 단편; narration of mother speaking to wife, tears and pretending sleep"
+        },
+        "targetEvidence": {
+          "url": "https://a24films.com/films/aftersun",
+          "label": "A24 2022년 샬롯 웰스 작품 소개",
+          "anchor": "Sophie reflects on last vacation, reconciling the father she knew with the man she did not"
+        }
+      },
+      "rating": {
+        "id": "517805a95c7886b14fa8",
+        "grade": "strict",
+        "rationale": "LTI Korea가 1977 문예중앙 창간호 단편과 아들 눈물·잠든 척을 명시. A24 공식 소개의 마지막 여행 회상과 Wells 2022 직접 노트에서 약 20년 뒤 성인 소피 시점 및 사랑·그리움·상실의 정서를 명시. 뒤늦은 부모 이해의 MOOD 적합.",
+        "checked": [
+          "https://library.ltikorea.or.kr/originalworks/100762",
+          "https://a24films.com/films/aftersun",
+          "https://production.a24films.com/notes/2022/10/a-note-from-charlotte-wells"
+        ]
+      }
+    },
+    "gap": null
+  },
+  {
+    "seedIndex": 533,
+    "edition": "ANIME|2001|천년여우",
+    "priorStatus": "legacy-not-served",
+    "diagnosis": "X 새 노출의 독립 검수에서 부분 통과로 판정된 기존 관계를 의도적으로 보류, 랭커 문제 아님",
+    "previousProofs": [
+      {
+        "id": "8dc691547efa669f6edc",
+        "mode": "story",
+        "registry": true,
+        "held": true,
+        "edgeMatches": false,
+        "rankEligible": true,
+        "candidate": false,
+        "candidateId": null,
+        "sameTitleFamily": false,
+        "targetReferenceReady": true,
+        "targetIds": [
+          "anilist:30002",
+          "catalog:manga:베르세르크:series"
+        ],
+        "sourceIds": [
+          "anilist:1033"
+        ],
+        "proofMatches": false,
+        "targetShownInPrior": false
+      }
+    ],
+    "baselineActualSearch": true,
+    "finalActualSearch": true,
+    "priorChecked": [],
+    "finalCanonicalChecked": [
+      {
+        "mode": "deep",
+        "slot": 1,
+        "target": "FILM|2006|더 폴",
+        "id": "b0c4686e508f58fd773f",
+        "receipt": "Y-independent:b0c4686e508f58fd773f",
+        "sources": [
+          {
+            "edition": "ANIME|2001|천년여우",
+            "source": "https://store.gkids.com/products/millennium-actress-blu-ray-dvd",
+            "label": "GKIDS 2001년 곤 사토시 작품 공식 배급 소개",
+            "facet": "deep",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|2006|더 폴",
+            "source": "https://mubi.com/en/thefall",
+            "label": "MUBI 공식 2006년 타셈 싱 작품 복원 배급 소개",
+            "facet": "deep",
+            "kind": "observed"
+          }
+        ]
+      }
+    ],
+    "finalUserOrderChecked": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "target": "FILM|2006|더 폴",
+        "id": "b0c4686e508f58fd773f",
+        "receipt": "Y-independent:b0c4686e508f58fd773f",
+        "sources": [
+          {
+            "edition": "ANIME|2001|천년여우",
+            "source": "https://store.gkids.com/products/millennium-actress-blu-ray-dvd",
+            "label": "GKIDS 2001년 곤 사토시 작품 공식 배급 소개",
+            "facet": "deep",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|2006|더 폴",
+            "source": "https://mubi.com/en/thefall",
+            "label": "MUBI 공식 2006년 타셈 싱 작품 복원 배급 소개",
+            "facet": "deep",
+            "kind": "observed"
+          }
+        ]
+      }
+    ],
+    "disposition": "recovered-displayed",
+    "proposal": {
+      "proposal": {
+        "id": "b0c4686e508f58fd773f",
+        "seedIndex": 533,
+        "source": "ANIME|2001|천년여우",
+        "sourceId": "anilist:1033",
+        "sourceCreator": "곤 사토시",
+        "mode": "DEEP",
+        "target": "FILM|2006|더 폴",
+        "targetId": "tmdb:movie:14784",
+        "targetCreator": "타셈 싱",
+        "reason": "《천년여우》에서 은퇴한 배우 치요코는 다큐멘터리 감독 겐야에게 자신의 삶과 영화 속 배역을 엮어 이야기하고, 감독과 촬영기사도 그 이야기 속 사건에 뛰어든다. 《더 폴》에서는 입원한 스턴트맨 로이가 소녀에게 복수 모험담을 들려주고, 이야기는 소녀의 상상 속 풍경으로 이어진다. 한쪽은 실제 인생을 배역과 결합한 회고, 다른 쪽은 허구를 듣는 아이의 상상으로, 이야기를 듣는 사람에게 그 세계를 열어 주는 서로 다른 서술 구조다.",
+        "sourceEvidence": {
+          "url": "https://store.gkids.com/products/millennium-actress-blu-ray-dvd",
+          "label": "GKIDS 2001년 곤 사토시 작품 공식 배급 소개",
+          "anchor": "다큐멘터리 감독 겐야의 방문, 치요코의 생애와 출연작 배역 혼합, 듣던 두 사람이 이야기 속에 들어감"
+        },
+        "targetEvidence": {
+          "url": "https://mubi.com/en/thefall",
+          "label": "MUBI 공식 2006년 타셈 싱 작품 복원 배급 소개",
+          "anchor": "병원에서 스턴트맨 로이가 소녀에게 들려주는 복수 이야기, 그녀의 상상 속 풍경"
+        }
+      },
+      "rating": {
+        "id": "b0c4686e508f58fd773f",
+        "grade": "strict",
+        "rationale": "GKIDS 2001 작품 소개에서 치요코의 생애와 배역의 결합 및 인터뷰 진행자·촬영기사가 이야기 속에 끼어드는 사실 확인. MUBI 2006 정확 페이지로 리디렉션되고 병원 스턴트맨 로이의 복수 이야기와 아이의 상상 속 풍경을 확인. 듣는 사람과 이야기의 상호 관계를 회고/허구로 구별하는 구체적 서술 구조의 교차매체 비교.",
+        "checked": [
+          "https://store.gkids.com/products/millennium-actress-blu-ray-dvd",
+          "https://mubi.com/en/thefall"
+        ]
+      }
+    },
+    "gap": null
+  },
+  {
+    "seedIndex": 551,
+    "edition": "BOOK|2024|변신",
+    "priorStatus": "admitted-not-displayed",
+    "diagnosis": "동일 제목 cardKey hard veto, 기존 정책 유지",
+    "previousProofs": [
+      {
+        "id": "366ca2e3b5a0705eb759",
+        "mode": "idea",
+        "registry": true,
+        "held": false,
+        "edgeMatches": true,
+        "rankEligible": true,
+        "candidate": true,
+        "candidateId": "catalog:book:변신:series",
+        "sameTitleFamily": true,
+        "targetReferenceReady": false,
+        "targetIds": [
+          "catalog:book:변신:1915",
+          "catalog:book:변신:series",
+          "googlebooks:Bo7VDwAAQBAJ"
+        ],
+        "sourceIds": [
+          "googlebooks:wfb-EAAAQBAJ"
+        ],
+        "proofMatches": true,
+        "targetShownInPrior": false
+      }
+    ],
+    "baselineActualSearch": true,
+    "finalActualSearch": true,
+    "priorChecked": [],
+    "finalCanonicalChecked": [
+      {
+        "mode": "idea",
+        "slot": 1,
+        "target": "MANGA|2024|파리대왕: 그래픽 노블",
+        "id": "d2d9648f77d391c5dced",
+        "receipt": "Y-independent:d2d9648f77d391c5dced",
+        "sources": [
+          {
+            "edition": "BOOK|2024|변신",
+            "source": "https://play.google.com/store/books/details/%EB%B3%80%EC%8B%A0?hl=ko&id=wfb-EAAAQBAJ",
+            "label": "도서출판 여여심 2024년 정확 eBook 저자 머리말",
+            "facet": "idea",
+            "kind": "observed"
+          },
+          {
+            "edition": "MANGA|2024|파리대왕: 그래픽 노블",
+            "source": "https://m.yes24.com/Goods/Detail/133976819",
+            "label": "민음사 2024 한국어 그래픽 노블 전자책 출판사 리뷰",
+            "facet": "idea",
+            "kind": "observed"
+          }
+        ]
+      }
+    ],
+    "finalUserOrderChecked": [
+      {
+        "mode": "idea",
+        "slot": 1,
+        "target": "MANGA|2024|파리대왕: 그래픽 노블",
+        "id": "d2d9648f77d391c5dced",
+        "receipt": "Y-independent:d2d9648f77d391c5dced",
+        "sources": [
+          {
+            "edition": "BOOK|2024|변신",
+            "source": "https://play.google.com/store/books/details/%EB%B3%80%EC%8B%A0?hl=ko&id=wfb-EAAAQBAJ",
+            "label": "도서출판 여여심 2024년 정확 eBook 저자 머리말",
+            "facet": "idea",
+            "kind": "observed"
+          },
+          {
+            "edition": "MANGA|2024|파리대왕: 그래픽 노블",
+            "source": "https://m.yes24.com/Goods/Detail/133976819",
+            "label": "민음사 2024 한국어 그래픽 노블 전자책 출판사 리뷰",
+            "facet": "idea",
+            "kind": "observed"
+          }
+        ]
+      }
+    ],
+    "disposition": "recovered-displayed",
+    "proposal": {
+      "proposal": {
+        "id": "d2d9648f77d391c5dced",
+        "seedIndex": 551,
+        "source": "BOOK|2024|변신",
+        "sourceId": "googlebooks:wfb-EAAAQBAJ",
+        "sourceCreator": "김남열",
+        "mode": "idea",
+        "target": "MANGA|2024|파리대왕: 그래픽 노블",
+        "targetId": "googlebooks:uEslEQAAQBAJ",
+        "targetCreator": "윌리엄 골딩 · 에메 드 용",
+        "reason": "김남열의 2024년 《변신》은 까마귀와 백로의 비유를 들어 급변하는 환경에 적응하며 생존하려는 사람이 인간성까지 잃을 수 있다고 경고한다. 《파리대왕: 그래픽 노블》에서는 어른 없는 무인도에서 소년들이 새 사회를 만들지만 질서를 지키려는 랠프와 생존 본능에 따라 움직이는 잭이 충돌한다. 현실에 적응하며 살아남는 일과 인간다운 규범을 지키는 일이 양립할 수 있는지를 논설과 우화가 서로 다른 형식으로 묻는다.",
+        "sourceEvidence": {
+          "url": "https://play.google.com/store/books/details/%EB%B3%80%EC%8B%A0?hl=ko&id=wfb-EAAAQBAJ",
+          "label": "도서출판 여여심 2024년 정확 eBook 저자 머리말",
+          "anchor": "까마귀와 백로의 비유, 환경 변화와 생존 노력, 인간성 상실에 대한 경고"
+        },
+        "targetEvidence": {
+          "url": "https://m.yes24.com/Goods/Detail/133976819",
+          "label": "민음사 2024 한국어 그래픽 노블 전자책 출판사 리뷰",
+          "anchor": "어른 없는 무인도, 새 사회와 질서, 랠프와 잭의 신념 충돌; 아메 데용 각색·그림"
+        }
+      },
+      "rating": {
+        "id": "d2d9648f77d391c5dced",
+        "grade": "strict",
+        "rationale": "Google Play의 정확 2024년 김남열 전자책 L39–44에서 환경에 따라 까마귀·백로처럼 적응하는 생존과 인간성 고갈의 관계 확인. YES24 민음사 2024 전자책 ISBN9788937428050 L253–261의 출판사 리뷰에서 고립된 소년들의 규칙·리더 선출, 발언권과 민주적 체제를 중시하는 랠프와 사냥·야생성 및 생존 본능에 따른 잭의 대립을 확인. 적응과 규범 사이 긴장의 구체적인 논설과 우화 비교이며 책과 그래픽 노블의 차이도 명확하다. Google Books ID 직접 재열람은 불가했으나 정확 출판사·연도·ISBN 및 각색 판본 소개는 정상 열람했다.",
+        "checked": [
+          "https://play.google.com/store/books/details/%EB%B3%80%EC%8B%A0?hl=ko&id=wfb-EAAAQBAJ",
+          "https://m.yes24.com/Goods/Detail/133976819"
+        ]
+      }
+    },
+    "gap": null
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "row": 239,
+    "source": "MANGA|1982|바람계곡의 나우시카",
+    "sourceId": "anilist:30651",
+    "oldTarget": "MANGA|1989|베르세르크",
+    "oldTargetId": "catalog:manga:베르세르크:series",
+    "target": "MANGA|1982|아키라",
+    "targetId": "anilist:30664",
+    "visualA": {
+      "url": "https://hondana-image.s3.amazonaws.com/book/image/504000/674ee268-8b23-49d2-859d-1422000e1383.jpg",
+      "source": "https://hondana-image.s3.amazonaws.com/book/image/504000/674ee268-8b23-49d2-859d-1422000e1383.jpg",
+      "text": "도쿠마쇼텐 일본 1권 표지의 안쪽 그림에서 푸른 인물은 중앙을 크게 가로지르고 팔과 다리는 오른쪽 가장자리까지 뻗는다. 아래의 흰 전경 물체와 눈의 바깥 윤곽은 그림 테두리에서 잘린다.",
+      "claim": "도쿠마쇼텐 일본 1권 표지의 안쪽 그림에서 푸른 인물은 중앙을 크게 가로지르고 팔과 다리는 오른쪽 가장자리까지 뻗는다. 아래의 흰 전경 물체와 눈의 바깥 윤곽은 그림 테두리에서 잘린다.",
+      "label": "도쿠마쇼텐 일본 단행본 1권 표지",
+      "anchor": "일본 1권 표지 안쪽 그림, 푸른 인물과 프레임에 잘린 흰 전경 물체"
+    },
+    "visualB": {
+      "url": "https://dvs-cover.kodansha.co.jp/0000002123/Tuc9H6JLFgNHJErkhsELlNz6KV3qYG2Nthv7jyaY.jpg",
+      "source": "https://dvs-cover.kodansha.co.jp/0000002123/Tuc9H6JLFgNHJErkhsELlNz6KV3qYG2Nthv7jyaY.jpg",
+      "text": "고단샤 일본 1권 표지는 흰 오토바이를 붉은 바닥 위로 비스듬히 눕힌다. 기체 앞의 둥근 붉은 부분과 큰 차체가 가운데를 차지하고, 그 실루엣이 뒤 인물의 몸 일부를 가린다.",
+      "claim": "고단샤 일본 1권 표지는 흰 오토바이를 붉은 바닥 위로 비스듬히 눕힌다. 기체 앞의 둥근 붉은 부분과 큰 차체가 가운데를 차지하고, 그 실루엣이 뒤 인물의 몸 일부를 가린다.",
+      "label": "고단샤 AKIRA 일본 단행본 1권 표지",
+      "anchor": "ISBN 9784061037113 · 표지 중앙의 기울어진 오토바이와 인물"
+    },
+    "bridge": "두 일본판 1권 표지에서 밝은 물체와 인물 윤곽을 비스듬히 겹쳐 깊이를 만든다. 나우시카는 중앙의 푸른 몸을 크게 펼치고 흰 전경 물체를 테두리에서 자르며, 아키라는 쓰러진 흰 오토바이가 가운데를 가로지르며 뒤 인물을 일부 가린다.",
+    "sourceIdentity": {
+      "url": "https://www.tokuma.jp/book/b504000.html",
+      "claim": "미야자키 하야오 원작 만화 《風の谷のナウシカ》 일본 단행본 1권의 출판사 서지 및 표지. 1982년 시작한 연재 만화이며 1984년 영화 아님."
+    },
+    "targetIdentity": {
+      "url": "https://www.kodansha.co.jp/comic/products/0000002123",
+      "claim": "오토모 가쓰히로 《AKIRA (1)》, ISBN 9784061037113. 1982년 연재 시작 원작의 단행본이며 1988년 영화가 아니다."
+    },
+    "status": "source-checked"
+  }
+]

@@ -103,6 +103,13 @@ async function installApiMocks(page) {
   return state;
 }
 
+async function signInFixture(page){
+  await page.route('**/api/auth-session',route=>route.fulfill({json:{user:{id:'authenticated-fixture',email:'reader@example.test'}}}));
+  await page.evaluate(()=>localStorage.setItem('taste-constellation.supabase-session.v1',JSON.stringify({access_token:'authenticated-fixture-token',expires_at:4e9,family:'authenticated-fixture'})));
+  await page.reload();await expect(page.locator('#authLabel')).toHaveText('reader@example.test');
+  await expect(page.locator('#archiveCount')).toHaveText('0');
+}
+
 async function expectNoSeriousAccessibilityViolations(page, label) {
   const results = await new AxeBuilder({page})
     .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'])
@@ -198,7 +205,7 @@ test('Google login stays visible during setup and can retry after a network erro
 });
 
 for(const action of ['save','archive']){
-  test(`Google login resumes the ${action} action from its inline card`,async ({page})=>{
+  test(`Google login from the ${action} trial opens account archive without writing`,async ({page})=>{
     const origin=new URL(page.url()).origin, provider=origin+'/mock-supabase';
     let archiveWrites=0;
     await page.route('**/api/archive',route=>{
@@ -216,28 +223,23 @@ for(const action of ['save','archive']){
     }));
     await page.reload();
     await expect(page.locator('#authButton')).toHaveText('로그인');
+    await expect(page.locator('#trialOpenArchive')).toBeVisible();
     if(action==='save'){
       await page.getByRole('combobox',{name:'작품 검색'}).fill('퍼소나');
       await page.getByRole('option',{name:/퍼소나/}).click();
       await page.locator('#saveBtn').click();
-    }else{
-      await page.locator('[data-view="archive"]').click();
-      await expect(page.locator('#archiveContent')).toBeHidden();
-    }
-    const card=page.locator(action==='save'?'#saveAuthCard':'#archiveAuthCard');
+      await expect(page.locator('#saveBtn')).toContainText('임시 성좌에서 빼기');
+      await page.locator('#trialOpenArchive').click();
+    }else await page.locator('[data-view="archive"]').click();
+    await expect(page.locator('#archiveContent')).toBeHidden();
+    const card=page.locator('#trialArchive');
     await expect(card).toBeVisible();
-    await expect(page.locator('#authDialog')).toBeHidden();
-    const signIn=card.getByRole('button',{name:'Google로 로그인'});
-    if(action==='save')await expect(signIn).toBeFocused();
-    await signIn.click();
+    await card.locator('#trialLogin').click();
     await expect(page.locator('#authButton')).toHaveText('reader@example.test');
-    if(action==='save'){
-      await expect(page.locator('#saveDialog')).toBeVisible();
-      await expect(page.locator('#saveDialogTitle')).toHaveText('퍼소나');
-    }else{
-      await expect(page.locator('#archiveContent')).toBeVisible();
-      await expect(card).toBeHidden();
-    }
+    await expect(page.locator('#archiveContent')).toBeVisible();
+    await expect(card).toBeHidden();
+    if(action==='save')await expect(page.locator('#trialTransfer')).toBeVisible();
+    await expect(page.locator('#saveDialog')).toBeHidden();
     expect(archiveWrites).toBe(0);
   });
 }
@@ -249,7 +251,11 @@ test('poster orbit changes the featured work in place and keeps all curated awar
   await page.goto('/');
   const orbit = page.getByRole('group', {name: '포스터 성운'});
   const awards = page.locator('#awardContext');
-  await expect(orbit.getByRole('link', {name: '신세기 에반게리온 작품 정보'})).toBeVisible();
+  await expect(awards).toBeHidden();
+  if(await page.locator('#mobileWorkOverview #nebulaStage').count())await expect(orbit).toBeHidden();
+  else await expect(orbit.getByRole('link', {name: /신세기 에반게리온.*작품 정보/})).toBeVisible();
+  await page.locator('#workDetails summary').click();
+  await expect(orbit.getByRole('link', {name: /신세기 에반게리온.*작품 정보/})).toBeVisible();
   await expect(page.locator('#workQuote')).toHaveText('“고슴도치의 딜레마를 세계의 종말까지 밀어붙인 작품.”');
   await expect(awards.getByText('Seiun Award')).toBeVisible();
   await expect(awards.getByText('Animation Kobe Award')).toBeVisible();
@@ -260,8 +266,9 @@ test('poster orbit changes the featured work in place and keeps all curated awar
   await expect(related).toHaveCount(2);
   const initial=await related.allTextContents();
   await page.locator('.quick-picks [data-work="parasite"]').click();
-  await expect(orbit.getByRole('link', {name: '기생충 작품 정보'})).toBeVisible();
   await expect(page.locator('#workTitle')).toHaveText('기생충');
+  await expect(awards).toBeHidden();await page.locator('#workDetails summary').click();
+  await expect(orbit.getByRole('link', {name: /기생충.*작품 정보/})).toBeVisible();
   await expect(page.locator('#workQuote')).toHaveText('“한 집의 잔디를 적신 비가 다른 집의 안방을 삼키는 작품.”');
   await expect(awards.getByText('Cannes Palme d’Or')).toBeVisible();
   await expect(related).toHaveCount(2);
@@ -439,7 +446,10 @@ test('mobile header keeps the brand, navigation, and a long account email readab
 
 test('primary screens meet WCAG A and AA without serious violations', async ({page}) => {
   await expectNoSeriousAccessibilityViolations(page, '탐색 화면');
-
+  await page.locator('[data-view="archive"]').click();
+  await expect(page.locator('#trialArchive')).toBeVisible();
+  await expectNoSeriousAccessibilityViolations(page, '임시 성좌 화면');
+  await signInFixture(page);
   await page.locator('#saveBtn').click();
   await expect(page.locator('#saveDialog')).toBeVisible();
   await expectNoSeriousAccessibilityViolations(page, '저장 대화상자');
@@ -461,6 +471,7 @@ test('privacy page publishes the active retention policy on desktop and mobile',
 });
 
 test('visible cards, click, cross-media open and save carry the selected mode', async ({page})=>{
+  await signInFixture(page);
   const events=[];
   page.on('request',req=>{
     if(new URL(req.url()).pathname==='/api/recommendation-events'){
@@ -716,6 +727,7 @@ test('an outage retains exact results and supports touch retry, then plain no-ma
 });
 
 test('verified film to recommended book survives save and reload without counting test traffic',async({page,isMobile})=>{
+  await signInFixture(page);
   const activate=target=>isMobile?target.tap():target.click();
   await page.locator('#searchInput').fill('컨택트 영화');
   await activate(page.getByRole('option',{name:/2016.*드니 빌뇌브/}));

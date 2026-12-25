@@ -1,0 +1,36 @@
+[
+  {
+    "seedIndex": 377,
+    "source": "BOOK|1891|Chronicles of the Schoenberg-Cotta Family",
+    "sourceId": "googlebooks:PaoA8XZreMsC",
+    "reason": "1891년 판본의 직접 원문이나 본문 소개를 재현하지 못함. Gutenberg 원문은 Dodd, Mead & Company 출판으로 표제에 1891년 확인되지 않고, T. Nelson 1891 판과 일치한다는 입증이 없음. 원작 내용의 권위 있는 타 판본은 있지만 특정 판본을 확정해 추천하지 않음.",
+    "attempts": [
+      "https://books.google.com/books?id=PaoA8XZreMsC",
+      "https://www.gutenberg.org/cache/epub/36433/pg36433-images.html",
+      "https://www.loc.gov/resource/gdcmassbookdig.chroniclesofscho00char/"
+    ]
+  },
+  {
+    "seedIndex": 398,
+    "source": "BOOK|1982|Distrust Her Shadow",
+    "sourceId": "openlibrary:/works/OL3845131W",
+    "reason": "1982 Mills & Boon 판의 상세 줄거리·직접 원문을 찾지 못함. RomanceWiki는 독자 편집형 요약으로 1983 Harlequin 판을 소개하므로 이 판본 근거로 채택하지 않음.",
+    "attempts": [
+      "https://openlibrary.org/works/OL3845131W",
+      "https://openlibrary.org/books/OL10691327M/Distrust_Her_Shadow",
+      "https://romancewiki.bham.ac.uk/index.php/Distrust_Her_Shadow",
+      "https://archive.org/details/distrusthershado00jess"
+    ]
+  },
+  {
+    "seedIndex": 186,
+    "source": "FILM|1989|꼬마 대부",
+    "sourceId": "tmdb:movie:416520",
+    "reason": "씨네21에는 동일 감독·배우의 작품이 1990년으로 소개되어 있어 카탈로그 연도 1989와 상충한다. 한국 공식 작품 기록과 상세 줄거리를 동시에 확인하지 못했으므로 시대가 가까운 타 판본에서 추천 근거를 소급하지 않음.",
+    "attempts": [
+      "https://cine21.com/movie/info/?movie_id=43486",
+      "https://vkobis.kr/people/selectPeople.do?pageIndex=22206",
+      "https://www.themoviedb.org/movie/416520"
+    ]
+  }
+]

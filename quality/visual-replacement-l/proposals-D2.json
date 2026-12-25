@@ -1,0 +1,64 @@
+[
+  {
+    "row": 446,
+    "source": "MANGA|2021|블루 자이언트 슈프림",
+    "sourceId": "googlebooks:1TwpEAAAQBAJ",
+    "oldTarget": "FILM|2000|화양연화",
+    "oldTargetId": "fallback:film:in-the-mood",
+    "target": "ANIME|2001|센과 치히로의 행방불명",
+    "targetId": "anilist:199",
+    "visualA": {
+      "text": "2권 표지에서는 건물과 돌바닥이 넓은 면적을 차지한다. 상점 앞에 선 다이 뒤로 황금색 색소폰 몸통과 벨, 구부러진 관이 보이고 주변에도 작은 사람들이 있다.",
+      "url": "https://www.shogakukan.co.jp/thumbnail/snsbooks/09189585",
+      "label": "쇼가쿠칸 SUPREME 2권 표지",
+      "anchor": "한국어판 2권과 같은 표지 그림 / 상점 앞 다이와 노출된 색소폰, 뒤쪽의 사람들"
+    },
+    "visualB": {
+      "text": "화면 아래의 세 사람은 가게 정면과 처마보다 훨씬 작다. 비스듬히 안쪽으로 꺾이는 빈 길이 가족보다 먼저 눈에 들어온다.",
+      "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+      "label": "지브리 공식 장면사진",
+      "anchor": "003 / 가게가 늘어선 길로 들어온 세 사람"
+    },
+    "bridge": "두 장면 모두 상점가가 인물보다 큰 면적을 차지한다. 다이와 색소폰은 상점 건물 아래 작게 놓이고, 치히로의 세 가족은 처마와 사선으로 열린 길 아래 더욱 작게 묶인다.",
+    "sourceIdentity": {
+      "url": "https://play.google.com/store/books/details?id=1TwpEAAAQBAJ",
+      "claim": "이시즈카 신이치의 한국어 전자책 블루 자이언트 슈프림 02. 동일한 일본판 제2권 표지와 한국판 표지를 대조했으며 내지의 연주 장면을 뜻하지 않는다."
+    },
+    "targetIdentity": {
+      "url": "https://www.ghibli.jp/works/chihiro/",
+      "claim": "미야자키 하야오의 2001년 극장 애니메이션 千と千尋の神隠し. 별도 provider ID 확인: anilist:199."
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 227,
+    "source": "ANIME|1984|바람계곡의 나우시카",
+    "sourceId": "catalog:anime:바람계곡의나우시카:1984",
+    "oldTarget": "BOOK|1953|유년기의 끝",
+    "oldTargetId": "fallback:book:childhoods-end",
+    "target": "FILM|2014|인터스텔라",
+    "targetId": "catalog:film:인터스텔라:2014",
+    "visualA": {
+      "text": "화면 위쪽에서 오무의 거대한 몸은 잘리지만 그 앞의 작은 흰 메베의 날개와 아래쪽 탈것은 화면 안에 온전히 잡힌다.",
+      "url": "https://www.ghibli.jp/gallery/nausicaa009.jpg",
+      "label": "지브리 공식 장면사진",
+      "anchor": "009 / 오무 앞 메베와 지면의 두 탈것"
+    },
+    "visualB": {
+      "text": "밀러 행성 파도는 보통 물결이라면 눈에 띌 꼭대기의 말림과 부서지는 물결을 거대한 수면에 비해 아주 작게 처리해 움직이는 산처럼 읽히게 했다.",
+      "url": "https://www.fxguide.com/fxfeatured/interstellar-inside-the-black-art/",
+      "label": "VFX 책임자 폴 프랭클린 인터뷰",
+      "anchor": "물 행성을 만드는 대목 / 쇄파와 꼭대기의 말림 크기"
+    },
+    "bridge": "거대한 몸 전체 대신 그 표면의 작은 기준으로 크기를 느낀다. 오무는 화면 위에서 잘리지만 앞의 메베는 온전히 보이고, 밀러 행성 파도는 꼭대기의 말림과 부서지는 물결이 거대한 수면에 비해 아주 작아 움직이는 산처럼 읽힌다.",
+    "sourceIdentity": {
+      "url": "https://www.ghibli.jp/works/nausicaa/",
+      "claim": "미야자키 하야오의 1984년 극장 애니. 1982년 만화가 아니다."
+    },
+    "targetIdentity": {
+      "url": "https://www.acmi.net.au/works/104532--interstellar/",
+      "claim": "크리스토퍼 놀런 감독 2014년 극영화 Interstellar. ACMI 실물 서지에 tmdb-movie-157336이 명시된다."
+    },
+    "status": "source-checked"
+  }
+]

@@ -3,8 +3,8 @@ $('#graphFilters').onclick=e=>{const button=e.target.closest('[data-graph-filter
 $('#shareTasteReport').onclick=shareTasteReport;
 $('#exportArchiveJson').onclick=()=>archiveTool('exportArchiveJson');$('#exportArchiveCsv').onclick=()=>archiveTool('exportArchiveCsv');$('#importArchiveButton').onclick=()=>$('#importArchiveFile').click();$('#importArchiveFile').onchange=e=>archiveTool('importArchiveJson',e.target.files?.[0]);
 $('#deleteAccountData').onclick=deleteAllAccountData;
-$('#archiveSearch').oninput=e=>{archiveQuery=e.target.value;renderArchiveManager()};$('#archiveTypeFilter').onchange=e=>{archiveType=e.target.value;renderArchiveManager()};$('#archiveStateFilter').onchange=e=>{archiveState=e.target.value;renderArchiveManager()};$('#archiveSort').onchange=e=>{archiveSort=e.target.value;renderArchiveManager()};$('#archiveLibrary').onclick=e=>{const open=e.target.closest('[data-library-open]'),edit=e.target.closest('[data-library-edit]'),remove=e.target.closest('[data-library-delete]');if(edit)return openArchiveEditor(edit.dataset.libraryEdit);if(remove)return deleteArchiveItem(remove.dataset.libraryDelete);if(open){showView('discover');selectWork(open.dataset.libraryOpen)}};$('#editArchiveForm').onsubmit=e=>{e.preventDefault();updateArchiveItem()};
-function selectConnectionMode(button){mode=button.dataset.mode;saveWorkLocation(true);$$('#modeTabs button').forEach(item=>{const active=item===button;item.classList.toggle('active',active);item.setAttribute('aria-selected',String(active))});renderRecs()}
+$('#archiveSearch').oninput=e=>{archiveQuery=e.target.value;renderArchiveManager()};$('#archiveTypeFilter').onchange=e=>{archiveType=e.target.value;renderArchiveManager()};$('#archiveStateFilter').onchange=e=>{archiveState=e.target.value;renderArchiveManager()};$('#archiveSort').onchange=e=>{archiveSort=e.target.value;renderArchiveManager()};$('#archiveLibrary').onclick=e=>{const open=e.target.closest('[data-library-open]'),edit=e.target.closest('[data-library-edit]'),remove=e.target.closest('[data-library-delete]');if(edit)return openArchiveEditor(edit.dataset.libraryEdit);if(remove)return deleteArchiveItem(remove.dataset.libraryDelete);if(open)selectWork(open.dataset.libraryOpen)};$('#editArchiveForm').onsubmit=e=>{e.preventDefault();updateArchiveItem()};
+function selectConnectionMode(button){if(mode===button.dataset.mode)return;mode=button.dataset.mode;recAbort?.abort();deckCache.clear();saveWorkLocation(false);$$('#modeTabs button').forEach(item=>{const active=item===button;item.classList.toggle('active',active);item.setAttribute('aria-selected',String(active))});renderRecs()}
 $('#modeTabs').onclick=e=>{const b=e.target.closest('button');if(b)selectConnectionMode(b)};
 $('#modeTabs').onkeydown=e=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;const tabs=$$('#modeTabs [role="tab"]'),currentIndex=tabs.indexOf(document.activeElement);if(currentIndex<0)return;e.preventDefault();const next=e.key==='Home'?0:e.key==='End'?tabs.length-1:(currentIndex+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length;tabs[next].focus();selectConnectionMode(tabs[next])};
 $('#recommendations').onclick=e=>{const feedback=e.target.closest('[data-feedback]');if(feedback){sendRecommendationFeedback(feedback);return}const card=e.target.closest('[data-recommendation]');if(card)void openRecommendation(card)};
@@ -66,7 +66,7 @@ function paintSearch(data,{pending=false,full=false}={}){
   const visible=new Set([...list.querySelectorAll('[data-result]')].map(option=>option.dataset.result));
   for(const work of data.items){
     if(typeof work.id!=='string'||!work.id||['__proto__','constructor','prototype'].includes(work.id))continue;
-    works[work.id]={...work,...works[work.id]};
+    works[work.id]=work.searchIdentityVerifiedAE?{...works[work.id],...work}:{...work,...works[work.id]};
     if(!visible.has(work.id))addSearchOption(work);
   }
   partialQuery=data.partial?$('#searchInput').value.trim():null;
@@ -184,14 +184,33 @@ $$('[data-orbit-pick]').forEach(button => {
   });
 });
 $('#archiveCount').textContent='…';
-if(new URLSearchParams(location.search).has('work'))void restoreWorkLocation();else renderWork();
+// @internal On a narrow first view, keep the selected artwork and long editorial
+// @internal introduction available through the existing native disclosure. Reuse nodes
+// @internal (not duplicate IDs or controls), and restore the original desktop positions.
+const mobileFirstMediaY=window.matchMedia('(max-width: 800px)');
+const mobileFirstOverviewY=$('#mobileWorkOverview'),mobileFirstStageY=$('#nebulaStage'),mobileFirstQuoteY=$('#workQuote');
+const stageHomeY=document.createComment('poster stage home'),quoteHomeY=document.createComment('editorial introduction home');
+mobileFirstStageY.before(stageHomeY);mobileFirstQuoteY.before(quoteHomeY);
+function syncMobileFirstY(){
+  if(mobileFirstMediaY.matches){
+    mobileFirstOverviewY.append(mobileFirstQuoteY,mobileFirstStageY);
+  }else{
+    stageHomeY.after(mobileFirstStageY);quoteHomeY.after(mobileFirstQuoteY);
+  }
+}
+syncMobileFirstY();mobileFirstMediaY.addEventListener('change',syncMobileFirstY);
+if(!new URLSearchParams(location.search).has('work'))renderWork();
 initializeAuth().then(async()=>{
+  authResolved=true;
+  if(authUser){recTrail.length=0;invalidateRecommendations();}
+  await import('/guest-trial.js?v=3').catch(()=>{});
   paintArchiveAuth();
-  const archiveJob=loadArchive();
+  const archiveJob=authUser||!window.trial?loadArchive():Promise.resolve();
+  await archiveJob;navUnhide();navReady=true;await restoreWorkLocation();
   if(authUser&&googleReturn?.action==='archive')showView('archive');
   const work=googleReturn?.work;
   if(authUser&&googleReturn?.action==='save'&&work?.id&&work.title){
-    works[work.id]={...work,...works[work.id]};
+    works[work.id]=work.searchIdentityVerifiedAE?{...works[work.id],...work}:{...work,...works[work.id]};
     await selectWork(work.id,{origin:work.fromWorkId?{fromWorkId:work.fromWorkId,sourceMediaType:work.fromMediaType,mode:work.mode}:null});
     await archiveJob;
     if(archiveReady&&!archive.includes(work.id))await openSaveNote(work.id);

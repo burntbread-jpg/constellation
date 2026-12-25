@@ -1,0 +1,36 @@
+[
+  {
+    "id": "415f2a1072725d2ba53d",
+    "source": "FILM|2018|리틀 포레스트",
+    "target": "FILM|2023|퍼펙트 데이즈",
+    "mode": "mood",
+    "sourceCreator": "임순례",
+    "targetCreator": "빔 벤더스",
+    "sourceIds": [
+      "tmdb:movie:448491"
+    ],
+    "targetIds": [
+      "wikidata:Q117663112",
+      "tmdb:movie:976893"
+    ],
+    "reason": "혜원이 직접 기른 제철 재료로 한 끼씩 만들어 먹으며 사계절의 평온을 되찾는다면, 히라야마는 출근길 자동차에서 카세트를 듣고 점심 무렵 나무 사이 햇빛을 사진으로 남깁니다. 귀향의 회복과 도시의 반복되는 일상에서 다른 방식으로 만나는 작은 즐거움입니다.",
+    "citations": [
+      {
+        "edition": "FILM|2018|리틀 포레스트",
+        "facet": "mood",
+        "source": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?mode=INDEX_FILMS_LIST&movieCd=20170841&pageIndex=1",
+        "label": "영화진흥위원회 공식 작품 정보",
+        "kind": "observed",
+        "anchor": "직접 가꾼 재료와 식사, 겨울부터 사계절에 이르는 소박한 평온"
+      },
+      {
+        "edition": "FILM|2023|퍼펙트 데이즈",
+        "facet": "mood",
+        "source": "https://eng.koreafilm.or.kr/cinematheque/programs/PI_01585",
+        "label": "한국영상자료원 시네마테크 해설",
+        "kind": "observed",
+        "anchor": "On his way to work in the car he listens to old pop music on cassette; simple lunch and photographing sunlight filtering through trees are separate from commute."
+      }
+    ]
+  }
+]

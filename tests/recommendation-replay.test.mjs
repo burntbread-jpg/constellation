@@ -10,6 +10,8 @@ const refs=JSON.parse(await read('../dist/client/search-catalog.json'));
 const key=cardTitleKey(refs);
 const tabs=['deep','story','mood','idea','visual','discovery'];
 const signature=titles=>titles.map(key).sort().join('|');
+const verified=item=>item.reasonEvidence?.status==='source-checked'&&new Set(item.reasonEvidence.citations.map(c=>c.edition)).size===2;
+const hasGroundedCandidate=item=>item.sharedTags.length||verified(item);
 const byEdition=(title,year)=>{
   const w=refs.find(w=>w.title===title&&w.year===year);
   assert.ok(w,title);
@@ -22,23 +24,26 @@ function offline(t){
 test('Dune connects desert politics, ecology and heroic power across editions without leaking to namesakes',async t=>{
   offline(t);
   const novel=byEdition('듄',1965);
-  const seen=new Map();
   for(const [i,work] of [novel,byEdition('듄',2021),byEdition('듄',1984)].entries()){
     for(const mode of ['deep','story','visual','idea']){
       const trio=await readDeck('10.90.0.'+i,work,mode);
       assert.equal(new Set(trio.map(w=>w.reason)).size,3);
+      assert.ok(trio.filter(x=>x.mediaType!==work.mediaType).length>=(mode==='deep'?3:2));
       for(const item of trio){
         assert.notEqual(item.title,'위플래쉬');
-        assert.notEqual(item.mediaType,work.mediaType);
-        if(item.connectionBasis==='scene')seen.set(item.title,item.reason);
+        // Exact visual/story/idea evidence may justify ONE same-medium lead
+        // rather than three forced cross-media hypotheses. DEEP stays cross.
+        if(item.mediaType===work.mediaType){assert.notEqual(mode,'deep');assert.ok(verified(item),'same-medium must be an independently checked direct relation');}
+        // The previous scene-copy assertions counted uncited draft prose as proof.
+        // The public explanation now either has both exact sources or explicitly
+        // distinguishes exploratory leads from a checked relation.
+        if(verified(item))assert.ok(item.reasonEvidence.citations.every(c=>c.source.startsWith('https://')));
+        else assert.ok(['facet-leads','needs-review','editorial-hypothesis'].includes(item.reasonEvidence?.status));
       }
     }
   }
-  for(const [title,keyword] of [['아라비아의 로렌스',/구원자/],['은하영웅전설',/역사/],['어둠의 왼손',/얼음/],['바람계곡의 나우시카',/왕충/]]){
-    assert.match(seen.get(title),keyword);
-  }
   const other=await readDeck('10.90.0.9',{...novel,year:1999},'deep');
-  assert.ok(other.every(w=>w.connectionBasis!=='scene'));
+  assert.ok(other.every(w=>!verified(w)));
 });
 async function readDeck(reader,work,tab,{shown=[],recent=[],exposed=[]}={}){
   const discovery=tab==='discovery';
@@ -58,7 +63,7 @@ async function readCards(reader,work,tab,context={}){
   const names=items.map(w=>w.title);
   assert.equal(new Set(names.map(key)).size,3);
   assert.ok(!names.some(n=>[work.title,...recent].map(key).includes(key(n))),work.title+' '+tab);
-  assert.ok(items.every(w=>w.sharedTags.length),work.title+' '+tab);
+  assert.ok(items.every(hasGroundedCandidate),work.title+' '+tab);
   return names;
 }
 
@@ -137,7 +142,7 @@ test('after ten visits every reviewed connection is still explainable, not a for
     const work=byEdition(ref.title,ref.year),cold=[],shown=[];
     for(const tab of tabs){
       const deck=await readDeck('trail-cold-'+i,work,tab,{shown:cold});
-      assert.ok(deck.every(item=>item.similarity>=.32),work.title+' '+tab);
+      assert.ok(deck.every(item=>item.similarity>=.32||verified(item)),work.title+' '+tab);
       cold.push(...deck.map(item=>item.title));
     }
     const recent=[...new Set(cold)].slice(-10);
@@ -149,7 +154,7 @@ test('after ten visits every reviewed connection is still explainable, not a for
       const titles=items.map(item=>item.title);
       assert.equal(new Set(titles.map(key)).size,items.length);
       assert.ok(titles.every(name=>!forbidden.has(key(name))),work.title+' '+tab);
-      assert.ok(items.every(item=>item.sharedTags.length&&!item.exploratory),work.title+' '+tab);
+      assert.ok(items.every(item=>hasGroundedCandidate(item)&&!item.exploratory),work.title+' '+tab);
       shown.push(...titles);
     }
   }

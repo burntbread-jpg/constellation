@@ -322,6 +322,7 @@ async function routeApi(request,env,url,context){
   if(pathname==='/api/recommendation-feedback')return request.method==='POST'?trackedRecommendationFeedback(request,env):methodNotAllowed(['POST']);
   if(pathname==='/api/connections')return request.method==='GET'?connections(request,env):methodNotAllowed(['GET']);
   if(pathname==='/api/constellation')return request.method==='GET'?constellationMap(request,env):methodNotAllowed(['GET']);
+  if(pathname==='/api/constellation/associations')return request.method==='POST'?guestArchiveAssociations(request):methodNotAllowed(['POST']);
   if(pathname==='/api/archive')return ['GET','POST'].includes(request.method)?trackedArchive(request,env):methodNotAllowed(['GET','POST']);
   if(pathname==='/api/account-data')return request.method==='DELETE'?removeAccountData(request,env):methodNotAllowed(['DELETE']);
   if(pathname==='/api/taste-profile')return request.method==='GET'?tasteProfileV2(request,env):methodNotAllowed(['GET']);

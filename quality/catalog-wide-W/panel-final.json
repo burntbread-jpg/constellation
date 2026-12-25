@@ -1,0 +1,962 @@
+[
+  {
+    "id": "8d0df60ed69f2c7a",
+    "source": "FILM|2024|Persona",
+    "sourceId": "tmdb:movie:1259735",
+    "sourceCreator": "Mike Ho",
+    "mode": "story",
+    "target": "BOOK|1847|제인 에어",
+    "targetId": "catalog:book:제인에어:series",
+    "targetCreator": "샬럿 브론테",
+    "reason": "집 밖에서 얼굴을 가린 사람들을 피해도 집 안에서 자기 정체가 풀리지 않는다. 제인이 로체스터의 말을 믿고 싶을 때마다 저택 위층에서 다른 대답이 들려온다.",
+    "sources": []
+  },
+  {
+    "id": "f8ca567ce4ee7273",
+    "source": "FILM|2018|어느 가족",
+    "sourceId": "tmdb:movie:505192",
+    "sourceCreator": "고레에다 히로카즈",
+    "mode": "story",
+    "target": "ANIME|1995|신세기 에반게리온",
+    "targetId": "catalog:anime:신세기에반게리온:1995",
+    "targetCreator": "안노 히데아키",
+    "reason": "노부요네는 거리의 아이에게 밥 한 끼를 차려 주고 식구 한 명을 늘린다. 아버지의 부름을 받고 네르프 기지에 도착한 신지는 그 자리에서 사도와 싸우라는 임무를 받는다.",
+    "sources": []
+  },
+  {
+    "id": "7c784c8204e3a582",
+    "source": "ANIME|2016|PERSONA 3 THE MOVIE: #4 Winter of Rebirth",
+    "sourceId": "anilist:21248",
+    "sourceCreator": "타구치 토모히사",
+    "mode": "story",
+    "target": "MANGA|2005|빈란드 사가",
+    "targetId": "catalog:manga:빈란드사가:series",
+    "targetCreator": "유키무라 마코토",
+    "reason": "연결 적합성은 미검증이에요. 기존 사건 전개와 인물의 선택 출처 조사에서 찾은 비교용 단서입니다.\n〈PERSONA 3 THE MOVIE: #4 Winter of Rebirth〉 유키 마코토와 동료들은 평온한 미래를 위해 싸우다 친구였던 소년에게 멸망을 피할 수 없다는 말을 듣고 새로운 결단을 내려야 한다.\n〈빈란드 사가〉 토르핀은 아버지의 복수를 위해 아셰라드를 좇다가 농장 노역을 겪으며 다른 방식으로 살아갈 가능성을 생각한다.",
+    "sources": [
+      {
+        "edition": "ANIME|2016|PERSONA 3 THE MOVIE: #4 Winter of Rebirth",
+        "source": "https://online.aniplex.co.jp/itemfNwelfCN.html",
+        "label": "Aniplex 극장판 공식 박스 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "MANGA|2005|빈란드 사가",
+        "source": "https://kodansha.us/book/vinland-saga/",
+        "label": "Kodansha 원작 만화 출판사 안내",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "d26e7dfc8a7e78f4",
+    "source": "ANIME|2001|카우보이 비밥: 천국의 문",
+    "sourceId": "tmdb:movie:11299",
+    "sourceCreator": "와타나베 신이치로",
+    "mode": "story",
+    "target": "MANGA|1989|베르세르크",
+    "targetId": "catalog:manga:베르세르크:series",
+    "targetCreator": "미우라 켄타로",
+    "reason": "비밥호가 테러의 단서를 모을수록 도시가 기다리던 축제 날짜가 시한으로 다가온다. 가츠에게 숲속의 해가 진다는 건 잠들 수 없는 싸움의 시작이다.",
+    "sources": []
+  },
+  {
+    "id": "7aa03e48dfc528ac",
+    "source": "BOOK|1990|Sexual Personae",
+    "sourceId": "openlibrary:/works/OL15839803W",
+    "sourceCreator": "Camille Paglia",
+    "mode": "story",
+    "target": "ANIME|1997|소녀혁명 우테나",
+    "targetId": "catalog:anime:소녀혁명우테나:1997",
+    "targetCreator": "이쿠하라 쿠니히코",
+    "reason": "〈Sexual Personae〉과 〈소녀혁명 우테나〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "25a6f749c445a22f",
+    "source": "BOOK|2006|로드",
+    "sourceId": "openlibrary:/works/OL40873W",
+    "sourceCreator": "코맥 매카시",
+    "mode": "story",
+    "target": "MANGA|2001|강철의 연금술사",
+    "targetId": "fallback:manga:fullmetal-alchemist",
+    "targetCreator": "아라카와 히로무",
+    "reason": "〈로드〉과 〈강철의 연금술사〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "05391653bd355a9e",
+    "source": "MANGA|2022|지. (지구의 운동에 대하여)",
+    "sourceId": "googlebooks:Eb-fEAAAQBAJ",
+    "sourceCreator": "Uoto",
+    "mode": "story",
+    "target": "FILM|2001|릴리 슈슈의 모든 것",
+    "targetId": "tmdb:movie:16664",
+    "targetCreator": "이와이 슌지",
+    "reason": "연결 적합성은 미검증이에요. 기존 사건 전개와 인물의 선택 출처 조사에서 찾은 비교용 단서입니다.\n〈지. (지구의 운동에 대하여)〉 신학을 공부할 예정이었던 라팔은 이성을 좇아 지동설에 도달했다가 종교재판에 얽히고, 시간이 흐른 뒤 다른 사람들이 그가 남긴 기록을 발견한다.\n〈릴리 슈슈의 모든 것〉 괴로운 학교 생활을 견디는 유이치는 릴리 슈슈 음악을 듣고 가수의 온라인 채팅방을 운영하며 고립에서 벗어나려 한다.",
+    "sources": [
+      {
+        "edition": "MANGA|2022|지. (지구의 운동에 대하여)",
+        "source": "https://sevenseasentertainment.com/series/orb-on-the-movements-of-the-earth-omnibus/",
+        "label": "공식 출판사·배급사 작품 안내",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2001|릴리 슈슈의 모든 것",
+        "source": "https://www.filmmovementplus.com/packages/all-about-lily-chou-chou/videos/all-about-lily-chou-chou",
+        "label": "Film Movement 공식 배급",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "7d1548667a367756",
+    "source": "MANGA|2015|From the Sky",
+    "sourceId": "googlebooks:k3EBCwAAQBAJ",
+    "sourceCreator": "Andrew Schroeder",
+    "mode": "story",
+    "target": "BOOK|1965|듄",
+    "targetId": "catalog:book:듄:series",
+    "targetCreator": "프랭크 허버트",
+    "reason": "2015년 Andrew Schroeder의 〈From the Sky〉는 Google Books의 소설 전자책 기록이며 만화 판본 여부가 확인되지 않았어요. 이 연결은 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "3bf76444f381a680",
+    "source": "TV|2001|HERO (드라마)",
+    "sourceId": "wikipedia:153866",
+    "sourceCreator": "후쿠다 야스시",
+    "mode": "story",
+    "target": "FILM|2018|버닝",
+    "targetId": "catalog:film:버닝:2018",
+    "targetCreator": "이창동",
+    "reason": "쿠리우는 조서에 적힌 말이 맞는지 보려고 양복 대신 평상복 차림으로 현장에 간다. 종수는 사라진 사람을 찾느라 불이 났다는 비닐하우스부터 세고 다닌다.",
+    "sources": []
+  },
+  {
+    "id": "6d5bec94c557dabd",
+    "source": "GAME|2022|SIGNALIS",
+    "sourceId": "static:game:SIGNALIS",
+    "sourceCreator": "rose-engine",
+    "mode": "story",
+    "target": "BOOK|1961|솔라리스",
+    "targetId": "catalog:book:솔라리스:series",
+    "targetCreator": "스타니스와프 렘",
+    "reason": "솔라리스의 바다는 기억한 얼굴을 눈앞에 돌려주고 엘스터의 라디오는 돌아가야 할 사람을 잡음 속에 숨긴다.",
+    "sources": []
+  },
+  {
+    "id": "a814e04c36ea238b",
+    "source": "FILM|1974|위대한 개츠비",
+    "sourceId": "tmdb:movie:11034",
+    "sourceCreator": "잭 클레이턴",
+    "mode": "mood",
+    "target": "BOOK|1989|남아 있는 나날",
+    "targetId": "catalog:book:남아있는나날:series",
+    "targetCreator": "가즈오 이시구로",
+    "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈위대한 개츠비〉 해석 단서: 큰 저택을 소유하고도 물 건너 초록 불빛을 바라보는 개츠비의 모습에서 손에 닿지 않는 그리움이 느껴진다.\n〈남아 있는 나날〉 해석 단서: 평생 헌신해 온 일이 훌륭했다는 확신을 얻으려는 여정이 오히려 지나간 삶에 대한 의구심을 열어 놓는다. 돌이키기 어려운 시간에 대한 후회가 남는다.",
+    "sources": [
+      {
+        "edition": "FILM|1974|위대한 개츠비",
+        "source": "https://catalog.afi.com/Film/54022-THE-GREATGATSBY",
+        "label": "AFI 1974 영화 카탈로그",
+        "facet": "mood",
+        "kind": "inference"
+      },
+      {
+        "edition": "BOOK|1989|남아 있는 나날",
+        "source": "https://www.penguinrandomhouse.com/books/85611/the-remains-of-the-day-by-kazuo-ishiguro-introduction-by-salman-rushdie/9780679731726/",
+        "label": "출판사 원작 소개",
+        "facet": "mood",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "89609713181d36b9",
+    "source": "FILM|1962|아라비아의 로렌스",
+    "sourceId": "tmdb:movie:947",
+    "sourceCreator": "데이비드 린",
+    "mode": "mood",
+    "target": "ANIME|1988|건버스터",
+    "targetId": "fallback:anime:gunbuster",
+    "targetCreator": "안노 히데아키",
+    "reason": "〈아라비아의 로렌스〉과 〈건버스터〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "bce3164a14f01505",
+    "source": "ANIME|1989|마녀 배달부 키키",
+    "sourceId": "anilist:512",
+    "sourceCreator": "미야자키 하야오",
+    "mode": "mood",
+    "target": "BOOK|2005|나를 보내지 마",
+    "targetId": "fallback:book:never-let-me-go",
+    "targetCreator": "가즈오 이시구로",
+    "reason": "키키는 마음대로 날던 빗자루에 남의 배달 시간을 싣고부터 나는 일이 어려워진다. 캐시가 능숙하게 돌본 이들의 병상은 결국 자신에게 돌아올 자리다.",
+    "sources": []
+  },
+  {
+    "id": "a1c32d783f508971",
+    "source": "ANIME|2010|아마가미 SS",
+    "sourceId": "tmdb:tv:52083",
+    "sourceCreator": "히라이케 요시마사",
+    "mode": "mood",
+    "target": "FILM|2000|화양연화",
+    "targetId": "fallback:film:in-the-mood",
+    "targetCreator": "왕가위",
+    "reason": "크리스마스를 몇 번이고 다시 맞는 소년에게 매번 다른 고백의 기회가 찾아온다. 두 이웃은 국수 한 그릇을 사러 갈 때만 남의 눈을 피해 같은 계단을 쓴다.",
+    "sources": []
+  },
+  {
+    "id": "ec34e70dfa4593b9",
+    "source": "BOOK|1989|남아 있는 나날",
+    "sourceId": "openlibrary:/works/OL59048W",
+    "sourceCreator": "가즈오 이시구로",
+    "mode": "mood",
+    "target": "FILM|2019|타오르는 여인의 초상",
+    "targetId": "catalog:film:타오르는여인의초상:2019",
+    "targetCreator": "셀린 시아마",
+    "reason": "집사가 끝내 입 밖에 못 낸 사랑을 마리안느는 그림 한쪽의 책 페이지에 남긴다.",
+    "sources": []
+  },
+  {
+    "id": "3680092c2994af36",
+    "source": "BOOK|2017|파친코",
+    "sourceId": "openlibrary:/works/OL17762217W",
+    "sourceCreator": "이민진",
+    "mode": "mood",
+    "target": "FILM|2013|Her",
+    "targetId": "fallback:film:her",
+    "targetCreator": "스파이크 존즈",
+    "reason": "선자가 새벽부터 담근 김치에는 아이들이 같은 고생을 하지 않을 학비가 들어 있다. 시어도어는 근무 시간에 남의 사랑을 대필하고 퇴근하면 자기 이혼 서류를 미룬다.",
+    "sources": []
+  },
+  {
+    "id": "d2d06a6f93d962b0",
+    "source": "MANGA|2011|Ghost in the shell. Stand alone complex",
+    "sourceId": "googlebooks:00bqygAACAAJ",
+    "sourceCreator": "Yu Kinutani",
+    "mode": "mood",
+    "target": "BOOK|2021|클라라와 태양",
+    "targetId": "fallback:book:klara-and-the-sun",
+    "targetCreator": "가즈오 이시구로",
+    "reason": "인질을 구하러 건물에 들어간 수사관에게 기계로 바꾼 몸은 장비이자 공격 대상이다. 인공 친구를 파는 매장에서는 친구에게 선택받지 못할 불안까지 진열된다.",
+    "sources": []
+  },
+  {
+    "id": "ad93eebfc4b441da",
+    "source": "MANGA|2018|The Ghost in the Shell",
+    "sourceId": "openlibrary:/works/OL20173378W",
+    "sourceCreator": "Alex de Campi 외",
+    "mode": "mood",
+    "target": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+    "targetId": "catalog:book:안드로이드는전기양의꿈을꾸는가:series",
+    "targetCreator": "필립 K. 딕",
+    "reason": "〈The Ghost in the Shell〉과 〈안드로이드는 전기양의 꿈을 꾸는가?〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "bd0a0e3685167df6",
+    "source": "TV|2023|바라카몬",
+    "sourceId": "tmdb:tv:228498",
+    "sourceCreator": "河野圭太·植田泰史·木下高男·北坊信一",
+    "mode": "mood",
+    "target": "ANIME|1988|건버스터",
+    "targetId": "fallback:anime:gunbuster",
+    "targetCreator": "안노 히데아키",
+    "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈바라카몬〉 해석 단서: 혼자만의 시간을 지키고 싶었던 한다가 주민들의 참견에 휘말리다가 도움을 받는 과정은 귀찮음이 애정으로 바뀌는 포근함을 만든다.\n〈건버스터〉 해석 단서: 힘겨운 훈련마다 먼저 떠난 아버지가 가 본 곳에 닿으려는 그리움이 겹친다.",
+    "sources": [
+      {
+        "edition": "TV|2023|바라카몬",
+        "source": "https://www.fujitv.co.jp/barakamon/chart/index.html",
+        "label": "후지TV 등장인물 소개",
+        "facet": "mood",
+        "kind": "inference"
+      },
+      {
+        "edition": "ANIME|1988|건버스터",
+        "source": "https://www.bnfw.co.jp/eye/works/789/",
+        "label": "반다이 남코 필름웍스 · 1988년 OVA 소개",
+        "facet": "mood",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "66b130e3ce57c2a1",
+    "source": "GAME|2022|SIGNALIS",
+    "sourceId": "static:game:SIGNALIS",
+    "sourceCreator": "rose-engine",
+    "mode": "mood",
+    "target": "FILM|2011|트리 오브 라이프",
+    "targetId": "catalog:film:트리오브라이프:2011",
+    "targetCreator": "테런스 맬릭",
+    "reason": "잭의 뒷마당과 엘스터의 우주선은 기억이 한 사람을 그리워할 때 우주만큼 커지는 작은 방이다.",
+    "sources": []
+  },
+  {
+    "id": "2835fad390ffc0c6",
+    "source": "FILM|2014|마녀 배달부 키키",
+    "sourceId": "tmdb:movie:252391",
+    "sourceCreator": "시미즈 다카시",
+    "mode": "idea",
+    "target": "BOOK|1952|노인과 바다",
+    "targetId": "catalog:book:노인과바다:series",
+    "targetCreator": "어니스트 헤밍웨이",
+    "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈마녀 배달부 키키〉 해석 단서: 가족의 전통을 따르면서도 새로운 지역에서 일을 만들어 자기만의 삶을 구축할 수 있는가?\n〈노인과 바다〉 해석 단서: 오래 노력해도 원하는 성과를 얻지 못한 사람의 가치와 존엄을 결과만으로 평가할 수 있을까?",
+    "sources": [
+      {
+        "edition": "FILM|2014|마녀 배달부 키키",
+        "source": "https://jfdb.jp/en/title/4088",
+        "label": "UNIJAPAN 2014 실사판",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "BOOK|1952|노인과 바다",
+        "source": "https://www.simonandschuster.com/books/Old-Man-and-the-Sea/Ernest-Hemingway/9780743237307",
+        "label": "출판사 공식 원작 소개·독서 자료",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "3948b022143b702f",
+    "source": "FILM|1962|아라비아의 로렌스",
+    "sourceId": "tmdb:movie:947",
+    "sourceCreator": "데이비드 린",
+    "mode": "idea",
+    "target": "ANIME|2001|센과 치히로의 행방불명",
+    "targetId": "catalog:anime:센과치히로의행방불명:2001",
+    "targetCreator": "미야자키 하야오",
+    "reason": "〈아라비아의 로렌스〉과 〈센과 치히로의 행방불명〉 사이의 가치와 질문은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "18732e6e50527400",
+    "source": "ANIME|2011|마법소녀 마도카 마기카",
+    "sourceId": "catalog:anime:마법소녀마도카마기카:2011",
+    "sourceCreator": "신보 아키유키",
+    "mode": "idea",
+    "target": "MANGA|2003|데스노트",
+    "targetId": "catalog:manga:데스노트:series",
+    "targetCreator": "오바 쓰구미·오바타 다케시",
+    "reason": "큐베의 계약과 류크의 노트는 학생 손에 어른도 못 가질 힘을 쥐여주고 사용 규칙을 하나씩 덧붙인다.",
+    "sources": []
+  },
+  {
+    "id": "a6ab82059b993a1b",
+    "source": "ANIME|2016|이 세상의 한구석에",
+    "sourceId": "anilist:15227",
+    "sourceCreator": "카타부치 스나오",
+    "mode": "idea",
+    "target": "GAME|2022|SIGNALIS",
+    "targetId": "static:game:SIGNALIS",
+    "targetCreator": "rose-engine",
+    "reason": "스즈의 그림에 전쟁이 스며드는 곳은 군함이 보이는 항구뿐 아니라 저녁 밥그릇 안이다. 엘스터는 기억이 흐려질 때마다 낡은 사진 속 사람과의 약속을 다시 붙든다.",
+    "sources": []
+  },
+  {
+    "id": "a7a82fc8dd3e96fb",
+    "source": "BOOK|2016|서민의 기생충 콘서트",
+    "sourceId": "googlebooks:05eZEQAAQBAJ",
+    "sourceCreator": "서민",
+    "mode": "idea",
+    "target": "BOOK|1818|프랑켄슈타인",
+    "targetId": "catalog:book:프랑켄슈타인:series",
+    "targetCreator": "메리 셸리",
+    "reason": "사람이 자기 것이라 믿는 몸을 기생충의 집으로 들여다본다. 빅터는 신체 각 부분을 아름답게 골라 놓고 완성된 얼굴에서 달아난다.",
+    "sources": []
+  },
+  {
+    "id": "0ac43b8875195742",
+    "source": "BOOK|2025|애니메이션 속 AI",
+    "sourceId": "googlebooks:XuBbEQAAQBAJ",
+    "sourceCreator": "우지환",
+    "mode": "idea",
+    "target": "MANGA|1982|아키라",
+    "targetId": "catalog:manga:아키라:series",
+    "targetCreator": "오토모 가쓰히로",
+    "reason": "〈애니메이션 속 AI〉과 〈아키라〉 사이의 가치와 질문은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "1c1b856c751aae9d",
+    "source": "MANGA|2015|From the Sky",
+    "sourceId": "googlebooks:k3EBCwAAQBAJ",
+    "sourceCreator": "Andrew Schroeder",
+    "mode": "idea",
+    "target": "BOOK|1969|어둠의 왼손",
+    "targetId": "catalog:book:어둠의왼손:series",
+    "targetCreator": "어슐러 K. 르 귄",
+    "reason": "2015년 Andrew Schroeder의 〈From the Sky〉는 Google Books의 소설 전자책 기록이며 만화 판본 여부가 확인되지 않았어요. 이 연결은 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "c46dac09529ddfea",
+    "source": "MANGA|1999|20세기 소년",
+    "sourceId": "anilist:30003",
+    "sourceCreator": "우라사와 나오키",
+    "mode": "idea",
+    "target": "FILM|1999|매트릭스",
+    "targetId": "catalog:film:매트릭스:1999",
+    "targetCreator": "라나 워쇼스키·릴리 워쇼스키",
+    "reason": "네오가 의심한 일상의 배후에 기계가 있다면 켄지가 의심한 세계의 각본은 어린 시절 자기 손글씨다.",
+    "sources": []
+  },
+  {
+    "id": "06309d2bc18a369e",
+    "source": "TV|2016|마더",
+    "sourceId": "tmdb:tv:68569",
+    "sourceCreator": "Merve Girgin",
+    "mode": "idea",
+    "target": "BOOK|2017|파친코",
+    "targetId": "catalog:book:파친코:series",
+    "targetCreator": "이민진",
+    "reason": "선생님과 학생은 아이가 살던 집을 떠나는 길에서 엄마와 딸이 된다. 선자네 하숙집에서는 같은 상에 둘러앉던 손님 한 사람이 가족의 역사를 바꾼다.",
+    "sources": []
+  },
+  {
+    "id": "4cfe4b370b5a5fb0",
+    "source": "GAME|2022|SIGNALIS",
+    "sourceId": "static:game:SIGNALIS",
+    "sourceCreator": "rose-engine",
+    "mode": "idea",
+    "target": "BOOK|1818|프랑켄슈타인",
+    "targetId": "catalog:book:프랑켄슈타인:series",
+    "targetCreator": "메리 셸리",
+    "reason": "빅터는 자기가 만든 존재가 말을 걸어오자 도망친다. 엘스터는 처음부터 말을 걸 단 한 사람을 찾아 움직인다.",
+    "sources": []
+  },
+  {
+    "id": "1df75ddc7d08c379",
+    "source": "FILM|2007|라따뚜이",
+    "sourceId": "tmdb:movie:2062",
+    "sourceCreator": "브래드 버드",
+    "mode": "visual",
+    "target": "ANIME|2026|극장판 도라에몽: 신 진구의 해저비밀성",
+    "targetId": "tmdb:movie:1542261",
+    "targetCreator": "야지마 테츠오",
+    "reason": "심해어가 헤엄치는 궤적과 레미가 네 발에서 두 발로 일어서는 순간을 보자. 한 팀은 잠수 영상에서 유영 동작을 따왔고, 다른 팀은 실제 쥐의 보행부터 연구한 뒤 그 동작을 일부러 깨뜨렸다.\n〈라따뚜이〉 실제 쥐를 관찰하고 쥐들이 네 발로 걷도록 캐릭터의 관절과 근육을 다시 설계했다. 레미가 사람처럼 두 발로 서는 것은 그 평소 걸음과 구별된다.\n〈극장판 도라에몽: 신 진구의 해저비밀성〉 해양 연구진이 제공한 실제 잠수 영상을 보며 심해어가 깊이별로 어떤 모습으로 헤엄치는지 관찰하고, 그 움직임을 작화로 옮겼다.",
+    "sources": [
+      {
+        "edition": "FILM|2007|라따뚜이",
+        "source": "https://www.awn.com/animationworld/brad-bird-offers-early-taste-ratatouille",
+        "label": "Animation World Network · 브래드 버드 감독 직접 인터뷰",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2026|극장판 도라에몽: 신 진구의 해저비밀성",
+        "source": "https://www.tv-asahi.co.jp/hai/backnumber2/0227/index.html",
+        "label": "TV 아사히 야지마 데쓰오 감독 인터뷰",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "4c2cce50af1c5e46",
+    "source": "FILM|2022|애프터썬",
+    "sourceId": "tmdb:movie:965150",
+    "sourceCreator": "샬롯 웰스",
+    "mode": "visual",
+    "target": "BOOK|2014|소년이 온다",
+    "targetId": "catalog:book:소년이온다:series",
+    "targetCreator": "한강",
+    "reason": "〈애프터썬〉과 〈소년이 온다〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "2754e0fe1605312e",
+    "source": "ANIME|2020|극장판 도라에몽: 진구의 신공룡",
+    "sourceId": "tmdb:movie:682153",
+    "sourceCreator": "이마이 카즈아키",
+    "mode": "visual",
+    "target": "MANGA|2020|장송의 프리렌",
+    "targetId": "catalog:manga:장송의프리렌:series",
+    "targetCreator": "야마다 카네히토 · 아베 츠카사",
+    "reason": "〈극장판 도라에몽: 진구의 신공룡〉과 〈장송의 프리렌〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "a71e70ad2d0e19bf",
+    "source": "ANIME|2023|플루토",
+    "sourceId": "catalog:anime:플루토:2023",
+    "sourceCreator": "카와구치 토시오",
+    "mode": "visual",
+    "target": "FILM|2008|월-E",
+    "targetId": "tmdb:movie:10681",
+    "targetCreator": "앤드루 스탠턴",
+    "reason": "정면의 곧은 자세를 기준으로 등을 굽히거나 목을 떨어뜨려 보자. 한쪽은 설정표에서 인물의 버릇을 잡고, 다른 쪽은 로봇이 다른 자세로 옮겨 가는 사이에 마음을 보인다.\n〈플루토〉 비교 설정표의 곧게 선 실루엣을 보고 등을 더 굽힐 인물, 덜 험한 표정이 필요한 인물을 짚었다.\n〈월-E〉 월-E는 머리 기울기·목의 처짐·어깨 위치만 바꿔도 태도가 달라 보인다. 나본은 한 자세에서 다음 자세로 넘어가는 순간도 설계했다.",
+    "sources": [
+      {
+        "edition": "ANIME|2023|플루토",
+        "source": "https://www.gigazine.net/gsc_news/en/20231026-pluto-naoki-urasawa-interview",
+        "label": "우라사와 나오키 인터뷰",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2008|월-E",
+        "source": "https://animatedviews.com/2008/wall-e-victor-navone-on-wall-e-and-cars-toon/",
+        "label": "빅터 나본 애니메이터 인터뷰",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "903cbe1487556bd2",
+    "source": "BOOK|1999|현대시학의두구도",
+    "sourceId": "googlebooks:r40UAQAAMAAJ",
+    "sourceCreator": "이은정",
+    "mode": "visual",
+    "target": "MANGA|2000|NANA",
+    "targetId": "catalog:manga:nana:series",
+    "targetCreator": "야자와 아이",
+    "reason": "〈현대시학의두구도〉과 〈NANA〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "15e2a4ab54e9df76",
+    "source": "BOOK|2007|채식주의자",
+    "sourceId": "catalog:book:채식주의자:2007",
+    "sourceCreator": "한강",
+    "mode": "visual",
+    "target": "FILM|2006|판의 미로",
+    "targetId": "catalog:film:판의미로:2006",
+    "targetCreator": "기예르모 델 토로",
+    "reason": "〈채식주의자〉과 〈판의 미로〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "364f2169ff18e62e",
+    "source": "MANGA|1988|기생수",
+    "sourceId": "anilist:30401",
+    "sourceCreator": "이와아키 히토시",
+    "mode": "visual",
+    "target": "FILM|2006|판의 미로",
+    "targetId": "catalog:film:판의미로:2006",
+    "targetCreator": "기예르모 델 토로",
+    "reason": "손바닥을 눈으로 마주치게 만드는 두 괴물 디자인이다. 신이치의 손에서는 눈과 입이 열려 주인과 마주하고, 페일 맨은 얼굴 양옆에 눈 달린 손바닥을 올려야 상대를 볼 수 있다.\n〈기생수〉 평범한 몸에서 눈과 입이 열린 손으로 시선이 옮겨 간다. 변형된 손과 소년의 반응은 작게 나눈 칸에 담긴다.\n〈판의 미로〉 얼굴 대신 손바닥에 눈을 붙였다. 손으로 얼굴을 가린 포스터의 이미지가 디자인 발상이었다고 감독이 설명한다.",
+    "sources": [
+      {
+        "edition": "MANGA|1988|기생수",
+        "source": "https://kodansha.us/wp-content/uploads/2026/10/60th-Parasyte-02-5-3-scaled.png",
+        "label": "고단샤 · 이와아키 원작 도판",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2006|판의 미로",
+        "source": "https://www.bfi.org.uk/sight-and-sound/interviews/pan-person-guillermo-del-toro-talks-mark-kermode-about-pans-labyrinth",
+        "label": "BFI · 기예르모 델 토로 직접 인터뷰",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "93a6107a5f31f82d",
+    "source": "MANGA|2024|파리대왕: 그래픽 노블",
+    "sourceId": "googlebooks:uEslEQAAQBAJ",
+    "sourceCreator": "윌리엄 골딩 · 에메 드 용",
+    "mode": "visual",
+    "target": "TV|2021|오징어 게임",
+    "targetId": "tmdb:tv:93405",
+    "targetCreator": "황동혁",
+    "reason": "〈파리대왕: 그래픽 노블〉과 〈오징어 게임〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "38720e94226c3e5e",
+    "source": "TV|2009|인형의 집",
+    "sourceId": "tmdb:tv:14956",
+    "sourceCreator": "조스 웨던",
+    "mode": "visual",
+    "target": "BOOK|1950|고독한 군중",
+    "targetId": "catalog:book:고독한군중:series",
+    "targetCreator": "데이비드 리스먼",
+    "reason": "〈인형의 집〉과 〈고독한 군중〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "c430332b71b57fc4",
+    "source": "GAME|2022|SIGNALIS",
+    "sourceId": "static:game:SIGNALIS",
+    "sourceCreator": "rose-engine",
+    "mode": "visual",
+    "target": "MANGA|1988|기생수",
+    "targetId": "fallback:manga:parasite",
+    "targetCreator": "이와아키 히토시",
+    "reason": "연결 적합성은 미검증이에요. 기존 영상·작화·화면 구성 출처 조사에서 찾은 비교용 단서입니다.\n〈SIGNALIS〉 위에서 내려다보는 탐색과 세밀한 1인칭 퍼즐 화면을 교차하고 저폴리곤 모델과 2D 스프라이트로 픽셀 애니메이션을 만든다.\n〈기생수〉 눈이 붙은 손이나 말을 하는 종양 같은 요괴 조형을 연상하며 신이치의 오른손에 다른 생명의 얼굴을 만들어 낸 만화적 신체 변형.",
+    "sources": [
+      {
+        "edition": "GAME|2022|SIGNALIS",
+        "source": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+        "label": "rose-engine 개발사 프레스킷",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "MANGA|1988|기생수",
+        "source": "https://archive.kodansha.us/2016/11/02/creator-interview-hitoshi-iwaaki-parasyte/index.html",
+        "label": "코단샤 작가 인터뷰",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "cc20f9c7ed132a29",
+    "source": "FILM|2019|뽀로로 극장판 보물섬 대모험",
+    "sourceId": "tmdb:movie:593959",
+    "sourceCreator": "김현호",
+    "mode": "deep",
+    "target": "BOOK|1987|빌러비드",
+    "targetId": "catalog:book:빌러비드:series",
+    "targetCreator": "토니 모리슨",
+    "reason": "연결 적합성은 미검증이에요. 기존 매체를 건너 잇는 구조 출처 조사에서 찾은 비교용 단서입니다.\n〈뽀로로 극장판 보물섬 대모험〉 뽀로로와 친구들은 우연히 얻은 보물 지도를 따라 새로운 섬을 탐험하다 예상치 못한 위험에 직면한다.\n〈빌러비드〉 세서는 과거의 노예 생활을 떠올리게 하는 낯선 젊은 여성 빌러비드와 마주한다. 어렵게 이어 오던 현재의 가족 생활과 오래된 기억이 충돌한다.",
+    "sources": [
+      {
+        "edition": "FILM|2019|뽀로로 극장판 보물섬 대모험",
+        "source": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20198183&play=Y",
+        "label": "영화진흥위원회 2019 정보",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1987|빌러비드",
+        "source": "https://www.penguinrandomhouse.com/books/117647/beloved-by-toni-morrison/readers-guide",
+        "label": "출판사 독서 가이드",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "a0d4189901f0c633",
+    "source": "FILM|2017|해리가 세잘을 만났을 때",
+    "sourceId": "tmdb:movie:441906",
+    "sourceCreator": "Imtiaz Ali",
+    "mode": "deep",
+    "target": "MANGA|2020|장송의 프리렌",
+    "targetId": "catalog:manga:장송의프리렌:series",
+    "targetCreator": "야마다 카네히토 · 아베 츠카사",
+    "reason": "연결 적합성은 미검증이에요. 기존 매체를 건너 잇는 구조 출처 조사에서 찾은 비교용 단서입니다.\n〈해리가 세잘을 만났을 때〉 세잘은 잃어버린 약혼반지를 찾기 위해 여행 가이드 해리와 유럽 곳곳을 돌아다니며 새로운 사랑과 자유의 가능성을 마주한다.\n〈장송의 프리렌〉 승리 후 수십 년이 지나 옛 동료의 장례에 참석한 프리렌은 동료들의 마지막 소망을 이루려고 새 여정을 시작한다.",
+    "sources": [
+      {
+        "edition": "FILM|2017|해리가 세잘을 만났을 때",
+        "source": "https://www.redchillies.com/movies/jab-harry-met-sejal",
+        "label": "제작사 Red Chillies 공식 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "MANGA|2020|장송의 프리렌",
+        "source": "https://www.viz.com/manga-books/manga/frieren-beyond-journey-s-end-volume-1/product/6872",
+        "label": "VIZ 원작 만화 출판사 안내",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "5e1038f790bc971c",
+    "source": "ANIME|2015|충사 -방울 물방울-",
+    "sourceId": "tmdb:movie:312966",
+    "sourceCreator": "나가하마 히로시",
+    "mode": "deep",
+    "target": "BOOK|1919|데미안",
+    "targetId": "catalog:book:데미안:series",
+    "targetCreator": "헤르만 헤세",
+    "reason": "연결 적합성은 미검증이에요. 기존 매체를 건너 잇는 구조 출처 조사에서 찾은 비교용 단서입니다.\n〈충사 -방울 물방울-〉 인간으로 태어난 존재가 인간으로 살아갈 수 없는 운명 속에서 주변 생명과 관계를 맺는다.\n〈데미안〉 싱클레어는 자신을 협박하는 크로머 때문에 두려움에 빠지고, 또래인 데미안과의 만남은 그가 어른들에게 배운 도덕의 잣대를 다시 생각하게 한다.",
+    "sources": [
+      {
+        "edition": "ANIME|2015|충사 -방울 물방울-",
+        "source": "https://www.mushishi-anime.com/story/",
+        "label": "애니메이션 공식 줄거리",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1919|데미안",
+        "source": "https://www.penguinrandomhouse.com/books/299804/demian-by-hermann-hesse-foreword-by-james-franco-introduction-by-ralph-freedman-translated-by-damion-searls/9780143106784/readers-guide/",
+        "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "87ff2b4764663bf4",
+    "source": "ANIME|2011|Persona 4 the Animation",
+    "sourceId": "anilist:10588",
+    "sourceCreator": "키시 세이지",
+    "mode": "deep",
+    "target": "BOOK|1981|한밤의 아이들",
+    "targetId": "openlibrary:/works/OL457179W",
+    "targetCreator": "살만 루슈디",
+    "reason": "연결 적합성은 미검증이에요. 기존 매체를 건너 잇는 구조 출처 조사에서 찾은 비교용 단서입니다.\n〈Persona 4 the Animation〉 나루카미 유는 시골 마을 이나바로 전학 간 첫날 의문의 죽음 사건과 안개, 자정의 꺼진 텔레비전에 다른 사람이 나타난다는 소문을 마주한다.\n〈한밤의 아이들〉 해석 단서: 인도 독립일 자정 정각에 태어난 살림 시나이는 독립 이후 첫 한 시간 동안 태어난 다른 아이들과 정신적으로 연결되며, 그의 삶에는 국가 역사의 변동이 얽힌다.",
+    "sources": [
+      {
+        "edition": "ANIME|2011|Persona 4 the Animation",
+        "source": "https://www.aniplex.co.jp/lineup/p4a/",
+        "label": "공식 출판사·배급사 작품 안내",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1981|한밤의 아이들",
+        "source": "https://www.penguinrandomhouse.com/books/158932/midnights-children-by-salman-rushdie/9780307744111/",
+        "label": "Penguin Random House 공식 작품 소개",
+        "facet": "story",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "3ea7af391936071d",
+    "source": "BOOK|2016|나는 향수로 글을 쓴다(Journal d'un parfumeur)",
+    "sourceId": "googlebooks:RkwfEAAAQBAJ",
+    "sourceCreator": "장 끌로드 엘레나 (Jean-Claude Ellena)",
+    "mode": "deep",
+    "target": "ANIME|2026|장송의 프리렌 2기",
+    "targetId": "catalog:anime:장송의프리렌2기:2026",
+    "targetCreator": "기타가와 도모야",
+    "reason": "조향사가 향을 글로 남기듯 프리렌은 힘멜과 본 꽃밭을 어디서나 꺼낼 수 있는 마법으로 가지고 다닌다.",
+    "sources": []
+  },
+  {
+    "id": "5cc0ab93c2e237fa",
+    "source": "BOOK|1981|한밤의 아이들",
+    "sourceId": "openlibrary:/works/OL457179W",
+    "sourceCreator": "살만 루슈디",
+    "mode": "deep",
+    "target": "MANGA|1954|불새",
+    "targetId": "catalog:manga:불새:series",
+    "targetCreator": "데즈카 오사무",
+    "reason": "독립의 자정에 태어난 살림과 왕조가 바뀌는 모습을 지켜본 불새에게 달력의 한 줄은 몸으로 겪은 역사다.",
+    "sources": []
+  },
+  {
+    "id": "09845e13626d88c8",
+    "source": "MANGA|2024|파리대왕: 그래픽 노블",
+    "sourceId": "googlebooks:uEslEQAAQBAJ",
+    "sourceCreator": "윌리엄 골딩 · 에메 드 용",
+    "mode": "deep",
+    "target": "BOOK|1985|시녀 이야기",
+    "targetId": "catalog:book:시녀이야기:series",
+    "targetCreator": "마거릿 애트우드",
+    "reason": "소년들이 소라를 든 사람에게 주기로 한 발언권은 힘센 아이가 들어 줄 때만 유효하다. 길리어드는 사령관 집안의 폭력에 의식이라는 이름을 붙여 모두의 의무로 만든다.",
+    "sources": []
+  },
+  {
+    "id": "aa0083c5a7ea0747",
+    "source": "MANGA|1994|몬스터",
+    "sourceId": "anilist:139395",
+    "sourceCreator": "우라사와 나오키",
+    "mode": "deep",
+    "target": "FILM|2000|메멘토",
+    "targetId": "tmdb:movie:77",
+    "targetCreator": "크리스토퍼 놀런",
+    "reason": "〈몬스터〉과 〈메멘토〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "b803a4c1b57eda22",
+    "source": "TV|2025|보물섬",
+    "sourceId": "tmdb:tv:271309",
+    "sourceCreator": "진창규",
+    "mode": "deep",
+    "target": "ANIME|2006|데스노트",
+    "targetId": "catalog:anime:데스노트:2006",
+    "targetCreator": "아라키 테츠로",
+    "reason": "〈보물섬〉과 〈데스노트〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "a84e809a9ee7d8a2",
+    "source": "GAME|2022|SIGNALIS",
+    "sourceId": "static:game:SIGNALIS",
+    "sourceCreator": "rose-engine",
+    "mode": "deep",
+    "target": "FILM|2004|이터널 선샤인",
+    "targetId": "fallback:film:eternal-sunshine",
+    "targetCreator": "미셸 공드리",
+    "reason": "조엘은 잊겠다고 한 사람을 끝내 기억하려 하고 엘스터는 잊지 않겠다고 한 사람의 얼굴부터 희미해진다.",
+    "sources": []
+  },
+  {
+    "id": "44b663fce86b54aa",
+    "source": "FILM|2014|현기증 (2014년 영화)",
+    "sourceId": "wikipedia:1187820",
+    "sourceCreator": "이돈구",
+    "mode": "discovery",
+    "target": "ANIME|2002|하이바네 연맹",
+    "targetId": "catalog:anime:하이바네연맹:2002",
+    "targetCreator": "토코로 토모카즈",
+    "reason": "기다리던 아기를 맞은 집에서 정작 식구끼리 꺼내지 못할 말이 생긴다. 라카는 자기 이름도 모르는데 마을에는 벌써 그를 맞을 방과 옷이 있다.",
+    "sources": []
+  },
+  {
+    "id": "4a9301d15dabaa12",
+    "source": "FILM|2013|Her",
+    "sourceId": "tmdb:movie:152601",
+    "sourceCreator": "스파이크 존즈",
+    "mode": "discovery",
+    "target": "BOOK|1989|남아 있는 나날",
+    "targetId": "catalog:book:남아있는나날:series",
+    "targetCreator": "가즈오 이시구로",
+    "reason": "남의 연애편지는 척척 쓰는 시어도어와 남의 만찬은 빈틈없이 차리는 집사가 자기 고백 앞에서만 말을 고른다.",
+    "sources": []
+  },
+  {
+    "id": "8c84f41fb00e0a08",
+    "source": "ANIME|2020|공각기동대 SAC_2045",
+    "sourceId": "tmdb:tv:90293",
+    "sourceCreator": "카미야마 켄지 · 아라마키 신지",
+    "mode": "discovery",
+    "target": "BOOK|2014|소년이 온다",
+    "targetId": "catalog:book:소년이온다:series",
+    "targetCreator": "한강",
+    "reason": "연결 적합성은 미검증이에요. 기존 새롭게 발견할 구체적인 지점 출처 조사에서 찾은 비교용 단서입니다.\n〈공각기동대 SAC_2045〉 급격히 발전한 인공지능과 지속가능 전쟁이 일상화한 사회에서 공안 9과는 포스트휴먼의 등장에 대응한다.\n〈소년이 온다〉 동호는 광주의 합동분향소가 있는 상무관에서 시신을 수습하는 일을 돕고 친구의 일을 떠올린다. 개인의 상실은 다른 사람을 기억하고 돌보는 행동과 연결된다.",
+    "sources": [
+      {
+        "edition": "ANIME|2020|공각기동대 SAC_2045",
+        "source": "https://theghostintheshell.jp/en/series/sac_2045",
+        "label": "공각기동대 공식 글로벌 사이트",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|2014|소년이 온다",
+        "source": "https://www.changbi.com/BookDetail?bookid=2482",
+        "label": "창비 2014 원판 공식 소개",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "2cc451c157f8ac59",
+    "source": "ANIME|2014|기생수",
+    "sourceId": "tmdb:tv:61459",
+    "sourceCreator": "시미즈 켄이치",
+    "mode": "discovery",
+    "target": "BOOK|2007|채식주의자",
+    "targetId": "catalog:book:채식주의자:series",
+    "targetCreator": "한강",
+    "reason": "영혜가 고기를 내려놓은 식탁에 신이치의 오른손을 앉힌다면 누가 누구를 먹어도 되는지부터 물을 것이다.",
+    "sources": []
+  },
+  {
+    "id": "0b84ef2c24e4d623",
+    "source": "BOOK|1987|빌러비드",
+    "sourceId": "catalog:book:빌러비드:1987",
+    "sourceCreator": "토니 모리슨",
+    "mode": "discovery",
+    "target": "ANIME|2024|지. -지구의 운동에 대하여-",
+    "targetId": "tmdb:tv:204635",
+    "targetCreator": "시미즈 켄이치",
+    "reason": "〈빌러비드〉과 〈지. -지구의 운동에 대하여-〉 사이의 새롭게 발견할 구체적인 지점은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "42e83785628e1502",
+    "source": "BOOK|2022|유리가면: 무서운 아이",
+    "sourceId": "googlebooks:QgubEQAAQBAJ",
+    "sourceCreator": "조영주",
+    "mode": "discovery",
+    "target": "FILM|2013|위대한 개츠비",
+    "targetId": "tmdb:movie:64682",
+    "targetCreator": "배즈 루어먼",
+    "reason": "또래가 기대하는 표정을 지어 보이던 소녀에게는 방과 후에도 리허설이 끝나지 않는다. 개츠비가 저택에 차린 화려한 무대는 건너편 부두의 단 한 사람을 위한 것이다.",
+    "sources": []
+  },
+  {
+    "id": "c9c60422ba5ad74c",
+    "source": "MANGA|2022|지. (지구의 운동에 대하여)",
+    "sourceId": "googlebooks:Eb-fEAAAQBAJ",
+    "sourceCreator": "Uoto",
+    "mode": "discovery",
+    "target": "BOOK|1987|노르웨이의 숲",
+    "targetId": "catalog:book:노르웨이의숲:series",
+    "targetCreator": "무라카미 하루키",
+    "reason": "연결 적합성은 미검증이에요. 기존 새롭게 발견할 구체적인 지점 출처 조사에서 찾은 비교용 단서입니다.\n〈지. (지구의 운동에 대하여)〉 신학을 공부할 예정이었던 라팔은 이성을 좇아 지동설에 도달했다가 종교재판에 얽히고, 시간이 흐른 뒤 다른 사람들이 그가 남긴 기록을 발견한다.\n〈노르웨이의 숲〉 와타나베는 친구를 잃은 경험을 나오코와 공유하면서 그와 가까워진다. 한편 미도리와의 만남은 과거에 얽힌 마음과 현재의 관계 사이에서 새로운 고민을 가져온다.",
+    "sources": [
+      {
+        "edition": "MANGA|2022|지. (지구의 운동에 대하여)",
+        "source": "https://sevenseasentertainment.com/series/orb-on-the-movements-of-the-earth-omnibus/",
+        "label": "공식 출판사·배급사 작품 안내",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1987|노르웨이의 숲",
+        "source": "https://www.penguinrandomhouse.com/books/118720/norwegian-wood-by-haruki-murakami/9780804166652/readers-guide/",
+        "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "cf0c527635cdcf55",
+    "source": "MANGA|2016|Ghost in the Shell 1.5 - Human-Error Processor",
+    "sourceId": "googlebooks:rpXAjwEACAAJ",
+    "sourceCreator": "시로 마사무네",
+    "mode": "discovery",
+    "target": "FILM|2000|메멘토",
+    "targetId": "tmdb:movie:77",
+    "targetCreator": "크리스토퍼 놀런",
+    "reason": "레너드는 낯선 필적이 자기 것인지 확인하고 공안 9과는 익숙한 몸이 본인의 뜻대로 움직이는지 확인한다.",
+    "sources": []
+  },
+  {
+    "id": "84e20282bd89bde3",
+    "source": "TV|2018|시크릿 마더",
+    "sourceId": "tmdb:tv:79321",
+    "sourceCreator": "박용순",
+    "mode": "discovery",
+    "target": "ANIME|2013|진격의 거인",
+    "targetId": "catalog:anime:진격의거인:2013",
+    "targetCreator": "아라키 테츠로",
+    "reason": "연결 적합성은 미검증이에요. 기존 새롭게 발견할 구체적인 지점 출처 조사에서 찾은 비교용 단서입니다.\n〈시크릿 마더〉 가족에게 헌신하는 정신과의사 출신 전업맘의 삶에 의문의 입시 보모가 나타난다. 서로의 비밀을 간직한 두 사람은 동지와 적 사이를 오간다.\n〈진격의 거인〉 성벽 너머로 나가기를 꿈꾸던 에렌이 사는 마을에, 사람들을 지켜 온 벽보다도 큰 거인이 나타난다.",
+    "sources": [
+      {
+        "edition": "TV|2018|시크릿 마더",
+        "source": "https://programs.sbs.co.kr/drama/secretmother/about/53546",
+        "label": "SBS 기획의도",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2013|진격의 거인",
+        "source": "https://www.witstudio.co.jp/works/shingeki",
+        "label": "WIT STUDIO · 2013년 TV판 작품 기록",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "24e703b44eaa6c5c",
+    "source": "GAME|2022|SIGNALIS",
+    "sourceId": "static:game:SIGNALIS",
+    "sourceCreator": "rose-engine",
+    "mode": "discovery",
+    "target": "FILM|2000|메멘토",
+    "targetId": "tmdb:movie:77",
+    "targetCreator": "크리스토퍼 놀런",
+    "reason": "엘스터에게는 낡은 사진 한 장이, 레너드에게는 사진 밑의 몇 글자가 지금의 자신에게 내리는 과거의 명령이다.",
+    "sources": []
+  }
+]

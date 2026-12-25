@@ -1,0 +1,13 @@
+import fs from 'node:fs';import {pathToFileURL} from 'node:url';import {resolve} from 'node:path';import worker from '../dist/server/index.js';
+const oldPath=process.argv[2];if(!oldPath)throw Error('U/T identical worker path required');const prior=(await import(pathToFileURL(resolve(oldPath)).href)).default;
+const cases=JSON.parse(fs.readFileSync('quality/home-first-V/baseline-sequential.json'));const refs=JSON.parse(fs.readFileSync('dist/work-reference.json'));const ref=(title,year)=>{const w=refs.find(x=>x.title===title&&(!year||x.year===year)&&!x.searchOnly);if(!w)throw Error(title);return {...w,id:w.id||w.providerId||'catalog:'+w.canonicalKey}};
+const family=['동경 이야기','괴물','작은 아씨들','도쿄 갓파더즈','강철의 연금술사'].map(t=>ref(t));const sf=['공각기동대','매트릭스','블레이드 러너','가타카','신세기 에반게리온'].map(t=>ref(t));
+const oldFetch=globalThis.fetch;globalThis.fetch=async()=>Response.json({},{status:503});let nonce=0;const call=async(w,b)=>{const r=await w.fetch(new Request('https://fixture.test/api/recommendations',{method:'POST',headers:{'content-type':'application/json','x-taste-check':'1','cf-connecting-ip':'v-profile-'+nonce++},body:JSON.stringify(b)}),{});if(!r.ok)throw Error(r.status);return r.json()};
+const strip=w=>Object.fromEntries(Object.entries(w).filter(([k])=>!['reason','reasonToken','reasonEvidence','connectionBasis'].includes(k))),same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);const results=[];
+for(const x of cases){
+ const b={...x.request,shown:[],recent:[],previousReasons:[],exposed:[]};
+ for(const [profile,list] of [['family',family],['sf',sf]])for(const n of [1,3,5]){
+  const request={...b,trialWorks:list.slice(0,n)};const a=await call(prior,request),v=await call(worker,request);results.push({seed:x.seed,mode:x.mode,profile,n,baseline:a.items.map(strip),candidate:v.items.map(strip),identicalRanking:same(a.items.map(strip),v.items.map(strip)),identicalPublicItems:same(a.items,v.items),changedReasonRows:a.items.flatMap((old,i)=>same(old,v.items[i])?[]:[{id:old.id,beforeStatus:old.reasonEvidence?.status,afterStatus:v.items[i]?.reasonEvidence?.status,afterReceipt:v.items[i]?.reasonEvidence?.receipt}]),baselineTrial:a.trial,candidateTrial:v.trial});
+ }
+}
+const summary={comparisonCount:results.length,sameRanking:results.filter(r=>r.identicalRanking).length,samePublicItem:results.filter(r=>r.identicalPublicItems).length,sameTrial:results.filter(r=>same(r.baselineTrial,r.candidateTrial)).length,rows:results};fs.writeFileSync('quality/home-first-V/personalized-comparison.json',JSON.stringify(summary,null,2)+'\n');console.log(JSON.stringify(Object.fromEntries(Object.entries(summary).filter(([k])=>k!=='rows'))));globalThis.fetch=oldFetch;

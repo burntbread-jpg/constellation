@@ -1,0 +1,437 @@
+{
+  "schema": "AE-technical-replay-summary/1",
+  "rawReplaySha": {
+    "AD-final-default.json": "b5d15da9dcec5bb3061f29b15de91428c29df5df909de1d7932967b00fe2c279",
+    "AE-final2-default.json": "7b4d69bda6fe9ddebe05b76093f48e07164fa3fcc88f68a973451796efcac2a3",
+    "AD-final-search.json": "70a67a8f7dd28753916d8ff106dbf284ea3c59137963624c1fd2e195490af82b",
+    "AE-final2-search.json": "da6b09f9ef07975c52aa999e28bdfae99c6d1a61fb80180935c299930648cba8",
+    "AD-final-preview.json": "fc8b86366c6c351a68f959e9c8a7aaf2c6ab945dcc5f18a6e1d0e210d87d0cb0",
+    "AE-final2-preview.json": "5107d31eb6f7badb4a1b795f1367b690ba36eb0117ce797d070fb1ae14a9f8e9"
+  },
+  "baselineServerSha": "223d7c00c39eea8648bcfdc551a1da76ac008e83610bc48e871ca81f728a6377",
+  "candidateServerSha": "96e970b43c959048ed0e5bcb086349b29a33338f584765167d2101ea75d383e0",
+  "canonical": {
+    "baseline": {
+      "cards": 10008,
+      "checked": 1115,
+      "firstChecked": 1112,
+      "crossMedia": 9392,
+      "discoveryNoNew": 0,
+      "repeatSameReason": 0,
+      "averageUnique": 17.969424460431654,
+      "modes": {
+        "discovery": {
+          "shown": 1668,
+          "first": 556,
+          "checked": 159,
+          "firstChecked": 158,
+          "crossMedia": 1599,
+          "firstCrossMedia": 487
+        },
+        "story": {
+          "shown": 1668,
+          "first": 556,
+          "checked": 177,
+          "firstChecked": 177,
+          "crossMedia": 1610,
+          "firstCrossMedia": 499
+        },
+        "mood": {
+          "shown": 1668,
+          "first": 556,
+          "checked": 184,
+          "firstChecked": 184,
+          "crossMedia": 1617,
+          "firstCrossMedia": 512
+        },
+        "idea": {
+          "shown": 1668,
+          "first": 556,
+          "checked": 217,
+          "firstChecked": 217,
+          "crossMedia": 1589,
+          "firstCrossMedia": 511
+        },
+        "visual": {
+          "shown": 1668,
+          "first": 556,
+          "checked": 203,
+          "firstChecked": 201,
+          "crossMedia": 1455,
+          "firstCrossMedia": 416
+        },
+        "deep": {
+          "shown": 1668,
+          "first": 556,
+          "checked": 175,
+          "firstChecked": 175,
+          "crossMedia": 1522,
+          "firstCrossMedia": 521
+        }
+      }
+    },
+    "candidate": {
+      "cards": 10008,
+      "checked": 1177,
+      "firstChecked": 1174,
+      "crossMedia": 9399,
+      "discoveryNoNew": 0,
+      "repeatSameReason": 0,
+      "averageUnique": 17.969424460431654,
+      "modes": {
+        "discovery": {
+          "shown": 1668,
+          "first": 556,
+          "checked": 166,
+          "firstChecked": 165,
+          "crossMedia": 1604,
+          "firstCrossMedia": 492
+        },
+        "story": {
+          "shown": 1668,
+          "first": 556,
+          "checked": 177,
+          "firstChecked": 177,
+          "crossMedia": 1610,
+          "firstCrossMedia": 499
+        },
+        "mood": {
+          "shown": 1668,
+          "first": 556,
+          "checked": 184,
+          "firstChecked": 184,
+          "crossMedia": 1618,
+          "firstCrossMedia": 512
+        },
+        "idea": {
+          "shown": 1668,
+          "first": 556,
+          "checked": 217,
+          "firstChecked": 217,
+          "crossMedia": 1590,
+          "firstCrossMedia": 511
+        },
+        "visual": {
+          "shown": 1668,
+          "first": 556,
+          "checked": 203,
+          "firstChecked": 201,
+          "crossMedia": 1454,
+          "firstCrossMedia": 416
+        },
+        "deep": {
+          "shown": 1668,
+          "first": 556,
+          "checked": 230,
+          "firstChecked": 230,
+          "crossMedia": 1523,
+          "firstCrossMedia": 524
+        }
+      }
+    }
+  },
+  "actualSearch": {
+    "baseline": {
+      "cards": 9684,
+      "checked": 973,
+      "firstChecked": 972,
+      "crossMedia": 9101,
+      "discoveryNoNew": 18,
+      "repeatSameReason": 0,
+      "averageUnique": 17.388489208633093,
+      "modes": {
+        "discovery": {
+          "shown": 1614,
+          "first": 538,
+          "checked": 135,
+          "firstChecked": 134,
+          "crossMedia": 1556,
+          "firstCrossMedia": 480
+        },
+        "story": {
+          "shown": 1614,
+          "first": 538,
+          "checked": 155,
+          "firstChecked": 155,
+          "crossMedia": 1563,
+          "firstCrossMedia": 488
+        },
+        "mood": {
+          "shown": 1614,
+          "first": 538,
+          "checked": 163,
+          "firstChecked": 163,
+          "crossMedia": 1564,
+          "firstCrossMedia": 496
+        },
+        "idea": {
+          "shown": 1614,
+          "first": 538,
+          "checked": 189,
+          "firstChecked": 189,
+          "crossMedia": 1538,
+          "firstCrossMedia": 495
+        },
+        "visual": {
+          "shown": 1614,
+          "first": 538,
+          "checked": 174,
+          "firstChecked": 174,
+          "crossMedia": 1416,
+          "firstCrossMedia": 412
+        },
+        "deep": {
+          "shown": 1614,
+          "first": 538,
+          "checked": 157,
+          "firstChecked": 157,
+          "crossMedia": 1464,
+          "firstCrossMedia": 498
+        }
+      },
+      "exactStarts": 538,
+      "unresolvedStarts": 18,
+      "averageUniqueExact": 17.970260223048328,
+      "blanks": 324
+    },
+    "candidate": {
+      "cards": 9954,
+      "checked": 1042,
+      "firstChecked": 1041,
+      "crossMedia": 9360,
+      "discoveryNoNew": 3,
+      "repeatSameReason": 0,
+      "averageUnique": 17.868705035971225,
+      "modes": {
+        "discovery": {
+          "shown": 1659,
+          "first": 553,
+          "checked": 142,
+          "firstChecked": 141,
+          "crossMedia": 1606,
+          "firstCrossMedia": 500
+        },
+        "story": {
+          "shown": 1659,
+          "first": 553,
+          "checked": 158,
+          "firstChecked": 158,
+          "crossMedia": 1607,
+          "firstCrossMedia": 502
+        },
+        "mood": {
+          "shown": 1659,
+          "first": 553,
+          "checked": 165,
+          "firstChecked": 165,
+          "crossMedia": 1610,
+          "firstCrossMedia": 511
+        },
+        "idea": {
+          "shown": 1659,
+          "first": 553,
+          "checked": 192,
+          "firstChecked": 192,
+          "crossMedia": 1580,
+          "firstCrossMedia": 507
+        },
+        "visual": {
+          "shown": 1659,
+          "first": 553,
+          "checked": 176,
+          "firstChecked": 176,
+          "crossMedia": 1454,
+          "firstCrossMedia": 423
+        },
+        "deep": {
+          "shown": 1659,
+          "first": 553,
+          "checked": 209,
+          "firstChecked": 209,
+          "crossMedia": 1503,
+          "firstCrossMedia": 513
+        }
+      },
+      "exactStarts": 553,
+      "titleOnlyExact": 551,
+      "unresolvedStarts": 3,
+      "averageUniqueExact": 17.965641952983724,
+      "blanks": 54
+    }
+  },
+  "preview": {
+    "baseline": {
+      "cards": 6880,
+      "checked": 0,
+      "firstChecked": 0,
+      "crossMedia": 5554,
+      "discoveryNoNew": 4,
+      "repeatSameReason": 0,
+      "averageUnique": 12.154676258992806,
+      "modes": {
+        "discovery": {
+          "shown": 1656,
+          "first": 554,
+          "checked": 0,
+          "firstChecked": 0,
+          "crossMedia": 1591,
+          "firstCrossMedia": 543
+        },
+        "story": {
+          "shown": 1183,
+          "first": 424,
+          "checked": 0,
+          "firstChecked": 0,
+          "crossMedia": 842,
+          "firstCrossMedia": 309
+        },
+        "mood": {
+          "shown": 1203,
+          "first": 422,
+          "checked": 0,
+          "firstChecked": 0,
+          "crossMedia": 947,
+          "firstCrossMedia": 332
+        },
+        "idea": {
+          "shown": 1087,
+          "first": 395,
+          "checked": 0,
+          "firstChecked": 0,
+          "crossMedia": 838,
+          "firstCrossMedia": 315
+        },
+        "visual": {
+          "shown": 872,
+          "first": 329,
+          "checked": 0,
+          "firstChecked": 0,
+          "crossMedia": 457,
+          "firstCrossMedia": 156
+        },
+        "deep": {
+          "shown": 879,
+          "first": 513,
+          "checked": 0,
+          "firstChecked": 0,
+          "crossMedia": 879,
+          "firstCrossMedia": 513
+        }
+      }
+    },
+    "candidate": {
+      "cards": 6880,
+      "checked": 0,
+      "firstChecked": 0,
+      "crossMedia": 5554,
+      "discoveryNoNew": 4,
+      "repeatSameReason": 0,
+      "averageUnique": 12.154676258992806,
+      "modes": {
+        "discovery": {
+          "shown": 1656,
+          "first": 554,
+          "checked": 0,
+          "firstChecked": 0,
+          "crossMedia": 1591,
+          "firstCrossMedia": 543
+        },
+        "story": {
+          "shown": 1183,
+          "first": 424,
+          "checked": 0,
+          "firstChecked": 0,
+          "crossMedia": 842,
+          "firstCrossMedia": 309
+        },
+        "mood": {
+          "shown": 1203,
+          "first": 422,
+          "checked": 0,
+          "firstChecked": 0,
+          "crossMedia": 947,
+          "firstCrossMedia": 332
+        },
+        "idea": {
+          "shown": 1087,
+          "first": 395,
+          "checked": 0,
+          "firstChecked": 0,
+          "crossMedia": 838,
+          "firstCrossMedia": 315
+        },
+        "visual": {
+          "shown": 872,
+          "first": 329,
+          "checked": 0,
+          "firstChecked": 0,
+          "crossMedia": 457,
+          "firstCrossMedia": 156
+        },
+        "deep": {
+          "shown": 879,
+          "first": 513,
+          "checked": 0,
+          "firstChecked": 0,
+          "crossMedia": 879,
+          "firstCrossMedia": 513
+        }
+      }
+    },
+    "rowsByteEqual": true
+  },
+  "changedCanonicalTargetsByMode": {
+    "deep": 170,
+    "discovery": 29,
+    "idea": 10,
+    "story": 8,
+    "mood": 10,
+    "visual": 17
+  },
+  "changedCanonicalRowsByMode": {
+    "deep": 172,
+    "discovery": 30,
+    "idea": 11,
+    "story": 8,
+    "mood": 11,
+    "visual": 17
+  },
+  "oldCheckedFirstLosses": 0,
+  "prior538ExactIdentityDrift": [],
+  "admittedOriginalPairs": 47,
+  "admittedDirectionalPairs": 94,
+  "canonicalNewReceipts": 75,
+  "canonicalNewDeepFirst": 65,
+  "actualSearchNewReceipts": 70,
+  "actualSearchNewDeepFirst": 60,
+  "actualSearchNewReceiptSourceCount": 62,
+  "development120": {
+    "independent": {
+      "partial": 35,
+      "gap": 29,
+      "strict": 51,
+      "fail": 1,
+      "contradiction": 4
+    },
+    "admitted": 47,
+    "actualDirectDeep": 40,
+    "actualDirectFirst": 40
+  },
+  "search18": {
+    "intentional_quarantine": 2,
+    "exact_recovered": 15,
+    "confirmed_exact_id_mismatch": 1
+  },
+  "personalization": {
+    "comparisons": 576,
+    "rankingSame": 576,
+    "allSame": 576,
+    "trialSame": 576
+  },
+  "browser": {
+    "examples": 1,
+    "regressions": 2,
+    "searchEditions": 15,
+    "passed": true
+  }
+}

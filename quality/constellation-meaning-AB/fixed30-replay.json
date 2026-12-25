@@ -1,0 +1,1827 @@
+{
+  "totals": {
+    "profiles": 30,
+    "profilesWithChecked": 25,
+    "savedWorks": 120,
+    "pairedWorks": 51,
+    "checkedConnections": 27,
+    "modes": {
+      "story": 1,
+      "mood": 14,
+      "idea": 12
+    }
+  },
+  "profiles": [
+    {
+      "id": "AA-01-A",
+      "works": [
+        {
+          "id": "openlibrary:/works/OL2172356W",
+          "edition": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+          "creator": "필립 K. 딕"
+        },
+        {
+          "id": "tmdb:movie:78",
+          "edition": "FILM|1982|블레이드 러너",
+          "creator": "리들리 스콧"
+        },
+        {
+          "id": "catalog:anime:serialexperimentslain:1998",
+          "edition": "ANIME|1998|Serial Experiments Lain",
+          "creator": "나카무라 류타로"
+        },
+        {
+          "id": "catalog:anime:공각기동대:1995",
+          "edition": "ANIME|1995|공각기동대",
+          "creator": "오시이 마모루"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:3b964c6e256e0c2284be:[\"mood\",\"catalog:anime:공각기동대:1995\",\"openlibrary:/works/OL2172356W\"]",
+          "sourceId": "openlibrary:/works/OL2172356W",
+          "targetId": "catalog:anime:공각기동대:1995",
+          "sourceTitle": "안드로이드는 전기양의 꿈을 꾸는가?",
+          "targetTitle": "공각기동대",
+          "sourceEdition": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+          "targetEdition": "ANIME|1995|공각기동대",
+          "mode": "mood",
+          "reason": "《안드로이드는 전기양의 꿈을 꾸는가?》에서 인간과 구별하기 어려운 인조 인간을 찾아야 하는 데커드의 세계와 《공각기동대》에서 누군가 타인의 기억과 행동을 바꾸는 인형사의 존재를 추적하는 쿠사나기의 세계는, 눈앞의 사람과 그 기억조차 무엇을 증명하는지 확신할 수 없는 서늘한 긴장을 공유한다.",
+          "citations": [
+            {
+              "edition": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+              "source": "https://www.penguinrandomhouse.com/books/40617/do-androids-dream-of-electric-sheep-by-philip-k-dick/",
+              "label": "Penguin Random House 원작 소개",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "인간과 사실상 구별할 수 없는 안드로이드가 만들어지고 지구에서 금지되며 데커드가 추적한다."
+            },
+            {
+              "edition": "ANIME|1995|공각기동대",
+              "source": "https://productionig.com/contents/works_sp/16_/index.html",
+              "label": "Production I.G 1995년 극장판 소개",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "인형사가 뇌를 해킹해 인간의 기억과 행동을 제어하는 범죄에 쿠사나기가 접근한다."
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 1,
+        "displayedConnections": 1
+      }
+    },
+    {
+      "id": "AA-01-B",
+      "works": [
+        {
+          "id": "googlebooks:8DW4EAAAQBAJ",
+          "edition": "BOOK|1948|인간 실격",
+          "creator": "다자이 오사무"
+        },
+        {
+          "id": "tmdb:movie:376867",
+          "edition": "FILM|2016|문라이트",
+          "creator": "배리 젱킨스"
+        },
+        {
+          "id": "catalog:anime:모브사이코100:2016",
+          "edition": "ANIME|2016|모브 사이코 100",
+          "creator": "타치카와 유즈루"
+        },
+        {
+          "id": "catalog:anime:하이바네연맹:2002",
+          "edition": "ANIME|2002|하이바네 연맹",
+          "creator": "토코로 토모카즈"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:proposal:8617e25fcd6e18c9086a:[\"mood\",\"googlebooks:8DW4EAAAQBAJ\",\"tmdb:movie:376867\"]",
+          "sourceId": "googlebooks:8DW4EAAAQBAJ",
+          "targetId": "tmdb:movie:376867",
+          "sourceTitle": "인간 실격",
+          "targetTitle": "문라이트",
+          "sourceEdition": "BOOK|1948|인간 실격",
+          "targetEdition": "FILM|2016|문라이트",
+          "mode": "mood",
+          "reason": "《인간 실격》의 오바 요조는 학교에서 익살꾼을 자처하며 타인과 어울리지 못하는 자신을 숨긴다. 《문라이트》의 성인 샤이론은 근육과 금니, ‘블랙’이라는 이름으로 속마음을 감추다가 마이애미의 식당에서 옛 친구 케빈과 재회한다. 웃음을 만드는 가면과 강인해 보이는 가면은 다르지만, 두 사람의 겉모습 너머로 전해지는 외로움이 닮았다.",
+          "citations": [
+            {
+              "edition": "BOOK|1948|인간 실격",
+              "source": "https://www.ndbooks.com/book/no-longer-human/",
+              "label": "New Directions 출판사 원작 소개",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "본문 38–40행: 요조가 학교에서 익살꾼 역할을 해 소외감을 숨긴다."
+            },
+            {
+              "edition": "FILM|2016|문라이트",
+              "source": "https://kfd.kinepolis.be/wp-content/uploads/2016/12/MOONLIGHT_pressnotes_FINAL_web.pdf#page=7",
+              "label": "2016년 영화 공식 프레스노트",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "인쇄 p.7: 성인 Black이 감정을 표현하기 어려워하고 식당에서 Kevin과 재회; p.10: 배우 Trevante Rhodes가 근육·장식 금니를 감정의 갑옷에 비유."
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 1,
+        "displayedConnections": 1
+      }
+    },
+    {
+      "id": "AA-01-C",
+      "works": [
+        {
+          "id": "googlebooks:CAFDEAAAQBAJ",
+          "edition": "BOOK|2005|나를 보내지 마",
+          "creator": "가즈오 이시구로"
+        },
+        {
+          "id": "openlibrary:/works/OL675783W",
+          "edition": "BOOK|1985|시녀 이야기",
+          "creator": "마거릿 애트우드"
+        },
+        {
+          "id": "catalog:anime:마법소녀마도카마기카:2011",
+          "edition": "ANIME|2011|마법소녀 마도카 마기카",
+          "creator": "신보 아키유키"
+        },
+        {
+          "id": "anilist:30025",
+          "edition": "MANGA|2001|강철의 연금술사",
+          "creator": "아라카와 히로무"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:proposal:e6efeb6ae04331358556:[\"idea\",\"googlebooks:CAFDEAAAQBAJ\",\"openlibrary:/works/OL675783W\"]",
+          "sourceId": "googlebooks:CAFDEAAAQBAJ",
+          "targetId": "openlibrary:/works/OL675783W",
+          "sourceTitle": "나를 보내지 마",
+          "targetTitle": "시녀 이야기",
+          "sourceEdition": "BOOK|2005|나를 보내지 마",
+          "targetEdition": "BOOK|1985|시녀 이야기",
+          "mode": "idea",
+          "reason": "《나를 보내지 마》에서 캐시와 토미는 장기 기증을 미룰 수 있는지 마담과 미스 에밀리에게 묻지만 연기는 허락되지 않는다. 《시녀 이야기》의 오프레드는 출산율 회복을 이유로 강제된 생식의 역할을 거부하면 처형된다. 질병을 치료하거나 인구를 유지한다는 사회의 명분이 개인에게 자신의 몸과 남은 시간을 결정할 권리까지 빼앗을 수 있는지 묻게 하는 두 소설이다.",
+          "citations": [
+            {
+              "edition": "BOOK|2005|나를 보내지 마",
+              "source": "https://www.penguinrandomhouse.com/books/85609/never-let-me-go-by-kazuo-ishiguro/readers-guide/",
+              "label": "Penguin Random House 원작 소설 독서 가이드",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "문항 8–9: 캐시·토미의 기증 연기 요청과 불가 통보; 13: 질병 치료를 위한 복제 인간의 장기 적출."
+            },
+            {
+              "edition": "BOOK|1985|시녀 이야기",
+              "source": "https://www.penguin.co.uk/books/354755/the-handmaids-tale-by-atwood-margaret/9780099511663",
+              "label": "Penguin 원작 소설 소개",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "본문 31–32행: 오프레드에게 부과된 국가의 출산 의무와 거절 시 처형 위협."
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 1,
+        "displayedConnections": 1
+      }
+    },
+    {
+      "id": "AA-02-A",
+      "works": [
+        {
+          "id": "openlibrary:/works/OL17762217W",
+          "edition": "BOOK|2017|파친코",
+          "creator": "이민진"
+        },
+        {
+          "id": "tmdb:movie:505192",
+          "edition": "FILM|2018|어느 가족",
+          "creator": "고레에다 히로카즈"
+        },
+        {
+          "id": "tmdb:movie:254302",
+          "edition": "FILM|2015|하이-라이즈",
+          "creator": "벤 웨틀리"
+        },
+        {
+          "id": "tmdb:tv:93405",
+          "edition": "TV|2021|오징어 게임",
+          "creator": "황동혁"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:proposal:ded5566e697cd617f064:[\"idea\",\"tmdb:movie:505192\",\"tmdb:tv:93405\"]",
+          "sourceId": "tmdb:movie:505192",
+          "targetId": "tmdb:tv:93405",
+          "sourceTitle": "어느 가족",
+          "targetTitle": "오징어 게임",
+          "sourceEdition": "FILM|2018|어느 가족",
+          "targetEdition": "TV|2021|오징어 게임",
+          "mode": "idea",
+          "reason": "《어느 가족》에서 오사무 가족은 좀도둑질로 겨우 생계를 유지하면서도 추위에 떠는 어린 여자아이를 받아들인다. 《오징어 게임》 시즌 1에서 임금을 여섯 달이나 받지 못한 이주노동자 알리는 구슬치기에서 동료 상우가 구슬 대신 돌을 넣은 주머니를 건네는 바람에 탈락한다. 경제적 궁핍 속에서도 서로 돌보는 쪽을 택하는 사람들과 생존을 위해 어렵게 만든 신뢰를 깨뜨리는 사람들을 나란히 놓으면, 빈곤이 연대의 가능성을 어디까지 제한하는지 생각하게 한다.",
+          "citations": [
+            {
+              "edition": "FILM|2018|어느 가족",
+              "source": "https://www.fujitv.com/movie/shoplifters/",
+              "label": "후지 TV 제작 영화 공식 소개",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "Story, 60행: 절도에 의존하는 생계 및 추위에 떨던 아이를 돌보기로 한 부부."
+            },
+            {
+              "edition": "TV|2021|오징어 게임",
+              "source": "https://www.netflix.com/tudum/articles/squid-game-ali-abdul-actor-anupam-tripathi-interview",
+              "label": "Netflix Tudum 알리 역 배우 인터뷰",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "본문 34–42행: 밀린 6개월치 임금과 구슬 게임에서 상우가 알리의 주머니를 돌로 바꾼 배신."
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 1,
+        "displayedConnections": 1
+      }
+    },
+    {
+      "id": "AA-02-B",
+      "works": [
+        {
+          "id": "tmdb:movie:238",
+          "edition": "FILM|1972|대부",
+          "creator": "프랜시스 포드 코폴라"
+        },
+        {
+          "id": "tmdb:movie:30018",
+          "edition": "FILM|2009|마더",
+          "creator": "봉준호"
+        },
+        {
+          "id": "tmdb:movie:290098",
+          "edition": "FILM|2016|아가씨",
+          "creator": "박찬욱"
+        },
+        {
+          "id": "openlibrary:/works/OL45018229W",
+          "edition": "BOOK|1866|죄와 벌",
+          "creator": "표도르 도스토옙스키"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:proposal:aed49c2be31eb8a2f1fb-repair1:[\"idea\",\"openlibrary:/works/OL45018229W\",\"tmdb:movie:238\"]",
+          "sourceId": "tmdb:movie:238",
+          "targetId": "openlibrary:/works/OL45018229W",
+          "sourceTitle": "대부",
+          "targetTitle": "죄와 벌",
+          "sourceEdition": "FILM|1972|대부",
+          "targetEdition": "BOOK|1866|죄와 벌",
+          "mode": "idea",
+          "reason": "《대부》에서 마이클은 형 소니를 죽음으로 몰고 간 코니의 남편 카를로의 죽음에 관여하고도 아내 케이에게 그 사실을 부인한다. 문이 닫히면서 케이는 남편의 세계에서 배제된다. 《죄와 벌》의 라스콜니코프는 전당포 주인을 죽인 뒤 소냐에게 범행을 고백하며 자신이 나폴레옹처럼 될 수 있다고 믿었음을 털어놓는다. 자신이 정한 목적을 위해 저지른 살인 앞에서 가까운 사람에게 진실을 감추는 선택과 드러내는 선택이 관계와 책임을 어떻게 바꾸는가를 대비한다.",
+          "citations": [
+            {
+              "edition": "FILM|1972|대부",
+              "source": "https://catalog.afi.com/Film/54023-THE-GODFATHER?cxt=topsearches",
+              "label": "AFI 1972년 영화 상세 기록",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "History, 108행: Michael의 명령으로 Carlo가 살해됨; Synopsis 마지막 장면 및 Kay에게 닫힌 문."
+            },
+            {
+              "edition": "FILM|1972|대부",
+              "source": "https://www.northcountrypublicradio.org/news/npr/502250244/to-make-the-godfather-his-way-francis-ford-coppola-waged-a-studio-battle",
+              "label": "NPR Fresh Air 코폴라 감독 직접 인터뷰",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "최종 장면 대담: Kay가 Carlo의 죽음에 관한 진실을 묻고 Michael이 답하는 장면, 문이 닫히는 결말."
+            },
+            {
+              "edition": "BOOK|1866|죄와 벌",
+              "source": "https://www.gutenberg.org/files/2554/2554-h/2554-h.htm",
+              "label": "Project Gutenberg 원작 소설 원문(Constance Garnett 영어 번역)",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "제5부 제4장, 5717–5729행: Raskolnikov가 Sonia에게 전당포 노파를 살해한 사실과 나폴레옹이 되고 싶었다는 이유를 고백."
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 1,
+        "displayedConnections": 1
+      }
+    },
+    {
+      "id": "AA-02-C",
+      "works": [
+        {
+          "id": "tmdb:movie:11423",
+          "edition": "FILM|2003|살인의 추억",
+          "creator": "봉준호"
+        },
+        {
+          "id": "tmdb:movie:670",
+          "edition": "FILM|2003|올드보이",
+          "creator": "박찬욱"
+        },
+        {
+          "id": "tmdb:movie:77",
+          "edition": "FILM|2000|메멘토",
+          "creator": "크리스토퍼 놀런"
+        },
+        {
+          "id": "anilist:30003",
+          "edition": "MANGA|1999|20세기 소년",
+          "creator": "우라사와 나오키"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:fd439b25360b41ef16de:[\"mood\",\"tmdb:movie:670\",\"tmdb:movie:77\"]",
+          "sourceId": "tmdb:movie:670",
+          "targetId": "tmdb:movie:77",
+          "sourceTitle": "올드보이",
+          "targetTitle": "메멘토",
+          "sourceEdition": "FILM|2003|올드보이",
+          "targetEdition": "FILM|2000|메멘토",
+          "mode": "mood",
+          "reason": "《올드보이》에서 이유를 모른 채 15년을 갇혔다 풀려난 대수는 단 닷새에 과거를 다시 훑어야 한다. 《메멘토》의 레너드는 새로운 기억을 만들지 못해 메모·사진·문신에 매달려 복수의 단서를 되짚는다. 두 작품의 복수는 통쾌함보다, 자신이 믿어야 할 단서의 맥락을 장악하지 못하는 초조함과 의심을 먼저 불러온다.",
+          "citations": [
+            {
+              "edition": "FILM|2003|올드보이",
+              "source": "https://www.neonrated.com/film/oldboy",
+              "label": "NEON 박찬욱 원작 재개봉 소개",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "15년 동안 접촉 없이 감금된 오대수가 갑자기 풀려나며 닷새에 과거를 더듬으라는 조건."
+            },
+            {
+              "edition": "FILM|2000|메멘토",
+              "source": "https://tv.apple.com/us/movie/memento/umc.cmc.331ztpz088uyhmqcxvkh0d9uy",
+              "label": "Apple TV 정식 유통 작품 소개 (Samuel Goldwyn Films)",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "레너드는 새 기억을 남기지 못해 메모, 폴라로이드 사진, 문신에 의존하며 테디도 믿지 못한다."
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 1,
+        "displayedConnections": 1
+      }
+    },
+    {
+      "id": "AA-03-A",
+      "works": [
+        {
+          "id": "tmdb:movie:843",
+          "edition": "FILM|2000|화양연화",
+          "creator": "왕가위"
+        },
+        {
+          "id": "tmdb:movie:531428",
+          "edition": "FILM|2019|타오르는 여인의 초상",
+          "creator": "셀린 시아마"
+        },
+        {
+          "id": "tmdb:movie:666277",
+          "edition": "FILM|2023|패스트 라이브즈",
+          "creator": "셀린 송"
+        },
+        {
+          "id": "tmdb:movie:38",
+          "edition": "FILM|2004|이터널 선샤인",
+          "creator": "미셸 공드리"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:AB-archive-AA-03-A:[\"idea\",\"tmdb:movie:38\",\"tmdb:movie:531428\"]",
+          "sourceId": "tmdb:movie:531428",
+          "targetId": "tmdb:movie:38",
+          "sourceTitle": "타오르는 여인의 초상",
+          "targetTitle": "이터널 선샤인",
+          "sourceEdition": "FILM|2019|타오르는 여인의 초상",
+          "targetEdition": "FILM|2004|이터널 선샤인",
+          "mode": "idea",
+          "reason": "〈타오르는 여인의 초상〉의 엘로이즈는 결혼을 앞두고 떠나는 마리안느에게 마지막으로 자신을 돌아보게 한다. 〈이터널 선샤인〉에서 조엘은 클레멘타인과의 기억을 지우려다 마음을 바꾸고, 사라져 가는 기억을 구하려 한다. 한 사람은 이별을 받아들이며 마지막 모습을 남기고 다른 사람은 이별 뒤 지우려 했던 기억을 붙잡는다. 두 작품은 사랑의 상처까지 간직하는 일이 어떤 의미인지 묻는다.",
+          "citations": [
+            {
+              "edition": "FILM|2019|타오르는 여인의 초상",
+              "source": "https://www.criterion.com/current/posts/6991-portrait-of-a-lady-on-fire-daring-to-see",
+              "label": "Criterion 공식 배급판 해설",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "L63–65: Orpheus discussion; Héloïse bids Marianne turn at departure"
+            },
+            {
+              "edition": "FILM|2004|이터널 선샤인",
+              "source": "https://www.focusfeatures.com/article/legacy_eternal-sunshine_13-year-anniversary",
+              "label": "Focus Features 공식 배급사 기념 해설",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "L20: Joel changes his mind and tries to rescue memories"
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 1,
+        "displayedConnections": 1
+      }
+    },
+    {
+      "id": "AA-03-B",
+      "works": [
+        {
+          "id": "googlebooks:8DW4EAAAQBAJ",
+          "edition": "BOOK|1948|인간 실격",
+          "creator": "다자이 오사무"
+        },
+        {
+          "id": "tmdb:movie:376867",
+          "edition": "FILM|2016|문라이트",
+          "creator": "배리 젱킨스"
+        },
+        {
+          "id": "tmdb:movie:153",
+          "edition": "FILM|2003|로스트 인 트랜슬레이션",
+          "creator": "소피아 코폴라"
+        },
+        {
+          "id": "anilist:34632",
+          "edition": "MANGA|2007|잘 자, 푼푼",
+          "creator": "아사노 이니오"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:proposal:8617e25fcd6e18c9086a:[\"mood\",\"googlebooks:8DW4EAAAQBAJ\",\"tmdb:movie:376867\"]",
+          "sourceId": "googlebooks:8DW4EAAAQBAJ",
+          "targetId": "tmdb:movie:376867",
+          "sourceTitle": "인간 실격",
+          "targetTitle": "문라이트",
+          "sourceEdition": "BOOK|1948|인간 실격",
+          "targetEdition": "FILM|2016|문라이트",
+          "mode": "mood",
+          "reason": "《인간 실격》의 오바 요조는 학교에서 익살꾼을 자처하며 타인과 어울리지 못하는 자신을 숨긴다. 《문라이트》의 성인 샤이론은 근육과 금니, ‘블랙’이라는 이름으로 속마음을 감추다가 마이애미의 식당에서 옛 친구 케빈과 재회한다. 웃음을 만드는 가면과 강인해 보이는 가면은 다르지만, 두 사람의 겉모습 너머로 전해지는 외로움이 닮았다.",
+          "citations": [
+            {
+              "edition": "BOOK|1948|인간 실격",
+              "source": "https://www.ndbooks.com/book/no-longer-human/",
+              "label": "New Directions 출판사 원작 소개",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "본문 38–40행: 요조가 학교에서 익살꾼 역할을 해 소외감을 숨긴다."
+            },
+            {
+              "edition": "FILM|2016|문라이트",
+              "source": "https://kfd.kinepolis.be/wp-content/uploads/2016/12/MOONLIGHT_pressnotes_FINAL_web.pdf#page=7",
+              "label": "2016년 영화 공식 프레스노트",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "인쇄 p.7: 성인 Black이 감정을 표현하기 어려워하고 식당에서 Kevin과 재회; p.10: 배우 Trevante Rhodes가 근육·장식 금니를 감정의 갑옷에 비유."
+            }
+          ],
+          "status": "source-checked"
+        },
+        {
+          "id": "checked:AB-archive-AA-03-B:[\"mood\",\"tmdb:movie:153\",\"tmdb:movie:376867\"]",
+          "sourceId": "tmdb:movie:376867",
+          "targetId": "tmdb:movie:153",
+          "sourceTitle": "문라이트",
+          "targetTitle": "로스트 인 트랜슬레이션",
+          "sourceEdition": "FILM|2016|문라이트",
+          "targetEdition": "FILM|2003|로스트 인 트랜슬레이션",
+          "mode": "mood",
+          "reason": "〈문라이트〉에서 어른이 된 샤이론이 케빈의 식당에 들어서자 어리사 프랭클린의 One Step Ahead가 흐른다. 〈로스트 인 트랜슬레이션〉에서 밥과 샬럿은 도쿄 노래방에서 서로 노래를 부르며 가까워진다. 상대에게 마음을 직접 말하기 어려운 순간, 한 작품은 식당에서 들리는 곡으로 다시 만난 사람을 향한 기대를 드러내고 다른 작품은 노래라는 대화로 둘 사이의 거리감을 좁힌다.",
+          "citations": [
+            {
+              "edition": "FILM|2016|문라이트",
+              "source": "https://filmquarterly.org/2017/02/28/one-step-ahead-a-conversation-with-barry-jenkins/",
+              "label": "배리 젱킨스 감독 인터뷰",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "L150–151: song reprised when Chiron enters Kevin’s diner"
+            },
+            {
+              "edition": "FILM|2003|로스트 인 트랜슬레이션",
+              "source": "https://www.focusfeatures.com/article/the_music_of_sofia_coppola?film=somewhere",
+              "label": "Focus Features 공식 배급사 음악 해설",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "L95–97: Bob and Charlotte sing at karaoke; song selections trace relationship"
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 3,
+        "verifiedConnections": 2,
+        "displayedConnections": 2
+      }
+    },
+    {
+      "id": "AA-03-C",
+      "works": [
+        {
+          "id": "googlebooks:SFgmEAAAQBAJ",
+          "edition": "BOOK|2021|클라라와 태양",
+          "creator": "가즈오 이시구로"
+        },
+        {
+          "id": "googlebooks:CAFDEAAAQBAJ",
+          "edition": "BOOK|2005|나를 보내지 마",
+          "creator": "가즈오 이시구로"
+        },
+        {
+          "id": "tmdb:movie:78",
+          "edition": "FILM|1982|블레이드 러너",
+          "creator": "리들리 스콧"
+        },
+        {
+          "id": "static:game:SIGNALIS",
+          "edition": "GAME|2022|SIGNALIS",
+          "creator": "rose-engine"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:AB-archive-AA-03-C:[\"idea\",\"googlebooks:CAFDEAAAQBAJ\",\"googlebooks:SFgmEAAAQBAJ\"]",
+          "sourceId": "googlebooks:SFgmEAAAQBAJ",
+          "targetId": "googlebooks:CAFDEAAAQBAJ",
+          "sourceTitle": "클라라와 태양",
+          "targetTitle": "나를 보내지 마",
+          "sourceEdition": "BOOK|2021|클라라와 태양",
+          "targetEdition": "BOOK|2005|나를 보내지 마",
+          "mode": "idea",
+          "reason": "〈클라라와 태양〉에서 인공 친구 클라라는 지능 강화 시술의 부작용을 겪는 조시를 태양의 힘으로 낫게 하려 한다. 〈나를 보내지 마〉에서 캐시는 장기 기증자가 되기 전에 다른 기증자들이 수술을 견딜 수 있게 돌보며 자신의 과거를 돌아본다. 인간을 위해 만들어진 존재들의 돌봄을 구체적으로 보여 주면서, 돌보는 이의 가치가 타인에게 제공하는 기능만으로 결정될 수 있는지 묻는 두 원작 소설이다.",
+          "citations": [
+            {
+              "edition": "BOOK|2021|클라라와 태양",
+              "source": "https://www.penguinrandomhouse.com/the-read-down/kazuo-ishiguro-books/",
+              "label": "Penguin Random House 출판사 원작 소개",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "L183–186: artificial friend purchased for Josie, determined to heal through sun"
+            },
+            {
+              "edition": "BOOK|2005|나를 보내지 마",
+              "source": "https://www.penguinrandomhouse.com/books/85609/never-let-me-go-by-kazuo-ishiguro/readers-guide/",
+              "label": "Penguin Random House 원작 독서 가이드",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "L160–169: past at Hailsham, medical genetic technology and Kathy as carer calming donors"
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 1,
+        "displayedConnections": 1
+      }
+    },
+    {
+      "id": "AA-04-A",
+      "works": [
+        {
+          "id": "tmdb:movie:426",
+          "edition": "FILM|1958|현기증",
+          "creator": "앨프리드 히치콕"
+        },
+        {
+          "id": "catalog:anime:퍼펙트블루:1997",
+          "edition": "ANIME|1997|퍼펙트 블루",
+          "creator": "콘 사토시"
+        },
+        {
+          "id": "tmdb:movie:1018",
+          "edition": "FILM|2001|멀홀랜드 드라이브",
+          "creator": "데이비드 린치"
+        },
+        {
+          "id": "tmdb:movie:531428",
+          "edition": "FILM|2019|타오르는 여인의 초상",
+          "creator": "셀린 시아마"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:08a7961e9d4a33623c39:[\"mood\",\"catalog:anime:퍼펙트블루:1997\",\"tmdb:movie:1018\"]",
+          "sourceId": "catalog:anime:퍼펙트블루:1997",
+          "targetId": "tmdb:movie:1018",
+          "sourceTitle": "퍼펙트 블루",
+          "targetTitle": "멀홀랜드 드라이브",
+          "sourceEdition": "ANIME|1997|퍼펙트 블루",
+          "targetEdition": "FILM|2001|멀홀랜드 드라이브",
+          "mode": "mood",
+          "reason": "《퍼펙트 블루》가 배우로 전향한 미마 앞에 사라졌어야 할 아이돌 시절의 또 다른 자신을 등장시킬 때, 《멀홀랜드 드라이브》가 배우를 꿈꾸는 베티에게 정체를 잃은 여인과 불길한 캐스팅 세계를 맞닥뜨리게 할 때처럼 꿈의 무대가 악몽의 공간으로 바뀐다. 스타가 되려는 욕망의 눈부심과 자신이 누구인지 흔들리는 섬뜩함이 함께 남는다.",
+          "citations": [
+            {
+              "edition": "ANIME|1997|퍼펙트 블루",
+              "source": "https://gkids.com/films/perfect-blue/",
+              "label": "GKIDS 공식 배급 소개",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "배우 역할이 미마의 현실과 섞이며 또 다른 아이돌 미마가 눈앞에 나타난다."
+            },
+            {
+              "edition": "FILM|2001|멀홀랜드 드라이브",
+              "source": "https://www.criterion.com/films/28050-mulholland-dr",
+              "label": "Criterion 공식 배급 소개",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "베티가 할리우드에 배우가 되려고 와서 기억을 잃은 여인의 정체를 찾고 감독은 캐스팅 문제로 위협받는 꿈과 공포의 LA."
+            }
+          ],
+          "status": "source-checked"
+        },
+        {
+          "id": "checked:825a7e42a119b79ca309:[\"idea\",\"catalog:anime:퍼펙트블루:1997\",\"tmdb:movie:1018\"]",
+          "sourceId": "tmdb:movie:1018",
+          "targetId": "catalog:anime:퍼펙트블루:1997",
+          "sourceTitle": "멀홀랜드 드라이브",
+          "targetTitle": "퍼펙트 블루",
+          "sourceEdition": "FILM|2001|멀홀랜드 드라이브",
+          "targetEdition": "ANIME|1997|퍼펙트 블루",
+          "mode": "idea",
+          "reason": "《멀홀랜드 드라이브》에서는 스타가 되고 싶은 베티가 기억을 잃은 여성의 정체를 조사하는 동안 감독의 배역 선정에도 이상한 압력이 나타난다. 《퍼펙트 블루》에서는 아이돌에서 배우로 전향한 미마가 팬의 거부와 직업적 변신 속에서 자신이 맡은 역할과 자신을 구별하기 어렵게 된다. 영화 산업이 만드는 이미지가 배우 자신의 정체성을 결정해도 되는가를 각기 욕망과 역할의 충돌로 묻는다.",
+          "citations": [
+            {
+              "edition": "FILM|2001|멀홀랜드 드라이브",
+              "source": "https://www.criterion.com/films/28050-mulholland-dr",
+              "label": "Criterion 2001년 영화 소개",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "베티가 스타가 되고자 LA에 오고 기억상실 여성의 정체를 찾는 한편 감독 애덤은 캐스팅에서 불길한 곤란을 겪는다."
+            },
+            {
+              "edition": "ANIME|1997|퍼펙트 블루",
+              "source": "https://gkids.com/films/perfect-blue/",
+              "label": "GKIDS 애니메이션 공식 배급 소개",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "미마가 아이돌에서 배우로 전향하고 팬의 반발과 배역을 둘러싼 자기 정체성의 혼란을 겪는다."
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 2,
+        "displayedConnections": 2
+      }
+    },
+    {
+      "id": "AA-04-B",
+      "works": [
+        {
+          "id": "tmdb:movie:843",
+          "edition": "FILM|2000|화양연화",
+          "creator": "왕가위"
+        },
+        {
+          "id": "tmdb:movie:18148",
+          "edition": "FILM|1953|동경 이야기",
+          "creator": "오즈 야스지로"
+        },
+        {
+          "id": "tmdb:movie:1398",
+          "edition": "FILM|1979|스토커",
+          "creator": "안드레이 타르콥스키"
+        },
+        {
+          "id": "catalog:anime:하이바네연맹:2002",
+          "edition": "ANIME|2002|하이바네 연맹",
+          "creator": "토코로 토모카즈"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:AB-archive-AA-04-B:[\"mood\",\"tmdb:movie:18148\",\"tmdb:movie:843\"]",
+          "sourceId": "tmdb:movie:843",
+          "targetId": "tmdb:movie:18148",
+          "sourceTitle": "화양연화",
+          "targetTitle": "동경 이야기",
+          "sourceEdition": "FILM|2000|화양연화",
+          "targetEdition": "FILM|1953|동경 이야기",
+          "mode": "mood",
+          "reason": "〈화양연화〉에서 차우는 끝내 이루어지지 않은 사랑의 비밀을 앙코르와트의 벽 구멍에 털어놓고 흙으로 막는다. 〈동경 이야기〉의 마지막에는 세상을 떠난 도미를 떠올리게 하는 손목시계가 남고, 슈키치는 노리코에게 새 삶을 권한다. 두 작품은 큰 감정의 설명 대신 작은 물건과 조용한 행동에 상실을 담는다. 하나는 비밀을 봉인하고 다른 하나는 기억이 남아도 앞으로 살아갈 수 있음을 보여 준다.",
+          "citations": [
+            {
+              "edition": "FILM|2000|화양연화",
+              "source": "https://www.criterion.com/current/posts/2494-in-the-mood-for-love-haunted-heart.",
+              "label": "Criterion 공식 배급판 해설",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "L43–45: ending secret whispered into wall hole and sealed with earth"
+            },
+            {
+              "edition": "FILM|1953|동경 이야기",
+              "source": "https://www.criterion.com/current/posts/301-tokyo-story",
+              "label": "Criterion 공식 배급판 해설",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "L38–42: Tomi’s death; Shukichi urges Noriko to remarry; wristwatch links three women"
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 1,
+        "displayedConnections": 1
+      }
+    },
+    {
+      "id": "AA-04-C",
+      "works": [
+        {
+          "id": "tmdb:movie:38",
+          "edition": "FILM|2004|이터널 선샤인",
+          "creator": "미셸 공드리"
+        },
+        {
+          "id": "catalog:anime:파프리카:2006",
+          "edition": "ANIME|2006|파프리카",
+          "creator": "콘 사토시"
+        },
+        {
+          "id": "tmdb:movie:77",
+          "edition": "FILM|2000|메멘토",
+          "creator": "크리스토퍼 놀런"
+        },
+        {
+          "id": "tmdb:movie:14784",
+          "edition": "FILM|2006|더 폴",
+          "creator": "타셈 싱"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:archive-aa04c-sunshine-memento-idea:[\"idea\",\"tmdb:movie:38\",\"tmdb:movie:77\"]",
+          "sourceId": "tmdb:movie:38",
+          "targetId": "tmdb:movie:77",
+          "sourceTitle": "이터널 선샤인",
+          "targetTitle": "메멘토",
+          "sourceEdition": "FILM|2004|이터널 선샤인",
+          "targetEdition": "FILM|2000|메멘토",
+          "mode": "idea",
+          "reason": "조엘은 클레멘타인과의 기억을 지우려 하지만 삭제가 시작되자 마음을 바꿔 그 기억을 구하려 한다. 새로운 기억을 만들지 못하는 레너드는 죽은 아내의 진실을 찾으려 몸의 문신과 폴라로이드 사진에 단서를 남긴다. 두 영화는 관계를 잃은 인간이 기억을 없애거나 붙잡으려는 정반대의 행동을 통해, 고통스러운 기억을 어떻게 다루느냐가 이후의 삶을 어떻게 결정하는지 묻는다.",
+          "citations": [
+            {
+              "edition": "FILM|2004|이터널 선샤인",
+              "source": "https://www.focusfeatures.com/article/legacy_eternal-sunshine_13-year-anniversary",
+              "label": "Focus Features 배급사 2017년 공식 회고",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "본문 도입부 — 클레멘타인이 기억을 지운 것을 알게 된 조엘이 같은 시술을 택하고, 시술 중 기억을 구하려 마음을 바꾼다."
+            },
+            {
+              "edition": "FILM|2000|메멘토",
+              "source": "https://freshairarchive.org/segments/christopher-nolan",
+              "label": "Fresh Air 크리스토퍼 놀런 감독 인터뷰",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "레너드의 기억 상실 설명 및 감독의 문신·폴라로이드 설명, 아내의 죽음과 복수에 관한 문답(본문 155–203, 299–310행)."
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 1,
+        "displayedConnections": 1
+      }
+    },
+    {
+      "id": "AA-05-A",
+      "works": [
+        {
+          "id": "googlebooks:r1_PEAAAQBAJ",
+          "edition": "BOOK|1969|어둠의 왼손",
+          "creator": "어슐러 K. 르 귄"
+        },
+        {
+          "id": "tmdb:movie:329865",
+          "edition": "FILM|2016|컨택트",
+          "creator": "드니 빌뇌브"
+        },
+        {
+          "id": "tmdb:movie:62",
+          "edition": "FILM|1968|2001 스페이스 오디세이",
+          "creator": "스탠리 큐브릭"
+        },
+        {
+          "id": "tmdb:movie:1398",
+          "edition": "FILM|1979|스토커",
+          "creator": "안드레이 타르콥스키"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:8d1ad6f8c36011c4212a:[\"mood\",\"tmdb:movie:329865\",\"tmdb:movie:62\"]",
+          "sourceId": "tmdb:movie:62",
+          "targetId": "tmdb:movie:329865",
+          "sourceTitle": "2001 스페이스 오디세이",
+          "targetTitle": "컨택트",
+          "sourceEdition": "FILM|1968|2001 스페이스 오디세이",
+          "targetEdition": "FILM|2016|컨택트",
+          "mode": "mood",
+          "reason": "《2001 스페이스 오디세이》가 보먼을 인간의 지식이 닿지 않는 우주로 보내는 순간과 《컨택트》의 루이스가 어두운 우주선 안에서 빛 뒤에 반쯤 가려진 존재에 다가가는 순간은, 위협을 확신할 수 없는 대상 앞에서 자신의 크기가 작아지는 경외와 불안을 남긴다.",
+          "citations": [
+            {
+              "edition": "FILM|1968|2001 스페이스 오디세이",
+              "source": "https://app.powster.com/warnerbros/2001-a-space-odyssey/us/synopsis/",
+              "label": "Warner Bros 재개봉 공식 소개",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "보먼이 미지의 우주로 들어가며 선사시대에서 우주로 뛰어넘는 편집."
+            },
+            {
+              "edition": "FILM|2016|컨택트",
+              "source": "https://time.com/4677598/arrival-oscar-cinematography/",
+              "label": "감독 Denis Villeneuve·미술감독 Patrice Vermette 직접 인터뷰",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "어두운 사원처럼 설계한 우주선 방, 눈부신 흰 스크린 뒤 반쯤 가려진 외계인, 공간의 압도감."
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 1,
+        "displayedConnections": 1
+      }
+    },
+    {
+      "id": "AA-05-B",
+      "works": [
+        {
+          "id": "googlebooks:SFgmEAAAQBAJ",
+          "edition": "BOOK|2021|클라라와 태양",
+          "creator": "가즈오 이시구로"
+        },
+        {
+          "id": "openlibrary:/works/OL2172356W",
+          "edition": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+          "creator": "필립 K. 딕"
+        },
+        {
+          "id": "tmdb:movie:78",
+          "edition": "FILM|1982|블레이드 러너",
+          "creator": "리들리 스콧"
+        },
+        {
+          "id": "anilist:30745",
+          "edition": "MANGA|2003|플루토",
+          "creator": "우라사와 나오키"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:archive-aa05b-androids-pluto-idea:[\"idea\",\"anilist:30745\",\"openlibrary:/works/OL2172356W\"]",
+          "sourceId": "openlibrary:/works/OL2172356W",
+          "targetId": "anilist:30745",
+          "sourceTitle": "안드로이드는 전기양의 꿈을 꾸는가?",
+          "targetTitle": "플루토",
+          "sourceEdition": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+          "targetEdition": "MANGA|2003|플루토",
+          "mode": "idea",
+          "reason": "《안드로이드는 전기양의 꿈을 꾸는가?》에서 인간 현상금 사냥꾼 데커드는 인간과 구별하기 어려워 지구에서 금지된 안드로이드를 추적한다. 《플루토》에서는 인간과 로봇이 공존하는 사회의 로봇 수사관 게지히트가 일곱 로봇을 노린 사건을 맡았다가 자신도 표적임을 알게 된다. 안드로이드를 사냥하는 쪽에 인간을 놓은 소설과 피해자가 될 수 있는 로봇을 수사관으로 놓은 만화의 역할 역전은, 사회가 누구를 보호할 가치가 있는 존재로 인정하는지 비교하게 한다.",
+          "citations": [
+            {
+              "edition": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+              "source": "https://www.penguinrandomhouse.com/books/40617/do-androids-dream-of-electric-sheep-by-philip-k-dick/",
+              "label": "Penguin Random House 원작 소설 소개",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "Book Description — 지구에서 금지되어 숨어 사는 인간과 구분 불가능한 안드로이드, 데커드에게 부여된 추적 임무."
+            },
+            {
+              "edition": "MANGA|2003|플루토",
+              "source": "https://www.viz.com/pluto-urasawa-x-tezuka",
+              "label": "VIZ 원작 만화 공식 소개",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "시리즈 소개 — 인간·로봇 공존 세계, 일곱 위대한 로봇을 겨눈 사건, 수사관 게지히트도 그 표적 중 하나."
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 1,
+        "displayedConnections": 1
+      }
+    },
+    {
+      "id": "AA-05-C",
+      "works": [
+        {
+          "id": "openlibrary:/works/OL45018229W",
+          "edition": "BOOK|1866|죄와 벌",
+          "creator": "표도르 도스토옙스키"
+        },
+        {
+          "id": "tmdb:movie:38",
+          "edition": "FILM|2004|이터널 선샤인",
+          "creator": "미셸 공드리"
+        },
+        {
+          "id": "tmdb:movie:426",
+          "edition": "FILM|1958|현기증",
+          "creator": "앨프리드 히치콕"
+        },
+        {
+          "id": "tmdb:movie:758866",
+          "edition": "FILM|2021|드라이브 마이 카",
+          "creator": "하마구치 류스케"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:archive-aa05c-sunshine-drivecar-mood:[\"mood\",\"tmdb:movie:38\",\"tmdb:movie:758866\"]",
+          "sourceId": "tmdb:movie:38",
+          "targetId": "tmdb:movie:758866",
+          "sourceTitle": "이터널 선샤인",
+          "targetTitle": "드라이브 마이 카",
+          "sourceEdition": "FILM|2004|이터널 선샤인",
+          "targetEdition": "FILM|2021|드라이브 마이 카",
+          "mode": "mood",
+          "reason": "클레멘타인을 기억에서 지우려던 조엘은 사라져 가는 기억 속에서 그녀를 다시 붙잡으려 한다. 아내 오토를 잃은 가후쿠는 자동차 안에서 오토가 녹음한 《바냐 아저씨》 대사를 반복해 들으며, 미사키에게 그 목소리가 누구의 것인지 알려 준다. 한쪽은 지워지는 내면의 기억을, 다른 쪽은 남아 있는 외부의 목소리를 통해, 이미 끝난 관계의 사람이 여전히 현재 곁에 있는 듯한 애틋함과 그 기억을 대하는 감정의 변화를 경험하게 한다.",
+          "citations": [
+            {
+              "edition": "FILM|2004|이터널 선샤인",
+              "source": "https://www.focusfeatures.com/article/legacy_eternal-sunshine_13-year-anniversary",
+              "label": "Focus Features 배급사 2017년 공식 회고",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "본문 도입부 — 삭제 시술 중 조엘이 기억을 지키려 무의식 속으로 피한다."
+            },
+            {
+              "edition": "FILM|2021|드라이브 마이 카",
+              "source": "https://www.criterion.com/current/posts/7872-drive-my-car-grace-notes",
+              "label": "Criterion 공식 배급판 에세이 Grace Notes",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "마지막 단락들 — 마지막 막 직전 자동차 스테레오에서 오토의 《바냐 아저씨》 대사를 듣고, 이후 가후쿠가 미사키에게 목소리의 주인을 알려 준다."
+            },
+            {
+              "edition": "FILM|2021|드라이브 마이 카",
+              "source": "https://www.festival-cannes.com/en/f/drive-my-car/",
+              "label": "칸 영화제 2021 공식 작품 소개",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "오토의 갑작스러운 죽음, 두 해 뒤 미사키와 만나 아내의 비밀에 직면하는 가후쿠."
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 1,
+        "displayedConnections": 1
+      }
+    },
+    {
+      "id": "AA-06-A",
+      "works": [
+        {
+          "id": "tmdb:movie:279",
+          "edition": "FILM|1984|아마데우스",
+          "creator": "밀로시 포르만"
+        },
+        {
+          "id": "tmdb:movie:244786",
+          "edition": "FILM|2014|위플래쉬",
+          "creator": "데이미언 셔젤"
+        },
+        {
+          "id": "anilist:30051",
+          "edition": "MANGA|1990|슬램덩크",
+          "creator": "이노우에 다케히코"
+        },
+        {
+          "id": "catalog:anime:건버스터:1988",
+          "edition": "ANIME|1988|건버스터",
+          "creator": "안노 히데아키"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:archive-aa06a-amadeus-whiplash-idea:[\"idea\",\"tmdb:movie:244786\",\"tmdb:movie:279\"]",
+          "sourceId": "tmdb:movie:279",
+          "targetId": "tmdb:movie:244786",
+          "sourceTitle": "아마데우스",
+          "targetTitle": "위플래쉬",
+          "sourceEdition": "FILM|1984|아마데우스",
+          "targetEdition": "FILM|2014|위플래쉬",
+          "mode": "idea",
+          "reason": "《아마데우스》 속 궁정 작곡가 살리에리는 음악과 신에 헌신했음에도 모차르트에게만 천재성이 주어졌다고 느껴 경쟁자를 향한 음모로 나아간다. 《위플래쉬》의 앤드루는 플레처에게 발탁되어 최고 재즈 합주단에 들어가지만, 완벽을 향한 열정은 스승의 가혹한 교육 아래 자신을 무너뜨릴 만큼 집착으로 바뀐다. 예술적 위대함이 삶의 유일한 가치가 될 때, 한 사람은 이미 그 재능을 가진 타인을 해치고 다른 사람은 그것을 얻으려 자신을 소진한다는 대조가 있다.",
+          "citations": [
+            {
+              "edition": "FILM|1984|아마데우스",
+              "source": "https://milosforman.com/en/movies/amadeus",
+              "label": "밀로시 포르만 감독 공식 사이트 작품 소개",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "About the movie — 노년 살리에리가 자신의 음모를 회고하고, 음악에 헌신했으나 모차르트의 천재성에 신의 불공정을 느낀다(영화의 허구적 인물 설정)."
+            },
+            {
+              "edition": "FILM|2014|위플래쉬",
+              "source": "https://www.sonyclassics.com/film/whiplash",
+              "label": "Sony Pictures Classics 공식 시놉시스",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "Synopsis — 최고 재즈 앙상블을 이끄는 플레처가 앤드루를 발탁하고, 가혹한 훈련 속 완벽에 대한 열망이 집착이 된다."
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 1,
+        "displayedConnections": 1
+      }
+    },
+    {
+      "id": "AA-06-B",
+      "works": [
+        {
+          "id": "anilist:30025",
+          "edition": "MANGA|2001|강철의 연금술사",
+          "creator": "아라카와 히로무"
+        },
+        {
+          "id": "catalog:anime:모브사이코100:2016",
+          "edition": "ANIME|2016|모브 사이코 100",
+          "creator": "타치카와 유즈루"
+        },
+        {
+          "id": "anilist:759",
+          "edition": "ANIME|2003|도쿄 갓파더즈",
+          "creator": "곤 사토시"
+        },
+        {
+          "id": "tmdb:movie:545611",
+          "edition": "FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+          "creator": "대니얼 콴·대니얼 샤이너트"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:e5de143fbe5b267cbc2f:[\"mood\",\"anilist:759\",\"tmdb:movie:545611\"]",
+          "sourceId": "anilist:759",
+          "targetId": "tmdb:movie:545611",
+          "sourceTitle": "도쿄 갓파더즈",
+          "targetTitle": "에브리씽 에브리웨어 올 앳 원스",
+          "sourceEdition": "ANIME|2003|도쿄 갓파더즈",
+          "targetEdition": "FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+          "mode": "mood",
+          "reason": "《도쿄 갓파더즈》의 세 노숙인은 버려진 아기의 부모를 찾아 함께 길을 나서며 저마다의 아픈 과거와 마주한다. 《에브리씽 에브리웨어 올 앳 원스》에서는 돌이 된 에벌린과 조이의 대화처럼 황당한 우주에서도 엄마가 딸의 마음을 이해하는 일이 남는다. 전자는 낯선 아기를 돌보는 여정에서, 후자는 가까운 가족을 다시 이해하는 과정에서 뜻밖의 따뜻함을 찾는다.",
+          "citations": [
+            {
+              "edition": "ANIME|2003|도쿄 갓파더즈",
+              "source": "https://gkids.com/films/tokyo-godfathers/",
+              "label": "GKIDS 배급사 공식 소개",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "세 노숙자가 쓰레기장에서 아기를 발견해 부모를 찾아다니며 자신의 과거와 마주한다."
+            },
+            {
+              "edition": "FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+              "source": "https://www.syfy.com/syfy-wire/everything-everywhere-all-at-once-daniels-director-interview-ending-hotdog-backlash",
+              "label": "다니엘스 감독 직접 인터뷰",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "감독은 돌로 앉아 있는 순간을 서로의 관점을 이해하고 다정함의 필요를 전하는 장면으로 설명한다. 모녀 화해가 극의 정점이라는 기사 설명과 일치."
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 1,
+        "displayedConnections": 1
+      }
+    },
+    {
+      "id": "AA-06-C",
+      "works": [
+        {
+          "id": "catalog:book:노인과바다:1952",
+          "edition": "BOOK|1952|노인과 바다",
+          "creator": "어니스트 헤밍웨이"
+        },
+        {
+          "id": "anilist:30656",
+          "edition": "MANGA|1998|배가본드",
+          "creator": "이노우에 다케히코"
+        },
+        {
+          "id": "anilist:30642",
+          "edition": "MANGA|2005|빈란드 사가",
+          "creator": "유키무라 마코토"
+        },
+        {
+          "id": "openlibrary:/works/OL59048W",
+          "edition": "BOOK|1989|남아 있는 나날",
+          "creator": "가즈오 이시구로"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:ba8e0e3e2495f255ed07:[\"story\",\"anilist:30642\",\"anilist:30656\"]",
+          "sourceId": "anilist:30656",
+          "targetId": "anilist:30642",
+          "sourceTitle": "배가본드",
+          "targetTitle": "빈란드 사가",
+          "sourceEdition": "MANGA|1998|배가본드",
+          "targetEdition": "MANGA|2005|빈란드 사가",
+          "mode": "story",
+          "reason": "〈배가본드〉의 다케조는 세키가하라 전투에서 패한 뒤 고향에서도 쫓겨나지만 승려와 어린 시절 친구의 도움으로 삶의 갈림길에 선다. 〈빈란드 사가〉에서 전사 토르핀은 농장에서 노예로 일하며 수확으로 자기 자유를 사려고 하지만 왕의 농장 탈취 계획이 이를 위협한다. 무력에 의지하던 청년이 전쟁 이후 다른 사람들과 연결된 삶의 길을 구하게 된다는 전개가 닮았다.",
+          "citations": [
+            {
+              "edition": "MANGA|1998|배가본드",
+              "source": "https://www.viz.com/manga-books/manga/vagabond-vizbig-edition-volume-1-0/product/1507",
+              "label": "VIZ 원작 만화 합본 1권 소개",
+              "facet": "story",
+              "kind": "observed",
+              "anchor": "패전한 다케조는 고향에서도 사냥당하는 신세가 되며 승려와 어린 시절 친구의 도움으로 삶의 방향을 찾음."
+            },
+            {
+              "edition": "MANGA|2005|빈란드 사가",
+              "source": "https://kodansha.us/book/vinland-saga/vinland-saga-volume-6/",
+              "label": "Kodansha 원작 만화 합본 6권 소개",
+              "facet": "story",
+              "kind": "observed",
+              "anchor": "토르핀이 노예 노동의 수확으로 자기 자유를 사려 하는 가운데 크누트가 케틸 농장을 차지하려 하여 자유가 위협받음."
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 1,
+        "displayedConnections": 1
+      }
+    },
+    {
+      "id": "AA-07-A",
+      "works": [
+        {
+          "id": "openlibrary:/works/OL40873W",
+          "edition": "BOOK|2006|로드",
+          "creator": "코맥 매카시"
+        },
+        {
+          "id": "anilist:759",
+          "edition": "ANIME|2003|도쿄 갓파더즈",
+          "creator": "곤 사토시"
+        },
+        {
+          "id": "tmdb:movie:545611",
+          "edition": "FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+          "creator": "대니얼 콴·대니얼 샤이너트"
+        },
+        {
+          "id": "catalog:anime:하이바네연맹:2002",
+          "edition": "ANIME|2002|하이바네 연맹",
+          "creator": "토코로 토모카즈"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:e5de143fbe5b267cbc2f:[\"mood\",\"anilist:759\",\"tmdb:movie:545611\"]",
+          "sourceId": "anilist:759",
+          "targetId": "tmdb:movie:545611",
+          "sourceTitle": "도쿄 갓파더즈",
+          "targetTitle": "에브리씽 에브리웨어 올 앳 원스",
+          "sourceEdition": "ANIME|2003|도쿄 갓파더즈",
+          "targetEdition": "FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+          "mode": "mood",
+          "reason": "《도쿄 갓파더즈》의 세 노숙인은 버려진 아기의 부모를 찾아 함께 길을 나서며 저마다의 아픈 과거와 마주한다. 《에브리씽 에브리웨어 올 앳 원스》에서는 돌이 된 에벌린과 조이의 대화처럼 황당한 우주에서도 엄마가 딸의 마음을 이해하는 일이 남는다. 전자는 낯선 아기를 돌보는 여정에서, 후자는 가까운 가족을 다시 이해하는 과정에서 뜻밖의 따뜻함을 찾는다.",
+          "citations": [
+            {
+              "edition": "ANIME|2003|도쿄 갓파더즈",
+              "source": "https://gkids.com/films/tokyo-godfathers/",
+              "label": "GKIDS 배급사 공식 소개",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "세 노숙자가 쓰레기장에서 아기를 발견해 부모를 찾아다니며 자신의 과거와 마주한다."
+            },
+            {
+              "edition": "FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+              "source": "https://www.syfy.com/syfy-wire/everything-everywhere-all-at-once-daniels-director-interview-ending-hotdog-backlash",
+              "label": "다니엘스 감독 직접 인터뷰",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "감독은 돌로 앉아 있는 순간을 서로의 관점을 이해하고 다정함의 필요를 전하는 장면으로 설명한다. 모녀 화해가 극의 정점이라는 기사 설명과 일치."
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 1,
+        "displayedConnections": 1
+      }
+    },
+    {
+      "id": "AA-07-B",
+      "works": [
+        {
+          "id": "openlibrary:/works/OL17762217W",
+          "edition": "BOOK|2017|파친코",
+          "creator": "이민진"
+        },
+        {
+          "id": "tmdb:movie:496243",
+          "edition": "FILM|2019|기생충",
+          "creator": "봉준호"
+        },
+        {
+          "id": "tmdb:movie:254302",
+          "edition": "FILM|2015|하이-라이즈",
+          "creator": "벤 웨틀리"
+        },
+        {
+          "id": "tmdb:tv:93405",
+          "edition": "TV|2021|오징어 게임",
+          "creator": "황동혁"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:41df0f306149de9a1f35:[\"idea\",\"tmdb:movie:496243\",\"tmdb:tv:93405\"]",
+          "sourceId": "tmdb:movie:496243",
+          "targetId": "tmdb:tv:93405",
+          "sourceTitle": "기생충",
+          "targetTitle": "오징어 게임",
+          "sourceEdition": "FILM|2019|기생충",
+          "targetEdition": "TV|2021|오징어 게임",
+          "mode": "idea",
+          "reason": "《기생충》의 기우와 기정은 박 사장 집의 기존 운전기사와 가정부를 밀어내고 부모를 들여보낸다. 《오징어 게임》 시즌1의 구슬치기에서는 한 팀이라 여겨 짝을 지은 참가자들이 상대와 겨루어야 한다는 규칙을 알게 된다. 한쪽은 일자리를, 다른 쪽은 생존을 얻기 위해 같은 처지의 사람과 경쟁하게 되는 구조가 연대의 가능성을 어떻게 좁히는지 묻는다.",
+          "citations": [
+            {
+              "edition": "FILM|2019|기생충",
+              "source": "https://www.criterion.com/current/posts/7158-parasite-notes-from-the-underground",
+              "label": "Criterion 배급사 작품 해설",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "기우와 기정이 기존 운전기사 및 가정부를 내보내 부모를 그 자리에 들어가게 만드는 사건."
+            },
+            {
+              "edition": "TV|2021|오징어 게임",
+              "source": "https://www.netflix.com/tudum/articles/squid-game-marbles-gganbu-behind-the-scenes-video",
+              "label": "Netflix 공식 제작기",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "시즌1 6화에서 팀을 이루었다고 여긴 짝들이 구슬치기에서 서로 경쟁해야 한다는 사실을 알게 된다."
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 1,
+        "displayedConnections": 1
+      }
+    },
+    {
+      "id": "AA-07-C",
+      "works": [
+        {
+          "id": "googlebooks:CAFDEAAAQBAJ",
+          "edition": "BOOK|2005|나를 보내지 마",
+          "creator": "가즈오 이시구로"
+        },
+        {
+          "id": "tmdb:movie:30018",
+          "edition": "FILM|2009|마더",
+          "creator": "봉준호"
+        },
+        {
+          "id": "googlebooks:Bo7VDwAAQBAJ",
+          "edition": "BOOK|1915|변신",
+          "creator": "프란츠 카프카"
+        },
+        {
+          "id": "openlibrary:/works/OL675783W",
+          "edition": "BOOK|1985|시녀 이야기",
+          "creator": "마거릿 애트우드"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:proposal:e6efeb6ae04331358556:[\"idea\",\"googlebooks:CAFDEAAAQBAJ\",\"openlibrary:/works/OL675783W\"]",
+          "sourceId": "googlebooks:CAFDEAAAQBAJ",
+          "targetId": "openlibrary:/works/OL675783W",
+          "sourceTitle": "나를 보내지 마",
+          "targetTitle": "시녀 이야기",
+          "sourceEdition": "BOOK|2005|나를 보내지 마",
+          "targetEdition": "BOOK|1985|시녀 이야기",
+          "mode": "idea",
+          "reason": "《나를 보내지 마》에서 캐시와 토미는 장기 기증을 미룰 수 있는지 마담과 미스 에밀리에게 묻지만 연기는 허락되지 않는다. 《시녀 이야기》의 오프레드는 출산율 회복을 이유로 강제된 생식의 역할을 거부하면 처형된다. 질병을 치료하거나 인구를 유지한다는 사회의 명분이 개인에게 자신의 몸과 남은 시간을 결정할 권리까지 빼앗을 수 있는지 묻게 하는 두 소설이다.",
+          "citations": [
+            {
+              "edition": "BOOK|2005|나를 보내지 마",
+              "source": "https://www.penguinrandomhouse.com/books/85609/never-let-me-go-by-kazuo-ishiguro/readers-guide/",
+              "label": "Penguin Random House 원작 소설 독서 가이드",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "문항 8–9: 캐시·토미의 기증 연기 요청과 불가 통보; 13: 질병 치료를 위한 복제 인간의 장기 적출."
+            },
+            {
+              "edition": "BOOK|1985|시녀 이야기",
+              "source": "https://www.penguin.co.uk/books/354755/the-handmaids-tale-by-atwood-margaret/9780099511663",
+              "label": "Penguin 원작 소설 소개",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "본문 31–32행: 오프레드에게 부과된 국가의 출산 의무와 거절 시 처형 위협."
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 1,
+        "displayedConnections": 1
+      }
+    },
+    {
+      "id": "AA-08-A",
+      "works": [
+        {
+          "id": "googlebooks:SFgmEAAAQBAJ",
+          "edition": "BOOK|2021|클라라와 태양",
+          "creator": "가즈오 이시구로"
+        },
+        {
+          "id": "openlibrary:/works/OL2172356W",
+          "edition": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+          "creator": "필립 K. 딕"
+        },
+        {
+          "id": "tmdb:movie:78",
+          "edition": "FILM|1982|블레이드 러너",
+          "creator": "리들리 스콧"
+        },
+        {
+          "id": "catalog:anime:serialexperimentslain:1998",
+          "edition": "ANIME|1998|Serial Experiments Lain",
+          "creator": "나카무라 류타로"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    },
+    {
+      "id": "AA-08-B",
+      "works": [
+        {
+          "id": "openlibrary:/works/OL45018229W",
+          "edition": "BOOK|1866|죄와 벌",
+          "creator": "표도르 도스토옙스키"
+        },
+        {
+          "id": "tmdb:movie:11423",
+          "edition": "FILM|2003|살인의 추억",
+          "creator": "봉준호"
+        },
+        {
+          "id": "catalog:anime:몬스터:2004",
+          "edition": "ANIME|2004|몬스터",
+          "creator": "코지마 마사유키"
+        },
+        {
+          "id": "catalog:anime:데스노트:2006",
+          "edition": "ANIME|2006|데스노트",
+          "creator": "아라키 테츠로"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:cc0ce078e5653ea9a98d:[\"idea\",\"catalog:anime:데스노트:2006\",\"openlibrary:/works/OL45018229W\"]",
+          "sourceId": "catalog:anime:데스노트:2006",
+          "targetId": "openlibrary:/works/OL45018229W",
+          "sourceTitle": "데스노트",
+          "targetTitle": "죄와 벌",
+          "sourceEdition": "ANIME|2006|데스노트",
+          "targetEdition": "BOOK|1866|죄와 벌",
+          "mode": "idea",
+          "reason": "《데스노트》의 라이토는 스스로 선악을 정하고 심판하는 세계를 꿈꾸며 L의 수사를 받는다. 《죄와 벌》 3부 5장에서 라스콜니코프는 인류에 이익이 되는 사상을 실현하려는 특별한 사람에게 도덕 규범을 넘어설 권리가 있다고 수사관 포르피리 앞에서 주장한다. 공공의 이익을 내세운 개인의 확신이 타인의 생명을 결정할 예외 권리를 부여할 수 있는지 두 작품이 구체적인 수사와 대면의 상황으로 시험한다.",
+          "citations": [
+            {
+              "edition": "ANIME|2006|데스노트",
+              "source": "https://www.viz.com/blog/posts/2427",
+              "label": "VIZ 애니메이션 37화 완결판 공식 소개",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "라이토가 스스로 악을 정하고 처단하는 이상향을 만들려 하며 탐정 L이 제지하려 든다."
+            },
+            {
+              "edition": "BOOK|1866|죄와 벌",
+              "source": "https://www.gutenberg.org/cache/epub/2554/pg2554-images.html",
+              "label": "도스토옙스키 소설 원문 (Garnett 번역) 3부 5장",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "포르피리가 라스콜니코프의 논문을 논의하며, 라스콜니코프는 어떤 사상의 실현에 필요한 경우 특별한 사람에게 도덕적 장애를 넘어설 내적 권리가 있다고 답한다."
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 1,
+        "displayedConnections": 1
+      }
+    },
+    {
+      "id": "AA-08-C",
+      "works": [
+        {
+          "id": "catalog:book:소년이온다:2014",
+          "edition": "BOOK|2014|소년이 온다",
+          "creator": "한강"
+        },
+        {
+          "id": "catalog:book:빌러비드:1987",
+          "edition": "BOOK|1987|빌러비드",
+          "creator": "토니 모리슨"
+        },
+        {
+          "id": "anilist:30642",
+          "edition": "MANGA|2005|빈란드 사가",
+          "creator": "유키무라 마코토"
+        },
+        {
+          "id": "catalog:anime:바람계곡의나우시카:1984",
+          "edition": "ANIME|1984|바람계곡의 나우시카",
+          "creator": "미야자키 하야오"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:ab2ac5941bcdf7011159:[\"mood\",\"catalog:book:빌러비드:1987\",\"catalog:book:소년이온다:2014\"]",
+          "sourceId": "catalog:book:소년이온다:2014",
+          "targetId": "catalog:book:빌러비드:1987",
+          "sourceTitle": "소년이 온다",
+          "targetTitle": "빌러비드",
+          "sourceEdition": "BOOK|2014|소년이 온다",
+          "targetEdition": "BOOK|1987|빌러비드",
+          "mode": "mood",
+          "reason": "《소년이 온다》는 동호의 죽음 이후 검열에 맞서는 편집자와 아들을 잃은 어머니 등 남은 이들의 목소리로 상처가 끝나지 않았음을 느끼게 한다. 《빌러비드》에서는 세서가 노예제에서 벗어난 뒤에도 죽은 딸의 기억이 124번지 집 안에 유령의 존재로 되돌아온다. 시대와 역사적 맥락은 다르지만, 살아남은 이들의 일상에 죽은 이들의 부재가 계속 머무는 묵직한 여운이 이어진다.",
+          "citations": [
+            {
+              "edition": "BOOK|2014|소년이 온다",
+              "source": "https://www.penguinrandomhouse.com/books/536652/human-acts-by-han-kang/9781101906743/",
+              "label": "Penguin Random House 영문판 출판사 소개",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "한국어 소설 2014년 원작의 번역; 동호의 죽음 후 검열에 맞서는 편집자, 슬픔에 잠긴 어머니 등 여러 인물의 장으로 구성."
+            },
+            {
+              "edition": "BOOK|1987|빌러비드",
+              "source": "https://www.penguinrandomhouse.com/books/117647/beloved-pulitzer-prize-winner-by-toni-morrison/readers-guide/",
+              "label": "Penguin Random House 출판사 독서 가이드",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "1987년 원작의 124 Bluestone Road에서 죽은 딸의 유령이 나타나고 세서가 과거 기억에서 벗어나지 못하는 설정."
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 1,
+        "displayedConnections": 1
+      }
+    },
+    {
+      "id": "AA-09-A",
+      "works": [
+        {
+          "id": "tmdb:movie:18148",
+          "edition": "FILM|1953|동경 이야기",
+          "creator": "오즈 야스지로"
+        },
+        {
+          "id": "tmdb:movie:8967",
+          "edition": "FILM|2011|트리 오브 라이프",
+          "creator": "테런스 맬릭"
+        },
+        {
+          "id": "tmdb:movie:758866",
+          "edition": "FILM|2021|드라이브 마이 카",
+          "creator": "하마구치 류스케"
+        },
+        {
+          "id": "openlibrary:/works/OL59048W",
+          "edition": "BOOK|1989|남아 있는 나날",
+          "creator": "가즈오 이시구로"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:f9cd5158d9389c99e9fd:[\"mood\",\"openlibrary:/works/OL59048W\",\"tmdb:movie:758866\"]",
+          "sourceId": "openlibrary:/works/OL59048W",
+          "targetId": "tmdb:movie:758866",
+          "sourceTitle": "남아 있는 나날",
+          "targetTitle": "드라이브 마이 카",
+          "sourceEdition": "BOOK|1989|남아 있는 나날",
+          "targetEdition": "FILM|2021|드라이브 마이 카",
+          "mode": "mood",
+          "reason": "《남아 있는 나날》의 집사 스티븐스는 시골길을 달리면서 달링턴 경을 위해 바친 세월을 되짚고 자신의 삶에 의문을 품는다. 《드라이브 마이 카》의 가후쿠는 아내를 잃은 뒤 히로시마에서 연극을 준비하며 운전기사 미사키와 관계를 쌓고 묻어 두었던 상처를 마주한다. 한 사람에게 운전은 스스로 감춰 온 과거로 돌아가는 고독한 길이고, 다른 사람에게는 타인과 함께 슬픔을 직면하는 시간이 된다.",
+          "citations": [
+            {
+              "edition": "BOOK|1989|남아 있는 나날",
+              "source": "https://www.penguinrandomhouse.com/books/85611/the-remains-of-the-day-by-kazuo-ishiguro-introduction-by-salman-rushdie/9780679731726/",
+              "label": "Penguin Random House 출판사 소개",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "1989년 Booker Prize 수상 원작 소설. 스티븐스가 시골길을 운전하며 달링턴 경과 자신의 지난 삶을 의심."
+            },
+            {
+              "edition": "FILM|2021|드라이브 마이 카",
+              "source": "https://www.criterion.com/films/32441-drive-my-car",
+              "label": "Criterion 공식 배급 소개",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "2021년 영화 가후쿠가 아내의 사망 이후 히로시마에서 연출하며 운전기사 미사키와 유대 속에 상처를 직면."
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 1,
+        "displayedConnections": 1
+      }
+    },
+    {
+      "id": "AA-09-B",
+      "works": [
+        {
+          "id": "catalog:book:노르웨이의숲:1987",
+          "edition": "BOOK|1987|노르웨이의 숲",
+          "creator": "무라카미 하루키"
+        },
+        {
+          "id": "tmdb:movie:843",
+          "edition": "FILM|2000|화양연화",
+          "creator": "왕가위"
+        },
+        {
+          "id": "tmdb:movie:666277",
+          "edition": "FILM|2023|패스트 라이브즈",
+          "creator": "셀린 송"
+        },
+        {
+          "id": "tmdb:movie:531428",
+          "edition": "FILM|2019|타오르는 여인의 초상",
+          "creator": "셀린 시아마"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    },
+    {
+      "id": "AA-09-C",
+      "works": [
+        {
+          "id": "googlebooks:8DW4EAAAQBAJ",
+          "edition": "BOOK|1948|인간 실격",
+          "creator": "다자이 오사무"
+        },
+        {
+          "id": "tmdb:movie:62215",
+          "edition": "FILM|2011|멜랑콜리아",
+          "creator": "라스 폰 트리에"
+        },
+        {
+          "id": "tmdb:movie:376867",
+          "edition": "FILM|2016|문라이트",
+          "creator": "배리 젱킨스"
+        },
+        {
+          "id": "tmdb:movie:16664",
+          "edition": "FILM|2001|릴리 슈슈의 모든 것",
+          "creator": "이와이 슌지"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:proposal:8617e25fcd6e18c9086a:[\"mood\",\"googlebooks:8DW4EAAAQBAJ\",\"tmdb:movie:376867\"]",
+          "sourceId": "googlebooks:8DW4EAAAQBAJ",
+          "targetId": "tmdb:movie:376867",
+          "sourceTitle": "인간 실격",
+          "targetTitle": "문라이트",
+          "sourceEdition": "BOOK|1948|인간 실격",
+          "targetEdition": "FILM|2016|문라이트",
+          "mode": "mood",
+          "reason": "《인간 실격》의 오바 요조는 학교에서 익살꾼을 자처하며 타인과 어울리지 못하는 자신을 숨긴다. 《문라이트》의 성인 샤이론은 근육과 금니, ‘블랙’이라는 이름으로 속마음을 감추다가 마이애미의 식당에서 옛 친구 케빈과 재회한다. 웃음을 만드는 가면과 강인해 보이는 가면은 다르지만, 두 사람의 겉모습 너머로 전해지는 외로움이 닮았다.",
+          "citations": [
+            {
+              "edition": "BOOK|1948|인간 실격",
+              "source": "https://www.ndbooks.com/book/no-longer-human/",
+              "label": "New Directions 출판사 원작 소개",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "본문 38–40행: 요조가 학교에서 익살꾼 역할을 해 소외감을 숨긴다."
+            },
+            {
+              "edition": "FILM|2016|문라이트",
+              "source": "https://kfd.kinepolis.be/wp-content/uploads/2016/12/MOONLIGHT_pressnotes_FINAL_web.pdf#page=7",
+              "label": "2016년 영화 공식 프레스노트",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "인쇄 p.7: 성인 Black이 감정을 표현하기 어려워하고 식당에서 Kevin과 재회; p.10: 배우 Trevante Rhodes가 근육·장식 금니를 감정의 갑옷에 비유."
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 1,
+        "displayedConnections": 1
+      }
+    },
+    {
+      "id": "AA-10-A",
+      "works": [
+        {
+          "id": "tmdb:movie:329865",
+          "edition": "FILM|2016|컨택트",
+          "creator": "드니 빌뇌브"
+        },
+        {
+          "id": "tmdb:movie:1398",
+          "edition": "FILM|1979|스토커",
+          "creator": "안드레이 타르콥스키"
+        },
+        {
+          "id": "tmdb:movie:8967",
+          "edition": "FILM|2011|트리 오브 라이프",
+          "creator": "테런스 맬릭"
+        },
+        {
+          "id": "catalog:anime:건버스터:1988",
+          "edition": "ANIME|1988|건버스터",
+          "creator": "안노 히데아키"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    },
+    {
+      "id": "AA-10-B",
+      "works": [
+        {
+          "id": "tmdb:movie:78",
+          "edition": "FILM|1982|블레이드 러너",
+          "creator": "리들리 스콧"
+        },
+        {
+          "id": "catalog:anime:공각기동대:1995",
+          "edition": "ANIME|1995|공각기동대",
+          "creator": "오시이 마모루"
+        },
+        {
+          "id": "catalog:anime:텍스놀라이즈:2003",
+          "edition": "ANIME|2003|텍스놀라이즈",
+          "creator": "하마사키 히로시"
+        },
+        {
+          "id": "tmdb:movie:603",
+          "edition": "FILM|1999|매트릭스",
+          "creator": "라나 워쇼스키·릴리 워쇼스키"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    },
+    {
+      "id": "AA-10-C",
+      "works": [
+        {
+          "id": "catalog:anime:파프리카:2006",
+          "edition": "ANIME|2006|파프리카",
+          "creator": "콘 사토시"
+        },
+        {
+          "id": "tmdb:movie:14784",
+          "edition": "FILM|2006|더 폴",
+          "creator": "타셈 싱"
+        },
+        {
+          "id": "tmdb:movie:38",
+          "edition": "FILM|2004|이터널 선샤인",
+          "creator": "미셸 공드리"
+        },
+        {
+          "id": "catalog:anime:다다미넉장반세계일주:2010",
+          "edition": "ANIME|2010|다다미 넉 장 반 세계일주",
+          "creator": "유아사 마사아키"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    }
+  ]
+}

@@ -2509,3 +2509,16 @@ test('frozen v130 facet preview honors guest/account boundaries, exclusions, and
  }
  t.diagnostic('Synthetic v130 direct-API result, not personal fit scores: '+JSON.stringify(moments));
 });
+
+test('M verified extra candidates still obey saved-title and hidden-title aliases, and warm cache retains checked reasons',async()=>{
+ const work={id:'tmdb:movie:448491',title:'리틀 포레스트',creator:'임순례',mediaType:'FILM',year:2018,description:'도시에서 지친 혜원이 고향에 돌아가 친구들과 만나 농사를 짓고 제철 재료로 요리를 한다.',tags:['드라마']};
+ const recommend=async()=>{const r=await worker.fetch(new Request('https://site.test/api/recommendations',{method:'POST',headers:{...headers,'content-type':'application/json'},body:JSON.stringify({work,mode:'story'})}),env);assert.equal(r.status,200);return r.json()};
+ const first=await recommend(),p=first.items.find(x=>x.title==='마녀 배달부 키키');assert.ok(p);assert.equal(p.reasonEvidence.status,'source-checked');
+ const warm=await recommend();assert.ok(warm.items.some(x=>x.id===p.id&&x.reason===p.reason&&x.reasonEvidence.status==='source-checked'));
+ // Normal catalogue alias differs from the current verified candidate ID.
+ const savedId='catalog:anime:마녀배달부키키:1989';state.archive.set(`${userId}:${savedId}`,{user_id:userId,work_id:savedId,work_json:{id:savedId,title:'마녀 배달부 키키',media_type:'ANIME',release_year:1989,creator:'미야자키 하야오'}});
+ assert.ok((await recommend()).items.every(x=>x.title!=='마녀 배달부 키키'));
+ state.archive.delete(`${userId}:${savedId}`);state.works.set(savedId,{id:savedId,title:'마녀 배달부 키키',media_type:'ANIME',release_year:1989,creator:'미야자키 하야오'});
+ const feedback=await worker.fetch(new Request('https://site.test/api/recommendation-feedback',{method:'POST',headers:{...headers,'content-type':'application/json'},body:JSON.stringify({fromWorkId:work.id,toWorkId:savedId,mode:'story',value:-1,sharedTags:[]})}),env);assert.equal(feedback.status,200);
+ assert.ok((await recommend()).items.every(x=>x.title!=='마녀 배달부 키키'));
+});

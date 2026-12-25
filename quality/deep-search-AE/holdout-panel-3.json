@@ -1,0 +1,329 @@
+[
+  {
+    "id": "62941fb2e2966979f477",
+    "source": "BOOK|1925|위대한 개츠비",
+    "sourceId": "catalog:book:위대한개츠비:series",
+    "sourceCreator": "F. 스콧 피츠제럴드",
+    "mode": "deep",
+    "slot": 1,
+    "target": "FILM|2018|버닝",
+    "targetId": "catalog:film:버닝:2018",
+    "targetCreator": "이창동",
+    "reason": "개츠비가 거액을 들여 완성한 첫 작품은 개츠비라는 인물이다. 종수가 날마다 비닐하우스를 확인하는 동안 관객은 종수의 확신을 의심하게 된다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "bc7b6d9ed45e2e0d4787",
+    "source": "FILM|2011|인사이드 아웃",
+    "sourceId": "tmdb:movie:70877",
+    "sourceCreator": "Artie Mandelberg",
+    "mode": "deep",
+    "slot": 1,
+    "target": "ANIME|1988|건버스터",
+    "targetId": "fallback:anime:gunbuster",
+    "targetCreator": "안노 히데아키",
+    "reason": "감옥에서 형을 마친 남자에게 옛 친구가 또 한 번 빚을 청구한다. 지구를 지키는 노리코에게 출격 명령은 동창들보다 천천히 늙으라는 말이다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "4c851f62a39561516b6a",
+    "source": "BOOK|1932|멋진 신세계",
+    "sourceId": "catalog:book:멋진신세계:series",
+    "sourceCreator": "올더스 헉슬리",
+    "mode": "deep",
+    "slot": 1,
+    "target": "TV|2009|인형의 집",
+    "targetId": "tmdb:tv:14956",
+    "targetCreator": "조스 웨던",
+    "reason": "개인의 내면을 조직이 생산·변경 가능한 기능으로 취급한다. 세계국은 출생 이전부터 한 시민의 생을 고정하고, 인형의 집은 같은 몸에 임무마다 새로운 자아를 덧씌운다.\n〈멋진 신세계〉 배양과 조건화 센터의 견학을 통해 사회가 인간의 역할과 마음을 태어나기 전부터 결정하는 절차를 단계적으로 보여 준다.\n〈인형의 집〉 에코에게 고객에게 필요한 인격이 매 회 배정되고 시설로 귀환하면 그 경험이 지워진다. 자신의 기억과 정체성이 정말 사라지는지가 문제다.",
+    "citations": [
+      {
+        "edition": "BOOK|1932|멋진 신세계",
+        "source": "https://www.fadedpage.com/books/20160545/html.php",
+        "label": "Faded Page 1932 초판 원문",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1932|멋진 신세계",
+        "source": "https://www.fadedpage.com/books/20160545/html.php",
+        "label": "Faded Page 1932 초판 원문",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "TV|2009|인형의 집",
+        "source": "https://www.disneyplus.com/en-ca/browse/entity-f6038d4f-ba15-4834-98a4-85581c358fb3",
+        "label": "Disney+ 공식 2009년 작품 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "TV|2009|인형의 집",
+        "source": "https://www.disneyplus.com/en-ca/browse/entity-f6038d4f-ba15-4834-98a4-85581c358fb3",
+        "label": "Disney+ 공식 2009년 작품 소개",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "TV|2009|인형의 집",
+        "source": "https://www.disneyplus.com/en-ca/browse/entity-f6038d4f-ba15-4834-98a4-85581c358fb3",
+        "label": "Disney+ 공식 2009년 작품 소개",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "b15371586ba38199a84e",
+    "source": "ANIME|2015|충사 -방울 물방울-",
+    "sourceId": "tmdb:movie:312966",
+    "sourceCreator": "나가하마 히로시",
+    "mode": "deep",
+    "slot": 1,
+    "target": "FILM|2001|멀홀랜드 드라이브",
+    "targetId": "catalog:film:멀홀랜드드라이브:2001",
+    "targetCreator": "데이비드 린치",
+    "reason": "한 집에서 아이가 태어난 일을 산은 다음 주인이 왔다는 신호로 받아들인다. 파란 상자가 열리자 할리우드의 꿈을 꾸던 사람이 누구인지부터 다시 보게 된다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "b13487c854a6e83278f5",
+    "source": "MANGA|2018|The Ghost in the Shell",
+    "sourceId": "openlibrary:/works/OL20173378W",
+    "sourceCreator": "Alex de Campi 외",
+    "mode": "deep",
+    "slot": 1,
+    "target": "FILM|2010|인셉션",
+    "targetId": "tmdb:movie:27205",
+    "targetCreator": "크리스토퍼 놀런",
+    "reason": "남의 머릿속에 들어가면 누가 바뀔까? 코브의 의뢰에서는 상대가 새 생각을 품게 하는 것이 목적이다. 쿠사나기의 조사에서는 들여다보는 쪽이 도리어 자기 생각과 정체를 의심한다.\n〈The Ghost in the Shell〉 2018년 만화 단편집에서 쿠사나기는 한 범죄자의 정신에 깊이 들어갔다가 상상력의 성격과 자기 자신의 정체를 되묻게 된다.\n〈인셉션〉 코브는 남의 꿈에서 비밀을 꺼내던 일을 뒤집어, 이번에는 타인의 정신에 생각을 심으라는 의뢰를 받는다.",
+    "citations": [
+      {
+        "edition": "MANGA|2018|The Ghost in the Shell",
+        "source": "https://kodansha.us/book/ghost-in-the-shell-global-neural-network/",
+        "label": "공식 출판사·배급사 작품 안내",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "MANGA|2018|The Ghost in the Shell",
+        "source": "https://kodansha.us/book/ghost-in-the-shell-global-neural-network/",
+        "label": "공식 출판사·배급사 작품 안내",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "MANGA|2018|The Ghost in the Shell",
+        "source": "https://kodansha.us/book/ghost-in-the-shell-global-neural-network/",
+        "label": "고단샤 Global Neural Network 2018년 인쇄판",
+        "facet": "supplement",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2010|인셉션",
+        "source": "https://www.legendary.com/film/inception/",
+        "label": "Legendary 제작사 공식 작품 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2010|인셉션",
+        "source": "https://www.legendary.com/film/inception/",
+        "label": "Legendary 제작사 공식 작품 소개",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "94d9b5087509bfaf0067",
+    "source": "FILM|2016|살인자의 스토커",
+    "sourceId": "tmdb:movie:394684",
+    "sourceCreator": "로드리고 소로고옌",
+    "mode": "deep",
+    "slot": 1,
+    "target": "BOOK|1847|제인 에어",
+    "targetId": "catalog:book:제인에어:series",
+    "targetCreator": "샬럿 브론테",
+    "reason": "도시의 눈이 한곳에 모인 날 가장 잘 보였어야 할 범인만 사라진다. 제인이 로체스터의 말을 믿고 싶을 때마다 저택 위층에서 다른 대답이 들려온다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "ab519a4a1f9295495d6b",
+    "source": "BOOK|2020|우리 안의 실크로드",
+    "sourceId": "googlebooks:x5_9DwAAQBAJ",
+    "sourceCreator": "정수일",
+    "mode": "deep",
+    "slot": 1,
+    "target": "FILM|2023|패스트 라이브즈",
+    "targetId": "catalog:film:패스트라이브즈:2023",
+    "targetCreator": "셀린 송",
+    "reason": "〈우리 안의 실크로드〉과 〈패스트 라이브즈〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "7e648da640954854bcfe",
+    "source": "TV|2012|From the Sky",
+    "sourceId": "tmdb:tv:250032",
+    "sourceCreator": "Yannick Charles",
+    "mode": "deep",
+    "slot": 1,
+    "target": "FILM|2003|로스트 인 트랜슬레이션",
+    "targetId": "tmdb:movie:153",
+    "targetCreator": "소피아 코폴라",
+    "reason": "매일 걷는 거리에서 몇백 미터만 수직으로 올라가면 자기 동네도 외국처럼 보인다. 잠들지 못한 두 외국인에게 도쿄에서 시차가 맞는 곳은 호텔 바의 옆자리다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "04425383430730d4edb9",
+    "source": "MANGA|2008|바쿠만",
+    "sourceId": "catalog:manga:바쿠만:series",
+    "sourceCreator": "오바 츠구미 · 오바타 타케시",
+    "mode": "deep",
+    "slot": 1,
+    "target": "FILM|2016|문라이트",
+    "targetId": "catalog:film:문라이트:2016",
+    "targetCreator": "배리 젱킨스",
+    "reason": "〈바쿠만〉과 〈문라이트〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "21fd7a04698013331007",
+    "source": "FILM|2010|시간을 달리는 소녀",
+    "sourceId": "tmdb:movie:54770",
+    "sourceCreator": "타니구치 마사아키",
+    "mode": "deep",
+    "slot": 1,
+    "target": "BOOK|2021|클라라와 태양",
+    "targetId": "fallback:book:klara-and-the-sun",
+    "targetCreator": "가즈오 이시구로",
+    "reason": "엄마의 첫사랑에게 말을 전하러 간 딸이 하필 두 해 늦은 과거에 도착한다. 클라라는 조시가 아픈 날의 걸음걸이까지 기억해 둔다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "3e59f11bf1b3b159c37e",
+    "source": "MANGA|1994|명탐정 코난",
+    "sourceId": "catalog:manga:명탐정코난:series",
+    "sourceCreator": "아오야마 고쇼",
+    "mode": "deep",
+    "slot": 1,
+    "target": "ANIME|2004|몬스터",
+    "targetId": "catalog:anime:몬스터:2004",
+    "targetCreator": "코지마 마사유키",
+    "reason": "《명탐정 코난》의 고교 탐정 신이치는 어린아이의 모습이 되자 코난이라는 가명으로 자신을 바꾼 자들을 추적한다. 《몬스터》(2004)에서는 덴마가 자신이 과거 살려 준 요한을 뒤쫓는 동시에 자신을 범인으로 의심하는 경찰에게 쫓긴다. 기존 신분과 공적 도움을 온전히 활용하기 어려운 조사자가 정체와 안전을 지키며 자신이 연루된 사건을 추적한다는 점이 닮았다.",
+    "citations": [
+      {
+        "edition": "MANGA|1994|명탐정 코난",
+        "source": "https://www.viz.com/manga-books/manga/case-closed-volume-1/product/198",
+        "label": "공식 출판사·배급사 작품 안내",
+        "facet": "deep",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2004|몬스터",
+        "source": "https://www.b-ch.com/titles/2479/",
+        "label": "반다이 채널 · 2004년 TV 애니메이션 인물·회차 소개",
+        "facet": "deep",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "7cd286e48437b5514c89",
+    "source": "ANIME|1989|마녀 배달부 키키",
+    "sourceId": "catalog:anime:마녀배달부키키:1989",
+    "sourceCreator": "미야자키 하야오",
+    "mode": "deep",
+    "slot": 1,
+    "target": "FILM|1972|대부",
+    "targetId": "catalog:film:대부:1972",
+    "targetCreator": "프랜시스 포드 코폴라",
+    "reason": "〈마녀 배달부 키키〉과 〈대부〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "2b0f7464f42f05345b7c",
+    "source": "TV|2004|작은 아씨들",
+    "sourceId": "tmdb:tv:24924",
+    "sourceCreator": "고흥식",
+    "mode": "deep",
+    "slot": 1,
+    "target": "MANGA|1990|슬램덩크",
+    "targetId": "catalog:manga:슬램덩크:series",
+    "targetCreator": "이노우에 다케히코",
+    "reason": "연결 적합성은 미검증이에요. 기존 매체를 건너 잇는 구조 출처 조사에서 찾은 비교용 단서입니다.\n〈작은 아씨들〉 미득은 아버지의 빚을 갚기 위해 해결사가 된다. 돈을 받으러 찾아간 사람이 선우의 어머니라는 사실을 안 선우는 미득에게 실망한다.\n〈슬램덩크〉 하나미치는 부상당한 주장 아카기의 대체 선수로 투입되어 경기장에서 강하게 존재감을 드러낸다.",
+    "citations": [
+      {
+        "edition": "TV|2004|작은 아씨들",
+        "source": "https://programs.sbs.co.kr/programTemplate/amp/vod/littleladies/22000027482",
+        "label": "SBS 2004년 2회 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "MANGA|1990|슬램덩크",
+        "source": "https://www.viz.com/manga-books/manga/slam-dunk-volume-5/product/1649",
+        "label": "VIZ 원작 만화 출판사 안내",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "08d2e2231ba45665e5c5",
+    "source": "ANIME|2001|천년여우",
+    "sourceId": "catalog:anime:천년여우:2001",
+    "sourceCreator": "곤 사토시",
+    "mode": "deep",
+    "slot": 1,
+    "target": "FILM|2006|더 폴",
+    "targetId": "tmdb:movie:14784",
+    "targetCreator": "타셈 싱",
+    "reason": "《천년여우》에서 은퇴한 배우 치요코는 다큐멘터리 감독 겐야에게 자신의 삶과 영화 속 배역을 엮어 이야기하고, 감독과 촬영기사도 그 이야기 속 사건에 뛰어든다. 《더 폴》에서는 입원한 스턴트맨 로이가 소녀에게 복수 모험담을 들려주고, 이야기는 소녀의 상상 속 풍경으로 이어진다. 한쪽은 실제 인생을 배역과 결합한 회고, 다른 쪽은 허구를 듣는 아이의 상상으로, 이야기를 듣는 사람에게 그 세계를 열어 주는 서로 다른 서술 구조다.",
+    "citations": [
+      {
+        "edition": "ANIME|2001|천년여우",
+        "source": "https://store.gkids.com/products/millennium-actress-blu-ray-dvd",
+        "label": "GKIDS 2001년 곤 사토시 작품 공식 배급 소개",
+        "facet": "deep",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2006|더 폴",
+        "source": "https://mubi.com/en/thefall",
+        "label": "MUBI 공식 2006년 타셈 싱 작품 복원 배급 소개",
+        "facet": "deep",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "c4d17fc70f92179083ac",
+    "source": "BOOK|1897|드라큘라",
+    "sourceId": "catalog:book:드라큘라:series",
+    "sourceCreator": "브램 스토커",
+    "mode": "deep",
+    "slot": 1,
+    "target": "FILM|2018|버닝",
+    "targetId": "catalog:film:버닝:2018",
+    "targetCreator": "이창동",
+    "reason": "〈드라큘라〉과 〈버닝〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  }
+]

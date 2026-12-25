@@ -1,0 +1,90 @@
+[
+  {
+    "id": "36d98a3a86bf23a8e4d9",
+    "seed": "parasite",
+    "source": "FILM|2019|기생충",
+    "sourceCreator": "봉준호",
+    "sourceIds": [
+      "parasite"
+    ],
+    "target": "BOOK|2017|파친코",
+    "targetCreator": "이민진",
+    "targetIds": [
+      "catalog:book:파친코:2017",
+      "catalog:book:파친코:series",
+      "openlibrary:/works/OL17762217W"
+    ],
+    "mode": "discovery",
+    "reason": "〈기생충〉에서 기우는 친구의 소개로 부잣집 과외 자리를 얻으며 가족의 생계에 기회를 연다. 〈파친코〉에서는 어린 선자가 결혼 제안을 받아 일본으로 떠나고, 그 뒤 여러 세대의 가족이 낯선 사회에서 삶을 꾸린다. 한 집의 문턱을 넘는 취업 기회에서 국경을 넘어선 한 가족의 긴 생존으로 관심을 넓혀 볼 만하다.",
+    "citations": [
+      {
+        "edition": "FILM|2019|기생충",
+        "source": "https://www.youtube.com/watch?v=SEUXfv87Wpk",
+        "label": "Madman Films 정식 예고편·소개",
+        "anchor": "기우가 친구 소개로 과외 일자리를 얻음",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|2017|파친코",
+        "source": "https://www.hachettebookgroup.com/titles/min-jin-lee/pachinko-national-book-award-finalist/9781455563937/",
+        "label": "Hachette 원작 2017 소설 출판사",
+        "anchor": "선자가 일본행 결혼을 택하고 네 세대 빈곤한 한국계 이민 가족이 삶의 통제권 확보를 위해 싸움",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ],
+    "priorId": "c69c52323e9b7834a35e"
+  },
+  {
+    "id": "c4e24ef08a03f503ce54",
+    "seed": "parasite",
+    "source": "FILM|2019|기생충",
+    "sourceCreator": "봉준호",
+    "sourceIds": [
+      "parasite"
+    ],
+    "target": "BOOK|2022|하녀",
+    "targetCreator": "프리다 맥파든",
+    "targetIds": [
+      "openlibrary:/works/OL27729743W"
+    ],
+    "mode": "story",
+    "reason": "〈기생충〉의 기우가 박 사장 집에 과외로 들어간 뒤 가족들은 운전기사와 가정부의 자리까지 차지할 계획을 세운다. 〈하녀(The Housemaid, 2022 원작 소설)〉의 밀리 역시 부유한 윈체스터가의 일자리를 얻지만, 꼭대기 층 자기 방의 문이 바깥쪽에서만 잠긴다는 사실을 발견한다. 고용으로 시작한 집 안의 침입과 비밀이라는 두 사건 구조가, 침입자의 계획과 고용된 사람의 위기로 각각 뒤집힌다.",
+    "citations": [
+      {
+        "edition": "FILM|2019|기생충",
+        "source": "https://en.yna.co.kr/view/AEN20190529009500315",
+        "label": "봉준호 감독 인터뷰·연합뉴스",
+        "anchor": "기우 가족이 부잣집을 속이고 기존 기사·가정부를 밀어냄",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|2022|하녀",
+        "source": "https://bookouture.com/books/2616/",
+        "label": "Bookouture 원작 소설 공식 소개",
+        "anchor": "윈체스터 집에서 일하는 밀리의 다락방 문이 바깥에서만 잠기는 사실",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2019|기생충",
+        "source": "https://www.youtube.com/watch?v=SEUXfv87Wpk",
+        "label": "정식 배급 예고 소개",
+        "anchor": "기우가 과외로 들어가는 계기",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|2022|하녀",
+        "source": "https://openlibrary.org/works/OL27729743W/The_Housemaid",
+        "label": "Open Library 정확 원작 work ID",
+        "anchor": "Freida McFadden / OL27729743W / Bookouture 2022 English Kindle; 한국 정식번역판을 뜻하지 않음",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ],
+    "priorId": "4fa29ae441c94d0c5a99"
+  }
+]

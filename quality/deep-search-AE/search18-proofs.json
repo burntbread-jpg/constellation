@@ -1,0 +1,472 @@
+[
+  {
+    "index": 132,
+    "status": "intentionally-quarantined",
+    "rationale": "Original catalog explicitly quarantines this adult-title record; no explicit material retrieved and no enablement.",
+    "edition": "ANIME|2013|Mesu Saga: Persona",
+    "desiredId": "anilist:19103",
+    "verifiedId": null,
+    "aliases": [],
+    "posterUrl": null,
+    "posterVerified": false,
+    "claims": [],
+    "editionLabel": null,
+    "noVerifiedCover": true
+  },
+  {
+    "index": 140,
+    "status": "verified",
+    "editionLabel": "제1편 · 접이식 패널 시스템",
+    "aliases": [
+      "구조의 변신을 추구하는 폴리매스: [제1편] 접이식 패널 시스템"
+    ],
+    "claims": [
+      {
+        "url": "https://books.google.co.kr/books?id=B3eDEQAAQBAJ",
+        "label": "Google Books exact volume",
+        "anchor": "HTTP 200 title includes [제1편] 접이식 패널 시스템; 김충진"
+      },
+      {
+        "url": "https://play.google.com/store/books/details?id=B3eDEQAAQBAJ&hl=ko",
+        "label": "Google Play exact publisher record",
+        "anchor": "June 2025; 김충진; 작가와; ebook; 90 pages"
+      }
+    ],
+    "rationale": "Distinct part 1, June 2025; part 2 has a different ID. Exact Google Play publisher cover URL from og:image.",
+    "posterUrl": "https://play.google.com/books/publisher/content/images/frontcover/B3eDEQAAQBAJ?fife",
+    "posterVerified": true,
+    "edition": "BOOK|2025|구조의 변신을 추구하는 폴리매스",
+    "desiredId": "googlebooks:B3eDEQAAQBAJ",
+    "verifiedId": "googlebooks:B3eDEQAAQBAJ",
+    "noVerifiedCover": false
+  },
+  {
+    "index": 165,
+    "status": "verified",
+    "editionLabel": "제2편 · 부유식 패널 시스템",
+    "aliases": [
+      "구조의 변신을 추구하는 폴리매스: [제2편] 부유식 패널 시스템"
+    ],
+    "claims": [
+      {
+        "url": "https://books.google.co.kr/books?id=vgWFEQAAQBAJ",
+        "label": "Google Books exact volume",
+        "anchor": "HTTP 200 title includes [제2편] 부유식 패널 시스템; 김충진"
+      },
+      {
+        "url": "https://play.google.com/store/books/details?id=vgWFEQAAQBAJ&hl=ko",
+        "label": "Google Play exact publisher record",
+        "anchor": "July 2025; 김충진; 작가와; ebook; 61 pages"
+      }
+    ],
+    "rationale": "Distinct part 2, July 2025. Exact Google Play publisher cover URL from og:image.",
+    "posterUrl": "https://play.google.com/books/publisher/content/images/frontcover/vgWFEQAAQBAJ?fife",
+    "posterVerified": true,
+    "edition": "BOOK|2025|구조의 변신을 추구하는 폴리매스",
+    "desiredId": "googlebooks:vgWFEQAAQBAJ",
+    "verifiedId": "googlebooks:vgWFEQAAQBAJ",
+    "noVerifiedCover": false
+  },
+  {
+    "index": 245,
+    "status": "verified",
+    "editionLabel": "2권 · 한국어 전자책",
+    "aliases": [
+      "블루 자이언트 슈프림 02",
+      "블루 자이언트 슈프림 2권"
+    ],
+    "claims": [
+      {
+        "url": "https://books.google.co.kr/books?id=1TwpEAAAQBAJ",
+        "label": "Google Books exact volume",
+        "anchor": "HTTP 200 title 블루 자이언트 슈프림 02; Shinichi ISHIZUKA"
+      },
+      {
+        "url": "https://play.google.com/store/books/details?id=1TwpEAAAQBAJ&hl=ko",
+        "label": "Google Play exact ebook",
+        "anchor": "HTTP 200 Korean ebook by Shinichi ISHIZUKA; exact publisher cover URL"
+      }
+    ],
+    "posterUrl": "https://play.google.com/books/publisher/content/images/frontcover/1TwpEAAAQBAJ?fife",
+    "posterVerified": true,
+    "rationale": "Exact Korean volume 02, retain directOnly/searchOnly. 2021 Korean ebook series, not Japanese original edition.",
+    "edition": "MANGA|2021|블루 자이언트 슈프림",
+    "desiredId": "googlebooks:1TwpEAAAQBAJ",
+    "verifiedId": "googlebooks:1TwpEAAAQBAJ",
+    "noVerifiedCover": false
+  },
+  {
+    "index": 247,
+    "status": "verified",
+    "editionLabel": "36권 · 1991 한국어판",
+    "aliases": [
+      "유리 가면 36권",
+      "유리 가면, 36권"
+    ],
+    "claims": [
+      {
+        "url": "https://books.google.co.kr/books?id=cleFzgEACAAJ",
+        "label": "Google Books exact volume",
+        "anchor": "HTTP 200 metadata: 유리 가면, 36권; 美内すずえ; Sonyŏn Munhwasa, 1991"
+      }
+    ],
+    "rationale": "Provider author, exact volume number and Korean edition year match. Provider did not expose ISBN or confirmed cover.",
+    "edition": "MANGA|1991|유리 가면",
+    "desiredId": "googlebooks:cleFzgEACAAJ",
+    "verifiedId": "googlebooks:cleFzgEACAAJ",
+    "posterUrl": null,
+    "posterVerified": false,
+    "noVerifiedCover": true
+  },
+  {
+    "index": 249,
+    "status": "verified",
+    "editionLabel": "12권 · 2011 한국어판",
+    "aliases": [
+      "치하야후루 12",
+      "치하야후루 12권"
+    ],
+    "claims": [
+      {
+        "url": "https://books.google.co.kr/books?id=oMIDqAAACAAJ",
+        "label": "Google Books exact Korean volume",
+        "anchor": "치하야후루 12; Yuki Suetsugu; 서현아 번역; 학산문화사 2011; ISBN 9788925870564 (8925870568); 170p"
+      }
+    ],
+    "rationale": "Exact Korean volume and ISBN established; retain directOnly/searchOnly. Existing Aladin path contains matching ISBN10 but exact actual image not fetched.",
+    "edition": "MANGA|2011|치하야후루",
+    "desiredId": "googlebooks:oMIDqAAACAAJ",
+    "verifiedId": "googlebooks:oMIDqAAACAAJ",
+    "posterUrl": null,
+    "posterVerified": false,
+    "noVerifiedCover": true
+  },
+  {
+    "index": 270,
+    "status": "intentionally-quarantined",
+    "claims": [
+      {
+        "url": "https://books.google.co.kr/books?id=5jrU0QEACAAJ",
+        "label": "Google Books exact identifier",
+        "anchor": "Freida McFadden Housemaid Box Set; Freida McFadden; Sourcebooks 2026; ISBN 9781464293832"
+      }
+    ],
+    "rationale": "Original quarantine retained. Identifier is a multi-volume boxed set, not single original novel; no enablement or plot reviewed.",
+    "edition": "BOOK|2026|Freida McFadden Housemaid",
+    "desiredId": "googlebooks:5jrU0QEACAAJ",
+    "verifiedId": null,
+    "aliases": [],
+    "posterUrl": null,
+    "posterVerified": false,
+    "editionLabel": null,
+    "noVerifiedCover": true
+  },
+  {
+    "index": 271,
+    "status": "verified",
+    "editionLabel": "2017 극장판 · 2015 TV 2부작과 구별",
+    "aliases": [
+      "Snowy Road",
+      "눈길 극장판",
+      "Nun-gil"
+    ],
+    "claims": [
+      {
+        "url": "https://www.wikidata.org/wiki/Q19483689",
+        "label": "Exact Wikidata record",
+        "anchor": "2017 film by Lee Na-jeong; publication 1 March 2017; 2015 KBS broadcast also recorded; TMDB 439928 crosslink"
+      },
+      {
+        "url": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?cdKind=014001&indexChar=A&mode=INDEX_PEOPLE_VIEW&movieCd=20158799&newsRownum=3&pageIndex=1&peopleCd=10004452&photoRownum=7&photoSeq=9&strMenuId=010401",
+        "label": "KOFIC official film archive",
+        "anchor": "Snowy Road; 121min; Mar 01 2017; LEE Na-jeong; KBS production"
+      }
+    ],
+    "rationale": "Theatrical form independently verified, not a 2015 theatrical release. Existing TMDB ID crosslinks same work but dates can reflect 2015 TV/festival version. Preserve directOnly/searchOnly; supplied image not independently confirmed.",
+    "edition": "FILM|2017|눈길",
+    "desiredId": "wikidata:Q19483689",
+    "verifiedId": "wikidata:Q19483689",
+    "posterUrl": null,
+    "posterVerified": false,
+    "noVerifiedCover": true
+  },
+  {
+    "index": 364,
+    "status": "verified",
+    "editionLabel": "3권 · 2005 한국어판",
+    "aliases": [
+      "요츠바랑 3",
+      "요츠바랑! 3"
+    ],
+    "claims": [
+      {
+        "url": "https://books.google.co.kr/books?id=X-FGMgAACAAJ",
+        "label": "Google Books exact Korean edition",
+        "anchor": "요츠바랑 3; 아즈마키요히코; 대원씨아이 2005; ISBN 9788952889997; 184p"
+      }
+    ],
+    "rationale": "Exact Korean release 2005, not original Japanese volume release of 2004. Preserve directOnly/searchOnly. Google Books frontcover metadata present but actual cover not independently checked.",
+    "edition": "MANGA|2005|요츠바랑",
+    "desiredId": "googlebooks:X-FGMgAACAAJ",
+    "verifiedId": "googlebooks:X-FGMgAACAAJ",
+    "posterUrl": null,
+    "posterVerified": false,
+    "noVerifiedCover": true
+  },
+  {
+    "index": 379,
+    "status": "identity-mismatch",
+    "editionLabel": "2017 독일어판 · Egmont Manga",
+    "claims": [
+      {
+        "url": "https://books.google.co.kr/books?id=rpXAjwEACAAJ",
+        "label": "Google Books exact identifier",
+        "anchor": "The Ghost in the Shell 1.5 - Human-Error Processor; Masamune Shirow; John Schmitt-Weigand translator; Egmont Manga 2017; ISBN 9783770493821; 194p"
+      },
+      {
+        "url": "https://www.egmont-manga.de/media/exrnamt1/mangazin-herbst-2016.pdf#page=5",
+        "label": "Egmont original publisher release schedule",
+        "anchor": "Neuerscheinungen – 2. Februar 2017; exact title and ISBN 978-3-7704-9382-1. Catalogue is autumn 2016, publication is 2017."
+      },
+      {
+        "url": "https://kodansha.us/book/the-ghost-in-the-shell/the-ghost-in-the-shell-volume-1-5/",
+        "label": "Kodansha official distinct English digital edition",
+        "anchor": "The Ghost in the Shell Volume 1.5, Shirow Masamune, digital release 12/13/2016; ISBN9781682334508; 176 pages; print 2012."
+      },
+      {
+        "url": "https://play.google.com/store/search?c=books&q=9781682334508",
+        "label": "Official Google Play ISBN lookup linked by publisher",
+        "anchor": "No book results found; no verified replacement Google Books ID."
+      }
+    ],
+    "rationale": "Exact Google Books ID is Egmont 2017 German edition, supported by publisher schedule for 2 Feb 2017. Distinct Kodansha 2016 English e-book exists; original comics.org issue 1121193 not accessible, publisher Google Play ISBN lookup no result. Do not rekey/merge or enable the 2016 frozen ID.",
+    "edition": "MANGA|2016|Ghost in the Shell 1.5 - Human-Error Processor",
+    "desiredId": "googlebooks:rpXAjwEACAAJ",
+    "verifiedId": null,
+    "aliases": [],
+    "posterUrl": null,
+    "posterVerified": false,
+    "noVerifiedCover": true,
+    "actualProviderRecord": {
+      "id": "googlebooks:rpXAjwEACAAJ",
+      "title": "The Ghost in the Shell 1.5 - Human-Error Processor",
+      "creator": "Masamune Shirow",
+      "year": 2017,
+      "mediaType": "MANGA",
+      "editionLabel": "Egmont Manga 독일어판 · 2017-02-02",
+      "isbn": "9783770493821",
+      "url": "https://books.google.co.kr/books?id=rpXAjwEACAAJ"
+    },
+    "distinct2016Edition": {
+      "id": null,
+      "title": "The Ghost in the Shell, Volume 1.5",
+      "creator": "Shirow Masamune",
+      "year": 2016,
+      "mediaType": "MANGA",
+      "editionLabel": "Kodansha 영어 전자책 · 2016-12-13",
+      "isbn": "9781682334508",
+      "url": "https://kodansha.us/book/the-ghost-in-the-shell/the-ghost-in-the-shell-volume-1-5/"
+    }
+  },
+  {
+    "index": 399,
+    "status": "verified",
+    "editionLabel": "1991 한국어 중판 · 세계문학대전집 26",
+    "aliases": [
+      "페스트 ; 이방인",
+      "P'esŭt'ŭ ; Ibangin"
+    ],
+    "claims": [
+      {
+        "url": "https://openlibrary.org/works/OL43557729W/%ED%8E%98%EC%8A%A4%ED%8A%B8_%EC%9D%B4%EB%B0%A9%EC%9D%B8?edition=key:/books/OL59370825M",
+        "label": "OpenLibrary exact work and edition; Harvard MARC source",
+        "anchor": "1991 Sinyŏng Ch'ulp'ansa; Korean; 546p; Camus and Genet; works translated La peste, L'éstranger, Journal du voleur; OL59370825M; OCLC 32762461"
+      }
+    ],
+    "rationale": "This is the anthology including Genet's Journal du voleur, not just the two Camus works; exact work ID, sole edition and creator match. No verified cover.",
+    "edition": "BOOK|1991|페스트 ; 이방인",
+    "desiredId": "openlibrary:/works/OL43557729W",
+    "verifiedId": "openlibrary:/works/OL43557729W",
+    "posterUrl": null,
+    "posterVerified": false,
+    "noVerifiedCover": true
+  },
+  {
+    "index": 402,
+    "status": "verified",
+    "editionLabel": "1991 한국어 중판 · 세계문학대전집 18",
+    "aliases": [
+      "데미안 ; 향수",
+      "Temian ; Hyangsu"
+    ],
+    "claims": [
+      {
+        "url": "https://openlibrary.org/works/OL44762552W/%EB%8D%B0%EB%AF%B8%EC%95%88_%ED%96%A5%EC%88%98",
+        "label": "OpenLibrary exact work and edition; Harvard MARC source",
+        "anchor": "1991 Sinyŏng Ch'ulp'ansa; Korean; 479p; Hesse and Rilke; Demian, Peter Camenzind, Aufzeichnungen des Malte Laurids Brigge; edition OL61118145M; OCLC 32762528"
+      }
+    ],
+    "rationale": "Exact anthology, not single Hesse novel. No verified cover.",
+    "edition": "BOOK|1991|데미안 ; 향수",
+    "desiredId": "openlibrary:/works/OL44762552W",
+    "verifiedId": "openlibrary:/works/OL44762552W",
+    "posterUrl": null,
+    "posterVerified": false,
+    "noVerifiedCover": true
+  },
+  {
+    "index": 424,
+    "status": "unverified",
+    "editionLabel": "2021 단편 · 28분 25초",
+    "aliases": [
+      "The pianist"
+    ],
+    "claims": [
+      {
+        "url": "https://siff.kr/films/%ED%94%BC%EC%95%84%EB%8B%88%EC%8A%A4%ED%8A%B8/",
+        "label": "Official Seoul Independent Film Festival archive",
+        "anchor": "피아니스트 The pianist; 조은선 JO Eun-sun; 2021; 28min 25sec; KAFA producer"
+      }
+    ],
+    "rationale": "Work and edition independently established by SIFF, but desired TMDB 814681 was inaccessible and not cross-linked by official archive. Do not assert provider ID verified.",
+    "edition": "FILM|2021|피아니스트",
+    "desiredId": "tmdb:movie:814681",
+    "verifiedId": null,
+    "posterUrl": null,
+    "posterVerified": false,
+    "noVerifiedCover": true
+  },
+  {
+    "index": 439,
+    "status": "unverified",
+    "editionLabel": "1997 실사 TV드라마 · 1부 11회",
+    "aliases": [
+      "ガラスの仮面"
+    ],
+    "claims": [
+      {
+        "url": "https://miuchisuzue.com/garakame/tv-drama/",
+        "label": "Original manga author's official drama catalogue (search-indexed, direct open inaccessible)",
+        "anchor": "ガラスの仮面 broadcast 1997 July 7–September 15, 11 episodes; TV Asahi and G Company; distinct Part 2"
+      }
+    ],
+    "rationale": "1997 adaptation documented, but exact TMDB 84196 and director names not independently proven; do not enable exact ID.",
+    "edition": "TV|1997|유리가면",
+    "desiredId": "tmdb:tv:84196",
+    "verifiedId": null,
+    "posterUrl": null,
+    "posterVerified": false,
+    "noVerifiedCover": true
+  },
+  {
+    "index": 441,
+    "status": "unverified",
+    "editionLabel": "2013–2014 OVA 시리즈",
+    "aliases": [
+      "Ghost in the Shell: Arise",
+      "攻殻機動隊ARISE"
+    ],
+    "claims": [
+      {
+        "url": "https://theghostintheshell.jp/en/series/arise",
+        "label": "Official Ghost in the Shell site",
+        "anchor": "ARISE is separately catalogued from The New Movie; public security prequel"
+      },
+      {
+        "url": "https://theghostintheshell.jp/en/news/all-anime-exhibition",
+        "label": "Official series retrospective",
+        "anchor": "2013 OVA Ghost in the Shell: Arise directed by Kazuchika Kise"
+      }
+    ],
+    "rationale": "Exact work identity and start year confirmed, but original Wikidata Q13511909 direct record inaccessible. Do not assert exact ID authenticated.",
+    "edition": "ANIME|2013|공각기동대 ARISE",
+    "desiredId": "wikidata:Q13511909",
+    "verifiedId": null,
+    "posterUrl": null,
+    "posterVerified": false,
+    "noVerifiedCover": true
+  },
+  {
+    "index": 442,
+    "status": "unverified",
+    "editionLabel": "공포만화 콜렉션 8권 · 한국어판",
+    "aliases": [
+      "Marionette Mansion"
+    ],
+    "claims": [
+      {
+        "url": "https://www.viz.com/vizmanga/shiver-junji-ito-selected-storie-chapter-5/chapter/42577",
+        "label": "VIZ official publisher chapter",
+        "anchor": "Marionette Mansion, Shiver: Junji Ito Selected Stories; digital chapter date 2024, not Korean edition publication"
+      }
+    ],
+    "rationale": "Exact manga story confirmed via publisher; Korean edition cover/ISBN and Wikidata Q18685033 not authenticated by primary source. Retail listing indicates Korean 1999 시공사 8권 ISBN9788952702630 but is not a primary source and is not admitted as definitive proof. Retain directOnly.",
+    "edition": "MANGA|null|인형의 집",
+    "desiredId": "wikidata:Q18685033",
+    "verifiedId": null,
+    "posterUrl": null,
+    "posterVerified": false,
+    "noVerifiedCover": true
+  },
+  {
+    "index": 554,
+    "status": "verified",
+    "editionLabel": "1962 극장 영화",
+    "aliases": [
+      "Lawrence of Arabia"
+    ],
+    "claims": [
+      {
+        "url": "https://www.wikidata.org/wiki/Q228186#identifiers",
+        "label": "Wikidata exact TMDB cross-reference",
+        "anchor": "TMDB movie ID 947; statement cites TMDB and IMDb tt0056172"
+      },
+      {
+        "url": "https://www.sonypictures.com/movies/lawrenceofarabia",
+        "label": "Original studio catalogue",
+        "anchor": "LAWRENCE OF ARABIA; David Lean; ©1962 Columbia Pictures"
+      }
+    ],
+    "rationale": "Title, director, original year, film medium and exact TMDB cross-reference verified. TMDB page itself inaccessible; supplied poster path not independently verified.",
+    "edition": "FILM|1962|아라비아의 로렌스",
+    "desiredId": "tmdb:movie:947",
+    "verifiedId": "tmdb:movie:947",
+    "posterUrl": null,
+    "posterVerified": false,
+    "noVerifiedCover": true
+  },
+  {
+    "index": 555,
+    "status": "verified",
+    "editionLabel": "1988–1997 본편 OVA · 110화",
+    "aliases": [
+      "銀河英雄伝説",
+      "Legend of the Galactic Heroes",
+      "Ginga Eiyū Densetsu"
+    ],
+    "claims": [
+      {
+        "url": "https://www.wikidata.org/wiki/Q20038487#identifiers",
+        "label": "Wikidata exact TMDB cross-reference",
+        "anchor": "TMDB TV series ID 27660 referencing TMDB; 1988–1997 OVA; 110 episodes"
+      },
+      {
+        "url": "https://ginei.club/infoDetail.php?iKey=34",
+        "label": "Official series portal",
+        "anchor": "Ishiguro Noboru director version distinguished from new anime; 1988 start 110 OVA episodes"
+      },
+      {
+        "url": "https://www.b-ch.com/titles/1377/",
+        "label": "Licensed Bandai catalogue",
+        "anchor": "Main-series first season OVA, 1988; not theatrical film"
+      }
+    ],
+    "rationale": "Exact OVA work, first date and ID proven via cross-reference plus official rights portal. Direct TMDB blocked; existing poster path not independently verified.",
+    "edition": "ANIME|1988|은하영웅전설",
+    "desiredId": "tmdb:tv:27660",
+    "verifiedId": "tmdb:tv:27660",
+    "posterUrl": null,
+    "posterVerified": false,
+    "noVerifiedCover": true
+  }
+]

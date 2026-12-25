@@ -1,0 +1,442 @@
+[
+  {
+    "seedIndex": 9,
+    "source": "BOOK|2007|채식주의자",
+    "sourceId": "catalog:book:채식주의자:2007",
+    "sourceCreator": "한강",
+    "target": "FILM|2019|타오르는 여인의 초상",
+    "targetId": "tmdb:movie:531428",
+    "targetCreator": "셀린 시아마",
+    "mode": "deep",
+    "reason": "영혜가 육식을 거부하자 가족은 기존 생활 방식으로 되돌리려 하고 아버지는 강제로 고기를 먹이려 한다. 엘로이즈가 정략결혼을 거부하자 결혼 초상화 의뢰를 비밀로 한 마리안이 그녀를 몰래 관찰해 그림을 그리려 한다. 여성이 정해진 몸과 삶의 역할을 거부할 때 주변이 직접 강제하거나 목적을 숨겨 동의를 우회하는 인과 구조가 닮았다. 다만 영혜 주변의 가족이 폭력을 지속하는 데 비해 마리안과 엘로이즈의 관계는 협력과 사랑으로 바뀐다.",
+    "sourceEvidence": {
+      "url": "https://www.ctpublic.org/2016-02-13/dont-be-fooled-the-vegetarian-serves-up-appetites-for-fright",
+      "label": "한강 작가 NPR 직접 인터뷰",
+      "anchor": "995–1005행: 2007년 원작, 육식 거부, 아버지의 강제 급식과 주변의 폭력."
+    },
+    "targetEvidence": {
+      "url": "https://www.criterion.com/films/30469-portrait-of-a-lady-on-fire",
+      "label": "Criterion 2019년판 배급 소개",
+      "anchor": "20–21행: 원치 않는 결혼, 비밀 초상화 관찰, 두 사람의 창작 협력과 사랑."
+    },
+    "id": "ca9ae5febc431cab7dfe"
+  },
+  {
+    "seedIndex": 286,
+    "source": "ANIME|2015|극장판 진격의 거인: 자유의 날개",
+    "sourceId": "tmdb:movie:330081",
+    "sourceCreator": "아라키 테츠로",
+    "target": "MANGA|1982|아키라",
+    "targetId": "anilist:30664",
+    "targetCreator": "오토모 가쓰히로",
+    "mode": "deep",
+    "reason": "에렌은 거인으로 변하는 능력을 얻은 뒤 자신이 누구인지 괴로워하면서도 거인들과 싸웁니다. 테츠오는 초능력을 각성한 뒤 대재앙의 재발을 우려하는 비밀 기관의 표적이 됩니다. 두 소년이 재앙과 닮은 힘을 지니면서 인간 사회와의 관계가 뒤바뀌지만, 에렌은 그 힘으로 인간 편에서 싸우고 테츠오는 통제 대상으로 몰립니다.",
+    "sourceEvidence": {
+      "url": "https://jfdb.jp/en/title/5691",
+      "label": "JFDB 2015 극장판",
+      "anchor": "Synopsis: Eren's titan transformation and struggle with his identity"
+    },
+    "targetEvidence": {
+      "url": "https://kodansha.us/series/akira/volume-1/",
+      "label": "Kodansha 원작 1권",
+      "anchor": "Description: Tetsuo's paranormal powers and secret agency fearing catastrophe"
+    },
+    "id": "7acd7a938eed6dfef2b3"
+  },
+  {
+    "seedIndex": 3,
+    "source": "BOOK|1956|사랑의 기술",
+    "sourceId": "googlebooks:iS2sDwAAQBAJ",
+    "sourceCreator": "에리히 프롬",
+    "target": "FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+    "targetId": "tmdb:movie:545611",
+    "targetCreator": "대니얼 콴·대니얼 샤이너트",
+    "mode": "deep",
+    "reason": "프롬은 사랑을 성숙함과 인내가 필요한 실천으로 설명합니다. 웨이먼드는 전투를 멈추게 하려 친절을 자신의 생존 방식으로 선택했다고 말하고, 에블린은 주먹을 내리고 그를 끌어안자 다른 이들의 긴장도 풀립니다. 사랑을 타고난 감정 대신 훈련과 행동의 능력으로 본 책의 주장이 영화에서는 실제 갈등을 멈추게 하는 선택이 됩니다.",
+    "sourceEvidence": {
+      "url": "https://openroadmedia.com/ebook/the-art-of-loving/9781480402003",
+      "label": "Open Road Media 프롬 저서",
+      "anchor": "Description: mature love requires practice, concentration and courage"
+    },
+    "targetEvidence": {
+      "url": "https://8flix.com/assets/screenplays/e/tt6710474/Everything-Everywhere-All-at-Once-2022-FYC-screenplay.pdf#page=105",
+      "label": "FYC 작가 각본",
+      "anchor": "Screenplay: Waymond explains deliberate kindness; Evelyn lowers fists and hugs him, jumpers lower weapons"
+    },
+    "id": "5db25b72e31eb4923e3a"
+  },
+  {
+    "seedIndex": 539,
+    "source": "MANGA|2012|하이큐!!",
+    "sourceId": "catalog:manga:하이큐:series",
+    "sourceCreator": "후루다테 하루이치",
+    "target": "MANGA|1990|슬램덩크",
+    "targetId": "anilist:30051",
+    "targetCreator": "이노우에 다케히코",
+    "mode": "idea",
+    "reason": "히나타는 중학교 첫 경기에서 자신을 이긴 카게야마를 라이벌로 삼지만 고교에서 같은 팀에 들어간다. 하나미치는 부상당한 주장 아카기 대신 코트에 투입되어 상대의 공을 빼앗는 데서 그치지 않고 몇 차례 패스로 팀의 득점을 돕는다. 내 능력을 보여 주려는 경쟁심과 동료에게 기회를 넘겨 주어 팀을 이기게 하려는 협력이 양립할 수 있는지 묻게 한다.",
+    "sourceEvidence": {
+      "url": "https://www.viz.com/haikyu",
+      "label": "VIZ 원작 만화 1권 공식 소개",
+      "anchor": "38–40행: 히나타가 이기려던 카게야마가 같은 팀원이 됨."
+    },
+    "targetEvidence": {
+      "url": "https://www.viz.com/manga-books/manga/slam-dunk-volume-5-0/product/1649",
+      "label": "VIZ 원작 만화 5권 공식 소개",
+      "anchor": "81행: 하나미치 대체 투입, 공을 빼앗고 패스로 득점을 도움."
+    },
+    "id": "374d04708e1b28a71754"
+  },
+  {
+    "seedIndex": 88,
+    "source": "MANGA|1994|몬스터",
+    "sourceId": "anilist:139395",
+    "sourceCreator": "우라사와 나오키",
+    "target": "FILM|1972|대부",
+    "targetId": "tmdb:movie:238",
+    "targetCreator": "프랜시스 포드 코폴라",
+    "mode": "deep",
+    "reason": "덴마는 출세를 좇는 대신 환자의 생명을 구한다는 선서를 지켰다가 훗날 살인범의 쌍둥이 누이를 찾아 나섭니다. 마이클은 병원에서 아버지를 보호한 다음 솔로초와 매클러스키를 죽이겠다고 자원합니다. 생명을 지키려 한 한 번의 선택이 두 사람을 이전 직업적·사회적 위치에서 멀어지게 하지만, 덴마는 그 결과의 책임을 찾고 마이클은 다른 생명을 빼앗는 길을 선택합니다.",
+    "sourceEvidence": {
+      "url": "https://www.viz.com/manga-books/manga/monster-volume-1-0/product/3451/paperback",
+      "label": "VIZ 우라사와 원작 1권",
+      "anchor": "Description: Tenma prioritizes oath over status; searches for twin sister"
+    },
+    "targetEvidence": {
+      "url": "https://catalog.afi.com/Film/54023-THE-GODFATHER?cxt=topsearches",
+      "label": "AFI 1972 영화",
+      "anchor": "Synopsis: Michael moves father's bed in unguarded hospital; volunteers to kill the two men"
+    },
+    "id": "afeea66aa02e299b7f7c"
+  },
+  {
+    "seedIndex": 154,
+    "source": "BOOK|2025|휴머노이드, 유토피아인가 디스토피아인가",
+    "sourceId": "googlebooks:KymKEQAAQBAJ",
+    "sourceCreator": "김광연",
+    "target": "ANIME|1995|공각기동대",
+    "targetId": "catalog:anime:공각기동대:1995",
+    "targetCreator": "오시이 마모루",
+    "mode": "deep",
+    "reason": "김광연은 인공 신장이나 인공 심장처럼 기술이 손상된 인체의 일부를 대신하는 장치를 제2의 신체로 논한다. 《공각기동대》의 인형사는 인간의 뇌에 접속해 기억과 행동을 바꾸며, 그 범죄를 수사하는 쿠사나기를 직접 찾아오기도 한다. 신체가 기술과 연결될수록 기존의 인간 능력이 다른 장치를 통해 가능해진다는 구조가 닮았지만, 책에서 제시한 장치가 잃어버린 기능을 회복시키는 경우라면 영화는 연결이 인간의 주체성과 기억을 타인에게 빼앗길 통로가 되는 반대 결과를 드러낸다.",
+    "sourceEvidence": {
+      "url": "https://www.commbooks.com/도서/휴머노이드-유토피아인가-디스토피아인가/",
+      "label": "커뮤니케이션북스 원작 발췌",
+      "anchor": "39–40행: 제2의 신체, 프로스테시스, 인공 신장·심장 등 신체 기능 대체."
+    },
+    "targetEvidence": {
+      "url": "https://productionig.com/contents/works_sp/16_/index.html",
+      "label": "Production I.G 1995년판 공식 작품 소개",
+      "anchor": "20–23행: 인간 뇌 해킹으로 기억과 행동 조종, 인형사를 수사하는 쿠사나기에게 인형사도 접근."
+    },
+    "id": "3fe988d0ac3a133c3640"
+  },
+  {
+    "seedIndex": 445,
+    "source": "FILM|1934|보물섬",
+    "sourceId": "wikidata:Q2634066",
+    "sourceCreator": "빅터 플레밍",
+    "target": "ANIME|2004|몬스터",
+    "targetId": "catalog:anime:몬스터:2004",
+    "targetCreator": "코지마 마사유키",
+    "mode": "deep",
+    "reason": "짐은 자신을 다른 해적들로부터 지켜 준 실버를 처형에서 구하려 놓아 줍니다. 덴마는 시장보다 어린 요한을 먼저 수술해 살렸지만 그 아이가 살인범임을 알고 쫓습니다. 둘 다 살인에 연루된 사람의 생명을 보호한 선택이 이후 관계를 결정하지만, 짐은 과거의 은혜를 갚고 덴마는 자신의 원칙적 선택이 낳은 결과를 마주합니다.",
+    "sourceEvidence": {
+      "url": "https://catalog.afi.com/Film/4038-TREASURE-ISLAND?cxt=filmography",
+      "label": "AFI 1934 영화",
+      "anchor": "Synopsis: Silver protects Jim from pirates; Jim releases him before execution"
+    },
+    "targetEvidence": {
+      "url": "https://www.ntv.co.jp/english/pc/2011/02/monster.html",
+      "label": "Nippon TV 2004 애니메이션",
+      "anchor": "Synopsis: Tenma saves Johan instead of mayor and later pursues the killer"
+    },
+    "id": "97474a87b85ee88e2e13"
+  },
+  {
+    "seedIndex": 308,
+    "source": "MANGA|2024|파리대왕: 그래픽 노블",
+    "sourceId": "googlebooks:uEslEQAAQBAJ",
+    "sourceCreator": "윌리엄 골딩 · 에메 드 용",
+    "target": "FILM|2015|하이-라이즈",
+    "targetId": "tmdb:movie:254302",
+    "targetCreator": "벤 웨틀리",
+    "mode": "idea",
+    "reason": "외딴섬 아이들은 랠프를 지도자로 뽑아 생활을 조직하지만 잭은 그의 권위를 거부하고 힘을 중시하는 사냥 집단을 만든다. 고층 아파트 주민들은 아래층부터 정전과 결함이 반복되자 계층 질서를 유지하기보다 서로 맞서는 계급 전쟁으로 나아간다. 공동의 보호를 위해 만든 질서가 힘센 사람에게만 유리해질 때, 그것을 버리는 자유와 새로운 폭력은 어떻게 구별되는가를 묻는다.",
+    "sourceEvidence": {
+      "url": "https://www.dargaud.com/actualites/sa-majeste-des-mouches-un-chef-doeuvre-adapte-en-bd-photo",
+      "label": "Dargaud 2024년 그래픽 노블 및 작가 인터뷰",
+      "anchor": "47–54행: 아이들이 랠프 지도자 선정 후 잭이 힘을 중시하는 별도 집단을 결성, 갈등."
+    },
+    "targetEvidence": {
+      "url": "https://www.magnetreleasing.com/highrise/",
+      "label": "Magnet Releasing 2015년 작품 소개",
+      "anchor": "118–119행: 상·하층의 사회 계층과 아래층을 중심으로 시작된 시설 결함, 계급전쟁."
+    },
+    "id": "785f1b17a0d816efd282"
+  },
+  {
+    "seedIndex": 223,
+    "source": "FILM|2014|마녀 배달부 키키",
+    "sourceId": "tmdb:movie:252391",
+    "sourceCreator": "시미즈 다카시",
+    "target": "MANGA|2000|NANA",
+    "targetId": "anilist:30028",
+    "targetCreator": "야자와 아이",
+    "mode": "deep",
+    "reason": "키키는 열세 살이 되자 마녀의 관습에 따라 낯선 마을로 떠나 비행 능력으로 배달 일을 시작합니다. 오사키 나나도 록 음악으로 성공하려 도쿄에 옵니다. 어린 여성의 직업적 자립을 위해 낯선 도시로 이동한다는 구조에서, 키키는 혼자 할 수 있는 일을 만들고 나나는 음악계에서의 성공을 좇습니다.",
+    "sourceEvidence": {
+      "url": "https://jfdb.jp/en/title/4088",
+      "label": "JFDB 2014 실사판",
+      "anchor": "Synopsis: Kiki leaves at thirteen and begins a delivery service"
+    },
+    "targetEvidence": {
+      "url": "https://www.viz.com/nana",
+      "label": "VIZ 원작 만화",
+      "anchor": "Series introduction: Nana Osaki arrives in Tokyo to pursue rock music"
+    },
+    "id": "693498ae76cc47e2bbef"
+  },
+  {
+    "seedIndex": 517,
+    "source": "FILM|2020|소울",
+    "sourceId": "tmdb:movie:508442",
+    "sourceCreator": "피트 닥터",
+    "target": "FILM|2014|위플래쉬",
+    "targetId": "tmdb:movie:244786",
+    "targetCreator": "데이미언 셔젤",
+    "mode": "idea",
+    "reason": "조는 재즈 전문 연주자가 되는 일이 자신의 존재 가치라고 여기지만 22와 만나면서 단일한 목표 너머에도 삶의 가치가 있다는 사실을 깨닫는다. 앤드루는 플레처의 최고 재즈 합주단에 발탁되고 완벽을 추구하다 집착에 사로잡혀 능력과 정신의 한계까지 몰린다. 예술적 성공을 위해 삶 전체를 수단으로 삼을지, 열정이 삶의 일부라는 사실을 받아들일지 두 작품의 선택을 대조한다.",
+    "sourceEvidence": {
+      "url": "https://news.disney.com/disney-pixar-soul-cast",
+      "label": "Disney 공식 감독·제작진 인터뷰",
+      "anchor": "54,65–74행: 조의 목표와 22, 단일 목표보다 삶 자체가 소중함을 깨달음."
+    },
+    "targetEvidence": {
+      "url": "https://www.sonyclassics.com/film/whiplash",
+      "label": "Sony Pictures Classics 공식 작품 소개",
+      "anchor": "41–42행: 앤드루 발탁, 완벽에 대한 집착과 정신적 한계."
+    },
+    "id": "a35bd33e1614fc205bef"
+  },
+  {
+    "seedIndex": 315,
+    "source": "FILM|2016|치하야후루 상편",
+    "sourceId": "tmdb:movie:407936",
+    "sourceCreator": "코이즈미 노리히로",
+    "target": "MANGA|2000|NANA",
+    "targetId": "anilist:30028",
+    "targetCreator": "야자와 아이",
+    "mode": "deep",
+    "reason": "치하야는 고등학교에서 어린 시절 함께 카루타를 했던 타이치와 다시 만나 전국대회를 향해 동아리를 만든다. 오사키 나나는 도쿄에서 예전 밴드의 기타리스트와 드러머를 다시 불러 모으고, 렌을 대신할 새 베이시스트를 만나 블랙 스톤즈를 재결성한다. 오래된 개인적 관계의 재회가 조직을 만드는 계기가 되고 그 조직이 각자의 열망을 공동 프로젝트로 바꾸는 구조가 닮았지만, 학교의 경기 팀은 정해진 대회에 도전하고 음악 밴드는 도시에서 자신들의 음악 경력을 재건해야 한다.",
+    "sourceEvidence": {
+      "url": "https://jfdb.jp/en/title/6075",
+      "label": "UNIJAPAN 2016년 상편 영화 공식 작품 자료",
+      "anchor": "129행: 치하야와 타이치 재회, 경쟁 카루타 동아리 결성 및 전국대회 목표."
+    },
+    "targetEvidence": {
+      "url": "https://www.viz.com/manga-books/manga/nana-volume-3/product/723",
+      "label": "VIZ 원작 만화 3권 소개",
+      "anchor": "46행: 오사키 나나의 도쿄에서 전 밴드원 합류와 렌을 대신하는 베이시스트, Black Stones 재결성."
+    },
+    "id": "d9dfe0ea19cf41be8b79"
+  },
+  {
+    "seedIndex": 396,
+    "source": "BOOK|2004|Mistress to Her Husband",
+    "sourceId": "openlibrary:/works/OL3759016W",
+    "sourceCreator": "Penny Jordan",
+    "target": "BOOK|1989|남아 있는 나날",
+    "targetId": "openlibrary:/works/OL59048W",
+    "targetCreator": "가즈오 이시구로",
+    "mode": "idea",
+    "reason": "케이트는 전남편 션이 직장의 새 경영자가 된 것을 알고 사직하려 하지만 션은 퇴직 통보 기간을 채울 것을 요구한다. 집사 스티븐스는 동료 미스 켄턴과 감정이 오갔어도 직업의 경계를 넘지 않고 뒤늦게 그녀를 만나러 간다. 일터의 권력으로 관계를 유지하려는 경우와 직업적 원칙으로 감정을 막는 경우는 친밀함이 직업적 의무를 이용하거나 희생시키면 누구의 자유와 행복이 줄어드는지를 묻게 한다.",
+    "sourceEvidence": {
+      "url": "https://harlequin.com/products/mistress-to-her-husband",
+      "label": "Harlequin 원작 소개",
+      "anchor": "150–153행: 재회와 사직 거부, 전남편의 계약상 퇴직 기간 강제."
+    },
+    "targetEvidence": {
+      "url": "https://thebookerprizes.com/the-booker-library/features/reading-guide-the-remains-of-the-day-by-kazuo-ishiguro",
+      "label": "Booker Prize 원작 독서 가이드",
+      "anchor": "96–100행: 직업의 경계를 넘지 않는 두 인물과 훗날의 재회."
+    },
+    "id": "e75c41c2eea44abef320"
+  },
+  {
+    "seedIndex": 207,
+    "source": "ANIME|2020|극장판 도라에몽: 진구의 신공룡",
+    "sourceId": "tmdb:movie:682153",
+    "sourceCreator": "이마이 카즈아키",
+    "target": "BOOK|1818|프랑켄슈타인",
+    "targetId": "openlibrary:/works/OL26860869W",
+    "targetCreator": "메리 셸리",
+    "mode": "idea",
+    "reason": "노비타는 자신이 부화시켜 애지중지 기른 쌍둥이 공룡이 현대에서는 살기 힘들다는 것을 깨닫고 6,600만 년 전의 본래 시대로 돌려보내기로 결심한다. 빅터는 인공 생명 창조에 성공하지만 살아 움직이는 피조물의 모습에 공포를 느끼고 방을 뛰쳐나간다. 생명을 있게 한 사람이 그 생명의 필요와 미래까지 책임질지, 기대와 다른 결과라는 이유로 버릴지를 두 인물의 정반대 행동이 묻는다.",
+    "sourceEvidence": {
+      "url": "https://doraeiga.com/2020/story/",
+      "label": "극장판 도라에몽 2020 공식 줄거리",
+      "anchor": "9–11행: 화석을 알로 복원해 부화한 쌍둥이를 기르고 본래 시대에 돌려보내기로 함."
+    },
+    "targetEvidence": {
+      "url": "https://www.gutenberg.org/files/41445/41445-h/41445-h.htm",
+      "label": "Project Gutenberg 1818년 원작",
+      "anchor": "제1권 제4장: 피조물에 생명이 들어오자 공포를 느끼고 방을 떠남."
+    },
+    "id": "795a4282f94015a66049"
+  },
+  {
+    "seedIndex": 449,
+    "source": "TV|2019|더 폴리티션",
+    "sourceId": "wikidata:Q47814191",
+    "sourceCreator": "라이언 머피·브래드 팰척·이언 브레넌",
+    "target": "BOOK|1948|인간 실격",
+    "targetId": "googlebooks:8DW4EAAAQBAJ",
+    "targetCreator": "다자이 오사무",
+    "mode": "idea",
+    "reason": "페이턴은 학생회장 경쟁에 매력적인 후보가 나타나자 자신이 더 진실해 보이도록 러닝메이트를 찾는다. 오바 요조는 다른 인간을 이해하지 못한다는 소외감을 들키지 않으려고 학교에서 익살꾼을 자처한다. 타인에게 보여 주고 싶은 이미지를 전략적으로 만들 때, 한쪽은 권력을 얻기 위해 평판을 관리하고 다른 쪽은 관계에서 거부당하지 않기 위해 자신을 숨긴다. 인정받는 연기와 실제 정체성의 충돌이 어디까지 정당한지 묻는다.",
+    "sourceEvidence": {
+      "url": "https://www.netflix.com/kr-en/title/80241248",
+      "label": "Netflix 시즌 1 공식 엡소드 1 소개",
+      "anchor": "93–95행: 진정성 있어 보이는 러닝메이트를 물색하는 페이턴."
+    },
+    "targetEvidence": {
+      "url": "https://www.ndbooks.com/book/no-longer-human/",
+      "label": "New Directions 원작 소개",
+      "anchor": "38행: 소외를 가리기 위해 학창 시절 익살꾼이 된 요조."
+    },
+    "id": "15a50631e4cd171e7da7"
+  },
+  {
+    "seedIndex": 274,
+    "source": "MANGA|1989|공각기동대 (만화)",
+    "sourceId": "wikipedia:71932",
+    "sourceCreator": "시로 마사무네",
+    "target": "FILM|1982|블레이드 러너",
+    "targetId": "tmdb:movie:78",
+    "targetCreator": "리들리 스콧",
+    "mode": "deep",
+    "reason": "쿠사나기는 인간과 기계의 접점을 악용해 사람을 마음대로 재프로그래밍하는 인형사를 추적합니다. 데커드는 레이첼의 기억이 인위적으로 주입됐음을 확인하지만 그녀를 쫓지 않겠다고 약속합니다. 정신을 기술로 조작할 수 있을 때 인간을 판별하는 기준이 흔들리는 구조는 같지만, 전자는 범죄 수사가 의식의 본질을 묻는 계기가 되고 후자는 추적자와 추적 대상 사이의 개인적 선택으로 이어집니다.",
+    "sourceEvidence": {
+      "url": "https://kodansha.us/series/the-ghost-in-the-shell/volume-1/",
+      "label": "Kodansha 1989 원작 만화",
+      "anchor": "Description: Puppet Master reprograms people via human-machine interface; questions sentience"
+    },
+    "targetEvidence": {
+      "url": "https://catalog.afi.com/Film/68260-blade-runner",
+      "label": "AFI 1982 영화",
+      "anchor": "Synopsis: Tyrell implants memories; Deckard promises not to pursue Rachael"
+    },
+    "id": "3d3dbeefa57f9dfe6ba2"
+  },
+  {
+    "seedIndex": 176,
+    "source": "BOOK|2020|개미지옥에 빠진 크리에이터를 위한 회사생활 안내서",
+    "sourceId": "googlebooks:XuAGEAAAQBAJ",
+    "sourceCreator": "폴 우즈",
+    "target": "ANIME|2014|핑퐁",
+    "targetId": "catalog:anime:핑퐁:2014",
+    "targetCreator": "유아사 마사아키",
+    "mode": "idea",
+    "reason": "폴 우즈는 긴 노동시간, 혼란스러운 작업 과정, 자의식 강한 동료를 창작의 대가로 당연시하는 문화를 비판하고 팀의 건강한 업무 방식을 제안한다. 스마일은 고이즈미의 혹독한 훈련에 진저리를 내고 빠져나오며, 코치의 도발에 몰리면서 냉혹한 경기 태도가 드러난다. 능력을 끌어올린다는 명분이 당사자의 행복과 자율성을 해쳐도 정당한가, 과정이 결과물의 가치와 별개인지 묻는다.",
+    "sourceEvidence": {
+      "url": "https://www.laurenceking.com/products/how-to-do-great-work-without-being-an-asshole",
+      "label": "Laurence King 출판사 원작 소개",
+      "anchor": "136–140행: 창작계의 장시간 노동, 독성 문화 비판 및 건강한 협업 대안."
+    },
+    "targetEvidence": {
+      "url": "https://www.pingpong-anime.tv/img/bddvd/viewer/list/making/pingpong_making-book.pdf#page=10",
+      "label": "애니메이션 공식 완전판 제작자료",
+      "anchor": "153행: 고이즈미의 훈련을 피해 달아난 스마일과 도발에 바뀌는 냉혹한 모습."
+    },
+    "id": "8a044eb2f75799a4986f"
+  },
+  {
+    "seedIndex": 185,
+    "source": "FILM|2020|아마 늦은 여름이었을거야",
+    "sourceId": "tmdb:movie:416320",
+    "sourceCreator": "김소형",
+    "target": "FILM|2021|드라이브 마이 카",
+    "targetId": "tmdb:movie:758866",
+    "targetCreator": "하마구치 류스케",
+    "mode": "idea",
+    "reason": "정연과 안은 한국과 일본의 상대 언어를 일부 이해하지만 뜻하지 않은 가족 관계 때문에 알아들어도 못 들은 척하며 거리를 둔다. 가후쿠는 히로시마에서 여러 언어를 사용하는 연극 《바냐 아저씨》를 연출하고, 같은 자동차에 탄 미사키와도 처음엔 꼭 필요한 말만 나누다 차츰 서로를 이해한다. 하나의 언어로 정확히 말하는 것과 상대의 말을 들으려는 태도 중 어떤 것이 실제 공동의 관계를 형성하는지 비교한다.",
+    "sourceEvidence": {
+      "url": "https://cine21.com/news/view?mag_id=95813",
+      "label": "김소형 감독 직접 인터뷰",
+      "anchor": "47–52행: 한일 합작, 불완전한 언어 능력, 알아들어도 못 들은 척하는 연출."
+    },
+    "targetEvidence": {
+      "url": "https://www.criterion.com/current/posts/7872-drive-my-car-grace-notes",
+      "label": "Criterion 정식 배급판 해설",
+      "anchor": "26–34행: 다언어 공연, 미사키와 처음 형식적으로 대화하고 차츰 이해한다."
+    },
+    "id": "1485729b87bc47fa0080"
+  },
+  {
+    "seedIndex": 213,
+    "source": "ANIME|1998|마스터 키튼",
+    "sourceId": "tmdb:tv:34674",
+    "sourceCreator": "우라사와 나오키 · 가쓰시카 호쿠세이 (원작)",
+    "target": "FILM|2000|메멘토",
+    "targetId": "tmdb:movie:77",
+    "targetCreator": "크리스토퍼 놀런",
+    "mode": "idea",
+    "reason": "키튼은 열차에서 만난 여인이 보헤미아 출신 귀족이라는 설명을 듣지만, 그녀가 준 귀걸이가 가짜이고 고향의 노래가 작센 민요라는 단서와 주장을 대조한다. 레너드는 새로운 기억을 형성할 수 없어 사진과 기록을 사실로 믿지만, 테디에게 그 기록 자체가 잘못될 수 있다는 지적을 받는다. 조사자는 자신이 신뢰하는 자료와 기억에 어떤 검증 책임을 져야 하는지, 외부 단서로 상대의 주장을 점검하는 경우와 자기 기록을 확신하는 경우를 대비한다.",
+    "sourceEvidence": {
+      "url": "https://www.video.unext.jp/title/SID0002871/c_txt=b?adid=XXX&cid=D33365&rid=SID0002871",
+      "label": "U-NEXT 1998년판 공식 방영 9화 안내",
+      "anchor": "94행: 여인의 보헤미아 귀족 주장과 가짜 귀걸이·작센 민요의 불일치."
+    },
+    "targetEvidence": {
+      "url": "https://freshairarchive.org/segments/christopher-nolan",
+      "label": "크리스토퍼 놀런 감독 인터뷰·영화 대사",
+      "anchor": "194–203,235–262행: 사진과 기록을 사용하는 레너드, 테디의 경고, 사실과 기억에 대한 레너드의 주장."
+    },
+    "id": "f23c363d5542793f9cf6"
+  },
+  {
+    "seedIndex": 454,
+    "source": "FILM|2014|현기증 (2014년 영화)",
+    "sourceId": "wikipedia:1187820",
+    "sourceCreator": "이돈구",
+    "target": "BOOK|1866|죄와 벌",
+    "targetId": "openlibrary:/works/OL45018229W",
+    "targetCreator": "표도르 도스토옙스키",
+    "mode": "idea",
+    "reason": "순임은 자신의 실수로 손주가 사망하자 죄책감과 공포에 눌려 잘못을 침묵하고 가족의 고통은 더 커진다. 라스콜니코프는 전당포 노파를 살해한 뒤 소냐에게 범행과 나폴레옹처럼 될 수 있다고 믿었던 동기를 고백한다. 가까운 사람을 보호한다는 명목으로 숨겨야 할 진실이 있는지, 고통을 가져오더라도 책임을 함께 직면해야 하는지 두 인물의 상반된 선택이 묻는다.",
+    "sourceEvidence": {
+      "url": "https://www.koreafilm.or.kr/movie/PM_006834",
+      "label": "한국영상자료원 2014년 영화 소개",
+      "anchor": "48행: 사고의 원인인 순임의 죄책감과 침묵, 가족의 고통."
+    },
+    "targetEvidence": {
+      "url": "https://www.gutenberg.org/files/2554/2554-h/2554-h.htm",
+      "label": "Project Gutenberg 원작 번역",
+      "anchor": "제5부 4장 5723–5729행: 소냐에게 살해 사실과 나폴레옹 논리를 고백."
+    },
+    "id": "b96ef20271cb75e6577c"
+  },
+  {
+    "seedIndex": 495,
+    "source": "MANGA|2008|바쿠만",
+    "sourceId": "catalog:manga:바쿠만:series",
+    "sourceCreator": "오바 츠구미 · 오바타 타케시",
+    "target": "FILM|2014|위플래쉬",
+    "targetId": "tmdb:movie:244786",
+    "targetCreator": "데이미언 셔젤",
+    "mode": "idea",
+    "reason": "무토 아시로기 팀은 미우라 편집자가 자신들에게 어울리지 않는 개그 만화를 만들도록 요구할 때 편집자의 판단과 자신들이 믿는 작품 사이에서 갈등한다. 앤드루는 플레처가 최고 합주단에 발탁해 준 뒤 가혹한 지도 속에서도 완벽을 좇다가 집착으로 나아간다. 전문가의 평가와 지도를 받아들이는 것이 성장에 필요하더라도, 창작자가 자신의 표현 방식과 건강을 포기해야 하는가를 두 작품이 묻는다.",
+    "sourceEvidence": {
+      "url": "https://www.viz.com/blog/posts/manga-10-things-we-ve-learned-from-bakuman-611",
+      "label": "VIZ 원작 만화 해설",
+      "anchor": "42–47,58–63행: 미우라의 개그 만화 요구와 편집자에게 맞서 신념을 지키는 선택."
+    },
+    "targetEvidence": {
+      "url": "https://www.sonyclassics.com/film/whiplash",
+      "label": "Sony Pictures Classics 공식 소개",
+      "anchor": "41–42행: 플레처의 발탁과 가혹한 지도, 앤드루의 완벽주의가 집착으로 변함."
+    },
+    "id": "aae0af7c30b6cd200927"
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "profile": "AA-01-B",
+    "id": "proposal:8617e25fcd6e18c9086a",
+    "source": "BOOK|1948|인간 실격",
+    "target": "FILM|2016|문라이트",
+    "sourceId": "googlebooks:8DW4EAAAQBAJ",
+    "targetId": "tmdb:movie:376867",
+    "sourceCreator": "다자이 오사무",
+    "targetCreator": "배리 젱킨스",
+    "mode": "mood",
+    "reason": "《인간 실격》의 오바 요조는 학교에서 익살꾼을 자처하며 타인과 어울리지 못하는 자신을 숨긴다. 《문라이트》의 성인 샤이론은 근육과 금니, ‘블랙’이라는 이름으로 속마음을 감추다가 마이애미의 식당에서 옛 친구 케빈과 재회한다. 웃음을 만드는 가면과 강인해 보이는 가면은 다르지만, 두 사람의 겉모습 너머로 전해지는 외로움이 닮았다.",
+    "citations": [
+      {
+        "edition": "BOOK|1948|인간 실격",
+        "source": "https://www.ndbooks.com/book/no-longer-human/",
+        "label": "New Directions 출판사 원작 소개",
+        "anchor": "본문 38–40행: 요조가 학교에서 익살꾼 역할을 해 소외감을 숨긴다.",
+        "facet": "mood",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2016|문라이트",
+        "source": "https://kfd.kinepolis.be/wp-content/uploads/2016/12/MOONLIGHT_pressnotes_FINAL_web.pdf#page=7",
+        "label": "2016년 영화 공식 프레스노트",
+        "anchor": "인쇄 p.7: 성인 Black이 감정을 표현하기 어려워하고 식당에서 Kevin과 재회; p.10: 배우 Trevante Rhodes가 근육·장식 금니를 감정의 갑옷에 비유.",
+        "facet": "mood",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "profile": "AA-01-C",
+    "id": "proposal:e6efeb6ae04331358556",
+    "source": "BOOK|2005|나를 보내지 마",
+    "target": "BOOK|1985|시녀 이야기",
+    "sourceId": "googlebooks:CAFDEAAAQBAJ",
+    "targetId": "openlibrary:/works/OL675783W",
+    "sourceCreator": "가즈오 이시구로",
+    "targetCreator": "마거릿 애트우드",
+    "mode": "idea",
+    "reason": "《나를 보내지 마》에서 캐시와 토미는 장기 기증을 미룰 수 있는지 마담과 미스 에밀리에게 묻지만 연기는 허락되지 않는다. 《시녀 이야기》의 오프레드는 출산율 회복을 이유로 강제된 생식의 역할을 거부하면 처형된다. 질병을 치료하거나 인구를 유지한다는 사회의 명분이 개인에게 자신의 몸과 남은 시간을 결정할 권리까지 빼앗을 수 있는지 묻게 하는 두 소설이다.",
+    "citations": [
+      {
+        "edition": "BOOK|2005|나를 보내지 마",
+        "source": "https://www.penguinrandomhouse.com/books/85609/never-let-me-go-by-kazuo-ishiguro/readers-guide/",
+        "label": "Penguin Random House 원작 소설 독서 가이드",
+        "anchor": "문항 8–9: 캐시·토미의 기증 연기 요청과 불가 통보; 13: 질병 치료를 위한 복제 인간의 장기 적출.",
+        "facet": "idea",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1985|시녀 이야기",
+        "source": "https://www.penguin.co.uk/books/354755/the-handmaids-tale-by-atwood-margaret/9780099511663",
+        "label": "Penguin 원작 소설 소개",
+        "anchor": "본문 31–32행: 오프레드에게 부과된 국가의 출산 의무와 거절 시 처형 위협.",
+        "facet": "idea",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "profile": "AA-02-A",
+    "id": "proposal:ded5566e697cd617f064",
+    "source": "FILM|2018|어느 가족",
+    "target": "TV|2021|오징어 게임",
+    "sourceId": "tmdb:movie:505192",
+    "targetId": "tmdb:tv:93405",
+    "sourceCreator": "고레에다 히로카즈",
+    "targetCreator": "황동혁",
+    "mode": "idea",
+    "reason": "《어느 가족》에서 오사무 가족은 좀도둑질로 겨우 생계를 유지하면서도 추위에 떠는 어린 여자아이를 받아들인다. 《오징어 게임》 시즌 1에서 임금을 여섯 달이나 받지 못한 이주노동자 알리는 구슬치기에서 동료 상우가 구슬 대신 돌을 넣은 주머니를 건네는 바람에 탈락한다. 경제적 궁핍 속에서도 서로 돌보는 쪽을 택하는 사람들과 생존을 위해 어렵게 만든 신뢰를 깨뜨리는 사람들을 나란히 놓으면, 빈곤이 연대의 가능성을 어디까지 제한하는지 생각하게 한다.",
+    "citations": [
+      {
+        "edition": "FILM|2018|어느 가족",
+        "source": "https://www.fujitv.com/movie/shoplifters/",
+        "label": "후지 TV 제작 영화 공식 소개",
+        "anchor": "Story, 60행: 절도에 의존하는 생계 및 추위에 떨던 아이를 돌보기로 한 부부.",
+        "facet": "idea",
+        "kind": "observed"
+      },
+      {
+        "edition": "TV|2021|오징어 게임",
+        "source": "https://www.netflix.com/tudum/articles/squid-game-ali-abdul-actor-anupam-tripathi-interview",
+        "label": "Netflix Tudum 알리 역 배우 인터뷰",
+        "anchor": "본문 34–42행: 밀린 6개월치 임금과 구슬 게임에서 상우가 알리의 주머니를 돌로 바꾼 배신.",
+        "facet": "idea",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "profile": "AA-02-B",
+    "id": "proposal:aed49c2be31eb8a2f1fb",
+    "source": "FILM|1972|대부",
+    "target": "BOOK|1866|죄와 벌",
+    "sourceId": "tmdb:movie:238",
+    "targetId": "openlibrary:/works/OL45018229W",
+    "sourceCreator": "프랜시스 포드 코폴라",
+    "targetCreator": "표도르 도스토옙스키",
+    "mode": "idea",
+    "reason": "《대부》에서 마이클은 형 소니를 죽음으로 몰고 간 매형 카를로의 죽음에 관여하고도 아내 케이에게 그 사실을 부인한다. 문이 닫히면서 케이는 남편의 세계에서 배제된다. 《죄와 벌》의 라스콜니코프는 전당포 주인을 죽인 뒤 소냐에게 범행을 고백하며 자신이 나폴레옹처럼 될 수 있다고 믿었음을 털어놓는다. 자신이 정한 목적을 위해 저지른 살인 앞에서 가까운 사람에게 진실을 감추는 선택과 드러내는 선택이 관계와 책임을 어떻게 바꾸는가를 대비한다.",
+    "citations": [
+      {
+        "edition": "FILM|1972|대부",
+        "source": "https://catalog.afi.com/Film/54023-THE-GODFATHER?cxt=topsearches",
+        "label": "AFI 1972년 영화 상세 기록",
+        "anchor": "History, 108행: Michael의 명령으로 Carlo가 살해됨; Synopsis 마지막 장면 및 Kay에게 닫힌 문.",
+        "facet": "idea",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|1972|대부",
+        "source": "https://www.northcountrypublicradio.org/news/npr/502250244/to-make-the-godfather-his-way-francis-ford-coppola-waged-a-studio-battle",
+        "label": "NPR Fresh Air 코폴라 감독 직접 인터뷰",
+        "anchor": "최종 장면 대담: Kay가 Carlo의 죽음에 관한 진실을 묻고 Michael이 답하는 장면, 문이 닫히는 결말.",
+        "facet": "idea",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1866|죄와 벌",
+        "source": "https://www.gutenberg.org/files/2554/2554-h/2554-h.htm",
+        "label": "Project Gutenberg 원작 소설 원문(Constance Garnett 영어 번역)",
+        "anchor": "제5부 제4장, 5717–5729행: Raskolnikov가 Sonia에게 전당포 노파를 살해한 사실과 나폴레옹이 되고 싶었다는 이유를 고백.",
+        "facet": "idea",
+        "kind": "observed"
+      }
+    ]
+  }
+]

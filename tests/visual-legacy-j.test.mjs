@@ -12,11 +12,15 @@ const frozen=r('frozen-manifest.json');
 const baseline=r('baseline-replay.json');
 const afterJ=r('final-replay.json');
 const kRows=fs.existsSync('quality/visual-replacement-k/queue.json')?new Set(JSON.parse(fs.readFileSync('quality/visual-replacement-k/queue.json')).flatMap(x=>x.rows.map(r=>r.row))):new Set();
+const lRows=fs.existsSync('quality/visual-replacement-l/queue.json')?JSON.parse(fs.readFileSync('quality/visual-replacement-l/queue.json')).flatMap(x=>x.rows):[];
+const lExact=old=>lRows.find(x=>x.source===old.source&&x.sourceId===old.sourceId&&x.oldTarget===old.target&&x.oldTargetId===old.targetId&&x.oldReason===old.reason);
 function assertKScopedDeck(items,idx){
  let i=0;for(const old of afterJ.visual.filter(z=>z.seedIndex===idx)){
   if(kRows.has(old.row)&&items.kHolds?.some(x=>x.row===old.row))continue;
+  const l=lExact(old);if(l&&items.lHolds?.some(x=>x.row===l.row))continue;
   const next=items[i++];assert.ok(next,'missing original slot '+old.row);
   if(kRows.has(old.row)&&next.modeEvidence?.replacementK?.row===old.row)continue;
+  if(l&&next.modeEvidence?.replacementL?.row===l.row)continue;
   assert.deepEqual([next.id,tuple(next)],[old.targetId,old.target]);
  }assert.equal(i,items.length);
 }
@@ -27,7 +31,7 @@ async function run(w,index,preview=true,sourceOverride=null){
  for(const mode of modes){
   const rr=await worker.fetch(new Request('https://fixture.test/api/recommendations',{method:'POST',headers:{'content-type':'application/json','x-taste-check':'1','cf-connecting-ip':'fixture-'+index},body:JSON.stringify({work,mode,scope:'featured',shown,previousReasons,modePreview:preview?'v130':undefined})}),{});
   assert.equal(rr.status,200);
-  const data=await rr.json(),items=data.items;items.kHolds=data.diagnostics?.visualHeldK||[];
+  const data=await rr.json(),items=data.items;items.kHolds=data.diagnostics?.visualHeldK||[];items.lHolds=data.diagnostics?.visualHeldL||[];
   if(mode!=='visual')for(const x of items){assert.ok(!x.modeEvidence?.legacyAudit);shown.push(x.title);previousReasons.push([x.title,x.reason]);}
   else return items;
  }
@@ -68,7 +72,9 @@ test('Exact factual copy corrections affect only checked VISUAL receipt, not str
     assert.ok(seed>=0);
     if(!evaluated.has(seed))evaluated.set(seed,await run(cases[seed],seed));
     const items=evaluated.get(seed),found=items.find(x=>x.id===targetId&&tuple(x)===target);
-    const originalRow=afterJ.visual.find(x=>x.seedIndex===seed&&x.targetId===targetId&&x.target===target)?.row;
+    const oldRow=afterJ.visual.find(x=>x.seedIndex===seed&&x.targetId===targetId&&x.target===target),originalRow=oldRow?.row;
+    const l=oldRow&&lExact(oldRow);
+    if(!found&&l){assert.ok(items.some(x=>x.modeEvidence?.replacementL?.row===l.row)||items.lHolds?.some(x=>x.row===l.row));assertKScopedDeck(items,seed);continue;}
     if(!found&&kRows.has(originalRow)){assert.ok(items.some(x=>x.modeEvidence?.replacementK?.row===originalRow)||items.kHolds?.some(x=>x.row===originalRow));assertKScopedDeck(items,seed);continue;}
     assert.ok(found,target);
     const expected=rules.reduce((t,r)=>t.replaceAll(r.old,r.replacement),original);

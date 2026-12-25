@@ -1,0 +1,404 @@
+[
+  {
+    "id": "dc237e08bf11cedeeacc",
+    "source": "MANGA|2006|바닷마을 다이어리",
+    "sourceId": "catalog:manga:바닷마을다이어리:series",
+    "sourceCreator": "요시다 아키미",
+    "mode": "visual",
+    "target": "ANIME|2007|초속 5센티미터",
+    "targetId": "anilist:1689",
+    "targetCreator": "신카이 마코토",
+    "reason": "〈바닷마을 다이어리〉: 왼편 건널목 신호기와 담장 위로 가지가 무성한 길의 가운데에 네 사람이 선다. 〈초속 5센티미터〉: 자동차 차체와 전봇대 사이에 두 아이의 뒷모습을 놓고 화면 위를 벚꽃으로 가득 채운다. 큰 도시 전경 대신 사람이 걸을 만큼 좁은 길을 봅니다. 가마쿠라의 네 자매는 건널목과 푸른 나뭇잎 사이에서 이쪽을 향하고, 신카이의 두 아이는 벚꽃 아래로 나란히 등을 보입니다.",
+    "sources": [
+      {
+        "edition": "MANGA|2006|바닷마을 다이어리",
+        "source": "https://flowers.shogakukan.co.jp/wp-content/uploads/2020/12/rensai__umimachidiary__keyart.jpg",
+        "label": "쇼가쿠칸 flowers · 원작 공식 일러스트",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2007|초속 5센티미터",
+        "source": "https://www.cwfilms.jp/products/assets_c/2018/09/5cm_sub01-thumb-880xauto-70.jpg",
+        "label": "코믹스 웨이브 필름 · 2007년작 공식 스틸 1",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "9b707c6768375957e1cd",
+    "source": "BOOK|2025|AI 돌봄 윤리",
+    "sourceId": "googlebooks:CV2WEQAAQBAJ",
+    "sourceCreator": "김준혁",
+    "mode": "idea",
+    "target": "MANGA|1982|바람계곡의 나우시카",
+    "targetId": "catalog:manga:바람계곡의나우시카:series",
+    "targetCreator": "미야자키 하야오",
+    "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈AI 돌봄 윤리〉 해석 단서: AI를 이용해 돌봄 노동의 부담을 줄이는 것과 돌봄받는 사람의 고유한 필요를 존중하는 일은 어떻게 함께 성립할까?\n〈바람계곡의 나우시카〉 해석 단서: 희소한 자원을 놓고 싸우는 인간의 생존과 인간이 아직 이해하지 못한 자연의 존속이 충돌할 때 어떤 선택이 가능한가?",
+    "sources": [
+      {
+        "edition": "BOOK|2025|AI 돌봄 윤리",
+        "source": "https://www.commbooks.com/도서/ai-돌봄-윤리/",
+        "label": "커뮤니케이션북스 공식 책소개·목차·발췌",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "MANGA|1982|바람계곡의 나우시카",
+        "source": "https://www.viz.com/manga-books/manga/nausicaa-of-the-valley-of-the-wind-volume-2-0/product/177",
+        "label": "공식 출판사·배급사·제작사 작품 안내",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "f32bc2e3f1e383a32dd3",
+    "source": "BOOK|2025|어스탐 경의 임사전언",
+    "sourceId": "googlebooks:R1CZEQAAQBAJ",
+    "sourceCreator": "이영도",
+    "mode": "story",
+    "target": "MANGA|1989|베르세르크",
+    "targetId": "catalog:manga:베르세르크:series",
+    "targetCreator": "미우라 켄타로",
+    "reason": "〈어스탐 경의 임사전언〉과 〈베르세르크〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "72202259177d08be11e5",
+    "source": "ANIME|2013|Mesu Saga: Persona",
+    "sourceId": "anilist:19103",
+    "sourceCreator": "LINDA",
+    "mode": "story",
+    "target": "FILM|2019|어스",
+    "targetId": "tmdb:movie:458723",
+    "targetCreator": "조던 필",
+    "reason": "〈Mesu Saga: Persona〉과 〈어스〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "340ddfcb431e44271a52",
+    "source": "BOOK|2015|보물섬 의 비밀",
+    "sourceId": "openlibrary:/works/OL43614034W",
+    "sourceCreator": "유우석 (글) · 주성희 (그림)",
+    "mode": "story",
+    "target": "FILM|1996|머펫의 보물섬",
+    "targetId": "tmdb:movie:10874",
+    "targetCreator": "브라이언 헨슨",
+    "reason": "《보물섬 의 비밀》은 보물선 소문 탓에 꽃섬에 외지인이 몰려오자 현민과 산호가 보물을 빼앗기지 않으려 모험에 뛰어드는 이야기다. 《머펫의 보물섬》에서 짐은 보물지도를 받고 항해에 나서지만 실버 일당이 지도와 짐을 빼앗는다. 보물을 발견할 가능성이 욕망을 불러일으켜 아이들을 위험한 대결에 휘말리게 한다.",
+    "sources": [
+      {
+        "edition": "BOOK|2015|보물섬 의 비밀",
+        "source": "https://www.aladin.co.kr/shop/wproduct.aspx?itemid=54441101",
+        "label": "창비 출판사 도서소개 · 알라딘 유통",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|1996|머펫의 보물섬",
+        "source": "https://d23.com/a-to-z/muppet-treasure-island-film/",
+        "label": "Disney D23 · 판본 자료",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "d613710103273e644e35",
+    "source": "BOOK|2025|메멘토 모리 (바이링궐 에디션)",
+    "sourceId": "googlebooks:kMxoEQAAQBAJ",
+    "sourceCreator": "남킹",
+    "mode": "mood",
+    "target": "FILM|2018|메멘토모리",
+    "targetId": "tmdb:movie:541025",
+    "targetCreator": "이철민",
+    "reason": "《메멘토 모리 (바이링궐 에디션)》은 폐허가 된 세계의 남극에서 기억을 잃은 아난다, 프라이스 다즈와 사피엔티아의 음모를 그린다. 《메멘토모리》(2018)의 여섯 인물은 연관성을 알 수 없는 채 한 지하 목욕탕에서 깨어나 생존 게임에 빠진다. 극단적으로 고립된 공간에서 자신과 주변 인물을 믿을 수 없는 긴장감이 닮았다.",
+    "sources": [
+      {
+        "edition": "BOOK|2025|메멘토 모리 (바이링궐 에디션)",
+        "source": "https://ebook-product.kyobobook.co.kr/dig/epd/sam/E000011308445",
+        "label": "e퍼플 제공 2025판 소개",
+        "facet": "mood",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2018|메멘토모리",
+        "source": "https://www.tving.com/contents/M000186736",
+        "label": "TVING 공식 작품 소개",
+        "facet": "mood",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "d08b699ff4cc8dc8144b",
+    "source": "MANGA|2021|블루 자이언트 슈프림",
+    "sourceId": "googlebooks:1TwpEAAAQBAJ",
+    "sourceCreator": "Shinichi ISHIZUKA",
+    "mode": "visual",
+    "target": "ANIME|1988|은하영웅전설",
+    "targetId": "tmdb:tv:27660",
+    "targetCreator": "이시구로 노보루",
+    "reason": "〈블루 자이언트 슈프림〉과 〈은하영웅전설〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "1d0111b6c1b7da87bccc",
+    "source": "FILM|2018|어느 가족",
+    "sourceId": "tmdb:movie:505192",
+    "sourceCreator": "고레에다 히로카즈",
+    "mode": "mood",
+    "target": "BOOK|1847|제인 에어",
+    "targetId": "catalog:book:제인에어:series",
+    "targetCreator": "샬럿 브론테",
+    "reason": "유리는 피붙이가 있는 집을 나와 따뜻한 밥을 얻고 제인은 친척 집에서 제일 추운 방으로 밀려난다.",
+    "sources": []
+  },
+  {
+    "id": "86a1452fe137f8e71a61",
+    "source": "BOOK|2005|실크로드를달려온신라왕족",
+    "sourceId": "googlebooks:AIpEAAAAMAAJ",
+    "sourceCreator": "정형진",
+    "mode": "deep",
+    "target": "MANGA|1954|불새",
+    "targetId": "catalog:manga:불새:series",
+    "targetCreator": "데즈카 오사무",
+    "reason": "왕릉에 함께 묻힌 물건에서 주인이 거쳐 왔을 먼 길을 거꾸로 짚는다. 왕조가 몇 번을 바꿔도 불새의 피를 원하는 사람의 소원은 달라지지 않는다.",
+    "sources": []
+  },
+  {
+    "id": "66752990265498896f5d",
+    "source": "MANGA|2011|Ghost in the shell. Stand alone complex",
+    "sourceId": "googlebooks:00bqygAACAAJ",
+    "sourceCreator": "Yu Kinutani",
+    "mode": "discovery",
+    "target": "ANIME|1995|공각기동대",
+    "targetId": "fallback:anime:ghost-in-the-shell",
+    "targetCreator": "오시이 마모루",
+    "reason": "연결 적합성은 미검증이에요. 기존 새롭게 발견할 구체적인 지점 출처 조사에서 찾은 비교용 단서입니다.\n〈Ghost in the shell. Stand alone complex〉 공안 9과는 개별 범죄를 조사하는 동시에 웃는 남자로 알려진 해커가 관련된 더 큰 사건을 추적한다.\n〈공각기동대〉 쿠사나기가 정체를 감춘 범죄자를 수사하다가 그 역시 자신에게 다가오려 했음을 알게 된다.",
+    "sources": [
+      {
+        "edition": "MANGA|2011|Ghost in the shell. Stand alone complex",
+        "source": "https://kodansha.us/series/ghost-in-the-shell-stand-alone-complex/volume-1/",
+        "label": "공식 출판사·배급사 작품 안내",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|1995|공각기동대",
+        "source": "https://productionig.com/contents/works_sp/16_/index.html",
+        "label": "Production I.G · 1995년 극장판",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "60b03f2df5b5cdd36d0b",
+    "source": "BOOK|2024|가을이 오면 떨어질 말들",
+    "sourceId": "googlebooks:_9KuEQAAQBAJ",
+    "sourceCreator": "민용준",
+    "mode": "discovery",
+    "target": "FILM|2019|타오르는 여인의 초상",
+    "targetId": "catalog:film:타오르는여인의초상:2019",
+    "targetCreator": "셀린 시아마",
+    "reason": "한때 입 밖에 못 낸 말들이 가을만 되면 계절처럼 돌아온다. 마리안느는 사랑하는 얼굴을 정확히 그릴수록 그 얼굴을 떠나보낼 날을 앞당긴다.",
+    "sources": []
+  },
+  {
+    "id": "43eb2d783de548e25224",
+    "source": "FILM|2022|너의 이름은. 피터",
+    "sourceId": "tmdb:movie:989328",
+    "sourceCreator": "Gerald B. Fillmore",
+    "mode": "visual",
+    "target": "FILM|2016|컨택트",
+    "targetId": "fallback:film:arrival",
+    "targetCreator": "드니 빌뇌브",
+    "reason": "〈너의 이름은. 피터〉과 〈컨택트〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "48d5b62f201eb2b7a177",
+    "source": "ANIME|1998|카우보이 비밥",
+    "sourceId": "catalog:anime:카우보이비밥:1998",
+    "sourceCreator": "와타나베 신이치로",
+    "mode": "mood",
+    "target": "ANIME|2021|오드 택시",
+    "targetId": "tmdb:tv:116727",
+    "targetCreator": "키노시타 바쿠",
+    "reason": "《카우보이 비밥》의 떠돌이 스파이크와 은퇴한 경찰 제트는 배를 개조한 비밥호로 우주 곳곳의 현상범을 추적한다. 《오드 택시》의 오도카와는 가족 없이 택시를 몰며 간호사, 대학생, 연예인 등 낯선 승객들의 대화로부터 실종 사건과 연결된다. 정착하지 못한 인물의 이동하는 일터가 기이한 사람들의 삶과 범죄를 만나는 통로가 되는 정서가 닮았다.",
+    "sources": [
+      {
+        "edition": "ANIME|1998|카우보이 비밥",
+        "source": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=41",
+        "label": "선라이즈 공식 1998년 작품 소개",
+        "facet": "mood",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2021|오드 택시",
+        "source": "https://www.pics.tokyo/news/2021/oddtaxi_0405/",
+        "label": "P.I.C.S. 공식 제작사 안내",
+        "facet": "mood",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "528444ee3e091e17d6b1",
+    "source": "BOOK|1879|인형의 집",
+    "sourceId": "catalog:book:인형의집:series",
+    "sourceCreator": "헨리크 입센",
+    "mode": "idea",
+    "target": "FILM|1998|트루먼 쇼",
+    "targetId": "tmdb:movie:37165",
+    "targetCreator": "피터 위어",
+    "reason": "《인형의 집》의 노라는 헬메르가 아내와 어머니라는 의무를 강조하자 자신에게도 스스로를 교육하고 판단할 의무가 있다고 맞선다. 《트루먼 쇼》의 트루먼은 아내와 이웃이 모두 배우인 거대한 세트의 비밀을 알아 간다. 자신에게 주어진 가족 역할과 안정적인 생활을 그대로 받아들이는 것과 스스로의 삶을 선택하는 자유 사이의 갈등을 다룬다.",
+    "sources": [
+      {
+        "edition": "BOOK|1879|인형의 집",
+        "source": "https://www.gutenberg.org/cache/epub/2542/pg2542-images.html",
+        "label": "Project Gutenberg 원문",
+        "facet": "idea",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|1998|트루먼 쇼",
+        "source": "https://www.paramount.com/movies/the-truman-show",
+        "label": "Paramount 작품 소개",
+        "facet": "idea",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "2900cb3363c4f32a2816",
+    "source": "ANIME|2013|공각기동대 ARISE",
+    "sourceId": "wikidata:Q13511909",
+    "sourceCreator": "키세 카즈치카",
+    "mode": "deep",
+    "target": "BOOK|1818|프랑켄슈타인",
+    "targetId": "catalog:book:프랑켄슈타인:series",
+    "targetCreator": "메리 셸리",
+    "reason": "빅터의 피조물과 의체를 지급받은 소령이 창조자에게 요구하는 건 스스로 곁에 둘 사람을 고를 권리다.",
+    "sources": []
+  },
+  {
+    "id": "1b450b28ee9ce54c1fc6",
+    "source": "BOOK|2013|Signaly",
+    "sourceId": "openlibrary:/works/OL19708718W",
+    "sourceCreator": "드미트리 비코프, 발레리아 자로바",
+    "mode": "deep",
+    "target": "FILM|2016|컨택트",
+    "targetId": "fallback:film:arrival",
+    "targetCreator": "드니 빌뇌브",
+    "reason": "《Signaly》의 무선통신 애호가 이고리는 잡음 사이로 정체 모를 목소리를 듣고 그것이 무엇을 뜻하는지 추적한다. 《컨택트》의 언어학자 루이즈 역시 처음 접하는 외계 존재들의 언어를 해석한다. 들려오는 신호가 정확히 누구의 무엇인지 확신할 수 없는 조건에서, 해석 자체가 사건을 여는 구조가 두 작품을 잇는다.",
+    "sources": [
+      {
+        "edition": "BOOK|2013|Signaly",
+        "source": "https://www.respublica.ru/uploads/pdfs/262188.pdf#page=4",
+        "label": "Eksmo 2013년판 실제 머리말·본문 공개 미리보기 ISBN 9785699685011",
+        "facet": "deep",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2016|컨택트",
+        "source": "https://www.denofgeek.com/movies/dp-bradford-young-on-bridging-the-mundane-and-the-spectacular-in-arrival/",
+        "label": "촬영감독 Bradford Young 직접 인터뷰",
+        "facet": "deep",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "34f35a990ebe4d8208e1",
+    "source": "BOOK|2024|퍼펙트 블루 (Perfect blue) 1",
+    "sourceId": "googlebooks:AvsXEQAAQBAJ",
+    "sourceCreator": "곡벽",
+    "mode": "visual",
+    "target": "GAME|2022|SIGNALIS",
+    "targetId": "static:game:SIGNALIS",
+    "targetCreator": "rose-engine",
+    "reason": "〈퍼펙트 블루 (Perfect blue) 1〉과 〈SIGNALIS〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "4b856caa990e96f23fd6",
+    "source": "TV|2018|마더",
+    "sourceId": "tmdb:tv:76092",
+    "sourceCreator": "김철규·윤현기",
+    "mode": "story",
+    "target": "FILM|2019|기생충",
+    "targetId": "fallback:film:parasite",
+    "targetCreator": "봉준호",
+    "reason": "선생님과 학생은 아이가 살던 집을 떠나는 길에서 엄마와 딸이 된다. 기택네는 네 식구가 모두 한집에 출근하려고 서로 남인 척한다.",
+    "sources": []
+  },
+  {
+    "id": "c7846841748b77439172",
+    "source": "MANGA|1999|나루토",
+    "sourceId": "catalog:manga:나루토:series",
+    "sourceCreator": "키시모토 마사시",
+    "mode": "visual",
+    "target": "FILM|2003|매트릭스 2: 리로디드",
+    "targetId": "tmdb:movie:604",
+    "targetCreator": "라나 워쇼스키·릴리 워쇼스키",
+    "reason": "〈나루토〉: 나루토를 앞쪽에는 크게, 가운데로 갈수록 작은 형상으로 거듭 그려 같은 얼굴들이 차지하는 공간의 깊이를 만든다. 〈매트릭스 2: 리로디드〉: 한 스미스가 무리로 늘어나는 장면에서 대역들의 얼굴을 휴고 위빙의 디지털 얼굴로 바꿨다. 나루토의 분신은 같은 모습을 크기별로 다시 그려 지면을 채운다. 스미스의 분신은 반대로 서로 다른 몸이 움직이게 두고 얼굴을 하나로 통일한다.",
+    "sources": [
+      {
+        "edition": "MANGA|1999|나루토",
+        "source": "https://www.store.japanime-art.jp/products/naruto-chapter-1-limited-reproduction-naruto-first-clone-technique",
+        "label": "2015 원작 1화 전시 복제판 실물 도판",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2003|매트릭스 2: 리로디드",
+        "source": "https://www.theguardian.com/science/2003/may/22/film",
+        "label": "존 게이타 시각효과 감독 인터뷰",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "18f1aafc2c9b6a121d38",
+    "source": "TV|1972|시간을 달리는 소녀 (드라마)",
+    "sourceId": "wikidata:Q24040912",
+    "sourceCreator": "加藤和哉",
+    "mode": "mood",
+    "target": "FILM|2000|화양연화",
+    "targetId": "fallback:film:in-the-mood",
+    "targetCreator": "왕가위",
+    "reason": "과학실에서 맡은 향기 하나가 어제와 똑같은 교실을 낯설게 만든다. 국수통이 오르내리던 계단에 같은 음악이 흐를 때마다 지나간 저녁이 하나씩 포개진다.",
+    "sources": []
+  },
+  {
+    "id": "fd7096df71ca49138a34",
+    "source": "ANIME|2008|강철의 라인배럴",
+    "sourceId": "tmdb:tv:36248",
+    "sourceCreator": "히다카 마사미츠",
+    "mode": "idea",
+    "target": "FILM|2008|시네도키, 뉴욕",
+    "targetId": "tmdb:movie:4960",
+    "targetCreator": "찰리 카우프먼",
+    "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈강철의 라인배럴〉 해석 단서: 정의를 추구하는 사람이 압도적 능력을 얻었을 때 그 힘을 어떻게 써야 하는지 결정할 권리는 자신에게만 있는가?\n〈시네도키, 뉴욕〉 해석 단서: 케이든은 죽음과 삶의 의미를 이해하려 무대 위에 삶을 재구성한다. 삶을 재현하는 예술이 실제로 살아갈 시간을 대신할 수 있을까?",
+    "sources": [
+      {
+        "edition": "ANIME|2008|강철의 라인배럴",
+        "source": "https://mail.gonzo.co.jp/wwwgonzocojp/works/kurogane/index.html",
+        "label": "공식 출판사·배급사 작품 안내",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "FILM|2008|시네도키, 뉴욕",
+        "source": "https://www.sonypictures.com/movies/synecdochenewyork",
+        "label": "Sony Pictures 작품 소개",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  }
+]

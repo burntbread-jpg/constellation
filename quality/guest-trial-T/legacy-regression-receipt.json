@@ -1,0 +1,24 @@
+{
+  "baseline": "bb8be4b908524f684820369187c7c135a41cb95b",
+  "candidateCode": "1703d2e5a2c3f47742db827902d03b75b80b6199",
+  "command": "pnpm exec playwright test --config=v129-browser.local.config.mjs tests/e2e/taste-constellation.spec.mjs --project=desktop-chromium --fully-parallel --grep 'poster orbit changes|Connection Mode opens a complete reviewed game'",
+  "tests": [
+    {
+      "id": "poster-0e9e6",
+      "S": "FAIL Expected visible 2, Received 0",
+      "T": "FAIL Expected visible 2, Received 0",
+      "interpretation": "common fixture recommendations have no posterUrl"
+    },
+    {
+      "id": "Connec-e3f78",
+      "S": "FAIL 30000ms timeout waiting SIGNALIS button",
+      "T": "FAIL 30000ms timeout waiting SIGNALIS button",
+      "interpretation": "common fixture recommendations do not include SIGNALIS"
+    }
+  ],
+  "logsSha256": {
+    "trial-S-legacy.log": "96cfc41e435f69910313cbe93c876eef057f8c1cafc647107fff5939a4a60f59",
+    "trial-T-legacy.log": "f32ef2e58f379bdee8097d9fffc6c20ce1c8ee503f196c91b07781b3515a68c0",
+    "trial-extra-storage.log": "b486073ccfea4077fee1ec66eeb6572cc750c4f33fd00af18595d0fa18558de9"
+  }
+}

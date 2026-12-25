@@ -1,0 +1,115 @@
+{
+  "uniqueIndependentCards": 98,
+  "samePairedContent": 52,
+  "changedPairedContent": 8,
+  "before": {
+    "partial": 24,
+    "fail": 26,
+    "unverified": 6,
+    "strict": 4
+  },
+  "after": {
+    "strict": 7,
+    "fail": 26,
+    "partial": 20,
+    "unverified": 7
+  },
+  "changedPairedSlotsBefore": {
+    "partial": 4,
+    "fail": 4
+  },
+  "changedPairedSlotsAfter": {
+    "strict": 3,
+    "fail": 4,
+    "unverified": 1
+  },
+  "newDisplayedEvidence": {
+    "strict": 28,
+    "partial": 2
+  },
+  "newDisplayedModeCounts": {
+    "deep": 6,
+    "story": 6,
+    "mood": 6,
+    "idea": 6,
+    "visual": 6
+  },
+  "actualEmptyBefore": 0,
+  "actualEmptyAfter": 0,
+  "ratingsHashes": {
+    "ratings-actual-blind-1.json": "e71eff80e90c27cee226dc790809ebfdb00860a4081ff807365e0be232766bb9",
+    "ratings-actual-blind-2.json": "b081e8744961449d96b229347497e1cc2b89a12b51d5920a15ecfd4866e15935",
+    "ratings-actual-blind-3.json": "0ce848e096b676e327096e3a7fd643f7ce31ccca76b32c66621e0521e16c30c7",
+    "ratings-actual-blind-4.json": "153681b94724cdce84da20ede6b8fc7ba43728b667c43c4794610c3841c5a3af",
+    "ratings-actual-blind-5.json": "1a13ac12ee301c3e077bbb76450662ed38febba316d32923af73fddb3ad4351e"
+  },
+  "newPartials": [
+    {
+      "id": "d613710103273e644e35",
+      "source": "BOOK|2025|메멘토 모리 (바이링궐 에디션)",
+      "sourceId": "googlebooks:kMxoEQAAQBAJ",
+      "sourceCreator": "남킹",
+      "mode": "mood",
+      "target": "FILM|2018|메멘토모리",
+      "targetId": "tmdb:movie:541025",
+      "targetCreator": "이철민",
+      "reason": "《메멘토 모리 (바이링궐 에디션)》은 폐허가 된 세계의 남극에서 기억을 잃은 아난다, 프라이스 다즈와 사피엔티아의 음모를 그린다. 《메멘토모리》(2018)의 여섯 인물은 연관성을 알 수 없는 채 한 지하 목욕탕에서 깨어나 생존 게임에 빠진다. 극단적으로 고립된 공간에서 자신과 주변 인물을 믿을 수 없는 긴장감이 닮았다.",
+      "sources": [
+        {
+          "edition": "BOOK|2025|메멘토 모리 (바이링궐 에디션)",
+          "source": "https://ebook-product.kyobobook.co.kr/dig/epd/sam/E000011308445",
+          "label": "e퍼플 제공 2025판 소개",
+          "facet": "mood",
+          "kind": "observed"
+        },
+        {
+          "edition": "FILM|2018|메멘토모리",
+          "source": "https://www.tving.com/contents/M000186736",
+          "label": "TVING 공식 작품 소개",
+          "facet": "mood",
+          "kind": "observed"
+        }
+      ],
+      "grade": "partial",
+      "checked": [
+        "https://ebook-product.kyobobook.co.kr/dig/epd/sam/E000011308445",
+        "https://www.tving.com/contents/M000186736",
+        "https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000011308445"
+      ],
+      "rationale": "교보 두 해당 ISBN 페이지를 열어 2025 남킹/e퍼플 정확 판본 확인, 검색 색인 원문은 남극·아난다의 기억상실·다즈·사피엔티아를 확인했으나 실제 열린 두 페이지는 서지정보만 제공하였다. TVING은 2018 영화의 지하 목욕탕·여섯 인물 생존 게임을 직접 확인. 양면 정서 연결은 유력하나 원문 직접 재확인 불완전."
+    },
+    {
+      "id": "c7846841748b77439172",
+      "source": "MANGA|1999|나루토",
+      "sourceId": "catalog:manga:나루토:series",
+      "sourceCreator": "키시모토 마사시",
+      "mode": "visual",
+      "target": "FILM|2003|매트릭스 2: 리로디드",
+      "targetId": "tmdb:movie:604",
+      "targetCreator": "라나 워쇼스키·릴리 워쇼스키",
+      "reason": "〈나루토〉: 나루토를 앞쪽에는 크게, 가운데로 갈수록 작은 형상으로 거듭 그려 같은 얼굴들이 차지하는 공간의 깊이를 만든다. 〈매트릭스 2: 리로디드〉: 한 스미스가 무리로 늘어나는 장면에서 대역들의 얼굴을 휴고 위빙의 디지털 얼굴로 바꿨다. 나루토의 분신은 같은 모습을 크기별로 다시 그려 지면을 채운다. 스미스의 분신은 반대로 서로 다른 몸이 움직이게 두고 얼굴을 하나로 통일한다.",
+      "sources": [
+        {
+          "edition": "MANGA|1999|나루토",
+          "source": "https://www.store.japanime-art.jp/products/naruto-chapter-1-limited-reproduction-naruto-first-clone-technique",
+          "label": "2015 원작 1화 전시 복제판 실물 도판",
+          "facet": "form",
+          "kind": "observed"
+        },
+        {
+          "edition": "FILM|2003|매트릭스 2: 리로디드",
+          "source": "https://www.theguardian.com/science/2003/may/22/film",
+          "label": "존 게이타 시각효과 감독 인터뷰",
+          "facet": "form",
+          "kind": "observed"
+        }
+      ],
+      "grade": "partial",
+      "checked": [
+        "https://www.store.japanime-art.jp/products/naruto-chapter-1-limited-reproduction-naruto-first-clone-technique",
+        "https://www.theguardian.com/science/2003/may/22/film"
+      ],
+      "rationale": "2015 전시 한정 복제물 판매 페이지에서 원작 나루토 1화 분신기술 도판임을 확인했으나 연결된 모든 사진은 열기 실패하여 크기·원근·공간 배치를 직접 보지 못했다. Guardian의 직접 VFX 제작자 인터뷰에서 리로디드의 대역 얼굴 디지털 변환 및 후반 완전 CG를 확인. 시각 비교의 절반만 검증."
+    }
+  ]
+}

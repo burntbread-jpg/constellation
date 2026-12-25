@@ -1,0 +1,1192 @@
+{
+  "totals": {
+    "profiles": 30,
+    "profilesWithChecked": 6,
+    "savedWorks": 120,
+    "pairedWorks": 12,
+    "checkedConnections": 7,
+    "modes": {
+      "story": 1,
+      "mood": 4,
+      "idea": 2
+    }
+  },
+  "profiles": [
+    {
+      "id": "AA-01-A",
+      "works": [
+        {
+          "id": "openlibrary:/works/OL2172356W",
+          "edition": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+          "creator": "필립 K. 딕"
+        },
+        {
+          "id": "tmdb:movie:78",
+          "edition": "FILM|1982|블레이드 러너",
+          "creator": "리들리 스콧"
+        },
+        {
+          "id": "catalog:anime:serialexperimentslain:1998",
+          "edition": "ANIME|1998|Serial Experiments Lain",
+          "creator": "나카무라 류타로"
+        },
+        {
+          "id": "catalog:anime:공각기동대:1995",
+          "edition": "ANIME|1995|공각기동대",
+          "creator": "오시이 마모루"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:3b964c6e256e0c2284be:[\"mood\",\"catalog:anime:공각기동대:1995\",\"openlibrary:/works/OL2172356W\"]",
+          "sourceId": "openlibrary:/works/OL2172356W",
+          "targetId": "catalog:anime:공각기동대:1995",
+          "sourceTitle": "안드로이드는 전기양의 꿈을 꾸는가?",
+          "targetTitle": "공각기동대",
+          "sourceEdition": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+          "targetEdition": "ANIME|1995|공각기동대",
+          "mode": "mood",
+          "reason": "《안드로이드는 전기양의 꿈을 꾸는가?》에서 인간과 구별하기 어려운 인조 인간을 찾아야 하는 데커드의 세계와 《공각기동대》에서 누군가 타인의 기억과 행동을 바꾸는 인형사의 존재를 추적하는 쿠사나기의 세계는, 눈앞의 사람과 그 기억조차 무엇을 증명하는지 확신할 수 없는 서늘한 긴장을 공유한다.",
+          "citations": [
+            {
+              "edition": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+              "source": "https://www.penguinrandomhouse.com/books/40617/do-androids-dream-of-electric-sheep-by-philip-k-dick/",
+              "label": "Penguin Random House 원작 소개",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "인간과 사실상 구별할 수 없는 안드로이드가 만들어지고 지구에서 금지되며 데커드가 추적한다."
+            },
+            {
+              "edition": "ANIME|1995|공각기동대",
+              "source": "https://productionig.com/contents/works_sp/16_/index.html",
+              "label": "Production I.G 1995년 극장판 소개",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "인형사가 뇌를 해킹해 인간의 기억과 행동을 제어하는 범죄에 쿠사나기가 접근한다."
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 1,
+        "displayedConnections": 1
+      }
+    },
+    {
+      "id": "AA-01-B",
+      "works": [
+        {
+          "id": "googlebooks:8DW4EAAAQBAJ",
+          "edition": "BOOK|1948|인간 실격",
+          "creator": "다자이 오사무"
+        },
+        {
+          "id": "tmdb:movie:376867",
+          "edition": "FILM|2016|문라이트",
+          "creator": "배리 젱킨스"
+        },
+        {
+          "id": "catalog:anime:모브사이코100:2016",
+          "edition": "ANIME|2016|모브 사이코 100",
+          "creator": "타치카와 유즈루"
+        },
+        {
+          "id": "catalog:anime:하이바네연맹:2002",
+          "edition": "ANIME|2002|하이바네 연맹",
+          "creator": "토코로 토모카즈"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    },
+    {
+      "id": "AA-01-C",
+      "works": [
+        {
+          "id": "googlebooks:CAFDEAAAQBAJ",
+          "edition": "BOOK|2005|나를 보내지 마",
+          "creator": "가즈오 이시구로"
+        },
+        {
+          "id": "openlibrary:/works/OL675783W",
+          "edition": "BOOK|1985|시녀 이야기",
+          "creator": "마거릿 애트우드"
+        },
+        {
+          "id": "catalog:anime:마법소녀마도카마기카:2011",
+          "edition": "ANIME|2011|마법소녀 마도카 마기카",
+          "creator": "신보 아키유키"
+        },
+        {
+          "id": "anilist:30025",
+          "edition": "MANGA|2001|강철의 연금술사",
+          "creator": "아라카와 히로무"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    },
+    {
+      "id": "AA-02-A",
+      "works": [
+        {
+          "id": "openlibrary:/works/OL17762217W",
+          "edition": "BOOK|2017|파친코",
+          "creator": "이민진"
+        },
+        {
+          "id": "tmdb:movie:505192",
+          "edition": "FILM|2018|어느 가족",
+          "creator": "고레에다 히로카즈"
+        },
+        {
+          "id": "tmdb:movie:254302",
+          "edition": "FILM|2015|하이-라이즈",
+          "creator": "벤 웨틀리"
+        },
+        {
+          "id": "tmdb:tv:93405",
+          "edition": "TV|2021|오징어 게임",
+          "creator": "황동혁"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    },
+    {
+      "id": "AA-02-B",
+      "works": [
+        {
+          "id": "tmdb:movie:238",
+          "edition": "FILM|1972|대부",
+          "creator": "프랜시스 포드 코폴라"
+        },
+        {
+          "id": "tmdb:movie:30018",
+          "edition": "FILM|2009|마더",
+          "creator": "봉준호"
+        },
+        {
+          "id": "tmdb:movie:290098",
+          "edition": "FILM|2016|아가씨",
+          "creator": "박찬욱"
+        },
+        {
+          "id": "openlibrary:/works/OL45018229W",
+          "edition": "BOOK|1866|죄와 벌",
+          "creator": "표도르 도스토옙스키"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    },
+    {
+      "id": "AA-02-C",
+      "works": [
+        {
+          "id": "tmdb:movie:11423",
+          "edition": "FILM|2003|살인의 추억",
+          "creator": "봉준호"
+        },
+        {
+          "id": "tmdb:movie:670",
+          "edition": "FILM|2003|올드보이",
+          "creator": "박찬욱"
+        },
+        {
+          "id": "tmdb:movie:77",
+          "edition": "FILM|2000|메멘토",
+          "creator": "크리스토퍼 놀런"
+        },
+        {
+          "id": "anilist:30003",
+          "edition": "MANGA|1999|20세기 소년",
+          "creator": "우라사와 나오키"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:fd439b25360b41ef16de:[\"mood\",\"tmdb:movie:670\",\"tmdb:movie:77\"]",
+          "sourceId": "tmdb:movie:670",
+          "targetId": "tmdb:movie:77",
+          "sourceTitle": "올드보이",
+          "targetTitle": "메멘토",
+          "sourceEdition": "FILM|2003|올드보이",
+          "targetEdition": "FILM|2000|메멘토",
+          "mode": "mood",
+          "reason": "《올드보이》에서 이유를 모른 채 15년을 갇혔다 풀려난 대수는 단 닷새에 과거를 다시 훑어야 한다. 《메멘토》의 레너드는 새로운 기억을 만들지 못해 메모·사진·문신에 매달려 복수의 단서를 되짚는다. 두 작품의 복수는 통쾌함보다, 자신이 믿어야 할 단서의 맥락을 장악하지 못하는 초조함과 의심을 먼저 불러온다.",
+          "citations": [
+            {
+              "edition": "FILM|2003|올드보이",
+              "source": "https://www.neonrated.com/film/oldboy",
+              "label": "NEON 박찬욱 원작 재개봉 소개",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "15년 동안 접촉 없이 감금된 오대수가 갑자기 풀려나며 닷새에 과거를 더듬으라는 조건."
+            },
+            {
+              "edition": "FILM|2000|메멘토",
+              "source": "https://tv.apple.com/us/movie/memento/umc.cmc.331ztpz088uyhmqcxvkh0d9uy",
+              "label": "Apple TV 정식 유통 작품 소개 (Samuel Goldwyn Films)",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "레너드는 새 기억을 남기지 못해 메모, 폴라로이드 사진, 문신에 의존하며 테디도 믿지 못한다."
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 1,
+        "displayedConnections": 1
+      }
+    },
+    {
+      "id": "AA-03-A",
+      "works": [
+        {
+          "id": "tmdb:movie:843",
+          "edition": "FILM|2000|화양연화",
+          "creator": "왕가위"
+        },
+        {
+          "id": "tmdb:movie:531428",
+          "edition": "FILM|2019|타오르는 여인의 초상",
+          "creator": "셀린 시아마"
+        },
+        {
+          "id": "tmdb:movie:666277",
+          "edition": "FILM|2023|패스트 라이브즈",
+          "creator": "셀린 송"
+        },
+        {
+          "id": "tmdb:movie:38",
+          "edition": "FILM|2004|이터널 선샤인",
+          "creator": "미셸 공드리"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    },
+    {
+      "id": "AA-03-B",
+      "works": [
+        {
+          "id": "googlebooks:8DW4EAAAQBAJ",
+          "edition": "BOOK|1948|인간 실격",
+          "creator": "다자이 오사무"
+        },
+        {
+          "id": "tmdb:movie:376867",
+          "edition": "FILM|2016|문라이트",
+          "creator": "배리 젱킨스"
+        },
+        {
+          "id": "tmdb:movie:153",
+          "edition": "FILM|2003|로스트 인 트랜슬레이션",
+          "creator": "소피아 코폴라"
+        },
+        {
+          "id": "anilist:34632",
+          "edition": "MANGA|2007|잘 자, 푼푼",
+          "creator": "아사노 이니오"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    },
+    {
+      "id": "AA-03-C",
+      "works": [
+        {
+          "id": "googlebooks:SFgmEAAAQBAJ",
+          "edition": "BOOK|2021|클라라와 태양",
+          "creator": "가즈오 이시구로"
+        },
+        {
+          "id": "googlebooks:CAFDEAAAQBAJ",
+          "edition": "BOOK|2005|나를 보내지 마",
+          "creator": "가즈오 이시구로"
+        },
+        {
+          "id": "tmdb:movie:78",
+          "edition": "FILM|1982|블레이드 러너",
+          "creator": "리들리 스콧"
+        },
+        {
+          "id": "static:game:SIGNALIS",
+          "edition": "GAME|2022|SIGNALIS",
+          "creator": "rose-engine"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    },
+    {
+      "id": "AA-04-A",
+      "works": [
+        {
+          "id": "tmdb:movie:426",
+          "edition": "FILM|1958|현기증",
+          "creator": "앨프리드 히치콕"
+        },
+        {
+          "id": "catalog:anime:퍼펙트블루:1997",
+          "edition": "ANIME|1997|퍼펙트 블루",
+          "creator": "콘 사토시"
+        },
+        {
+          "id": "tmdb:movie:1018",
+          "edition": "FILM|2001|멀홀랜드 드라이브",
+          "creator": "데이비드 린치"
+        },
+        {
+          "id": "tmdb:movie:531428",
+          "edition": "FILM|2019|타오르는 여인의 초상",
+          "creator": "셀린 시아마"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:08a7961e9d4a33623c39:[\"mood\",\"catalog:anime:퍼펙트블루:1997\",\"tmdb:movie:1018\"]",
+          "sourceId": "catalog:anime:퍼펙트블루:1997",
+          "targetId": "tmdb:movie:1018",
+          "sourceTitle": "퍼펙트 블루",
+          "targetTitle": "멀홀랜드 드라이브",
+          "sourceEdition": "ANIME|1997|퍼펙트 블루",
+          "targetEdition": "FILM|2001|멀홀랜드 드라이브",
+          "mode": "mood",
+          "reason": "《퍼펙트 블루》가 배우로 전향한 미마 앞에 사라졌어야 할 아이돌 시절의 또 다른 자신을 등장시킬 때, 《멀홀랜드 드라이브》가 배우를 꿈꾸는 베티에게 정체를 잃은 여인과 불길한 캐스팅 세계를 맞닥뜨리게 할 때처럼 꿈의 무대가 악몽의 공간으로 바뀐다. 스타가 되려는 욕망의 눈부심과 자신이 누구인지 흔들리는 섬뜩함이 함께 남는다.",
+          "citations": [
+            {
+              "edition": "ANIME|1997|퍼펙트 블루",
+              "source": "https://gkids.com/films/perfect-blue/",
+              "label": "GKIDS 공식 배급 소개",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "배우 역할이 미마의 현실과 섞이며 또 다른 아이돌 미마가 눈앞에 나타난다."
+            },
+            {
+              "edition": "FILM|2001|멀홀랜드 드라이브",
+              "source": "https://www.criterion.com/films/28050-mulholland-dr",
+              "label": "Criterion 공식 배급 소개",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "베티가 할리우드에 배우가 되려고 와서 기억을 잃은 여인의 정체를 찾고 감독은 캐스팅 문제로 위협받는 꿈과 공포의 LA."
+            }
+          ],
+          "status": "source-checked"
+        },
+        {
+          "id": "checked:825a7e42a119b79ca309:[\"idea\",\"catalog:anime:퍼펙트블루:1997\",\"tmdb:movie:1018\"]",
+          "sourceId": "tmdb:movie:1018",
+          "targetId": "catalog:anime:퍼펙트블루:1997",
+          "sourceTitle": "멀홀랜드 드라이브",
+          "targetTitle": "퍼펙트 블루",
+          "sourceEdition": "FILM|2001|멀홀랜드 드라이브",
+          "targetEdition": "ANIME|1997|퍼펙트 블루",
+          "mode": "idea",
+          "reason": "《멀홀랜드 드라이브》에서는 스타가 되고 싶은 베티가 기억을 잃은 여성의 정체를 조사하는 동안 감독의 배역 선정에도 이상한 압력이 나타난다. 《퍼펙트 블루》에서는 아이돌에서 배우로 전향한 미마가 팬의 거부와 직업적 변신 속에서 자신이 맡은 역할과 자신을 구별하기 어렵게 된다. 영화 산업이 만드는 이미지가 배우 자신의 정체성을 결정해도 되는가를 각기 욕망과 역할의 충돌로 묻는다.",
+          "citations": [
+            {
+              "edition": "FILM|2001|멀홀랜드 드라이브",
+              "source": "https://www.criterion.com/films/28050-mulholland-dr",
+              "label": "Criterion 2001년 영화 소개",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "베티가 스타가 되고자 LA에 오고 기억상실 여성의 정체를 찾는 한편 감독 애덤은 캐스팅에서 불길한 곤란을 겪는다."
+            },
+            {
+              "edition": "ANIME|1997|퍼펙트 블루",
+              "source": "https://gkids.com/films/perfect-blue/",
+              "label": "GKIDS 애니메이션 공식 배급 소개",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "미마가 아이돌에서 배우로 전향하고 팬의 반발과 배역을 둘러싼 자기 정체성의 혼란을 겪는다."
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 2,
+        "displayedConnections": 2
+      }
+    },
+    {
+      "id": "AA-04-B",
+      "works": [
+        {
+          "id": "tmdb:movie:843",
+          "edition": "FILM|2000|화양연화",
+          "creator": "왕가위"
+        },
+        {
+          "id": "tmdb:movie:18148",
+          "edition": "FILM|1953|동경 이야기",
+          "creator": "오즈 야스지로"
+        },
+        {
+          "id": "tmdb:movie:1398",
+          "edition": "FILM|1979|스토커",
+          "creator": "안드레이 타르콥스키"
+        },
+        {
+          "id": "catalog:anime:하이바네연맹:2002",
+          "edition": "ANIME|2002|하이바네 연맹",
+          "creator": "토코로 토모카즈"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    },
+    {
+      "id": "AA-04-C",
+      "works": [
+        {
+          "id": "tmdb:movie:38",
+          "edition": "FILM|2004|이터널 선샤인",
+          "creator": "미셸 공드리"
+        },
+        {
+          "id": "catalog:anime:파프리카:2006",
+          "edition": "ANIME|2006|파프리카",
+          "creator": "콘 사토시"
+        },
+        {
+          "id": "tmdb:movie:77",
+          "edition": "FILM|2000|메멘토",
+          "creator": "크리스토퍼 놀런"
+        },
+        {
+          "id": "tmdb:movie:14784",
+          "edition": "FILM|2006|더 폴",
+          "creator": "타셈 싱"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    },
+    {
+      "id": "AA-05-A",
+      "works": [
+        {
+          "id": "googlebooks:r1_PEAAAQBAJ",
+          "edition": "BOOK|1969|어둠의 왼손",
+          "creator": "어슐러 K. 르 귄"
+        },
+        {
+          "id": "tmdb:movie:329865",
+          "edition": "FILM|2016|컨택트",
+          "creator": "드니 빌뇌브"
+        },
+        {
+          "id": "tmdb:movie:62",
+          "edition": "FILM|1968|2001 스페이스 오디세이",
+          "creator": "스탠리 큐브릭"
+        },
+        {
+          "id": "tmdb:movie:1398",
+          "edition": "FILM|1979|스토커",
+          "creator": "안드레이 타르콥스키"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:8d1ad6f8c36011c4212a:[\"mood\",\"tmdb:movie:329865\",\"tmdb:movie:62\"]",
+          "sourceId": "tmdb:movie:62",
+          "targetId": "tmdb:movie:329865",
+          "sourceTitle": "2001 스페이스 오디세이",
+          "targetTitle": "컨택트",
+          "sourceEdition": "FILM|1968|2001 스페이스 오디세이",
+          "targetEdition": "FILM|2016|컨택트",
+          "mode": "mood",
+          "reason": "《2001 스페이스 오디세이》가 보먼을 인간의 지식이 닿지 않는 우주로 보내는 순간과 《컨택트》의 루이스가 어두운 우주선 안에서 빛 뒤에 반쯤 가려진 존재에 다가가는 순간은, 위협을 확신할 수 없는 대상 앞에서 자신의 크기가 작아지는 경외와 불안을 남긴다.",
+          "citations": [
+            {
+              "edition": "FILM|1968|2001 스페이스 오디세이",
+              "source": "https://app.powster.com/warnerbros/2001-a-space-odyssey/us/synopsis/",
+              "label": "Warner Bros 재개봉 공식 소개",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "보먼이 미지의 우주로 들어가며 선사시대에서 우주로 뛰어넘는 편집."
+            },
+            {
+              "edition": "FILM|2016|컨택트",
+              "source": "https://time.com/4677598/arrival-oscar-cinematography/",
+              "label": "감독 Denis Villeneuve·미술감독 Patrice Vermette 직접 인터뷰",
+              "facet": "mood",
+              "kind": "observed",
+              "anchor": "어두운 사원처럼 설계한 우주선 방, 눈부신 흰 스크린 뒤 반쯤 가려진 외계인, 공간의 압도감."
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 1,
+        "displayedConnections": 1
+      }
+    },
+    {
+      "id": "AA-05-B",
+      "works": [
+        {
+          "id": "googlebooks:SFgmEAAAQBAJ",
+          "edition": "BOOK|2021|클라라와 태양",
+          "creator": "가즈오 이시구로"
+        },
+        {
+          "id": "openlibrary:/works/OL2172356W",
+          "edition": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+          "creator": "필립 K. 딕"
+        },
+        {
+          "id": "tmdb:movie:78",
+          "edition": "FILM|1982|블레이드 러너",
+          "creator": "리들리 스콧"
+        },
+        {
+          "id": "anilist:30745",
+          "edition": "MANGA|2003|플루토",
+          "creator": "우라사와 나오키"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    },
+    {
+      "id": "AA-05-C",
+      "works": [
+        {
+          "id": "openlibrary:/works/OL45018229W",
+          "edition": "BOOK|1866|죄와 벌",
+          "creator": "표도르 도스토옙스키"
+        },
+        {
+          "id": "tmdb:movie:38",
+          "edition": "FILM|2004|이터널 선샤인",
+          "creator": "미셸 공드리"
+        },
+        {
+          "id": "tmdb:movie:426",
+          "edition": "FILM|1958|현기증",
+          "creator": "앨프리드 히치콕"
+        },
+        {
+          "id": "tmdb:movie:758866",
+          "edition": "FILM|2021|드라이브 마이 카",
+          "creator": "하마구치 류스케"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    },
+    {
+      "id": "AA-06-A",
+      "works": [
+        {
+          "id": "tmdb:movie:279",
+          "edition": "FILM|1984|아마데우스",
+          "creator": "밀로시 포르만"
+        },
+        {
+          "id": "tmdb:movie:244786",
+          "edition": "FILM|2014|위플래쉬",
+          "creator": "데이미언 셔젤"
+        },
+        {
+          "id": "anilist:30051",
+          "edition": "MANGA|1990|슬램덩크",
+          "creator": "이노우에 다케히코"
+        },
+        {
+          "id": "catalog:anime:건버스터:1988",
+          "edition": "ANIME|1988|건버스터",
+          "creator": "안노 히데아키"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    },
+    {
+      "id": "AA-06-B",
+      "works": [
+        {
+          "id": "anilist:30025",
+          "edition": "MANGA|2001|강철의 연금술사",
+          "creator": "아라카와 히로무"
+        },
+        {
+          "id": "catalog:anime:모브사이코100:2016",
+          "edition": "ANIME|2016|모브 사이코 100",
+          "creator": "타치카와 유즈루"
+        },
+        {
+          "id": "anilist:759",
+          "edition": "ANIME|2003|도쿄 갓파더즈",
+          "creator": "곤 사토시"
+        },
+        {
+          "id": "tmdb:movie:545611",
+          "edition": "FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+          "creator": "대니얼 콴·대니얼 샤이너트"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    },
+    {
+      "id": "AA-06-C",
+      "works": [
+        {
+          "id": "catalog:book:노인과바다:1952",
+          "edition": "BOOK|1952|노인과 바다",
+          "creator": "어니스트 헤밍웨이"
+        },
+        {
+          "id": "anilist:30656",
+          "edition": "MANGA|1998|배가본드",
+          "creator": "이노우에 다케히코"
+        },
+        {
+          "id": "anilist:30642",
+          "edition": "MANGA|2005|빈란드 사가",
+          "creator": "유키무라 마코토"
+        },
+        {
+          "id": "openlibrary:/works/OL59048W",
+          "edition": "BOOK|1989|남아 있는 나날",
+          "creator": "가즈오 이시구로"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:ba8e0e3e2495f255ed07:[\"story\",\"anilist:30642\",\"anilist:30656\"]",
+          "sourceId": "anilist:30656",
+          "targetId": "anilist:30642",
+          "sourceTitle": "배가본드",
+          "targetTitle": "빈란드 사가",
+          "sourceEdition": "MANGA|1998|배가본드",
+          "targetEdition": "MANGA|2005|빈란드 사가",
+          "mode": "story",
+          "reason": "〈배가본드〉의 다케조는 세키가하라 전투에서 패한 뒤 고향에서도 쫓겨나지만 승려와 어린 시절 친구의 도움으로 삶의 갈림길에 선다. 〈빈란드 사가〉에서 전사 토르핀은 농장에서 노예로 일하며 수확으로 자기 자유를 사려고 하지만 왕의 농장 탈취 계획이 이를 위협한다. 무력에 의지하던 청년이 전쟁 이후 다른 사람들과 연결된 삶의 길을 구하게 된다는 전개가 닮았다.",
+          "citations": [
+            {
+              "edition": "MANGA|1998|배가본드",
+              "source": "https://www.viz.com/manga-books/manga/vagabond-vizbig-edition-volume-1-0/product/1507",
+              "label": "VIZ 원작 만화 합본 1권 소개",
+              "facet": "story",
+              "kind": "observed",
+              "anchor": "패전한 다케조는 고향에서도 사냥당하는 신세가 되며 승려와 어린 시절 친구의 도움으로 삶의 방향을 찾음."
+            },
+            {
+              "edition": "MANGA|2005|빈란드 사가",
+              "source": "https://archive.kodansha.us/volume/vinland-saga-6/index.html",
+              "label": "Kodansha 원작 만화 합본 6권 소개",
+              "facet": "story",
+              "kind": "observed",
+              "anchor": "토르핀이 노예 노동의 수확으로 자기 자유를 사려 하는 가운데 크누트가 케틸 농장을 차지하려 하여 자유가 위협받음."
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 1,
+        "displayedConnections": 1
+      }
+    },
+    {
+      "id": "AA-07-A",
+      "works": [
+        {
+          "id": "openlibrary:/works/OL40873W",
+          "edition": "BOOK|2006|로드",
+          "creator": "코맥 매카시"
+        },
+        {
+          "id": "anilist:759",
+          "edition": "ANIME|2003|도쿄 갓파더즈",
+          "creator": "곤 사토시"
+        },
+        {
+          "id": "tmdb:movie:545611",
+          "edition": "FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+          "creator": "대니얼 콴·대니얼 샤이너트"
+        },
+        {
+          "id": "catalog:anime:하이바네연맹:2002",
+          "edition": "ANIME|2002|하이바네 연맹",
+          "creator": "토코로 토모카즈"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    },
+    {
+      "id": "AA-07-B",
+      "works": [
+        {
+          "id": "openlibrary:/works/OL17762217W",
+          "edition": "BOOK|2017|파친코",
+          "creator": "이민진"
+        },
+        {
+          "id": "tmdb:movie:496243",
+          "edition": "FILM|2019|기생충",
+          "creator": "봉준호"
+        },
+        {
+          "id": "tmdb:movie:254302",
+          "edition": "FILM|2015|하이-라이즈",
+          "creator": "벤 웨틀리"
+        },
+        {
+          "id": "tmdb:tv:93405",
+          "edition": "TV|2021|오징어 게임",
+          "creator": "황동혁"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    },
+    {
+      "id": "AA-07-C",
+      "works": [
+        {
+          "id": "googlebooks:CAFDEAAAQBAJ",
+          "edition": "BOOK|2005|나를 보내지 마",
+          "creator": "가즈오 이시구로"
+        },
+        {
+          "id": "tmdb:movie:30018",
+          "edition": "FILM|2009|마더",
+          "creator": "봉준호"
+        },
+        {
+          "id": "googlebooks:Bo7VDwAAQBAJ",
+          "edition": "BOOK|1915|변신",
+          "creator": "프란츠 카프카"
+        },
+        {
+          "id": "openlibrary:/works/OL675783W",
+          "edition": "BOOK|1985|시녀 이야기",
+          "creator": "마거릿 애트우드"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    },
+    {
+      "id": "AA-08-A",
+      "works": [
+        {
+          "id": "googlebooks:SFgmEAAAQBAJ",
+          "edition": "BOOK|2021|클라라와 태양",
+          "creator": "가즈오 이시구로"
+        },
+        {
+          "id": "openlibrary:/works/OL2172356W",
+          "edition": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+          "creator": "필립 K. 딕"
+        },
+        {
+          "id": "tmdb:movie:78",
+          "edition": "FILM|1982|블레이드 러너",
+          "creator": "리들리 스콧"
+        },
+        {
+          "id": "catalog:anime:serialexperimentslain:1998",
+          "edition": "ANIME|1998|Serial Experiments Lain",
+          "creator": "나카무라 류타로"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    },
+    {
+      "id": "AA-08-B",
+      "works": [
+        {
+          "id": "openlibrary:/works/OL45018229W",
+          "edition": "BOOK|1866|죄와 벌",
+          "creator": "표도르 도스토옙스키"
+        },
+        {
+          "id": "tmdb:movie:11423",
+          "edition": "FILM|2003|살인의 추억",
+          "creator": "봉준호"
+        },
+        {
+          "id": "catalog:anime:몬스터:2004",
+          "edition": "ANIME|2004|몬스터",
+          "creator": "코지마 마사유키"
+        },
+        {
+          "id": "catalog:anime:데스노트:2006",
+          "edition": "ANIME|2006|데스노트",
+          "creator": "아라키 테츠로"
+        }
+      ],
+      "associations": [
+        {
+          "id": "checked:cc0ce078e5653ea9a98d:[\"idea\",\"catalog:anime:데스노트:2006\",\"openlibrary:/works/OL45018229W\"]",
+          "sourceId": "catalog:anime:데스노트:2006",
+          "targetId": "openlibrary:/works/OL45018229W",
+          "sourceTitle": "데스노트",
+          "targetTitle": "죄와 벌",
+          "sourceEdition": "ANIME|2006|데스노트",
+          "targetEdition": "BOOK|1866|죄와 벌",
+          "mode": "idea",
+          "reason": "《데스노트》의 라이토는 스스로 선악을 정하고 심판하는 세계를 꿈꾸며 L의 수사를 받는다. 《죄와 벌》 3부 5장에서 라스콜니코프는 인류에 이익이 되는 사상을 실현하려는 특별한 사람에게 도덕 규범을 넘어설 권리가 있다고 수사관 포르피리 앞에서 주장한다. 공공의 이익을 내세운 개인의 확신이 타인의 생명을 결정할 예외 권리를 부여할 수 있는지 두 작품이 구체적인 수사와 대면의 상황으로 시험한다.",
+          "citations": [
+            {
+              "edition": "ANIME|2006|데스노트",
+              "source": "https://www.viz.com/blog/posts/2427",
+              "label": "VIZ 애니메이션 37화 완결판 공식 소개",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "라이토가 스스로 악을 정하고 처단하는 이상향을 만들려 하며 탐정 L이 제지하려 든다."
+            },
+            {
+              "edition": "BOOK|1866|죄와 벌",
+              "source": "https://www.gutenberg.org/cache/epub/2554/pg2554-images.html",
+              "label": "도스토옙스키 소설 원문 (Garnett 번역) 3부 5장",
+              "facet": "idea",
+              "kind": "observed",
+              "anchor": "포르피리가 라스콜니코프의 논문을 논의하며, 라스콜니코프는 어떤 사상의 실현에 필요한 경우 특별한 사람에게 도덕적 장애를 넘어설 내적 권리가 있다고 답한다."
+            }
+          ],
+          "status": "source-checked"
+        }
+      ],
+      "associationSummary": {
+        "works": 4,
+        "paired": 2,
+        "verifiedConnections": 1,
+        "displayedConnections": 1
+      }
+    },
+    {
+      "id": "AA-08-C",
+      "works": [
+        {
+          "id": "catalog:book:소년이온다:2014",
+          "edition": "BOOK|2014|소년이 온다",
+          "creator": "한강"
+        },
+        {
+          "id": "catalog:book:빌러비드:1987",
+          "edition": "BOOK|1987|빌러비드",
+          "creator": "토니 모리슨"
+        },
+        {
+          "id": "anilist:30642",
+          "edition": "MANGA|2005|빈란드 사가",
+          "creator": "유키무라 마코토"
+        },
+        {
+          "id": "catalog:anime:바람계곡의나우시카:1984",
+          "edition": "ANIME|1984|바람계곡의 나우시카",
+          "creator": "미야자키 하야오"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    },
+    {
+      "id": "AA-09-A",
+      "works": [
+        {
+          "id": "tmdb:movie:18148",
+          "edition": "FILM|1953|동경 이야기",
+          "creator": "오즈 야스지로"
+        },
+        {
+          "id": "tmdb:movie:8967",
+          "edition": "FILM|2011|트리 오브 라이프",
+          "creator": "테런스 맬릭"
+        },
+        {
+          "id": "tmdb:movie:758866",
+          "edition": "FILM|2021|드라이브 마이 카",
+          "creator": "하마구치 류스케"
+        },
+        {
+          "id": "openlibrary:/works/OL59048W",
+          "edition": "BOOK|1989|남아 있는 나날",
+          "creator": "가즈오 이시구로"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    },
+    {
+      "id": "AA-09-B",
+      "works": [
+        {
+          "id": "catalog:book:노르웨이의숲:1987",
+          "edition": "BOOK|1987|노르웨이의 숲",
+          "creator": "무라카미 하루키"
+        },
+        {
+          "id": "tmdb:movie:843",
+          "edition": "FILM|2000|화양연화",
+          "creator": "왕가위"
+        },
+        {
+          "id": "tmdb:movie:666277",
+          "edition": "FILM|2023|패스트 라이브즈",
+          "creator": "셀린 송"
+        },
+        {
+          "id": "tmdb:movie:531428",
+          "edition": "FILM|2019|타오르는 여인의 초상",
+          "creator": "셀린 시아마"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    },
+    {
+      "id": "AA-09-C",
+      "works": [
+        {
+          "id": "googlebooks:8DW4EAAAQBAJ",
+          "edition": "BOOK|1948|인간 실격",
+          "creator": "다자이 오사무"
+        },
+        {
+          "id": "tmdb:movie:62215",
+          "edition": "FILM|2011|멜랑콜리아",
+          "creator": "라스 폰 트리에"
+        },
+        {
+          "id": "tmdb:movie:376867",
+          "edition": "FILM|2016|문라이트",
+          "creator": "배리 젱킨스"
+        },
+        {
+          "id": "tmdb:movie:16664",
+          "edition": "FILM|2001|릴리 슈슈의 모든 것",
+          "creator": "이와이 슌지"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    },
+    {
+      "id": "AA-10-A",
+      "works": [
+        {
+          "id": "tmdb:movie:329865",
+          "edition": "FILM|2016|컨택트",
+          "creator": "드니 빌뇌브"
+        },
+        {
+          "id": "tmdb:movie:1398",
+          "edition": "FILM|1979|스토커",
+          "creator": "안드레이 타르콥스키"
+        },
+        {
+          "id": "tmdb:movie:8967",
+          "edition": "FILM|2011|트리 오브 라이프",
+          "creator": "테런스 맬릭"
+        },
+        {
+          "id": "catalog:anime:건버스터:1988",
+          "edition": "ANIME|1988|건버스터",
+          "creator": "안노 히데아키"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    },
+    {
+      "id": "AA-10-B",
+      "works": [
+        {
+          "id": "tmdb:movie:78",
+          "edition": "FILM|1982|블레이드 러너",
+          "creator": "리들리 스콧"
+        },
+        {
+          "id": "catalog:anime:공각기동대:1995",
+          "edition": "ANIME|1995|공각기동대",
+          "creator": "오시이 마모루"
+        },
+        {
+          "id": "catalog:anime:텍스놀라이즈:2003",
+          "edition": "ANIME|2003|텍스놀라이즈",
+          "creator": "하마사키 히로시"
+        },
+        {
+          "id": "tmdb:movie:603",
+          "edition": "FILM|1999|매트릭스",
+          "creator": "라나 워쇼스키·릴리 워쇼스키"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    },
+    {
+      "id": "AA-10-C",
+      "works": [
+        {
+          "id": "catalog:anime:파프리카:2006",
+          "edition": "ANIME|2006|파프리카",
+          "creator": "콘 사토시"
+        },
+        {
+          "id": "tmdb:movie:14784",
+          "edition": "FILM|2006|더 폴",
+          "creator": "타셈 싱"
+        },
+        {
+          "id": "tmdb:movie:38",
+          "edition": "FILM|2004|이터널 선샤인",
+          "creator": "미셸 공드리"
+        },
+        {
+          "id": "catalog:anime:다다미넉장반세계일주:2010",
+          "edition": "ANIME|2010|다다미 넉 장 반 세계일주",
+          "creator": "유아사 마사아키"
+        }
+      ],
+      "associations": [],
+      "associationSummary": {
+        "works": 4,
+        "paired": 0,
+        "verifiedConnections": 0,
+        "displayedConnections": 0
+      }
+    }
+  ]
+}

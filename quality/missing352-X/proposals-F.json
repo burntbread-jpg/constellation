@@ -1,0 +1,947 @@
+[
+  {
+    "seedIndex": 107,
+    "source": "BOOK|1868|작은 아씨들",
+    "sourceId": "catalog:book:작은아씨들:series",
+    "sourceCreator": "루이자 메이 올컷",
+    "mode": "idea",
+    "target": "ANIME|1995|귀를 기울이면",
+    "targetId": "anilist:585",
+    "targetCreator": "콘도 요시후미",
+    "reason": "《작은 아씨들》(1868년 제1부)에서 조는 여러 해에 걸쳐 써 온 원고를 에이미가 불태웠다는 사실에 크게 상처받는다. 《귀를 기울이면》에서 시즈쿠는 자신의 꿈에 매진하는 세이지를 만나 자기만의 재능을 찾아 나선다. 글쓰기가 단순한 취미가 아니라 자신이 어떤 사람이 되고 싶은지 발견하고 지켜 나가는 과정이라는 관점이 두 소녀를 잇는다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/514/pg514-images.html",
+      "label": "Project Gutenberg 1868년 제1부 본문",
+      "anchor": "Part 1 Chapter VIII: 에이미가 조의 원고를 불태우고 조가 큰 상처를 입음"
+    },
+    "targetEvidence": {
+      "url": "https://gkids.com/films/whisper-of-the-heart/",
+      "label": "GKIDS 공식 배급작 소개",
+      "anchor": "신비한 고양이와 바론 인형, 세이지와 재능을 찾아가는 시즈쿠"
+    }
+  },
+  {
+    "seedIndex": 108,
+    "source": "BOOK|1847|제인 에어",
+    "sourceId": "catalog:book:제인에어:series",
+    "sourceCreator": "샬럿 브론테",
+    "mode": "idea",
+    "target": "FILM|2019|타오르는 여인의 초상",
+    "targetId": "tmdb:movie:531428",
+    "targetCreator": "셀린 시아마",
+    "reason": "《제인 에어》의 제인은 로체스터가 이미 결혼한 사실을 안 뒤 사랑하면서도 자신의 원칙을 지키기 위해 그를 떠난다. 《타오르는 여인의 초상》의 엘로이즈는 결혼 상대에게 보낼 자신의 초상화를 그리는 일에 동의하지 않으며 화가 마리안과 가까워진다. 상대가 사랑하거나 자신을 원한다는 사실만으로 한 사람의 선택권을 침해할 수 없는지 묻는다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/1260/pg1260-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "Chapter XXVII: 로체스터의 결혼 사실을 안 제인이 원칙을 지키며 떠남"
+    },
+    "targetEvidence": {
+      "url": "https://www.criterion.com/films/30469-portrait-of-a-lady-on-fire",
+      "label": "Criterion 배급 소개",
+      "anchor": "외딴 해안 저택에서 마리안은 원치 않는 결혼을 앞둔 엘로이즈의 초상을 몰래 그리기 위해 관찰하고 두 사람이 가까워진다."
+    }
+  },
+  {
+    "seedIndex": 109,
+    "source": "BOOK|1967|시간을 달리는 소녀",
+    "sourceId": "catalog:book:시간을달리는소녀:series",
+    "sourceCreator": "쓰쓰이 야스타카",
+    "mode": "deep",
+    "target": "ANIME|2011|슈타인즈 게이트",
+    "targetId": "catalog:anime:슈타인즈게이트:2011",
+    "targetCreator": "사토 타쿠야·하마사키 히로시",
+    "reason": "《시간을 달리는 소녀》(1967)의 가즈코는 실험실에서 의식을 잃은 뒤 시간과 기억의 이상을 경험한다. 《슈타인즈 게이트》의 오카베 일행은 우연히 과거로 메시지를 보내는 장치를 발견한다. 처음에는 일상 속 작은 실험의 결과처럼 보이던 시간 변화가 인물들이 실제로 경험한 세계의 전제를 무너뜨리는 구조가 닮았다.",
+    "sourceEvidence": {
+      "url": "https://www.kadokawa.co.jp/product/201274000190/",
+      "label": "KADOKAWA 소설판 소개",
+      "anchor": "실험실의 깨진 시험관과 라벤더 향, 의식을 잃은 요시야마 가즈코, 이후 시간과 기억의 이상 현상."
+    },
+    "targetEvidence": {
+      "url": "https://www.bs11.jp/anime/steinsgate/",
+      "label": "BS11 · 2011년 TV 애니메이션 프로그램 소개",
+      "anchor": "오카베가 과거로 메일을 보내는 장치를 만들고 호기심으로 과거에 여러 번 개입하지만 그 결과에 홀로 맞서게 된다."
+    }
+  },
+  {
+    "seedIndex": 114,
+    "source": "BOOK|1950|고독한 군중",
+    "sourceId": "catalog:book:고독한군중:series",
+    "sourceCreator": "데이비드 리스먼",
+    "mode": "idea",
+    "target": "FILM|1998|트루먼 쇼",
+    "targetId": "tmdb:movie:37165",
+    "targetCreator": "피터 위어",
+    "reason": "《고독한 군중》은 사회의 구성원이 내면화한 기준을 따르는 성격과 타인의 반응에 맞춰 자신을 조정하는 성격을 구분한다. 《트루먼 쇼》에서 트루먼의 이웃과 부인들은 촬영장에서 정해진 역할을 맡고, 트루먼은 그 사실을 모른 채 살아간다. 자신이 내린 결정처럼 보이는 행동이 실제로는 주변 사람의 반응과 사회적 기대가 설계한 것이 아닌지 생각하게 한다.",
+    "sourceEvidence": {
+      "url": "https://yalebooks.yale.edu/book/9780300174144/the-lonely-crowd/",
+      "label": "Yale University Press 원저 소개",
+      "anchor": "신중산층의 내적 지향과 타인지향이라는 사회적 성격 분석"
+    },
+    "targetEvidence": {
+      "url": "https://www.paramount.com/movies/the-truman-show",
+      "label": "Paramount 작품 소개",
+      "anchor": "Truman's town is TV studio; wife and residents are performers; he discovers"
+    }
+  },
+  {
+    "seedIndex": 115,
+    "source": "MANGA|2007|오야스미 푼푼",
+    "sourceId": "catalog:manga:오야스미푼푼:series",
+    "sourceCreator": "아사노 이니오",
+    "mode": "idea",
+    "target": "ANIME|2016|목소리의 형태",
+    "targetId": "anilist:20954",
+    "targetCreator": "야마다 나오코",
+    "reason": "《오야스미 푼푼》에서 푼푼은 사랑과 성장 속에서 타인이 자신의 삶을 구원해 줄 것이라는 기대를 품지만 점차 어두운 현실에 놓인다. 《목소리의 형태》의 쇼야는 어린 시절의 잘못을 되돌아보고 5년 뒤 쇼코에게 직접 찾아가 관계를 회복하려 한다. 타인에게 기대는 마음을 넘어 과거 행동과 자신의 삶에 책임을 지는 태도를 어떻게 배울 수 있는지 비교한다.",
+    "sourceEvidence": {
+      "url": "https://www.viz.com/blog/posts/a-story-about-falling-down",
+      "label": "공식 출판사·배급사 작품 안내",
+      "anchor": "푼푼 가족 새 모양 막대인형 그림과 점차 암울해지는 사건"
+    },
+    "targetEvidence": {
+      "url": "https://www.shochiku.co.jp/cinema/database/04879/",
+      "label": "쇼치쿠 공식 2016년 영화 아카이브",
+      "anchor": "쇼야와 쇼코가 초등 시절 멀어진 뒤 5년 후 쇼야가 쇼코를 찾아 관계를 다시 맺으려 함"
+    }
+  },
+  {
+    "seedIndex": 117,
+    "source": "BOOK|1925|위대한 개츠비",
+    "sourceId": "catalog:book:위대한개츠비:series",
+    "sourceCreator": "F. 스콧 피츠제럴드",
+    "mode": "mood",
+    "target": "FILM|1994|중경삼림",
+    "targetId": "tmdb:movie:11104",
+    "targetCreator": "왕가위",
+    "reason": "《위대한 개츠비》의 개츠비는 바다 건너 데이지의 집을 바라보고 부로 과거의 관계를 되찾으려 한다. 《중경삼림》의 실연당한 경찰들은 일상의 습관과 공간에 남은 연인의 자취를 통해 상실을 견딘다. 이미 달라진 관계를 인정하지 못해 시선과 기억이 특정한 장소와 물건에 머무는 쓸쓸한 정서가 닮았다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "Chapter I 309–310행: 만 너머 초록 불빛을 향한 개츠비, Chapter V 1334–1343행: 옷가지와 초록 불빛"
+    },
+    "targetEvidence": {
+      "url": "https://www.criterion.com/films/226-chungking-express",
+      "label": "Criterion 배급 소개",
+      "anchor": "실연한 두 홍콩 경찰은 페이가 일하는 미드나잇 익스프레스 음식점에서 인연을 맺는다."
+    }
+  },
+  {
+    "seedIndex": 119,
+    "source": "MANGA|1996|도박묵시록 카이지",
+    "sourceId": "catalog:manga:도박묵시록카이지:series",
+    "sourceCreator": "후쿠모토 노부유키",
+    "mode": "visual",
+    "target": "FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+    "targetId": "tmdb:movie:545611",
+    "targetCreator": "대니얼 콴·대니얼 샤이너트",
+    "reason": "〈도박묵시록 카이지〉: 군중이 술렁이는 소리를 배경 글자로 쓰다가, 아무도 없는 곳에서도 인물의 동요를 보이게 하려고 같은 의성어를 놓았다. 〈에브리씽 에브리웨어 올 앳 원스〉: 협곡에서 두 돌이 움직이지 않는 동안 모녀의 말과 웃음은 목소리가 아니라 화면의 글자로 나타난다. 사람 없는 칸의 ‘술렁…’은 카이지의 불안을 군중 소리처럼 보이게 한다. 바위만 놓인 협곡의 글자는 엄마와 딸이 말하고 웃는 모습을 대신한다. 읽는 소리는 비슷하지만 하나는 의성어, 하나는 대화다.",
+    "sourceEvidence": {
+      "url": "https://www.cinematoday.jp/news/N0036518",
+      "label": "후쿠모토 노부유키 인터뷰 · Cinema Today",
+      "anchor": "작가가 밝힌 ざわ…ざわ… 효과문자의 쓰임 변화"
+    },
+    "targetEvidence": {
+      "url": "https://www.vanityfair.com/hollywood/2023/03/awards-insider-the-making-of-eeaao-rock-world",
+      "label": "다니엘스 감독·촬영감독 인터뷰 · Vanity Fair",
+      "anchor": "모녀가 돌이 된 우주, 목소리를 뺀 자막 대화"
+    }
+  },
+  {
+    "seedIndex": 125,
+    "source": "ANIME|2026|장송의 프리렌 2기",
+    "sourceId": "catalog:anime:장송의프리렌2기:2026",
+    "sourceCreator": "기타가와 도모야",
+    "mode": "story",
+    "target": "FILM|2013|그래비티",
+    "targetId": "tmdb:movie:49047",
+    "targetCreator": "알폰소 쿠아론",
+    "reason": "《장송의 프리렌 2기》에서 프리렌과 페른은 마법을 무효화하는 광석 지대에 떨어져 의지하던 마법 없이 출구를 찾아야 한다. 《그래비티》에서 스톤은 우주 파편이 셔틀을 파괴한 뒤 지구와의 연결을 잃고 코왈스키와 생존 방법을 모색한다. 강력한 능력이나 안전한 장비가 갑자기 사라진 환경에서 서로의 판단과 기술을 의지하며 살아남아야 하는 구조가 닮았다.",
+    "sourceEvidence": {
+      "url": "https://frieren-anime.jp/story/2nd/ep29/",
+      "label": "공식 출판사·배급사 작품 안내",
+      "anchor": "2기 첫 화 29회, 봉마광이 가득한 구덩이에 떨어진 프리렌과 페른이 마법을 쓰지 못함"
+    },
+    "targetEvidence": {
+      "url": "https://catalog.afi.com/Film/69732-GRAVITY",
+      "label": "AFI 2013년 영화 상세 줄거리",
+      "anchor": "우주 파편이 셔틀을 파괴하고 스톤이 코왈스키의 도움을 받다가 홀로 생존할 방법을 찾음"
+    }
+  },
+  {
+    "seedIndex": 126,
+    "source": "MANGA|2020|장송의 프리렌",
+    "sourceId": "catalog:manga:장송의프리렌:series",
+    "sourceCreator": "야마다 카네히토 · 아베 츠카사",
+    "mode": "idea",
+    "target": "FILM|2017|코코",
+    "targetId": "tmdb:movie:354912",
+    "targetCreator": "리 언크리치",
+    "reason": "《장송의 프리렌》의 프리렌은 오랜 시간이 흘러 동료의 장례에 참석한 뒤 그들과 함께한 시간을 충분히 이해하지 못했음을 돌아보며 다시 여행을 떠난다. 《코코》의 미겔은 조상들의 세계에서 헥터와 만나 가족에게 잊힌 이야기를 알아낸다. 세상을 떠난 사람의 생애를 이해하고 기억하는 일이 현재의 관계와 선택을 바꾸는지 질문한다.",
+    "sourceEvidence": {
+      "url": "https://www.viz.com/manga-books/manga/frieren-beyond-journey-s-end-volume-1/product/6872",
+      "label": "VIZ 원작 만화 출판사 안내",
+      "anchor": "승리 후 수십 년 뒤 동료 장례, 엘프의 긴 수명과 마지막 소망을 이루는 새 모험"
+    },
+    "targetEvidence": {
+      "url": "https://www.pixar.com/coco",
+      "label": "Pixar Animation Studios · 제작진 인물/세계 자료",
+      "anchor": "Miguel, Héctor, Imelda; Santa Cecilia Cemetery. The family’s ban begins when music and bringing up a family diverge. The crew lights the cemetery with marigolds and orange candlelight."
+    }
+  },
+  {
+    "seedIndex": 476,
+    "source": "BOOK|1945|동물농장",
+    "sourceId": "catalog:book:동물농장:series",
+    "sourceCreator": "조지 오웰",
+    "mode": "idea",
+    "target": "FILM|2015|하이-라이즈",
+    "targetId": "tmdb:movie:254302",
+    "targetCreator": "벤 웨틀리",
+    "reason": "《동물농장》의 메이저는 농장 동물들이 노동해 만든 몫을 인간이 가져가는 부당함을 지적하고 동물들이 기존 권력에 도전할 이유를 제시한다. 《하이-라이즈》의 랭은 고급 아파트에 입주하지만 정전과 시설 이상이 아래층에 집중되며 계급 질서가 붕괴한다. 닫힌 공동체 안에서 자원과 권력이 불평등하게 분배될 때 구성원들의 저항이 자유롭고 평등한 사회로 이어질 수 있는지를 비교한다.",
+    "sourceEvidence": {
+      "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/books-by-orwell/animal-farm/",
+      "label": "The Orwell Foundation 공식 작품 소개",
+      "anchor": "1945 출간, 메이너 농장의 동물들이 존스에 대항하는 혁명, 소련 정치의 우화"
+    },
+    "targetEvidence": {
+      "url": "https://www.magnetreleasing.com/highrise/",
+      "label": "Magnet Releasing 영화 공식 배급 자료",
+      "anchor": "고급 아파트의 층별 계층 질서, 아래층 시설의 결함과 정전, 계급 갈등의 폭발"
+    }
+  },
+  {
+    "seedIndex": 477,
+    "source": "BOOK|1851|모비 딕",
+    "sourceId": "catalog:book:모비딕:series",
+    "sourceCreator": "허먼 멜빌",
+    "mode": "idea",
+    "target": "FILM|2014|위플래쉬",
+    "targetId": "tmdb:movie:244786",
+    "targetCreator": "데이미언 셔젤",
+    "reason": "《모비 딕》의 에이해브는 선원들의 공동 항해를 자신의 흰 고래에 대한 복수에 종속시킨다. 《위플래쉬》의 플레처는 뛰어난 연주자를 만들겠다는 목표 아래 학생 앤드루를 극한까지 몰아붙인다. 위대한 성취를 위한다는 명분이 다른 사람의 신체와 안전, 자기 선택을 희생시킬 권리를 주는지 두 작품이 대조한다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/2701/pg2701-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "Chapter 36, 1906행: 에이해브가 흰 고래에 대한 복수를 선언"
+    },
+    "targetEvidence": {
+      "url": "https://watch.afi.com/movie/whiplash",
+      "label": "AFI 장편 영화 소개",
+      "anchor": "드러머 앤드루가 플레처 밴드에 들어간 뒤 완벽을 향한 열정이 집착이 되고 가혹한 지도자가 그를 한계로 몰아넣는다."
+    }
+  },
+  {
+    "seedIndex": 478,
+    "source": "BOOK|1813|오만과 편견",
+    "sourceId": "catalog:book:오만과편견:series",
+    "sourceCreator": "제인 오스틴",
+    "mode": "idea",
+    "target": "FILM|1989|해리가 샐리를 만났을 때",
+    "targetId": "tmdb:movie:639",
+    "targetCreator": "롭 라이너",
+    "reason": "《오만과 편견》에서 엘리자베스는 다아시의 편지를 읽고 위컴과 다아시에 관한 자신의 초기 판단이 틀렸음을 인정하게 된다. 《해리가 샐리를 만났을 때》에서 오랜 친구 해리와 샐리는 연애 관계로 넘어갈 경우 우정을 잃을 것이라는 두려움을 마주한다. 타인과의 관계가 무엇이라고 처음 규정했든 그 규정을 다시 생각하고 관계를 바꿀 수 있는지 묻는 이야기들이다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/1342/pg1342-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "Chapter 35–36, 2334행: 다아시의 편지를 읽고 엘리자베스가 자기 오판을 인정"
+    },
+    "targetEvidence": {
+      "url": "https://www.20thcenturystudios.com/movies/when-harry-met-sally",
+      "label": "20th Century Studios 공식 작품 소개",
+      "anchor": "Harry and Sally are longstanding friends, fear sex might ruin friendship"
+    }
+  },
+  {
+    "seedIndex": 479,
+    "source": "BOOK|1962|이반 데니소비치의 하루",
+    "sourceId": "catalog:book:이반데니소비치의하루:series",
+    "sourceCreator": "알렉산드르 솔제니친",
+    "mode": "idea",
+    "target": "FILM|1994|쇼생크 탈출",
+    "targetId": "tmdb:movie:278",
+    "targetCreator": "프랭크 다라본트",
+    "reason": "《이반 데니소비치의 하루》에서 이반은 억울한 수용소 생활의 혹독한 규칙과 노동 속에서도 작은 일상을 살아 낸다. 《쇼생크 탈출》에서 억울하게 수감된 앤디와 종신형을 살고 있는 레드는 오랜 세월 우정을 쌓고 희망으로 하루하루를 견딘다. 외부의 자유를 제도적으로 박탈당해도 자신의 내면과 존엄까지 빼앗기지 않을 수 있는지를 비교한다.",
+    "sourceEvidence": {
+      "url": "https://www.penguinrandomhouse.com/books/301716/one-day-in-the-life-of-ivan-denisovich-by-alexander-solzhenitsyn/9780451228147/",
+      "label": "PRH 원작 소개",
+      "anchor": "1962 최초 출간, 반역으로 억울하게 유죄 판결을 받고 시베리아 노동수용소 생활을 하는 이반의 하루."
+    },
+    "targetEvidence": {
+      "url": "https://moviesanywhere.com/movie/the-shawshank-redemption",
+      "label": "Warner Bros 판권 유통 Movies Anywhere",
+      "anchor": "억울하게 유죄 판결을 받은 앤디와 종신형의 레드가 20년 넘는 우정으로 희망을 얻음"
+    }
+  },
+  {
+    "seedIndex": 480,
+    "source": "BOOK|1886|이반 일리치의 죽음",
+    "sourceId": "catalog:book:이반일리치의죽음:series",
+    "sourceCreator": "레프 톨스토이",
+    "mode": "idea",
+    "target": "FILM|2020|소울",
+    "targetId": "tmdb:movie:508442",
+    "targetCreator": "피트 닥터",
+    "reason": "《이반 일리치의 죽음》에서 판사 이반 일리치는 병에 걸려 이전까지 중요하게 여긴 직업적 성취를 다시 바라본다. 《소울》의 조는 재즈 피아니스트로 성공할 기회 직전에 일어난 사고 때문에 삶의 목적을 재고한다. 자신이 이루려던 한 가지 목표가 인생의 가치 전부라고 여겨도 되는지 묻는 서사다.",
+    "sourceEvidence": {
+      "url": "https://www.penguinrandomhouse.com/books/225512/the-death-of-ivan-ilyich-by-leo-tolstoy-translated-by-richard-pevear-and-larissa-volkhonsky/",
+      "label": "출판사 원작 소개",
+      "anchor": "관료로서의 경력과 가족에 대한 정서적 거리, 병을 계기로 삶의 의미를 의심"
+    },
+    "targetEvidence": {
+      "url": "https://www.pixar.com/soul",
+      "label": "Pixar Animation Studios · 제작진 인물/세계 자료",
+      "anchor": "Joe, 22, Moonwind; The Hall of Everything. Joe’s coveted jazz gig is interrupted; 22 resists Earth. Pilcher describes interaction restoring color in the hall."
+    }
+  },
+  {
+    "seedIndex": 481,
+    "source": "BOOK|1879|인형의 집",
+    "sourceId": "catalog:book:인형의집:series",
+    "sourceCreator": "헨리크 입센",
+    "mode": "idea",
+    "target": "FILM|1998|트루먼 쇼",
+    "targetId": "tmdb:movie:37165",
+    "targetCreator": "피터 위어",
+    "reason": "《인형의 집》의 노라는 헬메르가 아내와 어머니라는 의무를 강조하자 자신에게도 스스로를 교육하고 판단할 의무가 있다고 맞선다. 《트루먼 쇼》의 트루먼은 아내와 이웃이 모두 배우인 거대한 세트의 비밀을 알아 간다. 자신에게 주어진 가족 역할과 안정적인 생활을 그대로 받아들이는 것과 스스로의 삶을 선택하는 자유 사이의 갈등을 다룬다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/2542/pg2542-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "Act III, 3313–3333행: 채권 반환과 헬메르의 반응; 3404–3495행: 노라의 집과 의무에 관한 대화"
+    },
+    "targetEvidence": {
+      "url": "https://www.paramount.com/movies/the-truman-show",
+      "label": "Paramount 작품 소개",
+      "anchor": "Truman's town is TV studio; wife and residents are performers; he discovers"
+    }
+  },
+  {
+    "seedIndex": 482,
+    "source": "BOOK|1847|폭풍의 언덕",
+    "sourceId": "catalog:book:폭풍의언덕:series",
+    "sourceCreator": "에밀리 브론테",
+    "mode": "idea",
+    "target": "FILM|2015|캐롤",
+    "targetId": "tmdb:movie:258480",
+    "targetCreator": "토드 헤인스",
+    "reason": "《폭풍의 언덕》에서 캐서린은 에드거와의 혼인이 자신에게 사회적 지위를 줄 것이라 생각하지만 히스클리프와 깊은 일체감을 느낀다. 《캐롤》에서 캐롤은 물질적으로 풍족한 결혼에서 벗어나 테레즈와 사랑을 추구하면서 남편의 양육권 압박을 마주한다. 사회가 보장하는 혼인의 지위와 자신이 선택한 진정한 애정 사이에서 양립하기 어려운 결정을 내리는 상황을 비교한다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/768/pg768-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "Chapter IX, 845–857, 871, 910행: 캐서린의 혼인 발언을 일부만 들은 히스클리프의 떠남"
+    },
+    "targetEvidence": {
+      "url": "https://cdn-media.festival-cannes.com/film_film/0002/15/935531a9da842a4f4a7f4f9181e362c074ef15cf.pdf#page=2",
+      "label": "제작사 공식 칸 영화제 프레스노트",
+      "anchor": "테레즈와 캐롤의 만남, 배우자의 양육권 압박, 가족과 사회의 기대를 벗어난 여행"
+    }
+  },
+  {
+    "seedIndex": 492,
+    "source": "MANGA|1988|마스터 키튼",
+    "sourceId": "catalog:manga:마스터키튼:series",
+    "sourceCreator": "우라사와 나오키·가쓰시카 호쿠세이·나가사키 다카시",
+    "mode": "visual",
+    "target": "TV|2019|더 폴리티션",
+    "targetId": "wikidata:Q47814191",
+    "targetCreator": "라이언 머피·브래드 팰척·이언 브레넌",
+    "reason": "〈마스터 키튼〉: 오래된 지도처럼 경위선과 지명을 새긴 바탕 위에 작은 가로 창을 낸다. 창 안에 정장을 입은 키튼과 부서진 아치가 들어 있다. 〈더 폴리티션〉: 책과 갖가지 소품이 인체 모형의 칸들을 채운다. 인물의 취향과 욕망을 조립식 초상으로 만든 오프닝이다. 얼굴 옆에 놓인 물건도 누군가의 초상이 됩니다. 《마스터 키튼》 1권은 유적 속 키튼을 오래된 지도에 끼워 넣고, 《더 폴리티션》 오프닝은 아예 한 사람의 몸을 책과 소지품으로 조립합니다.",
+    "sourceEvidence": {
+      "url": "https://dw9to29mmj727.cloudfront.net/products/1421575892.jpg",
+      "label": "VIZ · 원작 영문 1권 표지",
+      "anchor": "고지도 바탕 위에 별도 틀로 그린 유적과 인물"
+    },
+    "targetEvidence": {
+      "url": "https://www.filmsupply.com/articles/netflixs-the-politician-title-sequence-beat-by-beat/",
+      "label": "타이틀 감독 하이디 버그·펠릭스 솔레틱 인터뷰",
+      "anchor": "소품을 끼워 넣어 만든 페이턴의 인체 모형"
+    }
+  },
+  {
+    "seedIndex": 493,
+    "source": "MANGA|2006|바닷마을 다이어리",
+    "sourceId": "catalog:manga:바닷마을다이어리:series",
+    "sourceCreator": "요시다 아키미",
+    "mode": "visual",
+    "target": "ANIME|2007|초속 5센티미터",
+    "targetId": "anilist:1689",
+    "targetCreator": "신카이 마코토",
+    "reason": "〈바닷마을 다이어리〉: 왼편 건널목 신호기와 담장 위로 가지가 무성한 길의 가운데에 네 사람이 선다. 〈초속 5센티미터〉: 자동차 차체와 전봇대 사이에 두 아이의 뒷모습을 놓고 화면 위를 벚꽃으로 가득 채운다. 큰 도시 전경 대신 사람이 걸을 만큼 좁은 길을 봅니다. 가마쿠라의 네 자매는 건널목과 푸른 나뭇잎 사이에서 이쪽을 향하고, 신카이의 두 아이는 벚꽃 아래로 나란히 등을 보입니다.",
+    "sourceEvidence": {
+      "url": "https://flowers.shogakukan.co.jp/wp-content/uploads/2020/12/rensai__umimachidiary__keyart.jpg",
+      "label": "쇼가쿠칸 flowers · 원작 공식 일러스트",
+      "anchor": "네 사람이 서 있는 건널목의 신호기, 담장과 녹음"
+    },
+    "targetEvidence": {
+      "url": "https://www.cwfilms.jp/products/assets_c/2018/09/5cm_sub01-thumb-880xauto-70.jpg",
+      "label": "코믹스 웨이브 필름 · 2007년작 공식 스틸 1",
+      "anchor": "자동차와 벚꽃 가지에 둘러싸인 골목 아래 두 인물의 뒷모습"
+    }
+  },
+  {
+    "seedIndex": 494,
+    "source": "MANGA|1994|바람의 검심",
+    "sourceId": "catalog:manga:바람의검심:series",
+    "sourceCreator": "와츠키 노부히로",
+    "mode": "idea",
+    "target": "ANIME|1992|붉은 돼지",
+    "targetId": "anilist:416",
+    "targetCreator": "미야자키 하야오",
+    "reason": "《바람의 검심》에서 켄신은 과거 사람을 죽였던 일 때문에 다시는 생명을 빼앗지 않겠다고 다짐하고 힘없는 사람을 보호한다. 《붉은 돼지》의 포르코는 예전 전투기 조종사였지만 전쟁에서 물러난 뒤 비행 솜씨로 해적들에 맞서 일한다. 뛰어난 전투 능력을 갖춘 사람이 그 힘을 과거의 명령에 다시 맡길지 자신의 기준에 따라 제한적으로 사용할지 비교할 수 있다.",
+    "sourceEvidence": {
+      "url": "https://www.viz.com/manga-books/manga/rurouni-kenshin-volume-28/product/952",
+      "label": "공식 출판사·배급사 작품 안내",
+      "anchor": "메이지의 검심은 과거 암살자였지만 더 이상 생명을 빼앗지 않겠다는 맹세와 보호"
+    },
+    "targetEvidence": {
+      "url": "https://gkids.com/films/porco-rosso/",
+      "label": "GKIDS 공식 배급작 소개",
+      "anchor": "돼지 얼굴 현상금 사냥꾼 포르코, 커티스와 대결, 피오와 지나는 조력"
+    }
+  },
+  {
+    "seedIndex": 495,
+    "source": "MANGA|2008|바쿠만",
+    "sourceId": "catalog:manga:바쿠만:series",
+    "sourceCreator": "오바 츠구미 · 오바타 타케시",
+    "mode": "visual",
+    "target": "ANIME|2025|극장판 도라에몽: 진구의 그림이야기",
+    "targetId": "tmdb:movie:1372489",
+    "targetCreator": "테라모토 유키요",
+    "reason": "〈바쿠만〉: 오바타는 작중 만화의 개성이 유독 다르면 《Otter No. 11》처럼 어울리는 그림체를 지닌 다른 작가에게 맡긴다고 설명한다. 〈극장판 도라에몽: 진구의 그림이야기〉: 인물이 처음 들어가는 그림에는 두꺼운 유화 물감을 바른 흔적을 살리고, 이후에는 그림마다 다른 붓의 터치를 주었다. 작품 속 작품에 들어갔다는 사실을 테두리보다 먼저 손끝이 알려 줍니다. 《바쿠만》은 가상의 만화에 다른 작가의 손맛을 빌리고, 극장판 도라에몽은 그림을 옮겨갈 때마다 배경의 붓결부터 바꿉니다.",
+    "sourceEvidence": {
+      "url": "https://www.viz.com/blog/posts/interview-takeshi-obata-651",
+      "label": "VIZ · 오바타 다케시 작가 인터뷰",
+      "anchor": "Otter No. 11과 작중 만화의 그림체"
+    },
+    "targetEvidence": {
+      "url": "https://en.mantan-web.jp/e_article/20250228dog00m200074000c.html",
+      "label": "MANTANWEB · 데라모토 유키요 감독 인터뷰",
+      "anchor": "painting 속으로 들어가는 장면의 붓자국"
+    }
+  },
+  {
+    "seedIndex": 496,
+    "source": "MANGA|1985|시티헌터",
+    "sourceId": "catalog:manga:시티헌터:series",
+    "sourceCreator": "호조 츠카사",
+    "mode": "deep",
+    "target": "ANIME|1998|카우보이 비밥",
+    "targetId": "catalog:anime:카우보이비밥:1998",
+    "targetCreator": "와타나베 신이치로",
+    "reason": "《시티헌터》의 료와 카오리는 사회의 비밀스러운 문제를 해결하는 파트너로 일한다. 《카우보이 비밥》에서는 방랑자 스파이크와 은퇴한 사이보그 경찰 제트가 현상금 사냥꾼으로 팀을 이루고 여러 동료를 만난다. 정규 조직 바깥에서 의뢰를 해결하는 직업적 듀오가 각자의 개성 때문에 부딪히면서도 서로를 보완하는 이야기 구조가 닮았다.",
+    "sourceEvidence": {
+      "url": "https://hojo-tsukasa.com/cat-c/1878.html",
+      "label": "공식 출판사·배급사 작품 안내",
+      "anchor": "원작자 공식 40주년 전시 소개: 료와 카오리가 해결사로 여러 의뢰 해결"
+    },
+    "targetEvidence": {
+      "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=41",
+      "label": "선라이즈 1998년 TV판 제작사 공식 자료",
+      "anchor": "방랑자 스파이크와 은퇴한 사이보그 경찰 제트가 현상금 사냥 파트너로 함께 활동"
+    }
+  },
+  {
+    "seedIndex": 497,
+    "source": "MANGA|2011|은수저",
+    "sourceId": "catalog:manga:은수저:series",
+    "sourceCreator": "아라카와 히로무",
+    "mode": "idea",
+    "target": "FILM|2007|라따뚜이",
+    "targetId": "tmdb:movie:2062",
+    "targetCreator": "브래드 버드",
+    "reason": "《은수저》에서 하치켄은 농업학교를 쉽게 보았지만 축사 청소와 가축 돌봄 같은 노동을 직접 하며 자신의 능력을 새로 평가한다. 《라따뚜이》에서는 레미의 예민한 후각을 가족은 음식의 위험을 탐지하는 데 사용하지만 레미는 그것을 요리에 쓰고 싶어 한다. 자신이 잘하는 능력의 가치가 기존 평가 방식이나 집단에서 부여한 역할을 넘어 어떻게 달라지는지 묻는다.",
+    "sourceEvidence": {
+      "url": "https://yenpress.com/titles/9780316416191-silver-spoon-vol-1",
+      "label": "Yen Press 원작 만화 출판사 안내",
+      "anchor": "농업학교의 하치켄, 축사 청소·달걀 수거·송아지 돌봄"
+    },
+    "targetEvidence": {
+      "url": "https://www.pixar.com/ratatouille",
+      "label": "Pixar Animation Studios · 제작진 인물/세계 자료",
+      "anchor": "Remy, Django and Gusteau’s: Remy identifies poisons for his colony; the father fears people. Production designer juxtaposes the noisy kitchen with the hushed dining room and proscenium-like doorway."
+    }
+  },
+  {
+    "seedIndex": 498,
+    "source": "MANGA|1981|터치",
+    "sourceId": "catalog:manga:터치:series",
+    "sourceCreator": "아다치 미츠루",
+    "mode": "idea",
+    "target": "ANIME|2023|장송의 프리렌",
+    "targetId": "tmdb:tv:209867",
+    "targetCreator": "사이토 케이이치로",
+    "reason": "《터치》에서 타츠야는 사고로 세상을 떠난 쌍둥이 동생 카즈야의 빈자리를 안고 야구부에 들어가 미나미의 고시엔 소망을 이어 간다. 《장송의 프리렌》(2023)에서 프리렌은 오랫동안 만나지 못했던 힘멜의 장례 뒤 자신이 사람들을 알아가는 새 여정을 시작한다. 떠난 이의 꿈과 기억을 이어받는 일이 자신의 새로운 삶을 선택하는 과정과 어떻게 연결되는지 묻는다.",
+    "sourceEvidence": {
+      "url": "https://adpocket.shogakukan.co.jp/mangaplanning/detail/470ece82662f34902283de3bedcaf43b83c8c0168ed532ae386e9f6bf6b48879/",
+      "label": "공식 출판사·배급사 작품 안내",
+      "anchor": "카즈야 사고 사망, 타츠야의 야구부 입부와 미나미의 고시엔 소망, 대사 없이 풍경과 간격으로 심리 표현"
+    },
+    "targetEvidence": {
+      "url": "https://madhouse.co.jp/english/works/tv_frieren-anime/",
+      "label": "매드하우스 2023년 TV판 제작사 소개",
+      "anchor": "힘멜 장례를 통해 남을 이해하지 않았다는 후회, 사람들을 더 배우기 위한 새 여행"
+    }
+  },
+  {
+    "seedIndex": 499,
+    "source": "MANGA|1999|플라네테스",
+    "sourceId": "catalog:manga:플라네테스:series",
+    "sourceCreator": "유키무라 마코토",
+    "mode": "deep",
+    "target": "FILM|2013|그래비티",
+    "targetId": "tmdb:movie:49047",
+    "targetCreator": "알폰소 쿠아론",
+    "reason": "《플라네테스》에서 하치마키는 꿈꾸던 우주 탐험과 달리 현실에서는 우주 쓰레기를 회수하는 노동을 하고 동료 유리는 아내의 상실에서 벗어나기 어렵다. 《그래비티》에서는 우주 파편이 셔틀을 파괴하면서 스톤의 생명을 위협한다. 인간이 우주에 남긴 폐기물이 미래의 꿈을 위협하는 현실적 위험이라는 점에서, 그것을 치우는 일상 노동과 생존 재난을 다른 위치에서 보여 준다.",
+    "sourceEvidence": {
+      "url": "https://cstation.kodansha.co.jp/mangaip/database/0000007603",
+      "label": "고단샤 원작 만화 IP 자료",
+      "anchor": "하치마키는 우주 폐기물 회수선에 탑승하고 유리는 죽은 아내의 기억에 머물러 있음"
+    },
+    "targetEvidence": {
+      "url": "https://catalog.afi.com/Film/69732-GRAVITY",
+      "label": "AFI 2013년 영화 상세 줄거리",
+      "anchor": "우주 파편이 셔틀을 파괴하고 스톤이 코왈스키의 도움을 받다가 홀로 생존할 방법을 찾음"
+    }
+  },
+  {
+    "seedIndex": 500,
+    "source": "MANGA|1998|히카루의 바둑",
+    "sourceId": "catalog:manga:히카루의바둑:series",
+    "sourceCreator": "홋타 유미 · 오바타 타케시",
+    "mode": "idea",
+    "target": "FILM|2020|소울",
+    "targetId": "tmdb:movie:508442",
+    "targetCreator": "피트 닥터",
+    "reason": "《히카루의 바둑》에서 히카루는 옛 바둑 명인 사이의 영혼을 만난 뒤 자신의 힘으로 바둑을 배우고 두려 한다. 《소울》에서는 조가 자신만의 목표를 강요하던 태도에서 벗어나 22가 지구에서 자신의 삶을 찾아가는 과정을 돕는다. 타인의 경험과 지혜를 빌릴 수 있어도 자신의 꿈과 감각은 대신 만들어 줄 수 없다는 문제로 이어진다.",
+    "sourceEvidence": {
+      "url": "https://www.viz.com/manga-books/manga/hikaru-no-go-volume-1/product/337",
+      "label": "VIZ 원작 만화 출판사 안내",
+      "anchor": "피 묻은 낡은 바둑판, 사이의 영혼과 의식을 공유하는 히카루, 신의 한 수"
+    },
+    "targetEvidence": {
+      "url": "https://www.pixar.com/soul",
+      "label": "Pixar Animation Studios · 제작진 인물/세계 자료",
+      "anchor": "Joe, 22, Moonwind; The Hall of Everything. Joe’s coveted jazz gig is interrupted; 22 resists Earth. Pilcher describes interaction restoring color in the hall."
+    }
+  },
+  {
+    "seedIndex": 501,
+    "source": "MANGA|2007|3월의 라이온",
+    "sourceId": "catalog:manga:3월의라이온:series",
+    "sourceCreator": "우미노 치카",
+    "mode": "mood",
+    "target": "ANIME|2012|늑대아이",
+    "targetId": "anilist:12355",
+    "targetCreator": "호소다 마모루",
+    "reason": "《3월의 라이온》에서 가족을 잃어 홀로 살아가는 레이는 가와모토 자매들과 어울리며 잊고 지낸 일상의 온기를 조금씩 회복한다. 《늑대아이》의 하나는 남편의 죽음 뒤 어린 아메와 유키를 기르려고 시골의 낡은 집으로 옮긴다. 상실 이후 가족의 새로운 모습이 만들어지는 과정에서 거창한 위로보다 매일의 집과 돌봄에서 느끼는 온기가 닮았다.",
+    "sourceEvidence": {
+      "url": "https://3lion.younganimal.com/story.html",
+      "label": "공식 출판사·배급사 작품 안내",
+      "anchor": "가족 잃은 17세 프로 기원인 키리야마 레이와 가와모토 가족과의 만남"
+    },
+    "targetEvidence": {
+      "url": "https://gkids.com/films/wolf-children/",
+      "label": "공식 출판사·배급사·제작사 작품 안내",
+      "anchor": "아버지 죽음 후 반인반늑대 자녀 아메·유키를 기르기 위해 시골로 이주하는 하나"
+    }
+  },
+  {
+    "seedIndex": 504,
+    "source": "MANGA|1999|나루토",
+    "sourceId": "catalog:manga:나루토:series",
+    "sourceCreator": "키시모토 마사시",
+    "mode": "visual",
+    "target": "FILM|2003|매트릭스 2: 리로디드",
+    "targetId": "tmdb:movie:604",
+    "targetCreator": "라나 워쇼스키·릴리 워쇼스키",
+    "reason": "〈나루토〉: 나루토를 앞쪽에는 크게, 가운데로 갈수록 작은 형상으로 거듭 그려 같은 얼굴들이 차지하는 공간의 깊이를 만든다. 〈매트릭스 2: 리로디드〉: 한 스미스가 무리로 늘어나는 장면에서 대역들의 얼굴을 휴고 위빙의 디지털 얼굴로 바꿨다. 나루토의 분신은 같은 모습을 크기별로 다시 그려 지면을 채운다. 스미스의 분신은 반대로 서로 다른 몸이 움직이게 두고 얼굴을 하나로 통일한다.",
+    "sourceEvidence": {
+      "url": "https://cmsapi-frontend.naruto-official.com/site/api/naruto/Image/get?path=%2Fnaruto%2Fen%2Fnews%2F2023%2F03%2F13%2FfnWGZXjV6TdRD5ea%2F%E7%B9%A7%EF%BD%AB%E7%B9%A7%E5%90%B6%E3%83%A1%E8%A0%A2%E5%B4%8E%C2%80%E3%83%BB%E8%B1%AC%EF%BD%B7%E8%9E%9F%E6%9A%B4en_image3.jpg",
+      "label": "NARUTO 공식 사이트 원작 지면",
+      "anchor": "Shadow Clone Jutsu: 두 쪽 폭의 분신 장면"
+    },
+    "targetEvidence": {
+      "url": "https://www.theguardian.com/science/2003/may/22/film",
+      "label": "존 게이타 시각효과 감독 인터뷰",
+      "anchor": "Burly Brawl의 스미스 대역과 디지털 얼굴"
+    }
+  },
+  {
+    "seedIndex": 505,
+    "source": "BOOK|1898|나사의 회전",
+    "sourceId": "catalog:book:나사의회전:series",
+    "sourceCreator": "헨리 제임스",
+    "mode": "idea",
+    "target": "FILM|2009|마더",
+    "targetId": "tmdb:movie:30018",
+    "targetCreator": "봉준호",
+    "reason": "《나사의 회전》의 가정교사는 돌보는 아이들을 지키려는 마음으로 저택의 이상한 방문자를 해석하지만 그 관찰이 무엇을 뜻하는지 확신하기 어렵다. 《마더》(2009)의 어머니는 도준의 유죄를 받아들일 수 없어 직접 사건을 조사하고 자신이 원하지 않았던 진실에 가까워진다. 아이가 안전하기를 바라는 진심과 관찰한 증거를 객관적으로 판단할 의무가 충돌하는 순간을 공유한다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/209/pg209-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "도입부 50–56·116행: 크리스마스 괴담과 더글러스가 읽는 원고; 309–317행: 성벽 위에 있는 낯선 남성을 보는 가정교사"
+    },
+    "targetEvidence": {
+      "url": "https://www.magpictures.com/mother/home/",
+      "label": "Magnolia Pictures 2009년판 공식 배급 자료",
+      "anchor": "어머니가 도준의 유죄를 믿지 않고 직접 조사하며 충격적인 사실을 마주함"
+    }
+  },
+  {
+    "seedIndex": 507,
+    "source": "BOOK|1890|도리언 그레이의 초상",
+    "sourceId": "catalog:book:도리언그레이의초상:series",
+    "sourceCreator": "오스카 와일드",
+    "mode": "idea",
+    "target": "FILM|2019|어스",
+    "targetId": "tmdb:movie:458723",
+    "targetCreator": "조던 필",
+    "reason": "《도리언 그레이의 초상》(1890)에서 도리언은 해리 경의 말에 영향을 받아 초상화가 대신 늙고 자기 모습은 젊음을 유지하기를 바란다. 《어스》(2019)의 가족은 자기와 똑같은 모습을 지닌 위협적 인물들을 만난다. 눈앞의 아름답고 평온한 모습과 분리하고 싶었던 현실이 자기 모습을 닮은 타자로 돌아올 때 그 존재에게 책임을 질 수 있는지 묻는다.",
+    "sourceEvidence": {
+      "url": "https://en.wikisource.org/wiki/Lippincott%27s_Monthly_Magazine/Volume_46/July_1890/The_Picture_of_Dorian_Gray/Chapter_2",
+      "label": "Lippincott’s Monthly Magazine 1890년 초출 원문",
+      "anchor": "제2장 해리 경의 젊음·쾌락 찬양, 초상화 대신 늙기를 바라는 도리언"
+    },
+    "targetEvidence": {
+      "url": "https://www.universalpicturesathome.com/movies/us",
+      "label": "Universal 공식 2019년작 소개",
+      "anchor": "American family confronted by uncanny doppelgangers of themselves"
+    }
+  },
+  {
+    "seedIndex": 508,
+    "source": "BOOK|1897|드라큘라",
+    "sourceId": "catalog:book:드라큘라:series",
+    "sourceCreator": "브램 스토커",
+    "mode": "story",
+    "target": "FILM|2013|올드보이",
+    "targetId": "tmdb:movie:87516",
+    "targetCreator": "스파이크 리",
+    "reason": "《드라큘라》에서 하커는 성의 문이 잠겼음을 알게 되어 초대받은 손님이 아니라 포로가 되었다는 사실을 깨닫는다. 《올드보이》(2013)의 조 두셋은 이유도 모른 채 20년간 감금된 뒤 갑자기 풀려나 자신을 가둔 이를 찾는다. 닫힌 공간에서 이유조차 알 수 없는 억압을 경험한 인물이 이전에 믿었던 세계를 바꾸어 해석해야 한다는 출발점이 닮았다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/345/pg345-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "Chapter II–III, 275–282행: 하커가 모든 문이 잠긴 성에서 자신이 갇힌 것을 깨달음"
+    },
+    "targetEvidence": {
+      "url": "https://www.sonypictures.com/movies/oldboy",
+      "label": "Sony Pictures 2013 배급 소개",
+      "anchor": "스무 해 수감되었던 조 두셋은 이유 없이 석방된 뒤 자신을 가둔 이와 이유를 찾으려 한다."
+    }
+  },
+  {
+    "seedIndex": 509,
+    "source": "MANGA|1984|드래곤볼",
+    "sourceId": "catalog:manga:드래곤볼:series",
+    "sourceCreator": "토리야마 아키라",
+    "mode": "idea",
+    "target": "FILM|1979|스토커",
+    "targetId": "tmdb:movie:1398",
+    "targetCreator": "안드레이 타르콥스키",
+    "reason": "《드래곤볼》의 손오공과 부르마는 소원을 들어주는 일곱 구슬을 찾으러 여행을 떠난다. 《스토커》(1979)의 안내자는 작가와 교수를 간절한 소망을 실현한다는 방으로 안내한다. 소원을 성취할 수 있는 대상을 찾는 여정을 통해 무엇을 진정으로 바라고 있는지 시험하는 구조가, 밝은 모험담과 철학적 영화에서 다르게 나타난다.",
+    "sourceEvidence": {
+      "url": "https://www.viz.com/manga-books/manga/dragon-ball-volume-1/product/104",
+      "label": "공식 출판사·배급사·제작사 작품 안내",
+      "anchor": "꼬리 달린 순진한 소년 손오공과 일곱 드래곤볼을 모으려는 부르마의 만남"
+    },
+    "targetEvidence": {
+      "url": "https://www.criterion.com/films/28150-stalker",
+      "label": "Criterion 배급 소개",
+      "anchor": "안내자가 작가와 교수 두 사람을 위험한 구역 안에 있는 소원을 이룬다는 방까지 인도한다."
+    }
+  },
+  {
+    "seedIndex": 512,
+    "source": "MANGA|1994|명탐정 코난",
+    "sourceId": "catalog:manga:명탐정코난:series",
+    "sourceCreator": "아오야마 고쇼",
+    "mode": "deep",
+    "target": "ANIME|2004|몬스터",
+    "targetId": "catalog:anime:몬스터:2004",
+    "targetCreator": "코지마 마사유키",
+    "reason": "《명탐정 코난》의 고교 탐정 신이치는 어린아이의 모습이 되자 코난이라는 가명으로 자신을 바꾼 자들을 추적한다. 《몬스터》(2004)에서는 덴마가 자신이 과거 살려 준 요한을 뒤쫓는 동시에 자신을 범인으로 의심하는 경찰에게 쫓긴다. 기존 신분과 공적 도움을 온전히 활용하기 어려운 조사자가 정체와 안전을 지키며 자신이 연루된 사건을 추적한다는 점이 닮았다.",
+    "sourceEvidence": {
+      "url": "https://www.viz.com/manga-books/manga/case-closed-volume-1/product/198",
+      "label": "공식 출판사·배급사 작품 안내",
+      "anchor": "고교 탐정 쿠도 신이치가 코난이라는 가명으로 자신을 바꾼 자들을 추적"
+    },
+    "targetEvidence": {
+      "url": "https://www.b-ch.com/titles/2479/",
+      "label": "반다이 채널 · 2004년 TV 애니메이션 인물·회차 소개",
+      "anchor": "경찰의 추적을 받는 신경외과의 덴마가 과거에 목숨을 구한 요한을 뒤쫓는다."
+    }
+  },
+  {
+    "seedIndex": 518,
+    "source": "MANGA|2008|신부 이야기",
+    "sourceId": "catalog:manga:신부이야기:series",
+    "sourceCreator": "모리 카오루",
+    "mode": "idea",
+    "target": "ANIME|2016|이 세상의 한구석에",
+    "targetId": "anilist:15227",
+    "targetCreator": "카타부치 스나오",
+    "reason": "《신부 이야기》에서 아미르는 새 가정에 적응하지만 친정 가족이 다른 혼인을 요구하자 자신이 꾸린 관계를 지키려 한다. 《이 세상의 한구석에》의 스즈는 결혼해 남편 가족이 사는 구레로 옮기고 전쟁이 일상을 뒤흔드는 상황에서 살림을 이어 간다. 개인이 마음대로 정하기 어려운 역사적·사회적 조건 속에서도 자신이 사는 장소와 관계에 의미를 만들어 가는 여성의 삶을 바라보게 한다.",
+    "sourceEvidence": {
+      "url": "https://yenpress.com/titles/9780316194464-a-bride-s-story-vol-2",
+      "label": "Yen Press 원작 만화 출판사 안내",
+      "anchor": "친정 가족이 다른 혼인을 요구하자 현재의 가정을 지키려는 아미르"
+    },
+    "targetEvidence": {
+      "url": "https://hiff.jp/en/program/in-this-corner-of-the-world/",
+      "label": "히로시마국제영화제 2016년판 공식 상영 정보",
+      "anchor": "스즈가 남편 가족이 사는 구레로 옮기고 전쟁 폭격으로 일상이 무너짐"
+    }
+  },
+  {
+    "seedIndex": 519,
+    "source": "BOOK|1878|안나 카레니나",
+    "sourceId": "catalog:book:안나카레니나:series",
+    "sourceCreator": "레프 톨스토이",
+    "mode": "idea",
+    "target": "FILM|2015|캐롤",
+    "targetId": "tmdb:movie:258480",
+    "targetCreator": "토드 헤인스",
+    "reason": "《안나 카레니나》의 첫머리에서 오블론스키의 불륜은 아내와 자녀, 집안의 생활 전체를 흔드는 갈등을 만든다. 《캐롤》의 캐롤은 테레즈와의 사랑 때문에 남편에게 어머니의 자격까지 의심받는다. 개인의 사적인 사랑이 가족 구성원에 대한 책임과 어떤 관계에 있는지, 그리고 사회가 그 책임을 남녀에게 같은 기준으로 요구하는지 생각하게 한다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/1399/pg1399-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "Part One Chapter 1, 43–47행: 오블론스키의 부정이 드러난 뒤 가족과 가정생활 전반의 혼란"
+    },
+    "targetEvidence": {
+      "url": "https://cdn-media.festival-cannes.com/film_film/0002/15/935531a9da842a4f4a7f4f9181e362c074ef15cf.pdf#page=2",
+      "label": "제작사 공식 칸 영화제 프레스노트",
+      "anchor": "테레즈와 캐롤의 만남, 배우자의 양육권 압박, 가족과 사회의 기대를 벗어난 여행"
+    }
+  },
+  {
+    "seedIndex": 521,
+    "source": "BOOK|1900|오즈의 마법사",
+    "sourceId": "catalog:book:오즈의마법사:series",
+    "sourceCreator": "라이먼 프랭크 바움",
+    "mode": "deep",
+    "target": "FILM|2006|리틀 미스 선샤인",
+    "targetId": "tmdb:movie:773",
+    "targetCreator": "조너선 데이턴 · 발레리 패리스",
+    "reason": "《오즈의 마법사》에서 도로시는 뇌를 바라는 허수아비, 심장을 원하는 양철 나무꾼 등과 함께 에메랄드 시티로 향한다. 《리틀 미스 선샤인》에서는 서로 다른 문제를 가진 가족들이 올리브의 미인대회 출전을 위해 한 차량에 모여 여행한다. 목적지의 선물이나 상보다 서로를 도우며 길을 가는 과정이 인물들의 부족함을 바꾸는 여정 구조를 공유한다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/55/pg55-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "186·233–274행: 노란 벽돌길과 허수아비의 동행; 325–398행: 양철 나무꾼; 573–611행: 강물에 길을 잃은 일행"
+    },
+    "targetEvidence": {
+      "url": "https://www.20thcenturystudios.com/movies/little-miss-sunshine",
+      "label": "20th Century Studios 공식 작품 소개",
+      "anchor": "Hoovers travel together from Albuquerque to pageant in Redondo Beach for seven year old Olive; learn to trust"
+    }
+  },
+  {
+    "seedIndex": 522,
+    "source": "MANGA|2007|우주형제",
+    "sourceId": "catalog:manga:우주형제:series",
+    "sourceCreator": "코야마 츄야",
+    "mode": "visual",
+    "target": "FILM|2021|듄",
+    "targetId": "tmdb:movie:438631",
+    "targetCreator": "드니 빌뇌브",
+    "reason": "〈우주형제〉: 뭇타의 손목에 달린 장치 셋 중 가운데 것은 헬멧 안에 표시되는 정보를 조작하는 터치패드다. 〈듄〉: 코에 꽂는 고리와 튜브, 물을 저장하는 주머니를 실제 착용할 의상에 나누어 붙여 수분을 회수하는 기능을 드러낸다. 의상에서 장식처럼 보이는 부품을 따라가 보세요. 뭇타의 손목 상자는 헬멧 화면을 움직이고, 《듄》의 코 옆 튜브와 주머니는 몸에서 빠진 물이 어디로 가는지 알려 줍니다.",
+    "sourceEvidence": {
+      "url": "https://koyamachuya.com/contents/105325/",
+      "label": "고야마 주야 원작 공식 · 우주복 감수 자료",
+      "anchor": "뭇타의 팔목 상자 세 개 중 가운데 터치패드"
+    },
+    "targetEvidence": {
+      "url": "https://www.wired.com/video/watch/wired-news-and-science-dune-costume-designers-break-down-dunes-stillsuits",
+      "label": "WIRED · 영화 의상 디자이너 웨스트·모건 인터뷰",
+      "anchor": "nose ring, tubing, water catchpockets"
+    }
+  },
+  {
+    "seedIndex": 523,
+    "source": "MANGA|1997|원피스",
+    "sourceId": "catalog:manga:원피스:series",
+    "sourceCreator": "오다 에이치로",
+    "mode": "visual",
+    "target": "FILM|1968|2001 스페이스 오디세이",
+    "targetId": "tmdb:movie:62",
+    "targetCreator": "스탠리 큐브릭",
+    "reason": "《원피스》의 나미 기술명과 인물을 중심으로 모인 집중선은 한 컷에서 전기 공격의 방향을 만든다. 《2001 스페이스 오디세이》의 스타게이트 시퀀스는 더글러스 트럼불이 개발한 슬릿스캔 촬영으로 움직이는 빛줄기가 이어지는 시각을 만든다. 한쪽은 지면 위 집중선으로, 다른 한쪽은 촬영 중 빛이 남긴 흐름으로 화면의 깊이와 운동 방향을 지시한다.",
+    "sourceEvidence": {
+      "url": "https://mangaart.jp/works/OP_TP_021",
+      "label": "슈에이샤 원화 아카이브",
+      "anchor": "Thunder Lance Tempo, 집중선의 소실점"
+    },
+    "targetEvidence": {
+      "url": "https://archives.arts.ac.uk/Calmview/Record.aspx?id=SK%2F12%2F8%2F1%2F78&src=CalmView.Catalog",
+      "label": "스탠리 큐브릭 아카이브 · 더글러스 트럼불 기술문서",
+      "anchor": "2001 스타게이트 시퀀스용 슬릿스캔(움직이는 빛줄기 사진) 기술 설명, 진행 과정 도식"
+    }
+  },
+  {
+    "seedIndex": 524,
+    "source": "BOOK|1861|위대한 유산",
+    "sourceId": "catalog:book:위대한유산:series",
+    "sourceCreator": "찰스 디킨스",
+    "mode": "idea",
+    "target": "FILM|2014|그랜드 부다페스트 호텔",
+    "targetId": "tmdb:movie:120467",
+    "targetCreator": "웨스 앤더슨",
+    "reason": "《위대한 유산》의 핍은 에스텔라 앞에서 자신에게 친절했던 조의 소박함이 부끄러워 그를 가르치려 한다. 《그랜드 부다페스트 호텔》에서는 호텔의 구스타브와 어린 로비 보이 제로가 함께 모험을 겪으며 신뢰를 이어 간다. 타인의 지위나 교양을 기준으로 관계의 가치를 판단하는 태도와 직업적 서열을 넘어 우정을 지키는 태도가 대비된다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/1400/pg1400-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "1546행: 조에게 공부를 가르치며 에스텔라의 평가를 의식하는 핍; 909행: 모멸감; 2071행: 행운의 첫날에 느낀 외로움"
+    },
+    "targetEvidence": {
+      "url": "https://www.criterion.com/films/29601-the-grand-budapest-hotel",
+      "label": "Criterion 배급 소개",
+      "anchor": "호텔 컨시어지 구스타브와 로비보이 제로는 르네상스 그림과 유산 분쟁에 얽혀 우정을 쌓고 주변 정치 질서가 격변한다."
+    }
+  },
+  {
+    "seedIndex": 525,
+    "source": "MANGA|1990|유유백서",
+    "sourceId": "catalog:manga:유유백서:series",
+    "sourceCreator": "토가시 요시히로",
+    "mode": "story",
+    "target": "FILM|2020|소울",
+    "targetId": "tmdb:movie:508442",
+    "targetCreator": "피트 닥터",
+    "reason": "《유유백서》의 유스케는 불량 학생으로 평가받다가 차에 치일 아이를 구하고 죽은 뒤 다시 살 기회를 받는다. 《소울》의 조 역시 꿈꾸던 무대를 앞두고 사고로 영혼의 세계에 간 다음 자신이 살던 세계로 돌아가려 한다. 뜻밖의 죽음에 가까운 사건으로 처음 세웠던 삶의 기준을 다시 살펴보게 되는 초자연적 성장담이다.",
+    "sourceEvidence": {
+      "url": "https://www.viz.com/manga-books/manga/yuyu-hakusho-volume-1-0/product/159",
+      "label": "공식 출판사·배급사·제작사 작품 안내",
+      "anchor": "불량 학생 유스케가 아이를 구하다 죽어 저승에서 두 번째 생명의 기회를 받음"
+    },
+    "targetEvidence": {
+      "url": "https://www.pixar.com/soul",
+      "label": "Pixar Animation Studios · 제작진 인물/세계 자료",
+      "anchor": "Joe, 22, Moonwind; The Hall of Everything. Joe’s coveted jazz gig is interrupted; 22 resists Earth. Pilcher describes interaction restoring color in the hall."
+    }
+  },
+  {
+    "seedIndex": 526,
+    "source": "BOOK|1865|이상한 나라의 앨리스",
+    "sourceId": "catalog:book:이상한나라의앨리스:series",
+    "sourceCreator": "루이스 캐럴",
+    "mode": "visual",
+    "target": "TV|2021|오징어 게임",
+    "targetId": "tmdb:tv:93405",
+    "targetCreator": "황동혁",
+    "reason": "〈이상한 나라의 앨리스〉: 테니얼의 4장 삽화에서 몸이 자란 앨리스는 천장에 고개를 붙이고 팔 하나를 창밖으로 빼고 있다. 구부린 몸이 방을 거의 채운다. 〈오징어 게임〉: 채경선 미술감독은 달고나 게임의 놀이터를 어른 배우들의 몸에 비해 터무니없이 크게 세워, 어린 시절에 놀이터를 올려다보던 비율을 되살렸다. 방의 천장을 자로 삼으면 앨리스가 얼마나 커졌는지 보인다. 놀이터 미끄럼틀을 자로 삼으면 이번에는 어른들이 아이만 해진다.",
+    "sourceEvidence": {
+      "url": "https://www.victorianweb.org/victorian/art/illustration/tenniel/alice/4.1.jpg",
+      "label": "존 테니얼 · 토끼 집 장면 원 삽화",
+      "anchor": "4장 도판: 실내, 창밖으로 빠져나간 팔과 낮은 천장. 텍스트나 후대 영상화가 아닌 삽화만 비교."
+    },
+    "targetEvidence": {
+      "url": "https://www.thewrap.com/squid-game-production-design-sets-explained-netflix/",
+      "label": "시즌 1 미술감독 채경선 인터뷰와 세트 사진",
+      "anchor": "oversized playground, 달고나 단락과 캐릭터 관점의 scale 답변."
+    }
+  },
+  {
+    "seedIndex": 532,
+    "source": "BOOK|1886|지킬 박사와 하이드 씨",
+    "sourceId": "catalog:book:지킬박사와하이드씨:series",
+    "sourceCreator": "로버트 루이스 스티븐슨",
+    "mode": "idea",
+    "target": "FILM|2008|다크 나이트",
+    "targetId": "tmdb:movie:155",
+    "targetCreator": "크리스토퍼 놀런",
+    "reason": "《지킬 박사와 하이드 씨》에서는 존경받는 지킬이 자신의 숨겨진 욕망을 하이드라는 별도의 존재로 분리하지만 그 행동의 결과에서 벗어나지 못한다. 《다크 나이트》의 하비 덴트는 정의를 수호하는 검사였다가 개인적 비극 뒤 타인을 심판하는 이중적 존재가 된다. 공적으로 옳다고 인정받았던 정체성과 사적인 분노가 갈라졌을 때 자신의 행동에 대한 책임을 계속 져야 하는가를 묻는다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/43/pg43-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "Dr. Lanyon’s Narrative, 597–599행; Henry Jekyll’s Full Statement, 601–606행"
+    },
+    "targetEvidence": {
+      "url": "https://watch.afi.com/movie/the-dark-knight",
+      "label": "AFI 공식 영화 소개",
+      "anchor": "배트맨이 고든과 하비 덴트와 함께 범죄를 막으려 하지만 조커의 등장으로 스스로 지켜온 행동 기준이 위협받는다."
+    }
+  },
+  {
+    "seedIndex": 537,
+    "source": "BOOK|1895|타임 머신",
+    "sourceId": "catalog:book:타임머신:series",
+    "sourceCreator": "허버트 조지 웰스",
+    "mode": "idea",
+    "target": "FILM|2019|어스",
+    "targetId": "tmdb:movie:458723",
+    "targetCreator": "조던 필",
+    "reason": "《타임 머신》 속 엘로이와 몰록은 지상과 지하로 갈라져 살아가는 미래의 두 인간 집단이다. 《어스》(2019)에서는 지상의 가족이 자신들을 닮은 지하의 존재들과 마주한다. 평온한 지상 생활의 이면에 어둠 속 다른 집단이 존재한다는 공간 구조를 통해 한 사회 내부의 불평등과 타자화를 구체화한다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/35/pg35-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "Chapter IX, 424–467행: 몰록과 엘로이에 대한 탐색과 계급 가설의 수정"
+    },
+    "targetEvidence": {
+      "url": "https://www.universalpicturesathome.com/movies/us",
+      "label": "Universal 공식 2019년작 소개",
+      "anchor": "American family confronted by uncanny doppelgangers of themselves"
+    }
+  },
+  {
+    "seedIndex": 538,
+    "source": "MANGA|1998|피아노의 숲",
+    "sourceId": "catalog:manga:피아노의숲:series",
+    "sourceCreator": "잇시키 마코토",
+    "mode": "visual",
+    "target": "FILM|2020|소울",
+    "targetId": "tmdb:movie:508442",
+    "targetCreator": "피트 닥터",
+    "reason": "〈피아노의 숲〉: 나무가 우뚝 선 숲과 피아노·오케스트라를 가로로 넓은 한 화면에 겹쳐 놓는다. 실제 공연장의 소재지라는 주장은 아니다. 〈소울〉: 조가 연주에 몰입하면 원래 무대가 푸른빛의 추상 공간으로 대체된다. 두 피아노 연주에서 무대 뒤가 어떻게 바뀌는지 보세요. 잇시키는 악단 뒤에 숲을 펼쳐 카이의 연주를 그려내고, 픽사는 조가 몰입할수록 클럽 대신 푸른 공간을 남깁니다.",
+    "sourceEvidence": {
+      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/comicdays_team/20200427/20200427153036.jpg",
+      "label": "고단샤 코믹 DAYS · 잇시키 마코토 원작 도판",
+      "anchor": "굵은 나무줄기 아래에 그랜드피아노와 오케스트라를 함께 놓은 가로 화면"
+    },
+    "targetEvidence": {
+      "url": "https://lumiere-a.akamaihd.net/v1/documents/soul_production_notes_final_10-14-20_3d1e05e6.pdf#page=18",
+      "label": "Disney/Pixar · 소울 공식 제작노트",
+      "anchor": "재즈 클럽의 오디션에서 들어가는 The Zone"
+    }
+  },
+  {
+    "seedIndex": 539,
+    "source": "MANGA|2012|하이큐!!",
+    "sourceId": "catalog:manga:하이큐:series",
+    "sourceCreator": "후루다테 하루이치",
+    "mode": "idea",
+    "target": "ANIME|2014|핑퐁",
+    "targetId": "catalog:anime:핑퐁:2014",
+    "targetCreator": "유아사 마사아키",
+    "reason": "《하이큐!!》의 히나타는 경기에서 자신을 이긴 카게야마와 같은 팀이 되어 그와 협력해야만 한다. 《핑퐁》의 페코와 스마일은 오래된 친구이자 같은 탁구부의 선수지만 재능과 훈련에 다른 태도를 지닌다. 이기고 싶은 상대가 자신의 성장을 돕는 사람일 때 승리와 동료의 관계를 어떻게 받아들일지 보여 준다.",
+    "sourceEvidence": {
+      "url": "https://www.viz.com/haikyu",
+      "label": "VIZ 원작 만화 출판사 안내",
+      "anchor": "2012년 연재 시작, 작지만 점프력 강한 히나타, 라이벌 카게야마와 팀 동료가 됨"
+    },
+    "targetEvidence": {
+      "url": "https://fujicreative.co.jp/forBuyers/animation/ping-pong/",
+      "label": "후지크리에이티브 2014년 TV판 배급 소개",
+      "anchor": "페코와 스마일은 오랜 친구이자 같은 학교 탁구부, 연습에 상이한 태도"
+    }
+  },
+  {
+    "seedIndex": 540,
+    "source": "BOOK|1884|허클베리 핀의 모험",
+    "sourceId": "catalog:book:허클베리핀의모험:series",
+    "sourceCreator": "마크 트웨인",
+    "mode": "idea",
+    "target": "FILM|2019|조조 래빗",
+    "targetId": "tmdb:movie:515001",
+    "targetCreator": "타이카 와이티티",
+    "reason": "《허클베리 핀의 모험》의 허크는 사회가 당연하다고 여기는 노예제 규범과 짐과 나눈 우정 사이에서 판단을 내려야 한다. 《조조 래빗》의 조조는 어머니가 유대인 소녀를 집에 숨겨 주고 있음을 발견하고 자신이 배운 편견과 실제로 만나게 된 사람 사이에서 혼란을 겪는다. 사회의 명령대로 믿고 행동할지 개인의 관계를 통해 잘못된 믿음을 수정할지 묻는다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/76/pg76-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "Chapter XXVIII, 2719–2723·2871–2893행: 메리 제인에게 사기 사실 알리기와 짐의 안전 고민; Chapter XXXI, 3325–3329행: 사회 규범과 짐의 우정 사이 갈등"
+    },
+    "targetEvidence": {
+      "url": "https://www.searchlightpictures.com/jojorabbit/",
+      "label": "Searchlight Pictures 공식 소개",
+      "anchor": "외로운 독일 소년 조조가 어머니가 집에 유대인 소녀를 숨겨 돌보고 있음을 발견하면서 세계관이 흔들린다."
+    }
+  }
+]

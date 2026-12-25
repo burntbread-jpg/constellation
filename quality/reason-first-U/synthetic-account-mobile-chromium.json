@@ -1,0 +1,290 @@
+{
+  "method": "Two isolated synthetic Supabase Auth accounts in real browser. Actual handlers and normal archive RPC request body, no production data or external account.",
+  "profiles": [
+    {
+      "account": "family-fixture@example.test",
+      "steps": [
+        {
+          "n": 0,
+          "items": [
+            {
+              "id": "catalog:book:빌러비드:series",
+              "title": "빌러비드",
+              "personalization": 0,
+              "similarity": 0.7403
+            },
+            {
+              "id": "fallback:anime:gunbuster",
+              "title": "건버스터",
+              "personalization": 0,
+              "similarity": 0.8557
+            },
+            {
+              "id": "static:game:SIGNALIS",
+              "title": "SIGNALIS",
+              "personalization": 0,
+              "similarity": 0.6233
+            }
+          ],
+          "signals": 0
+        },
+        {
+          "n": 1,
+          "items": [
+            {
+              "id": "catalog:book:빌러비드:series",
+              "title": "빌러비드",
+              "personalization": 0.2257,
+              "archiveMatch": {
+                "tag": "가족",
+                "boost": 0.2257
+              },
+              "similarity": 0.7403
+            },
+            {
+              "id": "fallback:anime:gunbuster",
+              "title": "건버스터",
+              "personalization": 0.1677,
+              "archiveMatch": {
+                "tag": "상실",
+                "boost": 0.1677
+              },
+              "similarity": 0.8557
+            },
+            {
+              "id": "catalog:book:로드:series",
+              "title": "로드",
+              "personalization": 0.2257,
+              "archiveMatch": {
+                "tag": "가족",
+                "boost": 0.2257
+              },
+              "similarity": 0.697
+            }
+          ],
+          "signals": 1
+        },
+        {
+          "n": 3,
+          "items": [
+            {
+              "id": "catalog:book:빌러비드:series",
+              "title": "빌러비드",
+              "personalization": 0.26,
+              "archiveMatch": {
+                "tag": "가족",
+                "boost": 0.26
+              },
+              "similarity": 0.7403
+            },
+            {
+              "id": "fallback:anime:gunbuster",
+              "title": "건버스터",
+              "personalization": 0.1042,
+              "archiveMatch": {
+                "tag": "성장",
+                "boost": 0.1042
+              },
+              "similarity": 0.8557
+            },
+            {
+              "id": "catalog:book:로드:series",
+              "title": "로드",
+              "personalization": 0.26,
+              "archiveMatch": {
+                "tag": "가족",
+                "boost": 0.26
+              },
+              "similarity": 0.697
+            }
+          ],
+          "signals": 3
+        },
+        {
+          "n": 5,
+          "items": [
+            {
+              "id": "catalog:book:빌러비드:series",
+              "title": "빌러비드",
+              "personalization": 0.26,
+              "archiveMatch": {
+                "tag": "가족",
+                "boost": 0.26
+              },
+              "similarity": 0.7403
+            },
+            {
+              "id": "fallback:anime:gunbuster",
+              "title": "건버스터",
+              "personalization": 0.1389,
+              "archiveMatch": {
+                "tag": "성장",
+                "boost": 0.1389
+              },
+              "similarity": 0.8557
+            },
+            {
+              "id": "catalog:book:로드:series",
+              "title": "로드",
+              "personalization": 0.26,
+              "archiveMatch": {
+                "tag": "가족",
+                "boost": 0.26
+              },
+              "similarity": 0.697
+            }
+          ],
+          "signals": 5
+        }
+      ]
+    },
+    {
+      "account": "sf-fixture@example.test",
+      "steps": [
+        {
+          "n": 0,
+          "items": [
+            {
+              "id": "catalog:book:빌러비드:series",
+              "title": "빌러비드",
+              "personalization": 0,
+              "similarity": 0.7403
+            },
+            {
+              "id": "fallback:anime:gunbuster",
+              "title": "건버스터",
+              "personalization": 0,
+              "similarity": 0.8557
+            },
+            {
+              "id": "static:game:SIGNALIS",
+              "title": "SIGNALIS",
+              "personalization": 0,
+              "similarity": 0.6233
+            }
+          ],
+          "signals": 0
+        },
+        {
+          "n": 1,
+          "items": [
+            {
+              "id": "catalog:book:빌러비드:series",
+              "title": "빌러비드",
+              "personalization": 0.1557,
+              "archiveMatch": {
+                "tag": "기억",
+                "boost": 0.1557
+              },
+              "similarity": 0.7403
+            },
+            {
+              "id": "static:game:SIGNALIS",
+              "title": "SIGNALIS",
+              "personalization": 0.2084,
+              "archiveMatch": {
+                "tag": "기억",
+                "boost": 0.2084
+              },
+              "similarity": 0.6233
+            },
+            {
+              "id": "tmdb:tv:209867",
+              "title": "장송의 프리렌",
+              "personalization": 0.2039,
+              "archiveMatch": {
+                "tag": "기억",
+                "boost": 0.2039
+              },
+              "similarity": 0.7835
+            }
+          ],
+          "signals": 1
+        },
+        {
+          "n": 3,
+          "items": [
+            {
+              "id": "catalog:book:빌러비드:series",
+              "title": "빌러비드",
+              "personalization": 0.1557,
+              "archiveMatch": {
+                "tag": "기억",
+                "boost": 0.1557
+              },
+              "similarity": 0.7403
+            },
+            {
+              "id": "static:game:SIGNALIS",
+              "title": "SIGNALIS",
+              "personalization": 0.2084,
+              "archiveMatch": {
+                "tag": "기억",
+                "boost": 0.2084
+              },
+              "similarity": 0.6233
+            },
+            {
+              "id": "tmdb:tv:209867",
+              "title": "장송의 프리렌",
+              "personalization": 0.205,
+              "archiveMatch": {
+                "tag": "기억",
+                "boost": 0.205
+              },
+              "similarity": 0.7835
+            }
+          ],
+          "signals": 3
+        },
+        {
+          "n": 5,
+          "items": [
+            {
+              "id": "catalog:book:빌러비드:series",
+              "title": "빌러비드",
+              "personalization": 0.1271,
+              "archiveMatch": {
+                "tag": "기억",
+                "boost": 0.1271
+              },
+              "similarity": 0.7403
+            },
+            {
+              "id": "static:game:SIGNALIS",
+              "title": "SIGNALIS",
+              "personalization": 0.2029,
+              "archiveMatch": {
+                "tag": "자아정체성",
+                "boost": 0.2029
+              },
+              "similarity": 0.6233
+            },
+            {
+              "id": "tmdb:tv:209867",
+              "title": "장송의 프리렌",
+              "personalization": 0.1367,
+              "archiveMatch": {
+                "tag": "기억",
+                "boost": 0.1367
+              },
+              "similarity": 0.7835
+            }
+          ],
+          "signals": 5
+        }
+      ]
+    }
+  ],
+  "normalSaves": 10,
+  "finalAccountCounts": [
+    [
+      "family-fixture@example.test",
+      6
+    ],
+    [
+      "sf-fixture@example.test",
+      5
+    ]
+  ]
+}

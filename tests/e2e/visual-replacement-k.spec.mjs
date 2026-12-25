@@ -3,14 +3,14 @@ import {readFileSync} from 'node:fs';
 import worker from '../../dist/server/index.js';
 const refs=JSON.parse(readFileSync(new URL('../../dist/client/work-reference.json',import.meta.url)));
 const catalog=refs.filter(w=>!w.directOnly&&w.catalogStatus!=='quarantined').map(w=>({...w,id:w.id||w.providerId||'catalog:'+w.canonicalKey}));
-test('a new verified replacement is visibly evidence-linked and its preview address survives refresh',async({page})=>{
+test('a new verified replacement is visibly evidence-linked and its preview address survives refresh',async({page},info)=>{
  const errors=[],calls=[];page.on('pageerror',e=>errors.push(String(e)));
  await page.route(/^https:\/\//,r=>r.abort());
  await page.route('**/api/**',async route=>{
   const req=route.request(),url=new URL(req.url()),payload=req.postDataJSON();
   if(url.pathname==='/api/recommendations'){
     calls.push(payload);
-    const response=await worker.fetch(new Request('https://fixture.test'+url.pathname,{method:'POST',headers:{'content-type':'application/json','x-taste-check':'1'},body:JSON.stringify(payload)}),{});
+    const response=await worker.fetch(new Request('https://fixture.test'+url.pathname,{method:'POST',headers:{'content-type':'application/json','x-taste-check':'1','cf-connecting-ip':'isolated-k-'+info.project.name+'-'+info.testId},body:JSON.stringify(payload)}),{});
     return route.fulfill({status:response.status,json:await response.json()});
   }
   if(url.pathname==='/api/search')return route.fulfill({json:{items:catalog.filter(w=>w.title===url.searchParams.get('q'))}});
@@ -36,12 +36,12 @@ test('a new verified replacement is visibly evidence-linked and its preview addr
  expect(calls.every(x=>x.modePreview==='v130')).toBe(true);
  expect(errors).toEqual([]);
 });
-test('rejected non-visual prose comparison is held honestly and a shorter deck explains the gap',async({page})=>{
+test('rejected non-visual prose comparison is held honestly and a shorter deck explains the gap',async({page},info)=>{
  await page.route(/^https:\/\//,r=>r.abort());
  await page.route('**/api/**',async route=>{
   const req=route.request(),url=new URL(req.url()),payload=req.postDataJSON();
   if(url.pathname==='/api/recommendations'){
-   const response=await worker.fetch(new Request('https://fixture.test'+url.pathname,{method:'POST',headers:{'content-type':'application/json','x-taste-check':'1'},body:JSON.stringify(payload)}),{});return route.fulfill({status:response.status,json:await response.json()});
+   const response=await worker.fetch(new Request('https://fixture.test'+url.pathname,{method:'POST',headers:{'content-type':'application/json','x-taste-check':'1','cf-connecting-ip':'isolated-k-'+info.project.name+'-'+info.testId},body:JSON.stringify(payload)}),{});return route.fulfill({status:response.status,json:await response.json()});
   }
   if(url.pathname==='/api/search')return route.fulfill({json:{items:catalog.filter(w=>w.title===url.searchParams.get('q'))}});
   return route.fulfill({json:{items:[]}});

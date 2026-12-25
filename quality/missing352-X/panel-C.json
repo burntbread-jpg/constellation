@@ -1,0 +1,948 @@
+[
+  {
+    "seedIndex": 200,
+    "source": "ANIME|2014|Persona 4 the Golden Animation",
+    "sourceId": "anilist:20713",
+    "sourceCreator": "키시 세이지 · 타구치 토모히사",
+    "mode": "STORY",
+    "target": "ANIME|2009|썸머 워즈",
+    "targetId": "anilist:5681",
+    "targetCreator": "호소다 마모루",
+    "reason": "《Persona 4 the Golden Animation》에서 유는 마리의 만류에도 미드나이트 TV로 들어가 아다치와 마을 사건의 진상을 마주한다. 《썸머 워즈》에서는 켄지가 OZ에서 도난당한 자기 신분 때문에 현실까지 위험해지자 새로 맺은 인연들과 힘을 합친다. 현실과 다른 공간의 사건이 그곳에 들어간 사람의 책임과 인간관계를 시험한다.",
+    "sourceEvidence": {
+      "url": "https://www.p4gausa.com/blu_ray/",
+      "label": "Aniplex 공식 2014년판 7~12화 소개",
+      "anchor": "유의 미드나이트 TV 진입, 아다치와의 대립 및 마리의 기억 탐색"
+    },
+    "targetEvidence": {
+      "url": "https://gkids.com/films/summer-wars/",
+      "label": "GKIDS 공식 배급 소개",
+      "anchor": "켄지의 OZ 신분 도용 및 나츠키의 가족과 협력"
+    },
+    "id": "cda9f07c0594dec21e3a"
+  },
+  {
+    "seedIndex": 187,
+    "source": "FILM|2013|컨택트 킬 좀비",
+    "sourceId": "tmdb:movie:417147",
+    "sourceCreator": "Dustin Rikert",
+    "mode": "STORY",
+    "target": "FILM|1934|보물섬",
+    "targetId": "wikidata:Q2634066",
+    "targetCreator": "빅터 플레밍",
+    "reason": "《컨택트 킬 좀비》(Dug Up)는 트레버 일행이 죽은 묘지 관리인의 자리에 전해 오던 금을 찾으려다 다른 물건을 발견해 위험에 빠진다. 1934년 《보물섬》의 짐 역시 죽은 빌리 본스가 남긴 상자에서 금 대신 지도를 발견한 뒤 항해에 나서고 실버의 숨은 계획을 마주한다. 보물의 약속으로 시작한 탐색이 예상 밖의 위험을 열어 버리는 구체적 사건 구조다.",
+    "sourceEvidence": {
+      "url": "https://teamtwoentertainment.com/our-films/dug-up/",
+      "label": "Team Two Entertainment 2013년 제작사 공식 작품 소개",
+      "anchor": "묘지 관리인의 죽음 뒤 금을 찾다가 비밀스러운 물건을 발굴해 위험에 빠짐"
+    },
+    "targetEvidence": {
+      "url": "https://catalog.afi.com/Film/4038-TREASURE-ISLAND?cxt=filmography",
+      "label": "AFI 1934년 빅터 플레밍 영화 줄거리",
+      "anchor": "빌리 본스의 죽음, 상자 속 보물 지도, 실버의 음모를 알게 되는 짐"
+    },
+    "id": "9d843bee1d087be1ed08"
+  },
+  {
+    "seedIndex": 222,
+    "source": "FILM|1954|동물농장",
+    "sourceId": "tmdb:movie:11848",
+    "sourceCreator": "Joy Batchelor·John Halas",
+    "mode": "IDEA",
+    "target": "MANGA|2024|파리대왕: 그래픽 노블",
+    "targetId": "googlebooks:uEslEQAAQBAJ",
+    "targetCreator": "윌리엄 골딩 · 에메 드 용",
+    "reason": "1954년 애니 《동물농장》에서 동물들은 주인을 몰아내고 더 공평한 사회를 만들려 하지만 새 권력이 폭압적인 질서로 변한다. 2024년 만화 《파리대왕: 그래픽 노블》에서는 무인도에 고립된 소년들이 스스로 사회를 꾸리다가 갈라진다. 외부 권위를 없애는 일만으로 구성원을 보호할 질서가 생기는지, 새 권력의 위험을 어떻게 막을지 비교하는 추천이다.",
+    "sourceEvidence": {
+      "url": "https://www.bfi.org.uk/bfi-film-releases/animal-farm-4k-restoration",
+      "label": "BFI 1954년 애니 복원판 공식 소개",
+      "anchor": "농장주에 맞선 혁명이 새 권위주의로 변질"
+    },
+    "targetEvidence": {
+      "url": "https://www.faber.co.uk/journal/lord-of-the-flies-graphic-novel-competition/",
+      "label": "Faber 2024년 그래픽 노블 공식 소개",
+      "anchor": "성인 없이 무인도에 고립된 소년들의 자치와 분열"
+    },
+    "id": "6c257423c6183b54a433"
+  },
+  {
+    "seedIndex": 298,
+    "source": "TV|2025|보물섬",
+    "sourceId": "tmdb:tv:271309",
+    "sourceCreator": "진창규",
+    "mode": "STORY",
+    "target": "FILM|2003|올드보이",
+    "targetId": "tmdb:movie:670",
+    "targetCreator": "박찬욱",
+    "reason": "2025년 SBS 《보물섬》에서 서동주는 거대한 비자금과 권력 구조에 얽혀 자신을 없애려 한 세력에 복수하기 위해 나선다. 2003년 《올드보이》의 오대수는 이유도 모른 채 감금되었다가 풀려난 뒤 빼앗긴 삶의 배후를 추적한다. 빼앗긴 삶에 대한 원인을 발견하려는 추적이 복수라는 목표와 연결되는 사건 구조다.",
+    "sourceEvidence": {
+      "url": "https://programs.sbs.co.kr/programTemplate/amp/vod/buriedhearts/OC473803005",
+      "label": "SBS 2025년 드라마 제작기 공식 소개",
+      "anchor": "정치 비자금 해킹 후 신변을 위협한 세력과 세계를 무너뜨리려는 서동주"
+    },
+    "targetEvidence": {
+      "url": "https://www.koreanfilm.or.kr/eng/schedule/diversityMovieDtl.jsp?movieCd=20030350",
+      "label": "영화진흥위원회 2003년 원작 영화 작품 소개",
+      "anchor": "오대수가 의문의 감금 이후 풀려나 배후를 추적하며 복수를 원함"
+    },
+    "id": "aa807de779dad32b8612"
+  },
+  {
+    "seedIndex": 150,
+    "source": "MANGA|2019|마블 스튜디오 어벤저스: 엔드게임 프렐류드",
+    "sourceId": "googlebooks:i07SEAAAQBAJ",
+    "sourceCreator": "윌 코로나 필그림",
+    "mode": "IDEA",
+    "target": "BOOK|1932|멋진 신세계",
+    "targetId": "openlibrary:/works/OL64365W",
+    "targetCreator": "올더스 헉슬리",
+    "reason": "《마블 스튜디오 어벤저스: 엔드게임 프렐류드》에서 타노스는 인피니티 스톤의 힘으로 모든 현실을 자기 의지대로 바꾸려 한다. 《멋진 신세계》의 체제는 안정이라는 목표 때문에 가족, 사생활, 역사를 없애고 사람들은 태어날 때부터 길들여진다. 자신이 원하는 이상적인 질서를 구현한다는 권력이 타인의 자유를 제거할 때 그 목표에 따라야 할 의무가 있는가?",
+    "sourceEvidence": {
+      "url": "https://www.willcoronapilgrim.com/comics",
+      "label": "원작 작가 윌 코로나 필그림 공식 작품 목록 중 Avengers: Endgame Prelude",
+      "anchor": "타노스가 여섯 인피니티 스톤을 모아 전체 현실에 자기 의지를 강요하려는 목적"
+    },
+    "targetEvidence": {
+      "url": "https://www.penguin.co.uk/books/357838/brave-new-world-by-huxley-aldous/9780099518471",
+      "label": "Penguin 원작 출판사 소개",
+      "anchor": "안정 명목으로 가족·사생활·역사를 없애고 태어날 때부터 구성원을 통제"
+    },
+    "id": "a63ccfff86b0219b008e"
+  },
+  {
+    "seedIndex": 385,
+    "source": "BOOK|1977|Ramona and Her Father",
+    "sourceId": "openlibrary:/works/OL151989W",
+    "sourceCreator": "Beverly Cleary",
+    "mode": "MOOD",
+    "target": "FILM|2006|리틀 미스 선샤인",
+    "targetId": "tmdb:movie:773",
+    "targetCreator": "조너선 데이턴 · 발레리 패리스",
+    "reason": "《Ramona and Her Father》의 라모나는 아버지의 실직으로 시무룩해진 가족을 웃게 하려다 오히려 곤란한 일을 만든다. 《리틀 미스 선샤인》에서는 각자의 실패와 걱정을 안은 가족이 어린 올리브의 미인대회 꿈을 위해 고장 나는 버스로 함께 이동한다. 가족의 서툰 행동과 낙담 사이로 서로를 아끼는 마음이 드러나는 쌉싸름한 다정함이 닮았다.",
+    "sourceEvidence": {
+      "url": "https://www.beverlycleary.com/assets/RG-9780688221140.pdf#page=1",
+      "label": "작가 공식 홈페이지 독서 가이드",
+      "anchor": "아버지의 실직과 라모나의 기운 북돋우기 시도, 일이 오히려 꼬임"
+    },
+    "targetEvidence": {
+      "url": "https://www.20thcenturystudios.com/movies/little-miss-sunshine",
+      "label": "20th Century Studios 공식 작품 소개",
+      "anchor": "올리브의 꿈, 좌절·고장 난 버스를 겪으며 서로 지지하는 법을 배우는 가족"
+    },
+    "id": "0379f0b5da5d2234ef7a"
+  },
+  {
+    "seedIndex": 402,
+    "source": "BOOK|1991|데미안 ; 향수",
+    "sourceId": "openlibrary:/works/OL44762552W",
+    "sourceCreator": "헤르만 헤세 · 라이너 마리아 릴케",
+    "mode": "IDEA",
+    "target": "ANIME|2024|지. -지구의 운동에 대하여-",
+    "targetId": "tmdb:tv:204635",
+    "targetCreator": "시미즈 켄이치",
+    "reason": "1991년 합본 《데미안 ; 향수》의 〈데미안〉에서 싱클레어는 크로머의 협박을 겪고 데미안을 만나 기존의 선악관을 의심하게 된다. 《지. -지구의 운동에 대하여-》의 라파우는 신학 진학을 선택했지만 후베르트의 충격적인 우주 가설 앞에서 내적 호기심을 버릴 수 없게 된다. 지켜야 한다고 배운 도덕 또는 학문의 규범과 새로운 질문이 충돌할 때 자기 판단을 세우는 용기를 함께 읽을 수 있다.",
+    "sourceEvidence": {
+      "url": "https://www.penguinrandomhouse.com/books/299804/demian-by-hermann-hesse-foreword-by-james-franco-introduction-by-ralph-freedman-translated-by-damion-searls/9780143106784/readers-guide/",
+      "label": "Penguin Classics 합본 수록 데미안 원작 독서 가이드",
+      "anchor": "1991 합본 OL44762552W의 수록 작품 Demian은 별도 서지로 실제 확인; 원작에서 크로머의 협박과 데미안의 도덕적 질문"
+    },
+    "targetEvidence": {
+      "url": "https://www.anime-chi.jp/story/detail.php?id=1",
+      "label": "2024 TV 애니 1화 공식 소개",
+      "anchor": "라파우의 신학 진학, 천문학 열정, 후베르트의 우주 가설"
+    },
+    "id": "47910d477d0ef7baf862"
+  },
+  {
+    "seedIndex": 338,
+    "source": "FILM|1983|시간을 달리는 소녀",
+    "sourceId": "tmdb:movie:62385",
+    "sourceCreator": "오바야시 노부히코",
+    "mode": "STORY",
+    "target": "ANIME|2011|슈타인즈 게이트",
+    "targetId": "catalog:anime:슈타인즈게이트:2011",
+    "targetCreator": "사토 타쿠야·하마사키 히로시",
+    "reason": "오바야시의 1983년 《시간을 달리는 소녀》에서 가즈코는 학교에서 깨진 비커의 라벤더 같은 향을 경험한 후 시간 이동 능력을 얻는다. 《슈타인즈 게이트》의 오카베는 뜻밖에 과거로 메일을 보낼 수 있게 된 뒤 호기심으로 과거에 개입하고 비극을 맞는다. 평범한 일상 공간의 작은 우연이 시간 이동을 열고, 이후 삶의 사건을 다르게 마주하는 서사를 연결한다.",
+    "sourceEvidence": {
+      "url": "https://www.americangenrefilm.com/theatrical-film-catalog/the-girl-who-leapt-through-time/",
+      "label": "AGFA 1983년 영화 배급 소개",
+      "anchor": "학교 비커와 향, 실신 이후의 시간 이동"
+    },
+    "targetEvidence": {
+      "url": "https://www.bs11.jp/anime/steinsgate/",
+      "label": "BS11 2011년 애니 공식 방송 소개",
+      "anchor": "과거에 메일을 보내는 발명과 호기심에 따른 반복 개입의 결과"
+    },
+    "id": "04a1925b55cb21c8a255"
+  },
+  {
+    "seedIndex": 541,
+    "source": "FILM|1970|컨택트",
+    "sourceId": "tmdb:movie:210275",
+    "sourceCreator": "파울리노 비오타",
+    "mode": "IDEA",
+    "target": "ANIME|2024|지. -지구의 운동에 대하여-",
+    "targetId": "tmdb:tv:204635",
+    "targetCreator": "시미즈 켄이치",
+    "reason": "파울리노 비오타의 1970년 《컨택트》(Contactos)는 정치적 활동과 사회경제적 현실에 묶인 일상을 함께 지탱하기 어려운 인물들을 보여 준다. 《지. -지구의 운동에 대하여-》에서는 라파우가 금지된 우주 가설을 접하고 자신의 지적 호기심을 계속 쫓을지 고민한다. 위험을 감수하는 지식·정치적 실천이 개인의 안전과 실제 생활에 요구하는 대가를 비교한다.",
+    "sourceEvidence": {
+      "url": "https://www.museoreinasofia.es/en/collections/artwork/contactos-mayo-de-1970-contacts-may-1970/",
+      "label": "레이나 소피아 미술관 1970년 영화 소장 해설",
+      "anchor": "인물들이 정치 활동과 사회경제적 조건 아래 놓인 일상생활을 조화시키지 못함"
+    },
+    "targetEvidence": {
+      "url": "https://www.anime-chi.jp/story/detail.php?id=2",
+      "label": "2024년 TV 애니 2화 공식 소개",
+      "anchor": "라파우가 가설이 종교적 금기임을 알면서도 지적 탐구심을 억누르지 못함"
+    },
+    "id": "11db18eca583394d4be5"
+  },
+  {
+    "seedIndex": 421,
+    "source": "FILM|2019|더 폴",
+    "sourceId": "tmdb:movie:643065",
+    "sourceCreator": "조너선 글레이저",
+    "mode": "IDEA",
+    "target": "BOOK|1954|파리대왕",
+    "targetId": "catalog:book:파리대왕:1954",
+    "targetCreator": "윌리엄 골딩",
+    "reason": "2019년 조너선 글레이저의 단편 《더 폴》은 가면을 쓴 집단이 고립된 한 사람을 잔혹하게 대하는 모습을 보여 준다. 《파리대왕》에서는 어른 없이 섬에 남겨진 소년들의 놀이가 두려움 속에서 위험한 사냥으로 변한다. 집단에 속한 감각이 한 사람의 판단을 대신하기 시작할 때 개인의 양심과 타인의 존엄은 어떻게 지킬 수 있을까?",
+    "sourceEvidence": {
+      "url": "https://strasbourgfestival.com/en/the-fall-en/",
+      "label": "스트라스부르 판타스틱 영화제 2019년 단편 상영 자료",
+      "anchor": "가면을 쓴 사람들의 집단적 잔혹 행위"
+    },
+    "targetEvidence": {
+      "url": "https://www.faber.co.uk/product/9780571191475-lord-of-the-flies/",
+      "label": "Faber 골딩 원작 공식 소개",
+      "anchor": "무인도 소년들의 공포와 어린 놀이의 위험한 사냥으로 변질"
+    },
+    "id": "36d39ea4dfc1a0649c4d"
+  },
+  {
+    "seedIndex": 554,
+    "source": "FILM|1962|아라비아의 로렌스",
+    "sourceId": "tmdb:movie:947",
+    "sourceCreator": "데이비드 린",
+    "mode": "VISUAL",
+    "target": "FILM|2006|더 폴",
+    "targetId": "tmdb:movie:14784",
+    "targetCreator": "타셈 싱",
+    "reason": "《아라비아의 로렌스》는 요르단·모로코·스페인 등 실제 장소를 65mm 필름으로 촬영해 와이드스크린에 담았다. 《더 폴》에서 타셈은 인도의 깊고 독특한 계단 우물을 실제 장소 그대로 촬영하며 모험의 세계를 만들었다. 장소 자체의 규모와 형태를 카메라에 직접 기록하는 선택이 화면의 공간적 압도감을 만들어 내는 지점을 비교할 수 있다.",
+    "sourceEvidence": {
+      "url": "https://www.oscars.org/events/lawrence-arabia-new-50th-anniversary-4k-digitial-restoration",
+      "label": "미국 영화예술과학아카데미 50주년 복원 상영 자료",
+      "anchor": "요르단 모로코 스페인 현지 촬영과 65mm 네거티브·Super Panavision 70"
+    },
+    "targetEvidence": {
+      "url": "https://mubi.com/en/notebook/posts/magical-mystery-tour-tarsem-on-the-fall",
+      "label": "MUBI 타셈 본인 인터뷰",
+      "anchor": "인도 계단 우물의 실제 장소 촬영 선택"
+    },
+    "id": "8d62012cbb659c8a8ad3"
+  },
+  {
+    "seedIndex": 304,
+    "source": "BOOK|2026|풍진동 시네마 천국",
+    "sourceId": "googlebooks:JSbSEQAAQBAJ",
+    "sourceCreator": "임진평, 고희은 ",
+    "mode": "MOOD",
+    "target": "FILM|2023|퍼펙트 데이즈",
+    "targetId": "wikidata:Q117663112",
+    "targetCreator": "빔 벤더스",
+    "reason": "《풍진동 시네마 천국》에서는 홀로 있기를 좋아하던 극장 매니저 하루 앞에 불면증을 겪는 가게 주인과 곤란한 사연의 관객들이 찾아온다. 《퍼펙트 데이즈》는 도쿄의 공중화장실 청소 노동자 히라야마가 사람들과 짧게 마주치는 일상으로 그의 내면을 보여 준다. 필요 이상으로 참견하지 않는 관계의 온기와 혼자만의 시간을 함께 느낄 수 있다.",
+    "sourceEvidence": {
+      "url": "https://bnk.kpipa.or.kr/home/v3/addition/adiPromoMetaDataView01/seq_20260304151849107714",
+      "label": "자음과모음 출판사 제공 출판유통통합전산망 소개",
+      "anchor": "하루가 극장을 맡아 불면증을 앓는 맛집 주인 등 동네 관객들을 만남"
+    },
+    "targetEvidence": {
+      "url": "https://www.criterion.com/films/34274-perfect-days",
+      "label": "Criterion 공식 판본 소개",
+      "anchor": "히라야마의 청소 노동과 작은 교류가 내면을 드러냄"
+    },
+    "id": "80ada2cfc83f7fdabbf0"
+  },
+  {
+    "seedIndex": 176,
+    "source": "BOOK|2020|개미지옥에 빠진 크리에이터를 위한 회사생활 안내서",
+    "sourceId": "googlebooks:XuAGEAAAQBAJ",
+    "sourceCreator": "폴 우즈",
+    "mode": "IDEA",
+    "target": "ANIME|2014|시로바코",
+    "targetId": "anilist:20812",
+    "targetCreator": "미즈시마 츠토무",
+    "reason": "《개미지옥에 빠진 크리에이터를 위한 회사생활 안내서》는 장시간 노동, 혼란한 작업 흐름, 동료의 자의식을 창의성을 해치는 조건으로 본다. 《시로바코》의 아오이는 친구들과 애니메이션을 만들기로 약속했지만 현실의 첫 업무에서는 제작 진행자 역할로 작업물을 회수하러 다닌다. 창작의 성과란 개인의 번뜩임뿐 아니라 일하는 과정과 협업을 돌보는 능력이라는 점을 생각하게 한다.",
+    "sourceEvidence": {
+      "url": "https://www.laurenceking.com/products/how-to-do-great-work-without-being-an-asshole",
+      "label": "Laurence King 원작 출판사 소개",
+      "anchor": "독성 업무 문화와 무리한 야근, 협업·피드백·업무량 개선 방법"
+    },
+    "targetEvidence": {
+      "url": "https://www.b-ch.com/titles/4330/001",
+      "label": "Bandai Channel 2014 TV판 1화 공식 줄거리",
+      "anchor": "동아리의 공동 제작 약속과 제작 진행자가 된 아오이의 작업물 회수"
+    },
+    "id": "e0a3ef70559736818aff"
+  },
+  {
+    "seedIndex": 228,
+    "source": "FILM|2015|눈길",
+    "sourceId": "tmdb:movie:439928",
+    "sourceCreator": "이나정",
+    "mode": "IDEA",
+    "target": "ANIME|2016|이 세상의 한구석에",
+    "targetId": "anilist:15227",
+    "targetCreator": "카타부치 스나오",
+    "reason": "《눈길》은 전쟁과 식민 권력이 일상을 빼앗은 종분과 영애의 관계를 통해 집으로 돌아가고 싶은 소망을 다룬다. 《이 세상의 한구석에》는 구레로 시집간 스즈가 줄어드는 배급 속에서도 식탁을 꾸리고 옷을 손질하는 일상을 보여 준다. 서로 다른 역사적 위치를 지우지 않으면서도 전쟁으로 삶이 침해된 개인의 일상과 존엄을 어떤 방식으로 기억할지 묻는 연결이다.",
+    "sourceEvidence": {
+      "url": "https://www.koreafilm.or.kr/movie/PM_006997",
+      "label": "한국영상자료원 2015년 121분 영화 판본 소개",
+      "anchor": "강제로 끌려간 종분과 영애, 집으로 돌아가려는 종분의 결심"
+    },
+    "targetEvidence": {
+      "url": "https://konosekai.jp/",
+      "label": "2016년 카타부치 스나오 영화 공식 소개",
+      "anchor": "구레에 시집간 스즈가 배급이 줄어드는 상황에서 식사와 의복을 돌봄"
+    },
+    "id": "df7e21d01d9a228cb2ac"
+  },
+  {
+    "seedIndex": 445,
+    "source": "FILM|1934|보물섬",
+    "sourceId": "wikidata:Q2634066",
+    "sourceCreator": "빅터 플레밍",
+    "mode": "STORY",
+    "target": "BOOK|2015|보물섬 의 비밀",
+    "targetId": "openlibrary:/works/OL43614034W",
+    "targetCreator": "유우석 (글) · 주성희 (그림)",
+    "reason": "1934년 《보물섬》의 짐은 지도 덕분에 항해를 시작하지만 실버가 보물을 혼자 차지하려는 계획을 알게 된다. 《보물섬 의 비밀》의 현민과 산호는 꽃섬의 보물 소문을 듣고 탐색하다가 외부 보물 사냥꾼들에게 쫓긴다. 보물 찾기에 끌린 아이들이 욕망이 큰 어른의 위험한 행동을 맞닥뜨리면서, 탐색이 스스로 판단하고 살아남는 모험으로 바뀐다.",
+    "sourceEvidence": {
+      "url": "https://catalog.afi.com/Film/4038-TREASURE-ISLAND?cxt=filmography",
+      "label": "AFI 1934년 빅터 플레밍 영화 줄거리",
+      "anchor": "짐이 지도를 발견해 항해하고 실버의 독점 계획을 엿들음"
+    },
+    "targetEvidence": {
+      "url": "https://www.yes24.com/product/goods/128286564",
+      "label": "창비 출판사 제공 2015년 초판 소개",
+      "anchor": "꽃섬의 보물 소문, 현민·산호의 탐색, 보물 사냥꾼 추격"
+    },
+    "id": "7c2e13398f6bb3bf0c16"
+  },
+  {
+    "seedIndex": 178,
+    "source": "BOOK|2020|페스트 코로나 대공황, 보호무역 고립주의 포퓰리즘",
+    "sourceId": "googlebooks:yN7nDwAAQBAJ",
+    "sourceCreator": "탁양현",
+    "mode": "IDEA",
+    "target": "TV|2024|페스트",
+    "targetId": "tmdb:tv:219133",
+    "targetCreator": "Antoine Garceau",
+    "reason": "《페스트 코로나 대공황, 보호무역 고립주의 포퓰리즘》은 코로나 대유행을 국내 뉴스뿐 아니라 세계 경제와 정치의 변화 속에서 보려는 저자의 주장이다. 2024년 드라마 《페스트》는 코로나 이후의 2030년 도시에서 새로운 감염병에 대응한다며 정부가 도시를 봉쇄하는 상황을 그린다. 위기의 규모를 인식하는 것과 그 위기를 명분으로 개인·지역을 고립시키는 정책을 정당화하는 것은 어떻게 구분할까?",
+    "sourceEvidence": {
+      "url": "https://play.google.com/store/books/details/탁양현_페스트_코로나_대공황_보호무역_고립주의_포퓰리즘?id=yN7nDwAAQBAJ",
+      "label": "Google Play 퍼플 출판사 제공 소개",
+      "anchor": "대유행과 대공황·국제정치 변화의 동시 발생에 주목하자는 저자의 주장"
+    },
+    "targetEvidence": {
+      "url": "https://www.francetvpro.fr/contenu-de-presse/65087827",
+      "label": "France Télévisions 2024년 드라마 공식 프레스 킷",
+      "anchor": "코로나 이후 2030년 새 페스트 변종을 이유로 정부가 도시를 봉쇄"
+    },
+    "id": "b0bbdab576bdf82399fb"
+  },
+  {
+    "seedIndex": 310,
+    "source": "BOOK|2022|유리가면: 무서운 아이",
+    "sourceId": "googlebooks:QgubEQAAQBAJ",
+    "sourceCreator": "조영주",
+    "mode": "DEEP",
+    "target": "ANIME|1984|유리가면",
+    "targetId": "tmdb:tv:76472",
+    "targetCreator": "스기이 기사부로 · 츠노다 토시타카 · 사카모토 유사쿠",
+    "reason": "《유리가면: 무서운 아이》의 유경은 교실에서 따돌림을 겪는 가운데 좋아하는 글을 쓰며 자기 길을 찾으려 한다. 작가가 제목을 빌린 《유리가면》 1984년 애니에서는 마야가 엄격한 훈련을 받아 자신이 원하는 연극 배역에 도전한다. 만화 속 창작자의 열망이 다른 청소년의 자전적 성장 소설에서 자기 자신을 지키는 이야기로 바뀌었다는 실제 창작 연결이다.",
+    "sourceEvidence": {
+      "url": "https://www.yes24.com/product/goods/114333343?ReviewYn=Y",
+      "label": "생각학교 출판사 제공 책 소개·본문 인용",
+      "anchor": "미우치 스즈에 만화에서 제목을 따오고 따돌림을 경험한 유경이 글을 씀"
+    },
+    "targetEvidence": {
+      "url": "https://eiken-anime.jp/project/garakame/",
+      "label": "에이켄 1984년 애니 공식 소개",
+      "anchor": "원작을 첫 애니화한 작품; 마야가 훈련을 받고 홍천녀를 목표로 경쟁"
+    },
+    "id": "7542075a544f12d8d6b1"
+  },
+  {
+    "seedIndex": 428,
+    "source": "TV|2022|엔드게임",
+    "sourceId": "tmdb:tv:134375",
+    "sourceCreator": "Jake Coburn·Nicholas Wootton",
+    "mode": "STORY",
+    "target": "MANGA|2003|데스노트",
+    "targetId": "anilist:30021",
+    "targetCreator": "오바 쓰구미·오바타 다케시",
+    "reason": "2022년 《엔드게임》은 구금된 상태에서도 사건을 움직이는 엘레나와 그 계획을 막으려는 FBI 수사관 발 터너의 대립을 그린다. 만화 《데스노트》에서도 라이토는 자신의 힘을 사용하면서 수사관 L이 점차 추적해 오는 상황을 맞는다. 자신의 목적을 숨긴 인물과 단서를 조합하는 수사자의 판단이 맞물려 다음 사건을 추동하는 연쇄적 대결 구조다.",
+    "sourceEvidence": {
+      "url": "https://www.youtube.com/watch?v=0-Lxz-NBjXE",
+      "label": "NBC 공식 2022년 드라마 First Look 설명",
+      "anchor": "구금된 엘레나가 숨은 목적의 범행을 진행하고 원칙적 FBI 요원 발이 이를 막으려 함"
+    },
+    "targetEvidence": {
+      "url": "https://www.viz.com/manga-books/manga/death-note-volume-1-0/product/513",
+      "label": "VIZ 원작 만화 1권 공식 소개",
+      "anchor": "라이토가 데스노트 능력을 시험하는 동안 L과 경찰이 접근함"
+    },
+    "id": "bc127a9f694ab130820d"
+  },
+  {
+    "seedIndex": 395,
+    "source": "BOOK|2006|Contra Su Voluntad",
+    "sourceId": "openlibrary:/works/OL3467487W",
+    "sourceCreator": "Sara Craven",
+    "mode": "IDEA",
+    "target": "FILM|2016|아가씨",
+    "targetId": "tmdb:movie:290098",
+    "targetCreator": "박찬욱",
+    "reason": "《Contra Su Voluntad》에서 다시 랭턴은 기업 합병 협상 과정에서 조엘과 약혼하게 되어 자신이 거래되는 대상처럼 느낀다. 《아가씨》에서는 사기꾼이 상속녀 히데코와 결합해 재산을 빼앗으려 하며 숙희를 접근시킨다. 결혼이나 애정이 자산과 권력을 확보하기 위한 수단이 될 때 당사자의 선택권을 어떻게 지킬 수 있을까?",
+    "sourceEvidence": {
+      "url": "https://play.google.com/store/books/details/Sara_Craven_Contra_su_voluntad?id=yovuCwAAQBAJ",
+      "label": "Harlequin 스페인어판 제공 소개 (2006년 원작의 번역본)",
+      "anchor": "기업 합병에 의해 약혼하게 된 Darcy Langton과 Joel Castille; 원작 2006년은 OL3467487W의 판본 목록에서 별도 확인"
+    },
+    "targetEvidence": {
+      "url": "https://koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20144444",
+      "label": "영화진흥위원회 2016년 일반 극장판 공식 소개",
+      "anchor": "사기꾼이 숙희를 고용해 히데코와 도망치게 하고 재산을 빼앗을 계획"
+    },
+    "id": "584bd9fa61e3ab973835"
+  },
+  {
+    "seedIndex": 437,
+    "source": "TV|2018|인형의 집",
+    "sourceId": "tmdb:tv:76995",
+    "sourceCreator": "김상휘",
+    "mode": "IDEA",
+    "target": "BOOK|2023|The Housemaid's Secret",
+    "targetId": "openlibrary:/works/OL34113490W",
+    "targetCreator": "Freida McFadden",
+    "reason": "2018년 드라마 《인형의 집》의 세연은 자기 꿈을 품은 명품 퍼스널 쇼퍼로 일하다 부유한 경혜의 세계와 얽혀 그들의 비밀을 마주한다. 《The Housemaid's Secret》의 밀리는 부유한 가정의 집안일을 하면서 숨겨진 방의 위험한 흔적에도 직업을 지키려 한다. 타인의 부와 고용 관계가 개인의 선택·안전을 통제할 때 일하는 사람이 지켜야 할 삶의 경계는 어디인가?",
+    "sourceEvidence": {
+      "url": "https://mylovekbs.kbs.co.kr/index.html?contents_id=70000000289714&sname=mylovekbs&source=mylovekbs&stype=magazine",
+      "label": "KBS 2018년 김상휘 드라마 공식 작품 소개",
+      "anchor": "꿈을 위해 일하는 퍼스널 쇼퍼 세연과 재벌 3세 경혜의 악연, 금영숙의 비밀"
+    },
+    "targetEvidence": {
+      "url": "https://bookouture.com/books/2903/",
+      "label": "Bookouture 2023년 소설 공식 소개",
+      "anchor": "밀리의 고용주가 침실 접근을 금지하고 밀리가 위험의 흔적을 알아차림"
+    },
+    "id": "90ba925e0d8b5dd72e99"
+  },
+  {
+    "seedIndex": 436,
+    "source": "ANIME|1984|유리가면",
+    "sourceId": "tmdb:tv:76472",
+    "sourceCreator": "스기이 기사부로 · 츠노다 토시타카 · 사카모토 유사쿠",
+    "mode": "IDEA",
+    "target": "FILM|2014|위플래쉬",
+    "targetId": "tmdb:movie:244786",
+    "targetCreator": "데이미언 셔젤",
+    "reason": "1984년 《유리가면》의 마야는 츠키카게의 혹독한 훈련을 받으며 홍천녀의 자리를 놓고 아유미와 경쟁한다. 《위플래쉬》의 앤드루는 플레처가 이끄는 밴드에 들어간 뒤 완벽을 향한 열정이 집착으로 변한다. 예술적 성장에 필요한 엄격함이 학습자를 소모하는 강압으로 바뀌는 경계는 어디일까?",
+    "sourceEvidence": {
+      "url": "https://eiken-anime.jp/project/garakame/",
+      "label": "에이켄 제작 1984년판 Blu-ray 공식 소개",
+      "anchor": "츠키카게의 엄격한 훈련, 홍천녀 배역을 향한 마야와 아유미의 경쟁"
+    },
+    "targetEvidence": {
+      "url": "https://watch.afi.com/movie/whiplash",
+      "label": "AFI 영화 소개",
+      "anchor": "플레처의 가혹한 지도와 완벽을 향한 앤드루의 집착"
+    },
+    "id": "6d342ca1586ab2cccd9e"
+  },
+  {
+    "seedIndex": 341,
+    "source": "ANIME|2001|카우보이 비밥: 천국의 문",
+    "sourceId": "tmdb:movie:11299",
+    "sourceCreator": "와타나베 신이치로",
+    "mode": "STORY",
+    "target": "MANGA|2011|Ghost in the shell. Stand alone complex",
+    "targetId": "googlebooks:00bqygAACAAJ",
+    "targetCreator": "Yu Kinutani",
+    "reason": "《카우보이 비밥: 천국의 문》에서 비밥호 동료들은 화성의 의문스러운 사고에 걸린 현상금을 좇다가 각자의 단서가 한 사건으로 모이는 상황에 놓인다. 만화 《Ghost in the shell. Stand alone complex》의 공안 9과도 개별 사건을 조사하면서 해커 웃는 남자에 대한 장기 추적을 이어 간다. 서로 독립적인 수사선이 뒤늦게 더 큰 사건의 윤곽을 보여 준다.",
+    "sourceEvidence": {
+      "url": "https://www.sunrise-inc.co.jp/work/detail.php?cid=42",
+      "label": "선라이즈 2001 극장판 공식 작품 소개",
+      "anchor": "비밥호 일행이 현상금 때문에 개별 조사에 나서고 서로 다른 단서가 빈센트에게 이어짐"
+    },
+    "targetEvidence": {
+      "url": "https://kodansha.us/series/ghost-in-the-shell-stand-alone-complex/volume-1/",
+      "label": "Kodansha USA 기누타니 유 만화 1권 소개",
+      "anchor": "공안 9과 개별 사건과 웃는 남자 장기 조사 구조"
+    },
+    "id": "9c28fee2d8bbba2d2d15"
+  },
+  {
+    "seedIndex": 413,
+    "source": "FILM|2015|엔드게임",
+    "sourceId": "tmdb:movie:376651",
+    "sourceCreator": "Carmen Marron",
+    "mode": "STORY",
+    "target": "ANIME|2011|치하야후루",
+    "targetId": "tmdb:tv:45247",
+    "targetCreator": "아사카 모리오",
+    "reason": "2015년 카르멘 마론의 《엔드게임》에서 한 소년은 코치의 도움을 받아 학교 체스팀이 주 결승에 진출하도록 도전한다. 《치하야후루》의 치하야는 전학생 아라타에게 경기 카루타를 배운 뒤 고등학교에서 타이치와 직접 동아리를 세운다. 혼자 즐기던 머리 쓰는 경기에서 지도자와 동료를 만나 학교 공동체의 도전으로 바꾸어 가는 성장 구조다.",
+    "sourceEvidence": {
+      "url": "https://www.dolby.com/es/experiencia/endgame/",
+      "label": "Dolby 2015년 영화 소개 (Carmen Marron 명시)",
+      "anchor": "소년이 코치에게 도움받아 학교 체스팀의 텍사스 주 결승 진출에 도전"
+    },
+    "targetEvidence": {
+      "url": "https://www.vap.co.jp/chihayafuru/story.html",
+      "label": "VAP 2011년 TV판 공식 줄거리",
+      "anchor": "아라타를 통해 경기 카루타와 만난 치하야가 타이치와 고교 동아리 설립"
+    },
+    "id": "a864aed591a928a50de2"
+  },
+  {
+    "seedIndex": 392,
+    "source": "BOOK|2011|Persona normal",
+    "sourceId": "openlibrary:/works/OL19953446W",
+    "sourceCreator": "Benito Taibo",
+    "mode": "DEEP",
+    "target": "FILM|2006|더 폴",
+    "targetId": "tmdb:movie:14784",
+    "targetCreator": "타셈 싱",
+    "reason": "《Persona normal》에서는 부모를 잃은 세바스티안이 파코 삼촌의 보호 아래 거대한 고양잇과 동물과 뱀파이어 같은 놀라운 일을 만난다. 《더 폴》은 병원에서 만난 어른 로이의 모험담을 어린 알렉산드리아가 자신만의 풍경으로 상상하는 이야기다. 취약한 상황에 놓인 아이에게 어른과 나누는 비일상적 경험이 어떤 힘을 주는지, 그 경험의 책임은 누구에게 있는지 비교할 수 있다.",
+    "sourceEvidence": {
+      "url": "https://www.planetadelibros.com.mx/libro-persona-normal/155197",
+      "label": "Planeta 원작 출판사 소개",
+      "anchor": "어린 세바스티안의 부모 사별, 파코 삼촌의 양육과 기묘한 모험"
+    },
+    "targetEvidence": {
+      "url": "https://mubi.com/en/notebook/posts/magical-mystery-tour-tarsem-on-the-fall",
+      "label": "MUBI 타셈 감독 인터뷰",
+      "anchor": "병원에서 만나는 로이와 알렉산드리아, 아이의 상상에 맞춰 모험을 만들어 가는 이야기"
+    },
+    "id": "9eff3c9d6ad5a5ab99bb"
+  },
+  {
+    "seedIndex": 75,
+    "source": "ANIME|2005|충사",
+    "sourceId": "catalog:anime:충사:2005",
+    "sourceCreator": "나가하마 히로시",
+    "mode": "MOOD",
+    "target": "ANIME|1988|이웃집 토토로",
+    "targetId": "anilist:523",
+    "targetCreator": "미야자키 하야오",
+    "reason": "《충사》는 깊은 산속 소년의 왼손 그림에서 생명이 피어나고, 《이웃집 토토로》는 시골집과 가까운 숲에서 자매가 다정한 정령을 만난다. 낯선 생명이 일상의 작은 공간에 스며들며 경이로움과 조용한 정을 함께 남긴다.",
+    "sourceEvidence": {
+      "url": "https://www.marv.jp/special/mushishi/www/story/01.html",
+      "label": "마블러스 2005 TV판 1화 공식 줄거리",
+      "anchor": "산골 소년 신라의 왼손 그림이 생명을 얻고 긴코가 방문함"
+    },
+    "targetEvidence": {
+      "url": "https://gkids.com/films/my-neighbor-totoro/",
+      "label": "GKIDS 공식 배급 소개",
+      "anchor": "시골에 이사한 자매와 근처 숲의 다정한 정령 토토로"
+    },
+    "id": "216649d80f72a69c0e4b"
+  },
+  {
+    "seedIndex": 157,
+    "source": "BOOK|2016|Emergency Response",
+    "sourceId": "googlebooks:MW31CwAAQBAJ",
+    "sourceCreator": "Susan Sleeman",
+    "mode": "STORY",
+    "target": "BOOK|2023|The Housemaid's Secret",
+    "targetId": "openlibrary:/works/OL34113490W",
+    "targetCreator": "Freida McFadden",
+    "reason": "《Emergency Response》의 구급대원 다시는 자신이 구조한 아이를 찾아가던 중 위협받고 자신의 이름이 명단에 있다는 사실을 발견해 사건을 파헤친다. 《The Housemaid's Secret》의 밀리는 고용된 집에서 출입 금지된 침실 뒤 위험의 흔적을 알아차려 문을 두드린다. 돌봄이나 서비스가 본업인 사람이 숨겨진 위험을 확인하면서 사건의 한가운데로 들어간다.",
+    "sourceEvidence": {
+      "url": "https://books.apple.com/au/book/emergency-response/id1329396226",
+      "label": "Mills & Boon 출판사 제공 소개",
+      "anchor": "다시가 구조한 아이를 찾아가는 길에 공격받고 명단의 자기 이름을 추적"
+    },
+    "targetEvidence": {
+      "url": "https://bookouture.com/books/2903/",
+      "label": "Bookouture 공식 출판 소개",
+      "anchor": "밀리가 집안일 중 금지된 침실에서 울음과 옷의 이상 흔적을 알아차려 문을 두드림"
+    },
+    "id": "526c042ce34914e6abf5"
+  },
+  {
+    "seedIndex": 171,
+    "source": "BOOK|2022|불완전 채식주의자",
+    "sourceId": "googlebooks:WHh5EAAAQBAJ",
+    "sourceCreator": "정진아",
+    "mode": "IDEA",
+    "target": "ANIME|1997|모노노케 히메",
+    "targetId": "anilist:164",
+    "targetCreator": "미야자키 하야오",
+    "reason": "《불완전 채식주의자》는 축산업과 동물의 고통을 알게 된 저자가 채식을 결심한 뒤에도 실패와 도전을 이어 가는 과정이다. 《모노노케 히메》의 아시타카는 인간 마을의 산업과 산이 지키려는 숲의 생명 사이에 놓인다. 다른 생명을 보호하려는 신념이 기존 생활 방식과 충돌할 때 선택은 얼마나 어려워질까?",
+    "sourceEvidence": {
+      "url": "https://ridibooks.com/books/1054000129",
+      "label": "허밍버드 출판사 제공 도서 소개",
+      "anchor": "저자의 축산업 현실 인지 및 채식의 반복되는 실패와 도전"
+    },
+    "targetEvidence": {
+      "url": "https://gkids.com/films/princess-mononoke/",
+      "label": "GKIDS 공식 배급 소개",
+      "anchor": "에보시의 철 마을과 숲 및 동물신들을 지키려는 산의 갈등"
+    },
+    "id": "6acc6d9b3996e3a00f11"
+  },
+  {
+    "seedIndex": 285,
+    "source": "FILM|2026|왼손 피아니스트",
+    "sourceId": "tmdb:movie:1743604",
+    "sourceCreator": "김승주",
+    "mode": "DEEP",
+    "target": "ANIME|1989|마녀 배달부 키키",
+    "targetId": "anilist:512",
+    "targetCreator": "미야자키 하야오",
+    "reason": "《왼손 피아니스트》의 이훈은 오른손의 기능을 잃은 뒤 스승이 알려 준 왼손 연주의 가능성으로 다시 건반에 앉는다. 《마녀 배달부 키키》에서는 빗자루 배달로 새 삶을 시작한 키키가 자신감을 잃으며 비행 능력도 상실한다. 서로 다른 어려움이지만 한때 자기 역할의 전부처럼 여겼던 능력이 사라질 때, 사람은 꿈과 자기 정체성을 어떻게 다시 이해하는지 비교할 수 있다.",
+    "sourceEvidence": {
+      "url": "https://www.sangsangmadang.com/movie/detail/M000122099",
+      "label": "KT&G 상상마당 2026년 공식 상영 소개",
+      "anchor": "오른손 마비와 스승·어머니의 도움을 통한 왼손 피아노 연주"
+    },
+    "targetEvidence": {
+      "url": "https://gkids.com/films/kikis-delivery-service/",
+      "label": "GKIDS 1989년 영화 소개",
+      "anchor": "빗자루 배달 서비스로 독립한 키키의 자기 의심과 비행 능력 상실"
+    },
+    "id": "4c73553605cbf76f3456"
+  },
+  {
+    "seedIndex": 256,
+    "source": "FILM|2014|인사이드 아웃",
+    "sourceId": "tmdb:movie:286568",
+    "sourceCreator": "이드가르 페라",
+    "mode": "IDEA",
+    "target": "FILM|2004|이터널 선샤인",
+    "targetId": "tmdb:movie:38",
+    "targetCreator": "미셸 공드리",
+    "reason": "2014년 이드가르 페라의 《인사이드 아웃》(Virados do Avesso)에서는 작가 주앙이 어느 날 연인 카를로스를 알아보지 못한 채 기존 관계를 부정하게 된다. 《이터널 선샤인》에서는 조엘이 클레멘타인과의 관계 기억을 지우려 하지만 기억이 사라질수록 애정의 의미를 새로 깨닫는다. 기억이 변할 때 기존 관계와 현재 선택을 어떤 기준으로 이해할 것인가?",
+    "sourceEvidence": {
+      "url": "https://cinemax.rtp.pt/cartaz/virados-do-avesso/",
+      "label": "RTP Cinemax 2014년 극장 장편 공식 소개",
+      "anchor": "창작 위기 속 주앙이 곁의 상대를 계속 함께 살 사람인지 알아보지 못하고 관계를 멀리함"
+    },
+    "targetEvidence": {
+      "url": "https://www.focusfeatures.com/eternal_sunshine_of_the_spotless_mind",
+      "label": "Focus Features 공식 소개",
+      "anchor": "클레멘타인의 기억 삭제 이후 조엘도 삭제를 선택하지만 기억이 희미해지면서 애정을 다시 느낌"
+    },
+    "id": "876516a10f405bc7b3ce"
+  },
+  {
+    "seedIndex": 147,
+    "source": "BOOK|2018|키덜트 캐릭터",
+    "sourceId": "googlebooks:gXhLDwAAQBAJ",
+    "sourceCreator": "백란이",
+    "mode": "DEEP",
+    "target": "ANIME|2014|도라에몽: 스탠바이미",
+    "targetId": "tmdb:movie:265712",
+    "targetCreator": "야기 류이치 · 야마자키 타카시",
+    "reason": "《키덜트 캐릭터》는 어른이 어린 시절의 감성을 놀이로 다시 만나는 일을 문화 현상으로 읽고 오래 살아남은 캐릭터를 살핀다. 《도라에몽: 스탠바이미》는 익숙한 만화 에피소드를 새로 조합해 최초의 3DCG 영화로 재구성했으며 기존 관객 세대도 함께 겨냥한다. 친숙한 캐릭터의 세대 간 기억이 매체 변화 속에서 어떻게 새 작품의 경험이 되는지 구체적으로 만나 볼 수 있다.",
+    "sourceEvidence": {
+      "url": "https://www.commbooks.com/도서/키덜트-캐릭터/",
+      "label": "커뮤니케이션북스 공식 도서 소개",
+      "anchor": "키덜트의 어린 시절 감성 추구·휴식, 롱셀러 캐릭터와 멀티플랫포밍"
+    },
+    "targetEvidence": {
+      "url": "https://doraemon-3d.com/1/sp/introduction/",
+      "label": "2014년 영화 공식 제작 소개",
+      "anchor": "처음 3DCG화 및 원작 에피소드 재구성, 전 세대 기존 관객 대상"
+    },
+    "id": "e777f67195efd406e9df"
+  },
+  {
+    "seedIndex": 439,
+    "source": "TV|1997|유리가면",
+    "sourceId": "tmdb:tv:84196",
+    "sourceCreator": "今井和久·西前俊典",
+    "mode": "DEEP",
+    "target": "ANIME|2005|유리가면",
+    "targetId": "tmdb:tv:35175",
+    "targetCreator": "하마츠 마모루",
+    "reason": "1997년 실사 《유리가면》은 미우치 스즈에 원작의 마야와 츠키카게를 각각 아다치 유미와 노기와 요코가 표현한다. 2005년 애니 《유리가면》은 같은 마야와 츠키카게의 역할을 고바야시 사나에와 후지타 도시코가 목소리로 맡고, 배우의 재능을 알아보는 대목에서 연극 배역을 둘러싼 경쟁으로 나아간다. 극중 연기 자체를 다루는 이야기가 실사 배우의 신체와 애니 성우·작화라는 서로 다른 연기 매체를 거쳐 전해지는 점을 비교해 볼 만하다.",
+    "sourceEvidence": {
+      "url": "https://miuchisuzue.com/garakame/tv-drama/",
+      "label": "미우치 스즈에 원작자 공식 1997년 TV드라마 제작표",
+      "anchor": "1997년 7~9월 방영, 마야 아다치 유미·츠키카게 노기와 요코 배역"
+    },
+    "targetEvidence": {
+      "url": "https://www.tms-e.co.jp/alltitles/2000s/587101.html",
+      "label": "TMS 2005년 TV애니 공식 작품 소개",
+      "anchor": "마야를 발굴한 츠키카게와 홍천녀 경쟁·마야와 츠키카게 성우 배역"
+    },
+    "id": "1a5f514418e8c3cd12a6"
+  },
+  {
+    "seedIndex": 54,
+    "source": "FILM|2023|패스트 라이브즈",
+    "sourceId": "tmdb:movie:666277",
+    "sourceCreator": "셀린 송",
+    "mode": "MOOD",
+    "target": "ANIME|2016|너의 이름은.",
+    "targetId": "tmdb:movie:372058",
+    "targetCreator": "신카이 마코토",
+    "reason": "《패스트 라이브즈》에서는 어린 시절 서로를 좋아했던 두 사람이 수십 년 만에 단 한 주를 함께 보낸다. 《너의 이름은.》의 타키와 미츠하는 서로의 몸으로 일상을 경험하고 마침내 만나려 하지만 둘의 연결을 둘러싼 거리와 시간이 그 만남을 위협한다. 함께하고 싶은 사람과 같은 세계에 있지 못한다는 애틋함, 재회의 짧은 순간에 집중하는 감정이 닮았다.",
+    "sourceEvidence": {
+      "url": "https://a24films.com/films/past-lives",
+      "label": "A24 2023년 공식 소개",
+      "anchor": "어린 시절의 두 사람이 수십 년 뒤 일주일간 재회"
+    },
+    "targetEvidence": {
+      "url": "https://gkids.com/films/your-name/",
+      "label": "GKIDS 2016년 극장판 소개",
+      "anchor": "타키와 미츠하의 몸 교환, 서로 만나려는 결심과 시간·공간을 초월한 연결"
+    },
+    "id": "7e0d3d4a81017874bcc1"
+  },
+  {
+    "seedIndex": 10,
+    "source": "BOOK|2014|소년이 온다",
+    "sourceId": "catalog:book:소년이온다:2014",
+    "sourceCreator": "한강",
+    "mode": "IDEA",
+    "target": "FILM|2015|스포트라이트",
+    "targetId": "tmdb:movie:314365",
+    "targetCreator": "톰 매카시",
+    "reason": "《소년이 온다》는 검열에 맞서는 편집자와 오래된 상처를 기억하는 노동자·어머니의 목소리를 연결한다. 《스포트라이트》의 기자들은 오래 은폐된 교구의 학대 문제를 조사하며 지역의 신뢰받는 제도와 충돌한다. 오래된 상처를 다시 드러내는 일이 불편함을 만들더라도 침묵하지 않는 책임을 비교해 볼 만하다.",
+    "sourceEvidence": {
+      "url": "https://www.penguinrandomhouse.com/books/536652/human-acts-by-han-kang/9781101906736/",
+      "label": "Penguin Random House 한강 원작 번역본 소개",
+      "anchor": "검열에 맞서는 편집자와 수감자·노동자·동호의 어머니의 연결된 목소리"
+    },
+    "targetEvidence": {
+      "url": "https://www.universalpicturesathome.com/movies/spotlight",
+      "label": "Universal 공식 배급 소개",
+      "anchor": "보스턴 글로브 기자들이 교구 학대 의혹의 수십 년 은폐를 밝혀냄"
+    },
+    "id": "e8c82924e16f58cb04ec"
+  },
+  {
+    "seedIndex": 155,
+    "source": "BOOK|2021|유라시안 엔드게임 1 : 끊어진 그래프",
+    "sourceId": "googlebooks:l61JEAAAQBAJ",
+    "sourceCreator": "강성운",
+    "mode": "DEEP",
+    "target": "FILM|2021|듄",
+    "targetId": "tmdb:movie:438631",
+    "targetCreator": "드니 빌뇌브",
+    "reason": "《유라시안 엔드게임 1 : 끊어진 그래프》는 유라시아 규모의 정세와 완충국가의 운명을 보며 국내의 작은 이익만 생각하지 말아야 한다고 제안한다. 《듄》에서 폴은 가문과 공동체의 미래를 위해 희귀 자원이 집중된 행성으로 향하고 여러 세력의 경쟁에 휘말린다. 국제정치에서 지리적 위치에 부여되는 힘이 SF 속 자원과 영토를 둘러싼 권력 경쟁으로 변환되는 사례를 비교할 수 있다.",
+    "sourceEvidence": {
+      "url": "https://m.yes24.com/Goods/Detail/104473591",
+      "label": "e퍼플 출판사 제공 2021년 도서 소개·목차",
+      "anchor": "유라시아 정세 조망, 완충국가의 운명, 지정학적 시각 확대"
+    },
+    "targetEvidence": {
+      "url": "https://www.legendary.com/film/dune/",
+      "label": "Legendary 2021년 영화 공식 소개",
+      "anchor": "가족과 공동체 미래를 위한 폴의 위험한 행성 이동과 독점 자원 경쟁"
+    },
+    "id": "18363be2f9c674bc0a70"
+  },
+  {
+    "seedIndex": 162,
+    "source": "BOOK|2025|사랑해요 보물섬 남해 탐방",
+    "sourceId": "googlebooks:SHKDEQAAQBAJ",
+    "sourceCreator": "강선영원 행복여행",
+    "mode": "DEEP",
+    "target": "ANIME|2014|바라카몬",
+    "targetId": "anilist:20722",
+    "targetCreator": "타치바나 마사키",
+    "reason": "《사랑해요 보물섬 남해 탐방》은 관광지 목록 대신 관광창업 사례 발표와 마을활력 커뮤니티 활동을 위한 탐방을 기록한다. 《바라카몬》 4화에서는 섬 주민이 슬럼프에 빠진 서예가 한다에게 배 옆면에 이름을 써 달라고 부탁한다. 방문한 지역을 소비하는 데 그치지 않고 그곳에 사는 사람의 생활 문제에 직접 참여한다는 관점을 연결한다.",
+    "sourceEvidence": {
+      "url": "https://ridibooks.com/books/5273008116",
+      "label": "작가와 출판사 제공 도서 목차",
+      "anchor": "관광창업 사례, 사업계획서 발표 및 마을활력 커뮤니티 남해 탐방"
+    },
+    "targetEvidence": {
+      "url": "https://www.vap.co.jp/barakamon/story/s04.html",
+      "label": "VAP 2014년 TV 애니 4화 공식 줄거리",
+      "anchor": "주민이 서예가에게 실제 배의 측면에 이름을 적어 달라고 부탁함"
+    },
+    "id": "4c32d479c57d8e2280d1"
+  },
+  {
+    "seedIndex": 294,
+    "source": "FILM|2020|90년대생: 멜랑콜리아",
+    "sourceId": "tmdb:movie:662724",
+    "sourceCreator": "M. Irfan Ramli",
+    "mode": "STORY",
+    "target": "FILM|2002|문라이트 마일",
+    "targetId": "tmdb:movie:31005",
+    "targetCreator": "브래드 실버링",
+    "reason": "《90년대생: 멜랑콜리아》에서는 애비가 가까운 사람을 잃고 그 사람의 친구와 인연을 맺으며 슬픔을 견딘다. 2002년 《문라이트 마일》의 조는 죽은 약혼자의 부모에게 계속 좋은 사위처럼 행동하려 하지만 다른 사람과 사랑에 빠진다. 이미 사라진 관계에 남은 사람들과 연결을 유지하면서 새 관계를 받아들이는 일이 상실 이후의 삶을 움직인다.",
+    "sourceEvidence": {
+      "url": "https://www.netflix.com/id/title/81362656",
+      "label": "Netflix 2020년 영화 공식 소개",
+      "anchor": "사별한 애비가 그 사람과 가까웠던 친구와 관계를 맺음"
+    },
+    "targetEvidence": {
+      "url": "https://d23.com/a-to-z/moonlight-mile-film/",
+      "label": "Disney D23 2002년 영화 기록",
+      "anchor": "조가 약혼자의 죽음 후 약혼자 부모의 기대에 맞추려 하며 다른 여성에게 사랑을 느낌"
+    },
+    "id": "b72ec131779504c289f5"
+  },
+  {
+    "seedIndex": 268,
+    "source": "BOOK|2009|Synecdoche, New York",
+    "sourceId": "googlebooks:5LG0PAAACAAJ",
+    "sourceCreator": "Charlie Kaufman",
+    "mode": "DEEP",
+    "target": "ANIME|2001|천년여우",
+    "targetId": "anilist:1033",
+    "targetCreator": "곤 사토시",
+    "reason": "촬영 대본집 《Synecdoche, New York》의 연극 연출가 케이든은 인생 전체를 걸 만한 규모의 예술 프로젝트에 뛰어든다. 《천년여우》는 배우 치요코가 자신의 첫사랑과 영화 속 배역의 시간들을 구분하기 어려울 만큼 뒤엉킨 삶으로 회고한다. 한 사람의 인생이 예술 속 역할들과 중첩되는 이야기를 대본과 움직이는 이미지라는 두 매체에서 만나 볼 수 있다.",
+    "sourceEvidence": {
+      "url": "https://www.nickhernbooks.co.uk/media/Nick%2520Hern%2520Books%2520Catalogue%25202010-11.pdf#page=43",
+      "label": "Nick Hern Books 촬영 대본 출판 목록 p.42, ISBN 9781848420069",
+      "anchor": "케이든이 삶을 걸 만한 압도적 규모와 야망을 가진 예술 프로젝트를 시작"
+    },
+    "targetEvidence": {
+      "url": "https://store.gkids.com/products/millennium-actress-blu-ray-dvd",
+      "label": "GKIDS 공식 배급 소개",
+      "anchor": "다큐멘터리 인터뷰 속 치요코의 실제 개인사와 연기한 인물의 뒤얽힘"
+    },
+    "id": "7c16e21ff794bb6e89ff"
+  },
+  {
+    "seedIndex": 502,
+    "source": "ANIME|1995|귀를 기울이면",
+    "sourceId": "anilist:585",
+    "sourceCreator": "콘도 요시후미",
+    "mode": "STORY",
+    "target": "MANGA|2013|블루 자이언트",
+    "targetId": "wikidata:Q21019487",
+    "targetCreator": "이시즈카 신이치",
+    "reason": "《귀를 기울이면》은 세이지의 결심과 골동품 인형 바론을 만난 시즈쿠가 자기 재능을 찾으려는 이야기다. 만화 《블루 자이언트》의 다이는 유이의 기술·이론 훈련을 받으며 학교 축제에서 색소폰으로 자기 음악을 시험한다. 이미 정해진 재능이 성공을 보장하기보다 처음 발견한 열망을 실제 실천으로 검증해 가는 성장의 과정이다.",
+    "sourceEvidence": {
+      "url": "https://gkids.com/films/whisper-of-the-heart/",
+      "label": "GKIDS 1995년 극장판 소개",
+      "anchor": "세이지와 바론을 만난 시즈쿠의 재능 탐색"
+    },
+    "targetEvidence": {
+      "url": "https://sevenseasentertainment.com/books/blue-giant-omnibus-vols-3-4/",
+      "label": "Seven Seas 이시즈카 신이치 원작 3·4권 번역 합본 소개",
+      "anchor": "유이에게 훈련받는 다이와 학교 축제 첫 재즈 연주"
+    },
+    "id": "923e1cbedde49d99c7b0"
+  },
+  {
+    "seedIndex": 375,
+    "source": "BOOK|1868|Scotland, Her Songs and Scenery",
+    "sourceId": "googlebooks:g4NxNOsBEv8C",
+    "sourceCreator": "S. Thompson · P. Ewing (사진)",
+    "mode": "VISUAL",
+    "target": "FILM|2006|더 폴",
+    "targetId": "tmdb:movie:14784",
+    "targetCreator": "타셈 싱",
+    "reason": "1868년 《Scotland, Her Songs and Scenery》는 톰프슨과 유잉의 실제 풍경 사진 14장을 책에 붙여 노래와 실제 경치를 함께 보여 준다. 2006년 《더 폴》에서는 타셈이 인도의 실제 계단 우물을 세트로 재현하는 대신 현지에서 촬영했다. 장소 자체의 형태와 깊이를 직접 광학적으로 기록해 상상 속 이야기를 자연·건축의 실물 이미지로 붙드는 방법이 연결된다.",
+    "sourceEvidence": {
+      "url": "https://www.huntington.org/collections/lib-447015",
+      "label": "Huntington 도서관 소장 1868년 희귀본 447015",
+      "anchor": "스코틀랜드 노래와 풍경에 원본 인화 사진 14장을 직접 붙인 물리적 제작 방식"
+    },
+    "targetEvidence": {
+      "url": "https://mubi.com/en/notebook/posts/magical-mystery-tour-tarsem-on-the-fall",
+      "label": "공식 배급 MUBI 타셈 감독 인터뷰",
+      "anchor": "실제 인도 계단 우물 로케이션을 선택해 촬영했다는 감독 증언"
+    },
+    "id": "81a69ea9454ac40418cb"
+  },
+  {
+    "seedIndex": 324,
+    "source": "FILM|1996|제인 에어",
+    "sourceId": "tmdb:movie:47333",
+    "sourceCreator": "프란코 체피렐리",
+    "mode": "STORY",
+    "target": "BOOK|2023|The Housemaid's Secret",
+    "targetId": "openlibrary:/works/OL34113490W",
+    "targetCreator": "Freida McFadden",
+    "reason": "1996년 《제인 에어》에서 제인은 오랫동안 힘든 삶 끝에 신비로운 남성에게 마음을 열지만 그의 과거에 숨겨진 사실이 관계를 위태롭게 만든다. 《The Housemaid's Secret》의 밀리는 새 직장인 부유한 부부의 집에서 닫힌 방과 그 뒤의 이상한 흔적을 발견하고 안전한 일을 유지할지 진실을 마주할지 고민한다. 신분과 생계가 의존된 집에서 남이 숨기려는 사실이 드러나며 기존 관계가 흔들리는 긴장 구조다.",
+    "sourceEvidence": {
+      "url": "https://www.miramax.com/movie/jane-eyre/",
+      "label": "Miramax 1996년 체피렐리 영화 소개",
+      "anchor": "제인의 어려운 삶과 관계를 위협하는 연인의 숨은 과거"
+    },
+    "targetEvidence": {
+      "url": "https://bookouture.com/books/2903/",
+      "label": "Bookouture 2023년 원작 출판 소개",
+      "anchor": "밀리가 닫힌 방에 들어가지 말라는 지시와 이상한 흔적 사이에서 갈등"
+    },
+    "id": "0d1649be3d3fd0847b58"
+  },
+  {
+    "seedIndex": 140,
+    "source": "BOOK|2025|구조의 변신을 추구하는 폴리매스",
+    "sourceId": "googlebooks:B3eDEQAAQBAJ",
+    "sourceCreator": "김충진",
+    "mode": "DEEP",
+    "target": "FILM|2008|월-E",
+    "targetId": "tmdb:movie:10681",
+    "targetCreator": "앤드루 스탠턴",
+    "reason": "《구조의 변신을 추구하는 폴리매스》 제1편은 휴대용으로 접었다 펼 수 있는 태양광 발전 시스템을 그림과 도면으로 설명한다. 《월-E》에서는 홀로 남은 로봇이 태양 에너지를 이용해 스스로 충전한다. 에너지 생산을 위한 패널 같은 실제 공학 아이디어가 기계의 일상 행동과 자립성을 설명하는 영화적 상상으로 이어지는 사례다.",
+    "sourceEvidence": {
+      "url": "https://play.google.com/store/books/details/구조의_변신을_추구하는_폴리매스_제1편_접이식_패널_시스템?id=B3eDEQAAQBAJ",
+      "label": "Google Play 작가와 출판사 제공 제1편 소개 (ID B3eDEQAAQBAJ)",
+      "anchor": "휴대용 접이식 태양광발전 시스템의 구상·설계 설명"
+    },
+    "targetEvidence": {
+      "url": "https://www.youtube.com/watch?v=khefvveU20g",
+      "label": "Disney Kids 공식 월-E 장면 설명",
+      "anchor": "월-E가 미래 폐기물 지구에서 태양 에너지를 이용해 충전하는 장면"
+    },
+    "id": "be042c9982dd5ec4c003"
+  },
+  {
+    "seedIndex": 135,
+    "source": "BOOK|2019|내 인생의 모든 것 영화에서 배웠다",
+    "sourceId": "googlebooks:_fHuDwAAQBAJ",
+    "sourceCreator": "수이앙, 수이머우",
+    "mode": "IDEA",
+    "target": "FILM|1962|앵무새 죽이기",
+    "targetId": "tmdb:movie:595",
+    "targetCreator": "로버트 멀리간",
+    "reason": "《내 인생의 모든 것 영화에서 배웠다》는 〈주토피아〉와 〈조찬 클럽〉을 짝지어 타인의 꼬리표를 떼어 내는 문제를 다룬다. 1962년 《앵무새 죽이기》에서는 애티커스의 변호 때문에 아이들이 인종적 조롱을 받으며 편견을 목격한다. 분류하기 쉬운 사람을 실제 개인으로 이해하고 그 판단을 행동으로 지킬 책임이 공통 질문이다.",
+    "sourceEvidence": {
+      "url": "https://www.yes24.com/product/goods/80230376",
+      "label": "센시오 출판사 제공 목차·소개",
+      "anchor": "주토피아와 조찬 클럽 비교를 통해 편견이 형성되고 작동하는 방식 검토"
+    },
+    "targetEvidence": {
+      "url": "https://catalog.afi.com/Film/22363-TO-KILL-A-MOCKINGBIRD",
+      "label": "AFI 1962년판 줄거리",
+      "anchor": "애티커스가 톰 로빈슨을 변호하고 자녀들이 인종적 조롱을 받음"
+    },
+    "id": "b43ba96d12b34f49efd8"
+  },
+  {
+    "seedIndex": 462,
+    "source": "BOOK|1874|The Two Shipmates",
+    "sourceId": "googlebooks:tvC7LJgJooUC",
+    "sourceCreator": "William Henry Giles Kingston",
+    "mode": "IDEA",
+    "target": "FILM|1984|아마데우스",
+    "targetId": "tmdb:movie:279",
+    "targetCreator": "밀로시 포르만",
+    "reason": "《The Two Shipmates》에서 딕은 자신도 유능하고 랠프보다 나이가 많으므로 승진해야 한다고 믿어 동료의 성공에 불편해한다. 《아마데우스》의 살리에리 역시 헌신한 자신보다 재능 있는 모차르트가 인정받는 현실에 찬탄과 증오를 느낀다. 능력을 평가받는 사회에서 타인의 성취를 공정한 결과로 받아들이는 일과 자신의 자존심을 지키는 일은 쉽게 양립할까?",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/23051/pg23051-images.html",
+      "label": "Project Gutenberg 원작 공개 텍스트 1장",
+      "anchor": "랠프의 선임과 딕의 나이·능력에 근거한 불만"
+    },
+    "targetEvidence": {
+      "url": "https://milosforman.com/en/movies/amadeus",
+      "label": "밀로시 포르만 공식 작품 소개",
+      "anchor": "헌신한 살리에리가 모차르트의 재능을 찬탄하면서도 증오함"
+    },
+    "id": "43b06477d48a3a120fee"
+  }
+]

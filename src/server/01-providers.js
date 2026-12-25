@@ -161,7 +161,13 @@ async function enrichSeriesCovers(items,candidates,signal){
 // Index only public, immutable references; never retain a reader's query or result.
 const reviewedTitleIndex=new Map(), exactCatalogTitles=new Set();
 for(const record of WORK_REFERENCES){
-  const work=publicReference(record);
+  let work=publicReference(record);
+  // The original short story has a stable, work-level authority record but
+  // no verified first-publication cover. Label a later collection explicitly.
+  // This is search-only; it does not alter the frozen recommendation catalog.
+  if([work.mediaType,work.year,work.title].join('|')===SEARCH_IDENTITY_RECOVERY_Y.edition&&work.creator===SEARCH_IDENTITY_RECOVERY_Y.creator&&!work.id&&!work.providerId&&!work.posterUrl){
+    const y=SEARCH_IDENTITY_RECOVERY_Y;work={...work,id:y.id,canonicalKey:y.id.slice(8),posterUrl:y.posterUrl,editionLabel:y.editionLabel,source:'검수 카탈로그 · 한국문학번역원',evidenceUrl:y.sourceUrl,searchOnly:true,searchable:true};
+  }
   if(work.directOnly||work.catalogStatus==='quarantined'||CATALOG_NON_WORK_IDS.has(work.id)||isExcludedDigitalFiction(work)||
     (work.searchOnly&&identityFamily(work)==='PRINT'&&isStudyBookMetadata(work)))continue;
   exactCatalogTitles.add(referenceKey(work.title));
@@ -170,9 +176,25 @@ for(const record of WORK_REFERENCES){
     reviewedTitleIndex.get(key).push(work);
   }
 }
+// AE: only independently confirmed exact records become search-visible.
+// This separate index cannot alter WORK_REFERENCES, destination eligibility,
+// or existing saved-work keys. A documented edition without authenticated
+// cover is searchable with a blank cover, never another edition's artwork.
+const verifiedEditionIndexAE=new Map();
+for(const receipt of SEARCH_IDENTITIES_AE){
+ const w=receipt.record;if(w.catalogStatus==='quarantined'||isExcludedDigitalFiction(w)||isStudyBookMetadata(w))continue;
+ for(const alias of receipt.aliases){
+  const key=reviewedTitleKey(alias);if(!key)continue;
+  exactCatalogTitles.add(referenceKey(alias));
+  if(!verifiedEditionIndexAE.has(key))verifiedEditionIndexAE.set(key,[]);
+  verifiedEditionIndexAE.get(key).push(w);
+ }
+}
 function reviewedSearchMatches(key, mediaType, searchableOnly = false) {
-  return (reviewedTitleIndex.get(key)||[]).filter(item =>
-    (!item.edited || item.posterUrl) && (!searchableOnly || item.searchable) && (!mediaType || item.mediaType === mediaType)
+  const exact=verifiedEditionIndexAE.get(key)||[],prior=(reviewedTitleIndex.get(key)||[]);
+  const all=[...prior.filter(w=>!exact.some(e=>e.id===w.id)),...exact];
+  return all.filter(item =>
+    (!item.edited || item.posterUrl || item.searchIdentityVerifiedAE) && (!searchableOnly || item.searchable) && (!mediaType || item.mediaType === mediaType)
   ).sort((a,b)=>Number(Boolean(a.searchOnly))-Number(Boolean(b.searchOnly))).map(item => ({
     ...item,
     id: item.id || `catalog:${canonicalIdentity(item)}`,
@@ -222,7 +244,7 @@ function cleanSearchList(items){
     if(!validSearchTitle(w.title))continue;
     // Resolve only checked id + title + year aliases whose target is actually present.
     const target=editorialEdition(w)?.target;
-    if(target&&items.some(other=>other.id!==w.id&&other.title===target.title&&
+    if(target&&!w.searchIdentityVerifiedAE&&items.some(other=>other.id!==w.id&&other.title===target.title&&
       other.mediaType===target.mediaType&&Number(other.year)===target.year&&!editorialEdition(other)))continue;
     const wiki=/^Wiki/i.test(w.source);
     if(result.some(other=>other.id===w.id||(
@@ -263,6 +285,7 @@ async function search(request,env,context){
     sources[name] = !configured ? 'needs_key' : result.status==='fulfilled' ? 'ok' : 'error';
     return result.status==='fulfilled' ? result.value : [];
   });
+  for(const w of reviewed){if(!w.searchIdentityVerifiedAE||w.posterUrl||!w.year)continue;const same=candidates.find(x=>x.source==='TMDB'&&x.id===w.id&&x.mediaType===w.mediaType&&Number(x.year)===Number(w.year)&&x.posterUrl);if(same){w.posterUrl=same.posterUrl;w.artworkSource='TMDB · 동일 ID, 표지 별도 검수 전';}}
   const season = q.match(seasonSuffix)?.slice(1).find(Boolean);
   const external = candidates.filter(item => validSearchTitle(item.title) && isCatalogWork(item) &&
     !overlapsReviewedResult(item,verified) && (!season || [item.title,item.originalTitle].some(title =>

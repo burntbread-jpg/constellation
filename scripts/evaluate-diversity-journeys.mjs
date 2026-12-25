@@ -14,7 +14,7 @@ globalThis.fetch=async()=>Response.json({},{status:503});
 const matrixPath=process.argv.find(v=>v.startsWith('--matrix='))?.slice(9),matrix=[];
 const visualPath=process.argv.find(v=>v.startsWith('--visual-evidence='))?.slice(18),visualRows=[];
 const perMode=Object.fromEntries(modes.map(t=>[t,{sources:0,eligibleCards:0,three:0,zero:0,one:0,two:0,coreZero:0,otherZero:0,tiers:{}}]));
-const result={perMode,sources:cases.length,decks:0,slots:0,distinct:0,canonicalDistinct:0,repeat:0,lastReasonIdentical:0,discoveryNoNew:0,shortDecks:0,noSharedTags:0,belowFloor:0,missingExplanation:0,basis:{},detailedTraces:[]};
+const result={perMode,sources:cases.length,decks:0,slots:0,distinct:0,canonicalDistinct:0,repeat:0,lastReasonIdentical:0,discoveryNoNew:0,shortDecks:0,noSharedTags:0,belowFloor:0,missingExplanation:0,exactProofWithoutSharedTags:0,exactProofBelowFloor:0,unsupportedNoSharedTags:0,unsupportedBelowFloor:0,basis:{},detailedTraces:[]};
 for(const [index,w] of cases.entries()){
   const work={...w,id:w.id||w.providerId||'catalog:'+w.canonicalKey},last=new Map(),seen=new Set(),shown=[],previousReasons=[],trace=[];
   for(const tab of modes){
@@ -31,8 +31,16 @@ for(const [index,w] of cases.entries()){
       const k=key(x.title);
       if(last.has(x.title)){result.repeat++;result.lastReasonIdentical+=Number(last.get(x.title)===x.reason)}
       if(!seen.has(k))newCount++;seen.add(k);last.set(x.title,x.reason);
-      previousReasons.push([x.title,x.reason]);shown.push(x.title);
-      result.noSharedTags+=Number(!x.sharedTags?.length);result.belowFloor+=Number(x.similarity<.32||x.exploratory);
+      previousReasons.push([x.title,x.reasonToken||x.reason]);shown.push(x.title);
+      // The old lexical floor is still reported unmodified. A separately
+      // admitted exact bilateral receipt is stronger than a shared-keyword
+      // overlap; unverified or provisional cards get no exception.
+      const ed=v=>[v.mediaType,v.year,v.title].join('|'),proof=x.reasonEvidence;
+      const exact=proof?.status==='source-checked'&&!x.exploratory&&proof.mode===tab&&[ed(w),ed(x)].every(e=>proof.citations?.some(c=>c.edition===e&&/^https:\/\//.test(c.source||'')));
+      const noTags=!x.sharedTags?.length,below=x.similarity<.32||x.exploratory;
+      result.noSharedTags+=Number(noTags);result.belowFloor+=Number(below);
+      result.exactProofWithoutSharedTags+=Number(noTags&&exact);result.exactProofBelowFloor+=Number(below&&exact);
+      result.unsupportedNoSharedTags+=Number(noTags&&!exact);result.unsupportedBelowFloor+=Number(below&&!exact);
       result.missingExplanation+=Number(!x.reason?.trim());result.basis[x.connectionBasis]=(result.basis[x.connectionBasis]||0)+1;
     }
     if(visualPath&&tab==='visual'){const ek=w=>[w.mediaType,w.year,w.title].join('|');for(const x of items){const cs=x.modeEvidence?.citations||[];visualRows.push({source:ek(w),target:ek(x),tier:x.modeEvidence?.tier||null,method:x.modeEvidence?.method||null,reason:x.reason,citations:cs,hasBilateralForm:[ek(w),ek(x)].every(k=>cs.some(c=>c.edition===k&&c.facet==='form'&&/^https:\/\//.test(c.source||'')))});}}
@@ -45,7 +53,8 @@ for(const [index,w] of cases.entries()){
   if(['위플래쉬','신세기 에반게리온','인터스텔라'].includes(w.title)&&!w.searchOnly)result.detailedTraces.push({title:w.title,year:w.year,trace});
 }
 result.averageUnique=result.canonicalDistinct/result.sources;result.discoveryNoNewRate=result.discoveryNoNew/result.sources;
-result.gates={unique:result.averageUnique>=16,discovery:result.discoveryNoNewRate<=.05,fullTrio:result.shortDecks===0,grounded:!(result.noSharedTags||result.belowFloor||result.missingExplanation)};
+result.legacyLexicalOnlyGate=!(result.noSharedTags||result.belowFloor||result.missingExplanation);
+result.gates={unique:result.averageUnique>=16,discovery:result.discoveryNoNewRate<=.05,fullTrio:result.shortDecks===0,grounded:!(result.unsupportedNoSharedTags||result.unsupportedBelowFloor||result.missingExplanation)};
 if(matrixPath)writeFileSync(matrixPath,JSON.stringify(matrix,null,2)+'\n');
 if(visualPath)writeFileSync(visualPath,JSON.stringify(visualRows,null,2)+'\n');
 console.log(JSON.stringify(result,null,2));

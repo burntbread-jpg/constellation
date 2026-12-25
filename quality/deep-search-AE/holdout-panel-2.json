@@ -1,0 +1,316 @@
+[
+  {
+    "id": "dbf5a848955f789a45fc",
+    "source": "FILM|2010|더 폴링",
+    "sourceId": "wikidata:Q3627503",
+    "sourceCreator": "Anusha Rizvi",
+    "mode": "deep",
+    "slot": 1,
+    "target": "BOOK|1925|위대한 개츠비",
+    "targetId": "catalog:book:위대한개츠비:series",
+    "targetCreator": "F. 스콧 피츠제럴드",
+    "reason": "같은 카메라 앞에서 농민은 생계가 끊길까 두렵고 방송인은 시청자가 끊길까 두렵다. 개츠비는 만 건너 부두의 불빛이 보이는 저택까지는 살 수 있어도 그쪽 출신이 될 수는 없다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "dc95fe4697b0d38fc39b",
+    "source": "BOOK|2025|영화가 내 마음을 치유할 때",
+    "sourceId": "googlebooks:fsCYEQAAQBAJ",
+    "sourceCreator": "권양진",
+    "mode": "deep",
+    "slot": 1,
+    "target": "ANIME|1997|모노노케 히메",
+    "targetId": "anilist:164",
+    "targetCreator": "미야자키 하야오",
+    "reason": "영화 속 남의 사정을 설명하던 관객이 어느새 자기 상처를 이야기한다. 시시가미가 한 걸음 내디딘 자리에선 풀이 자라고 그 발이 지나면 다시 시든다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "10208209b802f89c245b",
+    "source": "BOOK|2024|AI와 인간중심주의",
+    "sourceId": "googlebooks:z-IyEQAAQBAJ",
+    "sourceCreator": "윤현식",
+    "mode": "deep",
+    "slot": 1,
+    "target": "MANGA|2003|플루토",
+    "targetId": "catalog:manga:플루토:series",
+    "targetCreator": "우라사와 나오키",
+    "reason": "《AI와 인간중심주의》는 AI의 법적 권리·의무보다 설계·활용하는 인간의 책임을 먼저 확립하자고 주장한다. 《플루토》 만화에서 인터폴은 로봇 게지히트에게 연쇄 사건의 수사를 맡기지만 게지히트 자신도 공격 대상임을 알게 된다. 전자가 법적 책임을 인간에게 귀속시키려 한다면 후자는 사회가 한 로봇에게 공적 책무를 맡기면서 정작 그 로봇도 보호받아야 할 피해자가 되는 역설을 드러낸다.",
+    "citations": [
+      {
+        "edition": "BOOK|2024|AI와 인간중심주의",
+        "source": "https://www.commbooks.com/도서/ai와-인간중심주의/",
+        "label": "커뮤니케이션북스 공식 책소개·목차·발췌",
+        "facet": "deep",
+        "kind": "observed"
+      },
+      {
+        "edition": "MANGA|2003|플루토",
+        "source": "https://www.viz.com/pluto-urasawa-x-tezuka",
+        "label": "VIZ 원작 만화 출판사 안내",
+        "facet": "deep",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "9e42507c657b07865959",
+    "source": "BOOK|1989|남아 있는 나날",
+    "sourceId": "catalog:book:남아있는나날:series",
+    "sourceCreator": "가즈오 이시구로",
+    "mode": "deep",
+    "slot": 1,
+    "target": "FILM|1974|위대한 개츠비",
+    "targetId": "tmdb:movie:11034",
+    "targetCreator": "잭 클레이턴",
+    "reason": "〈위대한 개츠비〉 1974년판은 오프닝에서 개츠비의 웅장한 저택 내부와 데이지의 사진·신문 기사 스크랩북을 나란히 보여 준다. 〈남아 있는 나날〉에서 스티븐스는 자동차 여행 중 30년간 섬긴 달링턴 경의 위대함을 자신에게 증명하려 과거를 되짚다가 의심에 이른다. 영화의 수집된 이미지가 과거 사랑을 고정하려는 욕망을 물질화한다면, 소설의 회고는 충성스러운 기억이 스스로의 삶을 정당화하는 편집물일 수 있음을 서술 내부에서 드러낸다.",
+    "citations": [
+      {
+        "edition": "FILM|1974|위대한 개츠비",
+        "source": "https://catalog.afi.com/Film/54022-THE-GREATGATSBY",
+        "label": "AFI 1974년 영화 기록",
+        "facet": "deep",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1989|남아 있는 나날",
+        "source": "https://www.penguinrandomhouse.com/books/85611/the-remains-of-the-day-by-kazuo-ishiguro-introduction-by-salman-rushdie/9780679731726/",
+        "label": "PRH 원작 소개",
+        "facet": "deep",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "5c65583976da0a9bd1a0",
+    "source": "TV|2022|엔드게임",
+    "sourceId": "tmdb:tv:134375",
+    "sourceCreator": "Jake Coburn·Nicholas Wootton",
+    "mode": "deep",
+    "slot": 1,
+    "target": "BOOK|1942|이방인",
+    "targetId": "catalog:book:이방인:series",
+    "targetCreator": "알베르 카뮈",
+    "reason": "모두가 붙잡힌 여자에게 시선을 고정한 사이 일곱 은행이 움직인다. 배심원들은 뫼르소가 장례식에서 커피를 마시는 모습에서 살인자의 얼굴을 읽는다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "08c82ad7d4829aef98c9",
+    "source": "FILM|2022|너의 이름은. 피터",
+    "sourceId": "tmdb:movie:989328",
+    "sourceCreator": "Gerald B. Fillmore",
+    "mode": "deep",
+    "slot": 1,
+    "target": "FILM|1966|퍼소나",
+    "targetId": "tmdb:movie:797",
+    "targetCreator": "잉마르 베리만",
+    "reason": "연결 적합성은 미검증이에요. 기존 매체를 건너 잇는 구조 출처 조사에서 찾은 비교용 단서입니다.\n〈너의 이름은. 피터〉 병원에서 한참 동안 검사를 기다리던 짐은 마침내 의사가 도착했지만 뜻밖의 검사 결과를 듣는다.\n〈퍼소나〉 말을 멈춘 배우를 간호사 알마가 외딴 오두막에서 돌보며 두 사람의 관계가 밀접해진다.",
+    "citations": [
+      {
+        "edition": "FILM|2022|너의 이름은. 피터",
+        "source": "https://www.geraldfillmore.com/filmmore",
+        "label": "감독·제작사 Film More 공식 단편 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|1966|퍼소나",
+        "source": "https://www.criterion.com/films/28491-persona",
+        "label": "Criterion 배급 소개",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "aeea652195a13953c6b9",
+    "source": "BOOK|1977|Ramona and Her Father",
+    "sourceId": "openlibrary:/works/OL151989W",
+    "sourceCreator": "Beverly Cleary",
+    "mode": "deep",
+    "slot": 1,
+    "target": "FILM|2019|작은 아씨들",
+    "targetId": "tmdb:movie:331482",
+    "targetCreator": "그레타 거윅",
+    "reason": "아빠를 안심시키려던 라모나가 저녁이면 아빠의 표정을 먼저 살핀다. 로리는 창밖에서 구경하던 마치 자매의 소란 속에 제 자리 하나를 얻는다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "27a8726ca669d09acf4c",
+    "source": "MANGA|2012|하이큐!!",
+    "sourceId": "catalog:manga:하이큐:series",
+    "sourceCreator": "후루다테 하루이치",
+    "mode": "deep",
+    "slot": 1,
+    "target": "ANIME|1997|소녀혁명 우테나",
+    "targetId": "catalog:anime:소녀혁명우테나:1997",
+    "targetCreator": "이쿠하라 쿠니히코",
+    "reason": "〈하이큐!!〉과 〈소녀혁명 우테나〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "f14b767f1a7187360157",
+    "source": "ANIME|1973|도라에몽",
+    "sourceId": "wikidata:Q635024",
+    "sourceCreator": "카미나시 미츠오",
+    "mode": "deep",
+    "slot": 1,
+    "target": "ANIME|2006|파프리카",
+    "targetId": "fallback:anime:paprika",
+    "targetCreator": "콘 사토시",
+    "reason": "〈도라에몽〉과 〈파프리카〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "8e78dab0029e383dde4d",
+    "source": "BOOK|1979|Ramona and Her Mother",
+    "sourceId": "openlibrary:/works/OL151961W",
+    "sourceCreator": "Beverly Cleary",
+    "mode": "deep",
+    "slot": 1,
+    "target": "MANGA|1998|배가본드",
+    "targetId": "catalog:manga:배가본드:series",
+    "targetCreator": "이노우에 다케히코",
+    "reason": "연결 적합성은 미검증이에요. 기존 매체를 건너 잇는 구조 출처 조사에서 찾은 비교용 단서입니다.\n〈Ramona and Her Mother〉 해석 단서: 어머니가 자신을 특별히 아껴 주기를 바라는 라모나는 집에서 자꾸 예상 밖의 소동을 일으킨다.\n〈배가본드〉 다케조는 전쟁에서 패한 뒤 고향에서도 사냥당하는 처지가 되고 승려와 친구의 도움을 받아 다른 삶의 길을 모색한다.",
+    "citations": [
+      {
+        "edition": "BOOK|1979|Ramona and Her Mother",
+        "source": "https://www.beverlycleary.com/assets/RG-9780380709526.pdf#page=1",
+        "label": "Beverly Cleary 공식 독서 가이드",
+        "facet": "story",
+        "kind": "inference"
+      },
+      {
+        "edition": "MANGA|1998|배가본드",
+        "source": "https://www.viz.com/manga-books/manga/vagabond-vizbig-edition-volume-1-0/product/1507",
+        "label": "VIZ 원작 만화 출판사 안내",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "ce71576e4d60d27d629d",
+    "source": "MANGA|1998|배가본드",
+    "sourceId": "catalog:manga:배가본드:series",
+    "sourceCreator": "이노우에 다케히코",
+    "mode": "deep",
+    "slot": 1,
+    "target": "ANIME|2006|시간을 달리는 소녀",
+    "targetId": "tmdb:movie:14069",
+    "targetCreator": "호소다 마모루",
+    "reason": "무사시는 가장 강한 사람을 찾아 길을 나섰다가 강하다는 말의 뜻부터 다시 찾는다. 마코토가 고백을 듣기 전으로 돌아가면 친구에게는 고백할 기회가 사라진다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "554daa44c6f0ee3fcdda",
+    "source": "FILM|2016|치하야후루 상편",
+    "sourceId": "tmdb:movie:407936",
+    "sourceCreator": "코이즈미 노리히로",
+    "mode": "deep",
+    "slot": 1,
+    "target": "MANGA|2000|NANA",
+    "targetId": "catalog:manga:nana:series",
+    "targetCreator": "야자와 아이",
+    "reason": "치하야는 고등학교에서 어린 시절 함께 카루타를 했던 타이치와 다시 만나 전국대회를 향해 동아리를 만든다. 오사키 나나는 도쿄에서 예전 밴드의 기타리스트와 드러머를 다시 불러 모으고, 렌을 대신할 새 베이시스트를 만나 블랙 스톤즈를 재결성한다. 오래된 개인적 관계의 재회가 조직을 만드는 계기가 되고 그 조직이 각자의 열망을 공동 프로젝트로 바꾸는 구조가 닮았지만, 학교의 경기 팀은 정해진 대회에 도전하고 음악 밴드는 도시에서 자신들의 음악 경력을 재건해야 한다.",
+    "citations": [
+      {
+        "edition": "FILM|2016|치하야후루 상편",
+        "source": "https://jfdb.jp/en/title/6075",
+        "label": "UNIJAPAN 2016년 상편 영화 공식 작품 자료",
+        "facet": "deep",
+        "kind": "observed"
+      },
+      {
+        "edition": "MANGA|2000|NANA",
+        "source": "https://www.viz.com/manga-books/manga/nana-volume-3/product/723",
+        "label": "VIZ 원작 만화 3권 소개",
+        "facet": "deep",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "1cc68f57a9a1a94b6ae7",
+    "source": "MANGA|2005|빈란드 사가",
+    "sourceId": "catalog:manga:빈란드사가:series",
+    "sourceCreator": "유키무라 마코토",
+    "mode": "deep",
+    "slot": 1,
+    "target": "ANIME|1997|소녀혁명 우테나",
+    "targetId": "catalog:anime:소녀혁명우테나:1997",
+    "targetCreator": "이쿠하라 쿠니히코",
+    "reason": "우테나는 왕자가 되려고 검을 들고 토르핀은 진정한 전사에게 검이 필요한지 묻는 아버지 밑에서 자란다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "059c5968443c8bc68d59",
+    "source": "ANIME|2016|3학년 D반 유리가면",
+    "sourceId": "tmdb:tv:68453",
+    "sourceCreator": "마치다 미치오",
+    "mode": "deep",
+    "slot": 1,
+    "target": "BOOK|1942|이방인",
+    "targetId": "catalog:book:이방인:series",
+    "targetCreator": "알베르 카뮈",
+    "reason": "교실에 들어온 뒤에도 막이 안 내리자 반 친구들이 본의 아니게 상대역이 된다. 배심원들은 뫼르소가 장례식에서 커피를 마시는 모습에서 살인자의 얼굴을 읽는다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "2344a947f81194bc9cdc",
+    "source": "ANIME|2016|PERSONA 3 THE MOVIE: #4 Winter of Rebirth",
+    "sourceId": "anilist:21248",
+    "sourceCreator": "타구치 토모히사",
+    "mode": "deep",
+    "slot": 1,
+    "target": "FILM|2011|멜랑콜리아",
+    "targetId": "fallback:film:melancholia",
+    "targetCreator": "라스 폰 트리에",
+    "reason": "멸망이 통제할 수 없는 전제로 나타나면 행동의 의미를 생존 가능성만으로 판단하기 어려워진다. 유키 일행은 싸움을 계속할지 결정해야 하고 두 자매는 같은 재난 앞에서 서로 반대되는 정서를 보인다.\n〈PERSONA 3 THE MOVIE: #4 Winter of Rebirth〉 유키와 동료들은 친구였던 소년에게 피할 수 없는 멸망을 전해 듣고 새로운 결단을 내려야 한다.\n〈멜랑콜리아〉 행성 멜랑콜리아가 지구로 다가올수록 저스틴은 침착해지고 언니 클레어는 공포에 빠진다.",
+    "citations": [
+      {
+        "edition": "ANIME|2016|PERSONA 3 THE MOVIE: #4 Winter of Rebirth",
+        "source": "https://online.aniplex.co.jp/itemfNwelfCN.html",
+        "label": "Aniplex 극장판 공식 박스 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2016|PERSONA 3 THE MOVIE: #4 Winter of Rebirth",
+        "source": "https://online.aniplex.co.jp/itemfNwelfCN.html",
+        "label": "Aniplex 극장판 공식 박스 소개",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "FILM|2011|멜랑콜리아",
+        "source": "https://zentropa.dk/melancholia/",
+        "label": "Zentropa 제작사 공식 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2011|멜랑콜리아",
+        "source": "https://zentropa.dk/melancholia/",
+        "label": "Zentropa 제작사 공식 소개",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ],
+    "entry": "actual exact local search"
+  }
+]

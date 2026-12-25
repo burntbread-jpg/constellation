@@ -1,0 +1,647 @@
+[
+  {
+    "id": "9c34b560237e25da2beeff18",
+    "source": "FILM|1994|쇼생크 탈출",
+    "sourceId": "tmdb:movie:278",
+    "target": "FILM|2004|이터널 선샤인",
+    "targetId": "tmdb:movie:38",
+    "reason": "어둠 속에서 무엇을 볼 수 있는지 작은 빛 하나가 정한다. 앤디의 손전등은 몸과 함께 흔들려 좁은 하수관을 조금씩 드러낸다. 조엘의 기억에서는 빛이 배우가 아닌 카메라에 붙어, 그 순간 떠올리는 부분만 관객 앞에 남긴다.\n〈쇼생크 탈출〉 하수관 안에서 앤디가 카메라를 향해 기어온다. 손전등으로 관 안을 비추고 몸을 움직일 때 얼굴에도 빛이 움직이게 했다.\n〈이터널 선샤인〉 조엘이 기억 속을 헤매는 추격에서 가까운 숏은 카메라 위 작은 클립 조명 하나로 비췄다. 넓은 숏에서는 같은 효과를 내는 파 라이트를 썼다.",
+    "aEvidence": [
+      {
+        "text": "하수관 안에서 앤디가 카메라를 향해 기어온다. 손전등으로 관 안을 비추고 몸을 움직일 때 얼굴에도 빛이 움직이게 했다.",
+        "url": "https://www.dga.org/craft/dgaq/issues/1304-fall-2013/shot-to-remember-shawshank-redemption",
+        "label": "Frank Darabont 감독, DGA",
+        "anchor": "카드보드 관과 손전등 사진 설명, “Tim crawling towards us”"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "조엘이 기억 속을 헤매는 추격에서 가까운 숏은 카메라 위 작은 클립 조명 하나로 비췄다. 넓은 숏에서는 같은 효과를 내는 파 라이트를 썼다.",
+        "url": "https://theasc.com/article/forget-me-not-eternal-sunshine-of-the-spotless-mind/",
+        "label": "Ellen Kuras 촬영감독, American Cinematographer",
+        "anchor": "chase scene / memory light"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.dga.org/craft/dgaq/issues/1304-fall-2013/shot-to-remember-shawshank-redemption",
+      "claim": "Frank Darabont 감독이 1994년 극장 영화의 탈출 시퀀스를 직접 해설."
+    },
+    "targetIdentity": {
+      "url": "https://theasc.com/article/forget-me-not-eternal-sunshine-of-the-spotless-mind/",
+      "claim": "미셸 공드리 감독·엘런 쿠라스 촬영, 2004년 영화."
+    }
+  },
+  {
+    "id": "3c00d1501a579c48e0294ae0",
+    "source": "BOOK|1953|유년기의 끝",
+    "sourceId": "googlebooks:uQKKDwAAQBAJ",
+    "target": "FILM|1958|현기증",
+    "targetId": "tmdb:movie:426",
+    "reason": "시공사판 《유년기의 끝》의 O는 겹친 원을 따라가야 읽힌다. 《현기증》의 첫 크레디트에서는 반대로 눈동자를 따라 들어갔다가 돌아가는 나선 무늬를 보게 된다. 소설의 줄거리보다 책을 열기 전과 영화가 시작하기 전의 두 타이틀 디자인을 비교하는 연결이다.\n〈유년기의 끝〉 시공사 기념판 표지의 영문 제목을 옆으로 눕혀 세로로 읽게 했다. O는 어긋난 여러 원으로 겹쳐지고 직선 획도 여러 가닥으로 갈라져 있어, 글자를 읽던 눈이 선무늬를 따라가게 된다.\n〈현기증〉 여성의 눈으로 카메라가 다가가면 리사주 나선들이 회전한다. 다시 눈으로 돌아오며 감독명이 눈에서 나오는 것처럼 보인다.",
+    "aEvidence": [
+      {
+        "text": "시공사 기념판 표지의 영문 제목을 옆으로 눕혀 세로로 읽게 했다. O는 어긋난 여러 원으로 겹쳐지고 직선 획도 여러 가닥으로 갈라져 있어, 글자를 읽던 눈이 선무늬를 따라가게 된다.",
+        "url": "https://www.sigongsa.com/filedata/book/SB005719/detail_SB005719.jpg",
+        "label": "시공사 공식 표지",
+        "anchor": "ISBN 9788952777645, 보라색 앞표지의 영문 타이틀"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "여성의 눈으로 카메라가 다가가면 리사주 나선들이 회전한다. 다시 눈으로 돌아오며 감독명이 눈에서 나오는 것처럼 보인다.",
+        "url": "https://catalog.afi.com/Catalog/MovieDetails/52788",
+        "label": "American Film Institute · 제작기록",
+        "anchor": "오프닝, 존 휘트니·솔 배스"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.sigongsa.com/books/bookView.php?bookcode=SB005719&catecode=01011106",
+      "claim": "아서 C. 클라크의 1953 소설, 시공사 탄생 100주년 기념판 ISBN 9788952777645. googlebooks:uQKKDwAAQBAJ의 ISBN과 일치. 다른 초판의 표지라고 하지 않는다."
+    },
+    "targetIdentity": {
+      "url": "https://catalog.afi.com/Catalog/MovieDetails/52788",
+      "claim": "알프레드 히치콕 감독, 1958년 영화. 타이틀 디자인 솔 배스, 애니메이션 존 휘트니."
+    }
+  },
+  {
+    "id": "af278c4eee8deb4fe9a7d2d0",
+    "source": "BOOK|2020|변신·단식 광대",
+    "sourceId": "googlebooks:Bo7VDwAAQBAJ",
+    "target": "ANIME|2001|센과 치히로의 행방불명",
+    "targetId": "catalog:anime:센과치히로의행방불명:2001",
+    "reason": "공간을 나누는 방식 · 〈변신·단식 광대〉: 방 안 인물과 닫힌 문 밖 가족의 위치를 묘사하는 문장. 〈센과 치히로의 행방불명〉: 터널과 다리와 계단을 지나 공간의 층을 이동하는 구성.",
+    "aEvidence": [
+      {
+        "text": "2020년 창비 22편 원작소설 선집·번역. 그레고르와 가족의 거리 묘사는 이 실물에 촬영된 문이나 세트가 아니다.",
+        "url": "https://www.changbi.com/BookDetail?bookid=3398",
+        "label": "창비 출판사",
+        "anchor": "책 소개와 목차"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "미야자키 극장판·공식 스틸 모음. 소설 문장에는 터널·다리 이동을 촬영한 쇼트에 대응하는 그림이 없다.",
+        "url": "https://www.ghibli.jp/works/chihiro/",
+        "label": "스튜디오 지브리",
+        "anchor": "2001 작품"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "1048e156f94c59b54ae2079f",
+    "source": "BOOK|1953|유년기의 끝",
+    "sourceId": "googlebooks:uQKKDwAAQBAJ",
+    "target": "ANIME|2001|센과 치히로의 행방불명",
+    "targetId": "catalog:anime:센과치히로의행방불명:2001",
+    "reason": "함께 볼 지점 · 작은 인물과 큰 공간의 크기 대비\n〈유년기의 끝〉 첫 장은 우주 발사를 준비하는 라인홀트의 시점에서 냉전기의 경쟁을 먼저 서술한 뒤, 밤하늘을 뒤덮는 낯선 우주선으로 그 경쟁의 규모를 뒤집는다.\n〈센과 치히로의 행방불명〉 과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.",
+    "aEvidence": [
+      {
+        "text": "시공사 전자판·클라크의 SF소설. 1989년 개작 도입부도 수록한 판본이다. 우주선이 경쟁의 규모를 뒤집는 것은 서술 순서이지 이미지 크기·구도가 아니다.",
+        "url": "https://books.google.com/books?id=uQKKDwAAQBAJ",
+        "label": "시공사 서지 · Google Books",
+        "anchor": "ISBN 9788952777645"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "상점가 전경의 오른쪽 지붕과 대각선 길 너머로 세 사람이 아래쪽에 보인다. 목욕탕 전경이 아니다.",
+        "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+        "label": "Studio Ghibli",
+        "anchor": "003"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "57a97a91e0ffc37fea1320c6",
+    "source": "MANGA|1997|원피스",
+    "sourceId": "catalog:undefined",
+    "target": "ANIME|2013|진격의 거인",
+    "targetId": "catalog:anime:진격의거인:2013",
+    "reason": "비교해서 읽을 지점 · 작은 인물과 큰 공간의 크기 대비\n〈원피스〉 인물을 아래에서 올려다보는 앵글과 강조된 원근법으로 신체의 크기와 공간감을 표현하는 구도가 특징이다.\n〈진격의 거인〉 초대형 거인의 덩치를 이미 거대하게 설정한 50m 성벽과 견주어 보여 준다. 익숙한 경계의 높이가 인물의 크기를 읽는 기준이다.",
+    "aEvidence": [
+      {
+        "text": "큰 칸에서 조로의 발을 아래에서 올려다본다. 땅이 광각렌즈처럼 굽고 칼집 뒤로 상대가 쓰러져 두 몸의 앞뒤가 분명하다.",
+        "url": "https://mangaart.jp/works/OP_TP_020",
+        "label": "슈에이샤 원화 아카이브",
+        "anchor": "My Thanks. / ABOUT THE WORK"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "제1화의 거인과 50m 성벽 설정. 높이 정보 자체는 로앵글과 같은 기법이 아니다.",
+        "url": "https://shingeki.tv/season1/story/episode_01.php",
+        "label": "TV애니 공식",
+        "anchor": "Season 1 / 제1화"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "497ea45f12c01d3be97c0761",
+    "source": "MANGA|1982|바람계곡의 나우시카",
+    "sourceId": "anilist:30651",
+    "target": "MANGA|1989|베르세르크",
+    "targetId": "catalog:manga:베르세르크:series",
+    "reason": "인물과 배경의 크기 차이 · 〈바람계곡의 나우시카〉: 거대한 생물의 몸과 작은 인물이 한 그림에 놓이는 대비. 〈베르세르크〉: 거대한 건물과 형상을 펼침면에 배치.",
+    "aEvidence": [
+      {
+        "text": "비행선 내부와 갑옷의 그림자를 촘촘한 평행선·겹선으로 묘사. 오른쪽 넓은 칸에서 장갑 입은 인물 쪽으로 다가간다.",
+        "url": "https://wolfsonhighvisualarts.weebly.com/uploads/4/7/2/7/4727076/cartooning.pdf#page=7",
+        "label": "원작 지면 도판 · Scholastic Art",
+        "anchor": "2011년 11월호 p.7 하단 두 칸, ©Nibariki"
+      },
+      {
+        "text": "무기를 든 인물 뒤를 큰 곤충의 몸이 채운다. 극장판 필름 코믹이 아니다.",
+        "url": "https://www.tokuma.jp/book/b504000.html",
+        "label": "도쿠마쇼텐 · 원작 만화 1권",
+        "anchor": "ISBN 9784197735815 표지"
+      },
+      {
+        "text": "도쿠마쇼텐 일본 1권 표지에는 비스듬히 놓인 밝은 면이 안쪽 그림의 아래를 가로지르고, 오른쪽 테두리에 붉은 타원이 크게 잘려 있다. 그 뒤에 작고 푸른 인물과 더 멀리 겹친 다리들이 보인다.",
+        "url": "https://hondana-image.s3.amazonaws.com/book/image/504000/674ee268-8b23-49d2-859d-1422000e1383.jpg",
+        "label": "도쿠마쇼텐 일본 단행본 1권 표지",
+        "anchor": "ISBN 9784197735815 · 안쪽 그림 우하단의 잘린 붉은 타원과 푸른 인물"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "큰 생물과 군중 반응, 얼굴 근접 패널. 작은 선의 교차를 단정할 해상도의 원본 페이지는 열리지 않아 보조 자료와 구분.",
+        "url": "https://images.darkhorse.com/common/salestools/catalogs/DH_Manga_Guide.pdf#page=7",
+        "label": "Dark Horse · Berserk 원작 샘플",
+        "anchor": "Berserk 소개 오른쪽 내지"
+      },
+      {
+        "text": "미세한 교차 해칭과 질감을 비평가가 구체적으로 지목. 도판에서 직접 판별한 결과로 바꾸어 적지 않음.",
+        "url": "https://www.gpb.org/news/2021/05/28/legendary-manga-artist-kentaro-miura-creator-of-berserk-has-died",
+        "label": "NPR 취재 · GPB (보조 출처)",
+        "anchor": "Miura’s drawing style"
+      },
+      {
+        "text": "출판사의 미우라 켄타로 원작 목록. 거대한 건물이 특정 양면에 걸치는 원래 주장은 페이지 번호나 그 양면 원화가 없어 확인되지 않는다.",
+        "url": "https://digital.darkhorse.com/series/859/berserk",
+        "label": "Dark Horse",
+        "anchor": "Berserk 시리즈"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "ea9e19e89acde87b139b45e7",
+    "source": "MANGA|1997|원피스",
+    "sourceId": "catalog:undefined",
+    "target": "FILM|1968|2001 스페이스 오디세이",
+    "targetId": "tmdb:movie:62",
+    "reason": "《원피스》의 집중선을 따라가면 화면 깊숙한 나미의 기술명이 눈을 붙잡는다. 스타게이트에선 반대로, 먼 곳에서 양옆으로 뻗는 빛줄기가 관객 자신을 통로 속으로 밀어 넣는다. 한쪽은 그려 넣은 선이고 다른 쪽은 노출 중 늘어난 빛이다.\n〈원피스〉 나미의 기술 이름이 적힌 말풍선 안쪽으로 집중선이 모인다. 글자와 인물을 선 위에 겹쳐 한 칸 안에서 전기 공격의 방향을 만든다.\n〈2001 스페이스 오디세이〉 스타게이트에서는 슬릿을 통해 보이는 빛무늬를 카메라가 움직이는 동안 노출해 옆으로 길게 늘였다. 두 빛의 벽이 통로처럼 먼 곳으로 이어진다.",
+    "aEvidence": [
+      {
+        "text": "나미의 기술 이름이 적힌 말풍선 안쪽으로 집중선이 모인다. 글자와 인물을 선 위에 겹쳐 한 칸 안에서 전기 공격의 방향을 만든다.",
+        "url": "https://mangaart.jp/works/OP_TP_021",
+        "label": "슈에이샤 원화 아카이브",
+        "anchor": "Thunder Lance Tempo, 집중선의 소실점"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "스타게이트에서는 슬릿을 통해 보이는 빛무늬를 카메라가 움직이는 동안 노출해 옆으로 길게 늘였다. 두 빛의 벽이 통로처럼 먼 곳으로 이어진다.",
+        "url": "https://cdn.theasc.com/AMERICAN_CINEMATOGRAPHER_VOL.50_1969_10.pdf#page=68",
+        "label": "Douglas Trumbull, American Cinematographer",
+        "anchor": "The Slit-Scan Process, Oct 1969, pp. 658ff (PDF 68, 92)"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://anilist.co/manga/30013/One-Piece/",
+      "claim": "Eiichirou Oda, original Manga; 1997 serialization also confirmed on Shueisha Manga-Art Heritage, not the 1999 TV series."
+    },
+    "targetIdentity": {
+      "url": "https://cdn.theasc.com/AMERICAN_CINEMATOGRAPHER_VOL.50_1969_10.pdf#page=68",
+      "claim": "Stanley Kubrick, 1968 2001: A Space Odyssey; Trumbull은 이 작품의 효과 담당자로 제작 과정을 기록."
+    }
+  },
+  {
+    "id": "692e85ad836ec768d881fdd8",
+    "source": "MANGA|1997|원피스",
+    "sourceId": "catalog:undefined",
+    "target": "MANGA|2003|플루토",
+    "targetId": "anilist:30745",
+    "reason": "사라지는 썰매를 본 사람, 눈물을 흘리는 아이. 두 작가는 큰 사건을 더 크게 그리지 않고 인물의 작은 변화를 칸마다 나눠, 페이지를 넘기기 전에 한 번 더 머물게 한다.\n〈원피스〉 달을 등진 썰매를 큰 장면으로 보여 준 뒤, 왼쪽 아래를 조각낸 작은 칸들로 남은 쿠레하의 숨과 시선을 오래 붙든다.\n〈플루토〉 울음을 터뜨리는 얼굴과 떨어진 눈물을 별도 칸에 두어 감정의 시간을 나눈 원작 페이지가 재현돼 있다.",
+    "aEvidence": [
+      {
+        "text": "달을 등진 썰매를 큰 장면으로 보여 준 뒤, 왼쪽 아래를 조각낸 작은 칸들로 남은 쿠레하의 숨과 시선을 오래 붙든다.",
+        "url": "https://mangaart.jp/works/OP_TP_004",
+        "label": "슈에이샤 원화 아카이브",
+        "anchor": "17권 Full Moon, 왼쪽 아래 연속 칸"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "울음을 터뜨리는 얼굴과 떨어진 눈물을 별도 칸에 두어 감정의 시간을 나눈 원작 페이지가 재현돼 있다.",
+        "url": "https://lup.lub.lu.se/luur/download?fileOId=1604727&func=downloadFile&recordOId=1604700#page=33",
+        "label": "룬드대 소장 자료 · 원작 도판",
+        "anchor": "Fig. 5, PLUTO, Naoki Urasawa"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://anilist.co/manga/30013/One-Piece/",
+      "claim": "Eiichirou Oda, original Manga; 1997 serialization also confirmed on Shueisha Manga-Art Heritage, not the 1999 TV series."
+    },
+    "targetIdentity": {
+      "url": "https://www.viz.com/pluto-urasawa-x-tezuka",
+      "claim": "우라사와 나오키의 2003년 원작 만화. 영상판이 아님. AniList 30745."
+    }
+  },
+  {
+    "id": "d5754a884c3dceac4ce38b58",
+    "source": "BOOK|1953|유년기의 끝",
+    "sourceId": "googlebooks:uQKKDwAAQBAJ",
+    "target": "FILM|2011|멜랑콜리아",
+    "targetId": "fallback:film:melancholia",
+    "reason": "인물과 배경의 크기 차이 · 〈유년기의 끝〉: 도시 상공에 떠 있는 거대한 외계 함선과 그 아래 지상을 대비하는 문장 이미지. 〈멜랑콜리아〉: 인물 가까이의 정원과 거대한 행성을 번갈아 보여주는 크기 차.",
+    "aEvidence": [
+      {
+        "text": "시공사 전자판·클라크의 SF소설. 1989년 개작 도입부도 수록한 판본이다. 우주선이 경쟁의 규모를 뒤집는 것은 서술 순서이지 이미지 크기·구도가 아니다.",
+        "url": "https://books.google.com/books?id=uQKKDwAAQBAJ",
+        "label": "시공사 서지 · Google Books",
+        "anchor": "ISBN 9788952777645"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "MoMA는 전주곡의 정물화 같은 이미지와 접근하는 행성을 설명한다. 특정 정원과 행성을 교차 편집했다는 샷 순서는 미확인.",
+        "url": "https://www.moma.org/calendar/events/7225",
+        "label": "MoMA 상영 노트",
+        "anchor": "Melancholia. 2011. Written and directed by Lars von Trier"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "e97df3657fbb3bf939af63ec",
+    "source": "MANGA|1982|바람계곡의 나우시카",
+    "sourceId": "anilist:30651",
+    "target": "MANGA|1982|아키라",
+    "targetId": "anilist:30664",
+    "reason": "두 일본판 1권 표지에서 사람보다 먼저 눈에 걸리는 것은 비스듬한 밝은 물체와 그 위의 둥근 붉은 부분이다. 나우시카 쪽은 가장자리에서 물체를 잘라 독자가 장면 안에 있는 듯하고, 아키라 쪽은 쓰러진 오토바이를 화면 가운데 길게 눕혀 그 뒤에 있는 사람까지 차례로 보게 한다.\n〈바람계곡의 나우시카〉 도쿠마쇼텐 일본 1권 표지에는 비스듬히 놓인 밝은 면이 안쪽 그림의 아래를 가로지르고, 오른쪽 테두리에 붉은 타원이 크게 잘려 있다. 그 뒤에 작고 푸른 인물과 더 멀리 겹친 다리들이 보인다.\n〈아키라〉 고단샤 일본 1권 표지는 흰 오토바이를 붉은 바닥 위로 비스듬히 눕힌다. 기체 앞의 둥근 붉은 부분과 큰 차체가 가운데를 차지하고, 그 실루엣이 뒤 인물의 몸 일부를 가린다.",
+    "aEvidence": [
+      {
+        "text": "도쿠마쇼텐 일본 1권 표지에는 비스듬히 놓인 밝은 면이 안쪽 그림의 아래를 가로지르고, 오른쪽 테두리에 붉은 타원이 크게 잘려 있다. 그 뒤에 작고 푸른 인물과 더 멀리 겹친 다리들이 보인다.",
+        "url": "https://hondana-image.s3.amazonaws.com/book/image/504000/674ee268-8b23-49d2-859d-1422000e1383.jpg",
+        "label": "도쿠마쇼텐 일본 단행본 1권 표지",
+        "anchor": "ISBN 9784197735815 · 안쪽 그림 우하단의 잘린 붉은 타원과 푸른 인물"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "고단샤 일본 1권 표지는 흰 오토바이를 붉은 바닥 위로 비스듬히 눕힌다. 기체 앞의 둥근 붉은 부분과 큰 차체가 가운데를 차지하고, 그 실루엣이 뒤 인물의 몸 일부를 가린다.",
+        "url": "https://dvs-cover.kodansha.co.jp/0000002123/Tuc9H6JLFgNHJErkhsELlNz6KV3qYG2Nthv7jyaY.jpg",
+        "label": "고단샤 AKIRA 일본 단행본 1권 표지",
+        "anchor": "ISBN 9784061037113 · 표지 중앙의 기울어진 오토바이와 인물"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.tokuma.jp/book/b504000.html",
+      "claim": "미야자키 하야오 원작 만화 《風の谷のナウシカ》 일본 단행본 1권의 출판사 서지 및 표지. 1982년 시작한 연재 만화이며 1984년 영화 아님."
+    },
+    "targetIdentity": {
+      "url": "https://www.kodansha.co.jp/comic/products/0000002123",
+      "claim": "오토모 가쓰히로 《AKIRA (1)》, ISBN 9784061037113. 1982년 연재 시작 원작의 단행본이며 1988년 영화가 아니다."
+    }
+  },
+  {
+    "id": "9f4c95a4b9e51774e03760a5",
+    "source": "FILM|1994|쇼생크 탈출",
+    "sourceId": "tmdb:movie:278",
+    "target": "FILM|2015|하이-라이즈",
+    "targetId": "tmdb:movie:254302",
+    "reason": "선과 형태의 움직임 · 〈쇼생크 탈출〉: 감옥의 수직 창살과 반복되는 복도 구조. 〈하이-라이즈〉: 외벽의 규칙적인 수평층과 수직 기둥의 반복.",
+    "aEvidence": [
+      {
+        "text": "반복된 120개 감방, 복도와 계단의 실제 세트 조명에 대해 설명한다.",
+        "url": "https://theasc.com/article/flashback-the-shawshank-redemption/",
+        "label": "ASC / 제작진",
+        "anchor": "감방 세트·보행로·계단"
+      },
+      {
+        "text": "실제 감옥 외경과 달리 감방과 두 동 사이 좁은 통로는 별도의 세트로 제작.",
+        "url": "https://www.dga.org/craft/dgaq/issues/1304-fall-2013/shot-to-remember-shawshank-redemption",
+        "label": "Frank Darabont 감독",
+        "anchor": "cellblock / service space"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "인물의 실내를 침입하는 듯한 콘크리트 리브를 설계하고 건물의 상태 변화를 단계별로 관리했다.",
+        "url": "https://filmmakermagazine.com/95741-managing-rubble-and-the-degradation-of-the-building-ben-wheatley-on-high-rise/",
+        "label": "감독 Ben Wheatley 직접 인터뷰",
+        "anchor": "브루탈리즘 콘크리트 리브·점진적 붕괴"
+      },
+      {
+        "text": "휘틀리는 방 안으로 파고드는 콘크리트 리브를 말한다. 외관에 수직·수평선이 반복되는 특정 구도는 기술하지 않는다.",
+        "url": "https://filmmakermagazine.com/95741-managing-rubble-and-the-degradation-of-the-building-ben-wheatley-on-high-rise/",
+        "label": "Ben Wheatley 감독 인터뷰",
+        "anchor": "concrete ribs going into the rooms"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "6f530c34acd252c5ddead9aa",
+    "source": "BOOK|1942|이방인",
+    "sourceId": "catalog:book:이방인:1942",
+    "target": "ANIME|1998|Serial Experiments Lain",
+    "targetId": "fallback:anime:lain",
+    "reason": "빛과 그림자의 배치 · 〈이방인〉: 해변에서 눈부신 햇빛이 눈과 이마에 닿는 감각을 반복 묘사. 〈Serial Experiments Lain〉: 하얗게 날아간 거리와 검붉은 그림자의 대비.",
+    "aEvidence": [
+      {
+        "text": "원작 해변 발췌에서 빛의 반사와 땀을 감각 언어로 전달한다. 조명 설계나 색 지정이 아니다.",
+        "url": "https://festival-avignon.com/storage/document/95/19595_meursaults_total.pdf#page=28",
+        "label": "Festival d’Avignon, 원작 발췌",
+        "anchor": "부록 2: 해변"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "정식 배급사 1화 기록/스틸. 해당 샷의 길이, 전자음·침묵의 배치나 그림자 색을 특정하지 않는다.",
+        "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?partId=23272001&workId=23272",
+        "label": "d애니메스토어",
+        "anchor": "Layer 01"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "32bffb836a1d5d71b55c3e14",
+    "source": "MANGA|1997|원피스",
+    "sourceId": "catalog:undefined",
+    "target": "ANIME|2001|센과 치히로의 행방불명",
+    "targetId": "catalog:anime:센과치히로의행방불명:2001",
+    "reason": "함께 볼 지점 · 작은 인물과 큰 공간의 크기 대비\n〈원피스〉 인물을 아래에서 올려다보는 앵글과 강조된 원근법으로 신체의 크기와 공간감을 표현하는 구도가 특징이다.\n〈센과 치히로의 행방불명〉 과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.",
+    "aEvidence": [
+      {
+        "text": "큰 칸에서 조로의 발을 아래에서 올려다본다. 땅이 광각렌즈처럼 굽고 칼집 뒤로 상대가 쓰러져 두 몸의 앞뒤가 분명하다.",
+        "url": "https://mangaart.jp/works/OP_TP_020",
+        "label": "슈에이샤 원화 아카이브",
+        "anchor": "My Thanks. / ABOUT THE WORK"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "상점 사이 낮은 화면에 작게 선 세 사람. 전경의 기와와 상점가 원근이 길의 깊이를 보여 준다.",
+        "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+        "label": "Studio Ghibli",
+        "anchor": "003"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "f9295158a0f623c756940831",
+    "source": "MANGA|2005|요츠바랑",
+    "sourceId": "googlebooks:X-FGMgAACAAJ",
+    "target": "ANIME|2001|센과 치히로의 행방불명",
+    "targetId": "anilist:199",
+    "reason": "골목에서 세 사람이 걷는 방향을 어떻게 읽을까? 요츠바의 골목에서는 햇빛 속 큰 신발이 종이 바깥으로 다가온다. 치히로의 상점가에서는 높은 지붕 너머 작은 가족을 내려다보게 해 시선이 거리 안으로 따라 들어간다.\n〈요츠바랑〉 요츠바의 전신은 햇빛 드는 앞부분을 채우고, 뒤쪽의 그늘진 두 아이는 더 작다. 실외기와 골목 벽이 인물 앞뒤를 나눈다.\n〈센과 치히로의 행방불명〉 상점 사이 낮은 화면에 작게 선 세 사람. 전경의 기와와 상점가 원근이 길의 깊이를 보여 준다.",
+    "aEvidence": [
+      {
+        "text": "요츠바의 전신은 햇빛 드는 앞부분을 채우고, 뒤쪽의 그늘진 두 아이는 더 작다. 실외기와 골목 벽이 인물 앞뒤를 나눈다.",
+        "url": "https://image.yes24.com/goods/1460712/XL",
+        "label": "대원 한국어 3권 · 예스24 표지 도판",
+        "anchor": "2005년 한국어 3권 앞표지"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "상점 사이 낮은 화면에 작게 선 세 사람. 전경의 기와와 상점가 원근이 길의 깊이를 보여 준다.",
+        "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+        "label": "Studio Ghibli",
+        "anchor": "003"
+      }
+    ],
+    "sourceIdentity": {
+      "url": "https://www.yes24.com/product/goods/1460712",
+      "claim": "아즈마 키요히코 글그림 · 대원 2005년 2월 28일 요츠바랑! 한국어 3권 표지. 내부 연출 일반화 제외."
+    },
+    "targetIdentity": {
+      "url": "https://www.ghibli.jp/works/chihiro/",
+      "claim": "미야자키 하야오 감독, 2001년 극장판, AniList 199"
+    }
+  },
+  {
+    "id": "c62d52e6838f33366a5fa914",
+    "source": "MANGA|2005|요츠바랑",
+    "sourceId": "googlebooks:X-FGMgAACAAJ",
+    "target": "MANGA|2003|플루토",
+    "targetId": "catalog:manga:플루토:series",
+    "reason": "편집과 움직임의 박자 · 〈요츠바랑〉: 작은 행동을 여러 조용한 칸으로 나누고 대사를 생략. 〈플루토〉: 행동 전후의 표정과 침묵을 작은 칸으로 느리게 분절.",
+    "aEvidence": [
+      {
+        "text": "요츠바랑 한국 3권의 작품·권차·발행사를 확인. 무언 행동의 특정 코마 순서는 미확인.",
+        "url": "https://www.yes24.com/product/goods/1460712",
+        "label": "한국 3권 서지",
+        "anchor": "2005-02-28 대원 3권, 일본판 3권과 구별"
+      },
+      {
+        "text": "한국어 2005년 단행본에 대응하는 권차. 사이트 이용자 독후감은 작가·출판사 증거로 쓰지 않는다.",
+        "url": "https://www.kadokawa.co.jp/product/312215100000/",
+        "label": "KADOKAWA · 대응 원서 3권",
+        "anchor": "2004 일본 원서"
+      },
+      {
+        "text": "요츠바의 전신은 햇빛 드는 앞부분을 채우고, 뒤쪽의 그늘진 두 아이는 더 작다. 실외기와 골목 벽이 인물 앞뒤를 나눈다.",
+        "url": "https://image.yes24.com/goods/1460712/XL",
+        "label": "대원 한국어 3권 · 예스24 표지 도판",
+        "anchor": "2005년 한국어 3권 앞표지"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "고개를 숙인 얼굴, 신발과 다리의 작은 칸, 떨어지는 눈물과 더 크게 들어오는 얼굴로 반응 시간을 늘린다. 말 대신 발소리가 있다.",
+        "url": "https://lup.lub.lu.se/luur/download?fileOId=1604727&func=downloadFile&recordOId=1604700#page=33",
+        "label": "룬드대 연구 · 원작 지면 재수록",
+        "anchor": "Fig.5 아톰, 신발 소리와 눈물"
+      },
+      {
+        "text": "울음을 터뜨리는 얼굴과 떨어진 눈물을 별도 칸에 두어 감정의 시간을 나눈 원작 페이지가 재현돼 있다.",
+        "url": "https://lup.lub.lu.se/luur/download?fileOId=1604727&func=downloadFile&recordOId=1604700#page=33",
+        "label": "룬드대 소장 자료 · 원작 도판",
+        "anchor": "Fig. 5, PLUTO, Naoki Urasawa"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "72277a3ce8e6b85834c624af",
+    "source": "MANGA|1997|원피스",
+    "sourceId": "catalog:undefined",
+    "target": "BOOK|1953|유년기의 끝",
+    "targetId": "fallback:book:childhoods-end",
+    "reason": "함께 볼 지점 · 작은 인물과 큰 공간의 크기 대비\n〈원피스〉 인물을 아래에서 올려다보는 앵글과 강조된 원근법으로 신체의 크기와 공간감을 표현하는 구도가 특징이다.\n〈유년기의 끝〉 첫 장은 우주 발사를 준비하는 라인홀트의 시점에서 냉전기의 경쟁을 먼저 서술한 뒤, 밤하늘을 뒤덮는 낯선 우주선으로 그 경쟁의 규모를 뒤집는다.",
+    "aEvidence": [
+      {
+        "text": "큰 칸에서 조로의 발을 아래에서 올려다본다. 땅이 광각렌즈처럼 굽고 칼집 뒤로 상대가 쓰러져 두 몸의 앞뒤가 분명하다.",
+        "url": "https://mangaart.jp/works/OP_TP_020",
+        "label": "슈에이샤 원화 아카이브",
+        "anchor": "My Thanks. / ABOUT THE WORK"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "시공사 전자판·클라크의 SF소설. 1989년 개작 도입부도 수록한 판본이다. 우주선이 경쟁의 규모를 뒤집는 것은 서술 순서이지 이미지 크기·구도가 아니다.",
+        "url": "https://books.google.com/books?id=uQKKDwAAQBAJ",
+        "label": "시공사 서지 · Google Books",
+        "anchor": "ISBN 9788952777645"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "07bbc0e17bd278e3a6f6d3e8",
+    "source": "BOOK|1897|드라큘라",
+    "sourceId": "catalog:undefined",
+    "target": "FILM|1968|2001 스페이스 오디세이",
+    "targetId": "fallback:film:2001",
+    "reason": "장면을 이어 붙이는 시간 · 〈드라큘라〉: 여러 날짜에 쓰인 기록을 나란히 배치해 사건을 구성. 〈2001 스페이스 오디세이〉: 뼈와 우주 물체를 연결하는 시간 도약의 매치 컷.",
+    "aEvidence": [
+      {
+        "text": "일기·편지·신문 조각들의 시간 배열을 쓰는 서간소설. 기록의 순서는 숏 간의 매치컷이 아니다.",
+        "url": "https://www.gutenberg.org/ebooks/345",
+        "label": "Stoker 원문",
+        "anchor": "일기·편지로 된 장들"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "큐브릭 인터뷰에서 던져진 뼈가 궤도상의 우주선으로 이어진다고 설명한다.",
+        "url": "https://www.archiviokubrick.it/english/words/interviews/1968love.html",
+        "label": "1968 Kubrick 인터뷰",
+        "anchor": "bone / orbiting spacecraft"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "595b251a69eef2f97d6b0fe7",
+    "source": "MANGA|1997|원피스",
+    "sourceId": "catalog:undefined",
+    "target": "MANGA|1990|슬램덩크",
+    "targetId": "anilist:30051",
+    "reason": "오다는 발과 칼집을 눈앞으로 밀어내 칼을 거둔 직후를 붙잡는다. 이노우에는 손을 몸보다 훨씬 크게 당겨 그리고 손끝과 공 사이를 비워, 닿기 직전을 붙잡는다. 두 그림 다 원근을 과장하지만 하나는 이미 끝난 동작, 하나는 아직 끝나지 않은 동작이다.\n〈원피스〉 조로가 검을 거두는 찰나, 발치에서 올려다본 듯 발과 칼집을 앞에 놓고 지면을 활처럼 휜 선으로 긋는다. 칼집 뒤에서 무너지는 상대와 공중에 뜬 방울은 서로 다른 깊이에 놓인다.\n〈슬램덩크〉 VIZ가 공개한 31권 그림에서 등번호 10의 두 손은 화면 앞으로 크게 뻗고, 몸통은 뒤로 작아진다. 손끝과 화면 위에 일부만 보이는 공 사이에는 흰 틈이 남아 아직 닿지 않은 한순간이 읽힌다.",
+    "aEvidence": [
+      {
+        "text": "조로가 검을 거두는 찰나, 발치에서 올려다본 듯 발과 칼집을 앞에 놓고 지면을 활처럼 휜 선으로 긋는다. 칼집 뒤에서 무너지는 상대와 공중에 뜬 방울은 서로 다른 깊이에 놓인다.",
+        "url": "https://mangaart.jp/works/OP_TP_020",
+        "label": "슈에이샤 망가아트 헤리티지: My Thanks.",
+        "anchor": "My Thanks., 작품 해설 3–4문단 · 낮은 시점과 휘어진 지면; 다른 각색 아님"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "VIZ가 공개한 31권 그림에서 등번호 10의 두 손은 화면 앞으로 크게 뻗고, 몸통은 뒤로 작아진다. 손끝과 화면 위에 일부만 보이는 공 사이에는 흰 틈이 남아 아직 닿지 않은 한순간이 읽힌다.",
+        "url": "https://de7i3bh7bgh0d.cloudfront.net/drupal/art/SLAM002.jpg",
+        "label": "VIZ, Slam Dunk Vol. 31 특집 수록 실제 원고",
+        "anchor": "SLAM002.jpg · 왼쪽 위 잘린 공과 펼친 손가락, 오른쪽의 10번 몸통"
+      }
+    ],
+    "sourceIdentity": {
+      "edition": "MANGA|1997|원피스",
+      "verifiedProviderId": "anilist:30013",
+      "url": "https://anilist.co/manga/30013/One-Piece/",
+      "creator": "오다 에이치로",
+      "claim": "Manga / Story & Art: Eiichirou Oda. 출판사 https://mangaart.jp/works/OP_TP_004 의 1997년 연재와 일치. TV판 ID가 아니다."
+    },
+    "targetIdentity": {
+      "url": "https://www.viz.com/blog/posts/manga-slam-dunk-vol-31-final-volume-1935",
+      "claim": "VIZ 배급 이노우에 다케히코 원작 농구 만화 《Slam Dunk》 31권; 특집의 두 번째 본문 그림 SLAM002.jpg. 영화판 장면 아님."
+    }
+  },
+  {
+    "id": "61a024973de8984237281a38",
+    "source": "BOOK|1953|유년기의 끝",
+    "sourceId": "googlebooks:uQKKDwAAQBAJ",
+    "target": "ANIME|1984|바람계곡의 나우시카",
+    "targetId": "catalog:anime:바람계곡의나우시카:1984",
+    "reason": "함께 볼 지점 · 작은 인물과 큰 공간의 크기 대비\n〈유년기의 끝〉 첫 장은 우주 발사를 준비하는 라인홀트의 시점에서 냉전기의 경쟁을 먼저 서술한 뒤, 밤하늘을 뒤덮는 낯선 우주선으로 그 경쟁의 규모를 뒤집는다.\n〈바람계곡의 나우시카〉 거대한 곤충의 붉은 눈과 옆의 작은 나우시카를 한 화면에 겹쳐 생명체의 압도적인 크기를 보여 준다.",
+    "aEvidence": [
+      {
+        "text": "시공사 전자판·클라크의 SF소설. 1989년 개작 도입부도 수록한 판본이다. 우주선이 경쟁의 규모를 뒤집는 것은 서술 순서이지 이미지 크기·구도가 아니다.",
+        "url": "https://books.google.com/books?id=uQKKDwAAQBAJ",
+        "label": "시공사 서지 · Google Books",
+        "anchor": "ISBN 9788952777645"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "1984년 영화 공식 갤러리. 종전 015를 거대 오무·나우시카가 함께 있는 장면으로 볼 직접 근거는 확보하지 못했다.",
+        "url": "https://www.ghibli.jp/works/nausicaa/",
+        "label": "Studio Ghibli",
+        "anchor": "1984 작품/갤러리"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "71fc3c22a4cb9f61e232eb48",
+    "source": "BOOK|1878|안나 카레니나",
+    "sourceId": "catalog:undefined",
+    "target": "ANIME|1998|Serial Experiments Lain",
+    "targetId": "fallback:anime:lain",
+    "reason": "편집과 움직임의 박자 · 〈안나 카레니나〉: 무도회와 기차역의 작은 동작을 여러 감각 묘사로 늘리는 서술. 〈Serial Experiments Lain〉: 움직임이 거의 없는 화면에 전자음과 침묵을 길게 남기는 구성.",
+    "aEvidence": [
+      {
+        "text": "톨스토이는 안나가 시간표와 전보를 읽고 역으로 가는 행동을 문장과 생각으로 전개한다. 그림 칸이나 영상의 길이는 없다.",
+        "url": "https://www.ccel.org/ccel/tolstoy/karenina.viii.xxix.html",
+        "label": "톨스토이 원작 영문 번역",
+        "anchor": "Part Seven, Chapter XXIX"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "정식 배급사 1화 기록/스틸. 해당 샷의 길이, 전자음·침묵의 배치나 그림자 색을 특정하지 않는다.",
+        "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?partId=23272001&workId=23272",
+        "label": "d애니메스토어",
+        "anchor": "Layer 01"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  },
+  {
+    "id": "0db6fed0bc648a937c7cc549",
+    "source": "BOOK|1878|안나 카레니나",
+    "sourceId": "catalog:undefined",
+    "target": "MANGA|2003|데스노트",
+    "targetId": "catalog:manga:데스노트:series",
+    "reason": "편집과 움직임의 박자 · 〈안나 카레니나〉: 무도회와 기차역의 작은 동작을 여러 감각 묘사로 늘리는 서술. 〈데스노트〉: 필기하는 손과 관찰하는 눈을 작은 연속 컷으로 분절.",
+    "aEvidence": [
+      {
+        "text": "톨스토이는 안나가 시간표와 전보를 읽고 역으로 가는 행동을 문장과 생각으로 전개한다. 그림 칸이나 영상의 길이는 없다.",
+        "url": "https://www.ccel.org/ccel/tolstoy/karenina.viii.xxix.html",
+        "label": "톨스토이 원작 영문 번역",
+        "anchor": "Part Seven, Chapter XXIX"
+      }
+    ],
+    "bEvidence": [
+      {
+        "text": "작가와 1화 정식 공개는 확인. 필기하는 손과 보는 눈의 연속 컷은 이 목차에서 특정할 수 없다.",
+        "url": "https://www.viz.com/shonenjump/chapters/death-note?locale=en",
+        "label": "VIZ",
+        "anchor": "Ch.1 목록"
+      }
+    ],
+    "sourceIdentity": null,
+    "targetIdentity": null
+  }
+]

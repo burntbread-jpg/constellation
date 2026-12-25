@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slotsPerVersion": 30,
+  "mixedSlots": 60,
+  "plan": [
+    {
+      "seedIndex": 43,
+      "edition": "FILM|1972|대부",
+      "id": "tmdb:movie:238",
+      "creator": "프랜시스 포드 코폴라",
+      "mode": "story"
+    },
+    {
+      "seedIndex": 40,
+      "edition": "FILM|1953|동경 이야기",
+      "id": "tmdb:movie:18148",
+      "creator": "오즈 야스지로",
+      "mode": "mood"
+    },
+    {
+      "seedIndex": 227,
+      "edition": "FILM|2017|강철의 연금술사",
+      "id": "tmdb:movie:426285",
+      "creator": "소리 후미히코",
+      "mode": "visual"
+    },
+    {
+      "seedIndex": 131,
+      "edition": "ANIME|1997|모노노케 히메",
+      "id": "anilist:164",
+      "creator": "미야자키 하야오",
+      "mode": "deep"
+    },
+    {
+      "seedIndex": 197,
+      "edition": "ANIME|2015|공각기동대 ARISE ALTERNATIVE ARCHITECTURE",
+      "id": "tmdb:tv:62070",
+      "creator": "키세 카즈치카",
+      "mode": "story"
+    },
+    {
+      "seedIndex": 379,
+      "edition": "MANGA|2016|Ghost in the Shell 1.5 - Human-Error Processor",
+      "id": "googlebooks:rpXAjwEACAAJ",
+      "creator": "시로 마사무네",
+      "mode": "visual"
+    },
+    {
+      "seedIndex": 499,
+      "edition": "MANGA|1999|플라네테스",
+      "id": "catalog:undefined",
+      "creator": "유키무라 마코토",
+      "mode": "idea"
+    },
+    {
+      "seedIndex": 15,
+      "edition": "BOOK|1989|남아 있는 나날",
+      "id": "openlibrary:/works/OL59048W",
+      "creator": "가즈오 이시구로",
+      "mode": "idea"
+    },
+    {
+      "seedIndex": 374,
+      "edition": "BOOK|1994|변신 이야기",
+      "id": "googlebooks:FweoAAAAIAAJ",
+      "creator": "이상일",
+      "mode": "discovery"
+    },
+    {
+      "seedIndex": 430,
+      "edition": "TV|2022|상점가의 피아니스트",
+      "id": "tmdb:tv:209114",
+      "creator": "川島直人·吉川鮎太",
+      "mode": "mood"
+    }
+  ],
+  "selection": "Independent stratified SHA256 salt, selected before the R implementation and excluding all P/Q seed indexes"
+}

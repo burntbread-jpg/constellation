@@ -13,9 +13,9 @@ let feedback=[],archiveRows=[];
 if(user&&dbReady(env)){
   const [votes,shelf]=await Promise.allSettled(tasteInputs(env,user,{forRanking:true}));
   feedback=votes.value||[];archiveRows=shelf.value||[];
-}
+}else if(!user){archiveRows=guestTrialRows(payload,user);}
 const {affinity}=preferenceSignals(feedback);
-const rejected=new Set(),rejectedTitleKeys=new Set();
+const rejected=new Set(),rejectedTitleKeys=new Set(!user&&Array.isArray(payload.trialHidden)?payload.trialHidden.slice(-30).filter(x=>typeof x==='string').map(x=>cardKey(x.slice(0,240))):[]);
 for(const row of feedback)if(Number(row.value)<0){
   rejected.add(row.to_work_id);
   if(row.to_work_title_key)rejectedTitleKeys.add(cardKey(row.to_work_title_key));
@@ -297,9 +297,50 @@ if(activeMode==='visual'){
   }
  }
 }
+// Independent L replacements may change only an exact frozen weak VISUAL receipt,
+// after previous J/K receipts. Never
+// silently replace a validated pair, saved/hidden/visited work, or pad a gap.
+let visualHeldL=[];
+if(activeMode==='visual'){
+ const kFinalItems=finalItems;
+ const priorTitles=new Set(kFinalItems.map(w=>cardKey(w.title))),inserted=new Set();
+ finalItems=[];
+ for(const old of kFinalItems){
+  if(old.modeEvidence?.legacyAudit||old.modeEvidence?.legacyAuditK||old.modeEvidence?.replacementK){finalItems.push(old);continue;}
+  const keyL=visualFactKeyJ(old,old.reason),fixed=VISUAL_REPLACEMENTS_L.get(keyL)||[],hold=VISUAL_HOLDS_L.get(keyL);
+  const candidates=[];
+  for(const edge of fixed){
+   if((edge.identityRepaired||edge.specialSource)&&source.creator!==edge.sourceCreator)continue;
+   const refs=WORK_REFERENCES.filter(w=>editionKey(w)===edge.target&&w.creator===edge.targetCreator&&([w.id,w.providerId,w.canonicalKey?'catalog:'+w.canonicalKey:null].includes(edge.targetId)||edge.targetIdentityVerified||edge.targetLocalAliasVerified));
+   if(refs.length!==1)continue;
+   const work={...refs[0],id:edge.targetId,source:'검수 카탈로그'},k=cardKey(work.title);
+   if(priorTitles.has(k)||inserted.has(k)||shown.has(k)||exposed.has(k)||!available(work)||!allowsScopedClaimH(source,work,activeMode)||editionLinks.get(editionLinkKey(linkIdentity(source),linkIdentity(work)))===false)continue;
+   const reason=edge.bridge+'\n〈'+source.title+'〉 '+edge.visualA.text+'\n〈'+work.title+'〉 '+edge.visualB.text;
+   if(previousReasons.has(k)||!allowsScopedClaimH(source,work,activeMode,reason)||v130DisprovenSourceText(reason))continue;
+   const norm=normalizeWork(work),match=archiveFit(taste,[...supportedTasteTags(norm,connectionAnalysis(norm))],mode);
+   candidates.push({edge,work,k,reason,match});
+  }
+  candidates.sort((a,b)=>(b.match?.boost||0)-(a.match?.boost||0)||a.work.id.localeCompare(b.work.id));
+  const next=candidates[0];
+  // Established explicit positive source feedback is retained unless the
+  // original visual claim independently failed as factual/non-visual.
+  if(next&&(!(sourceFeedback.get(old.id)>0)||hold)){
+   inserted.add(next.k);const {edge,work,reason,match}=next;
+   finalItems.push(present({...stripCatalogMeta(work),sharedTags:['시각적 표현 기법'],exploratory:false,reason,connectionBasis:'pair',
+      modeEvidence:{mode:'visual',axis:'visual/edition-form-replacement-l',tier:'sourced-facets',method:'edition-form-replacement-l',details:[edge.visualA.text,edge.visualB.text],
+      bridge:edge.bridge,facets:['form'],citations:[{edition:editionKey(source),facet:'form',source:edge.visualA.url,label:edge.visualA.label,kind:'observed'},{edition:editionKey(work),facet:'form',source:edge.visualB.url,label:edge.visualB.label,kind:'observed'}],
+      replacementL:{row:edge.row,id:edge.id,oldEdition:editionKey(old)}},fromWorkId:source.id,mode,feedback:sourceFeedback.get(work.id)||0,persisted:false},match));
+  }else if(hold){visualHeldL.push({row:hold.row,reason:hold.why});}
+  else {
+   const reviewed=VISUAL_RETAINED_L.get(keyL);
+   if(reviewed&&old.modeEvidence)old.modeEvidence={...old.modeEvidence,citations:[...(old.modeEvidence.citations||[]).filter(x=>x.facet!=='form'),...reviewed.citations],legacyAuditL:{row:reviewed.row,id:reviewed.id}};
+   finalItems.push(old);
+  }
+ }
+}
 return json({items:finalItems.map(canonicalPreviewIDH),mode,scope:discovery?'discovery':'featured',
   engine:'mode-evidence-v130-preview',cached:false,
   diagnostics:{...diagnostics,policy:activeMode,strictEvidence:!!motifDetails(source)||['deep','visual'].includes(activeMode),queries:catalogFirst?[]:queries,candidates:ranked.length,pgvectorCandidates:catalog.length,
     catalogFirst,catalogIndexed:indexed,modeWeighting:mode==='deep'?'all':'weighted',
-    mediaTypes:[...new Set(finalItems.map(item=>item.mediaType))],...(activeMode==='visual'&&visualHeldK.length?{visualHeldK}:{}),builtInSafetyNet:true}});
+    mediaTypes:[...new Set(finalItems.map(item=>item.mediaType))],...(activeMode==='visual'&&visualHeldK.length?{visualHeldK}:{}),...(activeMode==='visual'&&visualHeldL.length?{visualHeldL}:{}),builtInSafetyNet:true}});
 }

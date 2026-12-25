@@ -1,6 +1,6 @@
 const AUTH_STORAGE_KEY='taste-constellation.supabase-session.v1';
 const nativeFetch=window.fetch.bind(window);
-let authConfig=null,authSession=null,authUser=null,authReadyPromise=null;
+let authConfig=null,authSession=null,authUser=null,authReadyPromise=null,authResolved=false;
 let canReviewMetadata=false, googleReturn=null, refreshJob=null, accountEpoch=0;
 
 function readStoredAuth(){try{return JSON.parse(localStorage.getItem(AUTH_STORAGE_KEY)||'null')}catch{return null}}

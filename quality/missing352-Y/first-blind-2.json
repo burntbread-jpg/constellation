@@ -1,0 +1,381 @@
+[
+  {
+    "id": "6835b9aab9a3178e28",
+    "source": "BOOK|2020|변신·단식 광대",
+    "mode": "discovery",
+    "slot": 1,
+    "sourceId": "googlebooks:Bo7VDwAAQBAJ",
+    "sourceCreator": "프란츠 카프카",
+    "target": "ANIME|2002|하이바네 연맹",
+    "targetId": "catalog:anime:하이바네연맹:2002",
+    "targetCreator": "토코로 토모카즈",
+    "reason": "벌레가 된 외판원과 굶는 광대는 사람들이 구경하러 올 때조차 혼자다. 마을에서 깨어난 라카는 제 이름의 유래를 처음 만난 이들에게 듣는다.",
+    "citations": []
+  },
+  {
+    "id": "c24bf4e89843951fae",
+    "source": "FILM|2012|더 라이프 오브 트리",
+    "mode": "discovery",
+    "slot": 1,
+    "sourceId": "tmdb:movie:711485",
+    "sourceCreator": "Peter Popp",
+    "target": "MANGA|1954|불새",
+    "targetId": "catalog:manga:불새:series",
+    "targetCreator": "데즈카 오사무",
+    "reason": "연결 적합성은 미검증이에요. 기존 새롭게 발견할 구체적인 지점 출처 조사에서 찾은 비교용 단서입니다.\n〈더 라이프 오브 트리〉 돌로레스와 마이크가 나무의 잎 사이를 탐험하며 나무가 숨 쉬고 번식하는 원리와 여러 생물이 나무에 의존하는 이유를 발견한다.\n〈불새〉 이자나기와 이자나미는 불새의 피로 오랜 수명을 얻어 새 세계를 찾아가고, 여왕 히미코는 불새를 잡도록 지시한다.",
+    "citations": [
+      {
+        "edition": "FILM|2012|더 라이프 오브 트리",
+        "source": "https://reef-distribution.com/the-life-of-trees/",
+        "label": "Reef Distribution 공식 작품 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "MANGA|1954|불새",
+        "source": "https://tezukaosamu.net/en/manga/402.html",
+        "label": "공식 출판사·배급사·제작사 작품 안내",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "631da9083f8084a607",
+    "source": "TV|1997|유리가면",
+    "mode": "discovery",
+    "slot": 1,
+    "sourceId": "tmdb:tv:84196",
+    "sourceCreator": "今井和久·西前俊典",
+    "target": "ANIME|2016|모브 사이코 100",
+    "targetId": "catalog:anime:모브사이코100:2016",
+    "targetCreator": "타치카와 유즈루",
+    "reason": "교실에선 눈에 띄지 않던 모브와 마야가 방 하나의 공기를 바꾸는 데는 초능력 한 번, 대사 한 줄이면 된다.",
+    "citations": []
+  },
+  {
+    "id": "30a8dc92fe15f6eb74",
+    "source": "BOOK|2022|하녀",
+    "mode": "story",
+    "slot": 1,
+    "sourceId": "openlibrary:/works/OL27729743W",
+    "sourceCreator": "프리다 맥파든",
+    "target": "FILM|2019|기생충",
+    "targetId": "fallback:film:parasite",
+    "targetCreator": "봉준호",
+    "reason": "〈하녀〉과 〈기생충〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": []
+  },
+  {
+    "id": "c503abf784ce3efc3a",
+    "source": "FILM|2009|마더",
+    "mode": "story",
+    "slot": 1,
+    "sourceId": "tmdb:movie:30018",
+    "sourceCreator": "봉준호",
+    "target": "BOOK|1987|빌러비드",
+    "targetId": "catalog:book:빌러비드:series",
+    "targetCreator": "토니 모리슨",
+    "reason": "〈마더〉과 〈빌러비드〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": []
+  },
+  {
+    "id": "692eeb768e2d44f2bc",
+    "source": "ANIME|2023|블루 자이언트",
+    "mode": "story",
+    "slot": 1,
+    "sourceId": "tmdb:movie:887870",
+    "sourceCreator": "타치카와 유즈루",
+    "target": "BOOK|1868|작은 아씨들",
+    "targetId": "catalog:book:작은아씨들:series",
+    "targetCreator": "루이자 메이 올컷",
+    "reason": "아무도 이름을 모르는 색소폰 연주자와 이름을 감추고 원고를 파는 조는 처음 자기 힘으로 번 돈의 크기를 안다.",
+    "citations": []
+  },
+  {
+    "id": "548452e32e78521f5e",
+    "source": "MANGA|2006|바닷마을 다이어리",
+    "mode": "story",
+    "slot": 1,
+    "sourceId": "catalog:manga:바닷마을다이어리:series",
+    "sourceCreator": "요시다 아키미",
+    "target": "BOOK|1987|빌러비드",
+    "targetId": "catalog:book:빌러비드:series",
+    "targetCreator": "토니 모리슨",
+    "reason": "〈바닷마을 다이어리〉과 〈빌러비드〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": []
+  },
+  {
+    "id": "59da6c17b620ecc01c",
+    "source": "BOOK|2023|The Housemaid's Secret",
+    "mode": "mood",
+    "slot": 1,
+    "sourceId": "openlibrary:/works/OL34113490W",
+    "sourceCreator": "Freida McFadden",
+    "target": "FILM|2019|기생충",
+    "targetId": "fallback:film:parasite",
+    "targetCreator": "봉준호",
+    "reason": "낯선 집의 살림을 맡은 가정부는 열어 보지 말아야 할 방문부터 배운다. 박 사장네 식탁 밑으로 숨는 순간 기택네는 고용주가 저녁에 나누는 진짜 대화를 듣는다.",
+    "citations": []
+  },
+  {
+    "id": "9d2150164c73567a67",
+    "source": "FILM|1979|스토커",
+    "mode": "mood",
+    "slot": 1,
+    "sourceId": "tmdb:movie:1398",
+    "sourceCreator": "안드레이 타르콥스키",
+    "target": "BOOK|1952|노인과 바다",
+    "targetId": "catalog:book:노인과바다:series",
+    "targetCreator": "어니스트 헤밍웨이",
+    "reason": "고기를 끌어당기는 줄과 구역의 길을 찾는 쇠너트 끝에는 보이지 않는 힘을 손끝으로 읽는 두 남자가 있다.",
+    "citations": []
+  },
+  {
+    "id": "d110f188bcf4a51d51",
+    "source": "TV|2013|아마짱",
+    "mode": "mood",
+    "slot": 1,
+    "sourceId": "tmdb:tv:64347",
+    "sourceCreator": "구도 간쿠로",
+    "target": "MANGA|2008|바라카몬",
+    "targetId": "wikidata:Q6579725",
+    "targetCreator": "요시노 사츠키",
+    "reason": "《아마짱》의 아키는 도쿄의 빠른 생활에 적응하지 못하다가 엄마의 고향 기타산리쿠에서 할머니의 생활 방식과 사람들을 만나 잠수부가 되겠다고 말한다. 《바라카몬》의 도시 출신 서예가 한다는 처음 온 외딴 섬에서 어린 나루에게 시골 생활을 배운다. 기존 환경에서 자신감을 잃던 사람이 새로운 공동체의 소박하고 따뜻한 리듬 속에서 자기 안의 가능성을 되찾는 정서를 만날 수 있다.",
+    "citations": [
+      {
+        "edition": "TV|2013|아마짱",
+        "source": "https://spdy.jp/en/news-en/s152646/",
+        "label": "주연 NON 소속사 Speedy 공식 재방송 소개",
+        "facet": "mood",
+        "kind": "observed"
+      },
+      {
+        "edition": "MANGA|2008|바라카몬",
+        "source": "https://yenpress.com/titles/9780316336086-barakamon-vol-1",
+        "label": "Yen Press 원작 만화 1권 소개",
+        "facet": "mood",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "0be90c811da80eb8cc",
+    "source": "BOOK|1949|1984",
+    "mode": "idea",
+    "slot": 1,
+    "sourceId": "catalog:book:1984:1949",
+    "sourceCreator": "조지 오웰",
+    "target": "MANGA|2011|Ghost in the shell. Stand alone complex",
+    "targetId": "googlebooks:00bqygAACAAJ",
+    "targetCreator": "Yu Kinutani",
+    "reason": "비교해서 읽을 지점 · 권위가 승인한 설명과 불편한 증거를 직접 검토할 책임\n〈1984〉 권력이 과거의 기록을 현재의 판단에 맞춰 고칠 수 있을 때 개인이 경험한 사실과 기억을 지킬 권리는 어떻게 보장해야 할까?\n〈Ghost in the shell. Stand alone complex〉 정보망에 퍼진 단서를 통해 범죄를 추적할 때 같은 정보망 자체가 사건의 진실을 조작할 가능성에 어떻게 대응할까?",
+    "citations": [
+      {
+        "edition": "BOOK|1949|1984",
+        "source": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/books-by-orwell/nineteen-eighty-four/",
+        "label": "The Orwell Foundation 공식 작품 소개",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "MANGA|2011|Ghost in the shell. Stand alone complex",
+        "source": "https://kodansha.us/series/ghost-in-the-shell-stand-alone-complex/volume-1/",
+        "label": "공식 출판사·배급사 작품 안내",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "7a86885fb35bd80a09",
+    "source": "FILM|2018|블러드 페스트",
+    "mode": "idea",
+    "slot": 1,
+    "sourceId": "tmdb:movie:472226",
+    "sourceCreator": "Owen Egerton",
+    "target": "MANGA|1999|20세기 소년",
+    "targetId": "catalog:manga:20세기소년:series",
+    "targetCreator": "우라사와 나오키",
+    "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈블러드 페스트〉 해석 단서: 허구의 장르 관습을 알고 있다는 사실은 실제 위험을 마주한 순간 얼마나 유용하며 언제부터 그 믿음이 위험해지는가?\n〈20세기 소년〉 해석 단서: 어린 시절의 말과 상상력이 어른의 세계에서 위험한 결과와 연결될 때 과거의 자신에 대해서도 책임져야 할까?",
+    "citations": [
+      {
+        "edition": "FILM|2018|블러드 페스트",
+        "source": "https://watch.afi.com/movie/blood-fest",
+        "label": "AFI 공식 영화 소개",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "MANGA|1999|20세기 소년",
+        "source": "https://www.viz.com/naoki-urasawa-s-20th-century-boys",
+        "label": "VIZ 원작 만화 출판사 안내",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "d64bc150b39344d3b0",
+    "source": "ANIME|2026|공각기동대 THE GHOST IN THE SHELL",
+    "mode": "idea",
+    "slot": 1,
+    "sourceId": "wikipedia:4064062",
+    "sourceCreator": "모코짱",
+    "target": "FILM|1997|가타카",
+    "targetId": "catalog:film:가타카:1997",
+    "targetCreator": "앤드루 니콜",
+    "reason": "전뇌에 침입한 범인을 쫓는 수사관의 몸도 같은 망에 접속해 있다. 유전자로 신원을 확인하는 사회에서 빈센트가 우주로 가려면 남의 피가 필요하다.",
+    "citations": []
+  },
+  {
+    "id": "c83196b74dde075900",
+    "source": "BOOK|2017|나눔 한류 를 실천 하는 피아니스트 김 경민",
+    "mode": "visual",
+    "slot": 1,
+    "sourceId": "openlibrary:/works/OL44416069W",
+    "sourceCreator": "김경민",
+    "target": "FILM|2004|이터널 선샤인",
+    "targetId": "fallback:film:eternal-sunshine",
+    "targetCreator": "미셸 공드리",
+    "reason": "〈나눔 한류 를 실천 하는 피아니스트 김 경민〉과 〈이터널 선샤인〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": []
+  },
+  {
+    "id": "ce9b6ebeaa7f1f7a6d",
+    "source": "FILM|2020|미나리",
+    "mode": "visual",
+    "slot": 1,
+    "sourceId": "tmdb:movie:615643",
+    "sourceCreator": "정이삭",
+    "target": "FILM|1979|스토커",
+    "targetId": "catalog:film:스토커:1979",
+    "targetCreator": "안드레이 타르콥스키",
+    "reason": "연결 적합성은 미검증이에요. 기존 영상·작화·화면 구성 출처 조사에서 찾은 비교용 단서입니다.\n〈미나리〉 29mm 렌즈를 주로 사용한 넓은 구도에서 인물이 화면을 드나들게 하고 실내외 모두 자연스러운 조명을 지향했다.\n〈스토커〉 세피아의 낮은 밝기와 강한 명암의 인물 근접 화면 외에 녹색과 검정이 대비되는 공간 전신 구도를 사용한다.",
+    "citations": [
+      {
+        "edition": "FILM|2020|미나리",
+        "source": "https://www.postmagazine.com/publications/2021/march-april-2021/directors-chair-lee-isaac-chung-minari/",
+        "label": "정이삭 감독 직접 인터뷰",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|1979|스토커",
+        "source": "https://filmcolors.org/galleries/stalker-1979/",
+        "label": "BFI National Film Archive 프린트 사진 기록",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "7ffd735115e77a04ef",
+    "source": "ANIME|1998|마스터 키튼",
+    "mode": "visual",
+    "slot": 1,
+    "sourceId": "tmdb:tv:34674",
+    "sourceCreator": "우라사와 나오키 · 가쓰시카 호쿠세이 (원작)",
+    "target": "FILM|1982|블레이드 러너",
+    "targetId": "catalog:film:블레이드러너:1982",
+    "targetCreator": "리들리 스콧",
+    "reason": "방을 다시 보자 단서가 생긴다. 찰리의 기억은 인물 옆에 그려 둔 작은 물건에 시선을 붙이고, 데커드의 기계는 사진 속 시점을 움직여 거울에 숨은 사람을 찾는다.\n〈마스터 키튼〉 10화 19분 25초 무렵 찰리의 기억 속 맥베인과 총을 한 셀 안에 가깝게 그렸다. 총의 모양을 알아볼 수 있을 만큼 세밀해, 이미 본 방이 증거로 다시 읽힌다.\n〈블레이드 러너〉 데커드가 분석하는 사진은 한 장을 확대해 만든 게 아니다. 촬영 때 삼각대의 위치를 조금씩 옮겨 찍은 사진들을 이어, 처음엔 가려져 있던 침대의 여자를 거울 속에 드러냈다.",
+    "citations": [
+      {
+        "edition": "ANIME|1998|마스터 키튼",
+        "source": "https://comics.ha.com/itm/animation-art/production-cel/master-keaton-charlie-mcbain-production-cel-with-animation-drawing-madhouse-1998-tota/a/342619-92089.s",
+        "label": "Heritage · 10화 실제 촬영용 셀과 원화 도판",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|1982|블레이드 러너",
+        "source": "https://media.bladezone.com/contents/fan/submissions/doug/doug6.php",
+        "label": "특수효과 감독 더글러스 트럼불 · 에스퍼 장면 촬영 증언",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "1fb14a9405cf8bd4f2",
+    "source": "MANGA|1998|피아노의 숲",
+    "mode": "visual",
+    "slot": 1,
+    "sourceId": "catalog:manga:피아노의숲:series",
+    "sourceCreator": "잇시키 마코토",
+    "target": "ANIME|2010|다다미 넉 장 반 세계일주",
+    "targetId": "catalog:anime:다다미넉장반세계일주:2010",
+    "targetCreator": "유아사 마사아키",
+    "reason": "〈피아노의 숲〉과 〈다다미 넉 장 반 세계일주〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": []
+  },
+  {
+    "id": "18af53175f3d7bfcd8",
+    "source": "BOOK|1948|설국",
+    "mode": "deep",
+    "slot": 1,
+    "sourceId": "googlebooks:FG98DwAAQBAJ",
+    "sourceCreator": "가와바타 야스나리",
+    "target": "FILM|2003|로스트 인 트랜슬레이션",
+    "targetId": "tmdb:movie:153",
+    "targetCreator": "소피아 코폴라",
+    "reason": "일시적 체류에서 생긴 친밀함은 관계의 지속을 보장하지 않는다. 밥과 샬럿은 둘 다 방문자이고 시마무라의 방문지는 고마코에게 삶의 터전이다.\n〈로스트 인 트랜슬레이션〉 밥과 샬럿은 각자의 이유로 온 도쿄에서 잠들지 못해 호텔 바에서 만나 친구가 된다.\n〈설국〉 부유한 시마무라는 눈 덮인 온천 마을에서 고마코를 만나 서로 다른 생활 조건 속 가까움과 거리를 함께 겪는다.",
+    "citations": [
+      {
+        "edition": "FILM|2003|로스트 인 트랜슬레이션",
+        "source": "https://www.focusfeatures.com/lost_in_translation",
+        "label": "Focus Features 공식 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2003|로스트 인 트랜슬레이션",
+        "source": "https://www.focusfeatures.com/lost_in_translation",
+        "label": "Focus Features 공식 소개",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "BOOK|1948|설국",
+        "source": "https://www.penguinrandomhouse.com/books/90459/snow-country-by-yasunari-kawabata/",
+        "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1948|설국",
+        "source": "https://www.penguinrandomhouse.com/books/90459/snow-country-by-yasunari-kawabata/",
+        "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "54d238d20b443ed53f",
+    "source": "FILM|2016|컨택트",
+    "mode": "deep",
+    "slot": 1,
+    "sourceId": "tmdb:movie:329865",
+    "sourceCreator": "드니 빌뇌브",
+    "target": "BOOK|1981|한밤의 아이들",
+    "targetId": "openlibrary:/works/OL457179W",
+    "targetCreator": "살만 루슈디",
+    "reason": "루이스는 원을 그리는 외계 문자를 해독하기 전에 어디가 첫 글자인지부터 의심한다. 살림의 출생 시각이 곧 인도의 독립 시각이라 그의 나이가 나라의 나이다.",
+    "citations": []
+  },
+  {
+    "id": "21fd7b276beaf2be3b",
+    "source": "TV|2010|강철의 여자",
+    "mode": "deep",
+    "slot": 1,
+    "sourceId": "tmdb:tv:111289",
+    "sourceCreator": "唐木希浩·常廣丈太",
+    "target": "BOOK|1952|노인과 바다",
+    "targetId": "catalog:book:노인과바다:series",
+    "targetCreator": "어니스트 헤밍웨이",
+    "reason": "담임 셋이 떠난 반에서 아이들에게 다시 기회를 주려는 교사 자신도 두 번째 기회가 필요하다. 산티아고의 손에 깊이 팬 자국은 낚싯줄을 놓지도 끊지도 않은 시간의 기록이다.",
+    "citations": []
+  }
+]

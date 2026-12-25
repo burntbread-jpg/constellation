@@ -1,0 +1,279 @@
+[
+  {
+    "id": "27cdcb0f04275a98f8ff",
+    "source": "FILM|2018|리틀 포레스트",
+    "target": "FILM|2023|퍼펙트 데이즈",
+    "mode": "mood",
+    "sourceCreator": "임순례",
+    "targetCreator": "빔 벤더스",
+    "sourceIds": [
+      "tmdb:movie:448491"
+    ],
+    "targetIds": [
+      "wikidata:Q117663112",
+      "tmdb:movie:976893"
+    ],
+    "reason": "혜원이 직접 키운 제철 재료로 한 끼를 만들며 하루를 회복하는 평온이 좋았다면, 히라야마가 청소 일을 마치고 좋아하는 테이프를 들으며 나무를 사진으로 남기는 하루에도 머물러 보세요. 한쪽은 귀향한 사계절, 다른 쪽은 도시의 일상에서 발견한 안정감입니다.",
+    "citations": [
+      {
+        "edition": "FILM|2018|리틀 포레스트",
+        "facet": "mood",
+        "source": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?mode=INDEX_FILMS_LIST&movieCd=20170841&pageIndex=1",
+        "label": "영화진흥위원회 공식 작품 정보",
+        "kind": "observed",
+        "anchor": "직접 가꾼 재료와 식사, 겨울부터 사계절에 이르는 소박한 평온"
+      },
+      {
+        "edition": "FILM|2023|퍼펙트 데이즈",
+        "facet": "mood",
+        "source": "https://www.neonrated.com/film/perfect-days",
+        "label": "NEON 공식 시놉시스",
+        "kind": "observed",
+        "anchor": "히라야마의 청소 일, 카세트 음악, 나무 촬영"
+      }
+    ],
+    "receipt": "M-new-independent-pending"
+  },
+  {
+    "id": "365cb89df4679a83f060",
+    "source": "FILM|2018|리틀 포레스트",
+    "target": "MANGA|2005|요츠바랑",
+    "mode": "mood",
+    "sourceCreator": "임순례",
+    "targetCreator": "아즈마키요히코",
+    "sourceIds": [
+      "tmdb:movie:448491"
+    ],
+    "targetIds": [
+      "googlebooks:X-FGMgAACAAJ"
+    ],
+    "reason": "혜원은 자기 손으로 기른 재료를 식탁에 올리는 사계절에서 소박한 즐거움을 되찾습니다. 《요츠바랑》 3권에서 요츠바는 후카와 꽃집에 갔다가 만나는 사람들에게 꽃을 나눠 주고 싶어 합니다. 무언가를 성취해야만 하루가 빛나는 것은 아니라는, 회복의 기쁨과 아이의 발견이 서로 다른 결로 닿습니다.",
+    "citations": [
+      {
+        "edition": "FILM|2018|리틀 포레스트",
+        "facet": "mood",
+        "source": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?mode=INDEX_FILMS_LIST&movieCd=20170841&pageIndex=1",
+        "label": "영화진흥위원회 공식 작품 정보",
+        "kind": "observed",
+        "anchor": "사계절 동안 직접 키운 농산물로 식사"
+      },
+      {
+        "edition": "MANGA|2005|요츠바랑",
+        "facet": "mood",
+        "source": "https://yenpress.com/titles/9780316073905-yotsuba-vol-3",
+        "label": "Yen Press 영문판 3권 공식 소개",
+        "kind": "observed",
+        "anchor": "동일 원작 3권의 후카와 꽃집, 꽃을 나눠 주려는 요츠바. 한국어 3권 ISBN9788952889997은 L 검증 원장 별개; 영문 표지 비교 아님"
+      }
+    ],
+    "receipt": "M-new-independent-pending"
+  },
+  {
+    "id": "8f935628bcdd8de14340",
+    "source": "FILM|2018|리틀 포레스트",
+    "target": "ANIME|1989|마녀 배달부 키키",
+    "mode": "story",
+    "sourceCreator": "임순례",
+    "targetCreator": "미야자키 하야오",
+    "sourceIds": [
+      "tmdb:movie:448491"
+    ],
+    "targetIds": [
+      "anilist:512"
+    ],
+    "reason": "도시에서 하던 일이 뜻대로 되지 않자 고향으로 돌아가는 혜원과, 정반대로 고향을 떠나 바닷가 도시에서 배달 일을 시작했다가 자신감을 잃고 비행 능력마저 잃는 키키. 서로 다른 방향의 이동을 통해 일하는 방식과 자기 삶의 리듬을 다시 찾는 성장 구조를 비교할 수 있습니다.",
+    "citations": [
+      {
+        "edition": "FILM|2018|리틀 포레스트",
+        "facet": "story",
+        "source": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?mode=INDEX_FILMS_LIST&movieCd=20170841&pageIndex=1",
+        "label": "영화진흥위원회 공식 작품 정보",
+        "kind": "observed",
+        "anchor": "도시에서 일·연애·성적 실패 후 귀향"
+      },
+      {
+        "edition": "ANIME|1989|마녀 배달부 키키",
+        "facet": "story",
+        "source": "https://gkids.com/films/kikis-delivery-service/",
+        "label": "GKIDS 1989년 애니메이션 공식 시놉시스",
+        "kind": "observed",
+        "anchor": "키키가 집을 떠나 해안 도시에서 배달 서비스, 자기 의심으로 비행 능력 상실"
+      }
+    ],
+    "receipt": "M-new-independent-pending"
+  },
+  {
+    "id": "a1013d3afc25415bd240",
+    "source": "FILM|2018|리틀 포레스트",
+    "target": "FILM|2020|소울",
+    "mode": "idea",
+    "sourceCreator": "임순례",
+    "targetCreator": "피트 닥터",
+    "sourceIds": [
+      "tmdb:movie:448491"
+    ],
+    "targetIds": [
+      "tmdb:movie:508442"
+    ],
+    "reason": "혜원이 취업·시험 실패로 도시에서 물러나 돌아온 마을에서 요리와 농사로 삶을 다시 생각한다면, 재즈 연주 일을 삶의 목표로 삼던 조는 지구에 가기 싫은 영혼 22를 만납니다. 직업적 성취가 삶의 의미를 독점할 수 있는지 두 인물의 다른 선택으로 읽을 수 있습니다.",
+    "citations": [
+      {
+        "edition": "FILM|2018|리틀 포레스트",
+        "facet": "idea",
+        "source": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?mode=INDEX_FILMS_LIST&movieCd=20170841&pageIndex=1",
+        "label": "영화진흥위원회 공식 작품 정보",
+        "kind": "observed",
+        "anchor": "도시의 실패와 귀향, 일상의 소박한 즐거움"
+      },
+      {
+        "edition": "FILM|2020|소울",
+        "facet": "idea",
+        "source": "https://www.pixar.com/soul",
+        "label": "Pixar 공식 캐릭터·제작 소개",
+        "kind": "observed",
+        "anchor": "조의 음악에 대한 열정, 22의 The You Seminar와 지구에 가기 싫은 성격; 삶의 의미를 탐구하는 창작 의도"
+      }
+    ],
+    "receipt": "M-new-independent-pending"
+  },
+  {
+    "id": "e390a17991ef88bac15e",
+    "source": "FILM|2018|리틀 포레스트",
+    "target": "FILM|2020|미나리",
+    "mode": "story",
+    "sourceCreator": "임순례",
+    "targetCreator": "정이삭",
+    "sourceIds": [
+      "tmdb:movie:448491"
+    ],
+    "targetIds": [
+      "tmdb:movie:615643"
+    ],
+    "reason": "혜원은 도시에서 실패하고 고향 집으로 돌아가 직접 기른 재료로 살아갑니다. 제이컵은 반대로 가족을 데리고 낯선 아칸소 농장으로 옮겨 작물을 기르며 새 삶을 열려 합니다. 농사라는 행동은 같지만, 귀환을 통한 자기 회복과 이주를 통한 가족의 생계 기반 마련이라는 서로 다른 이야기의 출발점입니다.",
+    "citations": [
+      {
+        "edition": "FILM|2018|리틀 포레스트",
+        "facet": "story",
+        "source": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?mode=INDEX_FILMS_LIST&movieCd=20170841&pageIndex=1",
+        "label": "영화진흥위원회 공식 작품 정보",
+        "kind": "observed",
+        "anchor": "고향으로 돌아와 농사와 식사"
+      },
+      {
+        "edition": "FILM|2020|미나리",
+        "facet": "story",
+        "source": "https://production.a24films.com/notes/2021/01/reclaiming-the-american-dream-with-steven-yeun",
+        "label": "A24 제작사·주연 배우 인터뷰",
+        "kind": "observed",
+        "anchor": "제이컵이 아내와 두 아이를 아칸소 농장으로 옮김; 가족 관계와 농장에 대한 꿈"
+      }
+    ],
+    "receipt": "M-new-independent-pending"
+  },
+  {
+    "id": "9b6adbb4dbacc05f707b",
+    "source": "FILM|2008|월-E",
+    "target": "FILM|2013|그래비티",
+    "mode": "visual",
+    "sourceCreator": "앤드루 스탠턴",
+    "targetCreator": "알폰소 쿠아론",
+    "sourceIds": [
+      "tmdb:movie:10681",
+      "catalog:film:월e:2008"
+    ],
+    "targetIds": [
+      "tmdb:movie:49047"
+    ],
+    "reason": "《월-E》의 우주를 떠다니는 인물은 배경의 별이 실제보다 카메라 가까이에 놓여 있기 때문에 별의 상대적인 움직임으로 이동을 읽을 수 있습니다. 《그래비티》는 반대로 디지털 우주 환경에 맞춘 빛을 거대한 LED 상자로 실제 배우에게 비춥니다. 둘 다 컴퓨터로 만든 우주에서 몸과 공간의 관계를 체감시키되, 한쪽은 배경의 거리, 다른 쪽은 몸에 닿는 빛을 조절하는 차이가 있습니다.",
+    "citations": [
+      {
+        "edition": "FILM|2008|월-E",
+        "facet": "form",
+        "source": "https://www.pixar.com/wall-e",
+        "label": "Pixar 공식 제작 기록",
+        "kind": "observed",
+        "anchor": "stars closer to camera so stars move in frame, movement perception"
+      },
+      {
+        "edition": "FILM|2013|그래비티",
+        "facet": "form",
+        "source": "https://theasc.com/post/parallax-view/emmanuel-lubezki-ponders-virtual-cinematography/",
+        "label": "촬영감독 에마누엘 루베스키 ASC 인터뷰",
+        "kind": "observed",
+        "anchor": "디지털/실사 조명 결합을 위한 giant light box와 LED 배우 조명"
+      }
+    ],
+    "receipt": "M-new-independent-pending"
+  },
+  {
+    "id": "8fe5f5b538f9e663c3cc",
+    "source": "FILM|2008|월-E",
+    "target": "FILM|2017|코코",
+    "mode": "visual",
+    "sourceCreator": "앤드루 스탠턴",
+    "targetCreator": "리 언크리치",
+    "sourceIds": [
+      "tmdb:movie:10681",
+      "catalog:film:월e:2008"
+    ],
+    "targetIds": [
+      "tmdb:movie:354912"
+    ],
+    "reason": "《월-E》가 트럭 안에 미리 매달아 둔 전구를 켜는 순간 기계의 생활 공간이 아늑한 만남의 장소가 됩니다. 《코코》 제작진은 멕시코에서 죽은 자의 날에 밝아진 묘지를 관찰하고 그곳의 축제 장식을 조명 설계에 반영했습니다. 광원이 장소에 원래 속해 있는 듯 보이는 연출로, 적막한 트럭과 묘지의 정서를 다르게 바꿉니다.",
+    "citations": [
+      {
+        "edition": "FILM|2008|월-E",
+        "facet": "form",
+        "source": "https://www.pixar.com/wall-e",
+        "label": "Pixar 공식 제작 기록",
+        "kind": "observed",
+        "anchor": "트럭 안에 매달아 둔 Christmas lights를 켜 따뜻한 interior/date night"
+      },
+      {
+        "edition": "FILM|2017|코코",
+        "facet": "form",
+        "source": "https://www.pixar.com/coco",
+        "label": "Pixar 공식 제작 기록",
+        "kind": "observed",
+        "anchor": "Pixar 조명 촬영감독의 Day of the Dead cemetery 관찰, 밝은 장식/색과 빛; 사후세계와 현실 묘지 구분"
+      }
+    ],
+    "receipt": "M-new-independent-pending"
+  },
+  {
+    "id": "0690607964ef84cb84be",
+    "source": "BOOK|1818|프랑켄슈타인",
+    "target": "FILM|1982|블레이드 러너",
+    "mode": "deep",
+    "sourceCreator": "메리 셸리",
+    "targetCreator": "리들리 스콧",
+    "sourceIds": [
+      "openlibrary:/works/OL26860869W",
+      "catalog:book:프랑켄슈타인:1818"
+    ],
+    "targetIds": [
+      "tmdb:movie:78",
+      "catalog:film:블레이드러너:1982"
+    ],
+    "reason": "괴물은 자신을 만든 빅터에게 함께 살아갈 동반자를 만들어 달라고 요구하고, 리플리컨트 로이는 자신을 만든 타이렐을 찾아가 더 긴 수명을 요구합니다. 만들어진 존재가 만드는 이에게 직접 삶의 조건을 바꿔 달라고 청한다는 구조는 같지만, 한쪽은 함께 살아갈 상대, 다른 쪽은 살아갈 시간 자체를 요구한다는 차이가 있습니다.",
+    "citations": [
+      {
+        "edition": "BOOK|1818|프랑켄슈타인",
+        "facet": "deep",
+        "source": "https://anthologydev.lib.virginia.edu/work/Shelley/shelley-frankenstein-1818",
+        "label": "University of Virginia 1818년 원문",
+        "kind": "observed",
+        "anchor": "Volume II chapter IX에서 피조물이 같은 종류의 여성 동반자를 요구"
+      },
+      {
+        "edition": "FILM|1982|블레이드 러너",
+        "facet": "deep",
+        "source": "https://catalog.afi.com/Film/68260-Blade-Runner",
+        "label": "AFI 1982년 영화 카탈로그",
+        "kind": "observed",
+        "anchor": "Roy visits Tyrell and asks for extension of lifespan; 1982 original release"
+      }
+    ],
+    "receipt": "M-new-independent-pending"
+  }
+]

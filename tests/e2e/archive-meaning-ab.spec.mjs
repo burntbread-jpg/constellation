@@ -1,0 +1,51 @@
+import {test,expect} from '@playwright/test';
+import fs from 'node:fs';import worker from '../../dist/server/index.js';
+const refs=JSON.parse(fs.readFileSync('dist/client/work-reference.json'));
+const get=(title,year,id)=>({...refs.find(w=>w.title===title&&w.year===year),id});
+const eva=get('신세기 에반게리온',1995,'catalog:anime:신세기에반게리온:1995'),madoka=get('마법소녀 마도카 마기카',2011,'catalog:anime:마법소녀마도카마기카:2011'),lost=get('로스트 인 트랜슬레이션',2003,'tmdb:movie:153'),never=get('나를 보내지 마',2005,'googlebooks:CAFDEAAAQBAJ');
+const jane=get('제인 에어',1847,'catalog:book:제인에어:series'),portrait=get('타오르는 여인의 초상',2019,'tmdb:movie:531428');
+const trialKey='taste-constellation.guest-trial.v1',authKey='taste-constellation.supabase-session.v1';
+const accountA={id:'01010101-0101-4101-8101-010101010101',email:'a@example.test',token:'fixture-a',saved:[eva,madoka,lost,never,jane,portrait]},accountB={id:'02020202-0202-4202-8202-020202020202',email:'b@example.test',token:'fixture-b',saved:[jane,portrait]};
+const env={SUPABASE_URL:'https://synthetic-test.invalid',SUPABASE_PUBLISHABLE_KEY:'fixture-pub',SUPABASE_SERVICE_ROLE_KEY:'fixture-svc'};
+async function setup(page,{auth=false,delay=false}={}){
+ const calls=[],errors=[];let seq=0;
+ page.on('pageerror',e=>errors.push(String(e)));await page.route(/^https:\/\//,r=>r.abort());
+ await page.route('**/api/**',async route=>{const req=route.request(),u=new URL(req.url()),method=req.method(),body=req.postData();const headers={'content-type':'application/json','x-taste-check':'1','cf-connecting-ip':'meaning-ab-ui-'+seq++};if(auth&&req.headers().authorization)headers.authorization=req.headers().authorization;
+ const response=await worker.fetch(new Request('https://fixture.test'+u.pathname+u.search,{method,headers,...(body?{body}:{})}),auth?env:{});let data={};try{data=await response.json()}catch{}
+ if(u.pathname.startsWith('/api/constellation')){calls.push({path:u.pathname,body:body?JSON.parse(body):null,data,status:response.status});if(delay&&calls.length===1)await new Promise(r=>setTimeout(r,700))}try{await route.fulfill({status:response.status,json:data})}catch{} });return {calls,errors};
+}
+async function checkCards(page,modes){const cards=page.locator('#meaningBody > .meaning-pair');await expect(cards).toHaveCount(modes.length);for(let i=0;i<modes.length;i++){await expect(cards.nth(i).locator('.meaning-mode')).toContainText(modes[i]);await expect(cards.nth(i).locator('.meaning-work')).toHaveCount(2);await expect(cards.nth(i).locator('.meaning-reason')).not.toBeEmpty();await expect(cards.nth(i).locator('.meaning-verified')).toHaveText('양쪽 근거 확인');}if(modes.length){await cards.first().locator('.meaning-sources summary').click();const links=cards.first().locator('.meaning-sources a');expect(await links.count()).toBeGreaterThanOrEqual(2);for(const link of await links.all())await expect(link).toHaveAttribute('href',/^https:\/\//)} }
+test('guest saved exact pairs, 0/1/4, source disclosure, stale association response and reload',async({page})=>{
+ const orig=globalThis.fetch;globalThis.fetch=async()=>Response.json({},{status:503});try{
+ const receipt=await setup(page,{delay:true});await page.goto('/?check=1');await page.locator('#trialOpenArchive').click();await expect(page.locator('#meaningBody')).toContainText('첫 별');expect(receipt.calls).toHaveLength(0);
+ // Synthetic public-edition list fixture supplements normal search/save capture script.
+ await page.evaluate(({key,item})=>localStorage.setItem(key,JSON.stringify([item])),{key:trialKey,item:eva});await page.reload();await expect(page.locator('#meaningBody')).toContainText('두 번째 작품');expect(receipt.calls).toHaveLength(0);
+ await page.evaluate(({key,items})=>localStorage.setItem(key,JSON.stringify(items)),{key:trialKey,items:[eva,madoka,lost,never]});await page.reload();await checkCards(page,['STORY','MOOD','IDEA']);expect(receipt.calls).toHaveLength(1);
+ await expect(page.locator('#archiveAnalysisDetails')).toHaveJSProperty('open',false);
+ await page.locator('.meaning-work').first().click();await expect(page.locator('#archiveView')).toBeHidden();await expect(page.locator('#workTitle')).toBeVisible();
+ await page.locator('#trialOpenArchive').click();await checkCards(page,['STORY','MOOD','IDEA']);
+ await page.locator('[data-trial-remove="'+eva.id+'"]').click();await expect(page.locator('#meaningBody')).toContainText('확인하지 못했어요');await expect(page.locator('.meaning-pair')).toHaveCount(0);
+ await page.reload();await expect(page.locator('#meaningBody')).toContainText('확인하지 못했어요');expect(receipt.errors).toEqual([]);
+ expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('taste-constellation.guest-trial.v1')).length)).toBe(3);
+ }finally{globalThis.fetch=orig}
+});
+test('synthetic account authenticates through actual handlers; saved graph shows checked vs unverified details, switches owner safely',async({page})=>{
+ const old=globalThis.fetch;const db=[];const accounts=[accountA,accountB];globalThis.fetch=async(input,init={})=>{const u=new URL(String(input));if(u.hostname!=='synthetic-test.invalid')return Response.json({},{status:503});if(u.pathname==='/auth/v1/user'){const a=accounts.find(a=>init.headers.authorization==='Bearer '+a.token);return a?Response.json({id:a.id,email:a.email}):Response.json({},{status:401})}const path=u.pathname.split('/rest/v1/')[1],uid=u.searchParams.get('user_id')?.slice(3),body=init.body?JSON.parse(init.body):{};db.push({path,method:init.method||'GET',uid});
+ if(path==='rpc/consume_api_rate_limit')return Response.json([{allowed:true,request_count:1,remaining:29}]);
+ if(path==='archive_items')return Response.json((accounts.find(a=>a.id===uid)?.saved||[]).map(w=>({work_id:w.id,work_json:{...w,release_year:w.year,media_type:w.mediaType},rating:4,my_comment:'PRIVATE FIXTURE NOTE',analysis_json:{tags:[{tag:'기억',score:.9}]},created_at:'2026-12-25'})));
+ if(path==='rpc/taste_similarity_edges')return Response.json(body.p_user_id===accountA.id?[{source_work_id:eva.id,target_work_id:lost.id,similarity:.9},{source_work_id:madoka.id,target_work_id:lost.id,similarity:.8},{source_work_id:jane.id,target_work_id:portrait.id,similarity:.7}]:[]);
+ if(path==='connections')return Response.json(uid===accountA.id?[{from_work_id:eva.id,to_work_id:lost.id,connection_type:'mood:v3',reason:'OLD GENERIC EDGE',score:.91,shared_tags:['기억']},{from_work_id:madoka.id,to_work_id:lost.id,connection_type:'mood:v3',reason:'OLD GENERIC EDGE',score:.81,shared_tags:['기억']},{from_work_id:jane.id,to_work_id:portrait.id,connection_type:'idea:v3',reason:'OLD GENERIC EDGE',score:.71,shared_tags:['선택']}]:[]);
+ return Response.json([]);
+ };try{
+ const receipt=await setup(page,{auth:true});await page.addInitScript(({key,token})=>{if(!localStorage.getItem(key))localStorage.setItem(key,JSON.stringify({access_token:token,expires_at:4e9,family:token}))},{key:authKey,token:accountA.token});await page.goto('/?view=archive&check=1');await expect(page.locator('#authLabel')).toHaveText(accountA.email);await checkCards(page,['STORY','MOOD','IDEA']);await expect(page.locator('#archiveMeaning')).not.toContainText('PRIVATE FIXTURE NOTE');await expect(page.locator('.meaning-more')).toHaveJSProperty('open',false);await page.locator('.meaning-more > summary').click();await expect(page.locator('.meaning-more .meaning-pair').first()).toBeVisible();await expect(page.locator('.meaning-more .meaning-pair').first()).toContainText(jane.title);
+ await page.locator('#archiveAnalysisDetails summary').click();await expect(page.locator('.constellation-edge')).toHaveCount(3);const edge=page.locator('.constellation-edge');const details=[];for(const item of await edge.all()){await item.focus();await item.press('Enter');details.push(await page.locator('#connectionDetail').innerText())}expect(details.filter(s=>s.includes('양쪽 근거 확인'))).toHaveLength(2);expect(details.some(s=>s.includes('연결 이유 아직 미검증'))).toBeTruthy();expect(details.every(s=>!s.includes('OLD GENERIC EDGE'))).toBeTruthy();
+ await page.evaluate(({key,token})=>localStorage.setItem(key,JSON.stringify({access_token:token,expires_at:4e9,family:token})),{key:authKey,token:accountB.token});await page.reload();await expect(page.locator('#authLabel')).toHaveText(accountB.email);await checkCards(page,['IDEA']);await expect(page.locator('#archiveMeaning')).not.toContainText(eva.title);expect(receipt.calls.every(c=>c.path!=='/api/constellation/associations')).toBeTruthy();expect(receipt.errors).toEqual([]);expect(db.every(c=>c.method==='GET'||['rpc/consume_api_rate_limit','rpc/taste_similarity_edges','rpc/backfill_taste_graph'].includes(c.path))).toBeTruthy();
+ }finally{globalThis.fetch=old}
+});
+test('stale guest response cannot repaint removed work; unavailable state preserves saved list and can retry',async({page})=>{
+ const orig=globalThis.fetch;globalThis.fetch=async()=>Response.json({},{status:503});try{
+ await setup(page);await page.addInitScript(({key,items})=>{if(!localStorage.getItem(key))localStorage.setItem(key,JSON.stringify(items))},{key:trialKey,items:[eva,madoka,lost,never]});
+ let first=true,failNext=true,started=false;await page.route('**/api/constellation/associations',async r=>{const body=r.request().postData();if(first){first=false;started=true;const response=await worker.fetch(new Request('https://fixture.test/api/constellation/associations',{method:'POST',headers:{'content-type':'application/json','cf-connecting-ip':'fixture-delayed-guest'},body}),{});await new Promise(ok=>setTimeout(ok,1200));try{await r.fulfill({status:response.status,json:await response.json()})}catch{}return}if(failNext){failNext=false;return r.fulfill({status:503,json:{error:'fixture unavailable'}})}return r.fallback()});
+ await page.goto('/?view=archive&check=1');await expect.poll(()=>started).toBe(true);await page.locator('[data-trial-remove="'+eva.id+'"]').click();await expect(page.locator('#meaningBody')).toContainText('이 브라우저에 그대로 남아');await page.waitForTimeout(1400);await expect(page.locator('.meaning-pair')).toHaveCount(0);await page.locator('[data-meaning-retry]').click();await expect(page.locator('#meaningBody')).toContainText('확인하지 못했어요');expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('taste-constellation.guest-trial.v1')).length)).toBe(3);
+ }finally{globalThis.fetch=orig}
+});

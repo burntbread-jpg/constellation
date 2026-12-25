@@ -1,0 +1,163 @@
+[
+  {
+    "seedIndex": 21,
+    "source": "BOOK|2006|로드",
+    "target": "ANIME|2003|도쿄 갓파더즈",
+    "availableCandidate": true,
+    "id": "anilist:759",
+    "targetDirectOnly": false,
+    "poster": true,
+    "targetIdMatches": true,
+    "sourceId": "openlibrary:/works/OL40873W",
+    "candidateExactProof": true,
+    "destinationExcluded": false,
+    "scoped": true,
+    "reviewedEditionLink": null,
+    "motifEqual": false,
+    "exposures": [
+      [
+        "story",
+        "source-checked"
+      ]
+    ]
+  },
+  {
+    "seedIndex": 105,
+    "source": "ANIME|2006|시간을 달리는 소녀",
+    "target": "MANGA|2021|타코피의 원죄",
+    "availableCandidate": false,
+    "id": "wikipedia:3602338",
+    "targetDirectOnly": false,
+    "poster": true,
+    "targetIdMatches": true,
+    "sourceId": "tmdb:movie:14069",
+    "candidateExactProof": true,
+    "destinationExcluded": false,
+    "scoped": true,
+    "reviewedEditionLink": null,
+    "motifEqual": false,
+    "exposures": []
+  },
+  {
+    "seedIndex": 136,
+    "source": "BOOK|2016|서민의 기생충 콘서트",
+    "target": "MANGA|1988|기생수",
+    "availableCandidate": true,
+    "id": "fallback:manga:parasite",
+    "targetDirectOnly": false,
+    "poster": true,
+    "targetIdMatches": true,
+    "sourceId": "googlebooks:05eZEQAAQBAJ",
+    "candidateExactProof": true,
+    "destinationExcluded": false,
+    "scoped": true,
+    "reviewedEditionLink": null,
+    "motifEqual": false,
+    "exposures": [
+      [
+        "visual",
+        "needs-review"
+      ]
+    ]
+  },
+  {
+    "seedIndex": 300,
+    "source": "BOOK|2024|퍼펙트 블루 (Perfect blue) 1",
+    "target": "FILM|2016|아가씨",
+    "availableCandidate": true,
+    "id": "catalog:film:아가씨:2016",
+    "targetDirectOnly": false,
+    "poster": true,
+    "targetIdMatches": true,
+    "sourceId": "googlebooks:AvsXEQAAQBAJ",
+    "candidateExactProof": true,
+    "destinationExcluded": false,
+    "scoped": true,
+    "reviewedEditionLink": null,
+    "motifEqual": false,
+    "exposures": [
+      [
+        "story",
+        "source-checked"
+      ]
+    ]
+  },
+  {
+    "seedIndex": 347,
+    "source": "FILM|2014|기생수 파트1",
+    "target": "BOOK|1915|변신",
+    "availableCandidate": true,
+    "id": "catalog:book:변신:series",
+    "targetDirectOnly": false,
+    "poster": true,
+    "targetIdMatches": true,
+    "sourceId": "tmdb:movie:282069",
+    "candidateExactProof": true,
+    "destinationExcluded": false,
+    "scoped": true,
+    "reviewedEditionLink": null,
+    "motifEqual": false,
+    "exposures": [
+      [
+        "visual",
+        "needs-review"
+      ]
+    ]
+  },
+  {
+    "seedIndex": 423,
+    "source": "FILM|2012|더 라이프 오브 트리",
+    "target": "MANGA|1982|바람계곡의 나우시카",
+    "availableCandidate": true,
+    "id": "catalog:manga:바람계곡의나우시카:series",
+    "targetDirectOnly": false,
+    "poster": true,
+    "targetIdMatches": true,
+    "sourceId": "tmdb:movie:711485",
+    "candidateExactProof": true,
+    "destinationExcluded": false,
+    "scoped": true,
+    "reviewedEditionLink": null,
+    "motifEqual": false,
+    "exposures": []
+  },
+  {
+    "seedIndex": 520,
+    "source": "FILM|2013|어바웃 타임",
+    "target": "MANGA|2021|타코피의 원죄",
+    "availableCandidate": false,
+    "id": "wikipedia:3602338",
+    "targetDirectOnly": false,
+    "poster": true,
+    "targetIdMatches": true,
+    "sourceId": "tmdb:movie:122906",
+    "candidateExactProof": true,
+    "destinationExcluded": false,
+    "scoped": true,
+    "reviewedEditionLink": null,
+    "motifEqual": false,
+    "exposures": []
+  },
+  {
+    "seedIndex": 538,
+    "source": "MANGA|1998|피아노의 숲",
+    "target": "FILM|2020|소울",
+    "availableCandidate": true,
+    "id": "tmdb:movie:508442",
+    "targetDirectOnly": false,
+    "poster": true,
+    "targetIdMatches": true,
+    "sourceId": "catalog:manga:피아노의숲:series",
+    "candidateExactProof": true,
+    "destinationExcluded": false,
+    "scoped": true,
+    "reviewedEditionLink": null,
+    "motifEqual": false,
+    "exposures": [
+      [
+        "visual",
+        "source-checked"
+      ]
+    ]
+  }
+]

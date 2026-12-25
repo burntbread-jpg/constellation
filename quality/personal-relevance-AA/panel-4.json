@@ -1,0 +1,343 @@
+[
+  {
+    "id": "5c52f02308a06ca131a1",
+    "profileId": "AA-09-A",
+    "seed": "FILM|2022|애프터썬",
+    "seedId": "tmdb:movie:965150",
+    "mode": "mood",
+    "preference": "시간이 지난 뒤 사소한 일상과 가족의 기억이 돌아오면서 뒤늦게 가까운 사람의 마음을 읽는 먹먹함.",
+    "saved": [
+      {
+        "edition": "FILM|1953|동경 이야기",
+        "creator": "오즈 야스지로"
+      },
+      {
+        "edition": "FILM|2011|트리 오브 라이프",
+        "creator": "테런스 맬릭"
+      },
+      {
+        "edition": "FILM|2021|드라이브 마이 카",
+        "creator": "하마구치 류스케"
+      },
+      {
+        "edition": "BOOK|1989|남아 있는 나날",
+        "creator": "가즈오 이시구로"
+      }
+    ],
+    "target": "BOOK|1948|설국",
+    "targetId": "catalog:book:설국:series",
+    "targetCreator": "가와바타 야스나리",
+    "reason": "기차 유리에 겹친 얼굴과 휴가 영상에 비친 아버지는 다시 볼 수 없는 사람을 빛 한 조각에 남긴다.",
+    "citations": []
+  },
+  {
+    "id": "56a771bd3d8372e5937a",
+    "profileId": "AA-05-A",
+    "seed": "BOOK|1961|솔라리스",
+    "seedId": "openlibrary:/works/OL109524W",
+    "mode": "idea",
+    "preference": "외계 지성이나 낯선 언어를 인간의 관념으로 섣불리 설명할 때 생기는 인식의 한계를 탐구한다.",
+    "saved": [
+      {
+        "edition": "BOOK|1969|어둠의 왼손",
+        "creator": "어슐러 K. 르 귄"
+      },
+      {
+        "edition": "FILM|2016|컨택트",
+        "creator": "드니 빌뇌브"
+      },
+      {
+        "edition": "FILM|1968|2001 스페이스 오디세이",
+        "creator": "스탠리 큐브릭"
+      },
+      {
+        "edition": "FILM|1979|스토커",
+        "creator": "안드레이 타르콥스키"
+      }
+    ],
+    "target": "ANIME|2006|파프리카",
+    "targetId": "fallback:anime:paprika",
+    "targetCreator": "콘 사토시",
+    "reason": "솔라리스의 바다는 잠든 이의 기억을 방 밖으로 꺼내고 파프리카는 잠든 이의 꿈 안으로 직접 걸어간다.",
+    "citations": []
+  },
+  {
+    "id": "88627a2947111a727f77",
+    "profileId": "AA-01-A",
+    "seed": "ANIME|1995|신세기 에반게리온",
+    "seedId": "catalog:anime:신세기에반게리온:1995",
+    "mode": "idea",
+    "preference": "몸과 기억, 인간성과 인공 존재의 경계가 무너질 때에도 스스로 선택할 권리를 묻는 작품을 선호한다.",
+    "saved": [
+      {
+        "edition": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+        "creator": "필립 K. 딕"
+      },
+      {
+        "edition": "FILM|1982|블레이드 러너",
+        "creator": "리들리 스콧"
+      },
+      {
+        "edition": "ANIME|1998|Serial Experiments Lain",
+        "creator": "나카무라 류타로"
+      },
+      {
+        "edition": "ANIME|1995|공각기동대",
+        "creator": "오시이 마모루"
+      }
+    ],
+    "target": "FILM|1968|2001 스페이스 오디세이",
+    "targetId": "fallback:film:2001",
+    "targetCreator": "스탠리 큐브릭",
+    "reason": "인류의 다음 모습을 결정하는 회의에 초대받지 못한 당사자는 목성으로 향하는 우주인과 에바에 올라탄 아이다.",
+    "citations": []
+  },
+  {
+    "id": "9626baba6af0b883eb61",
+    "profileId": "AA-05-C",
+    "seed": "BOOK|1961|솔라리스",
+    "seedId": "openlibrary:/works/OL109524W",
+    "mode": "idea",
+    "preference": "죄책감 때문에 과거를 통제하거나 잊으려 하지만 타인을 존중하는 일이 기억 소유보다 중요해지는 질문.",
+    "saved": [
+      {
+        "edition": "BOOK|1866|죄와 벌",
+        "creator": "표도르 도스토옙스키"
+      },
+      {
+        "edition": "FILM|2004|이터널 선샤인",
+        "creator": "미셸 공드리"
+      },
+      {
+        "edition": "FILM|1958|현기증",
+        "creator": "앨프리드 히치콕"
+      },
+      {
+        "edition": "FILM|2021|드라이브 마이 카",
+        "creator": "하마구치 류스케"
+      }
+    ],
+    "target": "FILM|1968|2001 스페이스 오디세이",
+    "targetId": "fallback:film:2001",
+    "targetCreator": "스탠리 큐브릭",
+    "reason": "솔라리스에선 바다가 낯익은 얼굴을 보내고 달에선 검은 돌이 신호를 보낸다. 어느 쪽도 인간의 질문에는 답하지 않는다.",
+    "citations": []
+  },
+  {
+    "id": "eb372520e052bcc3860b",
+    "profileId": "AA-03-C",
+    "seed": "FILM|2013|Her",
+    "seedId": "tmdb:movie:152601",
+    "mode": "mood",
+    "preference": "사라질 수 있는 기억과 약속, 사람을 사랑하는 비인간 존재의 처지가 불러오는 애틋함을 좋아한다.",
+    "saved": [
+      {
+        "edition": "BOOK|2021|클라라와 태양",
+        "creator": "가즈오 이시구로"
+      },
+      {
+        "edition": "BOOK|2005|나를 보내지 마",
+        "creator": "가즈오 이시구로"
+      },
+      {
+        "edition": "FILM|1982|블레이드 러너",
+        "creator": "리들리 스콧"
+      },
+      {
+        "edition": "GAME|2022|SIGNALIS",
+        "creator": "rose-engine"
+      }
+    ],
+    "target": "MANGA|2000|NANA",
+    "targetId": "catalog:manga:nana:series",
+    "targetCreator": "야자와 아이",
+    "reason": "시어도어는 귀에 바짝 붙어 있는 사만다와 손 한번 잡을 수 없다. 두 나나는 벽 하나를 사이에 두고도 상대가 떠날까 봐 가장 중요한 말을 아낀다.",
+    "citations": []
+  },
+  {
+    "id": "57cad987f81dd310697d",
+    "profileId": "AA-05-B",
+    "seed": "BOOK|1961|솔라리스",
+    "seedId": "openlibrary:/works/OL109524W",
+    "mode": "idea",
+    "preference": "생명으로 만들어진 존재를 도구로 다루는 사회에서 몸과 감정, 공감의 권리를 고민하는 이야기를 선호한다.",
+    "saved": [
+      {
+        "edition": "BOOK|2021|클라라와 태양",
+        "creator": "가즈오 이시구로"
+      },
+      {
+        "edition": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+        "creator": "필립 K. 딕"
+      },
+      {
+        "edition": "FILM|1982|블레이드 러너",
+        "creator": "리들리 스콧"
+      },
+      {
+        "edition": "MANGA|2003|플루토",
+        "creator": "우라사와 나오키"
+      }
+    ],
+    "target": "FILM|1968|2001 스페이스 오디세이",
+    "targetId": "fallback:film:2001",
+    "targetCreator": "스탠리 큐브릭",
+    "reason": "솔라리스에선 바다가 낯익은 얼굴을 보내고 달에선 검은 돌이 신호를 보낸다. 어느 쪽도 인간의 질문에는 답하지 않는다.",
+    "citations": []
+  },
+  {
+    "id": "26f868c03043eee5bdae",
+    "profileId": "AA-02-B",
+    "seed": "FILM|2019|기생충",
+    "seedId": "tmdb:movie:496243",
+    "mode": "story",
+    "preference": "가족이나 사랑을 지키려 한 선택이 도덕적 타협과 거짓말로 변해 뒤늦게 책임을 마주하는 서사.",
+    "saved": [
+      {
+        "edition": "FILM|1972|대부",
+        "creator": "프랜시스 포드 코폴라"
+      },
+      {
+        "edition": "FILM|2009|마더",
+        "creator": "봉준호"
+      },
+      {
+        "edition": "FILM|2016|아가씨",
+        "creator": "박찬욱"
+      },
+      {
+        "edition": "BOOK|1866|죄와 벌",
+        "creator": "표도르 도스토옙스키"
+      }
+    ],
+    "target": "BOOK|1868|작은 아씨들",
+    "targetId": "catalog:book:작은아씨들:series",
+    "targetCreator": "루이자 메이 올컷",
+    "reason": "가난한 집 아이들이 글로 돈을 벌기 시작한다. 조는 소설을 쓰고 기정은 오빠의 재학증명서를 만든다.",
+    "citations": []
+  },
+  {
+    "id": "b93bab8d05f0609e06b2",
+    "profileId": "AA-07-B",
+    "seed": "FILM|2018|어느 가족",
+    "seedId": "tmdb:movie:505192",
+    "mode": "deep",
+    "preference": "부족한 자원과 차별적 경제 구조 속 생존 전략이 친밀한 관계까지 흔드는 작품을 장르 넘어서 찾고 싶다.",
+    "saved": [
+      {
+        "edition": "BOOK|2017|파친코",
+        "creator": "이민진"
+      },
+      {
+        "edition": "FILM|2019|기생충",
+        "creator": "봉준호"
+      },
+      {
+        "edition": "FILM|2015|하이-라이즈",
+        "creator": "벤 웨틀리"
+      },
+      {
+        "edition": "TV|2021|오징어 게임",
+        "creator": "황동혁"
+      }
+    ],
+    "target": "BOOK|1989|남아 있는 나날",
+    "targetId": "catalog:book:남아있는나날:series",
+    "targetCreator": "가즈오 이시구로",
+    "reason": "노부요는 아이의 흉터를 보고 자기 팔의 흉터부터 내보인다. 켄턴 양은 스티븐스의 품에 안긴 책 한 권을 보려다 포옹만큼 가까워진다.",
+    "citations": []
+  },
+  {
+    "id": "ab488a97e6deee87a42a",
+    "profileId": "AA-03-B",
+    "seed": "FILM|2013|Her",
+    "seedId": "tmdb:movie:152601",
+    "mode": "mood",
+    "preference": "사람들이 함께 있어도 스스로를 가면 뒤에 숨기며, 혼자 남는 감정을 낮은 목소리와 일상에서 느끼게 하는 작품.",
+    "saved": [
+      {
+        "edition": "BOOK|1948|인간 실격",
+        "creator": "다자이 오사무"
+      },
+      {
+        "edition": "FILM|2016|문라이트",
+        "creator": "배리 젱킨스"
+      },
+      {
+        "edition": "FILM|2003|로스트 인 트랜슬레이션",
+        "creator": "소피아 코폴라"
+      },
+      {
+        "edition": "MANGA|2007|잘 자, 푼푼",
+        "creator": "아사노 이니오"
+      }
+    ],
+    "target": "BOOK|1950|고독한 군중",
+    "targetId": "catalog:book:고독한군중:series",
+    "targetCreator": "데이비드 리스먼",
+    "reason": "시어도어는 귀에 바짝 붙어 있는 사만다와 손 한번 잡을 수 없다. 남의 반응을 예민하게 읽는 사람들이 정작 곁에 있는 이에게 마음을 묻지 못한다.",
+    "citations": []
+  },
+  {
+    "id": "97f4f2cfe75f34010836",
+    "profileId": "AA-10-B",
+    "seed": "FILM|1968|2001 스페이스 오디세이",
+    "seedId": "tmdb:movie:62",
+    "mode": "visual",
+    "preference": "도시와 기계, 인공 생명체의 몸을 빛과 그림자, 건축과 전자적 이미지로 구성해 기술이 인간을 둘러싼 감각을 만드는 연출.",
+    "saved": [
+      {
+        "edition": "FILM|1982|블레이드 러너",
+        "creator": "리들리 스콧"
+      },
+      {
+        "edition": "ANIME|1995|공각기동대",
+        "creator": "오시이 마모루"
+      },
+      {
+        "edition": "ANIME|2003|텍스놀라이즈",
+        "creator": "하마사키 히로시"
+      },
+      {
+        "edition": "FILM|1999|매트릭스",
+        "creator": "라나 워쇼스키·릴리 워쇼스키"
+      }
+    ],
+    "target": "BOOK|1961|솔라리스",
+    "targetId": "catalog:book:솔라리스:series",
+    "targetCreator": "스타니스와프 렘",
+    "reason": "〈2001 스페이스 오디세이〉과 〈솔라리스〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": []
+  },
+  {
+    "id": "eef48fe1fadf09635eb9",
+    "profileId": "AA-03-A",
+    "seed": "FILM|2013|Her",
+    "seedId": "tmdb:movie:152601",
+    "mode": "mood",
+    "preference": "닿을 듯 멀어지는 사랑, 시간차와 부재가 남기는 감정을 대화의 침묵과 끝나지 않은 기다림으로 체험하는 작품.",
+    "saved": [
+      {
+        "edition": "FILM|2000|화양연화",
+        "creator": "왕가위"
+      },
+      {
+        "edition": "FILM|2019|타오르는 여인의 초상",
+        "creator": "셀린 시아마"
+      },
+      {
+        "edition": "FILM|2023|패스트 라이브즈",
+        "creator": "셀린 송"
+      },
+      {
+        "edition": "FILM|2004|이터널 선샤인",
+        "creator": "미셸 공드리"
+      }
+    ],
+    "target": "BOOK|1950|고독한 군중",
+    "targetId": "catalog:book:고독한군중:series",
+    "targetCreator": "데이비드 리스먼",
+    "reason": "〈Her〉과 〈고독한 군중〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": []
+  }
+]

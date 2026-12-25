@@ -1,0 +1,343 @@
+[
+  {
+    "row": 269,
+    "source": "FILM|1984|아마데우스",
+    "sourceId": "tmdb:movie:279",
+    "oldTarget": "BOOK|1942|이방인",
+    "oldTargetId": "catalog:book:이방인:series",
+    "target": "FILM|2019|작은 아씨들",
+    "targetId": "tmdb:movie:331482",
+    "visualA": {
+      "text": "프라하 틸 극장 천장에 샹들리에 11개를 매달아 실제 촛불을 켜고, 250W 랜턴으로 부족한 빛만 보탠다.",
+      "url": "https://theasc.com/news/miroslav-ondricek-asc-ack-1934-2015/",
+      "label": "ASC · 미로슬라프 온드리체크의 촬영 회고",
+      "anchor": "틸 극장 단락: 샹들리에마다 초 40~60개. 다음 단락: 250W 보조 랜턴."
+    },
+    "visualB": {
+      "text": "어두운 실내를 가능한 한 실제 불꽃으로 밝히되, 부족할 때는 따뜻한 LED를 깜빡이게 하고 필라이트를 부드럽게 더했다.",
+      "url": "https://www.kodak.com/en/motion/blog-post/greta-gerwig-little-women/",
+      "label": "Kodak · 촬영감독 요리크 르소 인터뷰",
+      "anchor": "조명 문단 69–70: 실제 불꽃, 조절 가능한 2000K 전구, 부드러운 보조광."
+    },
+    "bridge": "무대의 샹들리에든 자매들의 밤 실내든, 불꽃이 화면의 광원으로 보이게 둔다. 전자는 랜턴으로 노출을 받치고 후자는 LED로 불의 흔들림까지 보탠다.",
+    "sourceIdentity": {
+      "url": "https://theasc.com/news/miroslav-ondricek-asc-ack-1934-2015/",
+      "claim": "밀로시 포르만, 1984년 영화, 촬영 온드리체크."
+    },
+    "targetIdentity": {
+      "url": "https://www.kodak.com/en/motion/blog-post/greta-gerwig-little-women/",
+      "claim": "그레타 거윅의 2019년 극영화."
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 270,
+    "source": "FILM|1984|아마데우스",
+    "sourceId": "tmdb:movie:279",
+    "oldTarget": "FILM|2019|타오르는 여인의 초상",
+    "oldTargetId": "catalog:film:타오르는여인의초상:2019",
+    "target": "FILM|1968|2001 스페이스 오디세이",
+    "targetId": "tmdb:movie:62",
+    "visualA": {
+      "text": "극장의 빛을 화면 밖에서만 쏘지 않고, 건물 안에 촛불 샹들리에 11개를 매달아 객석이 실제 광원을 품도록 했다.",
+      "url": "https://theasc.com/news/miroslav-ondricek-asc-ack-1934-2015/",
+      "label": "ASC · 온드리체크의 1985년 촬영 인터뷰 회고",
+      "anchor": "틸 극장 천장 구조물, 11개 샹들리에, 250W 랜턴의 보조."
+    },
+    "visualB": {
+      "text": "회전하는 원심실 안에서 배우를 비추는 광원은 세트 벽을 따라 설치한 띠 모양 조명이었다.",
+      "url": "https://theasc.com/article/filming-2001-a-space-odyssey/",
+      "label": "American Cinematographer · 제작 당시 촬영기",
+      "anchor": "원심실: All of the lighting ... strip lights along the walls."
+    },
+    "bridge": "두 공간의 조명은 장식인 동시에 실제 촬영 장비다. 극장의 샹들리에는 불빛을 위에서 흩뿌리고, 우주선의 띠 조명은 회전하는 벽을 따라 인물 곁에 붙어 돈다.",
+    "sourceIdentity": {
+      "url": "https://theasc.com/news/miroslav-ondricek-asc-ack-1934-2015/",
+      "claim": "밀로시 포르만, 1984년 영화."
+    },
+    "targetIdentity": {
+      "url": "https://theasc.com/article/filming-2001-a-space-odyssey/",
+      "claim": "스탠리 큐브릭의 1968년 영화 및 원심 세트 제작 기록."
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 761,
+    "source": "MANGA|1985|시티헌터",
+    "sourceId": "catalog:undefined",
+    "oldTarget": "FILM|2000|화양연화",
+    "oldTargetId": "fallback:film:in-the-mood",
+    "target": "BOOK|1925|위대한 개츠비",
+    "targetId": "catalog:book:위대한개츠비:series",
+    "visualA": {
+      "text": "첫 화 컬러 내지에서 여성의 어두운 머리와 몸 위로 야간 빌딩의 밝은 창문 격자가 겹쳐 들어온다.",
+      "url": "https://catalog.coamix.co.jp/static/86df2422cd8805d84da5f0a999cc65fa/j_R0006_001_p002.jpg",
+      "label": "코아믹스 · 1화 공개 원고",
+      "anchor": "j_R0006_001_p002: 상단의 머리와 하단 옷에 겹친 창문."
+    },
+    "visualB": {
+      "text": "1925년 스크리브너 초판 재킷은 푸른 밤의 불빛 위에 여성의 눈과 입만을 크게 띄운다.",
+      "url": "https://static-prod.lib.princeton.edu/scsites/portfolio/fs2/00gatsby.htm",
+      "label": "프린스턴대 · 초판 재킷 원본",
+      "anchor": "F. Scott Fitzgerald Series II, Z-GA-GEN-9, Francis Cugat."
+    },
+    "bridge": "얼굴 뒤에 도시를 그리는 대신 얼굴과 도시를 한 그림으로 합친다. 호조는 창문 격자를 인물 안까지 밀어 넣고, 쿠가트는 얼굴 윤곽을 지워 눈과 입이 밤하늘에 뜨게 한다.",
+    "sourceIdentity": {
+      "url": "https://catalog.coamix.co.jp/cityhunter/",
+      "claim": "1985년 주간소년점프 만화, 호조 쓰카사. 출판사가 1화 본문과 연재 당시 컬러 복원을 명시."
+    },
+    "targetIdentity": {
+      "url": "https://static-prod.lib.princeton.edu/scsites/portfolio/fs2/00gatsby.htm",
+      "claim": "F. 스콧 피츠제럴드, 1925 Scribner 초판/프랜시스 쿠가트 재킷."
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 762,
+    "source": "MANGA|1985|시티헌터",
+    "sourceId": "catalog:undefined",
+    "oldTarget": "ANIME|1985|천사의 알",
+    "oldTargetId": "fallback:anime:angels-egg",
+    "target": "MANGA|2007|잘 자, 푼푼",
+    "targetId": "anilist:34632",
+    "visualA": {
+      "text": "전화 통화 장면에서 콧날과 턱을 세밀히 그린 얼굴을, 눈과 입이 뭉개질 만큼 과장한 바로 아래 칸의 얼굴과 맞댄다.",
+      "url": "https://catalog.coamix.co.jp/static/e0e01cd54e3235af423091fa189f05ba/j_R0006_001_p007.jpg",
+      "label": "코아믹스 · 1화 공개 원고",
+      "anchor": "j_R0006_001_p007: 왼쪽 세로열 전화 통화, 마지막 찡그림."
+    },
+    "visualB": {
+      "text": "아사노는 추적한 사진을 바탕으로 배경을 만들면서, 푼푼의 얼굴은 새 형태에서 단순한 사면체까지 바꾼다.",
+      "url": "https://mangabrog.wordpress.com/2014/07/06/inio-asano-interview-reality-is-tough-so-read-this-manga-about-cute-girls-and-feel-better/",
+      "label": "아사노 이니오 인터뷰 · 원작자의 제작 설명",
+      "anchor": "도입부: tetrahedron 및 Punpun character design; 후반부: photo for tracing."
+    },
+    "bridge": "사람만 주변과 다른 그림법으로 그릴 때 표정이 먼저 눈에 걸린다. 호조는 통화 한 번 안에서 얼굴을 일그러뜨리고, 아사노는 풍경의 밀도는 둔 채 주인공의 형체 자체를 줄인다.",
+    "sourceIdentity": {
+      "url": "https://catalog.coamix.co.jp/cityhunter/",
+      "claim": "호조 쓰카사, 1985년 연재 원작 1화."
+    },
+    "targetIdentity": {
+      "url": "https://mangabrog.wordpress.com/2014/07/06/inio-asano-interview-reality-is-tough-so-read-this-manga-about-cute-girls-and-feel-better/",
+      "claim": "아사노 이니오, 원작 만화 푼푼 제작 인터뷰."
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 763,
+    "source": "MANGA|1985|시티헌터",
+    "sourceId": "catalog:undefined",
+    "oldTarget": "ANIME|2014|기생수",
+    "oldTargetId": "tmdb:tv:61459",
+    "target": "FILM|2000|메멘토",
+    "targetId": "tmdb:movie:77",
+    "visualA": {
+      "text": "역 앞 원경에서 작은 게시판을 따로 잡고, 다음 페이지에서 칠판의 ‘XYZ’를 칸 하나가 차지하도록 확대한다.",
+      "url": "https://catalog.coamix.co.jp/static/fddb2e41486c314af0c189d3a6dced32/j_R0006_001_p006.jpg",
+      "label": "코아믹스 · 1화 실제 원고",
+      "anchor": "j_R0006_001_p005의 하단 역 앞·게시판 → p006 상단 칠판과 세로 XYZ."
+    },
+    "visualB": {
+      "text": "테디의 폴라로이드를 클로즈업해 사진에 적힌 지시를 인물과 함께 관객도 직접 읽게 한다.",
+      "url": "https://www.sellingyourscreenplay.com/wp-content/uploads/screenplay/scripts/Memento.pdf#page=8",
+      "label": "크리스토퍼 놀런 · 촬영대본",
+      "anchor": "초반 모텔 시퀀스의 Close on the Polaroid of Teddy. 완성본의 동일 소품과 지시는 AFI Catalog, Film 53928."
+    },
+    "bridge": "수사 단서를 대사로 풀기 전에 읽을 수 있는 크기로 화면을 내준다. 한쪽은 공공 게시판의 세 글자, 다른 쪽은 개인 사진에 갈겨쓴 지시다.",
+    "sourceIdentity": {
+      "url": "https://catalog.coamix.co.jp/cityhunter/",
+      "claim": "호조 쓰카사, 1985년 연재 원작 1화."
+    },
+    "targetIdentity": {
+      "url": "https://catalog.afi.com/Film/53928-MEMENTO",
+      "claim": "크리스토퍼 놀런 각본·감독의 메멘토. 2000년 영화제로 공개, 미국 극장 개봉 2001."
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 629,
+    "source": "ANIME|2011|Persona 4 the Animation",
+    "sourceId": "anilist:10588",
+    "oldTarget": "FILM|2001|멀홀랜드 드라이브",
+    "oldTargetId": "catalog:film:멀홀랜드드라이브:2001",
+    "target": "FILM|2019|기생충",
+    "targetId": "tmdb:movie:496243",
+    "visualA": {
+      "text": "손에 쥔 갈색 액자를 가까이 보여준다. 액자 안 가족의 머리와 식탁은 단순한 색 덩어리여서 섬세하게 그린 바깥 손가락과 바로 구별된다.",
+      "url": "https://www.p4a.jp/story/img/story1804.jpg",
+      "label": "애니 제작위 · 제18화 공개 스틸",
+      "anchor": "18화 사진 04: 나무 액자, 두 손, 어린이 그림 형식의 식탁."
+    },
+    "visualB": {
+      "text": "다송이 그린 것으로 등장하는 그림은 작가 지비지가 별도로 그린 소품이다. 관객은 거친 선으로 뒤틀린 얼굴을 아이 시선으로 먼저 읽는다.",
+      "url": "https://www.yna.co.kr/view/AKR20230409018100075",
+      "label": "그림을 그린 지비지 인터뷰 및 실제 작품 사진",
+      "anchor": "영화 속 다송 그림이라는 작가 증언·기사 상단 소품 사진."
+    },
+    "bridge": "아이의 시점을 보여주려고 아이 눈높이로 카메라를 내리지 않는다. 액자 속 선으로 옮긴다. 한쪽에선 식탁에 둘러앉은 가족이, 다른 쪽에선 낯선 얼굴이 평소 화면과 다른 필치로 남는다.",
+    "sourceIdentity": {
+      "url": "https://www.p4a.jp/story/index.html",
+      "claim": "키시 세이지 감독의 2011년 일본 TV판 제18화. 게임과 Golden 제외."
+    },
+    "targetIdentity": {
+      "url": "https://www.yna.co.kr/view/AKR20230409018100075",
+      "claim": "봉준호의 2019년 영화 기생충. 연합뉴스가 영화 속 소품을 그린 작가에게 직접 확인."
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 630,
+    "source": "ANIME|2011|Persona 4 the Animation",
+    "sourceId": "anilist:10588",
+    "oldTarget": "BOOK|1967|백년의 고독",
+    "oldTargetId": "catalog:book:백년의고독:series",
+    "target": "FILM|2019|작은 아씨들",
+    "targetId": "tmdb:movie:331482",
+    "visualA": {
+      "text": "놀이터 스틸에서 미끄럼틀과 그네는 옅은 갈색으로 바래고 화면 네 귀퉁이는 검어진다. 같은 회차 다른 스틸과 달리 오래된 사진의 가장자리가 생긴다.",
+      "url": "https://www.p4a.jp/story/img/story1803.jpg",
+      "label": "애니 제작위 · 제18화 공개 스틸",
+      "anchor": "제18화 03: 빈 놀이터 주변의 검은 비네트와 세피아 톤."
+    },
+    "visualB": {
+      "text": "어렸을 때 장면에서 르소는 네거티브에 약한 빛을 더해 검은 부분의 디테일을 살리고 대비와 색을 파스텔처럼 누그러뜨렸다.",
+      "url": "https://www.kodak.com/en/motion/blog-post/greta-gerwig-little-women/",
+      "label": "Kodak · 촬영감독 요릭 르소 인터뷰",
+      "anchor": "Earlier time periods, flashing the negative; ARRI Varicon, 1/2 CTB."
+    },
+    "bridge": "두 화면 모두 지나간 시간을 설명 대신 명암의 차이로 가른다. 놀이터는 인화지처럼 가장자리가 어두워지고, 마치 자매의 과거는 반대로 어두운 곳까지 옅어져 기억의 질감이 난다.",
+    "sourceIdentity": {
+      "url": "https://www.p4a.jp/story/index.html",
+      "claim": "키시 세이지 감독의 2011년 일본 TV판 제18화. 게임과 Golden 제외."
+    },
+    "targetIdentity": {
+      "url": "https://www.kodak.com/en/motion/blog-post/greta-gerwig-little-women/",
+      "claim": "그레타 거윅 감독 2019년 실사 영화. 1994년판·TV판 아님."
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 35,
+    "source": "BOOK|2017|파친코",
+    "sourceId": "openlibrary:/works/OL17762217W",
+    "oldTarget": "BOOK|1967|백년의 고독",
+    "oldTargetId": "catalog:book:백년의고독:series",
+    "target": "FILM|1958|현기증",
+    "targetId": "tmdb:movie:426",
+    "visualA": {
+      "text": "2017 미국판 앞표지에서 서명은 위쪽의 빈 여백에 놓인다. 아래로 내려오면 파친코 기계 핀과 둥근 부품들이 한가운데 나비를 에워싼다. 본문 삽화가 아닌 표지다.",
+      "url": "https://www.nationalbook.org/wp-content/uploads/2018/01/fic-lee-pachinko.jpg",
+      "label": "미국도서재단 · 2017 미국판 표지 도판",
+      "anchor": "Grand Central Publishing, 2017, 파친코 기계 그림의 나비 중심."
+    },
+    "visualB": {
+      "text": "솔 배스의 1958년 포스터는 글자를 위쪽에 두고, 가운데에 겹겹의 흰 나선과 그 속에 떨어지는 인물 형상을 포갠다.",
+      "url": "https://www.smb.museum/fileadmin/website/Presse/Pressematerial/2023/11/Ausstellungstexte_zu_GROSSES_KINO.pdf#page=83",
+      "label": "베를린 국립박물관 · 오리지널 영화 포스터 전시",
+      "anchor": "GROSSES KINO 전시 안내, Vertigo (1958), Saul Bass."
+    },
+    "bridge": "두 표지 그래픽의 한가운데를 먼저 짚어 보자. 파친코의 핀은 나비를 둘러싸 과녁을 만들고, 현기증 포스터의 선은 떨어지는 사람 쪽으로 눈을 끌고 간다. 소설 속 사건과 영화 촬영을 견주는 것이 아니다.",
+    "sourceIdentity": {
+      "url": "https://www.nationalbook.org/books/pachinko/",
+      "claim": "이민진 영문소설 2017 Grand Central 판본. TV 각색·한국어 재킷 제외."
+    },
+    "targetIdentity": {
+      "url": "https://www.smb.museum/fileadmin/website/Presse/Pressematerial/2023/11/Ausstellungstexte_zu_GROSSES_KINO.pdf#page=83",
+      "claim": "히치콕 1958 영화의 솔 배스 포스터, 2014 한국 동명 영화 제외."
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 231,
+    "source": "MANGA|2001|강철의 연금술사",
+    "sourceId": "anilist:30025",
+    "oldTarget": "ANIME|2014|기생수",
+    "oldTargetId": "tmdb:tv:61459",
+    "target": "ANIME|1984|바람계곡의 나우시카",
+    "targetId": "catalog:anime:바람계곡의나우시카:1984",
+    "visualA": {
+      "text": "원작 제1화 컬러 면에서 웅크린 에드워드 바로 뒤로 갑옷 알폰스의 큰 머리와 어깨를 겹친다. 나란히 세워 키를 재지 않아도 두 형제의 몸집 차이가 읽힌다.",
+      "url": "https://magazine.jp.square-enix.com/gangan/tcym/hagaren_01/img/002.jpg",
+      "label": "스퀘어에닉스 · 아라카와 원작 1화",
+      "anchor": "二人の錬金術師 공개 뷰어 두 번째 펼침: 오른쪽 앞 에드, 뒤 큰 갑옷."
+    },
+    "visualB": {
+      "text": "거대한 왕충의 앞머리와 눈 무리가 화면을 거의 덮고 작은 인물이 왼쪽 아래에 겹친다. 나란히 선 전신샷이 아닌 겹친 윤곽으로 크기를 잰다.",
+      "url": "https://www.ghibli.jp/gallery/nausicaa009.jpg",
+      "label": "스튜디오 지브리 · 1984 작품 제공 스틸",
+      "anchor": "nausicaa009: 왕충의 눈과 왼쪽 아래 인물."
+    },
+    "bridge": "둘이 똑같은 평면에 섰을 때보다, 작은 윤곽이 큰 윤곽을 가릴 때 덩치가 선명해진다. 갑옷 앞에는 웅크린 형이, 왕충 앞에는 화면 구석의 사람이 그 눈금이다.",
+    "sourceIdentity": {
+      "url": "https://magazine.jp.square-enix.com/gangan/tcym/hagaren_01/",
+      "claim": "아라카와 히로무의 2001년 연재 만화 원작 제1화. TV 애니판 아닌 공개 원고."
+    },
+    "targetIdentity": {
+      "url": "https://www.ghibli.jp/works/nausicaa/",
+      "claim": "1984년 미야자키 하야오 극장 애니메이션. 만화판 제외."
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 620,
+    "source": "ANIME|2018|슈타인즈 게이트 제로",
+    "sourceId": "tmdb:tv:78102",
+    "oldTarget": "FILM|2001|멀홀랜드 드라이브",
+    "oldTargetId": "catalog:film:멀홀랜드드라이브:2001",
+    "target": "FILM|2017|블레이드 러너 2049",
+    "targetId": "tmdb:movie:335984",
+    "visualA": {
+      "text": "철망 맞은편의 인물을 어둡게 남기고 머리 옆의 역광만 노랗게 번지게 그린다. 얼굴의 눈코보다 철망과 머리의 외곽이 먼저 보인다.",
+      "url": "https://steinsgate0-anime.com/wp-content/uploads/2018/04/img_story03_01.png",
+      "label": "슈타인즈 게이트 제로 공식 · 제3화 현장 스틸",
+      "anchor": "img_story03_01.png 위쪽: 철망 너머 노란 광원과 인물 측면."
+    },
+    "visualB": {
+      "text": "K가 라스베이거스 카지노로 가는 바깥 장면에서 디킨스는 하늘의 노란 하이라이트와 렌즈 앞 분홍·주황 필터로 인물 주변 공기를 물들였다.",
+      "url": "https://theasc.com/article/uncanny-valley-blade-runner-2049/",
+      "label": "ASC · 로저 디킨스 촬영 인터뷰 및 장면 사진",
+      "anchor": "Vegas exterior: K approaching casino; green-gelled Maxi-Brutes, Moroccan Pink/Orange filter pack."
+    },
+    "bridge": "얼굴을 밝히기보다 그 뒤 공기를 먼저 밝힌다. 애니의 작은 철망 안에서는 노란 빛이 머리 윤곽을 남기고, 카지노 바깥에서는 필터로 물든 하늘이 화면 속 사람을 작고 어둡게 남긴다.",
+    "sourceIdentity": {
+      "url": "https://steinsgate0-anime.com/",
+      "claim": "카와무라 켄이치 감독 2018 TV 작품 3화. 2011 전작 제외."
+    },
+    "targetIdentity": {
+      "url": "https://theasc.com/article/uncanny-valley-blade-runner-2049/",
+      "claim": "드니 빌뇌브 감독·디킨스 촬영 2017 속편. 1982 원작 제외."
+    },
+    "status": "source-checked"
+  },
+  {
+    "row": 455,
+    "source": "MANGA|2011|치하야후루",
+    "sourceId": "googlebooks:oMIDqAAACAAJ",
+    "oldTarget": "FILM|2014|위플래쉬",
+    "oldTargetId": "tmdb:movie:244786",
+    "target": "FILM|2000|화양연화",
+    "targetId": "fallback:film:in-the-mood",
+    "visualA": {
+      "text": "한국판 12권 표지에서 고개를 숙인 인물의 붉은 기모노는 뒤의 붉은 꽃과 같은 면을 이룬다. 검은 여백에선 얼굴과 흰 세로 서명이 더 또렷해진다.",
+      "url": "https://image.aladin.co.kr/product/1423/30/cover500/8925870568_1.jpg",
+      "label": "학산문화사 한국판 표지 도판 · 알라딘",
+      "anchor": "2011.12.12, ISBN 9788925870564. 화면 왼쪽부터 인물 옆까지 번진 붉은 꽃무늬."
+    },
+    "visualB": {
+      "text": "영화 초반 수리전의 치파오 무늬는 사무실과 아파트의 벽지에 섞여 보인다. 의상이 인물을 배경에서 떼어내지 않고 도리어 공간에 묶는 식이다.",
+      "url": "https://stories.sydneyoperahouse.com/stage-direction-in-the-mood-for-love/",
+      "label": "시드니 오페라하우스 · 영화 촬영/미술과 무대판 비교",
+      "anchor": "영화 원작 설명에 명시한 “Chan’s clothing at first blends into the surrounding office and apartment wallpaper”. 무대판 의상 설명과 분리."
+    },
+    "bridge": "인물을 돋보이게 하려고 옷을 배경과 다른 색으로 칠하는 대신 둘을 붙인다. 표지의 기모노는 꽃 속에, 영화 속 치파오는 벽지 속에 스며들어 얼굴이 먼저 떠오른다.",
+    "sourceIdentity": {
+      "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=14233046",
+      "claim": "스에츠구 유키 지음, 학산문화사 한국어판 치하야후루 12, ISBN 9788925870564. Google Books oMIDqAAACAAJ 동일 ISBN."
+    },
+    "targetIdentity": {
+      "url": "https://bfidatadigipres.github.io/re-releases/2025/06/27/in-the-mood-for-love/",
+      "claim": "왕가위 감독 2000 영화판. 미술/의상 장숙평. 시드니 무대판 아님."
+    },
+    "status": "source-checked"
+  }
+]

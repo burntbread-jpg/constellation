@@ -1,0 +1,191 @@
+{
+  "baseCommit": "f860dcc7d45cc7eb49a223fb07f562c956683fda",
+  "disposition": "REJECT_BROAD_AND_NO_EFFECT_NARROW_RETAIN_Z_RUNTIME",
+  "profileCount": 30,
+  "matchedDecksEachReplay": 360,
+  "savedTitlesPerProfile": 4,
+  "uniqueBlind": 71,
+  "auditCounts": {
+    "focus-first": {
+      "neutral": {
+        "n": 30,
+        "connectionGrade": {
+          "partial": 17,
+          "unverified": 4,
+          "fail": 4,
+          "strict": 5
+        },
+        "tasteGrade": {
+          "strict": 6,
+          "fail": 12,
+          "partial": 11,
+          "unverified": 1
+        },
+        "jointGrade": {
+          "partial": 14,
+          "fail": 14,
+          "strict": 2
+        }
+      },
+      "baseline-liked": {
+        "n": 30,
+        "connectionGrade": {
+          "partial": 19,
+          "unverified": 2,
+          "fail": 6,
+          "strict": 3
+        },
+        "tasteGrade": {
+          "strict": 5,
+          "fail": 10,
+          "partial": 15
+        },
+        "jointGrade": {
+          "partial": 15,
+          "fail": 14,
+          "unverified": 1
+        }
+      },
+      "candidate-liked": {
+        "n": 30,
+        "connectionGrade": {
+          "partial": 18,
+          "unverified": 2,
+          "strict": 4,
+          "fail": 6
+        },
+        "tasteGrade": {
+          "strict": 6,
+          "fail": 10,
+          "partial": 14
+        },
+        "jointGrade": {
+          "partial": 14,
+          "fail": 14,
+          "unverified": 1,
+          "strict": 1
+        }
+      }
+    },
+    "changed-first": {
+      "baseline-liked": {
+        "n": 8,
+        "connectionGrade": {
+          "partial": 7,
+          "strict": 1
+        },
+        "tasteGrade": {
+          "strict": 1,
+          "partial": 5,
+          "fail": 2
+        },
+        "jointGrade": {
+          "fail": 4,
+          "partial": 4
+        }
+      },
+      "candidate-liked": {
+        "n": 8,
+        "connectionGrade": {
+          "strict": 8
+        },
+        "tasteGrade": {
+          "partial": 5,
+          "strict": 2,
+          "fail": 1
+        },
+        "jointGrade": {
+          "fail": 3,
+          "strict": 2,
+          "partial": 3
+        }
+      }
+    },
+    "changed-membership": {
+      "baseline-liked": {
+        "n": 12,
+        "connectionGrade": {
+          "partial": 8,
+          "unverified": 2,
+          "strict": 1,
+          "fail": 1
+        },
+        "tasteGrade": {
+          "fail": 6,
+          "partial": 5,
+          "strict": 1
+        },
+        "jointGrade": {
+          "fail": 7,
+          "unverified": 2,
+          "partial": 3
+        }
+      },
+      "candidate-liked": {
+        "n": 12,
+        "connectionGrade": {
+          "strict": 10,
+          "fail": 1,
+          "partial": 1
+        },
+        "tasteGrade": {
+          "partial": 8,
+          "strict": 3,
+          "fail": 1
+        },
+        "jointGrade": {
+          "fail": 4,
+          "strict": 3,
+          "partial": 5
+        }
+      }
+    }
+  },
+  "metrics": {
+    "neutral": {
+      "n": 180,
+      "orderChanged": 0,
+      "setChanged": 0,
+      "firstChanged": 0,
+      "payloadUnchanged": 180,
+      "ZsourceChecked": 8,
+      "AAsourceChecked": 8,
+      "ZfirstChecked": 6,
+      "AAfirstChecked": 6
+    },
+    "liked": {
+      "n": 180,
+      "orderChanged": 12,
+      "setChanged": 11,
+      "firstChanged": 8,
+      "payloadUnchanged": 168,
+      "ZsourceChecked": 8,
+      "AAsourceChecked": 18,
+      "ZfirstChecked": 4,
+      "AAfirstChecked": 12
+    }
+  },
+  "baselineLikeVsNeutralOrderChanged": 127,
+  "profileFocusLikeVsNeutralOrderChanged": 21,
+  "defaultDecksIdenticalBroad": 3336,
+  "previewDecksIdenticalBroad": 3336,
+  "narrowVsBaselineExactPayloads": 360,
+  "broadWarmColdRowsIdentical": 360,
+  "broadWarmCache": {
+    "pairs": 150,
+    "savedHiddenVeto": 4
+  },
+  "unitsBroad": 266,
+  "files": {
+    "plan": "4950971a7fe69b5f68830de267e0b87c1fc9580ddb8ce2381d5ce3f17b6b976c",
+    "broadPatch": "29585511bba7a605dad7d60abb764eb79c46f269cf4e56894e4d9ab07fffe543",
+    "narrowPatch": "164ba50e42fb4cad203c4480cfe69169b6bf0bb737d1def3e6b1d9889cb3a2ac"
+  },
+  "actualSearchReplay": {
+    "n": 360,
+    "exactMatchedSourceEditions": 10,
+    "sourceIDAliasesDifferent": 7,
+    "likedVsNeutralOrderChanged": 127,
+    "focusOrderChanged": 21
+  }
+}

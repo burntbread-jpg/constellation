@@ -1,0 +1,430 @@
+[
+  {
+    "id": "f72e06ed7934b728e149",
+    "source": "BOOK|1985|시녀 이야기",
+    "sourceId": "catalog:book:시녀이야기:series",
+    "sourceCreator": "마거릿 애트우드",
+    "mode": "idea",
+    "slot": 1,
+    "target": "BOOK|2005|나를 보내지 마",
+    "targetId": "fallback:book:never-let-me-go",
+    "targetCreator": "가즈오 이시구로",
+    "reason": "《나를 보내지 마》에서 캐시와 토미는 장기 기증을 미룰 수 있는지 마담과 미스 에밀리에게 묻지만 연기는 허락되지 않는다. 《시녀 이야기》의 오프레드는 출산율 회복을 이유로 강제된 생식의 역할을 거부하면 처형된다. 질병을 치료하거나 인구를 유지한다는 사회의 명분이 개인에게 자신의 몸과 남은 시간을 결정할 권리까지 빼앗을 수 있는지 묻게 하는 두 소설이다.",
+    "citations": [
+      {
+        "edition": "BOOK|2005|나를 보내지 마",
+        "source": "https://www.penguinrandomhouse.com/books/85609/never-let-me-go-by-kazuo-ishiguro/readers-guide/",
+        "label": "Penguin Random House 원작 소설 독서 가이드",
+        "facet": "idea",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1985|시녀 이야기",
+        "source": "https://www.penguin.co.uk/books/354755/the-handmaids-tale-by-atwood-margaret/9780099511663",
+        "label": "Penguin 원작 소설 소개",
+        "facet": "idea",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "16511a6db57ef81f4a01",
+    "source": "ANIME|1997|모노노케 히메",
+    "sourceId": "anilist:164",
+    "sourceCreator": "미야자키 하야오",
+    "mode": "mood",
+    "slot": 1,
+    "target": "BOOK|1952|노인과 바다",
+    "targetId": "catalog:book:노인과바다:series",
+    "targetCreator": "어니스트 헤밍웨이",
+    "reason": "노인은 사랑하는 청새치를 죽여야 먹고살고 아시타카는 숲을 베어 살아가는 마을까지 지키려 한다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "14b3017598209d7e6f77",
+    "source": "FILM|1997|가타카",
+    "sourceId": "catalog:film:가타카:1997",
+    "sourceCreator": "앤드루 니콜",
+    "mode": "deep",
+    "slot": 1,
+    "target": "BOOK|1949|1984",
+    "targetId": "catalog:book:1984:series",
+    "targetCreator": "조지 오웰",
+    "reason": "윈스턴은 감시 화면 앞에서 표정을 관리하고 빈센트는 출근 전에 피부 조각까지 치운다. 들켜서는 안 되는 건 평범한 자기 모습이다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "e1457c47984b5a950092",
+    "source": "BOOK|2023|프로덕트",
+    "sourceId": "googlebooks:WEXnEAAAQBAJ",
+    "sourceCreator": "홍석희",
+    "mode": "deep",
+    "slot": 1,
+    "target": "ANIME|1984|바람계곡의 나우시카",
+    "targetId": "catalog:anime:바람계곡의나우시카:1984",
+    "targetCreator": "미야자키 하야오",
+    "reason": "설계자가 예상하지 못한 손에 제품이 닿은 뒤에야 다시 그려야 할 부분이 보인다. 나우시카가 몸을 살짝 기울이는 방향으로 메베 아래 보이지 않던 바람길이 그려진다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "b3905ee68c84f0578119",
+    "source": "FILM|1997|가타카",
+    "sourceId": "catalog:film:가타카:1997",
+    "sourceCreator": "앤드루 니콜",
+    "mode": "deep",
+    "slot": 1,
+    "target": "ANIME|1988|건버스터",
+    "targetId": "fallback:anime:gunbuster",
+    "targetCreator": "안노 히데아키",
+    "reason": "빈센트는 출생 때 미리 인쇄된 인생을 거슬러 남의 이름으로 우주에 지원한다. 건버스터의 두 기체가 합쳐지려면 선배가 먼저 후배에게 약한 모습을 보여야 한다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "e944249d9622df29e445",
+    "source": "MANGA|2005|요츠바랑",
+    "sourceId": null,
+    "sourceCreator": "아즈마키요히코",
+    "mode": "deep",
+    "slot": 1,
+    "target": null,
+    "targetId": null,
+    "targetCreator": null,
+    "reason": null,
+    "citations": [],
+    "entry": "exact search result unavailable or ambiguous"
+  },
+  {
+    "id": "87bbc2dd299410887c9a",
+    "source": "MANGA|1999|플라네테스",
+    "sourceId": "catalog:manga:플라네테스:series",
+    "sourceCreator": "유키무라 마코토",
+    "mode": "story",
+    "slot": 1,
+    "target": "BOOK|1847|제인 에어",
+    "targetId": "catalog:book:제인에어:series",
+    "targetCreator": "샬럿 브론테",
+    "reason": "〈플라네테스〉과 〈제인 에어〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "0c3942a0080ed21b5f64",
+    "source": "MANGA|2011|은수저",
+    "sourceId": "catalog:manga:은수저:series",
+    "sourceCreator": "아라카와 히로무",
+    "mode": "idea",
+    "slot": 1,
+    "target": "FILM|2007|라따뚜이",
+    "targetId": "tmdb:movie:2062",
+    "targetCreator": "브래드 버드",
+    "reason": "《은수저》에서 하치켄은 농업학교를 쉽게 보았지만 축사 청소와 가축 돌봄 같은 노동을 직접 하며 자신의 능력을 새로 평가한다. 《라따뚜이》에서는 레미의 예민한 후각을 가족은 음식의 위험을 탐지하는 데 사용하지만 레미는 그것을 요리에 쓰고 싶어 한다. 자신이 잘하는 능력의 가치가 기존 평가 방식이나 집단에서 부여한 역할을 넘어 어떻게 달라지는지 묻는다.",
+    "citations": [
+      {
+        "edition": "MANGA|2011|은수저",
+        "source": "https://yenpress.com/titles/9780316416191-silver-spoon-vol-1",
+        "label": "Yen Press 원작 만화 출판사 안내",
+        "facet": "idea",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2007|라따뚜이",
+        "source": "https://www.pixar.com/ratatouille",
+        "label": "Pixar Animation Studios · 제작진 인물/세계 자료",
+        "facet": "idea",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "66fbfe5bcf3c7f40611e",
+    "source": "MANGA|2011|은수저",
+    "sourceId": "catalog:manga:은수저:series",
+    "sourceCreator": "아라카와 히로무",
+    "mode": "idea",
+    "slot": 1,
+    "target": "GAME|2022|SIGNALIS",
+    "targetId": "static:game:SIGNALIS",
+    "targetCreator": "rose-engine",
+    "reason": "〈은수저〉과 〈SIGNALIS〉 사이의 가치와 질문은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "251cfa2d21a61b7778d7",
+    "source": "BOOK|2025|애니메이션 속 AI",
+    "sourceId": "googlebooks:XuBbEQAAQBAJ",
+    "sourceCreator": "우지환",
+    "mode": "discovery",
+    "slot": 1,
+    "target": "ANIME|2023|플루토",
+    "targetId": "catalog:anime:플루토:2023",
+    "targetCreator": "카와구치 토시오",
+    "reason": "화면 속 기계가 사람을 걱정하기 시작하자 관객은 기계의 안부를 걱정한다. 게지히트는 범인의 동기를 추적하다 자기 안에도 낯선 슬픔이 있음을 감지한다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "23696cff9914fe15ce3d",
+    "source": "ANIME|2021|오드 택시",
+    "sourceId": "tmdb:tv:116727",
+    "sourceCreator": "키노시타 바쿠",
+    "mode": "visual",
+    "slot": 1,
+    "target": "FILM|1966|퍼소나",
+    "targetId": "tmdb:movie:797",
+    "targetCreator": "잉마르 베리만",
+    "reason": "연결 적합성은 미검증이에요. 기존 영상·작화·화면 구성 출처 조사에서 찾은 비교용 단서입니다.\n〈오드 택시〉 의인화된 동물 캐릭터들을 비선형으로 연결하며 TV·라디오에서 단편 정보를 흘리는 시청각 구성.\n〈퍼소나〉 스벤 뉘크비스트의 흑백 화면은 강한 명암과 부드러운 빛을 함께 사용한다.",
+    "citations": [
+      {
+        "edition": "ANIME|2021|오드 택시",
+        "source": "https://www.crunchyroll.com/id/news/features/2021/6/11/feature-how-oddtaxis-big-cast-keeps-its-mystery-interesting",
+        "label": "공식 스트리밍 배급사 작품 해설",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|1966|퍼소나",
+        "source": "https://www.criterion.com/films/28491-persona",
+        "label": "Criterion 배급 소개",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "fd536c05ca2bb1141535",
+    "source": "ANIME|2020|공각기동대 SAC_2045",
+    "sourceId": "tmdb:tv:90293",
+    "sourceCreator": "카미야마 켄지 · 아라마키 신지",
+    "mode": "discovery",
+    "slot": 1,
+    "target": "MANGA|2005|빈란드 사가",
+    "targetId": "catalog:manga:빈란드사가:series",
+    "targetCreator": "유키무라 마코토",
+    "reason": "전쟁이 경제를 떠받치게 되자 공안 9과의 적에게는 평화가 불황이다. 토르핀은 원수를 제 손으로 죽이려고 그 원수가 이끄는 부대에 몸담는다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "923294dadaab966b0849",
+    "source": "FILM|2026|유어 마더 유어 마더 유어 마더",
+    "sourceId": "tmdb:movie:1437396",
+    "sourceCreator": "Bassam Tariq",
+    "mode": "story",
+    "slot": 1,
+    "target": "BOOK|1987|빌러비드",
+    "targetId": "catalog:book:빌러비드:series",
+    "targetCreator": "토니 모리슨",
+    "reason": "꼬박꼬박 기도하는 아버지가 집 안에선 남의 생사를 결정하는 사람이 된다. 124번지의 가족이 입을 다문 과거를 집 안의 유령이 온몸으로 떠든다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "18e8b1ad1b571eda4107",
+    "source": "FILM|2026|유어 마더 유어 마더 유어 마더",
+    "sourceId": "tmdb:movie:1437396",
+    "sourceCreator": "Bassam Tariq",
+    "mode": "story",
+    "slot": 1,
+    "target": "ANIME|2012|늑대아이",
+    "targetId": "anilist:12355",
+    "targetCreator": "호소다 마모루",
+    "reason": "《유어 마더 유어 마더 유어 마더》에서 라티프는 아내를 잃자 아이들을 지키기 위한 여정에 나서며 자신의 신앙과 일의 충돌을 마주한다. 《늑대아이》에서 하나는 남편을 잃은 후 두 아이를 도시에서 키우기 어렵자 시골로 옮긴다. 배우자의 죽음 이후 홀로 남은 양육자가 기존 생활을 바꾸어 아이들의 미래를 지키려 한다는 인과가 같다.",
+    "citations": [
+      {
+        "edition": "FILM|2026|유어 마더 유어 마더 유어 마더",
+        "source": "https://www.mfah.org/events/your-mother-your-mother-your-mother",
+        "label": "휴스턴 미술관 상영 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2012|늑대아이",
+        "source": "https://gkids.com/films/wolf-children/",
+        "label": "공식 출판사·배급사·제작사 작품 안내",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "017fab7444f4eb8888e3",
+    "source": "ANIME|1997|모노노케 히메",
+    "sourceId": "anilist:164",
+    "sourceCreator": "미야자키 하야오",
+    "mode": "mood",
+    "slot": 1,
+    "target": "BOOK|1948|설국",
+    "targetId": "catalog:book:설국:series",
+    "targetCreator": "가와바타 야스나리",
+    "reason": "설국을 찾는 단골과 숲으로 들어간 아시타카는 아름다운 풍경을 지탱하는 여인들의 노동을 뒤늦게 마주한다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "6adec67b51fa02e206e7",
+    "source": "BOOK|2023|프로덕트",
+    "sourceId": "googlebooks:WEXnEAAAQBAJ",
+    "sourceCreator": "홍석희",
+    "mode": "deep",
+    "slot": 1,
+    "target": "FILM|1998|트루먼 쇼",
+    "targetId": "tmdb:movie:37165",
+    "targetCreator": "피터 위어",
+    "reason": "《프로덕트》는 사용자의 행동과 맥락을 조사하고 사용성을 시험하며 행동을 유도하는 심리학을 서비스 기획에 적용하는 법을 가르친다. 《트루먼 쇼》의 제작자는 트루먼의 마을과 주변 사람들을 방송을 위한 인공 환경으로 꾸미고 정작 트루먼은 그 사실을 모른다. 사용자 중심 설계와 당사자 몰래 행동을 통제하는 설계의 윤리적 경계를 실무서와 영화로 비교할 수 있다.",
+    "citations": [
+      {
+        "edition": "BOOK|2023|프로덕트",
+        "source": "https://www.hanbit.co.kr/books/B5541477407?code=B5541477407",
+        "label": "한빛미디어 공식 소개 및 목차",
+        "facet": "deep",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|1998|트루먼 쇼",
+        "source": "https://www.paramount.com/movies/the-truman-show",
+        "label": "파라마운트 공식 소개",
+        "facet": "deep",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "bc8678c75d2641152595",
+    "source": "ANIME|2021|오드 택시",
+    "sourceId": "tmdb:tv:116727",
+    "sourceCreator": "키노시타 바쿠",
+    "mode": "visual",
+    "slot": 1,
+    "target": "ANIME|1992|붉은 돼지",
+    "targetId": "anilist:416",
+    "targetCreator": "미야자키 하야오",
+    "reason": "직업은 옷으로, 얼굴은 다른 생물의 실루엣으로 읽힌다. 오드 택시는 운전사와 승객 모두에게 동물 얼굴을 주지만 포르코의 돼지 코는 사람들 사이에서 혼자 튄다.\n〈오드 택시〉 택시기사 오도카와의 넓은 얼굴은 바다코끼리를 본떠 그렸다. 도시 주민 역시 서로 다른 동물 얼굴을 한다.\n〈붉은 돼지〉 비행복을 입고 조종하는 사람은 돼지의 얼굴을 하고, 그와 함께하는 정비사 피오는 사람 얼굴을 유지한다.",
+    "citations": [
+      {
+        "edition": "ANIME|2021|오드 택시",
+        "source": "https://www.awn.com/animationworld/walrus-taxi-driver-and-talking-plant-baku-kinoshita-interview",
+        "label": "기노시타 바쿠 감독 인터뷰",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|1992|붉은 돼지",
+        "source": "https://gkids.com/films/porco-rosso/",
+        "label": "GKIDS · 미야자키 하야오 극장판 공식 배급",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "e91aec909f588bd197c3",
+    "source": "FILM|2013|Her",
+    "sourceId": "catalog:film:her:2013",
+    "sourceCreator": "스파이크 존즈",
+    "mode": "idea",
+    "slot": 1,
+    "target": "ANIME|1995|공각기동대",
+    "targetId": "fallback:anime:ghost-in-the-shell",
+    "targetCreator": "오시이 마모루",
+    "reason": "〈Her〉의 사만다는 개인에게 맞춘 운영체제로 시작하지만 경험을 통해 자신의 필요와 욕망이 커진다. 〈공각기동대〉의 인형사는 정보 수집과 조작에 쓰이던 프로그램에서 인간의 의식을 넘나들며 쿠사나기에게 접근하는 존재가 된다. 대화 상대와 수사 대상이라는 다른 상황 속에서 만들어진 존재의 독립적인 의지까지 인격으로 인정할 수 있는지 묻는다.",
+    "citations": [
+      {
+        "edition": "FILM|2013|Her",
+        "source": "https://www.annapurna.com/film/her",
+        "label": "Annapurna 제작사 공식 소개",
+        "facet": "idea",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|1995|공각기동대",
+        "source": "https://theghostintheshell.jp/en/series/ghostintheshell-innocence",
+        "label": "공각기동대 공식 글로벌 사이트 1995 작품·인형사 소개",
+        "facet": "idea",
+        "kind": "observed"
+      }
+    ],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "e296681905b1fd281764",
+    "source": "BOOK|2020|페스트 코로나 대공황, 보호무역 고립주의 포퓰리즘",
+    "sourceId": "googlebooks:yN7nDwAAQBAJ",
+    "sourceCreator": "탁양현",
+    "mode": "story",
+    "slot": 1,
+    "target": "ANIME|1995|신세기 에반게리온",
+    "targetId": "catalog:anime:신세기에반게리온:1995",
+    "targetCreator": "안노 히데아키",
+    "reason": "〈페스트 코로나 대공황, 보호무역 고립주의 포퓰리즘〉과 〈신세기 에반게리온〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "948a27ff48fa5f0d7059",
+    "source": "BOOK|1985|시녀 이야기",
+    "sourceId": "catalog:book:시녀이야기:series",
+    "sourceCreator": "마거릿 애트우드",
+    "mode": "idea",
+    "slot": 1,
+    "target": "BOOK|1932|멋진 신세계",
+    "targetId": "catalog:book:멋진신세계:series",
+    "targetCreator": "올더스 헉슬리",
+    "reason": "길리어드는 출산을 의무로, 세계국은 출산을 수치로 만든다. 아이를 낳을지 정하는 사람이 따로 있다는 점은 같다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "325ae1143e54acac9478",
+    "source": "BOOK|2006|Contra Su Voluntad",
+    "sourceId": "openlibrary:/works/OL3467487W",
+    "sourceCreator": "Sara Craven",
+    "mode": "visual",
+    "slot": 1,
+    "target": "FILM|2013|Her",
+    "targetId": "fallback:film:her",
+    "targetCreator": "스파이크 존즈",
+    "reason": "〈Contra Su Voluntad〉과 〈Her〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "citations": [],
+    "entry": "actual exact local search"
+  },
+  {
+    "id": "bc45a600ccdf0029ef8d",
+    "source": "BOOK|2016|Emergency Response",
+    "sourceId": "googlebooks:MW31CwAAQBAJ",
+    "sourceCreator": "Susan Sleeman",
+    "mode": "mood",
+    "slot": 1,
+    "target": "FILM|2003|로스트 인 트랜슬레이션",
+    "targetId": "tmdb:movie:153",
+    "targetCreator": "소피아 코폴라",
+    "reason": "연결 적합성은 미검증이에요. 기존 정서와 여운 출처 조사에서 찾은 비교용 단서입니다.\n〈Emergency Response〉 해석 단서: 타인을 구하던 다시가 자신을 보호해야 하는 상황에 놓이고 도움을 주는 형사에게조차 마음을 열기 어려워 불안과 애틋함이 겹친다.\n〈로스트 인 트랜슬레이션〉 해석 단서: 모르는 도시에서 잠들지 못하는 두 사람이 서로의 외로움을 알아보며 낯선 곳이 잠시 쉬어 갈 장소로 바뀌는 애틋함이 생긴다.",
+    "citations": [
+      {
+        "edition": "BOOK|2016|Emergency Response",
+        "source": "https://books.apple.com/au/book/emergency-response/id1329396226",
+        "label": "Mills & Boon Love Inspired 2016년 정식 전자책 출판사 소개",
+        "facet": "mood",
+        "kind": "inference"
+      },
+      {
+        "edition": "FILM|2003|로스트 인 트랜슬레이션",
+        "source": "https://www.focusfeatures.com/lost_in_translation",
+        "label": "Focus Features 공식 소개",
+        "facet": "mood",
+        "kind": "inference"
+      }
+    ],
+    "entry": "actual exact local search"
+  }
+]

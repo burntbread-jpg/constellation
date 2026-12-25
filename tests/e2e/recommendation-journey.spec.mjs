@@ -45,9 +45,12 @@ test('the old Persona → Snow Country → Eternal Sunshine route cannot suggest
   const snowCard=page.locator('.rec-open').filter({hasText:snow.title});
   await expect(snowCard.locator('.bridge-note')).toHaveText('침묵 속의 두 얼굴 <b>거리</b>');
   await expect(snowCard.locator('.reason')).toBeVisible();
-  await expect(snowCard.locator('.match-score')).toHaveText('작품 연결 72/100');
+  await expect(snowCard.locator('.match-score')).toHaveText('연결 근거 미확인');
+  const detail=snowCard.locator('xpath=..').locator('details.rec-details').first();
+  await expect(detail.locator('.rec-detail-extra')).toBeHidden();await detail.locator('summary').click();
+  await expect(detail).toContainText('내부 연결 점수 72/100');
   await expect(snowCard).not.toContainText('% DNA');
-  await expect(page.locator('.rec-open').filter({hasText:'기생충'}).locator('.match-score')).toHaveCount(0);
+  await expect(page.locator('.rec-open').filter({hasText:'기생충'}).locator('.match-score')).toHaveText('연결 근거 미확인');
   await expect(page.locator('.rec-open').filter({hasText:'듄'}).locator('.match-score')).toHaveText('연결 근거 부족 · 둘러보기');
   await snowCard.click();
   await expect(title).toHaveText(snow.title);

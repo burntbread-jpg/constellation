@@ -1,0 +1,437 @@
+{
+  "schema": "AC-first-60-holdout/1",
+  "baselineCommit": "e3418e3c1757732e6741b699f0fd3011d1ceea28",
+  "baselineServerSha": "66c742a664fc3febb8a68a66f8446dc2dd21a462da2171f7d30d472edafa999c",
+  "order": "discovery-story-mood-idea-visual-deep",
+  "seed": "constellation-AC-preregister-20261225T1138-KST-e3418e3c",
+  "excludePriorYSeedCount": 60,
+  "quotas": {
+    "BOOK": 3,
+    "FILM": 2,
+    "ANIME": 2,
+    "MANGA": 2,
+    "TV": 1
+  },
+  "plan": [
+    {
+      "id": "004ad7640339493fe1",
+      "seedIndex": 461,
+      "source": "BOOK|2017|강철의 꽃",
+      "mode": "discovery",
+      "slot": 1
+    },
+    {
+      "id": "065e3e61f88e12bdaa",
+      "seedIndex": 130,
+      "source": "BOOK|1981|한밤의 아이들",
+      "mode": "discovery",
+      "slot": 1
+    },
+    {
+      "id": "08336c55822d0fd725",
+      "seedIndex": 177,
+      "source": "BOOK|2025|애니메이션 속 AI",
+      "mode": "discovery",
+      "slot": 1
+    },
+    {
+      "id": "008ca01cc2a3afcdc6",
+      "seedIndex": 344,
+      "source": "FILM|2011|제인 에어",
+      "mode": "discovery",
+      "slot": 1
+    },
+    {
+      "id": "057f12d44a08b22def",
+      "seedIndex": 54,
+      "source": "FILM|2023|패스트 라이브즈",
+      "mode": "discovery",
+      "slot": 1
+    },
+    {
+      "id": "013afaf5cefe273489",
+      "seedIndex": 354,
+      "source": "ANIME|2009|강철의 연금술사 BROTHERHOOD",
+      "mode": "discovery",
+      "slot": 1
+    },
+    {
+      "id": "071e1113d58560a127",
+      "seedIndex": 220,
+      "source": "ANIME|2020|공각기동대 SAC_2045",
+      "mode": "discovery",
+      "slot": 1
+    },
+    {
+      "id": "0138c799a9cc76521b",
+      "seedIndex": 115,
+      "source": "MANGA|2007|오야스미 푼푼",
+      "mode": "discovery",
+      "slot": 1
+    },
+    {
+      "id": "11551dcc91e2c4f5ca",
+      "seedIndex": 255,
+      "source": "MANGA|2017|[고화질] 미드나이트 불새",
+      "mode": "discovery",
+      "slot": 1
+    },
+    {
+      "id": "04035a822be2718eac",
+      "seedIndex": 443,
+      "source": "TV|1972|시간을 달리는 소녀 (드라마)",
+      "mode": "discovery",
+      "slot": 1
+    },
+    {
+      "id": "00dcef63f3ae3aaab6",
+      "seedIndex": 178,
+      "source": "BOOK|2020|페스트 코로나 대공황, 보호무역 고립주의 포퓰리즘",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "01a626b52d3cef57f6",
+      "seedIndex": 521,
+      "source": "BOOK|1900|오즈의 마법사",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "02d568efced9d8584a",
+      "seedIndex": 398,
+      "source": "BOOK|1982|Distrust Her Shadow",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "0207f8b79aeaa8a609",
+      "seedIndex": 101,
+      "source": "FILM|2014|위플래쉬",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "02b2ee86a08327fdf4",
+      "seedIndex": 281,
+      "source": "FILM|2026|유어 마더 유어 마더 유어 마더",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "05e4a3544e0f442add",
+      "seedIndex": 284,
+      "source": "ANIME|2026|극장판 도라에몽: 신 진구의 해저비밀성",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "07355ee8a5cbe95bb5",
+      "seedIndex": 361,
+      "source": "ANIME|2019|Sora no Aosa wo Shiru Hito yo",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "04a532cd0f230e6c8d",
+      "seedIndex": 99,
+      "source": "MANGA|2003|데스노트",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "1045c577b12da5fecf",
+      "seedIndex": 499,
+      "source": "MANGA|1999|플라네테스",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "011286b099d0979410",
+      "seedIndex": 430,
+      "source": "TV|2022|상점가의 피아니스트",
+      "mode": "story",
+      "slot": 1
+    },
+    {
+      "id": "0316b853198b7bf2d3",
+      "seedIndex": 1,
+      "source": "BOOK|1953|유년기의 끝",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "05d67a204b387614d7",
+      "seedIndex": 309,
+      "source": "BOOK|2005|최수철 장편소설 페스트",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "08a90ba788f96c38a4",
+      "seedIndex": 157,
+      "source": "BOOK|2016|Emergency Response",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "080c8b30b2ce08b584",
+      "seedIndex": 186,
+      "source": "FILM|1989|꼬마 대부",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "08dd9e0b270af8cfe7",
+      "seedIndex": 463,
+      "source": "FILM|2011|Everything, Everywhere, All the Time",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "014c21b167ca60c5c3",
+      "seedIndex": 67,
+      "source": "ANIME|1998|카우보이 비밥",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "0326aad4455f15693c",
+      "seedIndex": 131,
+      "source": "ANIME|1997|모노노케 히메",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "01424534e852e95370",
+      "seedIndex": 91,
+      "source": "MANGA|1999|20세기 소년",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "034b3b3594e3cc9640",
+      "seedIndex": 247,
+      "source": "MANGA|1991|유리 가면",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "00b6387a46951b7df5",
+      "seedIndex": 129,
+      "source": "TV|2021|오징어 게임",
+      "mode": "mood",
+      "slot": 1
+    },
+    {
+      "id": "00103784ebbae81e50",
+      "seedIndex": 20,
+      "source": "BOOK|1985|시녀 이야기",
+      "mode": "idea",
+      "slot": 1
+    },
+    {
+      "id": "0782dc062fecdc1b2d",
+      "seedIndex": 8,
+      "source": "BOOK|1967|백년의 고독",
+      "mode": "idea",
+      "slot": 1
+    },
+    {
+      "id": "08a55759ff41ca9ceb",
+      "seedIndex": 477,
+      "source": "BOOK|1851|모비 딕",
+      "mode": "idea",
+      "slot": 1
+    },
+    {
+      "id": "002a549e7cd1bfe145",
+      "seedIndex": 46,
+      "source": "FILM|2021|드라이브 마이 카",
+      "mode": "idea",
+      "slot": 1
+    },
+    {
+      "id": "011041d40bd427660f",
+      "seedIndex": 30,
+      "source": "FILM|2013|Her",
+      "mode": "idea",
+      "slot": 1
+    },
+    {
+      "id": "03c0ab1c21ef7b26eb",
+      "seedIndex": 133,
+      "source": "ANIME|2008|PERSONA -trinity soul-",
+      "mode": "idea",
+      "slot": 1
+    },
+    {
+      "id": "05ac93d8f27617fd4a",
+      "seedIndex": 196,
+      "source": "ANIME|2008|강철의 라인배럴",
+      "mode": "idea",
+      "slot": 1
+    },
+    {
+      "id": "01706268b17d42ffc1",
+      "seedIndex": 249,
+      "source": "MANGA|2011|치하야후루",
+      "mode": "idea",
+      "slot": 1
+    },
+    {
+      "id": "070c309e9a661f7540",
+      "seedIndex": 497,
+      "source": "MANGA|2011|은수저",
+      "mode": "idea",
+      "slot": 1
+    },
+    {
+      "id": "06bda597cbf3d38d85",
+      "seedIndex": 359,
+      "source": "TV|2023|바라카몬",
+      "mode": "idea",
+      "slot": 1
+    },
+    {
+      "id": "00218d115a247b72f2",
+      "seedIndex": 373,
+      "source": "BOOK|1967|They Came from the Sky",
+      "mode": "visual",
+      "slot": 1
+    },
+    {
+      "id": "01a978ea640eccecd4",
+      "seedIndex": 392,
+      "source": "BOOK|2011|Persona normal",
+      "mode": "visual",
+      "slot": 1
+    },
+    {
+      "id": "027e0dc7ad67b5b364",
+      "seedIndex": 395,
+      "source": "BOOK|2006|Contra Su Voluntad",
+      "mode": "visual",
+      "slot": 1
+    },
+    {
+      "id": "009ea0270c555d8927",
+      "seedIndex": 47,
+      "source": "FILM|2018|버닝",
+      "mode": "visual",
+      "slot": 1
+    },
+    {
+      "id": "015fd136a5369705cc",
+      "seedIndex": 194,
+      "source": "FILM|2022|제로 컨택트",
+      "mode": "visual",
+      "slot": 1
+    },
+    {
+      "id": "02ab97c54decd27a94",
+      "seedIndex": 198,
+      "source": "ANIME|2024|Mayonaka Punch",
+      "mode": "visual",
+      "slot": 1
+    },
+    {
+      "id": "095b33015ea0f03bac",
+      "seedIndex": 353,
+      "source": "ANIME|2021|오드 택시",
+      "mode": "visual",
+      "slot": 1
+    },
+    {
+      "id": "0b3d36e7818608f412",
+      "seedIndex": 442,
+      "source": "MANGA|null|인형의 집",
+      "mode": "visual",
+      "slot": 1
+    },
+    {
+      "id": "0db4c7ebd4820037fe",
+      "seedIndex": 518,
+      "source": "MANGA|2008|신부 이야기",
+      "mode": "visual",
+      "slot": 1
+    },
+    {
+      "id": "01b1b4047557997778",
+      "seedIndex": 435,
+      "source": "TV|2016|시간을 달리는 소녀",
+      "mode": "visual",
+      "slot": 1
+    },
+    {
+      "id": "00543e00ccc0ba5d23",
+      "seedIndex": 169,
+      "source": "BOOK|2023|프로덕트",
+      "mode": "deep",
+      "slot": 1
+    },
+    {
+      "id": "0094ed9c5a11c6195f",
+      "seedIndex": 402,
+      "source": "BOOK|1991|데미안 ; 향수",
+      "mode": "deep",
+      "slot": 1
+    },
+    {
+      "id": "0193aeaf3c6ff73d3c",
+      "seedIndex": 158,
+      "source": "BOOK|2019|이브, 너의 이름은 아내가 아니었다",
+      "mode": "deep",
+      "slot": 1
+    },
+    {
+      "id": "036c140ce8d3c5bcba",
+      "seedIndex": 319,
+      "source": "FILM|1996|머펫의 보물섬",
+      "mode": "deep",
+      "slot": 1
+    },
+    {
+      "id": "05eb7a81493f7e5101",
+      "seedIndex": 483,
+      "source": "FILM|1997|가타카",
+      "mode": "deep",
+      "slot": 1
+    },
+    {
+      "id": "00be1a75002282bb8e",
+      "seedIndex": 468,
+      "source": "ANIME|2014|바라카몬",
+      "mode": "deep",
+      "slot": 1
+    },
+    {
+      "id": "03f91a86bc07db55be",
+      "seedIndex": 125,
+      "source": "ANIME|2026|장송의 프리렌 2기",
+      "mode": "deep",
+      "slot": 1
+    },
+    {
+      "id": "0095c804d7029ed0aa",
+      "seedIndex": 451,
+      "source": "MANGA|2008|바라카몬",
+      "mode": "deep",
+      "slot": 1
+    },
+    {
+      "id": "034840018fdb8de183",
+      "seedIndex": 364,
+      "source": "MANGA|2005|요츠바랑",
+      "mode": "deep",
+      "slot": 1
+    },
+    {
+      "id": "13c0dcaa2a9d4f76b4",
+      "seedIndex": 311,
+      "source": "TV|2025|아마데우스",
+      "mode": "deep",
+      "slot": 1
+    }
+  ]
+}

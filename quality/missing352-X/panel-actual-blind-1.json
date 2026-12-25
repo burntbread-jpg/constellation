@@ -1,0 +1,419 @@
+[
+  {
+    "id": "0061bf494655aae09fb8",
+    "source": "ANIME|1988|이웃집 토토로",
+    "sourceId": "anilist:523",
+    "sourceCreator": "미야자키 하야오",
+    "mode": "idea",
+    "target": "BOOK|1952|노인과 바다",
+    "targetId": "catalog:book:노인과바다:series",
+    "targetCreator": "어니스트 헤밍웨이",
+    "reason": "사츠키에게는 비를 피하는 도구인 우산이 토토로에게는 빗소리를 키우는 악기다. 산티아고가 형제라 부르는 청새치는 그가 죽여야 먹고살 수 있는 상대다.",
+    "sources": []
+  },
+  {
+    "id": "fc3dc72f04899fcd2ae7",
+    "source": "ANIME|1987|작은 아씨들",
+    "sourceId": "tmdb:tv:21618",
+    "sourceCreator": "쿠로카와 후미오",
+    "mode": "story",
+    "target": "FILM|2018|어느 가족",
+    "targetId": "catalog:film:어느가족:2018",
+    "targetCreator": "고레에다 히로카즈",
+    "reason": "네 자매는 피란지에서 남의 방을 자기들만의 집으로 꾸민다. 노부요네는 거리의 아이에게 밥 한 끼를 차려 주고 식구 한 명을 늘린다.",
+    "sources": []
+  },
+  {
+    "id": "d4934857d9b0aff039ea",
+    "source": "FILM|2024|Persona",
+    "sourceId": "tmdb:movie:1259735",
+    "sourceCreator": "Mike Ho",
+    "mode": "deep",
+    "target": "GAME|2022|SIGNALIS",
+    "targetId": "static:game:SIGNALIS",
+    "targetCreator": "rose-engine",
+    "reason": "연결 적합성은 미검증이에요. 기존 매체를 건너 잇는 구조 출처 조사에서 찾은 비교용 단서입니다.\n〈Persona〉 부상을 입은 두 여성이 외딴집에 갇힌 상태에서 깨어난다. 다가오는 위협을 피하려 서로 협력해야 하지만 두 사람 사이의 불신도 커진다.\n〈SIGNALIS〉 추락한 우주선의 레플리카 엘스터는 실종된 동료를 찾아 지하 시설로 내려가고 자기 것이 아닌 과거의 기억을 마주한다.",
+    "sources": [
+      {
+        "edition": "FILM|2024|Persona",
+        "source": "https://tubitv.com/movies/100038672/persona",
+        "label": "Tubi Mike Ho 2024년 공식 작품 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "GAME|2022|SIGNALIS",
+        "source": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+        "label": "rose-engine 개발사 프레스킷",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "d59ac0192592d7da5871",
+    "source": "FILM|2017|눈길",
+    "sourceId": "wikidata:Q19483689",
+    "sourceCreator": "이나정",
+    "mode": "story",
+    "target": "ANIME|2011|슈타인즈 게이트",
+    "targetId": "catalog:anime:슈타인즈게이트:2011",
+    "targetCreator": "사토 타쿠야·하마사키 히로시",
+    "reason": "〈눈길〉과 〈슈타인즈 게이트〉 사이의 사건 전개와 인물의 선택은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "654a2b16e3b68cf157aa",
+    "source": "BOOK|2017|나를 보는 당신을 바라보았다",
+    "sourceId": "googlebooks:txNkDwAAQBAJ",
+    "sourceCreator": "김혜리",
+    "mode": "deep",
+    "target": "ANIME|2006|시간을 달리는 소녀",
+    "targetId": "tmdb:movie:14069",
+    "targetCreator": "호소다 마모루",
+    "reason": "배우들의 얼굴을 적은 일기가 정작 그날 영화를 보던 자신의 마음을 남긴다. 마코토는 남에게 평생 한 번일 고백을 시간을 돌려 몇 번이고 피한다.",
+    "sources": []
+  },
+  {
+    "id": "2c2b4a0c0ca6c4533b7b",
+    "source": "MANGA|2008|신부 이야기",
+    "sourceId": "catalog:manga:신부이야기:series",
+    "sourceCreator": "모리 카오루",
+    "mode": "mood",
+    "target": "ANIME|1998|카우보이 비밥",
+    "targetId": "catalog:anime:카우보이비밥:1998",
+    "targetCreator": "와타나베 신이치로",
+    "reason": "〈신부 이야기〉과 〈카우보이 비밥〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "72cda980606f4b539207",
+    "source": "MANGA|1997|원피스",
+    "sourceId": "catalog:manga:원피스:series",
+    "sourceCreator": "오다 에이치로",
+    "mode": "visual",
+    "target": "FILM|1968|2001 스페이스 오디세이",
+    "targetId": "fallback:film:2001",
+    "targetCreator": "스탠리 큐브릭",
+    "reason": "《원피스》의 나미 기술명과 인물을 중심으로 모인 집중선은 한 컷에서 전기 공격의 방향을 만든다. 《2001 스페이스 오디세이》의 스타게이트 시퀀스는 더글러스 트럼불이 개발한 슬릿스캔 촬영으로 움직이는 빛줄기가 이어지는 시각을 만든다. 한쪽은 지면 위 집중선으로, 다른 한쪽은 촬영 중 빛이 남긴 흐름으로 화면의 깊이와 운동 방향을 지시한다.",
+    "sources": [
+      {
+        "edition": "MANGA|1997|원피스",
+        "source": "https://mangaart.jp/works/OP_TP_021",
+        "label": "슈에이샤 원화 아카이브",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|1968|2001 스페이스 오디세이",
+        "source": "https://archives.arts.ac.uk/Calmview/Record.aspx?id=SK%2F12%2F8%2F1%2F78&src=CalmView.Catalog",
+        "label": "스탠리 큐브릭 아카이브 · 더글러스 트럼불 기술문서",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "a3cf0c97ca5a6d6213ad",
+    "source": "ANIME|2005|충사",
+    "sourceId": "catalog:anime:충사:2005",
+    "sourceCreator": "나가하마 히로시",
+    "mode": "mood",
+    "target": "BOOK|1948|설국",
+    "targetId": "catalog:book:설국:series",
+    "targetCreator": "가와바타 야스나리",
+    "reason": "눈 고장을 지나가는 손님은 설경을 기억하고 긴코는 그런 풍경 하나가 주민의 몸에 남긴 병을 살핀다.",
+    "sources": []
+  },
+  {
+    "id": "2670226ec7ac333e6648",
+    "source": "MANGA|1981|터치",
+    "sourceId": "catalog:manga:터치:series",
+    "sourceCreator": "아다치 미츠루",
+    "mode": "deep",
+    "target": "FILM|2016|문라이트",
+    "targetId": "catalog:film:문라이트:2016",
+    "targetCreator": "배리 젱킨스",
+    "reason": "〈터치〉과 〈문라이트〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "d6089a988a7d9eee8e0c",
+    "source": "MANGA|1998|피아노의 숲",
+    "sourceId": "catalog:manga:피아노의숲:series",
+    "sourceCreator": "잇시키 마코토",
+    "mode": "visual",
+    "target": "FILM|2020|소울",
+    "targetId": "tmdb:movie:508442",
+    "targetCreator": "피트 닥터",
+    "reason": "〈피아노의 숲〉: 나무가 우뚝 선 숲과 피아노·오케스트라를 가로로 넓은 한 화면에 겹쳐 놓는다. 실제 공연장의 소재지라는 주장은 아니다. 〈소울〉: 조가 연주에 몰입하면 원래 무대가 푸른빛의 추상 공간으로 대체된다. 두 피아노 연주에서 무대 뒤가 어떻게 바뀌는지 보세요. 잇시키는 악단 뒤에 숲을 펼쳐 카이의 연주를 그려내고, 픽사는 조가 몰입할수록 클럽 대신 푸른 공간을 남깁니다.",
+    "sources": [
+      {
+        "edition": "MANGA|1998|피아노의 숲",
+        "source": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/comicdays_team/20200427/20200427153036.jpg",
+        "label": "고단샤 코믹 DAYS · 잇시키 마코토 원작 도판",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2020|소울",
+        "source": "https://lumiere-a.akamaihd.net/v1/documents/soul_production_notes_final_10-14-20_3d1e05e6.pdf#page=18",
+        "label": "Disney/Pixar · 소울 공식 제작노트",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "cde1c91e5150613b2b63",
+    "source": "BOOK|2024|영화 속 인공지능",
+    "sourceId": "googlebooks:j30jEQAAQBAJ",
+    "sourceCreator": "김희경",
+    "mode": "idea",
+    "target": "BOOK|2021|클라라와 태양",
+    "targetId": "fallback:book:klara-and-the-sun",
+    "targetCreator": "가즈오 이시구로",
+    "reason": "《영화 속 인공지능》은 사만다가 인간과 사랑하고 소통하는 사례를 통해 AI를 도구로만 볼 수 있는지 묻는다. 《클라라와 태양》은 매장에서 사람들을 관찰하며 누군가의 인공 친구로 선택되기를 기다리는 클라라의 시점으로 사랑의 의미를 탐색한다. 관계 맺기를 위해 개발된 존재의 애정을 사람 자신의 사랑처럼 이해할 수 있을까라는 질문을 영화 비평과 소설로 확장한다.",
+    "sources": [
+      {
+        "edition": "BOOK|2024|영화 속 인공지능",
+        "source": "https://www.commbooks.com/도서/영화-속-인공지능/",
+        "label": "커뮤니케이션북스 공식 책소개·목차·발췌",
+        "facet": "idea",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|2021|클라라와 태양",
+        "source": "https://www.penguinrandomhouse.com/books/653825/klara-and-the-sun-a-gma-book-club-pick-by-kazuo-ishiguro/9780593311295/",
+        "label": "출판사 원작 소개",
+        "facet": "idea",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "19fb70e8b350e3ff7ece",
+    "source": "BOOK|2025|AI 돌봄 윤리",
+    "sourceId": "googlebooks:CV2WEQAAQBAJ",
+    "sourceCreator": "김준혁",
+    "mode": "idea",
+    "target": "ANIME|1984|바람계곡의 나우시카",
+    "targetId": "catalog:anime:바람계곡의나우시카:1984",
+    "targetCreator": "미야자키 하야오",
+    "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈AI 돌봄 윤리〉 해석 단서: AI를 이용해 돌봄 노동의 부담을 줄이는 것과 돌봄받는 사람의 고유한 필요를 존중하는 일은 어떻게 함께 성립할까?\n〈바람계곡의 나우시카〉 해석 단서: 인간의 안전을 위해 위험한 생명을 없애는 것과 그 생명이 존재하는 이유를 이해하려는 것 중 어떤 선택이 필요한가?",
+    "sources": [
+      {
+        "edition": "BOOK|2025|AI 돌봄 윤리",
+        "source": "https://www.commbooks.com/도서/ai-돌봄-윤리/",
+        "label": "커뮤니케이션북스 공식 책소개·목차·발췌",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "ANIME|1984|바람계곡의 나우시카",
+        "source": "https://gkids.com/films/nausicaa-of-the-valley-of-the-wind/",
+        "label": "GKIDS 공식 배급작 소개",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "21bb0a6db57c69aba335",
+    "source": "ANIME|2022|극장판 오드 택시 인 더 우즈",
+    "sourceId": "tmdb:movie:919609",
+    "sourceCreator": "키노시타 바쿠",
+    "mode": "visual",
+    "target": "FILM|2004|이터널 선샤인",
+    "targetId": "fallback:film:eternal-sunshine",
+    "targetCreator": "미셸 공드리",
+    "reason": "연결 적합성은 미검증이에요. 기존 영상·작화·화면 구성 출처 조사에서 찾은 비교용 단서입니다.\n〈극장판 오드 택시 인 더 우즈〉 TV판 사건에 등장인물들의 증언을 추가하여 새 각도로 사건을 다시 구성한 극장판.\n〈이터널 선샤인〉 기억 속 시공간을 바꾸기 위해 디지털 합성 대신 현장 특수효과와 손으로 흔드는 카메라를 사용해 화면을 변형하는 순간을 담는다.",
+    "sources": [
+      {
+        "edition": "ANIME|2022|극장판 오드 택시 인 더 우즈",
+        "source": "https://oddtaxi.jp/movie/news/202203311026",
+        "label": "공식 출판사·배급사 작품 안내",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2004|이터널 선샤인",
+        "source": "https://www.focusfeatures.com/article/legacy_eternal-sunshine_13-year-anniversary",
+        "label": "Focus Features 촬영감독 Ellen Kuras 발언 인용",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "8147dbe56c0c02af65f9",
+    "source": "FILM|2014|기생수 파트1",
+    "sourceId": "tmdb:movie:282069",
+    "sourceCreator": "야마자키 다카시",
+    "mode": "discovery",
+    "target": "BOOK|1961|솔라리스",
+    "targetId": "catalog:book:솔라리스:series",
+    "targetCreator": "스타니스와프 렘",
+    "reason": "연결 적합성은 미검증이에요. 기존 새롭게 발견할 구체적인 지점 출처 조사에서 찾은 비교용 단서입니다.\n〈기생수 파트1〉 기생 생물이 오른손을 차지한 신이치는 그 존재를 미기로 부르며 특이한 우정을 형성한다.\n〈솔라리스〉 심리학자 켈빈은 낯선 바다를 연구하는 솔라리스의 우주 정거장에 도착한다. 그곳의 이상한 현상은 연구자들이 알고 있던 설명 방식에 새로운 의문을 제기한다.",
+    "sources": [
+      {
+        "edition": "FILM|2014|기생수 파트1",
+        "source": "https://jfdb.jp/en/title/5476",
+        "label": "UNIJAPAN 영화 DB 1편",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1961|솔라리스",
+        "source": "https://www.lem.pl/en/works/novels/solaris",
+        "label": "스타니스와프 렘 공식 작품 해설",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "b60bca6d4b1259c7f18b",
+    "source": "ANIME|2013|Mesu Saga: Persona",
+    "sourceId": "anilist:19103",
+    "sourceCreator": "LINDA",
+    "mode": "discovery",
+    "target": "MANGA|1988|기생수",
+    "targetId": "fallback:manga:parasite",
+    "targetCreator": "이와아키 히토시",
+    "reason": "〈Mesu Saga: Persona〉과 〈기생수〉 사이의 새롭게 발견할 구체적인 지점은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "b062f9616286e2fd478a",
+    "source": "FILM|2020|90년대생: 멜랑콜리아",
+    "sourceId": "tmdb:movie:662724",
+    "sourceCreator": "M. Irfan Ramli",
+    "mode": "story",
+    "target": "FILM|2002|문라이트 마일",
+    "targetId": "tmdb:movie:31005",
+    "targetCreator": "브래드 실버링",
+    "reason": "《90년대생: 멜랑콜리아》에서는 애비가 가까운 사람을 잃고 그 사람의 친구와 인연을 맺으며 슬픔을 견딘다. 2002년 《문라이트 마일》의 조는 죽은 약혼자의 부모에게 계속 좋은 사위처럼 행동하려 하지만 다른 사람과 사랑에 빠진다. 이미 사라진 관계에 남은 사람들과 연결을 유지하면서 새 관계를 받아들이는 일이 상실 이후의 삶을 움직인다.",
+    "sources": [
+      {
+        "edition": "FILM|2020|90년대생: 멜랑콜리아",
+        "source": "https://www.netflix.com/id/title/81362656",
+        "label": "Netflix 2020년 영화 공식 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2002|문라이트 마일",
+        "source": "https://d23.com/a-to-z/moonlight-mile-film/",
+        "label": "Disney D23 2002년 영화 기록",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "3c88c52fb2e9c30f54eb",
+    "source": "ANIME|1995|귀를 기울이면",
+    "sourceId": "anilist:585",
+    "sourceCreator": "콘도 요시후미",
+    "mode": "story",
+    "target": "MANGA|2013|블루 자이언트",
+    "targetId": "wikidata:Q21019487",
+    "targetCreator": "이시즈카 신이치",
+    "reason": "《귀를 기울이면》은 세이지의 결심과 골동품 인형 바론을 만난 시즈쿠가 자기 재능을 찾으려는 이야기다. 만화 《블루 자이언트》의 다이는 유이의 기술·이론 훈련을 받으며 학교 축제에서 색소폰으로 자기 음악을 시험한다. 이미 정해진 재능이 성공을 보장하기보다 처음 발견한 열망을 실제 실천으로 검증해 가는 성장의 과정이다.",
+    "sources": [
+      {
+        "edition": "ANIME|1995|귀를 기울이면",
+        "source": "https://gkids.com/films/whisper-of-the-heart/",
+        "label": "GKIDS 1995년 극장판 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "MANGA|2013|블루 자이언트",
+        "source": "https://sevenseasentertainment.com/books/blue-giant-omnibus-vols-3-4/",
+        "label": "Seven Seas 이시즈카 신이치 원작 3·4권 번역 합본 소개",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "328d31e46ee5b67d41ac",
+    "source": "MANGA|1994|바람의 검심",
+    "sourceId": "catalog:manga:바람의검심:series",
+    "sourceCreator": "와츠키 노부히로",
+    "mode": "idea",
+    "target": "ANIME|1992|붉은 돼지",
+    "targetId": "anilist:416",
+    "targetCreator": "미야자키 하야오",
+    "reason": "《바람의 검심》에서 켄신은 과거 사람을 죽였던 일 때문에 다시는 생명을 빼앗지 않겠다고 다짐하고 힘없는 사람을 보호한다. 《붉은 돼지》의 포르코는 예전 전투기 조종사였지만 전쟁에서 물러난 뒤 비행 솜씨로 해적들에 맞서 일한다. 뛰어난 전투 능력을 갖춘 사람이 그 힘을 과거의 명령에 다시 맡길지 자신의 기준에 따라 제한적으로 사용할지 비교할 수 있다.",
+    "sources": [
+      {
+        "edition": "MANGA|1994|바람의 검심",
+        "source": "https://www.viz.com/manga-books/manga/rurouni-kenshin-volume-28/product/952",
+        "label": "공식 출판사·배급사 작품 안내",
+        "facet": "idea",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|1992|붉은 돼지",
+        "source": "https://gkids.com/films/porco-rosso/",
+        "label": "GKIDS 공식 배급작 소개",
+        "facet": "idea",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "7896bc3491a20eb623e7",
+    "source": "MANGA|1999|플라네테스",
+    "sourceId": "catalog:manga:플라네테스:series",
+    "sourceCreator": "유키무라 마코토",
+    "mode": "deep",
+    "target": "FILM|2013|그래비티",
+    "targetId": "tmdb:movie:49047",
+    "targetCreator": "알폰소 쿠아론",
+    "reason": "《플라네테스》에서 하치마키는 꿈꾸던 우주 탐험과 달리 현실에서는 우주 쓰레기를 회수하는 노동을 하고 동료 유리는 아내의 상실에서 벗어나기 어렵다. 《그래비티》에서는 우주 파편이 셔틀을 파괴하면서 스톤의 생명을 위협한다. 인간이 우주에 남긴 폐기물이 미래의 꿈을 위협하는 현실적 위험이라는 점에서, 그것을 치우는 일상 노동과 생존 재난을 다른 위치에서 보여 준다.",
+    "sources": [
+      {
+        "edition": "MANGA|1999|플라네테스",
+        "source": "https://cstation.kodansha.co.jp/mangaip/database/0000007603",
+        "label": "고단샤 원작 만화 IP 자료",
+        "facet": "deep",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2013|그래비티",
+        "source": "https://catalog.afi.com/Film/69732-GRAVITY",
+        "label": "AFI 2013년 영화 상세 줄거리",
+        "facet": "deep",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "c0e572d55110968f8a72",
+    "source": "BOOK|1977|눈길",
+    "sourceId": "catalog:undefined",
+    "sourceCreator": "이청준",
+    "mode": "visual",
+    "target": "FILM|1972|대부",
+    "targetId": "catalog:film:대부:1972",
+    "targetCreator": "프랜시스 포드 코폴라",
+    "reason": "〈눈길〉과 〈대부〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "2e6448a24bba9909401e",
+    "source": "FILM|2019|작은 아씨들",
+    "sourceId": "tmdb:movie:331482",
+    "sourceCreator": "그레타 거윅",
+    "mode": "visual",
+    "target": "BOOK|1919|데미안",
+    "targetId": "catalog:book:데미안:series",
+    "targetCreator": "헤르만 헤세",
+    "reason": "〈작은 아씨들〉과 〈데미안〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  }
+]

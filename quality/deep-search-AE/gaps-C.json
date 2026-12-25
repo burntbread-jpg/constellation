@@ -1,0 +1,74 @@
+[
+  {
+    "seedIndex": 479,
+    "source": "BOOK|1962|이반 데니소비치의 하루",
+    "sourceId": "catalog:book:이반데니소비치의하루:series",
+    "sourceCreator": "알렉산드르 솔제니친",
+    "mode": "deep",
+    "reason": "수용소 강제노동과 일상적 노동의 유사성만으로는 충분하지 않음. PRH 소개의 구체적 생존 선택 근거 부족."
+  },
+  {
+    "seedIndex": 172,
+    "source": "BOOK|2016|오늘 당신이 좋아서",
+    "sourceId": "googlebooks:wI97DQAAQBAJ",
+    "sourceCreator": "전소연",
+    "mode": "deep",
+    "reason": "서점 소개 외 저자·출판사 원문 근거와 상대 작품의 명확한 행동 대비 부족."
+  },
+  {
+    "seedIndex": 476,
+    "source": "BOOK|1945|동물농장",
+    "sourceId": "catalog:book:동물농장:series",
+    "sourceCreator": "조지 오웰",
+    "mode": "deep",
+    "reason": "혁명의 목표와 변질을 구체적인 비교작의 행동·결과로 연결하는 양면 직접 근거 부족."
+  },
+  {
+    "seedIndex": 139,
+    "source": "BOOK|2025|Anime, Religion, and Theology",
+    "sourceId": "googlebooks:AZ59EQAAQBAJ",
+    "sourceCreator": "David Armstrong, Roberto J. De La Noval",
+    "mode": "deep",
+    "reason": "Bloomsbury 목차는 연구 대상과 주제를 확인하지만 개별 논문의 논증·사례까지 독립적으로 확인하지 못함."
+  },
+  {
+    "seedIndex": 531,
+    "source": "FILM|2019|조조 래빗",
+    "sourceId": "tmdb:movie:515001",
+    "sourceCreator": "타이카 와이티티",
+    "mode": "deep",
+    "reason": "허클베리 핀의 모험과 역방향 중복을 피하고자 다른 서적의 구체 행위에 대한 출판사 원문 비교 보류."
+  },
+  {
+    "seedIndex": 67,
+    "source": "ANIME|1998|카우보이 비밥",
+    "sourceId": "catalog:anime:카우보이비밥:1998",
+    "sourceCreator": "와타나베 신이치로",
+    "mode": "deep",
+    "reason": "Crunchyroll 원래 시리즈 페이지가 실제 작품 소개를 반환하지 않아 구체 개인 선택과 결과 검증 실패."
+  },
+  {
+    "seedIndex": 246,
+    "source": "MANGA|2026|블루 자이언트 모멘텀",
+    "sourceId": "googlebooks:cLwNEgAAQBAJ",
+    "sourceCreator": "Shinichi ISHIZUKA, NUMBER 8",
+    "mode": "deep",
+    "reason": "일본어 출판사 2024년 1권의 맨해튼 도착과 생활난은 확인했으나 Google Books 2026 한국판의 정확한 권수·ISBN을 연결하지 못함."
+  },
+  {
+    "seedIndex": 98,
+    "source": "MANGA|1954|불새",
+    "sourceId": "anilist:31325",
+    "sourceCreator": "데즈카 오사무",
+    "mode": "deep",
+    "reason": "리스크 홀드 지정 anilist:31325로 제공자 ID 정확성 확인 전에는 1954 잡지 연재판 원문이 확인되더라도 승격 불가."
+  },
+  {
+    "seedIndex": 368,
+    "source": "MANGA|2011|Ghost in the shell. Stand alone complex",
+    "sourceId": "googlebooks:00bqygAACAAJ",
+    "sourceCreator": "Yu Kinutani",
+    "mode": "deep",
+    "reason": "코단샤 1권의 인질 사건 및 웃는 남자의 해커 연쇄 사건 확인. 타 매체와 공유하는 구체적인 서사 작동 방식이 일반 수사극 수준을 넘지 못함."
+  }
+]

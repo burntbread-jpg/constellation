@@ -1,7 +1,18 @@
+import {reasonGroundingLedgerM} from './reason-grounding-ledger-m.mjs';
+import {archiveMeaningAB} from './archive-meaning-AB-ledger.mjs';
+import {firstCardLedgerAC} from './first-card-quality-AC-ledger.mjs';
+import {threeModesLedgerAD} from './three-modes-AD-ledger.mjs';
+import {deepLedgerAE} from './deep-search-AE-ledger.mjs';
+import {search18LedgerAE} from './search18-ledger-AE.mjs';
+import {homeFirstLedgerV} from './home-first-ledger-v.mjs';
+import {catalogWideLedgerW} from './catalog-wide-W-ledger.mjs';
+import {catalogMissing352X} from './catalog-missing352-X-ledger.mjs';
+import {catalogMissing352Y} from './catalog-missing352-Y-ledger.mjs';
 import {visualLegacyAttestations} from './visual-legacy-attestation.mjs';
 import {visualLegacyFacts,expandVisualLegacyKeys} from './visual-legacy-facts.mjs';
 import {visualPairLedger} from './visual-pair-ledger.mjs';
 import {visualReplacementLedgerK} from './visual-replacement-ledger-k.mjs';
+import {visualReplacementLedgerL} from './visual-replacement-ledger-l.mjs';
 import {deepBridgeLedger} from './deep-pair-ledger.mjs';
 import {assembleEvidence,catalogCases,kinds,tuple} from './edition-evidence-ledger.mjs';
 import {mkdir, readFile, readdir, copyFile, writeFile} from 'node:fs/promises';
@@ -20,12 +31,15 @@ export const bundles = {
     'src/client/navigation.js',
     'src/client/04-events.js'
   ],
+  trial: ['src/guest-trial.js','src/client/guest-trial.js'],
+  reasonCards: ['src/client/reason-cards.js'],
   review: [
     'src/client/05-ai-ab.js',
     'src/client/06-duplicates.js'
   ],
   server: [
     'src/work-reference.js',
+    'src/guest-trial.js',
     'src/server/01-providers.js',
     'src/server/02-storage.js',
     'src/server/03-taste-engine.js',
@@ -50,8 +64,10 @@ export const bundles = {
     'src/server/visual-pair-i-v130.js',
     'src/server/edition-claim-guard-v130.js',
     'src/server/mode-policy-v130.js',
+    'src/server/reason-grounding-m.js',
     'src/server/05-recommendations.js',
     'src/server/05-recommendations-preview-v130.js',
+    'src/server/guest-trial.js',
     'src/server/06-router.js'
   ]
 };
@@ -86,6 +102,8 @@ export async function compose(parts) {
     .map(source => source.replace(/\r\n/g, '\n').trimEnd())
     // Bundle without opt-in, full-line implementation notes. Do not rewrite code or literals.
     .map(source => parts === bundles.client ? source.replace(/^[ \t]*\/\/ @internal [^\n]*\n/gm, '') : source)
+    // Drop indentation in two code-only client modules (no multiline literals).
+    .map((source,i) => parts===bundles.client && ['src/client/02-recommendations.js','src/client/04-events.js'].includes(parts[i]) && !source.includes('\\\n') && source.split('\n').every(line=>(line.match(/`/g)||[]).length%2===0) ? source.replace(/^[ \t]+(?=\S)/gm,'') : source)
     .join('\n')}\n`;
 }
 
@@ -234,7 +252,19 @@ export async function composeServer(references = null) {
   const legacyVisualJ=expandVisualLegacyKeys(visualLegacyAttestations(),data);
   const legacyFactsJ=expandVisualLegacyKeys(visualLegacyFacts(),data);
   const replacementsK=await visualReplacementLedgerK(data,excludedIds);
-  return `const VISUAL_LEGACY_J=new Map(${JSON.stringify(legacyVisualJ)});\nconst VISUAL_REPLACEMENTS_K=new Map(${JSON.stringify(replacementsK.edges)});\nconst VISUAL_HOLDS_K=new Map(${JSON.stringify(replacementsK.holds)});\nconst VISUAL_RETAINED_K=new Map(${JSON.stringify(replacementsK.legacy)});\nconst VISUAL_FACTS_J=new Map(${JSON.stringify(legacyFactsJ)});\nconst VISUAL_PAIRS_I=${JSON.stringify(visualI.pairs)};\nconst VISUAL_IDENTITIES_I=new Map(${JSON.stringify(visualI.sources)});\nconst DEEP_ONLY_H=new Map(${JSON.stringify(deepOnly)});\nconst VERIFIED_PUBLIC_DEEP_IDS_V130=new Map(${JSON.stringify([...verifiedIds])});\nconst DEEP_PAIRS_V130 = ${JSON.stringify(deepPairs.entries)};\nconst INDEPENDENT_V130 = new Map(${JSON.stringify(compact)});\nconst WORK_REFERENCES = ${JSON.stringify(data)};\nconst EDITORIAL_EDITIONS = new Map(${JSON.stringify(editions)});\nconst CATALOG_NON_WORK_IDS = new Set(${JSON.stringify(excludedIds)});\n${await compose(bundles.server)}`;
+  const replacementsL=await visualReplacementLedgerL(data,excludedIds,exclusions.map(x=>x.id).filter(Boolean));
+  const mEvidence=await reasonGroundingLedgerM(),vEvidence=await homeFirstLedgerV(data,excludedIds);
+  const wEvidence=await catalogWideLedgerW(cases,excludedIds,mEvidence,vEvidence),oldReasons=[...mEvidence,...vEvidence,...wEvidence],x=await catalogMissing352X(cases,excludedIds,oldReasons);
+  const y=await catalogMissing352Y(cases,excludedIds,[...oldReasons,...x.edges]);
+  const verifiedReasonsM=[...oldReasons,...x.edges,...y.edges];
+  const archiveReasonsAB=await archiveMeaningAB(cases,excludedIds);
+  const firstPairsAC=await firstCardLedgerAC(cases,excludedIds,verifiedReasonsM,archiveReasonsAB,x.oldHolds);
+  const additionalAD=await threeModesLedgerAD(cases,excludedIds,[...verifiedReasonsM,...firstPairsAC]);
+  const additionalAE=await deepLedgerAE(cases,excludedIds,[...verifiedReasonsM,...firstPairsAC,...additionalAD]);
+  const search18AE=await search18LedgerAE(cases);
+  const reasonFactCorrectionsM=JSON.parse(await readFile(join(root,'quality/reason-grounding-m/post-panel-fact-corrections.json'),'utf8'));
+  const reasonFacetIndexM=new Map(compact),reasonFactKeysM=new Set();for(const r of reasonFactCorrectionsM){const k=r.edition+'|'+r.facet;if(reasonFactKeysM.has(k)||reasonFacetIndexM.get(r.edition)?.[r.facet]?.text!==r.old||!r.replacement?.trim()||!r.url?.startsWith('https://')||!r.anchor||!r.label)throw Error('M fact correction not bound to old exact field '+k);reasonFactKeysM.add(k);}
+  return `const REASON_FACT_CORRECTIONS_M=new Map(${JSON.stringify(reasonFactCorrectionsM.map(x=>[x.edition+'|'+x.facet,x]))});\nconst MISSING_COVERAGE_X=new Set(${JSON.stringify(x.missing)});\nconst REASON_HOLDS_X=new Set(${JSON.stringify(x.oldHolds)});\nconst SEARCH_IDENTITY_RECOVERY_Y=${JSON.stringify(y.identity)};\nconst SEARCH_IDENTITIES_AE=${JSON.stringify(search18AE)};\nconst VERIFIED_REASONS_M=${JSON.stringify(verifiedReasonsM)};\nconst ARCHIVE_CHECKED_AB=${JSON.stringify(archiveReasonsAB)};\nconst FIRST_CHECKED_AC=${JSON.stringify([...firstPairsAC,...additionalAD,...additionalAE])};\nconst VISUAL_LEGACY_J=new Map(${JSON.stringify(legacyVisualJ)});\nconst VISUAL_REPLACEMENTS_K=new Map(${JSON.stringify(replacementsK.edges)});\nconst VISUAL_HOLDS_K=new Map(${JSON.stringify(replacementsK.holds)});\nconst VISUAL_RETAINED_K=new Map(${JSON.stringify(replacementsK.legacy)});\nconst VISUAL_REPLACEMENTS_L=new Map(${JSON.stringify(replacementsL.edges)});\nconst VISUAL_HOLDS_L=new Map(${JSON.stringify(replacementsL.holds)});\nconst VISUAL_RETAINED_L=new Map(${JSON.stringify(replacementsL.legacy)});\nconst VISUAL_FACTS_J=new Map(${JSON.stringify(legacyFactsJ)});\nconst VISUAL_PAIRS_I=${JSON.stringify(visualI.pairs)};\nconst VISUAL_IDENTITIES_I=new Map(${JSON.stringify(visualI.sources)});\nconst DEEP_ONLY_H=new Map(${JSON.stringify(deepOnly)});\nconst VERIFIED_PUBLIC_DEEP_IDS_V130=new Map(${JSON.stringify([...verifiedIds])});\nconst DEEP_PAIRS_V130 = ${JSON.stringify(deepPairs.entries)};\nconst INDEPENDENT_V130 = new Map(${JSON.stringify(compact)});\nconst WORK_REFERENCES = ${JSON.stringify(data)};\nconst EDITORIAL_EDITIONS = new Map(${JSON.stringify(editions)});\nconst CATALOG_NON_WORK_IDS = new Set(${JSON.stringify(excludedIds)});\n${await compose(bundles.server)}`;
 }
 
 async function build() {
@@ -242,9 +272,12 @@ async function build() {
   await mkdir(join(root, 'dist/server'), {recursive: true});
   await writeFile(join(root, 'dist/client/app.js'), await compose(bundles.client));
   await writeFile(join(root, 'dist/client/ai-ab.js'), await compose(bundles.review));
+  await writeFile(join(root, 'dist/client/guest-trial.js'), await compose(bundles.trial));
+  await writeFile(join(root, 'dist/client/reason-cards.js'), await compose(bundles.reasonCards));
   const references = await workReferences();
   await writeFile(join(root, 'dist/server/index.js'), await composeServer(references));
   await writeFile(join(root, 'dist/client/work-reference.json'), JSON.stringify(references));
+  await writeFile(join(root, 'dist/client/search-editions-AE.json'), JSON.stringify(await search18LedgerAE(await catalogCases(references))));
   await writeFile(join(root, 'dist/client/search-catalog.json'), JSON.stringify(await instantReferences()));
 
   // Sites serves root assets while local previews use dist/client. Keep both views in sync.

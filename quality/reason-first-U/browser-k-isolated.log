@@ -1,0 +1,15 @@
+[WebServer] (node:38) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 4 tests using 2 workers
+
+(node:50) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:51) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [desktop-chromium] › tests/e2e/visual-replacement-k.spec.mjs:6:1 › a new verified replacement is visibly evidence-linked and its preview address survives refresh (3.2s)
+  ✓  2 [mobile-chromium] › tests/e2e/visual-replacement-k.spec.mjs:6:1 › a new verified replacement is visibly evidence-linked and its preview address survives refresh (3.5s)
+  ✓  3 [desktop-chromium] › tests/e2e/visual-replacement-k.spec.mjs:39:1 › rejected non-visual prose comparison is held honestly and a shorter deck explains the gap (2.1s)
+  ✓  4 [mobile-chromium] › tests/e2e/visual-replacement-k.spec.mjs:39:1 › rejected non-visual prose comparison is held honestly and a shorter deck explains the gap (2.1s)
+
+  4 passed (9.8s)

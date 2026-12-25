@@ -15,12 +15,12 @@
   <title>취향 성좌 — 장르 밖으로 이어지는 작품</title>
   <link rel="stylesheet" href="styles.css?v=3" />
   <link rel="stylesheet" href="live-search.css" />
-  <link rel="stylesheet" href="archive.css?v=54" />
+  <link rel="stylesheet" href="archive.css?v=56" />
   <link rel="stylesheet" href="pwa.css?v=45" />
   <link rel="stylesheet" href="accessibility.css?v=45" />
-  <link rel="stylesheet" href="metadata.css?v=84" />
+  <link rel="stylesheet" href="metadata.css?v=87" />
   <link rel="stylesheet" href="ai-ab.css?v=1" />
-  <link rel="stylesheet" href="poster-nebula.css?v=4" />
+  <link rel="stylesheet" href="poster-nebula.css?v=6" />
 </head>
 <body>
   <a class="skip-link" href="#mainContent">본문으로 건너뛰기</a>
@@ -29,7 +29,7 @@
     <nav aria-label="주요 메뉴">
       <button id="installApp" class="install-app" type="button" hidden>앱 설치</button>
       <button class="nav-btn active" data-view="discover">탐색</button>
-      <button class="nav-btn" data-view="archive">내 성좌 <span id="archiveCount" class="count">2</span></button>
+      <button class="nav-btn" data-view="archive"><span id="archiveNavLabel">내 성좌</span> <span id="archiveCount" class="count">2</span></button>
       <button id="metadataReviewBtn" class="nav-btn" type="button" hidden>관리 설정 <span id="metadataReviewCount" class="count">0</span></button>
     </nav>
     <button id="authButton" class="auth-button" type="button" hidden><span id="authLabel">로그인</span></button>
@@ -44,8 +44,8 @@
       <div class="nebula-hero">
       <div class="intro">
         <p class="eyebrow">CROSS-MEDIA TASTE ARCHIVE</p>
-        <h1>당신은 장르를 좋아하는 것이 아닐지도 모릅니다.</h1>
-        <p class="lead">좋아하는 작품 하나를 골라보세요. 작품을 좋아한 <em>이유</em>를 따라 장르 밖으로 데려가 드릴게요.</p>
+        <h1><span class="desktop-hero-copy">당신은 장르를 좋아하는 것이 아닐지도 모릅니다.</span><span class="mobile-hero-copy">취향이 이끄는 다음 작품</span></h1>
+        <p class="lead"><span class="desktop-hero-copy">좋아하는 작품 하나를 골라보세요. 작품을 좋아한 <em>이유</em>를 따라 장르 밖으로 데려가 드릴게요.</span><span class="mobile-hero-copy">좋아하는 작품을 고르고, 장르 밖의 연결을 발견하세요.</span></p>
         <div class="search-wrap">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 5 5"></path></svg>
           <input id="searchInput" type="search" role="combobox" placeholder="영화·책·애니 제목을 검색하세요" autocomplete="off" aria-label="작품 검색" aria-autocomplete="list" aria-controls="searchResults" aria-expanded="false" />
@@ -58,7 +58,7 @@
         </div>
         <div id="sourceStatus" class="source-status" aria-live="polite"><span class="live-dot"></span> Open Library · AniList 실시간 검색 준비됨</div>
       </div>
-      <div class="nebula-stage" role="group" aria-label="포스터 성운">
+      <div id="nebulaStage" class="nebula-stage" role="group" aria-label="포스터 성운">
         <svg class="nebula-orbit" viewBox="0 0 580 440" aria-hidden="true" focusable="false">
           <g transform="rotate(-21 290 230)" fill="none" stroke="#a894f1">
             <ellipse cx="290" cy="218" rx="252" ry="96" opacity=".38" />
@@ -69,7 +69,7 @@
           <g fill="#d7ff57"><circle cx="203" cy="343" r="2.5" /><circle cx="501" cy="206" r="2" /></g>
         </svg>
         <button class="orbit-pick" type="button" data-orbit-pick hidden><span class="orbit-art"><img alt="" /></span><span class="orbit-title"></span></button>
-        <a class="nebula-featured" href="#workSection" aria-label="신세기 에반게리온 작품 정보">
+        <a class="nebula-featured" href="#workSection">
           <div id="workPoster" class="poster poster-eva" role="img" aria-label="신세기 에반게리온 포스터"><span>NEON<br />GENESIS<br /><b>EVANGELION</b></span></div>
           <span class="poster-jump">작품 정보 ↓</span>
         </a>
@@ -82,11 +82,10 @@
         <div class="selected-work">
           <div class="work-copy">
             <img id="detailPoster" class="detail-poster" alt="" width="64" height="94" hidden />
-            <div class="work-meta"><span id="workType">ANIME</span><span>·</span><span id="workYear">1995</span><span id="workSource" class="award" hidden></span></div>
+            <div class="work-meta"><span id="workType">ANIME</span><span>·</span><span id="workYear">1995</span></div>
             <h2 id="workTitle">신세기 에반게리온</h2>
             <p id="workCreator">안노 히데아키</p>
             <blockquote id="workQuote">“고슴도치의 딜레마를 세계의 종말까지 밀어붙인 작품.”</blockquote>
-            <div id="tasteTags" class="tags"></div>
             <button id="saveBtn" class="save-btn"><span>＋</span> 내 성좌에 담기</button>
             <section id="saveAuthCard" class="inline-auth" aria-labelledby="saveAuthTitle" hidden>
               <h3 id="saveAuthTitle">이 작품을 내 성좌에 담으세요</h3>
@@ -95,17 +94,25 @@
               <p class="auth-message" role="status"></p>
             </section>
           </div>
-          <div class="work-facts">
-            <div class="score-row"><span>BRIDGE SCORE</span><strong id="bridgeScore">94</strong><div class="meter"><i id="bridgeMeter" style="width:94%"></i></div><small>매체와 장르 사이를 연결하는 힘</small></div>
-            <div class="bridge-context">
-              <div id="bridgeAxes" class="bridge-axes" aria-label="매체별 연결 가능성"></div>
-              <h3 class="award-heading">주요 수상 · 선정 · 국가</h3>
-              <div id="awardContext" class="award-context"></div>
-              <div id="publisherContext" class="publisher-context" hidden></div>
-              <div id="metadataProvenance" class="metadata-provenance" hidden></div>
-              <button id="reportMetadataBtn" class="metadata-report-btn" type="button">포스터·연도·창작자 정보 수정 제안</button>
+          <details class="work-facts" id="workDetails">
+            <summary>작품 상세 정보 <span class="desktop-hero-copy">수상·정보 출처·연결 지표</span><span class="mobile-hero-copy">소개·포스터·정보 출처</span></summary>
+            <div id="mobileWorkOverview"></div>
+            <div class="work-detail-grid">
+              <section>
+                <div class="work-detail-label">작품 정보 출처 <span id="workSource" class="award" hidden></span></div>
+                <div id="tasteTags" class="tags"></div>
+                <div class="score-row"><span>연결 지표</span><strong id="bridgeScore">94</strong><div class="meter"><i id="bridgeMeter" style="width:94%"></i></div><small>작품 평점이 아닌 내부 연결 지표</small></div>
+                <div id="bridgeAxes" class="bridge-axes" aria-label="매체별 연결 가능성"></div>
+              </section>
+              <section class="bridge-context">
+                <h3 class="award-heading">주요 수상 · 선정 · 국가</h3>
+                <div id="awardContext" class="award-context"></div>
+                <div id="publisherContext" class="publisher-context" hidden></div>
+                <div id="metadataProvenance" class="metadata-provenance" hidden></div>
+                <button id="reportMetadataBtn" class="metadata-report-btn" type="button">포스터·연도·창작자 정보 수정 제안</button>
+              </section>
             </div>
-          </div>
+          </details>
         </div>
 
         <div class="journey-head">
@@ -128,7 +135,8 @@
         <p class="auth-message" role="status"></p>
       </section>
       <div id="archiveContent">
-      <div class="archive-head"><div><p class="eyebrow">MY CONSTELLATION</p><h1>나의 취향은<br />어떤 모양일까?</h1></div><p id="tasteStatement">당신은 SF를 좋아하는 사람이 아니라,<br/><strong>정체성과 고독을 다루는 작품</strong>을 좋아합니다.</p></div>
+      <details id="archiveAnalysisDetails" class="archive-analysis"><summary>취향 지도 · 분석 지표 · 리포트 보기</summary>
+      <div class="archive-head"><div><p class="eyebrow">MY CONSTELLATION</p><h1>나의 취향은<br />어떤 모양일까?</h1></div><p id="tasteStatement">저장한 작품의 취향 단서를 분석하고 있어요.</p></div>
       <div class="archive-grid">
         <div class="map-card">
             <div class="card-title"><span>취향 지도</span><small>작품과 선을 눌러 연결 이유를 확인하세요</small></div>
@@ -156,6 +164,7 @@
         <div id="tasteReportBody" class="taste-report-body"><p class="report-empty">작품을 저장하면 취향 리포트가 만들어집니다.</p></div>
         <p class="report-privacy">별점과 개인 한줄평은 공유 요약에 포함되지 않습니다.</p>
       </section>
+      </details>
       <section class="archive-manager" aria-labelledby="archiveManagerTitle">
         <div class="manager-heading"><div><p class="eyebrow">ARCHIVE LIBRARY</p><h2 id="archiveManagerTitle">저장 작품 관리</h2></div><small id="archiveResultCount">0개 작품</small></div>
         <div class="archive-portability" aria-label="아카이브 백업과 복원">
@@ -306,6 +315,6 @@
     <p id="authMessage" class="auth-message" role="status"></p>
     <a class="auth-privacy" href="/privacy.html">개인정보 안내</a>
   </dialog>
-  <script src="app.js?v=130.1"></script>
+  <script src="app.js?v=131.0"></script>
 </body>
 </html>

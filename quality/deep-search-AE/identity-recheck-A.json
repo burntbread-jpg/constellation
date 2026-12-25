@@ -1,0 +1,117 @@
+[
+  {
+    "id": "d05244e9f465412dc482",
+    "grade": "strict",
+    "checked": [
+      "https://www.wikidata.org/wiki/Q2659146",
+      "https://www.wikidata.org/wiki/Q547120",
+      "https://www.acmi.net.au/works/105622--the-fall/",
+      "https://www.berlinale.de/en/2007/programme/20071952.html"
+    ],
+    "rationale": "Wikidata exact Q2659146 is Glen A Larson's 1981–86 ABC TV series. Q547120 identifies Tarsem Singh's 2006 film and links exact TMDB movie 14784; ACMI independent archive crosslinks same key (its local release/collection date is 2008)."
+  },
+  {
+    "id": "fd258b5042f8e4055e2d",
+    "grade": "strict",
+    "checked": [
+      "https://www.viz.com/manga-books/manga/yuyu-hakusho-volume-1-0/product/159",
+      "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-871273-4",
+      "https://anilist.co/anime/759/",
+      "https://gkids.com/films/tokyo-godfathers/"
+    ],
+    "rationale": "Publisher title and creator match canonical manga series; AniList official indexed record exact /anime/759/ confirms Tokyo Godfathers, 2003 and Satoshi Kon director, corroborated by GKIDS. Direct AniList open blocked but provider-indexed full record returned, not guessing key."
+  },
+  {
+    "id": "c74c533cb752304432ad",
+    "grade": "strict",
+    "checked": [
+      "https://play.google.com/store/books/details/%EB%85%B8%EC%A7%80%EC%96%91_%EC%9A%B0%EB%A6%AC%EB%8A%94_%EC%95%84%EB%A6%84%EB%8B%B5%EA%B2%8C_%EC%96%B4%EA%B8%8B%EB%82%98%EC%A7%80?id=9GZ3EAAAQBAJ",
+      "https://mmd.bretbernhoft.com/films/drive-my-car-2021/",
+      "https://developer.themoviedb.org/v4/reference/account-movie-recommendations"
+    ],
+    "rationale": "Exact Google Play ebook id shows title, both authors, Jun 2022, Dongnyeok. TMDB official documentation indexed sample has id 758866, title Drive My Car and 2021 date; opened independent Movie Metadata explicitly crosslinks 758866 and names Hamaguchi."
+  },
+  {
+    "id": "27d5c2a4a576aae6abee",
+    "grade": "strict",
+    "checked": [
+      "https://www.wikidata.org/wiki/Q106538796",
+      "https://www.tms-e.co.jp/alltitles/2000s/587101.html",
+      "https://watch.afi.com/movie/whiplash",
+      "https://www.themoviedb.org/movie/244786"
+    ],
+    "rationale": "Q106538796 2005 anime links TMDB television ID 35175. AFI exact Whiplash film page has direct outbound Read More on Movie DB link, clicked and confirmed destination /movie/244786 (TMDB itself inaccessible); AFI credits exact director/year."
+  },
+  {
+    "id": "ddf13dbce33b896aecac",
+    "grade": "strict",
+    "checked": [
+      "https://anilist.co/manga/34632/",
+      "https://www.viz.com/goodnight-punpun",
+      "https://www.wikidata.org/wiki/Q1329381"
+    ],
+    "rationale": "Official AniList indexed /manga/34632/ title Oyasumi Punpun and Inio Asano story/art, corroborated publisher (direct AniList open inaccessible). Wikidata Q1329381 is 2001 Shunji Iwai film with TMDB movie ID 16664."
+  },
+  {
+    "id": "4b1811f9485a4b807fac",
+    "grade": "strict",
+    "checked": [
+      "https://mooveedb.com/tv/2018/steins-gate-0-78102",
+      "https://github.com/jxxghp/MoviePilot/issues/5373",
+      "https://steinsgate0-anime.com/",
+      "https://openlibrary.org/works/OL109524W/Solaris"
+    ],
+    "rationale": "MooveeDB precise 2018 anime record references TMDb 78102; independently explicit same direct TMDB URL in MoviePilot report (metadata matching bug noted, not contradiction of the TMDB ID); official anime website names Kawamura Kenichi director. OpenLibrary exact work identifies Solaris (1961), Stanislaw Lem."
+  },
+  {
+    "id": "0fa97fceef9a342dda98",
+    "grade": "contradiction",
+    "checked": [
+      "https://mmd.bretbernhoft.com/films/us-2019/",
+      "https://openlibrary.org/works/OL26860869W/Frankenstein"
+    ],
+    "rationale": "Movie Metadata direct crosslink confirms Us 2019 Peele TMDB 458723. But the actual opened OpenLibrary exact key OL26860869W identifies 'Frankenstein: ou O Prometeu Moderno' as a 2017 edition/work entry, not exact 1818 original; hold/replace provider, irrespective of correct Gutenberg semantic excerpt."
+  },
+  {
+    "id": "e5af46989b4719c0ebc4",
+    "grade": "strict",
+    "checked": [
+      "https://www.wikidata.org/wiki/Q110246392",
+      "https://www.wikidata.org/wiki/Q82204008",
+      "https://www.netflix.com/kr-en/title/81610895",
+      "https://www.criterion.com/films/30469-portrait-of-a-lady-on-fire"
+    ],
+    "rationale": "Exact Wikidata records identify 2022 Korean series and TMDB TV 134675, and 2019 Sciamma film with TMDB movie 531428, consistent with Netflix/Criterion primary identities."
+  },
+  {
+    "id": "55b938cd5aa9361b6d7b",
+    "grade": "strict",
+    "checked": [
+      "https://www.gutenberg.org/cache/epub/11/pg11-images.html",
+      "https://www.acmi.net.au/works/100413--the-girl-who-leapt-through-time/",
+      "https://gkids.com/films/the-girl-who-leapt-through-time/"
+    ],
+    "rationale": "Canonical series ID matches exact Lewis Carroll Alice's Adventures in Wonderland text. ACMI 2006 film archive entry crosslinks tmdb-movie-14069 and GKIDS verifies Hosoda film."
+  },
+  {
+    "id": "580e5bfd2c852001e92d",
+    "grade": "strict",
+    "checked": [
+      "https://www.wikidata.org/wiki/Q130902336",
+      "https://mooveedb.com/tv/2025/buried-hearts-271309",
+      "https://www.acmi.net.au/works/61101--memento/"
+    ],
+    "rationale": "Wikidata Q130902336 Buried Hearts exact TMDB TV 271309 and opened MooveeDB 2025 record corroborate. ACMI museum film record 2000 Memento links movie 77 exactly."
+  },
+  {
+    "id": "fdfaed8a3651e5a15d64",
+    "grade": "strict",
+    "checked": [
+      "https://www.viz.com/manga-books/manga/hikaru-no-go-volume-1/product/337",
+      "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-872717-2&mode=1",
+      "https://www.acmi.net.au/works/118177--gattaca/",
+      "https://www.sonypictures.com/movies/gattaca"
+    ],
+    "rationale": "VIZ and Japanese original publisher exact manga creators Hotta and Obata (vol.1 collected in 1999 following serial start), canonical series correct. ACMI archive links TMDB movie 782, 1997, and Sony confirms Gattaca edition."
+  }
+]

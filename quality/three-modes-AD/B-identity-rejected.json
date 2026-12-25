@@ -1,0 +1,44 @@
+[
+  {
+    "seedIndex": 540,
+    "source": "BOOK|1884|허클베리 핀의 모험",
+    "sourceId": "catalog:book:허클베리핀의모험:series",
+    "sourceCreator": "마크 트웨인",
+    "mode": "mood",
+    "target": "MANGA|1994|몬스터",
+    "targetId": "anilist:139395",
+    "targetCreator": "우라사와 나오키",
+    "reason": "〈허클베리 핀의 모험〉에서 허크는 메리 제인의 재산을 지켜주고 싶지만 사기꾼을 고발하면 짐까지 위험해질까 두려워합니다. 〈몬스터〉에서는 덴마가 출세보다 생명을 살린다는 소명을 따랐던 결단이 돌이킬 수 없는 공포의 근원이 됩니다. 남을 돕고 싶다는 마음조차 또 다른 피해를 불러올 수 있다는 사실 앞에서, 선의를 믿기 어려워지는 조마조마한 긴장입니다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/76/pg76-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "Chapter XXVIII: 사기꾼의 정체를 밝히려다 다른 사람(짐)의 안전을 걱정하는 허크"
+    },
+    "targetEvidence": {
+      "url": "https://www.viz.com/monster",
+      "label": "VIZ 원작 만화 출판사 안내",
+      "anchor": "VIZ Perfect Edition Vol.1 소개: 출세보다 의사의 소명을 선택한 덴마가 야기한 결과"
+    }
+  },
+  {
+    "seedIndex": 445,
+    "source": "FILM|1934|보물섬",
+    "sourceId": "wikidata:Q2634066",
+    "sourceCreator": "빅터 플레밍",
+    "mode": "mood",
+    "target": "MANGA|1994|몬스터",
+    "targetId": "anilist:139395",
+    "targetCreator": "우라사와 나오키",
+    "reason": "〈보물섬〉(1934)의 짐은 친구가 된 롱 존 실버가 뒤에서 동료들을 위협할 계획을 세우는 것을 듣고도 이후 자신을 보호한 그를 외면하지 못합니다. 〈몬스터〉의 덴마는 생명을 살린다는 소명에 충실했던 과거의 행동이 끔찍한 결과와 연결되었음을 깨닫습니다. 신뢰와 선의가 위험을 낳았다는 사실 때문에 친밀함이나 양심이 더 이상 마음을 편하게 해 주지 못하는 불편한 여운입니다.",
+    "sourceEvidence": {
+      "url": "https://catalog.afi.com/Film/4038-TREASURE-ISLAND?cxt=filmography",
+      "label": "AFI 1934 영화 카탈로그",
+      "anchor": "AFI 1934 Synopsis: 실버의 계획을 우연히 듣고 나중에 실버의 보호를 받으며 그를 풀어주는 짐"
+    },
+    "targetEvidence": {
+      "url": "https://www.viz.com/monster",
+      "label": "VIZ 원작 만화 출판사 안내",
+      "anchor": "VIZ Perfect Edition 1권 공식 소개: 의사의 생명 구하기 소명에 따른 선택의 무서운 결과"
+    }
+  }
+]

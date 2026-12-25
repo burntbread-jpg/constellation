@@ -1,0 +1,470 @@
+{
+  "target": {
+    "strict": 12,
+    "partial": 11,
+    "failed": 13,
+    "slots": 36,
+    "shown": 29,
+    "blank": 7,
+    "shownStrict": 12,
+    "newShown": 10,
+    "newStrict": 9,
+    "newNonpass": [
+      {
+        "id": "L-target-249-1",
+        "source": "MANGA|2011|치하야후루",
+        "target": "FILM|2000|화양연화",
+        "sourceId": "googlebooks:oMIDqAAACAAJ",
+        "targetId": "tmdb:movie:843",
+        "reason": "인물을 돋보이게 하려고 옷을 배경과 다른 색으로 칠하는 대신 둘을 붙인다. 표지의 기모노는 꽃 속에, 영화 속 치파오는 벽지 속에 스며들어 얼굴이 먼저 떠오른다.\n〈치하야후루〉 한국판 12권 표지에서 고개를 숙인 인물의 붉은 기모노는 뒤의 붉은 꽃과 같은 면을 이룬다. 검은 여백에선 얼굴과 흰 세로 서명이 더 또렷해진다.\n〈화양연화〉 영화 초반 수리전의 치파오 무늬는 사무실과 아파트의 벽지에 섞여 보인다. 의상이 인물을 배경에서 떼어내지 않고 도리어 공간에 묶는 식이다.",
+        "grade": "partial",
+        "reviewReason": "Korean vol.12 cover and its Google volume ID verified; blossoms and red clothing visually merge. Sydney Opera House describes wallpaper matching. Independently inspected film frames show her floral dress echoing curtains at home, and green office blinds/paint behind her back, not matching patterns on office wallpaper. General costume/décor comparison works, but the precise claim about both walls is not verified at frame level.",
+        "checked": [
+          "https://image.aladin.co.kr/product/1423/30/cover500/8925870568_1.jpg",
+          "https://stories.sydneyoperahouse.com/stage-direction-in-the-mood-for-love/",
+          "https://books.google.co.kr/books?id=oMIDqAAACAAJ",
+          "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=14233046",
+          "https://www.auroraamidon.com/uploads/1/1/7/9/117985765/image-0_orig.png",
+          "https://www.auroraamidon.com/uploads/1/1/7/9/117985765/image-1_orig.png"
+        ],
+        "replacementL": {
+          "row": 455,
+          "id": "9dfa5e42f2bf409dccce45c6",
+          "oldEdition": "FILM|2014|위플래쉬"
+        }
+      }
+    ],
+    "othersShown": 19,
+    "othersStrict": 3,
+    "shownNonpass": [
+      {
+        "id": "L-target-213-2",
+        "source": "ANIME|1998|마스터 키튼",
+        "target": "FILM|2013|Her",
+        "sourceId": "tmdb:tv:34674",
+        "targetId": "fallback:film:her",
+        "reason": "프레임 안의 배치 · 〈마스터 키튼〉: 사물 단서의 근접 그림과 인물 반응을 교차 제시. 〈Her〉: 군중의 도시에서 주인공 얼굴만 가까이 남기는 구도.",
+        "grade": "partial",
+        "reviewReason": "The gun cel and van Hoytema’s extreme close-ups on Phoenix support observant framing, but one Keaton cel does not demonstrate alternating objective detail/reaction shots; the crowd framing is not localized.",
+        "checked": [
+          "https://comics.ha.com/itm/animation-art/production-cel/master-keaton-charlie-mcbain-production-cel-with-animation-drawing-madhouse-1998-tota/a/342619-92089.s",
+          "https://www.latimes.com/entertainment/movies/moviesnow/la-et-mn-her-spike-jonze-cinematography-20131226-story.html"
+        ],
+        "replacementL": null
+      },
+      {
+        "id": "L-target-213-3",
+        "source": "ANIME|1998|마스터 키튼",
+        "target": "GAME|2022|SIGNALIS",
+        "sourceId": "tmdb:tv:34674",
+        "targetId": "static:game:SIGNALIS",
+        "reason": "프레임 안의 배치 · 〈마스터 키튼〉: 사물 단서의 근접 그림과 인물 반응을 교차 제시. 〈SIGNALIS〉: 강렬한 단색 바탕 위에 굵은 문자를 배치한 삽입 화면.",
+        "grade": "partial",
+        "reviewReason": "Keaton’s object detail is supported but the alternation is not. Rose-engine’s game is identifiable; a monochrome type insert and a clues/reaction edit are different operations and the card does not specify a useful relationship.",
+        "checked": [
+          "https://comics.ha.com/itm/animation-art/production-cel/master-keaton-charlie-mcbain-production-cel-with-animation-drawing-madhouse-1998-tota/a/342619-92089.s",
+          "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+          "https://www.youtube.com/watch?v=4KFiOp2o4L8"
+        ],
+        "replacementL": null
+      },
+      {
+        "id": "L-target-354-2",
+        "source": "ANIME|2009|강철의 연금술사 BROTHERHOOD",
+        "target": "FILM|1953|동경 이야기",
+        "sourceId": "tmdb:tv:31911",
+        "targetId": "catalog:film:동경이야기:1953",
+        "reason": "편집과 움직임의 박자 · 〈강철의 연금술사 BROTHERHOOD〉: 짧게 과장된 인물 개그 그림에서 정교한 움직임으로 전환. 〈동경 이야기〉: 인물 대화 사이에 빈 마을 풍경을 끼우는 편집.",
+        "grade": "partial",
+        "reviewReason": "Kameda discusses comedy and more realistic action, not a located gag-to-action cut; the Ozu sources establish interstitial setting shots, not a recurring interruption within dialogue. The shared rhythmic function is underspecified.",
+        "checked": [
+          "https://fullfrontal.moe/kameda/",
+          "https://www.criterion.com/current/posts/301-tokyo-story",
+          "https://ds-archive.haverford.edu/japanesemodernism/exhibits/show/female-characters-in-ozu-yasuj/ozu-s-cinematic-style"
+        ],
+        "replacementL": null
+      },
+      {
+        "id": "L-target-354-3",
+        "source": "ANIME|2009|강철의 연금술사 BROTHERHOOD",
+        "target": "MANGA|1996|도박묵시록 카이지",
+        "sourceId": "tmdb:tv:31911",
+        "targetId": "catalog:manga:도박묵시록카이지:series",
+        "reason": "선과 형태의 움직임 · 〈강철의 연금술사 BROTHERHOOD〉: 연성진의 기하학적 선이 움직이며 빛나는 화면. 〈도박묵시록 카이지〉: 극단적으로 길어진 얼굴 윤곽과 뾰족한 선.",
+        "grade": "partial",
+        "reviewReason": "A Brotherhood transmutation array and the 1996 Kaiji artwork are identifiable, but the card does not distinguish drawn versus moving/lighted lines in the specified scene, or explain a function shared with Fukumoto’s pointed faces.",
+        "checked": [
+          "https://www.hagaren.jp/about/story.html",
+          "https://www.kodansha.co.jp/comic/products/0000008292",
+          "https://yanmaga.jp/columns/articles/726"
+        ],
+        "replacementL": null
+      },
+      {
+        "id": "L-target-15-1",
+        "source": "BOOK|1989|남아 있는 나날",
+        "target": "ANIME|2001|센과 치히로의 행방불명",
+        "sourceId": "openlibrary:/works/OL59048W",
+        "targetId": "catalog:anime:센과치히로의행방불명:2001",
+        "reason": "공간을 나누는 방식 · 〈남아 있는 나날〉: 손님이 머무는 방과 집사가 이동하는 저택의 업무 공간을 구분해 묘사. 〈센과 치히로의 행방불명〉: 터널과 다리와 계단을 지나 공간의 층을 이동하는 구성.",
+        "grade": "fail",
+        "reviewReason": "The 1989 Ishiguro work ID is authentic but the comparison explicitly describes what the narrator says about different rooms. No printed visual work or layout is being compared to Ghibli’s spatial staging.",
+        "checked": [
+          "https://openlibrary.org/works/OL59048W",
+          "https://www.ghibli.jp/gallery/chihiro003.jpg"
+        ],
+        "replacementL": null
+      },
+      {
+        "id": "L-target-269-1",
+        "source": "BOOK|2020|변신·단식 광대",
+        "target": "FILM|2014|버드맨",
+        "sourceId": "googlebooks:Bo7VDwAAQBAJ",
+        "targetId": "tmdb:movie:194662",
+        "reason": "공간을 나누는 방식 · 〈변신·단식 광대〉: 방 안 인물과 닫힌 문 밖 가족의 위치를 묘사하는 문장. 〈버드맨〉: 무대와 무대 뒤 복도를 끊지 않고 연결하는 동선.",
+        "grade": "fail",
+        "reviewReason": "The Korean Changbi Kafka edition is prose; the placement of Gregor and family on either side of the door is narrated, not a page image/layout. Lubezki confirms Birdman’s corridor choreography but that does not supply a visual comparison for the book.",
+        "checked": [
+          "https://www.changbi.com/BookDetail?bookid=3398",
+          "https://www.arri.com/news-en/emmanuel-lubezki-asc-amc-on-birdman-/47552-47552"
+        ],
+        "replacementL": null
+      },
+      {
+        "id": "L-target-526-1",
+        "source": "BOOK|1865|이상한 나라의 앨리스",
+        "target": "ANIME|2013|진격의 거인",
+        "sourceId": "catalog:undefined",
+        "targetId": "catalog:anime:진격의거인:2013",
+        "reason": "비교해서 읽을 지점 · 작은 인물과 큰 공간의 크기 대비\n〈이상한 나라의 앨리스〉 작은 문과 높은 탁자, 좁은 방에 비해 몸의 크기가 반복해서 변한다. 글로 기술된 크기의 대비가 새로운 장애물을 번갈아 만들어 낸다.\n〈진격의 거인〉 초대형 거인의 덩치를 이미 거대하게 설정한 50m 성벽과 견주어 보여 준다. 익숙한 경계의 높이가 인물의 크기를 읽는 기준이다.",
+        "grade": "fail",
+        "reviewReason": "The Alice side explicitly invokes scale described in words. The presence of real Tenniel illustrations elsewhere does not make this displayed claim visual. WIT and MBS identify the second side.",
+        "checked": [
+          "https://www.gutenberg.org/cache/epub/11/pg11-images.html",
+          "https://www.witstudio.co.jp/works/shingeki",
+          "https://www.mbs.jp/shingeki/sp/select-1st/01.shtml",
+          "https://www.themorgan.org/printed-books/246978"
+        ],
+        "replacementL": null
+      },
+      {
+        "id": "L-target-487-2",
+        "source": "FILM|1994|쇼생크 탈출",
+        "target": "FILM|1958|현기증",
+        "sourceId": "tmdb:movie:278",
+        "targetId": "catalog:film:현기증:1958",
+        "reason": "선과 형태의 움직임 · 〈쇼생크 탈출〉: 감옥의 수직 창살과 반복되는 복도 구조. 〈현기증〉: 나선 계단과 회전하는 나선 무늬의 반복.",
+        "grade": "partial",
+        "reviewReason": "Deakins’ cell block and Bass’s turning title spirals are verifiable. The tower stairs visible in the original frame wrap in straight flights around a square shaft, not a literal curved spiral; the card conflates the title and stair geometry and does not explain their function versus bars.",
+        "checked": [
+          "https://theasc.com/article/flashback-the-shawshank-redemption/",
+          "https://catalog.afi.com/Catalog/MovieDetails/52788",
+          "https://api.pageplace.de/preview/DT0400.9780197682890_A49201594/preview-9780197682890_A49201594.pdf#page=14"
+        ],
+        "replacementL": null
+      },
+      {
+        "id": "L-target-487-3",
+        "source": "FILM|1994|쇼생크 탈출",
+        "target": "ANIME|1998|Serial Experiments Lain",
+        "sourceId": "tmdb:movie:278",
+        "targetId": "fallback:anime:lain",
+        "reason": "선과 형태의 움직임 · 〈쇼생크 탈출〉: 감옥의 수직 창살과 반복되는 복도 구조. 〈Serial Experiments Lain〉: 전깃줄이 하늘을 수직·수평으로 가로지르는 이미지.",
+        "grade": "partial",
+        "reviewReason": "Deakins’ stacked cells and Konaka’s account of the wired sky support recurrent linear environments. The card lists bars and electrical wires without locating a particular framing, vertical wire direction, or a shared use of the lines to shape the viewer’s attention.",
+        "checked": [
+          "https://theasc.com/article/flashback-the-shawshank-redemption/",
+          "https://www.konaka.com/alice6/lain/hkint_e.html"
+        ],
+        "replacementL": null
+      },
+      {
+        "id": "L-target-323-3",
+        "source": "FILM|1943|제인 에어",
+        "target": "FILM|2018|버닝",
+        "sourceId": "tmdb:movie:22744",
+        "targetId": "catalog:film:버닝:2018",
+        "reason": "빛과 그림자의 배치 · 〈제인 에어〉: 흑백 화면에 깊은 그림자와 촛불 계열의 밝은 점을 대비. 〈버닝〉: 해 질 녘 역광 속 춤추는 인물의 실루엣.",
+        "grade": "partial",
+        "reviewReason": "The candlestick in a dark corridor is visible, and Lee confirms following Hae-mi against the sunset. The card places a point light next to a backlit silhouette without explaining the relationship between the two lighting arrangements beyond the heading “light and shadow.”",
+        "checked": [
+          "https://linnetmoss.com/wp-content/uploads/2016/04/vlcsnap-2016-04-13-19h15m16s10.png?h=397&w=529",
+          "https://www.afa-academy.com/awards/13th/lee-chang-dong-2/"
+        ],
+        "replacementL": null
+      },
+      {
+        "id": "L-target-86-2",
+        "source": "MANGA|2001|강철의 연금술사",
+        "target": "MANGA|2005|빈란드 사가",
+        "sourceId": "anilist:30025",
+        "targetId": "catalog:manga:빈란드사가:series",
+        "reason": "인물과 배경의 크기 차이 · 〈강철의 연금술사〉: 갑옷의 큰 실루엣과 상대적으로 작은 인물의 대비. 〈빈란드 사가〉: 거대한 자연 풍경 속 작은 인물들.",
+        "grade": "partial",
+        "reviewReason": "Chapter 1’s armor/Ed scale is visible. Kodansha identifies Yukimura’s series, but no specific printed landscape/figure panel is identified by the card, nor does it compare how landscape versus armor provides scale.",
+        "checked": [
+          "https://magazine.jp.square-enix.com/gangan/tcym/hagaren_01/img/002.jpg",
+          "https://kodansha.us/series/Vinland-saga/",
+          "https://anitrendz.net/news/2022/09/04/vinland-sagas-yukimura-makoto-attack-on-titans-isayama-hajime-talk-about-vinland-saga/"
+        ],
+        "replacementL": null
+      },
+      {
+        "id": "L-target-86-3",
+        "source": "MANGA|2001|강철의 연금술사",
+        "target": "ANIME|1997|모노노케 히메",
+        "sourceId": "anilist:30025",
+        "targetId": "anilist:164",
+        "reason": "인물과 배경의 크기 차이 · 〈강철의 연금술사〉: 갑옷의 큰 실루엣과 상대적으로 작은 인물의 대비. 〈모노노케 히메〉: 거대한 신들의 형상과 인간의 움직임을 대비.",
+        "grade": "partial",
+        "reviewReason": "Arakawa’s Ed/Al and Ghibli 034 (San riding a large wolf beside big boars) support body-scale contrast. The card stops at the sizes of the subjects: it does not identify a comparable arrangement/occlusion, nor say what specific human motion demonstrates the contrast.",
+        "checked": [
+          "https://magazine.jp.square-enix.com/gangan/tcym/hagaren_01/img/002.jpg",
+          "https://www.ghibli.jp/gallery/mononoke034.jpg"
+        ],
+        "replacementL": null
+      },
+      {
+        "id": "L-target-249-1",
+        "source": "MANGA|2011|치하야후루",
+        "target": "FILM|2000|화양연화",
+        "sourceId": "googlebooks:oMIDqAAACAAJ",
+        "targetId": "tmdb:movie:843",
+        "reason": "인물을 돋보이게 하려고 옷을 배경과 다른 색으로 칠하는 대신 둘을 붙인다. 표지의 기모노는 꽃 속에, 영화 속 치파오는 벽지 속에 스며들어 얼굴이 먼저 떠오른다.\n〈치하야후루〉 한국판 12권 표지에서 고개를 숙인 인물의 붉은 기모노는 뒤의 붉은 꽃과 같은 면을 이룬다. 검은 여백에선 얼굴과 흰 세로 서명이 더 또렷해진다.\n〈화양연화〉 영화 초반 수리전의 치파오 무늬는 사무실과 아파트의 벽지에 섞여 보인다. 의상이 인물을 배경에서 떼어내지 않고 도리어 공간에 묶는 식이다.",
+        "grade": "partial",
+        "reviewReason": "Korean vol.12 cover and its Google volume ID verified; blossoms and red clothing visually merge. Sydney Opera House describes wallpaper matching. Independently inspected film frames show her floral dress echoing curtains at home, and green office blinds/paint behind her back, not matching patterns on office wallpaper. General costume/décor comparison works, but the precise claim about both walls is not verified at frame level.",
+        "checked": [
+          "https://image.aladin.co.kr/product/1423/30/cover500/8925870568_1.jpg",
+          "https://stories.sydneyoperahouse.com/stage-direction-in-the-mood-for-love/",
+          "https://books.google.co.kr/books?id=oMIDqAAACAAJ",
+          "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=14233046",
+          "https://www.auroraamidon.com/uploads/1/1/7/9/117985765/image-0_orig.png",
+          "https://www.auroraamidon.com/uploads/1/1/7/9/117985765/image-1_orig.png"
+        ],
+        "replacementL": {
+          "row": 455,
+          "id": "9dfa5e42f2bf409dccce45c6",
+          "oldEdition": "FILM|2014|위플래쉬"
+        }
+      },
+      {
+        "id": "L-target-249-2",
+        "source": "MANGA|2011|치하야후루",
+        "target": "ANIME|2014|기생수",
+        "sourceId": "googlebooks:oMIDqAAACAAJ",
+        "targetId": "tmdb:tv:61459",
+        "reason": "프레임 안의 배치 · 〈치하야후루〉: 카드와 손 끝과 눈을 교차 배치한 근접 그림. 〈기생수〉: 보통 사람의 얼굴과 일그러진 형상을 근접 이미지로 대비.",
+        "grade": "unverified",
+        "reviewReason": "Kodansha identifies the relevant competition chapters, but neither the card nor the checked references locate a card/fingertip/eye sequence in Korean vol.12. The 2014 anime’s source identifies transformations, not the proposed ordered close-up contrast.",
+        "checked": [
+          "https://www.kodansha.co.jp/comic/products/0000046192",
+          "https://books.google.co.kr/books?id=oMIDqAAACAAJ",
+          "https://www.vap.co.jp/kiseiju/intro/"
+        ],
+        "replacementL": null
+      },
+      {
+        "id": "L-target-249-3",
+        "source": "MANGA|2011|치하야후루",
+        "target": "MANGA|2003|플루토",
+        "sourceId": "googlebooks:oMIDqAAACAAJ",
+        "targetId": "catalog:manga:플루토:series",
+        "reason": "편집과 움직임의 박자 · 〈치하야후루〉: 짧은 카드 게임의 순간을 여러 작은 칸으로 분할. 〈플루토〉: 행동 전후의 표정과 침묵을 작은 칸으로 느리게 분절.",
+        "grade": "unverified",
+        "reviewReason": "A credible panel-rhythm hypothesis, but the publisher sources do not locate and show both the short karuta move split into small panels in vol.12 and a sequence of small silent reactions in the specified Pluto manga. Varying panel count in general is not proof.",
+        "checked": [
+          "https://www.kodansha.co.jp/comic/products/0000046192",
+          "https://www.viz.com/manga-books/manga/pluto-urasawa-x-tezuka-volume-1-0/product/1455",
+          "https://shogakukan-comic.jp/book?isbn=9784091874313"
+        ],
+        "replacementL": null
+      },
+      {
+        "id": "L-target-497-2",
+        "source": "MANGA|2011|은수저",
+        "target": "ANIME|2014|기생수",
+        "sourceId": "catalog:undefined",
+        "targetId": "tmdb:tv:61459",
+        "reason": "프레임 안의 배치 · 〈은수저〉: 넓은 농지 풍경과 실내의 작은 사물 근접 그림 교차. 〈기생수〉: 보통 사람의 얼굴과 일그러진 형상을 근접 이미지로 대비.",
+        "grade": "unverified",
+        "reviewReason": "The official manga preview and Parasyte series page establish the editions, not a specific series of cuts from a wide field to a small indoor object paired with contrasted close-up faces. The card also does not explain how these different uses of shot size correspond.",
+        "checked": [
+          "https://www.sunday-webry.com/episode/2550912964936387546",
+          "https://www.vap.co.jp/kiseiju/story/01.html",
+          "https://www.ntv.co.jp/kiseiju/"
+        ],
+        "replacementL": null
+      },
+      {
+        "id": "L-target-497-3",
+        "source": "MANGA|2011|은수저",
+        "target": "MANGA|2001|강철의 연금술사",
+        "sourceId": "catalog:undefined",
+        "targetId": "fallback:manga:fullmetal-alchemist",
+        "reason": "프레임 안의 배치 · 〈은수저〉: 넓은 농지 풍경과 실내의 작은 사물 근접 그림 교차. 〈강철의 연금술사〉: 신체 동작을 큰 칸에 배치하고 표정을 작은 칸으로 끊는 구성.",
+        "grade": "partial",
+        "reviewReason": "Square Enix chapter 1 spreads 010–011 show larger body/action panels adjacent to smaller face/hand and reaction panels. The Silver Spoon preview identifies the farm story but no displayed page or sequence anchors the proposed alternating field/indoor object on the source side.",
+        "checked": [
+          "https://www.sunday-webry.com/episode/2550912964936387546",
+          "https://magazine.jp.square-enix.com/gangan/tcym/hagaren_01/img/010.jpg",
+          "https://magazine.jp.square-enix.com/gangan/tcym/hagaren_01/img/011.jpg"
+        ],
+        "replacementL": null
+      }
+    ],
+    "panelSha256": "fea1100cae6071aaf966f76e8be70e1945a0d1e0086851d89d69a5e3f4bf2531",
+    "ratingsSha256": "2d64c0792305f9d984d0cf0f3d224797941c46a10aed0da04c7e26b2e8ffbc7d"
+  },
+  "outside": {
+    "strict": 5,
+    "partial": 5,
+    "failed": 26,
+    "slots": 36,
+    "shown": 12,
+    "blank": 24,
+    "shownStrict": 5,
+    "newShown": 0,
+    "newStrict": 0,
+    "newNonpass": [],
+    "othersShown": 12,
+    "othersStrict": 5,
+    "shownNonpass": [
+      {
+        "id": "L-outside-73-2",
+        "source": "ANIME|1997|소녀혁명 우테나",
+        "target": "BOOK|1969|어둠의 왼손",
+        "sourceId": "catalog:anime:소녀혁명우테나:1997",
+        "targetId": "catalog:book:어둠의왼손:series",
+        "reason": "공간을 나누는 방식 · 〈소녀혁명 우테나〉: 결투장의 넓은 빈 공간과 작은 인물의 대비. 〈어둠의 왼손〉: 광활한 빙원을 건너는 동선을 상세히 이어가는 문장.",
+        "grade": "fail",
+        "reviewReason": "1969년 에이스 북스 소설 쪽에서 비교한 것은 얼음 위 동선을 서술하는 문장이다. 그림, 판면 또는 장정의 구도가 아니며 후대 삽화판과도 구분해야 한다.",
+        "checked": [
+          "https://www.bigakukai.jp/wp-content/uploads/2023/03/2022_03.pdf#page=3",
+          "https://info.b-ch.com/article/293108999.html",
+          "https://www.ursulakleguin.com/left-hand-darkness"
+        ],
+        "replacementL": null
+      },
+      {
+        "id": "L-outside-216-3",
+        "source": "ANIME|1979|도라에몽",
+        "target": "FILM|2019|기생충",
+        "sourceId": "tmdb:tv:57911",
+        "targetId": "fallback:film:parasite",
+        "reason": "공간을 나누는 방식 · 〈도라에몽〉: 반복 등장하는 방과 골목을 간결한 배경으로 그린 구성. 〈기생충〉: 반지하와 저택을 잇는 계단과 높낮이의 반복.",
+        "grade": "partial",
+        "reviewReason": "TV판 실물 배경과 자료에서 되풀이되는 방과 주택가, 영화 미술감독 인터뷰에서 언덕·계단을 따라 오르내리는 세트와 동선을 뒷받침한다. 그러나 익숙한 장소의 재등장 자체와 높낮이를 지나는 구체적 동선은 같은 공간 분할 기법이 아니며, 도라에몽 쪽은 특정 골목의 반복 구도나 대응 축을 제시하지 않는다.",
+        "checked": [
+          "https://timelesscelgallery.com/collections/doraemon/products/doraemon-doraemon-entering-the-room-with-nobita-key-master-setup",
+          "https://entertainment.ha.com/itm/movie-tv-memorabilia/original-art/doraemon-tv-asahi-1979-doraemon-and-nobita-production-cel-with-painted-background/a/7392-89615.s",
+          "https://doraemon-3d.com/1/production/",
+          "https://www.yahoo.com/entertainment/production-designer-lee-jun-breaks-191716717.html"
+        ],
+        "replacementL": null
+      },
+      {
+        "id": "L-outside-199-1",
+        "source": "ANIME|2014|Kanojo ga Flag wo Oraretara",
+        "target": "FILM|2015|인사이드 아웃",
+        "sourceId": "anilist:19685",
+        "targetId": "tmdb:movie:150540",
+        "reason": "함께 볼 지점 · 추상 정보를 공간과 형태로 표현\n〈Kanojo ga Flag wo Oraretara〉 인물의 머리 위에 미래 선택을 암시하는 시각적 깃발을 나타내어 주인공만 아는 정보를 형상화한다.\n〈인사이드 아웃〉 장기기억을 천장까지 이어지는 거대한 보관소로, 감정이 결정을 내리는 자리를 조종 본부로 꾸몄다.",
+        "grade": "partial",
+        "reviewReason": "머리 위 깃발과 픽사 장기기억 서가·본부는 확인된다. 한쪽은 개인 시점에만 뜨는 기호, 다른 쪽은 마음의 기능을 공간으로 만든다. 다만 제1화에 국한하지 않은 ‘주인공만’이라는 설명은 제6화의 같은 깃발 인식 능력자와 맞지 않는다. 에피소드 한정 또는 독점 표현 삭제가 필요하다.",
+        "checked": [
+          "https://www.crunchyroll.com/ko/watch/GY3V71EWR/im-going-to-marry-her-once-i-leave-this-school",
+          "https://www.pixar.com/inside-out",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Animedata/Z0404.html",
+          "https://www.video.unext.jp/title/SID0002176"
+        ],
+        "replacementL": null
+      },
+      {
+        "id": "L-outside-199-2",
+        "source": "ANIME|2014|Kanojo ga Flag wo Oraretara",
+        "target": "FILM|2014|인터스텔라",
+        "sourceId": "anilist:19685",
+        "targetId": "catalog:film:인터스텔라:2014",
+        "reason": "함께 볼 지점 · 추상 정보를 공간과 형태로 표현\n〈Kanojo ga Flag wo Oraretara〉 인물의 머리 위에 미래 선택을 암시하는 시각적 깃발을 나타내어 주인공만 아는 정보를 형상화한다.\n〈인터스텔라〉 중력에 의해 휘는 시공간을 계산하는 렌더러를 개발해 블랙홀 주변 빛의 고리와 왜곡된 공간을 화면에 시각화한다.",
+        "grade": "partial",
+        "reviewReason": "깃발을 보는 능력과 DNEG의 중력 렌즈용 렌더러는 실제다. 그러나 머리 위에 덧붙인 운명의 기호와 광선이 휘는 물리 현상의 시뮬레이션은 ‘보이게 한다’ 외의 조형 원리가 제시되지 않는다. ‘주인공만’도 6화까지 통용되지 않는다.",
+        "checked": [
+          "https://www.crunchyroll.com/ko/watch/GY3V71EWR/im-going-to-marry-her-once-i-leave-this-school",
+          "https://www.dneg.com/news/new-black-hole-imagery",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Animedata/Z0404.html",
+          "https://www.video.unext.jp/title/SID0002176"
+        ],
+        "replacementL": null
+      },
+      {
+        "id": "L-outside-199-3",
+        "source": "ANIME|2014|Kanojo ga Flag wo Oraretara",
+        "target": "FILM|2024|인사이드 아웃 2",
+        "sourceId": "anilist:19685",
+        "targetId": "tmdb:movie:1022789",
+        "reason": "함께 볼 지점 · 추상 정보를 공간과 형태로 표현\n〈Kanojo ga Flag wo Oraretara〉 인물의 머리 위에 미래 선택을 암시하는 시각적 깃발을 나타내어 주인공만 아는 정보를 형상화한다.\n〈인사이드 아웃 2〉 새 감정을 말로 소개하는 대신 전편의 마음속 본부에 철거 인부들이 들어와 조종 공간 자체를 바꾼다.",
+        "grade": "contradiction",
+        "reviewReason": "본부 철거는 사실이지만 그것이 새 감정의 말로 하는 소개를 대체했다는 단정은 장면과 반대다. 불안은 바뀐 콘솔 곁에서 자신의 이름과 새 감정임을 직접 말한다. 소스의 깃발도 주인공 전용이라고 일반화할 수 없다.",
+        "checked": [
+          "https://www.crunchyroll.com/ko/watch/GY3V71EWR/im-going-to-marry-her-once-i-leave-this-school",
+          "https://www.pixar.com/inside-out-2",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Animedata/Z0404.html",
+          "https://www.video.unext.jp/title/SID0002176",
+          "https://www.dailymotion.com/video/x8yhhjo",
+          "https://d23.com/meet-the-new-emotions-of-inside-out-2/"
+        ],
+        "replacementL": null
+      },
+      {
+        "id": "L-outside-495-2",
+        "source": "MANGA|2008|바쿠만",
+        "target": "MANGA|2000|NANA",
+        "sourceId": "catalog:undefined",
+        "targetId": "catalog:manga:nana:series",
+        "reason": "프레임 안의 배치 · 〈바쿠만〉: 만화 칸 속에 인물들이 그린 만화의 칸을 다시 배치. 〈NANA〉: 인물의 독백을 그림 여백에 배치하는 구성.",
+        "grade": "partial",
+        "reviewReason": "원고의 칸들이 인물 뒤의 큰 칸 안에 보이는 『바쿠만』 지면과 『NANA』에서 앉은 인물 옆 빈 벽에 독백이 놓인 지면은 실재한다. 카드가 한 것은 ‘프레임 안’이라는 병렬 나열로, 전경·배경에 다른 서사 층위를 배치하는 방식의 차이나 효과를 연결하지 않았다.",
+        "checked": [
+          "https://www.viz.com/blog/posts/interview-takeshi-obata-651",
+          "https://zebrack-comic.shueisha.co.jp/web_page_v2/feature?feature_id=28",
+          "https://www.bdtheque.com/repupload/G/105159-planche-bd-bakuman.jpg",
+          "https://mt.webheibon.jp/typography-boogie-back/2019/02/post-2.html",
+          "https://mt.webheibon.jp/typography-boogie-back/8_NANA_6.jpg"
+        ],
+        "replacementL": null
+      },
+      {
+        "id": "L-outside-495-3",
+        "source": "MANGA|2008|바쿠만",
+        "target": "FILM|1966|퍼소나",
+        "sourceId": "catalog:undefined",
+        "targetId": "tmdb:movie:797",
+        "reason": "프레임 안의 배치 · 〈바쿠만〉: 만화 칸 속에 인물들이 그린 만화의 칸을 다시 배치. 〈퍼소나〉: 두 얼굴을 겹치거나 반씩 합쳐 한 얼굴처럼 배열.",
+        "grade": "partial",
+        "reviewReason": "인물 뒤로 만화 원고의 내부 칸들이 보이는 지면과 두 배우의 얼굴 절반을 붙인 영화의 합성 숏은 확인된다. 다만 칸의 중첩은 하나의 세계 안에 다른 원고를 포함하고, 얼굴의 결합은 좌우 경계를 없애는 이미지 합성이다. 카드의 ‘프레임 안의 배치’ 외에 두 기법을 함께 볼 구체적 축은 부족하다.",
+        "checked": [
+          "https://www.viz.com/blog/posts/interview-takeshi-obata-651",
+          "https://zebrack-comic.shueisha.co.jp/web_page_v2/feature?feature_id=28",
+          "https://www.bdtheque.com/repupload/G/105159-planche-bd-bakuman.jpg",
+          "https://www.ingmarbergman.se/en/production/persona"
+        ],
+        "replacementL": null
+      }
+    ],
+    "panelSha256": "522db4b8ce4c7f12ef5a66ae1e1a30411cfcfa9cb695604fe83a9f9f4d06be6f",
+    "ratingsSha256": "f9e7c033f0a0903cee0fd331318ffc573dd1a625b5321ce519b4444b42ee0139"
+  },
+  "combined": {
+    "strict": 17,
+    "partial": 16,
+    "failed": 39,
+    "slots": 72,
+    "shown": 41,
+    "blank": 31,
+    "shownStrict": 17,
+    "newShown": 10,
+    "newStrict": 9,
+    "othersShown": 31,
+    "othersStrict": 8
+  }
+}

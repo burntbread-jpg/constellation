@@ -1,0 +1,329 @@
+[WebServer] (node:45) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 46 tests using 2 workers
+
+(node:57) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:58) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+AniList artwork unavailable Error: AniList 503
+    at aniList (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:230:560)
+    at resilientArtwork (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:273:20)
+    at routeApi (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9495:77)
+    at Object.fetch (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9564:20)
+    at file:///workspace/scratch/99491bcb9522/constellation-reason-S/tests/e2e/catalog-wide-w.spec.mjs:4:396
+    at async Promise.all (index 1)
+    at RouteHandler._handleInternal (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61685:27)
+    at RouteHandler._handleImpl (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61654:18)
+    at RouteHandler.handle (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61648:16)
+    at _Page._onRoute (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:62968:27)
+cultural-context unavailable Error
+AniList artwork unavailable Error: AniList 503
+    at aniList (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:230:560)
+    at resilientArtwork (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:273:20)
+    at routeApi (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9495:77)
+    at Object.fetch (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9564:20)
+    at file:///workspace/scratch/99491bcb9522/constellation-reason-S/tests/e2e/catalog-wide-w.spec.mjs:4:396
+    at async Promise.all (index 1)
+    at RouteHandler._handleInternal (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61685:27)
+    at RouteHandler._handleImpl (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61654:18)
+    at RouteHandler.handle (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61648:16)
+    at _Page._onRoute (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:62968:27)
+cultural-context unavailable Error
+  ✓   1 [desktop-chromium] › tests/e2e/catalog-wide-w.spec.mjs:3:45 › W real local search and recommendation: 몬스터 → 마더 (2.7s)
+cultural-context unavailable Error
+AniList artwork unavailable Error: AniList 503
+    at aniList (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:230:560)
+    at resilientArtwork (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:273:20)
+    at routeApi (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9495:77)
+    at Object.fetch (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9564:20)
+    at file:///workspace/scratch/99491bcb9522/constellation-reason-S/tests/e2e/catalog-wide-w.spec.mjs:4:396
+    at async Promise.all (index 1)
+    at RouteHandler._handleInternal (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61685:27)
+    at RouteHandler._handleImpl (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61654:18)
+    at RouteHandler.handle (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61648:16)
+    at _Page._onRoute (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:62968:27)
+cultural-context unavailable Error
+cultural-context unavailable Error
+cultural-context unavailable Error
+  ✓   3 [desktop-chromium] › tests/e2e/catalog-wide-w.spec.mjs:3:45 › W real local search and recommendation: 잘 자, 푼푼 → 릴리 슈슈의 모든 것 (2.0s)
+AniList artwork unavailable Error: AniList 503
+    at aniList (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:230:560)
+    at resilientArtwork (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:273:20)
+    at routeApi (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9495:77)
+    at Object.fetch (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9564:20)
+    at file:///workspace/scratch/99491bcb9522/constellation-reason-S/tests/e2e/catalog-wide-w.spec.mjs:4:396
+    at async Promise.all (index 1)
+    at RouteHandler._handleInternal (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61685:27)
+    at RouteHandler._handleImpl (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61654:18)
+    at RouteHandler.handle (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61648:16)
+    at _Page._onRoute (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:62968:27)
+cultural-context unavailable Error
+cultural-context unavailable Error
+cultural-context unavailable Error
+  ✓   4 [desktop-chromium] › tests/e2e/catalog-wide-w.spec.mjs:3:45 › W real local search and recommendation: 데스노트 → 죄와 벌 (1.9s)
+AniList artwork unavailable Error: AniList 503
+    at aniList (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:230:560)
+    at resilientArtwork (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:273:20)
+    at routeApi (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9495:77)
+    at Object.fetch (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9564:20)
+    at file:///workspace/scratch/99491bcb9522/constellation-reason-S/tests/e2e/catalog-wide-w.spec.mjs:4:396
+    at async Promise.all (index 1)
+    at RouteHandler._handleInternal (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61685:27)
+    at RouteHandler._handleImpl (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61654:18)
+    at RouteHandler.handle (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61648:16)
+    at _Page._onRoute (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:62968:27)
+cultural-context unavailable Error
+cultural-context unavailable Error
+cultural-context unavailable Error
+  ✓   5 [desktop-chromium] › tests/e2e/catalog-wide-w.spec.mjs:3:45 › W real local search and recommendation: 아가씨 → 하녀 (1.9s)
+  ✓   6 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:38:1 › guest actual search, keyboard add, 1/3/5 trial signals, persistence, exact edition list and clear (11.6s)
+  ✓   7 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:49:1 › authenticated browser trial stays separate and only explicitly selected entries are imported; prior note and browser list survive (1.2s)
+  ✓   8 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:59:1 › blocked browser storage is stated honestly and guest edits stay in memory (1.9s)
+  ✓   9 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:64:1 › browser-local updates sync across tabs, but a fresh browser context has no guest taste (3.1s)
+  ✓   2 [desktop-chromium] › tests/e2e/guest-trial-authenticated.spec.mjs:8:1 › isolated authenticated accounts use actual save and recommendation handlers: 0/1/3/5, contrasting profiles, explicit guest import (26.4s)
+  ✓  10 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:75:1 › 20-item trial limit is visible and cannot silently add a 21st edition (1.8s)
+  ✓  11 [desktop-chromium] › tests/e2e/home-first-v.spec.mjs:4:29 › home entry evangelion puts a checked concrete VISUAL comparison first and can open it (2.5s)
+  ✓  12 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:86:2 › offline guest trial › locally cached trial can add a liked work offline and retain it after offline reload (1.2s)
+AniList artwork unavailable Error: AniList 503
+    at aniList (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:230:560)
+    at resilientArtwork (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:273:20)
+    at routeApi (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9495:77)
+    at Object.fetch (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9564:20)
+    at file:///workspace/scratch/99491bcb9522/constellation-reason-S/tests/e2e/missing352-x.spec.mjs:4:396
+    at async Promise.all (index 1)
+    at RouteHandler._handleInternal (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61685:27)
+    at RouteHandler._handleImpl (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61654:18)
+    at RouteHandler.handle (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61648:16)
+    at _Page._onRoute (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:62968:27)
+cultural-context unavailable Error
+cultural-context unavailable Error
+  ✓  14 [desktop-chromium] › tests/e2e/missing352-x.spec.mjs:3:45 › X recovered real local search and recommendation: 제인 에어 → 타오르는 여인의 초상 (1.6s)
+cultural-context unavailable Error
+AniList artwork unavailable Error: AniList 503
+    at aniList (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:230:560)
+    at resilientArtwork (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:273:20)
+    at routeApi (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9495:77)
+    at Object.fetch (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9564:20)
+    at file:///workspace/scratch/99491bcb9522/constellation-reason-S/tests/e2e/missing352-x.spec.mjs:4:396
+    at async Promise.all (index 1)
+    at RouteHandler._handleInternal (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61685:27)
+    at RouteHandler._handleImpl (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61654:18)
+    at RouteHandler.handle (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61648:16)
+    at _Page._onRoute (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:62968:27)
+cultural-context unavailable Error
+cultural-context unavailable Error
+  ✓  13 [desktop-chromium] › tests/e2e/home-first-v.spec.mjs:4:29 › home entry parasite puts a checked concrete VISUAL comparison first and can open it (3.2s)
+cultural-context unavailable Error
+  ✓  15 [desktop-chromium] › tests/e2e/missing352-x.spec.mjs:3:45 › X recovered real local search and recommendation: 백년의 고독 → 한밤의 아이들 (1.6s)
+AniList artwork unavailable Error: AniList 503
+    at aniList (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:230:560)
+    at resilientArtwork (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:273:20)
+    at routeApi (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9495:77)
+    at Object.fetch (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9564:20)
+    at file:///workspace/scratch/99491bcb9522/constellation-reason-S/tests/e2e/missing352-x.spec.mjs:4:396
+    at async Promise.all (index 1)
+    at RouteHandler._handleInternal (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61685:27)
+    at RouteHandler._handleImpl (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61654:18)
+    at RouteHandler.handle (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61648:16)
+    at _Page._onRoute (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:62968:27)
+cultural-context unavailable Error
+cultural-context unavailable Error
+  ✓  17 [desktop-chromium] › tests/e2e/missing352-x.spec.mjs:3:45 › X recovered real local search and recommendation: 나루토 → 매트릭스 2: 리로디드 (2.0s)
+cultural-context unavailable Error
+AniList artwork unavailable Error: AniList 503
+    at aniList (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:230:560)
+    at resilientArtwork (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:273:20)
+    at routeApi (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9495:77)
+    at Object.fetch (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9564:20)
+    at file:///workspace/scratch/99491bcb9522/constellation-reason-S/tests/e2e/missing352-x.spec.mjs:4:396
+    at async Promise.all (index 1)
+    at RouteHandler._handleInternal (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61685:27)
+    at RouteHandler._handleImpl (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61654:18)
+    at RouteHandler.handle (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61648:16)
+    at _Page._onRoute (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:62968:27)
+cultural-context unavailable Error
+  ✓  16 [desktop-chromium] › tests/e2e/home-first-v.spec.mjs:4:29 › home entry her puts a checked concrete VISUAL comparison first and can open it (3.0s)
+AniList artwork unavailable Error: AniList 503
+    at aniList (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:230:560)
+    at resilientArtwork (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:273:20)
+    at routeApi (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9495:77)
+    at Object.fetch (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9564:20)
+    at file:///workspace/scratch/99491bcb9522/constellation-reason-S/tests/e2e/missing352-x.spec.mjs:4:396
+    at async Promise.all (index 1)
+    at RouteHandler._handleInternal (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61685:27)
+    at RouteHandler._handleImpl (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61654:18)
+    at RouteHandler.handle (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61648:16)
+    at _Page._onRoute (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:62968:27)
+cultural-context unavailable Error
+cultural-context unavailable Error
+  ✓  18 [desktop-chromium] › tests/e2e/missing352-x.spec.mjs:3:45 › X recovered real local search and recommendation: 서니 보이 → 파리대왕 (1.8s)
+  ✓  19 [desktop-chromium] › tests/e2e/preview-address-k.spec.mjs:30:1 › explicit 130 preview persists in search, six tab URLs, work navigation, back/forward, refresh, shared fresh URL (3.0s)
+  ✓  21 [desktop-chromium] › tests/e2e/preview-address-k.spec.mjs:68:1 › stable access never inherits preview from a previously opened tab, even if same browser storage (1.9s)
+  ✓  20 [desktop-chromium] › tests/e2e/reason-first-u.spec.mjs:37:1 › reason-first actual default: verified and unverified cards stay truthful; one tap reveals exact links and internal score (3.7s)
+(node:655) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+AniList artwork unavailable Error: AniList 503
+    at aniList (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:230:560)
+    at resilientArtwork (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:273:20)
+    at routeApi (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9495:77)
+    at Object.fetch (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9564:20)
+    at file:///workspace/scratch/99491bcb9522/constellation-reason-S/tests/e2e/catalog-wide-w.spec.mjs:4:396
+    at async Promise.all (index 1)
+    at RouteHandler._handleInternal (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61685:27)
+    at RouteHandler._handleImpl (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61654:18)
+    at RouteHandler.handle (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61648:16)
+    at _Page._onRoute (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:62968:27)
+cultural-context unavailable Error
+AniList artwork unavailable Error: AniList 503
+    at aniList (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:230:560)
+    at resilientArtwork (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:273:20)
+    at routeApi (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9495:77)
+    at Object.fetch (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9564:20)
+    at file:///workspace/scratch/99491bcb9522/constellation-reason-S/tests/e2e/catalog-wide-w.spec.mjs:4:396
+    at async Promise.all (index 1)
+    at RouteHandler._handleInternal (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61685:27)
+    at RouteHandler._handleImpl (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61654:18)
+    at RouteHandler.handle (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61648:16)
+    at _Page._onRoute (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:62968:27)
+cultural-context unavailable Error
+cultural-context unavailable Error
+  ✓  22 [desktop-chromium] › tests/e2e/reason-first-u.spec.mjs:50:1 › work details collapse technical numbers by default; keyboard disclosure keeps metadata correction, sources and save controls usable (5.0s)
+  ✓  23 [mobile-chromium] › tests/e2e/catalog-wide-w.spec.mjs:3:45 › W real local search and recommendation: 몬스터 → 마더 (4.0s)
+AniList artwork unavailable Error: AniList 503
+    at aniList (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:230:560)
+    at resilientArtwork (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:273:20)
+    at routeApi (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9495:77)
+    at Object.fetch (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9564:20)
+    at file:///workspace/scratch/99491bcb9522/constellation-reason-S/tests/e2e/catalog-wide-w.spec.mjs:4:396
+    at async Promise.all (index 1)
+    at RouteHandler._handleInternal (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61685:27)
+    at RouteHandler._handleImpl (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61654:18)
+    at RouteHandler.handle (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61648:16)
+    at _Page._onRoute (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:62968:27)
+cultural-context unavailable Error
+cultural-context unavailable Error
+cultural-context unavailable Error
+  ✓  24 [desktop-chromium] › tests/e2e/reason-first-u.spec.mjs:67:1 › preview keeps exact comparative evidence and exposes source links without claiming source-checked default status (2.3s)
+  ✓  25 [mobile-chromium] › tests/e2e/catalog-wide-w.spec.mjs:3:45 › W real local search and recommendation: 잘 자, 푼푼 → 릴리 슈슈의 모든 것 (2.4s)
+AniList artwork unavailable Error: AniList 503
+    at aniList (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:230:560)
+    at resilientArtwork (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:273:20)
+    at routeApi (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9495:77)
+    at Object.fetch (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9564:20)
+    at file:///workspace/scratch/99491bcb9522/constellation-reason-S/tests/e2e/catalog-wide-w.spec.mjs:4:396
+    at async Promise.all (index 1)
+    at RouteHandler._handleInternal (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61685:27)
+    at RouteHandler._handleImpl (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61654:18)
+    at RouteHandler.handle (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61648:16)
+    at _Page._onRoute (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:62968:27)
+cultural-context unavailable Error
+(node:820) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+cultural-context unavailable Error
+cultural-context unavailable Error
+  ✓  26 [mobile-chromium] › tests/e2e/catalog-wide-w.spec.mjs:3:45 › W real local search and recommendation: 데스노트 → 죄와 벌 (2.1s)
+AniList artwork unavailable Error: AniList 503
+    at aniList (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:230:560)
+    at resilientArtwork (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:273:20)
+    at routeApi (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9495:77)
+    at Object.fetch (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9564:20)
+    at file:///workspace/scratch/99491bcb9522/constellation-reason-S/tests/e2e/catalog-wide-w.spec.mjs:4:396
+    at async Promise.all (index 1)
+    at RouteHandler._handleInternal (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61685:27)
+    at RouteHandler._handleImpl (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61654:18)
+    at RouteHandler.handle (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61648:16)
+    at _Page._onRoute (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:62968:27)
+cultural-context unavailable Error
+cultural-context unavailable Error
+cultural-context unavailable Error
+  ✓  28 [mobile-chromium] › tests/e2e/catalog-wide-w.spec.mjs:3:45 › W real local search and recommendation: 아가씨 → 하녀 (2.2s)
+  ✓  29 [mobile-chromium] › tests/e2e/guest-trial.spec.mjs:38:1 › guest actual search, keyboard add, 1/3/5 trial signals, persistence, exact edition list and clear (14.4s)
+  ✓  30 [mobile-chromium] › tests/e2e/guest-trial.spec.mjs:49:1 › authenticated browser trial stays separate and only explicitly selected entries are imported; prior note and browser list survive (1.9s)
+  ✓  31 [mobile-chromium] › tests/e2e/guest-trial.spec.mjs:59:1 › blocked browser storage is stated honestly and guest edits stay in memory (1.8s)
+  ✓  32 [mobile-chromium] › tests/e2e/guest-trial.spec.mjs:64:1 › browser-local updates sync across tabs, but a fresh browser context has no guest taste (4.4s)
+  ✓  33 [mobile-chromium] › tests/e2e/guest-trial.spec.mjs:75:1 › 20-item trial limit is visible and cannot silently add a 21st edition (1.8s)
+  ✓  27 [mobile-chromium] › tests/e2e/guest-trial-authenticated.spec.mjs:8:1 › isolated authenticated accounts use actual save and recommendation handlers: 0/1/3/5, contrasting profiles, explicit guest import (28.9s)
+  ✓  34 [mobile-chromium] › tests/e2e/guest-trial.spec.mjs:86:2 › offline guest trial › locally cached trial can add a liked work offline and retain it after offline reload (1.6s)
+AniList artwork unavailable Error: AniList 503
+    at aniList (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:230:560)
+    at resilientArtwork (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:273:20)
+    at routeApi (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9495:77)
+    at Object.fetch (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9564:20)
+    at file:///workspace/scratch/99491bcb9522/constellation-reason-S/tests/e2e/missing352-x.spec.mjs:4:396
+    at async Promise.all (index 1)
+    at RouteHandler._handleInternal (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61685:27)
+    at RouteHandler._handleImpl (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61654:18)
+    at RouteHandler.handle (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61648:16)
+    at _Page._onRoute (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:62968:27)
+cultural-context unavailable Error
+cultural-context unavailable Error
+cultural-context unavailable Error
+  ✓  36 [mobile-chromium] › tests/e2e/missing352-x.spec.mjs:3:45 › X recovered real local search and recommendation: 제인 에어 → 타오르는 여인의 초상 (2.0s)
+AniList artwork unavailable Error: AniList 503
+    at aniList (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:230:560)
+    at resilientArtwork (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:273:20)
+    at routeApi (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9495:77)
+    at Object.fetch (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9564:20)
+    at file:///workspace/scratch/99491bcb9522/constellation-reason-S/tests/e2e/missing352-x.spec.mjs:4:396
+    at async Promise.all (index 1)
+    at RouteHandler._handleInternal (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61685:27)
+    at RouteHandler._handleImpl (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61654:18)
+    at RouteHandler.handle (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61648:16)
+    at _Page._onRoute (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:62968:27)
+cultural-context unavailable Error
+cultural-context unavailable Error
+  ✓  35 [mobile-chromium] › tests/e2e/home-first-v.spec.mjs:4:29 › home entry evangelion puts a checked concrete VISUAL comparison first and can open it (2.9s)
+cultural-context unavailable Error
+  ✓  37 [mobile-chromium] › tests/e2e/missing352-x.spec.mjs:3:45 › X recovered real local search and recommendation: 백년의 고독 → 한밤의 아이들 (2.0s)
+AniList artwork unavailable Error: AniList 503
+    at aniList (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:230:560)
+    at resilientArtwork (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:273:20)
+    at routeApi (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9495:77)
+    at Object.fetch (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9564:20)
+    at file:///workspace/scratch/99491bcb9522/constellation-reason-S/tests/e2e/missing352-x.spec.mjs:4:396
+    at async Promise.all (index 1)
+    at RouteHandler._handleInternal (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61685:27)
+    at RouteHandler._handleImpl (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61654:18)
+    at RouteHandler.handle (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61648:16)
+    at _Page._onRoute (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:62968:27)
+cultural-context unavailable Error
+cultural-context unavailable Error
+cultural-context unavailable Error
+  ✓  39 [mobile-chromium] › tests/e2e/missing352-x.spec.mjs:3:45 › X recovered real local search and recommendation: 나루토 → 매트릭스 2: 리로디드 (2.2s)
+AniList artwork unavailable Error: AniList 503
+    at aniList (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:230:560)
+    at resilientArtwork (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:273:20)
+    at routeApi (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9495:77)
+    at Object.fetch (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9564:20)
+    at file:///workspace/scratch/99491bcb9522/constellation-reason-S/tests/e2e/missing352-x.spec.mjs:4:396
+    at async Promise.all (index 1)
+    at RouteHandler._handleInternal (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61685:27)
+    at RouteHandler._handleImpl (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61654:18)
+    at RouteHandler.handle (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61648:16)
+    at _Page._onRoute (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:62968:27)
+cultural-context unavailable Error
+  ✓  38 [mobile-chromium] › tests/e2e/home-first-v.spec.mjs:4:29 › home entry parasite puts a checked concrete VISUAL comparison first and can open it (3.8s)
+AniList artwork unavailable Error: AniList 503
+    at aniList (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:230:560)
+    at resilientArtwork (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:273:20)
+    at routeApi (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9495:77)
+    at Object.fetch (file:///workspace/scratch/99491bcb9522/constellation-reason-S/dist/server/index.js:9564:20)
+    at file:///workspace/scratch/99491bcb9522/constellation-reason-S/tests/e2e/missing352-x.spec.mjs:4:396
+    at async Promise.all (index 1)
+    at RouteHandler._handleInternal (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61685:27)
+    at RouteHandler._handleImpl (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61654:18)
+    at RouteHandler.handle (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:61648:16)
+    at _Page._onRoute (/workspace/scratch/99491bcb9522/constellation-v130-h-selective/node_modules/.pnpm/playwright-core@1.64.1/node_modules/playwright-core/lib/coreBundle.js:62968:27)
+cultural-context unavailable Error
+cultural-context unavailable Error
+  ✓  40 [mobile-chromium] › tests/e2e/missing352-x.spec.mjs:3:45 › X recovered real local search and recommendation: 서니 보이 → 파리대왕 (2.6s)
+  ✓  41 [mobile-chromium] › tests/e2e/home-first-v.spec.mjs:4:29 › home entry her puts a checked concrete VISUAL comparison first and can open it (3.7s)
+  ✓  42 [mobile-chromium] › tests/e2e/preview-address-k.spec.mjs:30:1 › explicit 130 preview persists in search, six tab URLs, work navigation, back/forward, refresh, shared fresh URL (3.1s)
+  ✓  44 [mobile-chromium] › tests/e2e/preview-address-k.spec.mjs:68:1 › stable access never inherits preview from a previously opened tab, even if same browser storage (2.1s)
+  ✓  43 [mobile-chromium] › tests/e2e/reason-first-u.spec.mjs:37:1 › reason-first actual default: verified and unverified cards stay truthful; one tap reveals exact links and internal score (4.9s)
+  ✓  45 [mobile-chromium] › tests/e2e/reason-first-u.spec.mjs:50:1 › work details collapse technical numbers by default; keyboard disclosure keeps metadata correction, sources and save controls usable (3.9s)
+  ✓  46 [mobile-chromium] › tests/e2e/reason-first-u.spec.mjs:67:1 › preview keeps exact comparative evidence and exposes source links without claiming source-checked default status (2.6s)
+
+  46 passed (1.8m)

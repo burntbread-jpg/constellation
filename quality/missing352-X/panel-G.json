@@ -1,0 +1,486 @@
+[
+  {
+    "seedIndex": 78,
+    "source": "ANIME|2021|서니 보이",
+    "sourceId": "catalog:anime:서니보이:2021",
+    "sourceCreator": "나츠메 신고",
+    "mode": "story",
+    "target": "BOOK|1954|파리대왕",
+    "targetId": "catalog:book:파리대왕:1954",
+    "targetCreator": "윌리엄 골딩",
+    "reason": "〈서니 보이〉에서 나가라와 36명의 학생은 학교째 이차원으로 표류해 각자의 특이한 능력과 함께 생존법을 찾아야 한다. 〈파리대왕〉의 소년들은 비행기 추락으로 외딴 섬에 어른 없이 남아 임시 질서를 마련하지만 두려움 속에서 그 질서가 무너진다. 학교나 사회가 정해 주던 규칙이 사라졌을 때 새로 생긴 규칙과 또래 집단의 힘이 곧 생존의 조건으로 바뀐다.",
+    "sourceEvidence": {
+      "url": "https://sh-anime.shochiku.co.jp/sonny-boy/story.html",
+      "label": "쇼치쿠 2021 TV판 공식 스토리",
+      "anchor": "36명의 학생, 학교 이차원 표류, 초능력 각성 및 서바이벌"
+    },
+    "targetEvidence": {
+      "url": "https://www.penguinrandomhouse.com/books/68857/lord-of-the-flies-by-william-golding/9780807209554/",
+      "label": "PRH 원작 소개",
+      "anchor": "비행기 추락, 어른 없는 섬, 소년들의 위태로운 질서와 공포"
+    },
+    "id": "ac90455c66015e5aac12"
+  },
+  {
+    "seedIndex": 26,
+    "source": "BOOK|1942|이방인",
+    "sourceId": "catalog:book:이방인:1942",
+    "sourceCreator": "알베르 카뮈",
+    "mode": "idea",
+    "target": "FILM|2016|문라이트",
+    "targetId": "tmdb:movie:376867",
+    "targetCreator": "배리 젱킨스",
+    "reason": "〈이방인〉에서 뫼르소는 어머니 장례를 오래 치르기보다는 빨리 일상으로 돌아가기를 원한다. 〈문라이트〉에서는 어린 샤이론이 또래 폭력에 시달리다 후안에게 보호를 받는다. 장례에서 기대되는 감정의 표현과 또래 집단이 요구하는 남성성은 다르지만, 개인이 사회가 요구하는 모습에 맞지 않는다는 이유만으로 그 사람의 존재와 가치를 재단할 수 있는지 함께 묻는다.",
+    "sourceEvidence": {
+      "url": "https://www.penguinrandomhouse.com/books/678110/el-extranjero--the-stranger-by-albert-camus/9788439737933/",
+      "label": "Penguin Random House 원작 소개",
+      "anchor": "어머니 장례를 짧게 마치고 집으로 돌아가길 원하는 뫼르소"
+    },
+    "targetEvidence": {
+      "url": "https://kfd.kinepolis.be/wp-content/uploads/2016/12/MOONLIGHT_pressnotes_FINAL_web.pdf#page=7",
+      "label": "2016 제작사 공식 프레스노트",
+      "anchor": "열 살 Chiron이 친구들의 괴롭힘을 피해 도망치고 Juan에게 구해져 멘토를 만남"
+    },
+    "id": "6b43b428cbc155245ed8"
+  },
+  {
+    "seedIndex": 100,
+    "source": "FILM|1984|아마데우스",
+    "sourceId": "tmdb:movie:279",
+    "sourceCreator": "밀로시 포르만",
+    "mode": "idea",
+    "target": "ANIME|2014|핑퐁",
+    "targetId": "catalog:anime:핑퐁:2014",
+    "targetCreator": "유아사 마사아키",
+    "reason": "《핑퐁》에서 페코는 탁구를 그만두고 도장을 배회하는 반면 스마일은 고이즈미의 지도 아래 승리를 위한 기량을 갈고닦는다. 《아마데우스》의 살리에리는 음악에 평생을 바쳤지만 더 뛰어난 재능을 보인 모차르트의 음악에 감탄하면서 그를 시기한다. 친구 또는 경쟁자의 재능이 자신의 열정을 시험하는 두 작품은 잘하고 싶은 일이 남보다 앞서기 위한 일로 변할 때 무엇을 잃게 되는지 비교하게 한다.",
+    "sourceEvidence": {
+      "url": "https://milosforman.com/en/movies/amadeus",
+      "label": "Miloš Forman 공식 영화 소개 About the movie",
+      "anchor": "음악에 모든 것을 바친 살리에리가 모차르트의 재능을 인정하면서도 증오하여 그의 삶을 훼손한다."
+    },
+    "targetEvidence": {
+      "url": "https://tv.apple.com/us/show/ping-pong-the-animation/umc.cmc.1o28gpevuussaj895si3ms7fj",
+      "label": "Apple TV 2014년 후지TV 애니 제2·6화 정식 소개",
+      "anchor": "고이즈미는 스마일에게 승부욕을 기르라고 하고 6화에서 페코는 탁구를 그만두고 스마일은 승리를 위해 기량을 연마한다."
+    },
+    "id": "c585c169ccf4b049c774"
+  },
+  {
+    "seedIndex": 128,
+    "source": "FILM|1984|듄",
+    "sourceId": "tmdb:movie:841",
+    "sourceCreator": "데이비드 린치",
+    "mode": "story",
+    "target": "MANGA|1982|바람계곡의 나우시카",
+    "targetId": "anilist:30651",
+    "targetCreator": "미야자키 하야오",
+    "reason": "〈듄〉 1984년 영화에서 황제의 명령으로 향신료의 원산지 아라키스를 맡은 아트레이데스 가문이 공격받자 폴은 프레멘과 함께 저항한다. 원작 만화 〈바람계곡의 나우시카〉 2권에서 나우시카는 거대한 오무의 경고를 이해하며 자원을 두고 싸우는 제국 사이에 평화를 이루려 한다. 자원이 전쟁의 동력이 된 낯선 생태계 안에서 한 인물이 토착 존재의 힘과 관계 맺고 전쟁의 방향을 바꾸려 하는 서사가 닮았으나 목표는 승리와 중재로 갈린다.",
+    "sourceEvidence": {
+      "url": "https://tv.apple.com/kr/movie/dune/umc.cmc.7edgw5obp2gwx0xsyhla10zbc?l=en",
+      "label": "Apple TV 1984 린치판 소개",
+      "anchor": "향신료 멜란지와 아라키스, 아트레이데스·하코넨, 폴·프레멘"
+    },
+    "targetEvidence": {
+      "url": "https://www.viz.com/manga-books/manga/nausicaa-of-the-valley-of-the-wind-volume-2-0/product/177",
+      "label": "VIZ 원작 만화 2권",
+      "anchor": "거대한 오무와 교감, 남쪽 숲 경고, 자원 분쟁 제국 사이의 평화"
+    },
+    "id": "d79847e9199356af9e15"
+  },
+  {
+    "seedIndex": 483,
+    "source": "FILM|1997|가타카",
+    "sourceId": "tmdb:movie:782",
+    "sourceCreator": "앤드루 니콜",
+    "mode": "idea",
+    "target": "BOOK|1948|인간 실격",
+    "targetId": "googlebooks:8DW4EAAAQBAJ",
+    "targetCreator": "다자이 오사무",
+    "reason": "《인간 실격》의 요조는 학창 시절 익살꾼을 연기해 다른 사람과 어울리지 못한다는 사실을 숨긴다. 《가타카》의 빈센트는 유전적 기준에 의해 배제되자 다른 사람의 신분을 빌려 우주에 가려 하지만 가까워진 동료에게도 거짓이 의심받는다. 사회가 요구하는 정상성에 맞추려고 자신을 감추는 행위가 자신의 삶을 지키는 전략인지 정체성 자체를 훼손하는 타협인지 묻는다.",
+    "sourceEvidence": {
+      "url": "https://www.sonypictures.com/movies/gattaca",
+      "label": "Sony Pictures 1997년 영화 공식 소개",
+      "anchor": "유전적 평가에서 배제된 빈센트가 다른 사람의 신분을 취해 우주 탐사 기회를 얻으려 하고 동료가 그 거짓을 의심한다."
+    },
+    "targetEvidence": {
+      "url": "https://www.ndbooks.com/book/no-longer-human/",
+      "label": "New Directions 다자이 오사무 원작 소설 소개",
+      "anchor": "요조는 어릴 때부터 인간을 이해하기 어렵다고 느끼며 학교에서 익살꾼 역할로 소외감을 가린다."
+    },
+    "id": "002ffc013f4f17bc05f2"
+  },
+  {
+    "seedIndex": 71,
+    "source": "ANIME|2011|슈타인즈 게이트",
+    "sourceId": "catalog:anime:슈타인즈게이트:2011",
+    "sourceCreator": "사토 타쿠야·하마사키 히로시",
+    "mode": "story",
+    "target": "FILM|2013|어바웃 타임",
+    "targetId": "tmdb:movie:122906",
+    "targetCreator": "리처드 커티스",
+    "reason": "〈슈타인즈 게이트〉에서 오카베는 과거로 메일을 보내는 장치를 우연히 만들고 호기심에 역사를 건드리다가 비극을 막기 위해 싸우게 된다. 〈어바웃 타임〉에서 팀은 과거로 돌아갈 수 있다는 가족의 비밀을 알게 되어 연애를 위해 능력을 사용하지만 가족의 슬픔과 삶의 기복까지 모두 피할 수는 없음을 배운다. 사소한 소망을 위해 시간을 조정하는 선택이 타인과 공유하는 삶의 문제로 커진다.",
+    "sourceEvidence": {
+      "url": "https://www.bs11.jp/anime/steinsgate/",
+      "label": "BS11 2011 TV판 공식 소개",
+      "anchor": "과거로 메일을 우연히 보내는 발명, 반복 개입 후 비극, 회피 시도"
+    },
+    "targetEvidence": {
+      "url": "https://www.universalpicturesathome.com/movies/about-time",
+      "label": "Universal 2013 영화 공식 소개",
+      "anchor": "팀의 가족 시간여행 비밀, 연애 능력 사용, 가족의 어려움"
+    },
+    "id": "ae70aae2c8d9edfd85d9"
+  },
+  {
+    "seedIndex": 40,
+    "source": "FILM|1953|동경 이야기",
+    "sourceId": "tmdb:movie:18148",
+    "sourceCreator": "오즈 야스지로",
+    "mode": "idea",
+    "target": "TV|2010|Him & Her",
+    "targetId": "tmdb:tv:33829",
+    "targetCreator": "Richard Laxton",
+    "reason": "《Him & Her》의 스티브와 베키는 둘만의 시간을 보내려 하지만 외로운 이웃 댄과 베키의 가족들이 계속 찾아온다. 《동경 이야기》에서는 도쿄를 찾은 노부부를 자녀들이 환영하면서도 각자의 생활에 바빠 시간을 내지 못하자 전사한 아들의 아내 노리코가 대신 그들을 돌본다. 사적인 시간에 대한 욕구와 타인의 방문에 응답할 책임이 충돌할 때, 가까운 관계라는 이유만으로 상대의 시간을 요구하거나 돌봄을 거부할 수 있는가를 비교한다.",
+    "sourceEvidence": {
+      "url": "https://cinemaplus.shochiku.co.jp/titles/detail/133/",
+      "label": "Shochiku 1953년 원작 영화 작품 소개",
+      "anchor": "도쿄에 온 노부부를 자녀들이 맞이하지만 각자의 가정 사정으로 오래 함께하지 못하고 전사한 둘째 아들의 며느리 노리코가 그들을 보살핀다."
+    },
+    "targetEvidence": {
+      "url": "https://www.sky.com/watch/him-her/series/82f535fc-e5e3-4be5-9bf3-d7841a005b69",
+      "label": "Sky 정식 BBC Three 2010년 시리즈 소개",
+      "anchor": "둘만 있고 싶은 스티브와 베키에게 위층의 외로운 댄, 베키의 언니와 약혼자, 부모가 자주 찾아온다."
+    },
+    "id": "3218f57ee1be3d0eb559"
+  },
+  {
+    "seedIndex": 394,
+    "source": "BOOK|2023|The Housemaid's Secret",
+    "sourceId": "openlibrary:/works/OL34113490W",
+    "sourceCreator": "Freida McFadden",
+    "mode": "story",
+    "target": "FILM|2016|아가씨",
+    "targetId": "tmdb:movie:290098",
+    "targetCreator": "박찬욱",
+    "reason": "〈The Housemaid's Secret〉에서 밀리는 개릭 부부의 집에 고용되지만 출입하면 안 된다는 침실과 그곳의 이상한 흔적을 만나 지시를 그대로 따를지 고민한다. 〈아가씨〉에서 숙희는 히데코의 저택에 하녀로 들어가지만 사실 백작을 가장한 사기꾼의 계획을 돕는 역할을 맡았다. 낯선 저택 안에서 노동을 제공하는 인물이 비밀을 접하고 자신의 고용 조건과 실제 의도 사이에서 방향을 바꾸는 전개다.",
+    "sourceEvidence": {
+      "url": "https://bookouture.com/books/2903/",
+      "label": "Bookouture 2023 원작 공식 소개",
+      "anchor": "밀리, 개릭 부부의 고용, 닫힌 침실과 흔적"
+    },
+    "targetEvidence": {
+      "url": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20144444",
+      "label": "영화진흥위원회 2016년 원판",
+      "anchor": "숙희가 히데코의 하녀로 고용되나 사기꾼의 계획을 돕기 위해 들어감"
+    },
+    "id": "6cda90c2c17d77b1ae3f"
+  },
+  {
+    "seedIndex": 35,
+    "source": "FILM|1968|2001 스페이스 오디세이",
+    "sourceId": "tmdb:movie:62",
+    "sourceCreator": "스탠리 큐브릭",
+    "mode": "idea",
+    "target": "ANIME|2023|플루토",
+    "targetId": "catalog:anime:플루토:2023",
+    "targetCreator": "카와구치 토시오",
+    "reason": "〈2001 스페이스 오디세이〉에서는 우주선 컴퓨터 HAL이 인간의 우주 임무에서 위협이 된다. 〈플루토〉에서는 로봇 수사관 게지히트가 로봇과 인간을 노리는 살인사건을 수사하다 감정과 지능을 갖춘 아톰에 의해 자신의 정체성까지 질문하게 된다. 기계의 자율성을 인간의 통제 실패로 볼 때와 감정·판단이 가능한 존재의 문제로 볼 때의 차이가 선명하다.",
+    "sourceEvidence": {
+      "url": "https://app.powster.com/warnerbros/2001-a-space-odyssey/us/synopsis/",
+      "label": "워너브러더스 50주년 공식 시놉시스",
+      "anchor": "우주 탐사와 기계 HAL의 충돌, 1968년 큐브릭 원판"
+    },
+    "targetEvidence": {
+      "url": "https://about.netflix.com/en/news/emotionally-charged-trailer-offers-a-thrilling-glimpse-into-the-pluto-anime",
+      "label": "Netflix 2023 공식 작품 소개",
+      "anchor": "게지히트의 로봇 살인 수사와 인간 희생, 아톰의 감정과 AI를 보며 자신의 정체성 고민"
+    },
+    "id": "579a38ffb45d2d46d2a8"
+  },
+  {
+    "seedIndex": 441,
+    "source": "ANIME|2013|공각기동대 ARISE",
+    "sourceId": "wikidata:Q13511909",
+    "sourceCreator": "키세 카즈치카",
+    "mode": "idea",
+    "target": "BOOK|1968|안드로이드는 전기양의 꿈을 꾸는가?",
+    "targetId": "openlibrary:/works/OL2172356W",
+    "targetCreator": "필립 K. 딕",
+    "reason": "〈공각기동대 ARISE〉의 세계에는 전뇌에 침입해 거짓 기억을 심을 수 있는 Fire Starter가 등장한다. 〈안드로이드는 전기양의 꿈을 꾸는가?〉에서 데커드는 인간과 비슷해진 안드로이드를 추적해야 하는 현상금 사냥꾼이다. 기술이 기억을 바꿀 수 있는 사회와 모습만으로 인간을 구별하기 어려운 사회를 함께 보면 개인의 정체성과 도덕적 지위를 외부의 식별·판단 기준만으로 확정할 수 있는지 질문하게 된다.",
+    "sourceEvidence": {
+      "url": "https://theghostintheshell.jp/en/series/arise",
+      "label": "공각기동대 공식 ARISE 2013 시리즈 소개",
+      "anchor": "전뇌 침입, 세뇌 및 거짓 기억을 심는 Fire Starter"
+    },
+    "targetEvidence": {
+      "url": "https://www.penguinrandomhouse.com/books/40617/do-androids-dream-of-electric-sheep-by-philip-k-dick/",
+      "label": "PRH 필립 K 딕 1968 원작 소개",
+      "anchor": "현상금 사냥꾼 데커드와 인간과 유사해진 안드로이드"
+    },
+    "id": "2836f70bada1ec7bdbf7"
+  },
+  {
+    "seedIndex": 48,
+    "source": "FILM|2003|올드보이",
+    "sourceId": "tmdb:movie:670",
+    "sourceCreator": "박찬욱",
+    "mode": "story",
+    "target": "ANIME|2004|몬스터",
+    "targetId": "catalog:anime:몬스터:2004",
+    "targetCreator": "코지마 마사유키",
+    "reason": "〈올드보이〉의 오대수는 이유도 모른 채 15년간 갇혔다가 풀려난 뒤 닷새 안에 자신의 과거와 가해자를 찾아야 한다. 〈몬스터〉의 덴마는 과거에 자신이 살려 준 요한을 뒤쫓으면서도 경찰에게 범인으로 의심받는다. 두 인물 모두 현재의 사건을 해결하려면 과거의 인간관계를 다시 추적해야 하지만, 한쪽은 복수의 대상과 감금 이유를, 다른 쪽은 자신이 살린 생명이 남긴 폭력과 책임을 마주한다.",
+    "sourceEvidence": {
+      "url": "https://www.neonrated.com/film/oldboy",
+      "label": "NEON 2003 원판 재개봉 공식 소개",
+      "anchor": "15년 감금, 설명 없는 석방, 제한된 닷새"
+    },
+    "targetEvidence": {
+      "url": "https://www.b-ch.com/titles/2479/",
+      "label": "Bandai Channel 2004 TV 애니",
+      "anchor": "의사 덴마, 살려 준 요한, 연속 살인 사건과 경찰 추적"
+    },
+    "id": "d9cac375c1b9de057012"
+  },
+  {
+    "seedIndex": 45,
+    "source": "FILM|2019|타오르는 여인의 초상",
+    "sourceId": "tmdb:movie:531428",
+    "sourceCreator": "셀린 시아마",
+    "mode": "mood",
+    "target": "BOOK|1989|남아 있는 나날",
+    "targetId": "openlibrary:/works/OL59048W",
+    "targetCreator": "가즈오 이시구로",
+    "reason": "〈타오르는 여인의 초상〉에서 마리안은 결혼을 원하지 않는 엘로이즈의 초상화를 몰래 그리기 위해 그녀의 모습을 관찰하며 친밀해진다. 〈남아 있는 나날〉의 스티븐스는 말년에 여행을 떠나 집사로 헌신했던 시절을 되돌아본다. 마음이 가까운 사람과 시간을 보내면서도 외부에서 요구하는 역할 때문에 관계를 온전히 표현하지 못한 이들이 남기는 애틋하고 돌이키기 어려운 잔상이 닮았다.",
+    "sourceEvidence": {
+      "url": "https://www.criterion.com/films/30469-portrait-of-a-lady-on-fire",
+      "label": "Criterion 2019 원판 소개",
+      "anchor": "비밀 초상화 의뢰, 결혼을 원치 않는 Héloïse, 화가 Marianne과의 관계"
+    },
+    "targetEvidence": {
+      "url": "https://www.penguinrandomhouse.com/books/85611/the-remains-of-the-day-by-kazuo-ishiguro-introduction-by-salman-rushdie/9780679731726/",
+      "label": "PRH 원작 소개",
+      "anchor": "스티븐스의 만년 여행이 과업과 지나간 삶에 의문을 남김"
+    },
+    "id": "3a7b45afbb1ae106a164"
+  },
+  {
+    "seedIndex": 43,
+    "source": "FILM|1972|대부",
+    "sourceId": "tmdb:movie:238",
+    "sourceCreator": "프랜시스 포드 코폴라",
+    "mode": "idea",
+    "target": "MANGA|2003|데스노트",
+    "targetId": "anilist:30021",
+    "targetCreator": "오바 쓰구미·오바타 다케시",
+    "reason": "〈대부〉에서 마이클은 가족의 범죄 사업과 거리를 두려 했지만 아버지에 대한 공격 이후 직접 복수에 관여한다. 〈데스노트〉 원작의 라이트는 세상을 범죄에서 구한다는 명분으로 노트에 타인의 이름을 적기 시작한다. 하나는 가족을 지키려는 이유, 다른 하나는 사회를 바꾸려는 명분이지만 개인이 정의와 살인의 권한을 스스로 차지할 때 그 목적이 수단을 정당화할 수 있는지 묻는다.",
+    "sourceEvidence": {
+      "url": "https://catalog.afi.com/Film/54023-THE-GODFATHER?cxt=topsearches",
+      "label": "AFI 1972년 원판 줄거리",
+      "anchor": "마이클이 아버지에 대한 공격 후 가족의 복수에 참여하고 가문으로 들어감"
+    },
+    "targetEvidence": {
+      "url": "https://www.viz.com/manga-books/death-note-digital-bundle-full-series/bundle/5182",
+      "label": "VIZ 원작 만화 공식 전권 소개",
+      "anchor": "라이트의 노트 발견과 범죄자 제거, L 수사"
+    },
+    "id": "9e30af65e192d77405e1"
+  },
+  {
+    "seedIndex": 337,
+    "source": "FILM|1994|작은 아씨들",
+    "sourceId": "tmdb:movie:9587",
+    "sourceCreator": "질리언 암스트롱",
+    "mode": "story",
+    "target": "ANIME|1995|귀를 기울이면",
+    "targetId": "anilist:585",
+    "targetCreator": "콘도 요시후미",
+    "reason": "〈작은 아씨들〉 1994년 영화는 아버지가 전쟁에 나간 동안 네 자매가 각자의 삶과 재능, 사랑을 발견해 가는 이야기다. 〈귀를 기울이면〉의 시즈쿠는 신비한 고양이를 따라 들어간 가게와 꿈을 향해 나아가는 세이지를 만나 자신의 재능을 찾는 여정을 시작한다. 가족과 공동체 안에서 성장하는 청소년이 타인이 정해 놓은 미래 대신 자기 일을 발견하는 성장 과정이 구체적으로 이어진다.",
+    "sourceEvidence": {
+      "url": "https://www.sonypictures.com/movies/littlewomen1994",
+      "label": "Sony 1994 Armstrong 원판 소개",
+      "anchor": "남북전쟁 중 네 자매, 저마다 다른 꿈과 성장"
+    },
+    "targetEvidence": {
+      "url": "https://gkids.com/films/whisper-of-the-heart/",
+      "label": "GKIDS 1995 콘도 원판 소개",
+      "anchor": "고양이, 바론, 세이지와 자기 재능을 탐색하는 시즈쿠"
+    },
+    "id": "5c488edb49035994f272"
+  },
+  {
+    "seedIndex": 46,
+    "source": "FILM|2021|드라이브 마이 카",
+    "sourceId": "tmdb:movie:758866",
+    "sourceCreator": "하마구치 류스케",
+    "mode": "idea",
+    "target": "BOOK|1987|노르웨이의 숲",
+    "targetId": "catalog:book:노르웨이의숲:1987",
+    "targetCreator": "무라카미 하루키",
+    "reason": "《노르웨이의 숲》에서 와타나베는 나오코의 회복을 돕겠다는 약속과 미도리와 새 관계를 시작하고 싶은 마음 사이에서 망설인다. 《드라이브 마이 카》에서 아내를 잃은 가후쿠는 새로운 연극에 참여하면서 배우와 운전사와의 관계를 통해 상처에 직면한다. 과거의 사랑에 대한 책임감을 새 삶을 향한 선택과 어떻게 양립시킬 수 있는지, 연애의 선택과 창작·대화를 통한 회복이라는 서로 다른 접근으로 비춘다.",
+    "sourceEvidence": {
+      "url": "https://www.criterion.com/films/32441-drive-my-car",
+      "label": "Criterion 2021년 영화 소개",
+      "anchor": "아내 사망 2년 뒤 가후쿠가 히로시마에서 연극을 연출하며 배우와 운전사와 관계를 맺고 상처를 마주한다."
+    },
+    "targetEvidence": {
+      "url": "https://www.penguinrandomhouse.com/books/118720/norwegian-wood-by-haruki-murakami/9780804166652/readers-guide/",
+      "label": "PRH 1987년 소설 독서 가이드",
+      "anchor": "와타나베는 나오코가 있는 시설에 찾아가며 회복을 돕겠다는 약속과 미도리의 헌신 요구 사이에서 갈등한다."
+    },
+    "id": "d13f30114798cd8bd7dc"
+  },
+  {
+    "seedIndex": 105,
+    "source": "ANIME|2006|시간을 달리는 소녀",
+    "sourceId": "tmdb:movie:14069",
+    "sourceCreator": "호소다 마모루",
+    "mode": "story",
+    "target": "FILM|2013|어바웃 타임",
+    "targetId": "tmdb:movie:122906",
+    "targetCreator": "리처드 커티스",
+    "reason": "〈시간을 달리는 소녀〉 2006년 애니메이션의 마코토는 철길에서 사고를 당할 뻔하다 시간을 거슬러 뛰고, 시험과 서툰 고백을 고쳐 보다가 되돌릴 수 없는 미래를 피하려 한다. 〈어바웃 타임〉의 팀 역시 과거로 돌아가는 능력을 연애에 사용하지만 가족의 슬픔과 삶의 모든 기복은 피할 수 없음을 깨닫는다. 어제의 작은 실수를 수정하던 사적인 선택이 다른 사람의 시간과 감정을 바꾸는 문제라는 사실이 두 이야기를 전환시킨다.",
+    "sourceEvidence": {
+      "url": "https://gkids.com/films/the-girl-who-leapt-through-time/",
+      "label": "GKIDS 호소다 마모루 2006년 영화 소개",
+      "anchor": "철길 사고 직전으로 시간 이동, 시험과 고백 되풀이, 결과가 초래한 돌이킬 수 없는 미래"
+    },
+    "targetEvidence": {
+      "url": "https://www.universalpicturesathome.com/movies/about-time",
+      "label": "Universal 2013 영화 공식 소개",
+      "anchor": "시간여행으로 연애를 원활하게 하려는 팀과 능력의 한계"
+    },
+    "id": "582144465cf37440dfad"
+  },
+  {
+    "seedIndex": 47,
+    "source": "FILM|2018|버닝",
+    "sourceId": "tmdb:movie:491584",
+    "sourceCreator": "이창동",
+    "mode": "idea",
+    "target": "BOOK|1866|죄와 벌",
+    "targetId": "openlibrary:/works/OL45018229W",
+    "targetCreator": "표도르 도스토옙스키",
+    "reason": "〈버닝〉에서 종수는 해미의 부탁으로 고양이를 돌보고, 돌아온 해미가 데려온 벤에게서 비밀스러운 취미에 관한 말을 듣는다. 〈죄와 벌〉의 라스콜니코프는 자신의 특별한 목적을 위해 도덕의 한계를 넘어설 수 있다고 주장하다가 살인에 이른다. 앞 작품의 수상한 정황은 상대의 범행 여부를 스스로 해석하게 만들고 뒤 작품은 범행을 저지른 인물이 자기 명분을 검증받게 한다. 타인을 단죄하기 위해 필요한 사실과 정당화의 경계가 무엇인지 대비된다.",
+    "sourceEvidence": {
+      "url": "https://koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20173202",
+      "label": "영화진흥위원회 2018년 원판",
+      "anchor": "종수의 고양이 돌봄, 벤과 해미의 귀환, 벤이 비밀스러운 취미를 밝힘"
+    },
+    "targetEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/2554/pg2554-images.html",
+      "label": "Project Gutenberg 도스토옙스키 원작",
+      "anchor": "라스콜니코프의 예외적 인간에 관한 논문, 포르피리와 논쟁, 실제 살인"
+    },
+    "id": "b4e2021afa2d527cf2cf"
+  },
+  {
+    "seedIndex": 79,
+    "source": "ANIME|2016|모브 사이코 100",
+    "sourceId": "catalog:anime:모브사이코100:2016",
+    "sourceCreator": "타치카와 유즈루",
+    "mode": "idea",
+    "target": "FILM|2020|소울",
+    "targetId": "tmdb:movie:508442",
+    "targetCreator": "피트 닥터",
+    "reason": "〈모브 사이코 100〉의 모브는 막강한 초능력을 가졌지만 평범한 삶을 원하며 자신의 감정을 억누르려 한다. 〈소울〉의 음악 교사 조는 프로 재즈 피아니스트가 되는 기회를 자신의 인생 최대 목표라고 여겼다가 사고로 영혼의 세계에 들어간다. 두 사람이 가진 특별한 재능이 곧 그 사람의 모든 가치라는 믿음에 의문을 던지며 능력과 살아가는 목적을 분리하게 한다.",
+    "sourceEvidence": {
+      "url": "https://www.b-ch.com/titles/5242/",
+      "label": "Bandai Channel 2016 TV판 소개",
+      "anchor": "강력한 초능력을 지닌 모브가 평범한 생활과 억제하려는 감정 사이에서 갈등"
+    },
+    "targetEvidence": {
+      "url": "https://www.pixar.com/soul",
+      "label": "Pixar 공식 제작자·캐릭터 소개",
+      "anchor": "조의 전문 피아니스트 꿈, 일생일대의 공연 기회, 사고로 영혼 세계 진입"
+    },
+    "id": "0d9fa8c9b0c0fb9480eb"
+  },
+  {
+    "seedIndex": 6,
+    "source": "BOOK|1987|빌러비드",
+    "sourceId": "catalog:book:빌러비드:1987",
+    "sourceCreator": "토니 모리슨",
+    "mode": "mood",
+    "target": "FILM|1972|솔라리스",
+    "targetId": "tmdb:movie:593",
+    "targetCreator": "안드레이 타르콥스키",
+    "reason": "《솔라리스》의 우주 정거장에 죽은 아내 하리가 현현하듯, 《빌러비드》에서는 죽은 딸을 떠올리게 하는 여인이 세서만 알던 과거를 알고 나타난다. 그리웠던 존재가 돌아오는 일이 안도보다 더 아픈 죄책감과 용서받고 싶은 마음을 되살리는 애도의 분위기를 두 작품이 공유한다.",
+    "sourceEvidence": {
+      "url": "https://www.penguinrandomhouse.com/books/117647/beloved-by-toni-morrison/readers-guide",
+      "label": "Penguin Random House 독서 가이드",
+      "anchor": "빌러비드는 124번지에 나타나 세서의 비밀을 알고, 세서는 죽은 딸로 믿으며 용서를 구한다."
+    },
+    "targetEvidence": {
+      "url": "https://www.criterion.com/current/posts/239-solaris-inner-space",
+      "label": "Criterion 정식 배급판 수록 해설",
+      "anchor": "하리가 정거장에서 켈빈 곁에 나타나고, 켈빈은 두려워하다 재등장한 하리에게 과거의 잘못을 만회하고 싶어한다."
+    },
+    "id": "05f75df6e16fb8030811"
+  },
+  {
+    "seedIndex": 13,
+    "source": "BOOK|1952|노인과 바다",
+    "sourceId": "catalog:book:노인과바다:1952",
+    "sourceCreator": "어니스트 헤밍웨이",
+    "mode": "idea",
+    "target": "FILM|2013|그래비티",
+    "targetId": "tmdb:movie:49047",
+    "targetCreator": "알폰소 쿠아론",
+    "reason": "〈노인과 바다〉에서 산티아고는 거대한 청새치를 잡고도 돌아오는 길에 상어에게 맞서야 한다. 〈그래비티〉에서 스톤은 캡슐 안에서 산소를 끊어 생을 포기하려다가 다시 시스템을 켜고 지구로 돌아갈 길을 찾는다. 두 작품은 최종적으로 손에 쥔 성과보다, 잃을 것이 많아진 뒤에도 스스로 행동을 이어가는 존엄을 질문하게 한다.",
+    "sourceEvidence": {
+      "url": "https://search.worldcat.org/title/The-old-man-and-the-sea/oclc/9583168",
+      "label": "WorldCat 1952년 Scribner 초판 기록",
+      "anchor": "쿠바 어부 산티아고, 거대한 marlin, 상어들의 습격에 맞선 생존"
+    },
+    "targetEvidence": {
+      "url": "https://catalog.afi.com/Film/69732-GRAVITY",
+      "label": "AFI 영화 원판 줄거리",
+      "anchor": "스톤이 캡슐 산소를 끈 뒤 상상의 코왈스키를 통해 다시 시동하고 귀환 시도"
+    },
+    "id": "406dd7a165b0a2cc4241"
+  },
+  {
+    "seedIndex": 36,
+    "source": "FILM|2000|화양연화",
+    "sourceId": "tmdb:movie:843",
+    "sourceCreator": "왕가위",
+    "mode": "mood",
+    "target": "BOOK|1989|남아 있는 나날",
+    "targetId": "openlibrary:/works/OL59048W",
+    "targetCreator": "가즈오 이시구로",
+    "reason": "〈화양연화〉의 차우와 수는 배우자들의 외도를 알게 되고 조심스럽게 가까워지지만 함께하는 시간은 오래 지속되지 않는다. 〈남아 있는 나날〉의 집사 스티븐스는 말년에 영국 시골로 여행을 떠나 자신의 헌신적인 직업과 과거의 선택을 돌아본다. 상대에게 다가갈 수 있었던 짧은 순간을 절제된 태도로 지나쳐 버렸다는 뒤늦은 그리움이 두 작품을 잇는다.",
+    "sourceEvidence": {
+      "url": "https://www.criterion.com/films/198-in-the-mood-for-love",
+      "label": "Criterion 2000년판 시놉시스",
+      "anchor": "1962 홍콩, 이웃 차우와 수, 배우자에 관한 발견 뒤 친밀해짐, 지나가는 순간과 로맨틱 그리움"
+    },
+    "targetEvidence": {
+      "url": "https://www.penguinrandomhouse.com/books/85611/the-remains-of-the-day-by-kazuo-ishiguro-introduction-by-salman-rushdie/9780679731726/",
+      "label": "PRH 원작 소개",
+      "anchor": "집사 스티븐스가 시골 여행을 하며 자신의 일과 삶을 회고"
+    },
+    "id": "4c8e736c12a9bd4b3ab5"
+  },
+  {
+    "seedIndex": 120,
+    "source": "FILM|2019|어스",
+    "sourceId": "tmdb:movie:458723",
+    "sourceCreator": "조던 필",
+    "mode": "idea",
+    "target": "BOOK|1932|멋진 신세계",
+    "targetId": "openlibrary:/works/OL64365W",
+    "targetCreator": "올더스 헉슬리",
+    "reason": "〈어스〉에서 애들레이드는 가족과 함께 휴가지에서 자신들과 똑같은 모습의 침입자들을 마주한다. 〈멋진 신세계〉에서는 배양 과정과 수면 교육으로 사람들의 사회적 계급과 취향이 미리 결정된다. 하나의 이야기는 바깥에 사는 사람과 닮은 존재를 공포로 드러내고, 다른 이야기는 태어나기 전부터 정해진 질서가 개인에게 안정이라는 이름으로 부여된다. 사회가 어떤 사람들을 배제하거나 역할에 가둘 때 그 질서를 누구에게 유리한 정상으로 부르는지 묻는다.",
+    "sourceEvidence": {
+      "url": "https://www.universalpicturesathome.com/movies/us",
+      "label": "Universal 2019 공식 영화 소개",
+      "anchor": "애들레이드 가족의 휴양지에서 등장한 똑같이 생긴 네 사람"
+    },
+    "targetEvidence": {
+      "url": "https://www.fadedpage.com/books/20160545/html.php",
+      "label": "Faded Page 1932 헉슬리 원문",
+      "anchor": "Central London Hatchery, 계급별 배양과 최면학습"
+    },
+    "id": "04fa2dbd0c9b7162380b"
+  }
+]

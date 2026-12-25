@@ -1,0 +1,296 @@
+[
+  {
+    "id": "57708a8b46b94cd0e824",
+    "source": "TV|2018|인형의 집",
+    "sourceId": "tmdb:tv:76995",
+    "sourceCreator": "김상휘",
+    "mode": "idea",
+    "target": "BOOK|1987|빌러비드",
+    "targetId": "catalog:book:빌러비드:series",
+    "targetCreator": "토니 모리슨",
+    "reason": "남의 물건을 골라 주던 여자가 자기 인생을 누가 골라 두었는지 거슬러 간다. 124번지의 가족이 입을 다문 과거를 집 안의 유령이 온몸으로 떠든다.",
+    "sources": []
+  },
+  {
+    "id": "fea75787216f45dca1a9",
+    "source": "FILM|2017|눈길",
+    "sourceId": "wikidata:Q19483689",
+    "sourceCreator": "이나정",
+    "mode": "deep",
+    "target": "ANIME|2023|장송의 프리렌",
+    "targetId": "tmdb:tv:209867",
+    "targetCreator": "사이토 케이이치로",
+    "reason": "〈눈길〉과 〈장송의 프리렌〉 사이의 매체를 건너 잇는 구조은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "19e4ca29b77fb255d20b",
+    "source": "BOOK|2003|A perfect day",
+    "sourceId": "openlibrary:/works/OL37600W",
+    "sourceCreator": "Richard Paul Evans",
+    "mode": "discovery",
+    "target": "ANIME|1985|천사의 알",
+    "targetId": "fallback:anime:angels-egg",
+    "targetCreator": "오시이 마모루",
+    "reason": "소설가가 성공담의 주인공이 되자 그 이야기를 가능하게 한 가족의 분량이 줄어든다. 소녀가 알을 품고 걷는 도시에서는 사람들도 사냥감의 그림자를 쫓는다.",
+    "sources": []
+  },
+  {
+    "id": "f1152333aeb86771ae1f",
+    "source": "ANIME|2001|카우보이 비밥: 천국의 문",
+    "sourceId": "tmdb:movie:11299",
+    "sourceCreator": "와타나베 신이치로",
+    "mode": "story",
+    "target": "MANGA|2011|Ghost in the shell. Stand alone complex",
+    "targetId": "googlebooks:00bqygAACAAJ",
+    "targetCreator": "Yu Kinutani",
+    "reason": "《카우보이 비밥: 천국의 문》에서 비밥호 동료들은 화성의 의문스러운 사고에 걸린 현상금을 좇다가 각자의 단서가 한 사건으로 모이는 상황에 놓인다. 만화 《Ghost in the shell. Stand alone complex》의 공안 9과도 개별 사건을 조사하면서 해커 웃는 남자에 대한 장기 추적을 이어 간다. 서로 독립적인 수사선이 뒤늦게 더 큰 사건의 윤곽을 보여 준다.",
+    "sources": [
+      {
+        "edition": "ANIME|2001|카우보이 비밥: 천국의 문",
+        "source": "https://www.sunrise-inc.co.jp/work/detail.php?cid=42",
+        "label": "선라이즈 2001 극장판 공식 작품 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "MANGA|2011|Ghost in the shell. Stand alone complex",
+        "source": "https://kodansha.us/series/ghost-in-the-shell-stand-alone-complex/volume-1/",
+        "label": "Kodansha USA 기누타니 유 만화 1권 소개",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "0836e4d0499f2f0305c3",
+    "source": "FILM|1954|동물농장",
+    "sourceId": "tmdb:movie:11848",
+    "sourceCreator": "Joy Batchelor·John Halas",
+    "mode": "story",
+    "target": "BOOK|1954|파리대왕",
+    "targetId": "catalog:book:파리대왕:series",
+    "targetCreator": "윌리엄 골딩",
+    "reason": "농장의 동물들이 잠든 사이 계명을 어긴 돼지들이 계명 쪽을 손본다. 소년들이 소라를 든 사람에게 주기로 한 발언권은 힘센 아이가 들어 줄 때만 유효하다.",
+    "sources": []
+  },
+  {
+    "id": "56ef9ed1e6f5d367747a",
+    "source": "TV|2010|피아니스트",
+    "sourceId": "tmdb:tv:256839",
+    "sourceCreator": "문준하",
+    "mode": "deep",
+    "target": "BOOK|1948|설국",
+    "targetId": "catalog:book:설국:series",
+    "targetCreator": "가와바타 야스나리",
+    "reason": "남이 연주할 피아노를 조율하는 청년에게는 마음을 직접 들려줄 건반이 멀다. 시마무라에게 다녀갈 계절인 눈 고장이 고마코에게는 그를 기다리며 살아야 할 집이다.",
+    "sources": []
+  },
+  {
+    "id": "e0c6ece049eba9c594f7",
+    "source": "BOOK|2020|우리 안의 실크로드",
+    "sourceId": "googlebooks:x5_9DwAAQBAJ",
+    "sourceCreator": "정수일",
+    "mode": "idea",
+    "target": "GAME|2022|SIGNALIS",
+    "targetId": "static:game:SIGNALIS",
+    "targetCreator": "rose-engine",
+    "reason": "연결 적합성은 미검증이에요. 기존 가치와 질문 출처 조사에서 찾은 비교용 단서입니다.\n〈우리 안의 실크로드〉 해석 단서: 한 지역의 문화를 독립된 고유성으로 볼 것인가, 먼 지역들과 오랫동안 주고받은 교류의 결과로도 읽을 것인가?\n〈SIGNALIS〉 해석 단서: 자신의 과거인지 알 수 없는 기억이 엘스터의 탐색에 끼어든다. 정체성은 경험한 기억에 있는가, 기억을 의심하는 판단에 있는가?",
+    "sources": [
+      {
+        "edition": "BOOK|2020|우리 안의 실크로드",
+        "source": "https://www.changbi.com/BookDetail?bookid=3494",
+        "label": "창비 공식 소개·목차",
+        "facet": "idea",
+        "kind": "inference"
+      },
+      {
+        "edition": "GAME|2022|SIGNALIS",
+        "source": "https://rose-engine.org/press/Presskit_SIGNALIS.html",
+        "label": "rose-engine 개발사 프레스킷",
+        "facet": "idea",
+        "kind": "inference"
+      }
+    ]
+  },
+  {
+    "id": "bf3a74c23365b109e0a4",
+    "source": "ANIME|2015|극장판 진격의 거인: 자유의 날개",
+    "sourceId": "tmdb:movie:330081",
+    "sourceCreator": "아라키 테츠로",
+    "mode": "visual",
+    "target": "BOOK|1942|이방인",
+    "targetId": "catalog:book:이방인:series",
+    "targetCreator": "알베르 카뮈",
+    "reason": "〈극장판 진격의 거인: 자유의 날개〉과 〈이방인〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "b42cc09b7143a9d255c0",
+    "source": "ANIME|2006|시간을 달리는 소녀",
+    "sourceId": "tmdb:movie:14069",
+    "sourceCreator": "호소다 마모루",
+    "mode": "mood",
+    "target": "MANGA|2001|강철의 연금술사",
+    "targetId": "fallback:manga:fullmetal-alchemist",
+    "targetCreator": "아라카와 히로무",
+    "reason": "마코토가 고백을 듣기 전으로 돌아가면 친구에게는 고백할 기회가 사라진다. 어머니 한 사람을 되찾으려던 연성진이 두 아들의 몸에서 값을 받아 간다.",
+    "sources": []
+  },
+  {
+    "id": "e63102ea8a81bbc6b4d1",
+    "source": "BOOK|2021|메멘토 모리, 죽음을 기억하라",
+    "sourceId": "googlebooks:NNlKEAAAQBAJ",
+    "sourceCreator": "김열규",
+    "mode": "mood",
+    "target": "ANIME|1985|천사의 알",
+    "targetId": "fallback:anime:angels-egg",
+    "targetCreator": "오시이 마모루",
+    "reason": "장례에 쓰인 말을 따라 산 사람과 떠난 이 사이의 마지막 인사를 복원한다. 소녀의 품에 든 알은 깨뜨려 확인하는 순간 믿을 이유를 잃는다.",
+    "sources": []
+  },
+  {
+    "id": "5e73eb9ecedcbbc08fa0",
+    "source": "BOOK|2023|프로덕트",
+    "sourceId": "googlebooks:WEXnEAAAQBAJ",
+    "sourceCreator": "홍석희",
+    "mode": "deep",
+    "target": "FILM|1998|트루먼 쇼",
+    "targetId": "tmdb:movie:37165",
+    "targetCreator": "피터 위어",
+    "reason": "《프로덕트》는 사용자의 행동과 맥락을 조사하고 사용성을 시험하며 행동을 유도하는 심리학을 서비스 기획에 적용하는 법을 가르친다. 《트루먼 쇼》의 제작자는 트루먼의 마을과 주변 사람들을 방송을 위한 인공 환경으로 꾸미고 정작 트루먼은 그 사실을 모른다. 사용자 중심 설계와 당사자 몰래 행동을 통제하는 설계의 윤리적 경계를 실무서와 영화로 비교할 수 있다.",
+    "sources": [
+      {
+        "edition": "BOOK|2023|프로덕트",
+        "source": "https://www.hanbit.co.kr/books/B5541477407?code=B5541477407",
+        "label": "한빛미디어 공식 소개 및 목차",
+        "facet": "deep",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|1998|트루먼 쇼",
+        "source": "https://www.paramount.com/movies/the-truman-show",
+        "label": "파라마운트 공식 소개",
+        "facet": "deep",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "8830bf02890741ad990e",
+    "source": "FILM|2020|아마 늦은 여름이었을거야",
+    "sourceId": "tmdb:movie:416320",
+    "sourceCreator": "김소형",
+    "mode": "idea",
+    "target": "FILM|2018|어느 가족",
+    "targetId": "catalog:film:어느가족:2018",
+    "targetCreator": "고레에다 히로카즈",
+    "reason": "딸을 만나러 일본까지 간 어머니를 마중 나온 가족은 난생처음 보는 손녀다. 노부요네는 거리의 아이에게 밥 한 끼를 차려 주고 식구 한 명을 늘린다.",
+    "sources": []
+  },
+  {
+    "id": "8296a3c434541b66c615",
+    "source": "ANIME|2006|톱을 노려라! 건버스터 극장판",
+    "sourceId": "tmdb:movie:426518",
+    "sourceCreator": "안노 히데아키",
+    "mode": "discovery",
+    "target": "BOOK|1965|듄",
+    "targetId": "catalog:book:듄:series",
+    "targetCreator": "프랭크 허버트",
+    "reason": "노리코가 우주에서 잃어버리는 건 거리가 아니라 동창들과 나란히 나이 들 시간이다. 아라키스에서는 우주를 건너온 사람도 모래벌레에게 들키지 않을 걸음부터 배운다.",
+    "sources": []
+  },
+  {
+    "id": "710c525da645f5b2b6aa",
+    "source": "FILM|2000|2001 스페이스 오디세이",
+    "sourceId": "tmdb:movie:7290",
+    "sourceCreator": "앨런 A. 골드스타인",
+    "mode": "mood",
+    "target": "FILM|2003|덤 앤 더머: 해리가 로이드를 만났을 때",
+    "targetId": "tmdb:movie:10152",
+    "targetCreator": "트로이 밀러",
+    "reason": "《2001 스페이스 오디세이》(2000)에서는 허술한 보안 요원 딕 딕스에게 복제 대통령을 가려내는 막중한 구조 임무가 주어진다. 《덤 앤 더머: 해리가 로이드를 만났을 때》에서는 교장과 급식 담당자가 학교의 돈을 빼돌리려는 일을 눈치 없는 학생 둘이 해결해야 한다. 거대한 임무를 가장 서투른 인물에게 맡기는 역설이 두 코미디의 웃음을 만든다.",
+    "sources": [
+      {
+        "edition": "FILM|2000|2001 스페이스 오디세이",
+        "source": "https://blueriderpictures.com/2001-a-space-travesty/",
+        "label": "블루 라이더 픽처스 공식 제작 참여작 안내",
+        "facet": "mood",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2003|덤 앤 더머: 해리가 로이드를 만났을 때",
+        "source": "https://tv.apple.com/us/movie/dumb-and-dumberer-when-harry-met-lloyd/umc.cmc.36g8j8nb0uivouqkinjlu4w3w",
+        "label": "Apple TV 공식 유통 소개",
+        "facet": "mood",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "1e7de709a0c3d3167a76",
+    "source": "FILM|2003|올드보이",
+    "sourceId": "tmdb:movie:670",
+    "sourceCreator": "박찬욱",
+    "mode": "story",
+    "target": "MANGA|1999|20세기 소년",
+    "targetId": "catalog:manga:20세기소년:series",
+    "targetCreator": "우라사와 나오키",
+    "reason": "오대수가 잊은 학창 시절의 한마디와 켄지가 잊은 낙서 한 장이 오랜 세월 뒤 정교한 복수극의 대본이 된다.",
+    "sources": []
+  },
+  {
+    "id": "bb4e6de9d599a0192157",
+    "source": "ANIME|2014|Persona 4 the Golden Animation",
+    "sourceId": "anilist:20713",
+    "sourceCreator": "키시 세이지 · 타구치 토모히사",
+    "mode": "story",
+    "target": "ANIME|2009|썸머 워즈",
+    "targetId": "anilist:5681",
+    "targetCreator": "호소다 마모루",
+    "reason": "《Persona 4 the Golden Animation》에서 유는 마리의 만류에도 미드나이트 TV로 들어가 아다치와 마을 사건의 진상을 마주한다. 《썸머 워즈》에서는 켄지가 OZ에서 도난당한 자기 신분 때문에 현실까지 위험해지자 새로 맺은 인연들과 힘을 합친다. 현실과 다른 공간의 사건이 그곳에 들어간 사람의 책임과 인간관계를 시험한다.",
+    "sources": [
+      {
+        "edition": "ANIME|2014|Persona 4 the Golden Animation",
+        "source": "https://www.p4gausa.com/blu_ray/",
+        "label": "Aniplex 공식 2014년판 7~12화 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2009|썸머 워즈",
+        "source": "https://gkids.com/films/summer-wars/",
+        "label": "GKIDS 공식 배급 소개",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "d0a2feff49ce52ee1fed",
+    "source": "FILM|2019|작은 아씨들",
+    "sourceId": "tmdb:movie:331482",
+    "sourceCreator": "그레타 거윅",
+    "mode": "visual",
+    "target": "ANIME|1995|신세기 에반게리온",
+    "targetId": "catalog:anime:신세기에반게리온:1995",
+    "targetCreator": "안노 히데아키",
+    "reason": "연결 적합성은 미검증이에요. 기존 영상·작화·화면 구성 출처 조사에서 찾은 비교용 단서입니다.\n〈작은 아씨들〉 조의 회상을 중심으로 과거와 현재를 오가며 네 자매의 성장을 비선형적으로 펼친다.\n〈신세기 에반게리온〉 1995년 시작한 TV판은 후반부 인물을 매끈하게 채색한 셀로만 보여 주지 않는다. 선과 미완성처럼 보이는 스케치 자체도 인물의 상태를 표현하는 화면으로 쓴다.",
+    "sources": [
+      {
+        "edition": "FILM|2019|작은 아씨들",
+        "source": "https://www.sonypictures.com/movies/littlewomen",
+        "label": "Sony Pictures 2019판 소개",
+        "facet": "form",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|1995|신세기 에반게리온",
+        "source": "https://gwern.net/doc/anime/eva/tv/1996-newtype-anno-interview",
+        "label": "Newtype 1996년 6월 안노 히데아키 인터뷰 (영문 번역 보관본)",
+        "facet": "form",
+        "kind": "observed"
+      }
+    ]
+  }
+]

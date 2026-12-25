@@ -1,0 +1,177 @@
+{
+  "cohortOriginal": 16,
+  "cohortRecovered": 13,
+  "cohortHeld": 3,
+  "actualSearchRecovered": 1,
+  "all16Searchable": true,
+  "newProposals": 13,
+  "independentStrict": 12,
+  "independentPartial": 1,
+  "rankGateFixExisting": 1,
+  "changedSeedIndices": [
+    28,
+    63,
+    104,
+    156,
+    209,
+    251,
+    375,
+    412,
+    431,
+    469,
+    475,
+    533,
+    551
+  ],
+  "unchangedOtherSeedCount": 543,
+  "previewDecksIdentical": 3336,
+  "personalization": {
+    "comparisons": 576,
+    "rankingSame": 576,
+    "allSame": 557,
+    "trialSame": 576
+  },
+  "catalogCanonical": {
+    "X": {
+      "totalCards": 10007,
+      "sourceChecked": 500,
+      "averageUnique": 17.947841726618705,
+      "discoveryNoNew": 4,
+      "repeatSameReason": 0,
+      "served": 451
+    },
+    "Y": {
+      "totalCards": 10007,
+      "sourceChecked": 513,
+      "averageUnique": 17.947841726618705,
+      "discoveryNoNew": 4,
+      "repeatSameReason": 0,
+      "served": 464
+    }
+  },
+  "catalogUserOrder": {
+    "X": {
+      "totalCards": 10008,
+      "sourceChecked": 477,
+      "averageUnique": 17.946043165467625,
+      "discoveryNoNew": 0,
+      "repeatSameReason": 0,
+      "served": 436
+    },
+    "Y": {
+      "totalCards": 10008,
+      "sourceChecked": 490,
+      "averageUnique": 17.946043165467625,
+      "discoveryNoNew": 0,
+      "repeatSameReason": 0,
+      "served": 449
+    }
+  },
+  "firstCardAudit": {
+    "n": 60,
+    "sameXAndYCards": true,
+    "grades": {
+      "partial": 27,
+      "strict": 13,
+      "fail": 17,
+      "unverified": 2,
+      "contradiction": 1
+    },
+    "byMode": {
+      "deep": {
+        "strict": 4,
+        "partial": 4,
+        "fail": 2
+      },
+      "story": {
+        "partial": 4,
+        "fail": 5,
+        "unverified": 1
+      },
+      "mood": {
+        "partial": 6,
+        "fail": 2,
+        "contradiction": 1,
+        "strict": 1
+      },
+      "idea": {
+        "strict": 2,
+        "partial": 6,
+        "fail": 2
+      },
+      "visual": {
+        "fail": 6,
+        "partial": 1,
+        "strict": 3
+      },
+      "discovery": {
+        "partial": 6,
+        "strict": 3,
+        "unverified": 1
+      }
+    },
+    "blank": 0,
+    "sources": [
+      {
+        "panel": 1,
+        "sha": "5acea3e8d6cd55d3e8a4cb66ae39f8d4c7021baddfb4126a2a99ab4fed06062a",
+        "ratingsSha": "9c7a2a472fb12af44cf70295fbfa3a5554db78e18690cf687729020dd431e731"
+      },
+      {
+        "panel": 2,
+        "sha": "2c2b025d8200e25a210fd0183624cfd42b0bfa87921ad1fb9f7e8ed5590d7abe",
+        "ratingsSha": "5217021856c77c9d7f5ac45e925b7bd5b525571e88c8cdd50c0c995fd8b54453"
+      },
+      {
+        "panel": 3,
+        "sha": "b52016e019e8747be1d65f21f8b5f652778a23954504b4a77caa718439483bfe",
+        "ratingsSha": "4cbcae5044d47fbc43f1db7e54fa8a91eb38356abedf4c49b73c3f9294ae4f61"
+      }
+    ],
+    "newDefects": [
+      {
+        "id": "59da6c17b620ecc01c",
+        "source": "BOOK|2023|The Housemaid's Secret",
+        "mode": "mood",
+        "slot": 1,
+        "sourceId": "openlibrary:/works/OL34113490W",
+        "sourceCreator": "Freida McFadden",
+        "target": "FILM|2019|기생충",
+        "targetId": "fallback:film:parasite",
+        "targetCreator": "봉준호",
+        "reason": "낯선 집의 살림을 맡은 가정부는 열어 보지 말아야 할 방문부터 배운다. 박 사장네 식탁 밑으로 숨는 순간 기택네는 고용주가 저녁에 나누는 진짜 대화를 듣는다.",
+        "citations": [],
+        "grade": "contradiction",
+        "rationale": "가정부의 금지된 침실과 고용인의 엿듣기는 정서적으로 적합하나, 각본의 실제 은신 장소는 식탁이 아니라 거실의 낮은 커피테이블이다. 장면의 구체적 사물을 틀렸으므로 엄격 판정에서 제외한다.",
+        "checked": [
+          {
+            "url": "https://www.freidamcfadden.com/books/the-housemaid-series/the-housemaids-secret/",
+            "access": "open",
+            "result": "작가 공식 소개: 손님 침실에 접근 금지, 불길한 느낌"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Y1OgTE3ijSQ",
+            "access": "search only",
+            "result": "영화 배급 클립 제목이 Under the Table Scene임; 직접 열기 불가"
+          },
+          {
+            "url": "https://cinej.pitt.edu/ojs/cinej/article/view/291/624#page=11",
+            "access": "search only",
+            "result": "장면 분석이 대화를 엿듣는 사실 확인"
+          },
+          {
+            "url": "https://bluecatscreenplay.com/wp-content/uploads/2024/02/Parasite-Script.pdf",
+            "access": "open",
+            "result": "NEON 공식 FYC 각본의 미러; PDF 98–101쪽에 거실 coffee table과 소파의 대화 명시"
+          }
+        ]
+      }
+    ],
+    "catalogUserOrderFirstChecked": {
+      "X": 416,
+      "Y": 427,
+      "denominator": 3336
+    },
+    "holdoutSelection": "10 per mode, 60 distinct seeds excluding the 16 repaired cases; no overlap with X/W prior fixed plan except sole GAME catalog seed. Slot1 only, source-status ignored at sampling. Frozen before final candidate build, all 60 actual cards identical X/Y. Three non-author independent graders."
+  }
+}

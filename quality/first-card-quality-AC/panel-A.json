@@ -1,0 +1,464 @@
+[
+  {
+    "seedIndex": 92,
+    "source": "MANGA|2007|잘 자, 푼푼",
+    "sourceId": "anilist:34632",
+    "sourceCreator": "아사노 이니오",
+    "target": "BOOK|1987|노르웨이의 숲",
+    "targetId": "catalog:book:노르웨이의숲:1987",
+    "targetCreator": "무라카미 하루키",
+    "mode": "story",
+    "reason": "푼푼은 첫사랑 아이코와 마침내 재회하지만 과거 자신이 기억하던 사람도, 자신을 바꿔 줄 사람도 아니라는 사실을 마주한다. 와타나베는 죽은 친구의 연인이었던 나오코를 찾아 요양원에 방문하면서도 미도리와의 관계가 깊어져 새로운 약속을 선택해야 한다. 청년의 현재 삶이 과거의 사랑을 고수하려는 행동과 충돌하면서 그 관계에 대한 당초 기대를 다시 판단하게 되는 전개가 닮았다.",
+    "sourceEvidence": {
+      "url": "https://www.viz.com/manga-books/manga/goodnight-punpun-volume-6-0/product/5172",
+      "label": "VIZ 원작 6권 공식 소개",
+      "anchor": "Aiko와 재회한 푼푼이 그녀와 자신 모두 기대와 달리 평범하다고 느끼는 사건"
+    },
+    "targetEvidence": {
+      "url": "https://www.penguinrandomhouse.com/books/118720/norwegian-wood-by-haruki-murakami/readers-guide/",
+      "label": "Penguin Random House 원작 소설 독서 가이드",
+      "anchor": "기즈키의 죽음 이후 나오코를 요양원에 방문하면서 미도리와 관계 심화 및 선택 문제"
+    },
+    "id": "1e386b97d8322faddf10"
+  },
+  {
+    "seedIndex": 276,
+    "source": "FILM|2009|엔드게임",
+    "sourceId": "tmdb:movie:15102",
+    "sourceCreator": "피트 트래비스",
+    "target": "FILM|1962|아라비아의 로렌스",
+    "targetId": "tmdb:movie:947",
+    "targetCreator": "데이비드 린",
+    "mode": "story",
+    "reason": "마이클 영은 아파르트헤이트 아래 적대하던 정치세력이 만나도록 비밀 협상을 주선해 신뢰 형성의 기회를 만든다. 로렌스는 서로 분리된 세력의 지도자 아우다 아부 타이와 교섭해 협력을 얻지만, 다마스쿠스에서는 아랍 평의회의 내부 갈등으로 정치적 통합이 흔들린다. 외부 중재자가 서로 다른 이해관계를 연결하려 한 선택이 실제 연대의 성패로 이어지는 과정을 비교할 수 있다.",
+    "sourceEvidence": {
+      "url": "https://filmsandfestivals.britishcouncil.org/projects/endgame2",
+      "label": "British Council 공식 영화 소개",
+      "anchor": "비밀 회담을 통해 적대자들 사이에 취약한 신뢰 형성"
+    },
+    "targetEvidence": {
+      "url": "https://catalog.afi.com/Catalog/MovieDetails/23993",
+      "label": "AFI 1962 영화 줄거리",
+      "anchor": "Auda와의 협상·연대 및 Damascus의 Arab Council 분열"
+    },
+    "id": "f14459138208575b0f61"
+  },
+  {
+    "seedIndex": 515,
+    "source": "ANIME|1978|미래소년 코난",
+    "sourceId": "anilist:302",
+    "sourceCreator": "미야자키 하야오",
+    "target": "ANIME|2001|센과 치히로의 행방불명",
+    "targetId": "catalog:anime:센과치히로의행방불명:2001",
+    "targetCreator": "미야자키 하야오",
+    "mode": "story",
+    "reason": "외딴 섬에 살던 코난은 떠밀려온 라나가 인더스트리아에 끌려가자 비행기와 배를 타고 그녀를 구하려 한다. 치히로는 낯선 마을에서 부모가 변한 뒤 유바바가 다스리는 목욕탕에서 일하면서 부모를 원래대로 돌려놓고 함께 돌아갈 방법을 찾는다. 아끼는 사람을 낯선 힘에 빼앗긴 어린 주인공이 혼자 위험한 세계에 들어가 구조를 목표로 행동하는 모험 구조가 뚜렷하게 이어진다.",
+    "sourceEvidence": {
+      "url": "https://gkids.com/series/future-boy-conan/",
+      "label": "GKIDS 1978 시리즈 공식 소개 및 에피소드 목록",
+      "anchor": "라나가 추격당해 섬에 등장, Episode 3–4 코난이 인더스트리아의 라나를 구하러 이동"
+    },
+    "targetEvidence": {
+      "url": "https://gkids.com/films/spirited-away/",
+      "label": "GKIDS 애니메이션 공식 배급 소개",
+      "anchor": "치히로 부모 변신, 목욕탕에서 일하며 가족의 구출과 귀환 모색"
+    },
+    "id": "9ce900fd25d9a325998f"
+  },
+  {
+    "seedIndex": 326,
+    "source": "TV|2016|마더",
+    "sourceId": "tmdb:tv:68569",
+    "sourceCreator": "Merve Girgin",
+    "target": "FILM|2018|어느 가족",
+    "targetId": "tmdb:movie:505192",
+    "targetCreator": "고레에다 히로카즈",
+    "mode": "story",
+    "reason": "제이넵은 임시 교사로 일하다 메레크가 집에서 겪는 문제를 눈여겨보고 동료 교사와 상황을 살피며, 사건이 생긴 밤 아이와 함께 돌이킬 수 없는 여정에 나선다. 오사무와 아들은 절도 후 추위에 떨던 어린 여자아이를 발견하고, 아내도 아이의 형편을 알고 난 뒤 데려와 돌보기로 한다. 혈연이 없는 어른이 위험에 놓인 아이를 외면하지 않고 자신의 생활과 가족 관계를 바꾸는 선택이 서사의 출발점이다.",
+    "sourceEvidence": {
+      "url": "https://www.startv.com.tr/dizi/anne/bolumler/1-bolum",
+      "label": "Star TV 2016 터키 시리즈 1화 공식 소개",
+      "anchor": "제이넵의 임시 교사 근무, 메레크 가정 문제 조사, 사건 뒤 두 사람의 여정"
+    },
+    "targetEvidence": {
+      "url": "https://www.fujitv.com/movie/shoplifters/",
+      "label": "후지 TV 2018 영화 공식 소개",
+      "anchor": "절도 후 어린아이를 발견하고 가난한 가족이 돌보기로 한 선택"
+    },
+    "id": "ba404bb8e8769c0c1cc5"
+  },
+  {
+    "seedIndex": 480,
+    "source": "BOOK|1886|이반 일리치의 죽음",
+    "sourceId": "catalog:book:이반일리치의죽음:series",
+    "sourceCreator": "레프 톨스토이",
+    "target": "BOOK|1989|남아 있는 나날",
+    "targetId": "openlibrary:/works/OL59048W",
+    "targetCreator": "가즈오 이시구로",
+    "mode": "story",
+    "reason": "판사 이반 일리치는 사고로 생긴 병이 깊어지고 죽음에 가까워지면서 경력에 쏟았던 삶의 기준을 다시 묻는다. 집사 스티븐스는 30년간 섬긴 달링턴 경을 위해 일한 삶을 긍정하려 여행에 떠나지만, 과거를 되짚을수록 주인의 위대함과 자신의 삶에 대한 확신이 흔들린다. 직업적 성취를 정당화하던 두 사람이 각기 병과 여행을 계기로 지나온 선택을 다시 판단하는 이야기다.",
+    "sourceEvidence": {
+      "url": "https://www.penguinrandomhouse.com/books/225512/the-death-of-ivan-ilyich-by-leo-tolstoy-translated-by-richard-pevear-and-larissa-volkhonsky/9780307951335/",
+      "label": "Penguin Random House 원작 소설 소개",
+      "anchor": "사고 후 생의 의미를 재고하는 경력 중심 관료"
+    },
+    "targetEvidence": {
+      "url": "https://www.penguinrandomhouse.com/books/85611/the-remains-of-the-day-by-kazuo-ishiguro-introduction-by-salman-rushdie/9780679731726/",
+      "label": "Penguin Random House 원작 소개",
+      "anchor": "30년간 복무 후 드라이브에서 기억을 돌아보며 달링턴과 자신의 삶을 의심"
+    },
+    "id": "b2937eb2f0fb5e9c1aee"
+  },
+  {
+    "seedIndex": 266,
+    "source": "TV|2017|작은 아씨들",
+    "sourceId": "tmdb:tv:72340",
+    "sourceCreator": "하이디 토머스",
+    "target": "FILM|2019|작은 아씨들",
+    "targetId": "tmdb:movie:331482",
+    "targetCreator": "그레타 거윅",
+    "mode": "story",
+    "reason": "2017년 BBC 드라마에서 조는 에이미가 원고를 불태우자 다시는 글을 쓰지 않겠다고 화를 내고, 원고가 출판할 만한지 보여 주고 싶었다고 고백한다. 그레타 거윅의 2019년 영화는 작가 조가 출판업자와 자신의 책의 인세와 저작권을 협상하는 결말에 도달한다. 동일한 원작을 각기 각색한 두 작품은 글이 가정의 갈등 속에서 지켜야 할 꿈에서 작가가 자신의 저작권을 지키는 현실적 선택으로 이어지는 성장 궤적을 보여 준다.",
+    "sourceEvidence": {
+      "url": "https://www.pbs.org/wgbh/masterpiece/shows/little-women/episodes/s2018-e1/",
+      "label": "PBS BBC 2017년 미니시리즈 미국 방영 1화 공식 자막",
+      "anchor": "에이미가 조의 책을 태운 사건 및 조가 출판하고 싶었다고 고백(734–790행)"
+    },
+    "targetEvidence": {
+      "url": "https://www.filmcomment.com/article/lifes-work/",
+      "label": "Film Comment 2019년 그레타 거윅 감독 직접 인터뷰",
+      "anchor": "마지막 출판업자와의 인세·저작권 협상에 대한 감독 답변"
+    },
+    "id": "874cb746c9b44218223a"
+  },
+  {
+    "seedIndex": 74,
+    "source": "ANIME|2013|진격의 거인",
+    "sourceId": "catalog:anime:진격의거인:2013",
+    "sourceCreator": "아라키 테츠로",
+    "target": "ANIME|1997|모노노케 히메",
+    "targetId": "anilist:164",
+    "targetCreator": "미야자키 하야오",
+    "mode": "story",
+    "reason": "에렌은 거인이 성벽을 무너뜨려 어머니를 잃자 거인에게 맞서겠다고 결심한다. 아시타카는 치명적인 저주를 받은 뒤 치료 방법을 찾아 고향을 떠나 제철 마을과 숲의 갈등 속으로 들어간다. 평범했던 고향 생활을 뒤흔드는 초자연적 위협 때문에 주인공이 보호받던 곳을 떠나 더 넓은 세계와 맞서는 원인과 결과가 연결된다.",
+    "sourceEvidence": {
+      "url": "https://tv.apple.com/kr/show/attack-on-titan/umc.cmc.1o8bhtjzw43b5sxvfr1g2qc5?l=en",
+      "label": "Apple TV 2013 애니메이션 공급사 소개",
+      "anchor": "성벽 붕괴, 어머니의 죽음, 에렌의 거인에 맞선 맹세"
+    },
+    "targetEvidence": {
+      "url": "https://gkids.com/films/princess-mononoke/",
+      "label": "GKIDS 공식 배급 소개",
+      "anchor": "아시타카의 치명적 저주→치료를 위해 서쪽으로 이동→제철 마을과 숲의 갈등"
+    },
+    "id": "ce42bd398e71001781e7"
+  },
+  {
+    "seedIndex": 537,
+    "source": "BOOK|1895|타임 머신",
+    "sourceId": "catalog:book:타임머신:series",
+    "sourceCreator": "허버트 조지 웰스",
+    "target": "ANIME|2001|센과 치히로의 행방불명",
+    "targetId": "catalog:anime:센과치히로의행방불명:2001",
+    "targetCreator": "미야자키 하야오",
+    "mode": "story",
+    "reason": "미래에 호기심을 품고 도착한 시간여행자는 기계가 사라지자 낯선 엘로이와 몰록의 세계를 조사하고, 흰 스핑크스 내부에서 기계를 되찾아 탈출한다. 치히로 역시 가족과 들어간 마을에서 부모가 변해 버리자 유바바의 목욕탕에서 일하는 방법으로 낯선 세계에서 살아남고 부모를 구해 돌아가려 한다. 한순간의 탐험이 귀환 수단을 잃은 사람의 적극적인 탈출 여정으로 바뀌는 구조다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/35/pg35-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "VII 기계 실종, XIII 스핑크스 함정에서 레버를 연결해 탈출"
+    },
+    "targetEvidence": {
+      "url": "https://gkids.com/films/spirited-away/",
+      "label": "GKIDS 배급사 공식 소개",
+      "anchor": "부모의 변신, 목욕탕 노동 및 부모를 구해 귀환하려는 치히로"
+    },
+    "id": "9ecbd40987fb8d9ac812"
+  },
+  {
+    "seedIndex": 500,
+    "source": "MANGA|1998|히카루의 바둑",
+    "sourceId": "catalog:manga:히카루의바둑:series",
+    "sourceCreator": "홋타 유미 · 오바타 타케시",
+    "target": "MANGA|1990|슬램덩크",
+    "targetId": "anilist:30051",
+    "targetCreator": "이노우에 다케히코",
+    "mode": "story",
+    "reason": "히카루는 다락방에서 오래된 바둑판을 발견한 뒤 명인 사이의 영혼을 만나 바둑을 두기 시작하며 자신의 재능과 경쟁자를 발견한다. 농구를 모르던 사쿠라기 하나미치는 하루코에게 잘 보이고 싶어 농구부에 들어가지만 농구에 적응하기 위해 훈련을 시작한다. 두 초심자는 본래 해당 종목을 목표로 한 것이 아니라 다른 존재와의 만남으로 새로운 경기 세계에 들어가 이후 진짜 자신의 목표를 찾게 된다.",
+    "sourceEvidence": {
+      "url": "https://www.viz.com/manga-books/manga/hikaru-no-go-volume-1/product/337",
+      "label": "VIZ 원작 1권 소개",
+      "anchor": "사이의 영혼이 갇힌 바둑판 발견, 히카루의 바둑 입문과 아키라에 대한 도전"
+    },
+    "targetEvidence": {
+      "url": "https://www.viz.com/blog/posts/manga-slam-dunk-vol-22-review-735",
+      "label": "VIZ 공식 원작 만화 소개·22권 리뷰",
+      "anchor": "하루코에게 잘 보이려 농구부에 입단한 초보, 이후 다른 부원 대신 특별 훈련"
+    },
+    "id": "a2ac76c44917ad013895"
+  },
+  {
+    "seedIndex": 478,
+    "source": "BOOK|1813|오만과 편견",
+    "sourceId": "catalog:book:오만과편견:series",
+    "sourceCreator": "제인 오스틴",
+    "target": "BOOK|1847|제인 에어",
+    "targetId": "catalog:book:제인에어:series",
+    "targetCreator": "샬럿 브론테",
+    "mode": "story",
+    "reason": "엘리자베스는 다아시의 첫 청혼을 거절하지만 다아시가 위컴과 제인에 관해 보낸 편지를 읽고 자신의 판단을 다시 평가한다. 제인 에어는 로체스터와 결혼하려던 순간 그가 이미 결혼했다는 사실을 듣고 그를 떠난다. 연애에 대한 새로운 정보가 두 주인공에게 상대를 다시 판단하고 관계의 향방을 다르게 선택하게 하는 결정적 사건이다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/files/1342/1342-h/1342-h.htm",
+      "label": "Project Gutenberg 원작",
+      "anchor": "Chapter XXXIV–XXXVI: 청혼 거절, 서신, 자기 판단 반성"
+    },
+    "targetEvidence": {
+      "url": "https://www.britishlibrary.cn/en/works/charlotte-brontes-jane-eyre/",
+      "label": "British Library 원작 소개",
+      "anchor": "Rochester가 이미 결혼한 사실과 Jane의 떠남"
+    },
+    "id": "8ba1ec9dc6a1b9283c60"
+  },
+  {
+    "seedIndex": 428,
+    "source": "TV|2022|엔드게임",
+    "sourceId": "tmdb:tv:134375",
+    "sourceCreator": "Jake Coburn·Nicholas Wootton",
+    "target": "ANIME|2006|데스노트",
+    "targetId": "catalog:anime:데스노트:2006",
+    "targetCreator": "아라키 테츠로",
+    "mode": "story",
+    "reason": "체포된 엘레나가 구금된 뒤에도 일련의 은행 사건이 발생하자 FBI 수사관 발은 그녀의 계획을 막으려 나선다. 데스노트에서는 용의자 미사와 라이트가 구금 중인데도 살인이 이어져 L의 기존 추리가 흔들린다. 범죄 용의자를 잡아도 사건이 끝나지 않는 반전으로 수사기관이 기존의 판단을 수정하고 범죄의 배후를 다시 추적해야 하는 전개다.",
+    "sourceEvidence": {
+      "url": "https://tv.apple.com/us/show/the-endgame/umc.cmc.27oowdfwfhkygii0vc03f2ju5",
+      "label": "Apple TV 2022 시리즈 공식 배급 정보",
+      "anchor": "제1화 Pilot: 체포된 Elena가 조직하는 은행 사건과 Val 수사"
+    },
+    "targetEvidence": {
+      "url": "https://tv.apple.com/jp/episode/decision/umc.cmc.4yxh45xff51qoppecz6f8xurk?l=en&showId=umc.cmc.5gedggwjieh0svzbxfsfvhiu1",
+      "label": "Apple TV 2006 애니메이션 16화 공식 공급사 소개",
+      "anchor": "Decision: 미사와 라이트가 구금되어도 살인이 계속됨"
+    },
+    "id": "e9a9a77987aadf5fe93c"
+  },
+  {
+    "seedIndex": 328,
+    "source": "FILM|2025|브링 허 백",
+    "sourceId": "tmdb:movie:1151031",
+    "sourceCreator": "대니 필리포·마이클 필리포",
+    "target": "FILM|2006|판의 미로",
+    "targetId": "tmdb:movie:1417",
+    "targetCreator": "기예르모 델 토로",
+    "mode": "story",
+    "reason": "새 위탁모의 외딴 집에 들어간 남매는 그곳에서 섬뜩한 의식을 발견하며 보호자가 제공하리라 믿었던 안전에 의문을 품는다. 오필리아는 어머니의 재혼으로 폭력적인 새아버지에게 가게 되고, 근처 미궁에서 파우누스를 만나 지하 왕국의 공주로 돌아가기 위한 세 시험을 받는다. 보호자의 집에 들어간 어린 주인공이 비밀스러운 초자연적 사건에 휘말리면서 그 집의 규칙을 벗어나는 또 다른 여정을 시작하는 구조다.",
+    "sourceEvidence": {
+      "url": "https://production.a24films.com/films/bring-her-back",
+      "label": "A24 제작·배급 소개",
+      "anchor": "새 위탁모의 외딴 집, 남매의 무서운 의식 발견"
+    },
+    "targetEvidence": {
+      "url": "https://www.criterion.com/current/posts/4262-pans-labyrinth-the-heart-of-the-maze",
+      "label": "Criterion 배급판 공식 에세이",
+      "anchor": "오필리아의 새아버지 및 미궁에서 파우누스가 명한 세 시험"
+    },
+    "id": "612b8f940a32686054c0"
+  },
+  {
+    "seedIndex": 498,
+    "source": "MANGA|1981|터치",
+    "sourceId": "catalog:manga:터치:series",
+    "sourceCreator": "아다치 미츠루",
+    "target": "MANGA|1990|슬램덩크",
+    "targetId": "anilist:30051",
+    "targetCreator": "이노우에 다케히코",
+    "mode": "story",
+    "reason": "타츠야는 야구부 에이스였던 쌍둥이 동생 카즈야가 교통사고로 죽은 뒤 야구를 시작하여 동생의 뜻과 미나미의 고시엔 꿈을 잇는다. 사쿠라기 하나미치는 하루코에게 잘 보이고 싶어 농구부에 들어갔다가 뒤늦게 진지하게 농구를 배우고 특별 훈련을 한다. 가족의 사망과 첫사랑이라는 계기는 다르지만, 타인의 꿈과 기대를 위해 입단한 초심자가 자신의 경기력을 만들어 가는 서사다.",
+    "sourceEvidence": {
+      "url": "https://adpocket.shogakukan.co.jp/mangaplanning/detail/470ece82662f34902283de3bedcaf43b83c8c0168ed532ae386e9f6bf6b48879/",
+      "label": "쇼가쿠칸 원작 만화 소개",
+      "anchor": "카즈야의 교통사고 사건 후 타츠야가 그의 의지와 미나미의 꿈을 이어 야구부 입단"
+    },
+    "targetEvidence": {
+      "url": "https://www.viz.com/blog/posts/manga-slam-dunk-vol-22-review-735",
+      "label": "VIZ 공식 원작 만화 소개·22권 리뷰",
+      "anchor": "하루코 때문에 입단한 초보 사쿠라기가 특별 훈련을 하는 과정"
+    },
+    "id": "27f2f26ee261cceff1fe"
+  },
+  {
+    "seedIndex": 555,
+    "source": "ANIME|1988|은하영웅전설",
+    "sourceId": "tmdb:tv:27660",
+    "sourceCreator": "이시구로 노보루",
+    "target": "FILM|1972|대부",
+    "targetId": "tmdb:movie:238",
+    "targetCreator": "프랜시스 포드 코폴라",
+    "mode": "story",
+    "reason": "라인하르트는 자신의 정치적 결정을 비판한 오랜 친구 키르히아이스를 다른 부하들과 같은 위치로 물리고, 그 결단은 이후 비극으로 이어진다. 마이클 코를레오네는 형 소니의 죽음에 연루된 카를로의 제거를 명령하고, 가족에게 사실을 숨긴 채 새로운 가문의 지배자가 된다. 권력을 장악하는 과정에서 인물들이 정치적 목적과 가장 가까운 인간관계 사이에서 후자를 희생하는 선택이 비극을 초래한다.",
+    "sourceEvidence": {
+      "url": "https://ginei.jp/story1.php",
+      "label": "은하영웅전설 공식 구작 본전 1기 줄거리",
+      "anchor": "25화 라인하르트가 키르히아이스의 간언을 물리치고 특별대우 철회; 26화 비극 및 제국 실권 장악"
+    },
+    "targetEvidence": {
+      "url": "https://catalog.afi.com/Film/54023-THE-GODFATHER?cxt=topsearches",
+      "label": "AFI 1972 영화 상세 기록",
+      "anchor": "History Carlo가 Michael의 명령으로 죽음; Synopsis 마지막 Kay의 질문과 새 Don으로 호칭되는 Michael"
+    },
+    "id": "dd1f04ad8f3fed0e2c30"
+  },
+  {
+    "seedIndex": 532,
+    "source": "BOOK|1886|지킬 박사와 하이드 씨",
+    "sourceId": "catalog:book:지킬박사와하이드씨:series",
+    "sourceCreator": "로버트 루이스 스티븐슨",
+    "target": "BOOK|1866|죄와 벌",
+    "targetId": "openlibrary:/works/OL45018229W",
+    "targetCreator": "표도르 도스토옙스키",
+    "mode": "story",
+    "reason": "어터슨은 지킬의 유언장 때문에 하이드를 의심하고 지킬의 마지막 고백을 읽기까지 두 사람의 관계를 추적한다. 포르피리는 라스콜니코프의 범죄론 논문과 그의 행동을 대조하면서 심문하고, 사건은 라스콜니코프의 최종 자수로 향한다. 두 이야기는 수사자가 글에 숨은 단서를 실제 행동과 맞대면서 존경받거나 지적인 인물의 숨겨진 범죄를 밝혀 가는 구조를 공유한다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/43/pg43-images.html",
+      "label": "Project Gutenberg 원문",
+      "anchor": "Search for Mr Hyde, Henry Jekyll’s Full Statement of the Case"
+    },
+    "targetEvidence": {
+      "url": "https://www.gutenberg.org/files/2554/2554-h/2554-h.htm",
+      "label": "Project Gutenberg 원작",
+      "anchor": "제3부 5장 논문 논쟁, 제6부 2장 포르피리의 추궁 및 제6부 8장 자수"
+    },
+    "id": "8167506e165781d8a460"
+  },
+  {
+    "seedIndex": 297,
+    "source": "FILM|2021|사랑하는 기생충",
+    "sourceId": "tmdb:movie:709589",
+    "sourceCreator": "가키모토 겐사쿠",
+    "target": "FILM|2004|이터널 선샤인",
+    "targetId": "tmdb:movie:38",
+    "targetCreator": "미셸 공드리",
+    "mode": "story",
+    "reason": "결벽증이 있는 겐고와 시선공포증이 있는 히지리는 서로를 만나 연인이 되지만 그것이 기생충의 영향일 수 있음을 알면서 감정을 의심한다. 조엘은 클레멘타인이 기억 삭제를 선택한 사실을 알고 자신도 삭제를 받지만, 진행 중 마음을 바꿔 기억을 지키려 한다. 생물학적 간섭과 기억 기술이 각각 두 사람의 사랑에 대한 판단을 흔들고, 연애가 그 개입 이후 다시 판단해야 하는 관계로 바뀌는 이야기다.",
+    "sourceEvidence": {
+      "url": "https://db.nipponconnection.com/en/film/2241/parasite-in-love",
+      "label": "일본 영화제 Nippon Connection 공식 작품 소개",
+      "anchor": "겐고·히지리의 연애와 기생충 통제 가능성에 대한 의심"
+    },
+    "targetEvidence": {
+      "url": "https://www.focusfeatures.com/article/legacy_eternal-sunshine_13-year-anniversary",
+      "label": "Focus Features 배급사 공식 회고",
+      "anchor": "19–20행 조엘의 삭제 결정 및 시술 중 기억을 보호하려는 반전"
+    },
+    "id": "087945c6d51e61391d3c"
+  },
+  {
+    "seedIndex": 21,
+    "source": "BOOK|2006|로드",
+    "sourceId": "openlibrary:/works/OL40873W",
+    "sourceCreator": "코맥 매카시",
+    "target": "ANIME|2003|도쿄 갓파더즈",
+    "targetId": "anilist:759",
+    "targetCreator": "곤 사토시",
+    "mode": "story",
+    "reason": "황폐해진 세계에서 아버지는 아들과 함께 해안을 향해 이동하면서 남은 물자만으로 아이를 보호한다. 크리스마스이브 도쿄의 쓰레기 더미에서 아이를 발견한 세 노숙인 역시 자기 처지가 어려운데도 아이의 부모를 찾기 위해 함께 길을 나선다. 자기 생존만으로도 벅찬 사람이 어린 생명을 보호하기 위해 길을 택하고, 아이가 그 여정의 목표가 되는 구체적 전개가 닮았다.",
+    "sourceEvidence": {
+      "url": "https://www.penguinrandomhouse.com/books/110490/the-road-by-cormac-mccarthy/9780307267450/",
+      "label": "Penguin Random House 원작 소개",
+      "anchor": "황폐한 미국에서 아버지와 아들은 해안을 목표로 이동, 생존 물자만 보유"
+    },
+    "targetEvidence": {
+      "url": "https://gkids.com/films/tokyo-godfathers/",
+      "label": "GKIDS 공식 배급 소개",
+      "anchor": "세 노숙인이 버려진 여자아기를 발견해 부모의 행방을 함께 찾음"
+    },
+    "id": "febc3e04b4a51287171d"
+  },
+  {
+    "seedIndex": 547,
+    "source": "FILM|2021|스토커",
+    "sourceId": "tmdb:movie:894754",
+    "sourceCreator": "이숭환",
+    "target": "ANIME|2006|파프리카",
+    "targetId": "catalog:anime:파프리카:2006",
+    "targetCreator": "콘 사토시",
+    "mode": "story",
+    "reason": "하늘은 독립한 새집과 직장에서 계속 자신을 지켜보는 남자를 경고하지만 상황이 악화되고, 친구는 보지 못하는 기괴한 남자와 악몽을 거듭 마주하며 어린 시절의 기억을 떠올린다. 파프리카에서는 꿈에 들어갈 수 있는 기기가 도난당한 뒤 치료사와 형사가 함께 그것을 되찾으려 하고 꿈과 현실의 경계가 흔들린다. 깨어 있는 세계로 침범한 악몽 때문에 인물이 정상적인 일상을 잃고 그 원인을 마주하는 전개가 연결된다.",
+    "sourceEvidence": {
+      "url": "https://www.cinefox.com/vod/view?product_seq=118363",
+      "label": "씨네폭스 해당 2021 한국 영화 VOD 작품 소개",
+      "anchor": "하늘의 경고, 친구가 눈치채지 못한 남자, 악몽과 어린 시절 기억"
+    },
+    "targetEvidence": {
+      "url": "https://www.sonypictures.com/movies/paprika",
+      "label": "Sony Pictures 공식 영화 안내",
+      "anchor": "꿈 기록 기기 절도, 치료사와 형사의 기기 회수 협력, 꿈과 현실의 충돌"
+    },
+    "id": "419b11408af8e8aaa2e6"
+  },
+  {
+    "seedIndex": 68,
+    "source": "ANIME|2004|몬스터",
+    "sourceId": "catalog:anime:몬스터:2004",
+    "sourceCreator": "코지마 마사유키",
+    "target": "BOOK|1866|죄와 벌",
+    "targetId": "openlibrary:/works/OL45018229W",
+    "targetCreator": "표도르 도스토옙스키",
+    "mode": "story",
+    "reason": "덴마는 상관의 지시를 거역하고 먼저 도착한 어린 요한을 살렸지만 이후 발생한 살인 사건으로 룽게 수사관의 의심을 받는다. 라스콜니코프는 자신이 저지른 전당포 노파 살해 때문에 포르피리의 의심과 추궁을 받다가 결국 자수한다. 한쪽은 생명을 살리는 선택 때문에 수사 대상이 되고 다른 쪽은 살인 때문에 수사 대상이 된다는 반대 구조가, 범죄 혐의와 도덕적 책임이 얼마나 다른지를 사건 전개로 보여 준다.",
+    "sourceEvidence": {
+      "url": "https://www.ntv.co.jp/english/pc/2011/02/monster.html",
+      "label": "Nippon TV 2004 애니 공식 작품 소개",
+      "anchor": "수술 순서를 지켜 요한을 살린 선택, 연쇄 사건과 룽게의 의심"
+    },
+    "targetEvidence": {
+      "url": "https://www.gutenberg.org/files/2554/2554-h/2554-h.htm",
+      "label": "Project Gutenberg 원작",
+      "anchor": "제1부 7장 범죄, 제3부 5장·제6부 2장 Porfiry 심문, 제6부 8장 자수"
+    },
+    "id": "398e46f2ecc86e9ae130"
+  },
+  {
+    "seedIndex": 482,
+    "source": "BOOK|1847|폭풍의 언덕",
+    "sourceId": "catalog:book:폭풍의언덕:series",
+    "sourceCreator": "에밀리 브론테",
+    "target": "BOOK|1847|제인 에어",
+    "targetId": "catalog:book:제인에어:series",
+    "targetCreator": "샬럿 브론테",
+    "mode": "story",
+    "reason": "캐서린은 넬리에게 히스클리프와 결혼하면 자신의 지위가 낮아질 것이라고 말하고, 그 말을 먼저 들은 히스클리프는 이어지는 사랑 고백을 듣지 못한 채 사라진다. 제인 에어는 결혼식에서 로체스터에게 이미 아내가 있음을 알게 된 뒤 사랑하는 사람의 곁을 떠난다. 혼인을 둘러싼 새 정보가 결정적 이별을 낳지만, 한 사람은 말을 일부만 듣고 오해하며 다른 사람은 감추어진 사실을 명확히 알고 자신의 결정을 내린다는 차이가 있다.",
+    "sourceEvidence": {
+      "url": "https://www.gutenberg.org/cache/epub/768/pg768-images.html",
+      "label": "Project Gutenberg 원작",
+      "anchor": "Chapter IX 캐서린의 혼인 고백, 히스클리프 퇴장과 실종"
+    },
+    "targetEvidence": {
+      "url": "https://www.britishlibrary.cn/en/works/charlotte-brontes-jane-eyre/",
+      "label": "British Library 원작 소개",
+      "anchor": "로체스터 혼인 비밀 폭로 및 제인의 떠남"
+    },
+    "id": "ab6c3ea3011119e9f22f"
+  },
+  {
+    "seedIndex": 492,
+    "source": "MANGA|1988|마스터 키튼",
+    "sourceId": "catalog:manga:마스터키튼:series",
+    "sourceCreator": "우라사와 나오키·가쓰시카 호쿠세이·나가사키 다카시",
+    "target": "FILM|1958|현기증",
+    "targetId": "tmdb:movie:426",
+    "targetCreator": "앨프리드 히치콕",
+    "mode": "story",
+    "reason": "보험 조사원 키튼은 100만 파운드의 생명보험 사건을 맡아 그리스의 도데카니사 제도로 간 뒤 위험한 범죄자들과 마주친다. 전직 형사 스코티는 옛 지인 엘스터에게 아내 매들린을 추적해 달라는 의뢰를 받아 움직이지만 결국 그 의뢰에 숨겨져 있던 속임수를 알아낸다. 처음에 전문적인 조사 의뢰로 시작한 사건이 조사자 자신을 더 큰 위험과 범죄의 비밀 속으로 이끄는 전개가 맞닿는다.",
+    "sourceEvidence": {
+      "url": "https://www.viz.com/manga-books/manga/master-keaton-volume-1/product/3678",
+      "label": "VIZ 원작 만화 1권 공식 소개",
+      "anchor": "거액 생명보험 조사 때문에 그리스 섬으로 이동, 범죄자들과 조우"
+    },
+    "targetEvidence": {
+      "url": "https://catalog.afi.com/Film/52788-VERTIGO?cp=1&cxt=Filmography1&pos=0&sid=9aef1d02-1dcf-407a-90e9-708ed3faef14&sr=9.89025",
+      "label": "AFI 1958년 영화를 특정하는 줄거리",
+      "anchor": "Elster가 Scottie에게 Madeleine을 감시할 것을 요청, Judy와 목걸이를 통해 속임수 확인"
+    },
+    "id": "08f97879356e8a16e632"
+  }
+]

@@ -1,0 +1,276 @@
+[
+  {
+    "width": 390,
+    "height": 844,
+    "layout": {
+      "scrollY": 0,
+      "overflow": false,
+      "viewport": [
+        390,
+        844
+      ],
+      "firstPair": {
+        "top": 250,
+        "bottom": 650,
+        "height": 400
+      },
+      "firstReason": {
+        "top": 402,
+        "bottom": 586,
+        "height": 184
+      },
+      "trial": {
+        "top": 682,
+        "bottom": 1425,
+        "height": 743
+      },
+      "body": "MY CONSTELLATION · ✦\n\n나의 첫 성좌 이야기\n\n내가 담은 작품끼리, 실제로 확인한 연결 이유를 읽어보세요.\n작품의 전개 내용이 포함될 수 있어요.\n\nIDEA · 질문\n양쪽 근거 확인\n✦\nBOOK · 1847\n제인 에어\n작품 보기 ↗\n✦\n✦\nFILM · 2019\n타오르는 여인의 초상\n작품 보기 ↗\n\n《제인 에어》의 제인은 로체스터가 이미 결혼한 사실을 안 뒤 사랑하면서도 자신의 원칙을 지키기 위해 그를 떠난다. 《타오르는 여인의 초상》의 엘로이즈는 결혼 상대에게 보낼 자신의 초상화를 그리는 일에 동의하지 않으며 화가 마리안과 가까워진다. 상대가 사랑하거나 자신을 원한다는 사실만으로 한 사람의 선택권을 침해할 수 없는지 묻는다.\n\n양쪽 작품의 출처 보기 2개\n\nGUEST CONSTELLATION\n\n나의 첫 취향 성좌 4 / 20\n\n이 브라우저에만 보관됩니다. 추천과 저장 작품의 연결 비교 요청에만 작품 목록을 보내며, 로그인 계정에는 자동으로 옮기지 않습니다.\n\n추천 학습 단서 보기\n✦\n블레이드 러너\nFILM · 1982 · 리들리 스콧\n빼기\n✦\n프랑켄슈타인\nBOOK · 1818 · 메리 셸리\n빼기\n✦\n타오르는 여인의 초상\nFILM · 2019 · 셀린 시아마\n빼기\n✦\n제인 에어\nBOOK · 1847 · 샬럿 브론테\n빼기\n다른 작품 찾기\nGoogle로 로그인하여 이어가기\n\n임시 성좌 비우기"
+    },
+    "calls": [
+      {
+        "path": "/api/constellation/associations",
+        "body": {
+          "trialWorks": [
+            {
+              "id": "catalog:film:블레이드러너:1982",
+              "title": "블레이드 러너",
+              "creator": "리들리 스콧",
+              "mediaType": "FILM",
+              "year": 1982,
+              "originalTitle": "",
+              "description": "1982년 리들리 스콧의 영화로, 만들어진 기억을 가진 존재가 인간보다 더 간절하게 삶을 붙드는 작품.",
+              "tags": [],
+              "posterUrl": "https://image.tmdb.org/t/p/original/iaEpeBZnFjJsuE95q3Ne1nSJ2Up.jpg",
+              "source": "검수 카탈로그",
+              "externalId": ""
+            },
+            {
+              "id": "catalog:book:프랑켄슈타인:series",
+              "title": "프랑켄슈타인",
+              "creator": "메리 셸리",
+              "mediaType": "BOOK",
+              "year": 1818,
+              "originalTitle": "",
+              "description": "1818년 메리 셸리의 책으로, 생명을 만든 사람이 아버지가 되는 책임만은 버리고 도망치는 작품.",
+              "tags": [],
+              "posterUrl": "https://covers.openlibrary.org/b/id/15266215-L.jpg",
+              "source": "검수 카탈로그",
+              "externalId": ""
+            },
+            {
+              "id": "catalog:film:타오르는여인의초상:2019",
+              "title": "타오르는 여인의 초상",
+              "creator": "셀린 시아마",
+              "mediaType": "FILM",
+              "year": 2019,
+              "originalTitle": "",
+              "description": "2019년 셀린 시아마의 영화로, 서로를 바라본 시간이 헤어진 뒤에도 한 사람의 표정을 불태우는 작품.",
+              "tags": [],
+              "posterUrl": "https://image.tmdb.org/t/p/original/M0mm1VGMZRa6eRzgoZmYW9zPd8.jpg",
+              "source": "검수 카탈로그",
+              "externalId": ""
+            },
+            {
+              "id": "catalog:book:제인에어:series",
+              "title": "제인 에어",
+              "creator": "샬럿 브론테",
+              "mediaType": "BOOK",
+              "year": 1847,
+              "originalTitle": "",
+              "description": "고아로 자란 제인 에어는 쏜필드 저택의 가정교사가 되어 그곳의 주인 로체스터를 만난다.",
+              "tags": [],
+              "posterUrl": "https://cdn.penguin.co.uk/dam-assets/books/9780141441146/9780141441146-jacket-large.jpg",
+              "source": "검수 카탈로그",
+              "externalId": ""
+            }
+          ]
+        },
+        "data": {
+          "associations": [
+            {
+              "id": "checked:1195ffafba97197e9ce4:[\"idea\",\"catalog:book:제인에어:series\",\"catalog:film:타오르는여인의초상:2019\"]",
+              "sourceId": "catalog:book:제인에어:series",
+              "targetId": "catalog:film:타오르는여인의초상:2019",
+              "sourceTitle": "제인 에어",
+              "targetTitle": "타오르는 여인의 초상",
+              "sourceEdition": "BOOK|1847|제인 에어",
+              "targetEdition": "FILM|2019|타오르는 여인의 초상",
+              "mode": "idea",
+              "reason": "《제인 에어》의 제인은 로체스터가 이미 결혼한 사실을 안 뒤 사랑하면서도 자신의 원칙을 지키기 위해 그를 떠난다. 《타오르는 여인의 초상》의 엘로이즈는 결혼 상대에게 보낼 자신의 초상화를 그리는 일에 동의하지 않으며 화가 마리안과 가까워진다. 상대가 사랑하거나 자신을 원한다는 사실만으로 한 사람의 선택권을 침해할 수 없는지 묻는다.",
+              "citations": [
+                {
+                  "edition": "BOOK|1847|제인 에어",
+                  "source": "https://www.gutenberg.org/cache/epub/1260/pg1260-images.html",
+                  "label": "Project Gutenberg 원문",
+                  "facet": "idea",
+                  "kind": "observed",
+                  "anchor": "Chapter XXVII: 로체스터의 결혼 사실을 안 제인이 원칙을 지키며 떠남"
+                },
+                {
+                  "edition": "FILM|2019|타오르는 여인의 초상",
+                  "source": "https://www.criterion.com/films/30469-portrait-of-a-lady-on-fire",
+                  "label": "Criterion 배급 소개",
+                  "facet": "idea",
+                  "kind": "observed",
+                  "anchor": "외딴 해안 저택에서 마리안은 원치 않는 결혼을 앞둔 엘로이즈의 초상을 몰래 그리기 위해 관찰하고 두 사람이 가까워진다."
+                }
+              ],
+              "status": "source-checked"
+            }
+          ],
+          "associationSummary": {
+            "works": 4,
+            "paired": 2,
+            "verifiedConnections": 1,
+            "displayedConnections": 1
+          }
+        },
+        "status": 200
+      }
+    ],
+    "errors": [],
+    "storedIds": [
+      "catalog:film:블레이드러너:1982",
+      "catalog:book:프랑켄슈타인:series",
+      "catalog:film:타오르는여인의초상:2019",
+      "catalog:book:제인에어:series"
+    ]
+  },
+  {
+    "width": 1440,
+    "height": 1000,
+    "layout": {
+      "scrollY": 0,
+      "overflow": false,
+      "viewport": [
+        1440,
+        1000
+      ],
+      "firstPair": {
+        "top": 360,
+        "bottom": 687,
+        "height": 327
+      },
+      "firstReason": {
+        "top": 525,
+        "bottom": 608,
+        "height": 83
+      },
+      "trial": {
+        "top": 754,
+        "bottom": 1209,
+        "height": 455
+      },
+      "body": "MY CONSTELLATION · ✦\n\n나의 첫 성좌 이야기\n\n내가 담은 작품끼리, 실제로 확인한 연결 이유를 읽어보세요.\n작품의 전개 내용이 포함될 수 있어요.\n\nIDEA · 질문\n양쪽 근거 확인\n✦\nBOOK · 1847\n제인 에어\n작품 보기 ↗\n✦\n✦\nFILM · 2019\n타오르는 여인의 초상\n작품 보기 ↗\n\n《제인 에어》의 제인은 로체스터가 이미 결혼한 사실을 안 뒤 사랑하면서도 자신의 원칙을 지키기 위해 그를 떠난다. 《타오르는 여인의 초상》의 엘로이즈는 결혼 상대에게 보낼 자신의 초상화를 그리는 일에 동의하지 않으며 화가 마리안과 가까워진다. 상대가 사랑하거나 자신을 원한다는 사실만으로 한 사람의 선택권을 침해할 수 없는지 묻는다.\n\n양쪽 작품의 출처 보기 2개\n\nGUEST CONSTELLATION\n\n나의 첫 취향 성좌 4 / 20\n\n이 브라우저에만 보관됩니다. 추천과 저장 작품의 연결 비교 요청에만 작품 목록을 보내며, 로그인 계정에는 자동으로 옮기지 않습니다.\n\n추천 학습 단서 보기\n✦\n블레이드 러너\nFILM · 1982 · 리들리 스콧\n빼기\n✦\n프랑켄슈타인\nBOOK · 1818 · 메리 셸리\n빼기\n✦\n타오르는 여인의 초상\nFILM · 2019 · 셀린 시아마\n빼기\n✦\n제인 에어\nBOOK · 1847 · 샬럿 브론테\n빼기\n다른 작품 찾기\nGoogle로 로그인하여 이어가기\n\n임시 성좌 비우기"
+    },
+    "calls": [
+      {
+        "path": "/api/constellation/associations",
+        "body": {
+          "trialWorks": [
+            {
+              "id": "catalog:film:블레이드러너:1982",
+              "title": "블레이드 러너",
+              "creator": "리들리 스콧",
+              "mediaType": "FILM",
+              "year": 1982,
+              "originalTitle": "",
+              "description": "1982년 리들리 스콧의 영화로, 만들어진 기억을 가진 존재가 인간보다 더 간절하게 삶을 붙드는 작품.",
+              "tags": [],
+              "posterUrl": "https://image.tmdb.org/t/p/original/iaEpeBZnFjJsuE95q3Ne1nSJ2Up.jpg",
+              "source": "검수 카탈로그",
+              "externalId": ""
+            },
+            {
+              "id": "catalog:book:프랑켄슈타인:series",
+              "title": "프랑켄슈타인",
+              "creator": "메리 셸리",
+              "mediaType": "BOOK",
+              "year": 1818,
+              "originalTitle": "",
+              "description": "1818년 메리 셸리의 책으로, 생명을 만든 사람이 아버지가 되는 책임만은 버리고 도망치는 작품.",
+              "tags": [],
+              "posterUrl": "https://covers.openlibrary.org/b/id/15266215-L.jpg",
+              "source": "검수 카탈로그",
+              "externalId": ""
+            },
+            {
+              "id": "catalog:film:타오르는여인의초상:2019",
+              "title": "타오르는 여인의 초상",
+              "creator": "셀린 시아마",
+              "mediaType": "FILM",
+              "year": 2019,
+              "originalTitle": "",
+              "description": "2019년 셀린 시아마의 영화로, 서로를 바라본 시간이 헤어진 뒤에도 한 사람의 표정을 불태우는 작품.",
+              "tags": [],
+              "posterUrl": "https://image.tmdb.org/t/p/original/M0mm1VGMZRa6eRzgoZmYW9zPd8.jpg",
+              "source": "검수 카탈로그",
+              "externalId": ""
+            },
+            {
+              "id": "catalog:book:제인에어:series",
+              "title": "제인 에어",
+              "creator": "샬럿 브론테",
+              "mediaType": "BOOK",
+              "year": 1847,
+              "originalTitle": "",
+              "description": "고아로 자란 제인 에어는 쏜필드 저택의 가정교사가 되어 그곳의 주인 로체스터를 만난다.",
+              "tags": [],
+              "posterUrl": "https://cdn.penguin.co.uk/dam-assets/books/9780141441146/9780141441146-jacket-large.jpg",
+              "source": "검수 카탈로그",
+              "externalId": ""
+            }
+          ]
+        },
+        "data": {
+          "associations": [
+            {
+              "id": "checked:1195ffafba97197e9ce4:[\"idea\",\"catalog:book:제인에어:series\",\"catalog:film:타오르는여인의초상:2019\"]",
+              "sourceId": "catalog:book:제인에어:series",
+              "targetId": "catalog:film:타오르는여인의초상:2019",
+              "sourceTitle": "제인 에어",
+              "targetTitle": "타오르는 여인의 초상",
+              "sourceEdition": "BOOK|1847|제인 에어",
+              "targetEdition": "FILM|2019|타오르는 여인의 초상",
+              "mode": "idea",
+              "reason": "《제인 에어》의 제인은 로체스터가 이미 결혼한 사실을 안 뒤 사랑하면서도 자신의 원칙을 지키기 위해 그를 떠난다. 《타오르는 여인의 초상》의 엘로이즈는 결혼 상대에게 보낼 자신의 초상화를 그리는 일에 동의하지 않으며 화가 마리안과 가까워진다. 상대가 사랑하거나 자신을 원한다는 사실만으로 한 사람의 선택권을 침해할 수 없는지 묻는다.",
+              "citations": [
+                {
+                  "edition": "BOOK|1847|제인 에어",
+                  "source": "https://www.gutenberg.org/cache/epub/1260/pg1260-images.html",
+                  "label": "Project Gutenberg 원문",
+                  "facet": "idea",
+                  "kind": "observed",
+                  "anchor": "Chapter XXVII: 로체스터의 결혼 사실을 안 제인이 원칙을 지키며 떠남"
+                },
+                {
+                  "edition": "FILM|2019|타오르는 여인의 초상",
+                  "source": "https://www.criterion.com/films/30469-portrait-of-a-lady-on-fire",
+                  "label": "Criterion 배급 소개",
+                  "facet": "idea",
+                  "kind": "observed",
+                  "anchor": "외딴 해안 저택에서 마리안은 원치 않는 결혼을 앞둔 엘로이즈의 초상을 몰래 그리기 위해 관찰하고 두 사람이 가까워진다."
+                }
+              ],
+              "status": "source-checked"
+            }
+          ],
+          "associationSummary": {
+            "works": 4,
+            "paired": 2,
+            "verifiedConnections": 1,
+            "displayedConnections": 1
+          }
+        },
+        "status": 200
+      }
+    ],
+    "errors": [],
+    "storedIds": [
+      "catalog:film:블레이드러너:1982",
+      "catalog:book:프랑켄슈타인:series",
+      "catalog:film:타오르는여인의초상:2019",
+      "catalog:book:제인에어:series"
+    ]
+  }
+]

@@ -1,0 +1,113 @@
+{
+  "schema": "constellation-l-independent-admission/1",
+  "queueSha": "e0b69d7f09637723c6d54637a479f203e759b376e92bc3586288dac9df12e90c",
+  "panels": [
+    {
+      "panel": "panel-A-repair.json",
+      "panelSha": "3b976d74490ea89323202ca34f9734706de861e4528cfd8a780b285648f2d215",
+      "map": "panel-map-A-repair.json",
+      "mapSha": "c53eb196a39d893d83201257333fa90ede42b7d8f5afd81d4a14e33046d9e9d2",
+      "ratings": "ratings-A-repair.json",
+      "ratingsSha": "686aa95c0b28d9b0a3ccc0b1fc5de4d4059a1b727c561d320f190a0abd4a23b6",
+      "counts": {
+        "strict": 5,
+        "partial": 1
+      }
+    },
+    {
+      "panel": "panel-A.json",
+      "panelSha": "2fd3814e77c936f6a9b5223fad026d987fcc080d441e2470696c347b49f4101a",
+      "map": "panel-map-A.json",
+      "mapSha": "a157abe9374c54789e1e691a8d9616a0af2eb4197938b26a4ddc202cba8365fc",
+      "ratings": "ratings-A.json",
+      "ratingsSha": "ba6034a4d73be0169072a4e3b2b1592370c8b48f65f2fbde800f944cd832c49b",
+      "counts": {
+        "strict": 6,
+        "fail": 9,
+        "partial": 5,
+        "contradiction": 1
+      }
+    },
+    {
+      "panel": "panel-A2.json",
+      "panelSha": "20a68e70c45badadef71e3fa32962ed8050aae5733856550eccd62c1f8de6c52",
+      "map": "panel-map-A2.json",
+      "mapSha": "b9b1a3f97e261291636dde0d27c1741114644f134898783afc67495523583f67",
+      "ratings": "ratings-A2.json",
+      "ratingsSha": "50022bf7d73f435105df400e3c0de381e8d8970aed0043989b92d487de3cc11b",
+      "counts": {
+        "strict": 1
+      }
+    },
+    {
+      "panel": "panel-B.json",
+      "panelSha": "77ffab0ee8356c4dd5d3004979571fa113e04b3e0ff3a21959f005c1bf953602",
+      "map": "panel-map-B.json",
+      "mapSha": "b657528606dd3f67a64477c22dcc105434721ec29c44a24976fc4e3470953c43",
+      "ratings": "ratings-B.json",
+      "ratingsSha": "04db701927a70df6c0a6b961218e8cefb80dea9462de3590f43760ce557778f3",
+      "counts": {
+        "partial": 10,
+        "fail": 6,
+        "strict": 8,
+        "contradiction": 1
+      }
+    },
+    {
+      "panel": "panel-C.json",
+      "panelSha": "0e3f6e6324e92a0aa4853f9e32a03ab240e47e6d851f152330152c4ac88bebe1",
+      "map": "panel-map-C.json",
+      "mapSha": "53d6a6f75615fe83a9ab57bfb8da4f17da2cc202b90b84dbc9a0cf38667d7a79",
+      "ratings": "ratings-C.json",
+      "ratingsSha": "03b5e0c48d4f135a17b8e068989fed8d876e9eeb12a4f0ff955b09b8b3ff87d5",
+      "counts": {
+        "partial": 9,
+        "strict": 11,
+        "fail": 3,
+        "contradiction": 1,
+        "unverified": 3
+      }
+    },
+    {
+      "panel": "panel-C2.json",
+      "panelSha": "6c0da4ee2bc09c4b4cfe198d79d4dad1c1de8dbb2ff1e540e1340cce02b0b1a2",
+      "map": "panel-map-C2.json",
+      "mapSha": "a34b127adc468979e31ed4afd66d64c80b49168ffa7e131200f7cc8545dd5e7c",
+      "ratings": "ratings-C2.json",
+      "ratingsSha": "e5494e2ede4840892cfed595b03120d85d76d0eae344200c3c8488190361240e",
+      "counts": {
+        "strict": 2
+      }
+    },
+    {
+      "panel": "panel-D.json",
+      "panelSha": "06cc41ec88d5692b54d8e6fcb6aceb8880fba10fd064b0ec2e9c8255d8071908",
+      "map": "panel-map-D.json",
+      "mapSha": "009811cd12ea9e4e5ae5ab01b904b37131b92d5d230dfdd70d86a28968832f6c",
+      "ratings": "ratings-D.json",
+      "ratingsSha": "aa345f425fe012ee5efda4046b348d5e8870445ea7c8c747f05a1feb79e6cf52",
+      "counts": {
+        "fail": 5,
+        "contradiction": 2,
+        "strict": 6,
+        "partial": 7,
+        "unverified": 1
+      }
+    },
+    {
+      "panel": "panel-E.json",
+      "panelSha": "cf89117e2aaf054f477e40c42cb8b0e45674c621fa19457081aa48d49bab2a17",
+      "map": "panel-map-E.json",
+      "mapSha": "55b8d9646ba51fa46655c05a048748ca74a2c583e576ef96199b62f3c7c7753b",
+      "ratings": "ratings-E.json",
+      "ratingsSha": "3ec9a7f1298720a879a7e714c20165a0e185942c8edd9398b1f1ba900b37fdb8",
+      "counts": {
+        "partial": 8,
+        "strict": 7,
+        "contradiction": 4,
+        "fail": 5
+      }
+    }
+  ],
+  "pending": []
+}

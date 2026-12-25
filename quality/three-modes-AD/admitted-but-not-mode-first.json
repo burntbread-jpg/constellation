@@ -1,0 +1,291 @@
+[
+  {
+    "source": "FILM|2025|브링 허 백",
+    "mode": "story",
+    "proposal": "MANGA|2001|강철의 연금술사",
+    "actualFirst": "BOOK|1898|나사의 회전",
+    "elsewhere": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "status": "source-checked",
+        "receipt": "AD-independent:2219a646415d6fc452d2"
+      }
+    ],
+    "coldExactSearch": true,
+    "coldDeck": [
+      {
+        "edition": "BOOK|1898|나사의 회전",
+        "id": "catalog:book:나사의회전:series",
+        "status": "source-checked",
+        "receipt": "AD-symmetric:AD-independent:04d310a9368b95c0e21d"
+      },
+      {
+        "edition": "ANIME|2004|몬스터",
+        "id": "catalog:anime:몬스터:2004",
+        "status": "needs-review"
+      },
+      {
+        "edition": "MANGA|1989|베르세르크",
+        "id": "catalog:manga:베르세르크:series",
+        "status": "editorial-hypothesis"
+      }
+    ]
+  },
+  {
+    "source": "BOOK|1861|위대한 유산",
+    "mode": "mood",
+    "proposal": "BOOK|1948|인간 실격",
+    "actualFirst": "FILM|1934|보물섬",
+    "elsewhere": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "status": "source-checked",
+        "receipt": "AD-independent:7201ce7b804d1e431ca1"
+      }
+    ],
+    "coldExactSearch": true,
+    "coldDeck": [
+      {
+        "edition": "FILM|1934|보물섬",
+        "id": "wikidata:Q2634066",
+        "status": "source-checked",
+        "receipt": "AD-symmetric:AD-independent:57d1c4ba130c66106293"
+      },
+      {
+        "edition": "FILM|2013|Her",
+        "id": "fallback:film:her",
+        "status": "needs-review"
+      },
+      {
+        "edition": "MANGA|2000|NANA",
+        "id": "catalog:manga:nana:series",
+        "status": "needs-review"
+      }
+    ]
+  },
+  {
+    "source": "BOOK|2026|철학은 어떻게 인생의 길이 되는가",
+    "mode": "deep",
+    "proposal": "FILM|2023|퍼펙트 데이즈",
+    "actualFirst": "TV|2025|치하야후루: 메구리",
+    "elsewhere": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "status": "source-checked",
+        "receipt": "AD-independent:4b324483ceec9b0947ea"
+      }
+    ],
+    "coldExactSearch": true,
+    "coldDeck": [
+      {
+        "edition": "TV|2025|치하야후루: 메구리",
+        "id": "tmdb:tv:284241",
+        "status": "source-checked",
+        "receipt": "AD-symmetric:AD-independent:2c428a8d453c1187df31"
+      },
+      {
+        "edition": "MANGA|1996|도박묵시록 카이지",
+        "id": "catalog:manga:도박묵시록카이지:series",
+        "status": "needs-review"
+      },
+      {
+        "edition": "ANIME|2011|마법소녀 마도카 마기카",
+        "id": "catalog:anime:마법소녀마도카마기카:2011",
+        "status": "editorial-hypothesis"
+      }
+    ]
+  },
+  {
+    "source": "MANGA|1998|피아노의 숲",
+    "mode": "deep",
+    "proposal": "FILM|2020|소울",
+    "actualFirst": "ANIME|1998|카우보이 비밥",
+    "elsewhere": [
+      {
+        "mode": "visual",
+        "slot": 1,
+        "status": "source-checked",
+        "receipt": "X-independent:4a0e0ab09998761a6507"
+      }
+    ],
+    "coldExactSearch": true,
+    "coldDeck": [
+      {
+        "edition": "FILM|2020|소울",
+        "id": "tmdb:movie:508442",
+        "status": "source-checked",
+        "receipt": "AD-independent:c454d50fcf44808b9bd0"
+      },
+      {
+        "edition": "ANIME|2014|핑퐁",
+        "id": "catalog:anime:핑퐁:2014",
+        "status": "needs-review"
+      },
+      {
+        "edition": "FILM|2016|문라이트",
+        "id": "catalog:film:문라이트:2016",
+        "status": "needs-review"
+      }
+    ]
+  },
+  {
+    "source": "BOOK|2017|파친코",
+    "mode": "story",
+    "proposal": "FILM|2020|미나리",
+    "actualFirst": "MANGA|2008|신부 이야기",
+    "elsewhere": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "status": "source-checked",
+        "receipt": "AD-independent:a49a1047fb2f1c0d2f00"
+      }
+    ],
+    "coldExactSearch": true,
+    "coldDeck": [
+      {
+        "edition": "MANGA|2008|신부 이야기",
+        "id": "catalog:manga:신부이야기:series",
+        "status": "source-checked",
+        "receipt": "AD-symmetric:AD-independent:51c50814a3371dde0597"
+      },
+      {
+        "edition": "ANIME|2003|도쿄 갓파더즈",
+        "id": "anilist:759",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "edition": "FILM|1972|대부",
+        "id": "catalog:film:대부:1972",
+        "status": "editorial-hypothesis"
+      }
+    ]
+  },
+  {
+    "source": "BOOK|2006|로드",
+    "mode": "deep",
+    "proposal": "ANIME|2003|도쿄 갓파더즈",
+    "actualFirst": "ANIME|2004|몬스터",
+    "elsewhere": [
+      {
+        "mode": "story",
+        "slot": 1,
+        "status": "source-checked",
+        "receipt": "AC-independent:febc3e04b4a51287171d"
+      }
+    ],
+    "coldExactSearch": true,
+    "coldDeck": [
+      {
+        "edition": "ANIME|2003|도쿄 갓파더즈",
+        "id": "anilist:759",
+        "status": "source-checked",
+        "receipt": "AD-independent:fdb4e4748048973893ec"
+      },
+      {
+        "edition": "FILM|2014|인터스텔라",
+        "id": "catalog:film:인터스텔라:2014",
+        "status": "needs-review"
+      },
+      {
+        "edition": "TV|2021|오징어 게임",
+        "id": "tmdb:tv:93405",
+        "status": "needs-review"
+      }
+    ]
+  },
+  {
+    "source": "BOOK|2024|퍼펙트 블루 (Perfect blue) 1",
+    "mode": "deep",
+    "proposal": "FILM|2016|아가씨",
+    "actualFirst": "FILM|2009|마더",
+    "elsewhere": [
+      {
+        "mode": "story",
+        "slot": 1,
+        "status": "source-checked",
+        "receipt": "X-independent:a8a23635a834c552a373"
+      }
+    ],
+    "coldExactSearch": true,
+    "coldDeck": [
+      {
+        "edition": "FILM|2016|아가씨",
+        "id": "catalog:film:아가씨:2016",
+        "status": "source-checked",
+        "receipt": "AD-independent:526b60a985cce3be92da"
+      },
+      {
+        "edition": "FILM|2019|타오르는 여인의 초상",
+        "id": "catalog:film:타오르는여인의초상:2019",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "edition": "ANIME|2026|장송의 프리렌 2기",
+        "id": "catalog:anime:장송의프리렌2기:2026",
+        "status": "facet-leads"
+      }
+    ]
+  },
+  {
+    "source": "ANIME|2006|시간을 달리는 소녀",
+    "mode": "deep",
+    "proposal": "MANGA|2021|타코피의 원죄",
+    "actualFirst": "FILM|2016|컨택트",
+    "elsewhere": [],
+    "coldExactSearch": true,
+    "coldDeck": [
+      {
+        "edition": "BOOK|1981|한밤의 아이들",
+        "id": "openlibrary:/works/OL457179W",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "edition": "MANGA|1998|배가본드",
+        "id": "catalog:manga:배가본드:series",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "edition": "FILM|2023|패스트 라이브즈",
+        "id": "catalog:film:패스트라이브즈:2023",
+        "status": "editorial-hypothesis"
+      }
+    ]
+  },
+  {
+    "source": "MANGA|2003|플루토",
+    "mode": "deep",
+    "proposal": "FILM|2000|메멘토",
+    "actualFirst": "BOOK|2024|AI와 인간중심주의",
+    "elsewhere": [
+      {
+        "mode": "discovery",
+        "slot": 1,
+        "status": "source-checked",
+        "receipt": "AD-independent:0ac68a1d2b4df500267e"
+      }
+    ],
+    "coldExactSearch": true,
+    "coldDeck": [
+      {
+        "edition": "BOOK|2024|AI와 인간중심주의",
+        "id": "googlebooks:z-IyEQAAQBAJ",
+        "status": "source-checked",
+        "receipt": "AD-symmetric:AD-independent:bd466d9caf4fd7b6ad9e"
+      },
+      {
+        "edition": "FILM|1982|블레이드 러너",
+        "id": "catalog:film:블레이드러너:1982",
+        "status": "editorial-hypothesis"
+      },
+      {
+        "edition": "ANIME|2023|장송의 프리렌",
+        "id": "tmdb:tv:209867",
+        "status": "editorial-hypothesis"
+      }
+    ]
+  }
+]

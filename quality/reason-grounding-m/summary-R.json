@@ -1,0 +1,113 @@
+{
+  "schema": "reason-R-conservative-evaluation/1",
+  "LWorkerSha": "48c40d354e50d8a8c375590d562c9075af5f16e6c2e7912af2ed1a9c0edd1c85",
+  "RWorkerSha": "3e01a5025dbd741b9795b03733b8db388e22610cddfd2d351d561f31fc0924e4",
+  "paired30": {
+    "L": {
+      "denominator": 30,
+      "grader1": {
+        "partial": 10,
+        "strict": 8,
+        "fail": 10,
+        "contradiction": 2
+      },
+      "grader2": {
+        "partial": 9,
+        "strict": 9,
+        "fail": 9,
+        "contradiction": 3
+      },
+      "bothStrict": 8,
+      "shown": 30
+    },
+    "R": {
+      "denominator": 30,
+      "grader1": {
+        "partial": 10,
+        "strict": 7,
+        "fail": 13
+      },
+      "grader2": {
+        "partial": 10,
+        "strict": 7,
+        "fail": 13
+      },
+      "bothStrict": 7,
+      "shown": 30
+    },
+    "noObservedDecline": false,
+    "planSha": "36a71b276546a7c3a4bc4429dcd5c45606b4212771efd2bd5e1928dde1a69068",
+    "panelSha": "a4a9e376b1881a3c8f012da9f91d24e13f4914e131685d01053b6ce51e6afd3f",
+    "mapSha": "838ee84c86e3b7f3f4924d272fed0599e0c93feeb29f639a918f4bbdab5b0a38",
+    "graderSha": [
+      "4bfc084c4d1667ea55c3555888f19e630171c9ce02e303d0864ccd99be43e41b",
+      "b111611eef868980c059dea8b80364cc6c26a016662ea56e10558c1e60eb0e57"
+    ],
+    "baselineTargetOriginal": "48 of 60 co-strict on the previous P/Q gate remains unmet; this is a separate 30-slot nonregression comparison, not a substitute."
+  },
+  "seeds": 556,
+  "decks": 3336,
+  "total": 10008,
+  "byStatus": {
+    "editorial-hypothesis": 2576,
+    "needs-review": 3695,
+    "facet-leads": 3451,
+    "source-checked": 286
+  },
+  "byMode": {
+    "deep": {
+      "editorial-hypothesis": 1056,
+      "needs-review": 405,
+      "source-checked": 22,
+      "facet-leads": 185
+    },
+    "story": {
+      "facet-leads": 758,
+      "editorial-hypothesis": 275,
+      "source-checked": 5,
+      "needs-review": 630
+    },
+    "mood": {
+      "editorial-hypothesis": 115,
+      "facet-leads": 1004,
+      "needs-review": 536,
+      "source-checked": 13
+    },
+    "idea": {
+      "facet-leads": 1052,
+      "editorial-hypothesis": 166,
+      "needs-review": 439,
+      "source-checked": 11
+    },
+    "visual": {
+      "needs-review": 1246,
+      "source-checked": 215,
+      "facet-leads": 207
+    },
+    "discovery": {
+      "editorial-hypothesis": 964,
+      "source-checked": 20,
+      "needs-review": 439,
+      "facet-leads": 245
+    }
+  },
+  "averageUnique": 17.93884892086331,
+  "discoveryNoNew": 3,
+  "repeat": 34,
+  "repeatSameReason": 0,
+  "repeatedSameDeckQuestion": 0,
+  "changedDecks": 344,
+  "changedSources": 187,
+  "sameExactReasonAndRank": 2488,
+  "previewEqual": true,
+  "previewRowsSha": "9c01b30de1624674d80c55697c6f07b4e6bb75747ec4deeeeac13056b3abf7f4",
+  "gates": {
+    "fullSupply": true,
+    "diversity": true,
+    "discovery": true,
+    "sameDeckQuestions": true,
+    "previewEqual": true,
+    "noObservedDecline": false
+  },
+  "productionApproved": false
+}

@@ -1,0 +1,2987 @@
+[
+  {
+    "row": 3,
+    "originalKRow": null,
+    "source": "BOOK|1953|유년기의 끝",
+    "sourceId": "googlebooks:uQKKDwAAQBAJ",
+    "oldTarget": "ANIME|1984|바람계곡의 나우시카",
+    "oldTargetId": "catalog:anime:바람계곡의나우시카:1984",
+    "oldReason": "함께 볼 지점 · 작은 인물과 큰 공간의 크기 대비\n〈유년기의 끝〉 첫 장은 우주 발사를 준비하는 라인홀트의 시점에서 냉전기의 경쟁을 먼저 서술한 뒤, 밤하늘을 뒤덮는 낯선 우주선으로 그 경쟁의 규모를 뒤집는다.\n〈바람계곡의 나우시카〉 거대한 곤충의 붉은 눈과 옆의 작은 나우시카를 한 화면에 겹쳐 생명체의 압도적인 크기를 보여 준다.",
+    "priority": [
+      "prose-cluster"
+    ],
+    "state": "replaced",
+    "actualTarget": "FILM|1958|현기증",
+    "actualTargetId": "tmdb:movie:426",
+    "oldIndependent": [
+      {
+        "id": "61a024973de8984237281a38",
+        "verdict": "fail",
+        "nonVisual": true,
+        "reason": "클라크의 냉전 경쟁과 우주선이 등장하는 순서는 서술이지 그림 속 인물/곤충 중첩이 아니다. 지브리 작품 페이지는 1984년 영화임을 확인할 뿐, 이 카드처럼 나우시카와 붉은 눈이 붙어 보이는 쇼트를 특정하지 않는다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "3c00d1501a579c48e0294ae0",
+        "verdict": "strict",
+        "target": "FILM|1958|현기증",
+        "admitted": true,
+        "identityRepaired": false
+      }
+    ],
+    "acceptedProposal": {
+      "id": "3c00d1501a579c48e0294ae0",
+      "bridge": "시공사판 《유년기의 끝》의 O는 겹친 원을 따라가야 읽힌다. 《현기증》의 첫 크레디트에서는 반대로 눈동자를 따라 들어갔다가 돌아가는 나선 무늬를 보게 된다. 소설의 줄거리보다 책을 열기 전과 영화가 시작하기 전의 두 타이틀 디자인을 비교하는 연결이다.",
+      "visualA": {
+        "url": "https://www.sigongsa.com/filedata/book/SB005719/detail_SB005719.jpg",
+        "source": "https://www.sigongsa.com/filedata/book/SB005719/detail_SB005719.jpg",
+        "text": "시공사 기념판 표지의 영문 제목을 옆으로 눕혀 세로로 읽게 했다. O는 어긋난 여러 원으로 겹쳐지고 직선 획도 여러 가닥으로 갈라져 있어, 글자를 읽던 눈이 선무늬를 따라가게 된다.",
+        "claim": "시공사 기념판 표지의 영문 제목을 옆으로 눕혀 세로로 읽게 했다. O는 어긋난 여러 원으로 겹쳐지고 직선 획도 여러 가닥으로 갈라져 있어, 글자를 읽던 눈이 선무늬를 따라가게 된다.",
+        "label": "시공사 공식 표지",
+        "anchor": "ISBN 9788952777645, 보라색 앞표지의 영문 타이틀"
+      },
+      "visualB": {
+        "url": "https://catalog.afi.com/Catalog/MovieDetails/52788",
+        "source": "https://catalog.afi.com/Catalog/MovieDetails/52788",
+        "text": "여성의 눈으로 카메라가 다가가면 리사주 나선들이 회전한다. 다시 눈으로 돌아오며 감독명이 눈에서 나오는 것처럼 보인다.",
+        "claim": "여성의 눈으로 카메라가 다가가면 리사주 나선들이 회전한다. 다시 눈으로 돌아오며 감독명이 눈에서 나오는 것처럼 보인다.",
+        "label": "American Film Institute · 제작기록",
+        "anchor": "오프닝, 존 휘트니·솔 배스"
+      },
+      "identityRepaired": false,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 4,
+    "originalKRow": null,
+    "source": "BOOK|1953|유년기의 끝",
+    "sourceId": "googlebooks:uQKKDwAAQBAJ",
+    "oldTarget": "ANIME|2001|센과 치히로의 행방불명",
+    "oldTargetId": "catalog:anime:센과치히로의행방불명:2001",
+    "oldReason": "함께 볼 지점 · 작은 인물과 큰 공간의 크기 대비\n〈유년기의 끝〉 첫 장은 우주 발사를 준비하는 라인홀트의 시점에서 냉전기의 경쟁을 먼저 서술한 뒤, 밤하늘을 뒤덮는 낯선 우주선으로 그 경쟁의 규모를 뒤집는다.\n〈센과 치히로의 행방불명〉 과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.",
+    "priority": [
+      "prose-cluster"
+    ],
+    "state": "held",
+    "actualTarget": null,
+    "actualTargetId": null,
+    "oldIndependent": [
+      {
+        "id": "1048e156f94c59b54ae2079f",
+        "verdict": "fail",
+        "nonVisual": true,
+        "reason": "시공사판의 냉전 경쟁과 우주선 등장 순서는 서술의 규모 전환이다. 지브리 003의 거리 전경과 작은 세 인물은 보이지만, 소설의 등장 순서는 화면 내 상대 크기나 원근이 아니다."
+      }
+    ],
+    "candidateIndependent": [],
+    "acceptedProposal": null,
+    "reason": "해당 연결의 시각 기법 근거가 확인되지 않았습니다. 다른 연결 방식도 살펴보세요."
+  },
+  {
+    "row": 5,
+    "originalKRow": null,
+    "source": "BOOK|1953|유년기의 끝",
+    "sourceId": "googlebooks:uQKKDwAAQBAJ",
+    "oldTarget": "FILM|2011|멜랑콜리아",
+    "oldTargetId": "fallback:film:melancholia",
+    "oldReason": "인물과 배경의 크기 차이 · 〈유년기의 끝〉: 도시 상공에 떠 있는 거대한 외계 함선과 그 아래 지상을 대비하는 문장 이미지. 〈멜랑콜리아〉: 인물 가까이의 정원과 거대한 행성을 번갈아 보여주는 크기 차.",
+    "priority": [
+      "prose-cluster"
+    ],
+    "state": "held",
+    "actualTarget": null,
+    "actualTargetId": null,
+    "oldIndependent": [
+      {
+        "id": "d5754a884c3dceac4ce38b58",
+        "verdict": "fail",
+        "nonVisual": true,
+        "reason": "외계선 아래 도시가 그려진 삽화·표지가 아니라 소설의 묘사를 사용했다. MoMA의 2011년 영화 노트도 행성의 접근은 확인하지만 주장된 정원과 행성의 구체적 교차 편집을 입증하지 않는다."
+      }
+    ],
+    "candidateIndependent": [],
+    "acceptedProposal": null,
+    "reason": "해당 연결의 시각 기법 근거가 확인되지 않았습니다. 다른 연결 방식도 살펴보세요."
+  },
+  {
+    "row": 216,
+    "originalKRow": null,
+    "source": "ANIME|2023|플루토",
+    "sourceId": "catalog:anime:플루토:2023",
+    "oldTarget": "MANGA|2013|블루 자이언트",
+    "oldTargetId": "wikidata:Q21019487",
+    "oldReason": "함께 볼 지점 · 작은 손발·근육의 움직임을 강조\n〈플루토〉 설정표에서 키를 맞추느라 똑바로 서 있는 인물까지 자세를 다듬었다. 우라사와는 어떤 등은 더 굽히고, 어떤 얼굴은 덜 험하게 해 달라고 주문했다.\n〈블루 자이언트〉 소리가 없는 지면에서 색소폰을 드는 자세와 호흡, 피아노 건반을 누르는 손가락을 구체적으로 그려 연주의 감각을 만든다.",
+    "priority": [
+      "K-fresh-partial"
+    ],
+    "state": "replaced",
+    "actualTarget": "FILM|2008|월-E",
+    "actualTargetId": "tmdb:movie:10681",
+    "oldIndependent": [
+      {
+        "id": "b2fcff24e61bee89f6459c44",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "우라사와가 수정한 것은 설정표 속 등·표정이고, 이시즈카는 무음 지면에서 악기 잡는 각도와 손목 높이를 그린다고 말한다. 두 제작진의 사실이지만 작은 손발·근육의 운동이라는 표제가 첫 작품의 정지 설정표와 맞지 않는다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "a19a3229e59e036118592cfc",
+        "verdict": "strict",
+        "target": "FILM|2008|월-E",
+        "admitted": true,
+        "identityRepaired": false
+      }
+    ],
+    "acceptedProposal": {
+      "id": "a19a3229e59e036118592cfc",
+      "bridge": "정면의 곧은 자세를 기준으로 등을 굽히거나 목을 떨어뜨려 보자. 한쪽은 설정표에서 인물의 버릇을 잡고, 다른 쪽은 로봇이 다른 자세로 옮겨 가는 사이에 마음을 보인다.",
+      "visualA": {
+        "url": "https://www.gigazine.net/gsc_news/en/20231026-pluto-naoki-urasawa-interview",
+        "label": "우라사와 나오키 인터뷰",
+        "anchor": "Creative Advisor / character height comparison chart",
+        "text": "비교 설정표의 곧게 선 실루엣을 보고 등을 더 굽힐 인물, 덜 험한 표정이 필요한 인물을 짚었다."
+      },
+      "visualB": {
+        "url": "https://animatedviews.com/2008/wall-e-victor-navone-on-wall-e-and-cars-toon/",
+        "label": "빅터 나본 애니메이터 인터뷰",
+        "anchor": "WALL•E’s attitude / tilt of his head, slump of his neck",
+        "text": "월-E는 머리 기울기·목의 처짐·어깨 위치만 바꿔도 태도가 달라 보인다. 나본은 한 자세에서 다음 자세로 넘어가는 순간도 설계했다."
+      },
+      "identityRepaired": false,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 217,
+    "originalKRow": null,
+    "source": "ANIME|2023|플루토",
+    "sourceId": "catalog:anime:플루토:2023",
+    "oldTarget": "MANGA|1990|슬램덩크",
+    "oldTargetId": "catalog:manga:슬램덩크:series",
+    "oldReason": "함께 볼 지점 · 작은 손발·근육의 움직임을 강조\n〈플루토〉 설정표에서 키를 맞추느라 똑바로 서 있는 인물까지 자세를 다듬었다. 우라사와는 어떤 등은 더 굽히고, 어떤 얼굴은 덜 험하게 해 달라고 주문했다.\n〈슬램덩크〉 선수의 움직임과 근육의 형태, 경기 중 흐르는 땀을 그려 코트에서 몸이 겪는 긴장과 운동감을 지면에 전달한다.",
+    "priority": [
+      "K-fresh-partial"
+    ],
+    "state": "replaced",
+    "actualTarget": "ANIME|1997|모노노케 히메",
+    "actualTargetId": "anilist:164",
+    "oldIndependent": [
+      {
+        "id": "038bfa719b80a856bb07350a",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "산세이도 도록은 실제 275화 지면과 근육·땀의 표현을 보여 준다. 플루토 자료는 가만히 선 비교 설정표에서 자세와 인상을 구별한 지시뿐으로 표제의 ‘작은 손발·근육 움직임’이 두 작품의 동일 관찰점은 아니다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "f406cb910e947dc4c1e30b31",
+        "verdict": "strict",
+        "target": "ANIME|1997|모노노케 히메",
+        "admitted": true,
+        "identityRepaired": false
+      }
+    ],
+    "acceptedProposal": {
+      "id": "f406cb910e947dc4c1e30b31",
+      "bridge": "복잡하게 꿈틀거리는 형체를 어느 단계에서 손으로 그릴까? 회오리는 컴퓨터로 움직이고, 재앙신은 같은 장면 안에서도 컷별로 손그림과 디지털 채색의 경계를 다시 정했다.",
+      "visualA": {
+        "url": "https://ascii.jp/elem/000/004/133/4133077/3/",
+        "label": "스튜디오 M2 제작진 인터뷰",
+        "anchor": "PLUTO의 竜巻と3DCG 항목",
+        "text": "회오리의 복잡한 운동은 한 장씩 그리기 어려워 3DCG로 만들었다. 제작진은 손그림의 감촉에 가깝게 맞추는 일이 과제였다고 말한다."
+      },
+      "visualB": {
+        "url": "https://www.ghibli.jp/diary_m/963.html",
+        "label": "스튜디오 지브리 제작일지",
+        "anchor": "1996-03-13 / タタリ神",
+        "text": "재앙신 컷 중 CG팀에서 아직 끝내지 않은 컷은 손그림으로 돌리고, 이미 디지털용으로 작화한 컷은 디지털로 채색하기로 했다."
+      },
+      "identityRepaired": false,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 218,
+    "originalKRow": null,
+    "source": "ANIME|2023|플루토",
+    "sourceId": "catalog:anime:플루토:2023",
+    "oldTarget": "ANIME|2016|목소리의 형태",
+    "oldTargetId": "anilist:20954",
+    "oldReason": "함께 볼 지점 · 작은 손발·근육의 움직임을 강조\n〈플루토〉 설정표에서 키를 맞추느라 똑바로 서 있는 인물까지 자세를 다듬었다. 우라사와는 어떤 등은 더 굽히고, 어떤 얼굴은 덜 험하게 해 달라고 주문했다.\n〈목소리의 형태〉 손과 발, 눈의 작은 움직임을 화면의 중심에 두고 흔들리는 시야와 초점 흐림을 달리 구성해 인물의 말 없는 반응을 드러낸다.",
+    "priority": [
+      "K-fresh-partial"
+    ],
+    "state": "replaced",
+    "actualTarget": "FILM|2015|인사이드 아웃",
+    "actualTargetId": "tmdb:movie:150540",
+    "oldIndependent": [
+      {
+        "id": "f10ada1104cec18b80566a5d",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "야마다 감독은 손·발·눈의 움직임과 흐림, 흔들림을 직접 설명한다. 플루토의 어느 등을 구부리고 얼굴을 덜 험하게 그리라는 지시는 정지 설정표의 자세로, 손발의 작은 운동을 강조한다는 공통 기술로는 과장."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "a31ec59a7f76e6de6c2a5dff",
+        "verdict": "strict",
+        "target": "FILM|2015|인사이드 아웃",
+        "admitted": true,
+        "identityRepaired": false
+      }
+    ],
+    "acceptedProposal": {
+      "id": "a31ec59a7f76e6de6c2a5dff",
+      "bridge": "대사 전에 윤곽을 읽어 보자. 플루토는 반듯한 기준 자세에서 등을 조금 굽혀 개인차를 남기고, 인사이드 아웃은 인물들을 아예 다른 도형으로 설계한다.",
+      "visualA": {
+        "url": "https://www.gigazine.net/gsc_news/en/20231026-pluto-naoki-urasawa-interview",
+        "label": "우라사와 나오키 인터뷰",
+        "anchor": "Creative Advisor / character height comparison chart",
+        "text": "비교 설정표의 곧게 선 실루엣을 보고 등을 더 굽힐 인물, 덜 험한 표정이 필요한 인물을 짚었다."
+      },
+      "visualB": {
+        "url": "https://d23.com/the-inside-track-from-the-cast-and-filmmakers-of-inside-out/",
+        "label": "디즈니 D23 제작진 대담",
+        "anchor": "Characters took shape / Jonas Rivera",
+        "text": "감정별 캐릭터를 서로 다른 윤곽으로 스케치했다. 기쁨은 몸에서 빛이 뻗는 별, 슬픔은 물방울 형태에서 출발했다."
+      },
+      "identityRepaired": false,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 376,
+    "originalKRow": 399,
+    "source": "ANIME|2005|강철의 연금술사: 샴발라를 정복하는 자",
+    "sourceId": "tmdb:movie:14003",
+    "oldTarget": "MANGA|2020|장송의 프리렌",
+    "oldTargetId": "catalog:manga:장송의프리렌:series",
+    "oldReason": "장면을 이어 붙이는 시간 · 〈강철의 연금술사: 샴발라를 정복하는 자〉: 서로 다른 세계의 사건 진행을 교차시키는 편집. 〈장송의 프리렌〉: 현재의 장면에 과거의 소소한 일화가 짧게 삽입.",
+    "priority": [
+      "K-unresolved",
+      "K-fresh-partial"
+    ],
+    "state": "replaced",
+    "actualTarget": "FILM|1999|매트릭스",
+    "actualTargetId": "tmdb:movie:603",
+    "oldIndependent": [
+      {
+        "id": "02fc4edfdaa83214596d60d8",
+        "verdict": "unverified",
+        "nonVisual": false,
+        "reason": "본즈의 작품 소개로는 두 세계의 교차 숏을 확인할 수 없다. 프리렌 3화 판본은 확인되지만 공개된 뷰어 본문에서 현재→회상으로 전환되는 두 칸의 접합과 분량이 확인되지 않았다. 유형을 특정할 수 없어 비시각으로 오판하지 않는다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "e3dcded718d4b5073e819b40",
+        "verdict": "strict",
+        "target": "FILM|1999|매트릭스",
+        "admitted": true,
+        "identityRepaired": false
+      }
+    ],
+    "acceptedProposal": {
+      "id": "e3dcded718d4b5073e819b40",
+      "bridge": "에드의 옷자락이 화면에서 빠져나갈 때는 연속된 그림 속에서 몸이 달린다. 불릿 타임에서는 연속된 사진 사이로 보는 위치도 함께 달린다.",
+      "visualA": {
+        "text": "에드가 오른쪽에서 웅크렸다 왼쪽 아래로 내달린다. 남아 있는 B10~B13 원화 네 장을 차례로 놓으면 마지막에는 몸 대신 코트 자락 끝만 남는다.",
+        "url": "https://comics.ha.com/itm/animation-art/production-drawing/fullmetal-alchemist-conqueror-of-shamballa-edward-elric-animation-drawings-sequence-of-4-bones-2005-total-/a/7311-18642.s",
+        "label": "Heritage · 본즈의 2005년 극장판 B10–B13 연속 작화 실물",
+        "anchor": "Lot 18642: crouched nearly full figure → tips of coattails, exits lower left. 원화 네 장을 완성작 네 프레임으로 단정하지 않음."
+      },
+      "visualB": {
+        "text": "불릿 타임에서는 배우의 몸을 둘러싸고 세운 여러 대의 스틸 카메라를 차례로 작동시켰다. 사진들을 이어 몸은 천천히 움직이고 보는 자리는 빠르게 도는 효과를 냈다.",
+        "url": "https://digitalair.com/pdfs/1999.04.01_ASC_Techno_Babel.pdf#page=4",
+        "label": "American Cinematographer · 시각효과 감독 존 게이타 인터뷰",
+        "anchor": "April 1999, Techno Babel: array of still cameras, sequentially animating photos, slowed but not stopped."
+      },
+      "identityRepaired": false,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 377,
+    "originalKRow": null,
+    "source": "ANIME|2005|강철의 연금술사: 샴발라를 정복하는 자",
+    "sourceId": "tmdb:movie:14003",
+    "oldTarget": "FILM|2016|컨택트",
+    "oldTargetId": "fallback:film:arrival",
+    "oldReason": "장면을 이어 붙이는 시간 · 〈강철의 연금술사: 샴발라를 정복하는 자〉: 서로 다른 세계의 사건 진행을 교차시키는 편집. 〈컨택트〉: 서로 다른 시점의 기억 이미지가 현재에 삽입되는 편집.",
+    "priority": [
+      "K-fresh-partial"
+    ],
+    "state": "replaced",
+    "actualTarget": "ANIME|2017|보석의 나라",
+    "actualTargetId": "anilist:98707",
+    "oldIndependent": [
+      {
+        "id": "aa61a3c71e5ee008874d3fb2",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "조 워커가 기지의 루이즈와 아이의 침상을 교차한 실제 편집을 설명한다. 본즈 자료는 영화 판본·두 세계 설정은 확인하지만 어느 두 숏을 교차하는지 보여주지 않는다. 두 편집의 차이도 카드에 구체화되지 않았다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "750a636c2c6e55ac245a51a5",
+        "verdict": "strict",
+        "target": "ANIME|2017|보석의 나라",
+        "admitted": true,
+        "identityRepaired": true
+      }
+    ],
+    "acceptedProposal": {
+      "id": "750a636c2c6e55ac245a51a5",
+      "bridge": "달리는 사람을 화면 밖으로 언제 놓아줄까? 에드의 질주는 코트 끝이 모서리를 빠져나가며 잘리고, 다이아의 도주는 한 컷이 1분을 넘겨도 끝날 줄 모른다.",
+      "visualA": {
+        "text": "에드가 오른쪽에서 웅크렸다 왼쪽 아래로 내달린다. 남아 있는 B10~B13 원화 네 장을 차례로 놓으면 마지막에는 몸 대신 코트 자락 끝만 남는다.",
+        "url": "https://comics.ha.com/itm/animation-art/production-drawing/fullmetal-alchemist-conqueror-of-shamballa-edward-elric-animation-drawings-sequence-of-4-bones-2005-total-/a/7311-18642.s",
+        "label": "Heritage · 본즈의 2005년 극장판 B10–B13 연속 작화 실물",
+        "anchor": "Lot 18642: crouched nearly full figure → tips of coattails, exits lower left. 원화 네 장을 완성작 네 프레임으로 단정하지 않음."
+      },
+      "visualB": {
+        "text": "10화에서 다이아가 거대한 월인에게 쫓기는 구간을 약 세 컷에 걸쳐 끌고 간다. 1분을 넘는 컷에서도 사람 손으로 CG 모델의 움직임을 이어야 했다.",
+        "url": "https://ascii.jp/elem/000/001/671/1671694/4/iot/",
+        "label": "CG 수석 감독 이노모토 에이지 인터뷰",
+        "anchor": "第10話「しろ」, ダイヤ, 約3カット, 1分以上; CG 모델을 하나씩 손으로 움직였다는 후속 설명."
+      },
+      "identityRepaired": true,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 378,
+    "originalKRow": null,
+    "source": "ANIME|2005|강철의 연금술사: 샴발라를 정복하는 자",
+    "sourceId": "tmdb:movie:14003",
+    "oldTarget": "FILM|2019|작은 아씨들",
+    "oldTargetId": "tmdb:movie:331482",
+    "oldReason": "장면을 이어 붙이는 시간 · 〈강철의 연금술사: 샴발라를 정복하는 자〉: 서로 다른 세계의 사건 진행을 교차시키는 편집. 〈작은 아씨들〉: 현재의 사건과 과거의 사건을 교차시키는 구성.",
+    "priority": [
+      "K-fresh-partial"
+    ],
+    "state": "replaced",
+    "actualTarget": "FILM|2014|위플래쉬",
+    "actualTargetId": "tmdb:movie:244786",
+    "oldIndependent": [
+      {
+        "id": "45e4493ae4178d18f5d6b823",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "닉 호이는 조가 무덤을 내려다보는 숏과 과거 결혼식 숏의 눈높이를 맞춘 매치 컷을 구체적으로 설명한다. 샴발라 공식 소개는 두 세계가 등장한다는 것 이상으로 실제 편집점을 제시하지 않는다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "fc10fc80c2fb38413f806735",
+        "verdict": "strict",
+        "target": "FILM|2014|위플래쉬",
+        "admitted": true,
+        "identityRepaired": false
+      }
+    ],
+    "acceptedProposal": {
+      "id": "fc10fc80c2fb38413f806735",
+      "bridge": "갑옷 뒤에는 누가 있고, 지휘자는 다음 박을 줄까? 큰 사건의 직전, 한쪽은 에드의 얼굴 하나로, 다른 쪽은 서로 마주보는 두 눈으로 화면을 좁혀 관객이 그 찰나를 읽게 한다.",
+      "visualA": {
+        "text": "갑옷 더미에 몸을 숨기던 에드가 동생을 알아보기 직전, 그의 얼굴을 작화 용지에 가득 차게 잡는다. 이 근접 그림은 약 48분 06초의 원화 B-4로 남아 있다.",
+        "url": "https://comics.ha.com/itm/animation-art/production-drawing/fullmetal-alchemist-conqueror-of-shamballa-edward-elric-animation-drawing-bones-2005-/a/7403-18643.s",
+        "label": "Heritage · 본즈의 에드워드 B-4 원화",
+        "anchor": "Lot 18643; 48:06 직전, 갑옷 파편 속에서 그린 11×7¼인치 화면 가득한 클로즈업."
+      },
+      "visualB": {
+        "text": "마지막 신호 직전 플레처와 앤드루의 눈을 극단적으로 가까이 잡아 번갈아 보인다. 톰 크로스는 관객이 마지막 시선 교환을 읽는 장면으로 설명했다.",
+        "url": "https://www.latimes.com/entertainment/envelope/la-et-mn-whiplash-scene-20141209-story.html",
+        "label": "감독·촬영감독·편집자 인터뷰 · LA Times",
+        "anchor": "Cross: final look between Fletcher and Andrew, last-note cue, extreme close-ups of the eyes."
+      },
+      "identityRepaired": false,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 449,
+    "originalKRow": 473,
+    "source": "MANGA|1991|유리 가면",
+    "sourceId": "googlebooks:cleFzgEACAAJ",
+    "oldTarget": "ANIME|2016|모브 사이코 100",
+    "oldTargetId": "catalog:anime:모브사이코100:2016",
+    "oldReason": "편집과 움직임의 박자 · 〈유리 가면〉: 연극에서 짧은 대사의 순간을 여러 표정 칸으로 늘림. 〈모브 사이코 100〉: 정적인 대화에서 폭발적으로 빠른 동작으로 전환.",
+    "priority": [
+      "K-unresolved",
+      "K-fresh-unverified"
+    ],
+    "state": "legacy-unresolved",
+    "actualTarget": "ANIME|2016|모브 사이코 100",
+    "actualTargetId": "catalog:anime:모브사이코100:2016",
+    "oldIndependent": [
+      {
+        "id": "4a6bf807ed45661f62cb68a5",
+        "verdict": "unverified",
+        "nonVisual": false,
+        "reason": "YES24의 대원 36권은 목표가 된 1991년 판본이 아니며 하쿠센샤 사이트는 해당 연속 표정 칸을 싣지 않는다. 사토 미요의 실제 설명은 2016년 엔딩의 유리판 작업이다. 대화에서 액션으로 바뀌는 본편 장면·속도는 증명하지 않아 양쪽 모두 근거 부족이다."
+      }
+    ],
+    "candidateIndependent": [],
+    "acceptedProposal": null,
+    "reason": null
+  },
+  {
+    "row": 450,
+    "originalKRow": null,
+    "source": "MANGA|1991|유리 가면",
+    "sourceId": "googlebooks:cleFzgEACAAJ",
+    "oldTarget": "FILM|1966|퍼소나",
+    "oldTargetId": "tmdb:movie:797",
+    "oldReason": "프레임 안의 배치 · 〈유리 가면〉: 무대 위 연기 장면과 관객들의 얼굴을 교대로 배치. 〈퍼소나〉: 두 얼굴을 겹치거나 반씩 합쳐 한 얼굴처럼 배열.",
+    "priority": [
+      "K-fresh-partial"
+    ],
+    "state": "legacy-unresolved",
+    "actualTarget": "FILM|1966|퍼소나",
+    "actualTargetId": "tmdb:movie:797",
+    "oldIndependent": [
+      {
+        "id": "331ff52f30a77f85feee8f04",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "베리만 재단은 두 배우 얼굴 반쪽을 하나로 붙인 사실을 확인한다. 1991 한국판 관객 얼굴과 무대 사이의 교대 칸은 인용한 일본 색칠책/팬 자료로 검증되지 않으며, 시간적 교대와 공간적 합성 사이의 관계도 막연하다."
+      }
+    ],
+    "candidateIndependent": [],
+    "acceptedProposal": null,
+    "reason": null
+  },
+  {
+    "row": 451,
+    "originalKRow": null,
+    "source": "MANGA|1991|유리 가면",
+    "sourceId": "googlebooks:cleFzgEACAAJ",
+    "oldTarget": "BOOK|1919|데미안",
+    "oldTargetId": "catalog:book:데미안:series",
+    "oldReason": "프레임 안의 배치 · 〈유리 가면〉: 무대 위 연기 장면과 관객들의 얼굴을 교대로 배치. 〈데미안〉: 알에서 나오는 새의 그림을 편지와 문장 속 이미지로 서술.",
+    "priority": [
+      "K-fresh-contradiction"
+    ],
+    "state": "held",
+    "actualTarget": null,
+    "actualTargetId": null,
+    "oldIndependent": [
+      {
+        "id": "71b7455b2a0ef0d3e103e872",
+        "verdict": "fail",
+        "nonVisual": true,
+        "reason": "데미안의 새 그림을 보내고 답을 알아보는 과정은 소설 속 화자가 말하는 사건이다. 해당 1919 판본에서 실제 인쇄된 도판을 분석하지 않는다. 하쿠센샤 페이지는 후대 색칠책/공식 팬 자료이며 1991 한국판의 연속 칸도 제시하지 않는다."
+      }
+    ],
+    "candidateIndependent": [],
+    "acceptedProposal": null,
+    "reason": "해당 연결의 시각 기법 근거가 확인되지 않았습니다. 다른 연결 방식도 살펴보세요."
+  },
+  {
+    "row": 761,
+    "originalKRow": 794,
+    "source": "MANGA|1985|시티헌터",
+    "sourceId": "catalog:undefined",
+    "oldTarget": "FILM|2000|화양연화",
+    "oldTargetId": "fallback:film:in-the-mood",
+    "oldReason": "편집과 움직임의 박자 · 〈시티헌터〉: 정상적인 비례의 인물 칸에서 단순화된 개그 칸으로 전환. 〈화양연화〉: 계단을 오가는 슬로모션을 반복하는 편집.",
+    "priority": [
+      "K-unresolved"
+    ],
+    "state": "replaced",
+    "actualTarget": "BOOK|1925|위대한 개츠비",
+    "actualTargetId": "catalog:book:위대한개츠비:series",
+    "oldIndependent": [
+      {
+        "id": "d55063e9d415d649ac5efaa4",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "코아믹스 p007에서 통화자의 얼굴이 멀쩡한 옆얼굴에서 찡그린 표정으로 바뀐다. Criterion은 국숫집 계단 엇갈림의 느린 동작을 실제 장면으로 확인한다. 그림에서 어떤 순간을 생략·반복한 것인지, 그것이 느리게 재생된 몸짓과 어떻게 대응하는지 이 카드에는 없다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "e679e4754cb4f686f1707818",
+        "verdict": "strict",
+        "target": "BOOK|1925|위대한 개츠비",
+        "admitted": true,
+        "identityRepaired": true
+      }
+    ],
+    "acceptedProposal": {
+      "id": "e679e4754cb4f686f1707818",
+      "bridge": "얼굴 뒤에 도시를 그리는 대신 얼굴과 도시를 한 그림으로 합친다. 호조는 창문 격자를 인물 안까지 밀어 넣고, 쿠가트는 얼굴 윤곽을 지워 눈과 입이 밤하늘에 뜨게 한다.",
+      "visualA": {
+        "text": "첫 화 컬러 내지에서 여성의 어두운 머리와 몸 위로 야간 빌딩의 밝은 창문 격자가 겹쳐 들어온다.",
+        "url": "https://catalog.coamix.co.jp/static/86df2422cd8805d84da5f0a999cc65fa/j_R0006_001_p002.jpg",
+        "label": "코아믹스 · 1화 공개 원고",
+        "anchor": "j_R0006_001_p002: 상단의 머리와 하단 옷에 겹친 창문."
+      },
+      "visualB": {
+        "text": "1925년 스크리브너 초판 재킷은 푸른 밤의 불빛 위에 여성의 눈과 입만을 크게 띄운다.",
+        "url": "https://static-prod.lib.princeton.edu/scsites/portfolio/fs2/00gatsby.htm",
+        "label": "프린스턴대 · 초판 재킷 원본",
+        "anchor": "F. Scott Fitzgerald Series II, Z-GA-GEN-9, Francis Cugat."
+      },
+      "identityRepaired": true,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 762,
+    "originalKRow": null,
+    "source": "MANGA|1985|시티헌터",
+    "sourceId": "catalog:undefined",
+    "oldTarget": "ANIME|1985|천사의 알",
+    "oldTargetId": "fallback:anime:angels-egg",
+    "oldReason": "선과 형태의 움직임 · 〈시티헌터〉: 정밀한 도시 배경과 과장된 인물의 표정 선 대비. 〈천사의 알〉: 고딕 건축물과 화석에 빽빽하게 그린 세밀한 선.",
+    "priority": [
+      "K-fresh-partial"
+    ],
+    "state": "replaced",
+    "actualTarget": "MANGA|2007|잘 자, 푼푼",
+    "actualTargetId": "anilist:34632",
+    "oldIndependent": [
+      {
+        "id": "f56b5b597b85024a2e3a2926",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "코아믹스 p005에서 빌딩과 역의 촘촘한 선을, p007에서 사에바의 과장된 표정을 볼 수 있다. GKIDS는 1985 오시이·아마노 작품의 손그림/먹 그림 스타일을 확인한다. 그러나 이 카드에는 어느 건물·화석에서 어떤 선을 대응시킬지 없고 A의 양식 전환에 대응하는 B의 특유 대비도 빠져 있다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "f40bad7797bafb3413e233f5",
+        "verdict": "strict",
+        "target": "MANGA|2007|잘 자, 푼푼",
+        "admitted": true,
+        "identityRepaired": true
+      }
+    ],
+    "acceptedProposal": {
+      "id": "f40bad7797bafb3413e233f5",
+      "bridge": "사람만 주변과 다른 그림법으로 그릴 때 표정이 먼저 눈에 걸린다. 호조는 통화 한 번 안에서 얼굴을 일그러뜨리고, 아사노는 풍경의 밀도는 둔 채 주인공의 형체 자체를 줄인다.",
+      "visualA": {
+        "text": "전화 통화 장면에서 콧날과 턱을 세밀히 그린 얼굴을, 눈과 입이 뭉개질 만큼 과장한 바로 아래 칸의 얼굴과 맞댄다.",
+        "url": "https://catalog.coamix.co.jp/static/e0e01cd54e3235af423091fa189f05ba/j_R0006_001_p007.jpg",
+        "label": "코아믹스 · 1화 공개 원고",
+        "anchor": "j_R0006_001_p007: 왼쪽 세로열 전화 통화, 마지막 찡그림."
+      },
+      "visualB": {
+        "text": "아사노는 추적한 사진을 바탕으로 배경을 만들면서, 푼푼의 얼굴은 새 형태에서 단순한 사면체까지 바꾼다.",
+        "url": "https://mangabrog.wordpress.com/2014/07/06/inio-asano-interview-reality-is-tough-so-read-this-manga-about-cute-girls-and-feel-better/",
+        "label": "아사노 이니오 인터뷰 · 원작자의 제작 설명",
+        "anchor": "도입부: tetrahedron 및 Punpun character design; 후반부: photo for tracing."
+      },
+      "identityRepaired": true,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 763,
+    "originalKRow": null,
+    "source": "MANGA|1985|시티헌터",
+    "sourceId": "catalog:undefined",
+    "oldTarget": "ANIME|2014|기생수",
+    "oldTargetId": "tmdb:tv:61459",
+    "oldReason": "선과 형태의 움직임 · 〈시티헌터〉: 정밀한 도시 배경과 과장된 인물의 표정 선 대비. 〈기생수〉: 인체 윤곽이 늘어나고 갈라지는 형상 변화.",
+    "priority": [
+      "K-fresh-fail"
+    ],
+    "state": "replaced",
+    "actualTarget": "FILM|2000|메멘토",
+    "actualTargetId": "tmdb:movie:77",
+    "oldIndependent": [
+      {
+        "id": "084089e9157753e48f927f8c",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "시티헌터 1화 p005의 도시선과 p007의 찌그러진 얼굴은 확인된다. 기생수에는 숙주의 실제 변형과 눈자루를 가진 미기 도안이 있다. 일시적인 개그 표정과 극중 신체 변형을 구분하거나 공통으로 쓰는 선/움직임 방식을 밝히지 않아 구체적 짝이 못 된다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "6ec1ee79ff3de6087594a905",
+        "verdict": "strict",
+        "target": "FILM|2000|메멘토",
+        "admitted": true,
+        "identityRepaired": true
+      }
+    ],
+    "acceptedProposal": {
+      "id": "6ec1ee79ff3de6087594a905",
+      "bridge": "수사 단서를 대사로 풀기 전에 읽을 수 있는 크기로 화면을 내준다. 한쪽은 공공 게시판의 세 글자, 다른 쪽은 개인 사진에 갈겨쓴 지시다.",
+      "visualA": {
+        "text": "역 앞 원경에서 작은 게시판을 따로 잡고, 다음 페이지에서 칠판의 ‘XYZ’를 칸 하나가 차지하도록 확대한다.",
+        "url": "https://catalog.coamix.co.jp/static/fddb2e41486c314af0c189d3a6dced32/j_R0006_001_p006.jpg",
+        "label": "코아믹스 · 1화 실제 원고",
+        "anchor": "j_R0006_001_p005의 하단 역 앞·게시판 → p006 상단 칠판과 세로 XYZ."
+      },
+      "visualB": {
+        "text": "테디의 폴라로이드를 클로즈업해 사진에 적힌 지시를 인물과 함께 관객도 직접 읽게 한다.",
+        "url": "https://www.sellingyourscreenplay.com/wp-content/uploads/screenplay/scripts/Memento.pdf#page=8",
+        "label": "크리스토퍼 놀런 · 촬영대본",
+        "anchor": "초반 모텔 시퀀스의 Close on the Polaroid of Teddy. 완성본의 동일 소품과 지시는 AFI Catalog, Film 53928."
+      },
+      "identityRepaired": true,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 837,
+    "originalKRow": null,
+    "source": "MANGA|1997|원피스",
+    "sourceId": "catalog:undefined",
+    "oldTarget": "ANIME|2001|센과 치히로의 행방불명",
+    "oldTargetId": "catalog:anime:센과치히로의행방불명:2001",
+    "oldReason": "함께 볼 지점 · 작은 인물과 큰 공간의 크기 대비\n〈원피스〉 인물을 아래에서 올려다보는 앵글과 강조된 원근법으로 신체의 크기와 공간감을 표현하는 구도가 특징이다.\n〈센과 치히로의 행방불명〉 과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.",
+    "priority": [
+      "K-fresh-partial"
+    ],
+    "state": "replaced",
+    "actualTarget": "FILM|1968|2001 스페이스 오디세이",
+    "actualTargetId": "tmdb:movie:62",
+    "oldIndependent": [
+      {
+        "id": "32bffb836a1d5d71b55c3e14",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "21권 조로 그림의 발치 시점·굽은 지면, 지브리 003의 지붕 너머 하이앵글·세 가족은 실제다. 하지만 조로가 크게 전경을 점하는 구도는 '작은 인물과 큰 공간'이라는 공통 제목을 지지하지 않는다. 대조로 명시하고 각 시점의 효과를 연결해야 한다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "ea9e19e89acde87b139b45e7",
+        "verdict": "strict",
+        "target": "FILM|1968|2001 스페이스 오디세이",
+        "admitted": true,
+        "identityRepaired": true
+      }
+    ],
+    "acceptedProposal": {
+      "id": "ea9e19e89acde87b139b45e7",
+      "bridge": "《원피스》의 집중선을 따라가면 화면 깊숙한 나미의 기술명이 눈을 붙잡는다. 스타게이트에선 반대로, 먼 곳에서 양옆으로 뻗는 빛줄기가 관객 자신을 통로 속으로 밀어 넣는다. 한쪽은 그려 넣은 선이고 다른 쪽은 노출 중 늘어난 빛이다.",
+      "visualA": {
+        "url": "https://mangaart.jp/works/OP_TP_021",
+        "source": "https://mangaart.jp/works/OP_TP_021",
+        "text": "나미의 기술 이름이 적힌 말풍선 안쪽으로 집중선이 모인다. 글자와 인물을 선 위에 겹쳐 한 칸 안에서 전기 공격의 방향을 만든다.",
+        "claim": "나미의 기술 이름이 적힌 말풍선 안쪽으로 집중선이 모인다. 글자와 인물을 선 위에 겹쳐 한 칸 안에서 전기 공격의 방향을 만든다.",
+        "label": "슈에이샤 원화 아카이브",
+        "anchor": "Thunder Lance Tempo, 집중선의 소실점"
+      },
+      "visualB": {
+        "url": "https://cdn.theasc.com/AMERICAN_CINEMATOGRAPHER_VOL.50_1969_10.pdf#page=68",
+        "source": "https://cdn.theasc.com/AMERICAN_CINEMATOGRAPHER_VOL.50_1969_10.pdf#page=68",
+        "text": "스타게이트에서는 슬릿을 통해 보이는 빛무늬를 카메라가 움직이는 동안 노출해 옆으로 길게 늘였다. 두 빛의 벽이 통로처럼 먼 곳으로 이어진다.",
+        "claim": "스타게이트에서는 슬릿을 통해 보이는 빛무늬를 카메라가 움직이는 동안 노출해 옆으로 길게 늘였다. 두 빛의 벽이 통로처럼 먼 곳으로 이어진다.",
+        "label": "Douglas Trumbull, American Cinematographer",
+        "anchor": "The Slit-Scan Process, Oct 1969, pp. 658ff (PDF 68, 92)"
+      },
+      "identityRepaired": true,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 838,
+    "originalKRow": null,
+    "source": "MANGA|1997|원피스",
+    "sourceId": "catalog:undefined",
+    "oldTarget": "ANIME|2013|진격의 거인",
+    "oldTargetId": "catalog:anime:진격의거인:2013",
+    "oldReason": "비교해서 읽을 지점 · 작은 인물과 큰 공간의 크기 대비\n〈원피스〉 인물을 아래에서 올려다보는 앵글과 강조된 원근법으로 신체의 크기와 공간감을 표현하는 구도가 특징이다.\n〈진격의 거인〉 초대형 거인의 덩치를 이미 거대하게 설정한 50m 성벽과 견주어 보여 준다. 익숙한 경계의 높이가 인물의 크기를 읽는 기준이다.",
+    "priority": [
+      "K-fresh-partial"
+    ],
+    "state": "replaced",
+    "actualTarget": "MANGA|2003|플루토",
+    "actualTargetId": "anilist:30745",
+    "oldIndependent": [
+      {
+        "id": "57a97a91e0ffc37fea1320c6",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "슈에이샤는 21권 조로의 로앵글·휘어진 지면을 구체적으로 설명한다. 1화의 공식 글은 50m가 넘는 벽이라는 설정을 준다. 거인/벽으로 크기를 읽는 것과 조로의 렌즈성 왜곡이 어떤 방식으로 연결되는지 설명이 부족하다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "692e85ad836ec768d881fdd8",
+        "verdict": "strict",
+        "target": "MANGA|2003|플루토",
+        "admitted": true,
+        "identityRepaired": true
+      }
+    ],
+    "acceptedProposal": {
+      "id": "692e85ad836ec768d881fdd8",
+      "bridge": "사라지는 썰매를 본 사람, 눈물을 흘리는 아이. 두 작가는 큰 사건을 더 크게 그리지 않고 인물의 작은 변화를 칸마다 나눠, 페이지를 넘기기 전에 한 번 더 머물게 한다.",
+      "visualA": {
+        "url": "https://mangaart.jp/works/OP_TP_004",
+        "source": "https://mangaart.jp/works/OP_TP_004",
+        "text": "달을 등진 썰매를 큰 장면으로 보여 준 뒤, 왼쪽 아래를 조각낸 작은 칸들로 남은 쿠레하의 숨과 시선을 오래 붙든다.",
+        "claim": "달을 등진 썰매를 큰 장면으로 보여 준 뒤, 왼쪽 아래를 조각낸 작은 칸들로 남은 쿠레하의 숨과 시선을 오래 붙든다.",
+        "label": "슈에이샤 원화 아카이브",
+        "anchor": "17권 Full Moon, 왼쪽 아래 연속 칸"
+      },
+      "visualB": {
+        "url": "https://lup.lub.lu.se/luur/download?fileOId=1604727&func=downloadFile&recordOId=1604700#page=33",
+        "source": "https://lup.lub.lu.se/luur/download?fileOId=1604727&func=downloadFile&recordOId=1604700#page=33",
+        "text": "울음을 터뜨리는 얼굴과 떨어진 눈물을 별도 칸에 두어 감정의 시간을 나눈 원작 페이지가 재현돼 있다.",
+        "claim": "울음을 터뜨리는 얼굴과 떨어진 눈물을 별도 칸에 두어 감정의 시간을 나눈 원작 페이지가 재현돼 있다.",
+        "label": "룬드대 소장 자료 · 원작 도판",
+        "anchor": "Fig. 5, PLUTO, Naoki Urasawa"
+      },
+      "identityRepaired": true,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 839,
+    "originalKRow": null,
+    "source": "MANGA|1997|원피스",
+    "sourceId": "catalog:undefined",
+    "oldTarget": "BOOK|1953|유년기의 끝",
+    "oldTargetId": "fallback:book:childhoods-end",
+    "oldReason": "함께 볼 지점 · 작은 인물과 큰 공간의 크기 대비\n〈원피스〉 인물을 아래에서 올려다보는 앵글과 강조된 원근법으로 신체의 크기와 공간감을 표현하는 구도가 특징이다.\n〈유년기의 끝〉 첫 장은 우주 발사를 준비하는 라인홀트의 시점에서 냉전기의 경쟁을 먼저 서술한 뒤, 밤하늘을 뒤덮는 낯선 우주선으로 그 경쟁의 규모를 뒤집는다.",
+    "priority": [
+      "K-fresh-fail",
+      "prose-cluster"
+    ],
+    "state": "replaced",
+    "actualTarget": "MANGA|1990|슬램덩크",
+    "actualTargetId": "anilist:30051",
+    "oldIndependent": [
+      {
+        "id": "72277a3ce8e6b85834c624af",
+        "verdict": "fail",
+        "nonVisual": true,
+        "reason": "원피스의 실제 로앵글 그림은 확인되나, 클라크 쪽은 냉전 서술에서 우주선으로 넘어가는 서사적 정보 배치이다. 같은 표지에 그림이 있더라도 이 카드가 그 그림을 분석하는 것은 아니다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "595b251a69eef2f97d6b0fe7",
+        "verdict": "strict",
+        "target": "MANGA|1990|슬램덩크",
+        "admitted": true,
+        "identityRepaired": true
+      }
+    ],
+    "acceptedProposal": {
+      "id": "595b251a69eef2f97d6b0fe7",
+      "bridge": "오다는 발과 칼집을 눈앞으로 밀어내 칼을 거둔 직후를 붙잡는다. 이노우에는 손을 몸보다 훨씬 크게 당겨 그리고 손끝과 공 사이를 비워, 닿기 직전을 붙잡는다. 두 그림 다 원근을 과장하지만 하나는 이미 끝난 동작, 하나는 아직 끝나지 않은 동작이다.",
+      "visualA": {
+        "url": "https://mangaart.jp/works/OP_TP_020",
+        "source": "https://mangaart.jp/works/OP_TP_020",
+        "text": "조로가 검을 거두는 찰나, 발치에서 올려다본 듯 발과 칼집을 앞에 놓고 지면을 활처럼 휜 선으로 긋는다. 칼집 뒤에서 무너지는 상대와 공중에 뜬 방울은 서로 다른 깊이에 놓인다.",
+        "claim": "조로가 검을 거두는 찰나, 발치에서 올려다본 듯 발과 칼집을 앞에 놓고 지면을 활처럼 휜 선으로 긋는다. 칼집 뒤에서 무너지는 상대와 공중에 뜬 방울은 서로 다른 깊이에 놓인다.",
+        "label": "슈에이샤 망가아트 헤리티지: My Thanks.",
+        "anchor": "My Thanks., 작품 해설 3–4문단 · 낮은 시점과 휘어진 지면; 다른 각색 아님"
+      },
+      "visualB": {
+        "url": "https://de7i3bh7bgh0d.cloudfront.net/drupal/art/SLAM002.jpg",
+        "source": "https://de7i3bh7bgh0d.cloudfront.net/drupal/art/SLAM002.jpg",
+        "text": "VIZ가 공개한 31권 그림에서 등번호 10의 두 손은 화면 앞으로 크게 뻗고, 몸통은 뒤로 작아진다. 손끝과 화면 위에 일부만 보이는 공 사이에는 흰 틈이 남아 아직 닿지 않은 한순간이 읽힌다.",
+        "claim": "VIZ가 공개한 31권 그림에서 등번호 10의 두 손은 화면 앞으로 크게 뻗고, 몸통은 뒤로 작아진다. 손끝과 화면 위에 일부만 보이는 공 사이에는 흰 틈이 남아 아직 닿지 않은 한순간이 읽힌다.",
+        "label": "VIZ, Slam Dunk Vol. 31 특집 수록 실제 원고",
+        "anchor": "SLAM002.jpg · 왼쪽 위 잘린 공과 펼친 손가락, 오른쪽의 10번 몸통"
+      },
+      "identityRepaired": true,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 18,
+    "originalKRow": null,
+    "source": "BOOK|1967|백년의 고독",
+    "sourceId": "googlebooks:L8rcswEACAAJ",
+    "oldTarget": "FILM|2006|판의 미로",
+    "oldTargetId": "catalog:film:판의미로:2006",
+    "oldReason": "공간을 나누는 방식 · 〈백년의 고독〉: 맑은 강과 희고 큰 돌이 놓인 마콘도 초입의 공간 묘사. 〈판의 미로〉: 둥근 구멍과 계단을 통해 아래로 진입하는 공간.",
+    "priority": [
+      "K-fresh-fail",
+      "prose-cluster"
+    ],
+    "state": "held",
+    "actualTarget": null,
+    "actualTargetId": null,
+    "oldIndependent": [
+      {
+        "id": "180bf626e7d85d5cdc6f5c91",
+        "verdict": "fail",
+        "nonVisual": true,
+        "reason": "소설 첫 문장이 흰 돌과 투명한 강을 언어로 묘사한다. 독자가 상상하는 지리이지 판의 미로에서처럼 보이는 계단·공간의 조형이 아니다."
+      }
+    ],
+    "candidateIndependent": [],
+    "acceptedProposal": null,
+    "reason": "해당 연결의 시각 기법 근거가 확인되지 않았습니다. 다른 연결 방식도 살펴보세요."
+  },
+  {
+    "row": 19,
+    "originalKRow": null,
+    "source": "BOOK|1967|백년의 고독",
+    "sourceId": "googlebooks:L8rcswEACAAJ",
+    "oldTarget": "ANIME|2001|센과 치히로의 행방불명",
+    "oldTargetId": "catalog:anime:센과치히로의행방불명:2001",
+    "oldReason": "공간을 나누는 방식 · 〈백년의 고독〉: 맑은 강과 희고 큰 돌이 놓인 마콘도 초입의 공간 묘사. 〈센과 치히로의 행방불명〉: 터널과 다리와 계단을 지나 공간의 층을 이동하는 구성.",
+    "priority": [
+      "K-fresh-fail",
+      "prose-cluster"
+    ],
+    "state": "held",
+    "actualTarget": null,
+    "actualTargetId": null,
+    "oldIndependent": [
+      {
+        "id": "c554159ffc4512e0d9c58451",
+        "verdict": "fail",
+        "nonVisual": true,
+        "reason": "마콘도 강과 흰 돌이 실제로 나오는 것은 첫 문단의 비유·공간 서술이다. 지브리 공식 스틸에 나타나는 인물 동선에 대응할 지면 미술이 아니다."
+      }
+    ],
+    "candidateIndependent": [],
+    "acceptedProposal": null,
+    "reason": "해당 연결의 시각 기법 근거가 확인되지 않았습니다. 다른 연결 방식도 살펴보세요."
+  },
+  {
+    "row": 169,
+    "originalKRow": null,
+    "source": "ANIME|2006|파프리카",
+    "sourceId": "catalog:anime:파프리카:2006",
+    "oldTarget": "FILM|2001|멀홀랜드 드라이브",
+    "oldTargetId": "catalog:film:멀홀랜드드라이브:2001",
+    "oldReason": "프레임 안의 배치 · 〈파프리카〉: 서로 다른 꿈 공간의 같은 동작을 맞춰 잇는 컷. 〈멀홀랜드 드라이브〉: 운전석 시야와 도로 너머 먼 도시 불빛을 대비하는 밤 장면.",
+    "priority": [
+      "K-fresh-fail"
+    ],
+    "state": "replaced",
+    "actualTarget": "FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+    "actualTargetId": "tmdb:movie:545611",
+    "oldIndependent": [
+      {
+        "id": "bbeec2f427c4989e5351593d",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "파프리카 오프닝은 티셔츠가 장면 전체로 확장되고 같은 형상이 다른 거리에서 이어진다. 그것을 서로 다른 컷의 매치 액션이라고 단정하기는 어렵다. 린치 각본으로 완성작의 운전석 POV와 먼 도시 불빛의 특정 프레임까지는 검증하지 못했다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "5b2337acbb5d20a09e389e15",
+        "verdict": "strict",
+        "target": "FILM|2022|에브리씽 에브리웨어 올 앳 원스",
+        "admitted": true,
+        "identityRepaired": false
+      }
+    ],
+    "acceptedProposal": {
+      "id": "5b2337acbb5d20a09e389e15",
+      "bridge": "다른 공간으로 넘어갈 때 눈은 어디에 머물까? 파프리카는 티셔츠의 그림이 실제 인물이 되는 순간을, 에벌린은 얼굴을 가운데 두고 그 뒤의 우주만 바꾸는 순간을 보여 준다.",
+      "visualA": {
+        "text": "식당 앞에서 스케이터 뒤로 뛰어든 파프리카가 티셔츠의 그림이 된다. 그림이 화면을 가득 채우면, 같은 인물이 다른 거리에서 뒤로 한 발 튕긴다.",
+        "url": "https://mubi.com/en/notebook/posts/one-shot-paprika",
+        "label": "MUBI Notebook · 원 장면 도판과 7초 숏 분석",
+        "anchor": "Dan Schindel, One Shot: Paprika, 2024-11-20, 식당 출구→티셔츠→다른 거리. 콘 소유 사이트 인터뷰 Q4에서 세부 전환을 콘티로 확정한 제작 과정 확인."
+      },
+      "visualB": {
+        "text": "바위 우주 직전, 에벌린의 얼굴을 다른 배경들 위에 합성했다. 화면비가 바뀌어도 얼굴은 가운데 남는다.",
+        "url": "https://www.afi.com/news/spotlight-on-everything-everywhere-all-at-once-filmmakers-zoe-mao-and-aashish-dmello/",
+        "label": "AFI · 편집팀 아시시 드멜로 직접 인터뷰",
+        "anchor": "rock universe 직전의 face composites. 중앙 고정은 촬영감독 라킨 사이플의 https://awardsradar.com/2022/10/24/interview-cinematographer-larkin-seiple/ 중 aspect ratios 질문."
+      },
+      "identityRepaired": false,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 170,
+    "originalKRow": null,
+    "source": "ANIME|2006|파프리카",
+    "sourceId": "catalog:anime:파프리카:2006",
+    "oldTarget": "BOOK|1967|백년의 고독",
+    "oldTargetId": "catalog:book:백년의고독:series",
+    "oldReason": "색의 대비 · 〈파프리카〉: 행진의 강렬한 원색과 현실 실내의 차분한 색조. 〈백년의 고독〉: 공중을 가득 채우는 노란 꽃의 문장 이미지.",
+    "priority": [
+      "K-fresh-fail",
+      "prose-cluster"
+    ],
+    "state": "replaced",
+    "actualTarget": "TV|2021|오징어 게임",
+    "actualTargetId": "tmdb:tv:93405",
+    "oldIndependent": [
+      {
+        "id": "10f8b1e37dfb703d4e1500eb",
+        "verdict": "fail",
+        "nonVisual": true,
+        "reason": "콘의 인터뷰에서 명랑한 악몽 행렬은 확인되지만 가르시아 마르케스 7장의 노란 꽃은 마을에 내린다고 문장으로 묘사한다. 특정 판본의 인쇄색·삽화를 비교한 카드가 아니다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "624e0214c0e05213097f9c3a",
+        "verdict": "strict",
+        "target": "TV|2021|오징어 게임",
+        "admitted": true,
+        "identityRepaired": false
+      }
+    ],
+    "acceptedProposal": {
+      "id": "624e0214c0e05213097f9c3a",
+      "bridge": "파프리카에서 환한 퍼레이드가 시작되면 반가워하기가 어렵다. 오징어 게임도 집행자에게 칙칙한 군복 대신 선명한 분홍색을 입힌다. 두 작품은 위험할수록 화면을 밝고 명랑하게 꾸민다.",
+      "visualA": {
+        "text": "버려진 가전제품과 생활용품들이 걷는 퍼레이드로 악몽을 그린다. 콘은 어두운 이미지 대신 지나치게 경쾌해서 불길한 행렬을 택했다고 설명한다.",
+        "url": "https://konstone.s-kon.net/modules/interview/index.php?content_id=21",
+        "label": "콘 사토시 감독 공식 인터뷰",
+        "anchor": "Q5 · 捨てられたもの, 家電, 晴れやか過ぎて却って気色が悪い. 개별 가전은 다른 출처 없이 특정하지 않음."
+      },
+      "visualB": {
+        "text": "동화책·옛 교과서에서 게임장의 시각 단서를 가져오고, 집행자들의 선명한 분홍색을 출발점으로 공간과 의상의 대비를 맞췄다.",
+        "url": "https://www.thewrap.com/squid-game-production-design-sets-explained-netflix/",
+        "label": "채경선 미술감독 직접 인터뷰",
+        "anchor": "TheWrap Emmys, 2021 시즌 세트·조상경 의상 제안과 vivid pink."
+      },
+      "identityRepaired": false,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 249,
+    "originalKRow": null,
+    "source": "MANGA|1998|배가본드",
+    "sourceId": "anilist:30656",
+    "oldTarget": "FILM|2015|하이-라이즈",
+    "oldTargetId": "tmdb:movie:254302",
+    "oldReason": "화면과 지면의 질감 · 〈배가본드〉: 거친 먹선과 비워 둔 흰 종이 표면의 대비. 〈하이-라이즈〉: 반듯한 콘크리트와 점차 어질러지는 실내 표면.",
+    "priority": [
+      "K-fresh-fail"
+    ],
+    "state": "replaced",
+    "actualTarget": "ANIME|1997|모노노케 히메",
+    "actualTargetId": "anilist:164",
+    "oldIndependent": [
+      {
+        "id": "321fbd86cd9019151045a5ec",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "작가의 DRAW 소개가 종이와 붓, 하이라이즈 촬영감독이 콘크리트 지지대와 재구성한 실내 세트를 확인한다. 특정 지면에서 여백이 선과 어떻게 교차하는지, 특정 장면에서 실내 표면이 어떻게 변화하는지 비교하지 않아 공통점이 포괄적인 질감에 머문다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "16a086c2fbfee36d448fcf92",
+        "verdict": "strict",
+        "target": "ANIME|1997|모노노케 히메",
+        "admitted": true,
+        "identityRepaired": false
+      }
+    ],
+    "acceptedProposal": {
+      "id": "16a086c2fbfee36d448fcf92",
+      "bridge": "같은 정면 눈빛을 보자. 무사시의 광대는 여러 빛깔이 포개져 튀어나오고 아시타카의 뺨은 경계 하나로 꺾인다.",
+      "visualA": {
+        "text": "1권 표지에서 양옆 머리카락이 잘릴 만큼 얼굴을 크게 잡고, 콧등·광대·턱을 갈색과 청회색의 면으로 나눠 무게를 준다.",
+        "url": "https://dvs-cover.kodansha.co.jp/0000007491/Wwa390jSuEQ7Hj7nZcFKqqc23zDVySpoVHBpQmyN.jpg",
+        "label": "고단샤 1권 서지에 연결된 실물 표지",
+        "anchor": "표지에 그려진 정면 얼굴의 눈썹·콧등·턱"
+      },
+      "visualB": {
+        "text": "아시타카의 눈썹을 코 쪽으로 기울이고 한쪽 뺨부터 턱까지 단단한 윤곽의 음영으로 나눈다. 그림자 안에서도 눈의 선은 선명하다.",
+        "url": "https://www.ghibli.jp/gallery/mononoke030.jpg",
+        "label": "지브리 공식 장면사진",
+        "anchor": "030 / 아시타카의 정면 어깨 위 숏"
+      },
+      "identityRepaired": false,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 250,
+    "originalKRow": null,
+    "source": "MANGA|1998|배가본드",
+    "sourceId": "anilist:30656",
+    "oldTarget": "FILM|1966|퍼소나",
+    "oldTargetId": "tmdb:movie:797",
+    "oldReason": "화면과 지면의 질감 · 〈배가본드〉: 거친 먹선과 비워 둔 흰 종이 표면의 대비. 〈퍼소나〉: 흑백 필름과 영사기 이미지가 영화 표면을 드러내는 서막.",
+    "priority": [
+      "K-fresh-partial"
+    ],
+    "state": "replaced",
+    "actualTarget": "MANGA|2007|잘 자, 푼푼",
+    "actualTargetId": "anilist:34632",
+    "oldIndependent": [
+      {
+        "id": "f3319e2db972436d462276c0",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "이노우에 작업실은 배가본드의 붓과 종이 작업을 확인한다. 베리만과 뉘크비스트는 영사기와 필름 띠를 다룬 오프닝을 설명한다. 특정 만화 컷에서 먹선과 음화 공간이 어떤 역할을 하는지, 영화의 필름 표출과 무엇이 같은지 또는 다른지까지 제시한 카드는 아니다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "79055e08febe11811471bccc",
+        "verdict": "strict",
+        "target": "MANGA|2007|잘 자, 푼푼",
+        "admitted": true,
+        "identityRepaired": false
+      }
+    ],
+    "acceptedProposal": {
+      "id": "79055e08febe11811471bccc",
+      "bridge": "얼마나 그려야 몸의 긴장이 보일까. 무사시의 얼굴은 광대의 면까지 쌓아 무게를 주고, 푼푼은 몸에서 덜어 두었던 세부를 포옹에 되돌린다.",
+      "visualA": {
+        "text": "1권 표지에서 양옆 머리카락이 잘릴 만큼 얼굴을 크게 잡고, 콧등·광대·턱을 갈색과 청회색의 면으로 나눠 무게를 준다.",
+        "url": "https://dvs-cover.kodansha.co.jp/0000007491/Wwa390jSuEQ7Hj7nZcFKqqc23zDVySpoVHBpQmyN.jpg",
+        "label": "고단샤 1권 서지에 연결된 실물 표지",
+        "anchor": "표지에 그려진 정면 얼굴의 눈썹·콧등·턱"
+      },
+      "visualB": {
+        "text": "평소 푼푼 가족의 몸은 기호에 가까운 선이지만 포옹에서 막대기 팔만으로 긴장이 나오지 않아, 신체 일부에 사실적인 형태를 보탰다고 작가가 설명한다.",
+        "url": "https://www.barnesandnoble.com/blog/the-strange-everyday-worlds-of-manga-creator-inio-asano",
+        "label": "아사노 이니오 작가 인터뷰",
+        "anchor": "Goodnight Punpun 문답 / 포옹과 막대기 팔"
+      },
+      "identityRepaired": false,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 269,
+    "originalKRow": null,
+    "source": "FILM|1984|아마데우스",
+    "sourceId": "tmdb:movie:279",
+    "oldTarget": "BOOK|1942|이방인",
+    "oldTargetId": "catalog:book:이방인:series",
+    "oldReason": "빛과 그림자의 배치 · 〈아마데우스〉: 촛불 색조가 감도는 실내와 무대 조명. 〈이방인〉: 해변에서 눈부신 햇빛이 눈과 이마에 닿는 감각을 반복 묘사.",
+    "priority": [
+      "K-fresh-fail"
+    ],
+    "state": "replaced",
+    "actualTarget": "FILM|2019|작은 아씨들",
+    "actualTargetId": "tmdb:movie:331482",
+    "oldIndependent": [
+      {
+        "id": "871116662816f7e73db4d13c",
+        "verdict": "fail",
+        "nonVisual": true,
+        "reason": "ASC가 아마데우스의 실물 촛불/보조광을 확인한다. 반대편 해변 햇빛은 아비뇽 문서 28쪽의 카뮈 소설 원문에서 화자의 얼굴·이마 감각을 언어로 서술한다. 이방인 1942년판 자체에 그려진 명암을 분석한 것이 아니다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "63a2ab84f5f31d85108496af",
+        "verdict": "strict",
+        "target": "FILM|2019|작은 아씨들",
+        "admitted": true,
+        "identityRepaired": false
+      }
+    ],
+    "acceptedProposal": {
+      "id": "63a2ab84f5f31d85108496af",
+      "bridge": "무대의 샹들리에든 자매들의 밤 실내든, 불꽃이 화면의 광원으로 보이게 둔다. 전자는 랜턴으로 노출을 받치고 후자는 LED로 불의 흔들림까지 보탠다.",
+      "visualA": {
+        "text": "프라하 틸 극장 천장에 샹들리에 11개를 매달아 실제 촛불을 켜고, 250W 랜턴으로 부족한 빛만 보탠다.",
+        "url": "https://theasc.com/news/miroslav-ondricek-asc-ack-1934-2015/",
+        "label": "ASC · 미로슬라프 온드리체크의 촬영 회고",
+        "anchor": "틸 극장 단락: 샹들리에마다 초 40~60개. 다음 단락: 250W 보조 랜턴."
+      },
+      "visualB": {
+        "text": "어두운 실내를 가능한 한 실제 불꽃으로 밝히되, 부족할 때는 따뜻한 LED를 깜빡이게 하고 필라이트를 부드럽게 더했다.",
+        "url": "https://www.kodak.com/en/motion/blog-post/greta-gerwig-little-women/",
+        "label": "Kodak · 촬영감독 요리크 르소 인터뷰",
+        "anchor": "조명 문단 69–70: 실제 불꽃, 조절 가능한 2000K 전구, 부드러운 보조광."
+      },
+      "identityRepaired": false,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 270,
+    "originalKRow": null,
+    "source": "FILM|1984|아마데우스",
+    "sourceId": "tmdb:movie:279",
+    "oldTarget": "FILM|2019|타오르는 여인의 초상",
+    "oldTargetId": "catalog:film:타오르는여인의초상:2019",
+    "oldReason": "빛과 그림자의 배치 · 〈아마데우스〉: 촛불 색조가 감도는 실내와 무대 조명. 〈타오르는 여인의 초상〉: 벽난로의 불빛과 자연광이 가까운 얼굴에 드는 조명.",
+    "priority": [
+      "K-fresh-partial"
+    ],
+    "state": "replaced",
+    "actualTarget": "FILM|1968|2001 스페이스 오디세이",
+    "actualTargetId": "tmdb:movie:62",
+    "oldIndependent": [
+      {
+        "id": "9e80170ba2776cbdff97ac6c",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "온드리체크는 실물 촛불과 랜턴을, 마통은 얼굴을 위한 모델링과 촛불 렌더링, 작업실 창밖에서 조절한 조명을 설명한다. 후자를 특정 얼굴에 떨어지는 실제 자연광이라고 단정할 수 없으며, ‘두 작품에 따뜻한 빛이 있다’ 이상으로 쇼트가 대응하지 않는다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "7968aff638504adfc45d3eca",
+        "verdict": "strict",
+        "target": "FILM|1968|2001 스페이스 오디세이",
+        "admitted": true,
+        "identityRepaired": false
+      }
+    ],
+    "acceptedProposal": {
+      "id": "7968aff638504adfc45d3eca",
+      "bridge": "두 공간의 조명은 장식인 동시에 실제 촬영 장비다. 극장의 샹들리에는 불빛을 위에서 흩뿌리고, 우주선의 띠 조명은 회전하는 벽을 따라 인물 곁에 붙어 돈다.",
+      "visualA": {
+        "text": "극장의 빛을 화면 밖에서만 쏘지 않고, 건물 안에 촛불 샹들리에 11개를 매달아 객석이 실제 광원을 품도록 했다.",
+        "url": "https://theasc.com/news/miroslav-ondricek-asc-ack-1934-2015/",
+        "label": "ASC · 온드리체크의 1985년 촬영 인터뷰 회고",
+        "anchor": "틸 극장 천장 구조물, 11개 샹들리에, 250W 랜턴의 보조."
+      },
+      "visualB": {
+        "text": "회전하는 원심실 안에서 배우를 비추는 광원은 세트 벽을 따라 설치한 띠 모양 조명이었다.",
+        "url": "https://theasc.com/article/filming-2001-a-space-odyssey/",
+        "label": "American Cinematographer · 제작 당시 촬영기",
+        "anchor": "원심실: All of the lighting ... strip lights along the walls."
+      },
+      "identityRepaired": false,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 439,
+    "originalKRow": null,
+    "source": "TV|2022|작은 아씨들",
+    "sourceId": "tmdb:tv:134675",
+    "oldTarget": "BOOK|1965|듄",
+    "oldTargetId": "catalog:book:듄:series",
+    "oldReason": "색의 대비 · 〈작은 아씨들〉: 난초의 푸른빛을 제한된 강조 색으로 반복. 〈듄〉: 홍채와 흰자 전체가 푸른 눈을 반복해서 묘사.",
+    "priority": [
+      "K-fresh-fail"
+    ],
+    "state": "replaced",
+    "actualTarget": "FILM|2006|판의 미로",
+    "actualTargetId": "tmdb:movie:1417",
+    "oldIndependent": [
+      {
+        "id": "0036a1abc8cb1c53f3bc0848",
+        "verdict": "fail",
+        "nonVisual": true,
+        "reason": "출판사 허버트 소설 발췌 69쪽에서 눈 전체가 청색이라는 설명은 유에의 대사다. 영상 미술의 난초와 달리 책 삽화나 지면의 색 처리와는 관계가 없다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "04cef53852698c6add7c9001",
+        "verdict": "strict",
+        "target": "FILM|2006|판의 미로",
+        "admitted": true,
+        "identityRepaired": false
+      }
+    ],
+    "acceptedProposal": {
+      "id": "04cef53852698c6add7c9001",
+      "bridge": "꽃잎을 자세히 보면 사람 얼굴이고, 두 다리로 선 판은 나무껍질로 덮인 듯하다. 자연물에 인물을 숨기는 방식과 인물에 자연물을 입히는 방식을 나란히 보자.",
+      "visualA": {
+        "url": "https://www.artart.today/483/?bmode=view&idx=159516940",
+        "label": "류성희 미술감독 문답·디자인 시안",
+        "anchor": "푸른 난초 최종 후보 디자인 / Q. 상아의 집…",
+        "text": "멀리서 예쁜 꽃으로, 가까이서 사람 얼굴처럼 읽히도록 푸른 난초의 꽃잎을 설계했다."
+      },
+      "visualB": {
+        "url": "https://freshairarchive.org/segments/pans-labyrinth-director-guillermo-del-toro",
+        "label": "델 토로 감독 Fresh Air 인터뷰",
+        "anchor": "GROSS: how you physically created him / moss and bark",
+        "text": "판의 표면에는 이끼와 나무껍질의 질감, 다리에는 길고 비틀린 나무 같은 윤곽을 넣었다."
+      },
+      "identityRepaired": false,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 440,
+    "originalKRow": null,
+    "source": "TV|2022|작은 아씨들",
+    "sourceId": "tmdb:tv:134675",
+    "oldTarget": "ANIME|2001|센과 치히로의 행방불명",
+    "oldTargetId": "catalog:anime:센과치히로의행방불명:2001",
+    "oldReason": "색의 대비 · 〈작은 아씨들〉: 난초의 푸른빛을 제한된 강조 색으로 반복. 〈센과 치히로의 행방불명〉: 붉은 목욕탕과 푸른 물 위의 열차 풍경을 대비.",
+    "priority": [
+      "K-fresh-partial"
+    ],
+    "state": "replaced",
+    "actualTarget": "FILM|2014|그랜드 부다페스트 호텔",
+    "actualTargetId": "tmdb:movie:120467",
+    "oldIndependent": [
+      {
+        "id": "ffb9092a97d7ba41b5e3fdc9",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "공식 스틸 011의 붉은 목재·금빛 창, 042의 차창 너머 푸른 물은 확인된다. 드라마 제작진의 청색 난초·카펫·벽지는 확인되지만 난초를 얼마나 제한된 포인트 색으로 반복했는지, 영화의 장면 간 색 전환과 어떤 구체적 시각 효과를 공유하는지는 부족하다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "9d3273e92fd08f4fe54e7abc",
+        "verdict": "strict",
+        "target": "FILM|2014|그랜드 부다페스트 호텔",
+        "admitted": true,
+        "identityRepaired": false
+      }
+    ],
+    "acceptedProposal": {
+      "id": "9d3273e92fd08f4fe54e7abc",
+      "bridge": "그림을 세트에 들이는 두 방법이다. 한쪽은 산수화 자체를 벽에 다시 만들고, 다른 쪽은 루소의 화면을 참고해 사람이 걸어 들어갈 수 있는 실내 정원을 세웠다.",
+      "visualA": {
+        "url": "https://www.artart.today/483/?bmode=view&idx=159516940",
+        "label": "류성희 미술감독의 세트 사진과 기록",
+        "anchor": "재상·상아 집 제1 거실, 이징의 니금산수화",
+        "text": "재상·상아의 첫 거실에는 조선의 니금산수화를 다시 그려 인쇄하고 그 위에 채색하는 방식으로 옛 회화를 실내 벽면으로 옮겼다."
+      },
+      "visualB": {
+        "url": "https://www.dwell.com/article/behind-the-scenes-grand-budapest-hotel-65ab4652",
+        "label": "미술감독 애덤 스톡하우젠 세트 인터뷰",
+        "anchor": "palm court / Rousseau paintings",
+        "text": "호텔의 팜 코트 세트는 루소 그림에서 조형의 실마리를 얻었다. 호텔 실내는 실제 백화점 안에 새로 지었다."
+      },
+      "identityRepaired": false,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 530,
+    "originalKRow": null,
+    "source": "FILM|2014|매직 인 더 문라이트",
+    "sourceId": "tmdb:movie:229297",
+    "oldTarget": "FILM|1958|현기증",
+    "oldTargetId": "catalog:film:현기증:1958",
+    "oldReason": "색의 대비 · 〈매직 인 더 문라이트〉: 밝은 여름 의상과 정원의 녹색을 반복. 〈현기증〉: 녹색 조명으로 인물을 감싸는 호텔 방.",
+    "priority": [
+      "K-fresh-partial"
+    ],
+    "state": "replaced",
+    "actualTarget": "FILM|2019|타오르는 여인의 초상",
+    "actualTargetId": "tmdb:movie:531428",
+    "oldIndependent": [
+      {
+        "id": "0ced2c1e6a5747a4094aee24",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "1958년 영화 주디의 방을 적시는 엠파이어 호텔 녹색 네온은 확인된다. 2014년 프레스킷은 인물 조명·의상과 필름 처리까지 증언하지만 여름옷과 녹색 정원의 반복이라는 패턴은 입증하지 않는다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "bc7d0204c4249e99abbcab79",
+        "verdict": "strict",
+        "target": "FILM|2019|타오르는 여인의 초상",
+        "admitted": true,
+        "identityRepaired": false
+      }
+    ],
+    "acceptedProposal": {
+      "id": "bc7d0204c4249e99abbcab79",
+      "bridge": "두 영화의 얼굴에는 시대극의 의상만큼이나 빛이 공을 들인다. 소피는 흰빛 속에서 또렷하게 떠오르고, 마리안의 작업실에서는 볼을 스치는 빛이 어느 쪽에서 오는지조차 쉽게 드러나지 않는다.",
+      "visualA": {
+        "text": "소피 역의 에마 스톤을 사방이 흰빛에 둘러싸인 듯 조명했다. 스톤은 흰빛의 상자 안에서 연기한 느낌으로 기억했다.",
+        "url": "https://www.sonyclassics.com/magicinthemoonlight/magicinthemoonlight_presskit.pdf#page=11",
+        "label": "소니 픽처스 클래식스 · 배우/촬영감독 제작자료",
+        "anchor": "촬영 콘지·스톤: white box of light."
+      },
+      "visualB": {
+        "text": "마통은 초상화를 그리는 작업실 창밖에서 빛을 주고 안쪽의 여러 확산틀과 차광판으로 다듬었다. 조명의 방향이 얼굴보다 먼저 드러나지 않게 했다.",
+        "url": "https://www.reddigitalcinema.com/news/claire-mathon-afc",
+        "label": "촬영감독 클레르 마통 AFC · RED",
+        "anchor": "Lighting, photos #1–3; 외부 조명→실내 diffusion frames와 flags."
+      },
+      "identityRepaired": false,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 531,
+    "originalKRow": null,
+    "source": "FILM|2014|매직 인 더 문라이트",
+    "sourceId": "tmdb:movie:229297",
+    "oldTarget": "ANIME|2003|텍스놀라이즈",
+    "oldTargetId": "catalog:anime:텍스놀라이즈:2003",
+    "oldReason": "색의 대비 · 〈매직 인 더 문라이트〉: 밝은 여름 의상과 정원의 녹색을 반복. 〈텍스놀라이즈〉: 탁한 녹색과 회색의 제한적인 지하 도시 색조.",
+    "priority": [
+      "K-fresh-partial"
+    ],
+    "state": "replaced",
+    "actualTarget": "FILM|2016|문라이트",
+    "actualTargetId": "tmdb:movie:376867",
+    "oldIndependent": [
+      {
+        "id": "fead3bc01b9321d96a1fbda7",
+        "verdict": "unverified",
+        "nonVisual": false,
+        "reason": "콘지는 필름 대비를 낮춘 방식과 시대 의상을 증언하고 텍스놀라이즈 자료는 탈색된 팔레트와 강한 흰 조명을 다룬다. 전자의 ‘정원 초록 반복’과 후자의 ‘지하 도시의 녹색·회색 한정’이라는 실제 비교 쌍은 이 자료들에서 확인되지 않는다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "6b0f9fa1194ce5ecce9158a9",
+        "verdict": "strict",
+        "target": "FILM|2016|문라이트",
+        "admitted": true,
+        "identityRepaired": false
+      }
+    ],
+    "acceptedProposal": {
+      "id": "6b0f9fa1194ce5ecce9158a9",
+      "bridge": "옛 사진 같은 색을 어디까지 쓸까? 매직 인 더 문라이트는 남프랑스의 한여름 전체에 초기 컬러 사진의 부드러움을 입힌다. 문라이트는 필름을 갈아 끼우듯 성장기마다 피부와 주변색을 새로 보게 한다.",
+      "visualA": {
+        "text": "1970년대 시네마스코프 렌즈와 필름을 쓰고 대비를 낮춘 뒤, 채색에서 초기 컬러 사진인 오토크롬의 느낌을 살렸다.",
+        "url": "https://www.sonyclassics.com/magicinthemoonlight/magicinthemoonlight_presskit.pdf#page=11",
+        "label": "소니 픽처스 클래식스 · 다리우스 콘지 촬영감독",
+        "anchor": "production notes, Jacques Henri Lartigue·Cinemascope·autochrome."
+      },
+      "visualB": {
+        "text": "디지털 촬영분을 세 장의 서로 다른 필름처럼 보이도록 색을 설계했다. 샤이론의 어린 시절은 후지, 청소년기는 아그파, 성인기는 코닥을 기준으로 삼았다.",
+        "url": "https://www.latimes.com/entertainment/envelope/la-en-mn-1201-dps-key-shots-20161114-story.html",
+        "label": "Los Angeles Times · 촬영감독 제임스 랙스턴 취재",
+        "anchor": "Moonlight, Birth of the shot: 시대별 가상 필름 룩과 LUT."
+      },
+      "identityRepaired": false,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 597,
+    "originalKRow": null,
+    "source": "TV|2024|기생수: 더 그레이",
+    "sourceId": "tmdb:tv:208825",
+    "oldTarget": "ANIME|2003|텍스놀라이즈",
+    "oldTargetId": "catalog:anime:텍스놀라이즈:2003",
+    "oldReason": "화면과 지면의 질감 · 〈기생수: 더 그레이〉: 실사 피부의 질감에 기생 생물의 디지털 표면을 결합. 〈텍스놀라이즈〉: 낡고 부식된 도시 표면을 강조하는 배경 미술.",
+    "priority": [
+      "K-fresh-partial"
+    ],
+    "state": "replaced",
+    "actualTarget": "FILM|1966|퍼소나",
+    "actualTargetId": "tmdb:movie:797",
+    "oldIndependent": [
+      {
+        "id": "89311db344a127f9b6348a0e",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "덱스터는 2024년 시리즈의 당겨진 오른쪽 얼굴과 커진 어두운 눈을 구체적으로 설명한다. 매드하우스의 2003년 작품 페이지 이미지는 NO IMAGE이며 낡은 거리의 녹이나 표면을 다룬 배경 원화를 보여 주지 않는다. 피부 합성과 배경 부식 사이에 단순한 질감 외 공통 시각 조작도 제시되지 않았다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "8c36498dfb7a9329a5113207",
+        "verdict": "strict",
+        "target": "FILM|1966|퍼소나",
+        "admitted": true,
+        "identityRepaired": false
+      }
+    ],
+    "acceptedProposal": {
+      "id": "8c36498dfb7a9329a5113207",
+      "bridge": "한 얼굴에 둘을 남기는 방법. 수인은 한 배우의 오른쪽 피부만 변형하고, 퍼소나는 서로 다른 배우의 반쪽 얼굴을 맞댄다.",
+      "visualA": {
+        "text": "수인의 왼쪽 얼굴은 그대로 두고 오른쪽 피부만 당겨 한 얼굴에 숙주와 하이디가 함께 보이게 했다. 하이디 쪽 눈은 더 크고 어둡다.",
+        "url": "https://dexterstudios.com/netflix-releases-its-latest-original-series-parasyte-the-grey-dexter-studios-uses-its-own-tech-to-debut-a-new-masterpiece-sci-fi-creature/",
+        "label": "덱스터스튜디오 VFX 제작진",
+        "anchor": "수인의 얼굴에서 하이디를 구현한 VFX 설명"
+      },
+      "visualB": {
+        "text": "클로즈업의 왼쪽과 오른쪽에 울만과 안데르손의 얼굴을 반씩 맞붙여 한 사람처럼 보이는 얼굴을 만든다.",
+        "url": "https://www.ingmarbergman.se/en/production/persona",
+        "label": "잉마르 베리만 재단",
+        "anchor": "Cinematography / 울만과 안데르손의 얼굴 절반"
+      },
+      "identityRepaired": false,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 598,
+    "originalKRow": null,
+    "source": "TV|2024|기생수: 더 그레이",
+    "sourceId": "tmdb:tv:208825",
+    "oldTarget": "FILM|2015|하이-라이즈",
+    "oldTargetId": "tmdb:movie:254302",
+    "oldReason": "화면과 지면의 질감 · 〈기생수: 더 그레이〉: 실사 피부의 질감에 기생 생물의 디지털 표면을 결합. 〈하이-라이즈〉: 반듯한 콘크리트와 점차 어질러지는 실내 표면.",
+    "priority": [
+      "K-fresh-fail"
+    ],
+    "state": "replaced",
+    "actualTarget": "FILM|2006|판의 미로",
+    "actualTargetId": "tmdb:movie:1417",
+    "oldIndependent": [
+      {
+        "id": "bfbab3e1117ae5bf4c8fec24",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "덱스터의 피부 변형과 로리 로즈의 콘크리트 지지대·같은 세트를 다시 꾸민 설명은 실재한다. 단정한 공간이 장면마다 더 어지러워지는 정확한 표면 변화는 인터뷰에서 입증되지 않고, 그것과 인물의 VFX 합성 사이의 조형적 관계도 ‘질감’ 이상으로 명시되지 않았다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "c89435779e6b25efa2d05e3f",
+        "verdict": "strict",
+        "target": "FILM|2006|판의 미로",
+        "admitted": true,
+        "identityRepaired": false
+      }
+    ],
+    "acceptedProposal": {
+      "id": "c89435779e6b25efa2d05e3f",
+      "bridge": "괴물의 시선이 어디서 오는지를 바꾼다. 하이디는 유독 커진 눈으로 수인과 시선을 나누고, 페일 맨은 눈 없는 얼굴 앞으로 손을 들어 시선을 만든다.",
+      "visualA": {
+        "text": "수인의 왼쪽 얼굴은 그대로 두고 오른쪽 피부만 당겨 한 얼굴에 숙주와 하이디가 함께 보이게 했다. 하이디 쪽 눈은 더 크고 어둡다.",
+        "url": "https://dexterstudios.com/netflix-releases-its-latest-original-series-parasyte-the-grey-dexter-studios-uses-its-own-tech-to-debut-a-new-masterpiece-sci-fi-creature/",
+        "label": "덱스터스튜디오 VFX 제작진",
+        "anchor": "수인의 얼굴에서 하이디를 구현한 VFX 설명"
+      },
+      "visualB": {
+        "text": "페일 맨은 얼굴에 눈이 없고 손바닥에 눈이 있다. 더그 존스는 괴물 얼굴의 콧구멍을 통해 앞을 보며 연기했다.",
+        "url": "https://www.chud.com/8772/interview-doug-jones-pans-labyrinth/",
+        "label": "페일 맨 역 더그 존스 인터뷰",
+        "anchor": "손의 눈과 얼굴 보철에서 배우가 앞을 보는 위치"
+      },
+      "identityRepaired": false,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 629,
+    "originalKRow": 655,
+    "source": "ANIME|2011|Persona 4 the Animation",
+    "sourceId": "anilist:10588",
+    "oldTarget": "FILM|2001|멀홀랜드 드라이브",
+    "oldTargetId": "catalog:film:멀홀랜드드라이브:2001",
+    "oldReason": "색의 대비 · 〈Persona 4 the Animation〉: 선명한 노랑과 검정의 전환 화면. 〈멀홀랜드 드라이브〉: 파란 상자와 붉은 무대 커튼의 반복.",
+    "priority": [
+      "K-unresolved"
+    ],
+    "state": "legacy-unresolved",
+    "actualTarget": "FILM|2001|멀홀랜드 드라이브",
+    "actualTargetId": "catalog:film:멀홀랜드드라이브:2001",
+    "oldIndependent": [
+      {
+        "id": "961b7b6b217bc65e13a0dcbb",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "공식 사이트로 2011 TV판과 후속작은 구분되나 노랑·검정 전환 화면 시퀀스를 특정하지 않는다. 멀홀랜드 드라이브 미술진은 무대의 붉은 천을 설명하지만 양쪽에서 어떤 컷 전환/색 대립을 반복하는지는 따라가 볼 근거가 없다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "f55a297125bc998ac7c27d2f",
+        "verdict": "contradiction",
+        "target": "FILM|2019|기생충",
+        "rejected": "independent strict not achieved"
+      }
+    ],
+    "acceptedProposal": null,
+    "reason": null
+  },
+  {
+    "row": 630,
+    "originalKRow": null,
+    "source": "ANIME|2011|Persona 4 the Animation",
+    "sourceId": "anilist:10588",
+    "oldTarget": "BOOK|1967|백년의 고독",
+    "oldTargetId": "catalog:book:백년의고독:series",
+    "oldReason": "색의 대비 · 〈Persona 4 the Animation〉: 선명한 노랑과 검정의 전환 화면. 〈백년의 고독〉: 공중을 가득 채우는 노란 꽃의 문장 이미지.",
+    "priority": [
+      "prose-cluster"
+    ],
+    "state": "held",
+    "actualTarget": null,
+    "actualTargetId": null,
+    "oldIndependent": [
+      {
+        "id": "947c08e1b72115e3bcbbc661",
+        "verdict": "fail",
+        "nonVisual": true,
+        "reason": "백년의 고독의 노란 꽃비는 장례 전후 서술 문장에서 떨어지는 꽃이다. 국립도서관의 초판 표지 설명은 배 아래 주황색 꽃 세 송이로, 노란 꽃비 그림이 아니다. 애니 전환 화면의 팔레트와 문장 속 색명을 비교한 것이므로 VISUAL에서 제외해야 한다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "0643e17f32c26e79bc7ba27e",
+        "verdict": "contradiction",
+        "target": "FILM|2019|작은 아씨들",
+        "rejected": "independent strict not achieved"
+      }
+    ],
+    "acceptedProposal": null,
+    "reason": "해당 연결의 시각 기법 근거가 확인되지 않았습니다. 다른 연결 방식도 살펴보세요."
+  },
+  {
+    "row": 827,
+    "originalKRow": null,
+    "source": "BOOK|1878|안나 카레니나",
+    "sourceId": "catalog:undefined",
+    "oldTarget": "MANGA|2003|데스노트",
+    "oldTargetId": "catalog:manga:데스노트:series",
+    "oldReason": "편집과 움직임의 박자 · 〈안나 카레니나〉: 무도회와 기차역의 작은 동작을 여러 감각 묘사로 늘리는 서술. 〈데스노트〉: 필기하는 손과 관찰하는 눈을 작은 연속 컷으로 분절.",
+    "priority": [
+      "K-fresh-fail"
+    ],
+    "state": "held",
+    "actualTarget": null,
+    "actualTargetId": null,
+    "oldIndependent": [
+      {
+        "id": "0db6fed0bc648a937c7cc549",
+        "verdict": "fail",
+        "nonVisual": true,
+        "reason": "안나가 전보를 읽고 반응하는 것은 산문이지 손과 눈을 나눈 그림 칸이 아니다. VIZ 목차는 원작 만화의 존재를 보여 주지만 주장된 손/눈 연속 칸을 지정하지 않아 양면 작화 비교가 아니다."
+      }
+    ],
+    "candidateIndependent": [],
+    "acceptedProposal": null,
+    "reason": "해당 연결의 시각 기법 근거가 확인되지 않았습니다. 다른 연결 방식도 살펴보세요."
+  },
+  {
+    "row": 828,
+    "originalKRow": null,
+    "source": "BOOK|1878|안나 카레니나",
+    "sourceId": "catalog:undefined",
+    "oldTarget": "ANIME|1998|Serial Experiments Lain",
+    "oldTargetId": "fallback:anime:lain",
+    "oldReason": "편집과 움직임의 박자 · 〈안나 카레니나〉: 무도회와 기차역의 작은 동작을 여러 감각 묘사로 늘리는 서술. 〈Serial Experiments Lain〉: 움직임이 거의 없는 화면에 전자음과 침묵을 길게 남기는 구성.",
+    "priority": [
+      "K-fresh-fail"
+    ],
+    "state": "held",
+    "actualTarget": null,
+    "actualTargetId": null,
+    "oldIndependent": [
+      {
+        "id": "71fc3c22a4cb9f61e232eb48",
+        "verdict": "fail",
+        "nonVisual": true,
+        "reason": "톨스토이 원문은 안나가 전보를 읽고 이동하며 생각하는 시간을 문장으로 늘인다. Lain의 움직임이 적은 쇼트/소리 지속과 일치하는 물리적 편집 기법이 아니며, 제시한 배급사 목록도 특정 쇼트의 길이를 보여 주지 않는다."
+      }
+    ],
+    "candidateIndependent": [],
+    "acceptedProposal": null,
+    "reason": "해당 연결의 시각 기법 근거가 확인되지 않았습니다. 다른 연결 방식도 살펴보세요."
+  },
+  {
+    "row": 830,
+    "originalKRow": null,
+    "source": "FILM|2013|어바웃 타임",
+    "sourceId": "tmdb:movie:122906",
+    "oldTarget": "MANGA|1999|20세기 소년",
+    "oldTargetId": "catalog:manga:20세기소년:series",
+    "oldReason": "장면을 이어 붙이는 시간 · 〈어바웃 타임〉: 동일한 날짜의 장면을 세부를 바꿔서 반복 제시. 〈20세기 소년〉: 유년기의 장면과 성인기의 장면을 교차 배열.",
+    "priority": [
+      "K-fresh-partial"
+    ],
+    "state": "legacy-unresolved",
+    "actualTarget": "MANGA|1999|20세기 소년",
+    "actualTargetId": "catalog:manga:20세기소년:series",
+    "oldIndependent": [
+      {
+        "id": "919e2482ba728f6e35298e88",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "커티스 각본의 두 번째 회의에서 시선이 달라지는 반복은 구체적이다. VIZ는 1969년 표식의 1997년 재등장만 확인한다. 만화의 어느 인접 컷·쪽이 두 시대를 어떻게 교차하는지 연결되지 않는다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "5ea385b48007d7970e4a3852",
+        "verdict": "partial",
+        "target": "FILM|2000|메멘토",
+        "rejected": "independent strict not achieved"
+      }
+    ],
+    "acceptedProposal": null,
+    "reason": null
+  },
+  {
+    "row": 831,
+    "originalKRow": null,
+    "source": "FILM|2013|어바웃 타임",
+    "sourceId": "tmdb:movie:122906",
+    "oldTarget": "ANIME|1997|퍼펙트 블루",
+    "oldTargetId": "fallback:anime:perfect-blue",
+    "oldReason": "장면을 이어 붙이는 시간 · 〈어바웃 타임〉: 동일한 날짜의 장면을 세부를 바꿔서 반복 제시. 〈퍼펙트 블루〉: 꿈의 장면에서 촬영 중인 장면으로 경계 없이 넘어가는 컷.",
+    "priority": [
+      "K-fresh-partial"
+    ],
+    "state": "legacy-unresolved",
+    "actualTarget": "ANIME|1997|퍼펙트 블루",
+    "actualTargetId": "fallback:anime:perfect-blue",
+    "oldIndependent": [
+      {
+        "id": "331f5e5ad57dd0570894d424",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "커티스의 하루 반복과 콘 감독이 꿈·현실 전환의 시각 신호를 생략한 설명은 확인된다. 그러나 이 인터뷰는 특정 꿈에서 촬영 중인 세트로 넘어간다는 그 접점을 지목하지 않고, 반복 편집과 동작에 따른 전환의 공통점도 설명되지 않았다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "c0be680dc4da2203b277be0f",
+        "verdict": "partial",
+        "target": "FILM|2019|작은 아씨들",
+        "rejected": "independent strict not achieved"
+      }
+    ],
+    "acceptedProposal": null,
+    "reason": null
+  },
+  {
+    "row": 30,
+    "originalKRow": null,
+    "source": "BOOK|1948|설국",
+    "sourceId": "googlebooks:FG98DwAAQBAJ",
+    "oldTarget": "FILM|2019|기생충",
+    "oldTargetId": "fallback:film:parasite",
+    "oldReason": "프레임 안의 배치 · 〈설국〉: 열차 차창의 반사와 바깥 풍경을 하나의 문장 이미지에 겹침. 〈기생충〉: 창문 너머의 정원과 반지하 도로를 각기 액자처럼 배치.",
+    "priority": [
+      "additional-unverified-first-card"
+    ],
+    "state": "held",
+    "actualTarget": null,
+    "actualTargetId": null,
+    "oldIndependent": [
+      {
+        "id": "82487db9cdffcfa1f8073a3a",
+        "verdict": "fail",
+        "nonVisual": true,
+        "reason": "1948년 결정판과 연결된 2018년 번역판은 구분된다. 발췌 본문의 차창 이중상은 실제로 문장에 묘사된 것이지 종이에 겹쳐 인쇄한 도판이 아니다. 봉준호 영화의 두 창과 비교하는 현재 문구는 문학적 비유다."
+      }
+    ],
+    "candidateIndependent": [],
+    "acceptedProposal": null,
+    "reason": "해당 연결의 시각 기법 근거가 확인되지 않았습니다. 다른 연결 방식도 살펴보세요."
+  },
+  {
+    "row": 32,
+    "originalKRow": null,
+    "source": "BOOK|1989|남아 있는 나날",
+    "sourceId": "openlibrary:/works/OL59048W",
+    "oldTarget": "BOOK|1925|위대한 개츠비",
+    "oldTargetId": "catalog:book:위대한개츠비:series",
+    "oldReason": "공간을 나누는 방식 · 〈남아 있는 나날〉: 손님이 머무는 방과 집사가 이동하는 저택의 업무 공간을 구분해 묘사. 〈위대한 개츠비〉: 만 건너 부두 끝의 초록 불빛과 이를 바라보는 인물의 거리 묘사.",
+    "priority": [
+      "additional-unverified-first-card"
+    ],
+    "state": "held",
+    "actualTarget": null,
+    "actualTargetId": null,
+    "oldIndependent": [
+      {
+        "id": "ecc44050335c99e9f67b5d7a",
+        "verdict": "fail",
+        "nonVisual": true,
+        "reason": "부커상은 집사의 시각에서 풀어낸 1989년 소설을, 개츠비 원문 1장은 닉이 물 건너 작은 초록빛을 본 서술을 확인시킨다. 둘 다 산문으로 만든 거리와 동선이며 실제 그림이나 쪽 배치가 아니다."
+      }
+    ],
+    "candidateIndependent": [],
+    "acceptedProposal": null,
+    "reason": "해당 연결의 시각 기법 근거가 확인되지 않았습니다. 다른 연결 방식도 살펴보세요."
+  },
+  {
+    "row": 35,
+    "originalKRow": null,
+    "source": "BOOK|2017|파친코",
+    "sourceId": "openlibrary:/works/OL17762217W",
+    "oldTarget": "BOOK|1967|백년의 고독",
+    "oldTargetId": "catalog:book:백년의고독:series",
+    "oldReason": "공간을 나누는 방식 · 〈파친코〉: 영도의 좁은 하숙집과 어시장의 통로를 오가는 일상 동선 묘사. 〈백년의 고독〉: 맑은 강과 희고 큰 돌이 놓인 마콘도 초입의 공간 묘사.",
+    "priority": [
+      "prose-cluster"
+    ],
+    "state": "replaced",
+    "actualTarget": "FILM|1958|현기증",
+    "actualTargetId": "tmdb:movie:426",
+    "oldIndependent": [
+      {
+        "id": "96caf3c23d971b2eefbad0b8",
+        "verdict": "fail",
+        "nonVisual": true,
+        "reason": "영도 하숙집의 좁은 방과 시장은 이민진의 1장 본문에 서술된 공간이다. 마콘도의 맑은 강과 흰 돌도 마르케스의 첫 문단에서 서술한 공간으로 확인된다. 두 초판의 화면·표지·판면이 아니라 두 이야기의 배경 묘사다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "1e7572e65c80f46f23462b4d",
+        "verdict": "strict",
+        "target": "FILM|1958|현기증",
+        "admitted": true,
+        "identityRepaired": false
+      }
+    ],
+    "acceptedProposal": {
+      "id": "1e7572e65c80f46f23462b4d",
+      "bridge": "두 표지 그래픽의 한가운데를 먼저 짚어 보자. 파친코의 핀은 나비를 둘러싸 과녁을 만들고, 현기증 포스터의 선은 떨어지는 사람 쪽으로 눈을 끌고 간다. 소설 속 사건과 영화 촬영을 견주는 것이 아니다.",
+      "visualA": {
+        "text": "2017 미국판 앞표지에서 서명은 위쪽의 빈 여백에 놓인다. 아래로 내려오면 파친코 기계 핀과 둥근 부품들이 한가운데 나비를 에워싼다. 본문 삽화가 아닌 표지다.",
+        "url": "https://www.nationalbook.org/wp-content/uploads/2018/01/fic-lee-pachinko.jpg",
+        "label": "미국도서재단 · 2017 미국판 표지 도판",
+        "anchor": "Grand Central Publishing, 2017, 파친코 기계 그림의 나비 중심."
+      },
+      "visualB": {
+        "text": "솔 배스의 1958년 포스터는 글자를 위쪽에 두고, 가운데에 겹겹의 흰 나선과 그 속에 떨어지는 인물 형상을 포갠다.",
+        "url": "https://www.smb.museum/fileadmin/website/Presse/Pressematerial/2023/11/Ausstellungstexte_zu_GROSSES_KINO.pdf#page=83",
+        "label": "베를린 국립박물관 · 오리지널 영화 포스터 전시",
+        "anchor": "GROSSES KINO 전시 안내, Vertigo (1958), Saul Bass."
+      },
+      "identityRepaired": false,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 56,
+    "originalKRow": null,
+    "source": "BOOK|1942|이방인",
+    "sourceId": "catalog:book:이방인:1942",
+    "oldTarget": "ANIME|1998|Serial Experiments Lain",
+    "oldTargetId": "fallback:anime:lain",
+    "oldReason": "빛과 그림자의 배치 · 〈이방인〉: 해변에서 눈부신 햇빛이 눈과 이마에 닿는 감각을 반복 묘사. 〈Serial Experiments Lain〉: 하얗게 날아간 거리와 검붉은 그림자의 대비.",
+    "priority": [
+      "additional-unverified-first-card"
+    ],
+    "state": "held",
+    "actualTarget": null,
+    "actualTargetId": null,
+    "oldIndependent": [
+      {
+        "id": "6f530c34acd252c5ddead9aa",
+        "verdict": "fail",
+        "nonVisual": true,
+        "reason": "카뮈의 해변 발췌는 이마에 닿는 햇빛을 감각과 은유로 전달하는 산문이다. 이는 렌더된 거리의 그림자색/노출이 아니며, Lain 배급 목록은 회차별 특정 그림자 팔레트를 확인하지 않는다."
+      }
+    ],
+    "candidateIndependent": [],
+    "acceptedProposal": null,
+    "reason": "해당 연결의 시각 기법 근거가 확인되지 않았습니다. 다른 연결 방식도 살펴보세요."
+  },
+  {
+    "row": 183,
+    "originalKRow": 201,
+    "source": "ANIME|2002|하이바네 연맹",
+    "sourceId": "catalog:anime:하이바네연맹:2002",
+    "oldTarget": "ANIME|1997|모노노케 히메",
+    "oldTargetId": "anilist:164",
+    "oldReason": "색의 대비 · 〈하이바네 연맹〉: 세피아에 가까운 차분한 도시 색조. 〈모노노케 히메〉: 숲의 녹색과 제철 마을의 주황색 불빛을 구분.",
+    "priority": [
+      "K-unresolved"
+    ],
+    "state": "replaced",
+    "actualTarget": "ANIME|2017|보석의 나라",
+    "actualTargetId": "anilist:98707",
+    "oldIndependent": [
+      {
+        "id": "73bccb99eb902c080bf805fe",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "지브리 1997판 스틸에서 청록 숲은 확인된다. 라카 공식 소개는 도시 전체가 세피아라는 근거가 아니며, 제시한 모노노케 도판에도 제철 마을의 주황 불빛과 그 분할 규칙은 없다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "4fcc4037b126576504dea9e6",
+        "verdict": "strict",
+        "target": "ANIME|2017|보석의 나라",
+        "admitted": true,
+        "identityRepaired": true
+      }
+    ],
+    "acceptedProposal": {
+      "id": "4fcc4037b126576504dea9e6",
+      "bridge": "둘 다 머리만 봐도 보통 사람과 다른 몸이라는 걸 알 수 있다. 라카는 광륜에 끌린 머리끝의 모양으로, 포스는 머릿속에서 꺾이는 빛으로 보여 준다.",
+      "visualA": {
+        "text": "라카의 머리끝은 머리 위에 뜬 광륜 쪽으로 들려 있다. 따로 떨어진 두 윤곽이 서로 당기는 것처럼 읽힌다.",
+        "url": "https://www.nbcuni.co.jp/rondorobe/anime/haibane/about/rakka.html",
+        "label": "NBCUniversal Japan · 라카 원 캐릭터 설정",
+        "anchor": "라카 소개 첫 문장 光輪に引かれるように髪がハネている."
+      },
+      "visualB": {
+        "text": "포스의 머리 모델 안에 굴절·반사용 모델을 넣었다. 머리털이 부드럽게 흘러 보이지 않고 안쪽부터 빛나는 단단한 보석처럼 보인다.",
+        "url": "https://cgworld.jp/feature/201710-cgw231T2-houseki-3.html",
+        "label": "오렌지 제작진 · CGWORLD 제작 도해",
+        "anchor": "フォス, 宝石の髪の表現, 가장자리·내부 모델의 반사/굴절 시각화."
+      },
+      "identityRepaired": true,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 227,
+    "originalKRow": null,
+    "source": "ANIME|1984|바람계곡의 나우시카",
+    "sourceId": "catalog:anime:바람계곡의나우시카:1984",
+    "oldTarget": "BOOK|1953|유년기의 끝",
+    "oldTargetId": "fallback:book:childhoods-end",
+    "oldReason": "함께 볼 지점 · 작은 인물과 큰 공간의 크기 대비\n〈바람계곡의 나우시카〉 거대한 곤충의 붉은 눈과 옆의 작은 나우시카를 한 화면에 겹쳐 생명체의 압도적인 크기를 보여 준다.\n〈유년기의 끝〉 첫 장은 우주 발사를 준비하는 라인홀트의 시점에서 냉전기의 경쟁을 먼저 서술한 뒤, 밤하늘을 뒤덮는 낯선 우주선으로 그 경쟁의 규모를 뒤집는다.",
+    "priority": [
+      "prose-cluster"
+    ],
+    "state": "replaced",
+    "actualTarget": "FILM|2014|인터스텔라",
+    "actualTargetId": "catalog:film:인터스텔라:2014",
+    "oldIndependent": [
+      {
+        "id": "e4aaea2f0f8337d6473e1a37",
+        "verdict": "fail",
+        "nonVisual": true,
+        "reason": "나우시카009의 거대한 붉은 눈과 작은 인물·메베는 실제 도판이다. 클라크 쪽 규모 역전은 1953년 소설의 서술 변화라 두 작품의 시각 기법 대조가 아니다. 제시한 Ho 삽화판은 Texas A&M 표제 서지상 2019년이며 원작 장면 구도의 증거가 아니다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "52251cfdab26d6fdc0b7992e",
+        "verdict": "strict",
+        "target": "FILM|2014|인터스텔라",
+        "admitted": true,
+        "identityRepaired": false
+      },
+      {
+        "id": "e12d2182e23eef697f86994f",
+        "verdict": "contradiction",
+        "target": "FILM|2014|인터스텔라",
+        "rejected": "independent strict not achieved"
+      }
+    ],
+    "acceptedProposal": {
+      "id": "52251cfdab26d6fdc0b7992e",
+      "bridge": "거대한 몸 전체 대신 그 표면의 작은 기준으로 크기를 느낀다. 오무는 화면 위에서 잘리지만 앞의 메베는 온전히 보이고, 밀러 행성 파도는 꼭대기의 말림과 부서지는 물결이 거대한 수면에 비해 아주 작아 움직이는 산처럼 읽힌다.",
+      "visualA": {
+        "text": "화면 위쪽에서 오무의 거대한 몸은 잘리지만 그 앞의 작은 흰 메베의 날개와 아래쪽 탈것은 화면 안에 온전히 잡힌다.",
+        "url": "https://www.ghibli.jp/gallery/nausicaa009.jpg",
+        "label": "지브리 공식 장면사진",
+        "anchor": "009 / 오무 앞 메베와 지면의 두 탈것"
+      },
+      "visualB": {
+        "text": "밀러 행성 파도는 보통 물결이라면 눈에 띌 꼭대기의 말림과 부서지는 물결을 거대한 수면에 비해 아주 작게 처리해 움직이는 산처럼 읽히게 했다.",
+        "url": "https://www.fxguide.com/fxfeatured/interstellar-inside-the-black-art/",
+        "label": "VFX 책임자 폴 프랭클린 인터뷰",
+        "anchor": "물 행성을 만드는 대목 / 쇄파와 꼭대기의 말림 크기"
+      },
+      "identityRepaired": false,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 231,
+    "originalKRow": 249,
+    "source": "MANGA|2001|강철의 연금술사",
+    "sourceId": "anilist:30025",
+    "oldTarget": "ANIME|2014|기생수",
+    "oldTargetId": "tmdb:tv:61459",
+    "oldReason": "선과 형태의 움직임 · 〈강철의 연금술사〉: 기하학적인 연성진과 둥글고 단순한 인물 외곽선. 〈기생수〉: 인체 윤곽이 늘어나고 갈라지는 형상 변화.",
+    "priority": [
+      "K-unresolved"
+    ],
+    "state": "replaced",
+    "actualTarget": "ANIME|1984|바람계곡의 나우시카",
+    "actualTargetId": "catalog:anime:바람계곡의나우시카:1984",
+    "oldIndependent": [
+      {
+        "id": "4b04400e4c545ebf3c912c54",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "원작 1화 컬러 면의 연성진은 원·삼각형의 조합이지만 에드와 알의 머리·턱·갑옷은 오히려 각진 선이 많다. 미기의 설정화는 두 눈줄기와 입을 보여줄 뿐 변화의 전후는 아니다. 정적인 문양과 신체 변형을 같은 선의 작동이라고 할 근거가 약하다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "3101afe4148b72c17d822035",
+        "verdict": "strict",
+        "target": "ANIME|1984|바람계곡의 나우시카",
+        "admitted": true,
+        "identityRepaired": false
+      },
+      {
+        "id": "59857e8f6a09f927b40acea5",
+        "verdict": "contradiction",
+        "target": "ANIME|1984|바람계곡의 나우시카",
+        "rejected": "independent strict not achieved"
+      }
+    ],
+    "acceptedProposal": {
+      "id": "3101afe4148b72c17d822035",
+      "bridge": "두 장면 모두 작은 윤곽을 큰 윤곽 앞에 겹쳐 덩치를 읽게 한다. 갑옷 앞에는 웅크린 에드워드가, 왕충 얼굴 앞에는 흰 메베와 그 위의 작은 인물이 크기의 눈금이다.",
+      "visualA": {
+        "text": "원작 제1화 컬러 면에서 웅크린 에드워드 바로 뒤로 갑옷 알폰스의 큰 머리와 어깨를 겹친다. 나란히 세워 키를 재지 않아도 두 형제의 몸집 차이가 읽힌다.",
+        "url": "https://magazine.jp.square-enix.com/gangan/tcym/hagaren_01/img/002.jpg",
+        "label": "스퀘어에닉스 · 아라카와 원작 1화",
+        "anchor": "二人の錬金術師 공개 뷰어 두 번째 펼침: 오른쪽 앞 에드, 뒤 큰 갑옷."
+      },
+      "visualB": {
+        "text": "거대한 왕충의 앞머리와 눈 무리가 화면을 거의 덮고, 중앙 흰 메베 위의 작은 인물이 왕충의 얼굴 앞으로 겹친다. 겹친 윤곽으로 크기를 잰다.",
+        "url": "https://www.ghibli.jp/gallery/nausicaa009.jpg",
+        "label": "스튜디오 지브리 · 1984 작품 제공 스틸",
+        "anchor": "nausicaa009: 왕충의 눈 앞에 중앙 흰 메베와 작은 인물"
+      },
+      "identityRepaired": false,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 239,
+    "originalKRow": 257,
+    "source": "MANGA|1982|바람계곡의 나우시카",
+    "sourceId": "anilist:30651",
+    "oldTarget": "MANGA|1989|베르세르크",
+    "oldTargetId": "catalog:manga:베르세르크:series",
+    "oldReason": "인물과 배경의 크기 차이 · 〈바람계곡의 나우시카〉: 거대한 생물의 몸과 작은 인물이 한 그림에 놓이는 대비. 〈베르세르크〉: 거대한 건물과 형상을 펼침면에 배치.",
+    "priority": [
+      "K-unresolved"
+    ],
+    "state": "replaced",
+    "actualTarget": "MANGA|1982|아키라",
+    "actualTargetId": "anilist:30664",
+    "oldIndependent": [
+      {
+        "id": "497ea45f12c01d3be97c0761",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "도쿠마쇼텐 1권의 인물·커다란 곤충 부분은 보이지만, 미우라 단행본의 어느 양면에 거대 건물을 걸쳐 놓았는지 제시되지 않는다. 작은 컷/질감에 대한 별도 자료로 해당 펼침면을 입증할 수 없다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "ecaf61d4bec361c43e155f9e",
+        "verdict": "strict",
+        "target": "MANGA|1982|아키라",
+        "admitted": true,
+        "identityRepaired": false
+      },
+      {
+        "id": "e97df3657fbb3bf939af63ec",
+        "verdict": "contradiction",
+        "target": "MANGA|1982|아키라",
+        "rejected": "independent strict not achieved"
+      }
+    ],
+    "acceptedProposal": {
+      "id": "ecaf61d4bec361c43e155f9e",
+      "bridge": "두 일본판 1권 표지에서 밝은 물체와 인물 윤곽을 비스듬히 겹쳐 깊이를 만든다. 나우시카는 중앙의 푸른 몸을 크게 펼치고 흰 전경 물체를 테두리에서 자르며, 아키라는 쓰러진 흰 오토바이가 가운데를 가로지르며 뒤 인물을 일부 가린다.",
+      "visualA": {
+        "url": "https://hondana-image.s3.amazonaws.com/book/image/504000/674ee268-8b23-49d2-859d-1422000e1383.jpg",
+        "source": "https://hondana-image.s3.amazonaws.com/book/image/504000/674ee268-8b23-49d2-859d-1422000e1383.jpg",
+        "text": "도쿠마쇼텐 일본 1권 표지의 안쪽 그림에서 푸른 인물은 중앙을 크게 가로지르고 팔과 다리는 오른쪽 가장자리까지 뻗는다. 아래의 흰 전경 물체와 눈의 바깥 윤곽은 그림 테두리에서 잘린다.",
+        "claim": "도쿠마쇼텐 일본 1권 표지의 안쪽 그림에서 푸른 인물은 중앙을 크게 가로지르고 팔과 다리는 오른쪽 가장자리까지 뻗는다. 아래의 흰 전경 물체와 눈의 바깥 윤곽은 그림 테두리에서 잘린다.",
+        "label": "도쿠마쇼텐 일본 단행본 1권 표지",
+        "anchor": "일본 1권 표지 안쪽 그림, 푸른 인물과 프레임에 잘린 흰 전경 물체"
+      },
+      "visualB": {
+        "url": "https://dvs-cover.kodansha.co.jp/0000002123/Tuc9H6JLFgNHJErkhsELlNz6KV3qYG2Nthv7jyaY.jpg",
+        "source": "https://dvs-cover.kodansha.co.jp/0000002123/Tuc9H6JLFgNHJErkhsELlNz6KV3qYG2Nthv7jyaY.jpg",
+        "text": "고단샤 일본 1권 표지는 흰 오토바이를 붉은 바닥 위로 비스듬히 눕힌다. 기체 앞의 둥근 붉은 부분과 큰 차체가 가운데를 차지하고, 그 실루엣이 뒤 인물의 몸 일부를 가린다.",
+        "claim": "고단샤 일본 1권 표지는 흰 오토바이를 붉은 바닥 위로 비스듬히 눕힌다. 기체 앞의 둥근 붉은 부분과 큰 차체가 가운데를 차지하고, 그 실루엣이 뒤 인물의 몸 일부를 가린다.",
+        "label": "고단샤 AKIRA 일본 단행본 1권 표지",
+        "anchor": "ISBN 9784061037113 · 표지 중앙의 기울어진 오토바이와 인물"
+      },
+      "identityRepaired": false,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 332,
+    "originalKRow": 354,
+    "source": "MANGA|2020|장송의 프리렌",
+    "sourceId": "catalog:undefined",
+    "oldTarget": "MANGA|1999|20세기 소년",
+    "oldTargetId": "catalog:manga:20세기소년:series",
+    "oldReason": "장면을 이어 붙이는 시간 · 〈장송의 프리렌〉: 현재의 장면에 과거의 소소한 일화가 짧게 삽입. 〈20세기 소년〉: 유년기의 장면과 성인기의 장면을 교차 배열.",
+    "priority": [
+      "K-unresolved"
+    ],
+    "state": "replaced",
+    "actualTarget": "FILM|2000|메멘토",
+    "actualTargetId": "tmdb:movie:77",
+    "oldIndependent": [
+      {
+        "id": "d3566aad3511a994f0cce0c7",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "우라사와 원작 연구는 여러 차례의 유년기 플래시백과 예언서의 그림 사용을 확인한다. 프리렌 3화 공식 페이지는 작가·연재일·설정만 텍스트로 노출한다. 회상 진입 컷·종료 컷이나 양쪽 지면을 잇는 시각 장치가 확인되지 않는다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "847c6398cc14e2a4e9000f41",
+        "verdict": "strict",
+        "target": "FILM|2000|메멘토",
+        "admitted": true,
+        "identityRepaired": true
+      }
+    ],
+    "acceptedProposal": {
+      "id": "847c6398cc14e2a4e9000f41",
+      "bridge": "끝에서 처음 본 그림을 다시 읽게 하는 장치다. 프리렌은 표제 그림과 같은 회의 끝을 호응시키고, 메멘토는 서로 이웃한 시퀀스의 시작과 끝에 한 사건을 겹친다.",
+      "visualA": {
+        "url": "https://dime.jp/genre/2065524/",
+        "label": "작화 아베 츠카사 인터뷰·연재 지면",
+        "anchor": "제17화 표제화 / 단행본 2권 176쪽",
+        "text": "아베는 17화의 마지막 페이지와 연결되도록 그 회의 첫 그림을 설계했다. 첫 그림부터 끝 페이지의 인상을 먼저 보게 한다."
+      },
+      "visualB": {
+        "url": "https://creativescreenwriting.com/remembering-where-it-all-began-christopher-nolan-on-memento/",
+        "label": "크리스토퍼 놀런 감독 인터뷰",
+        "anchor": "repeat footage / beginning- and end-of-scene overlaps",
+        "text": "역순 장면들의 이음매에서 앞서 본 행동을 겹쳐 보여준다. 놀런은 같은 상황이라도 장면을 시작할 때와 끝낼 때 문맥이 달라 표현을 조금씩 바꾸려 했다고 설명한다."
+      },
+      "identityRepaired": true,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 393,
+    "originalKRow": 416,
+    "source": "ANIME|1998|마스터 키튼",
+    "sourceId": "tmdb:tv:34674",
+    "oldTarget": "ANIME|2023|플루토",
+    "oldTargetId": "catalog:anime:플루토:2023",
+    "oldReason": "프레임 안의 배치 · 〈마스터 키튼〉: 사물 단서의 근접 그림과 인물 반응을 교차 제시. 〈플루토〉: 근접한 기계 부품과 인물 얼굴을 맞붙이는 화면.",
+    "priority": [
+      "K-unresolved"
+    ],
+    "state": "replaced",
+    "actualTarget": "FILM|1982|블레이드 러너",
+    "actualTargetId": "tmdb:movie:78",
+    "oldIndependent": [
+      {
+        "id": "25bd161cb2a99f1603b74088",
+        "verdict": "unverified",
+        "nonVisual": false,
+        "reason": "키튼 실물 셀에는 단서와 사람이 함께 있지만 반응 컷과의 교차를 입증하는 연속 도판은 아니다. 플루토 우라사와 인터뷰도 미래 공간과 CG 인상을 논할 뿐 부품과 얼굴의 특정 접합을 보여주지 않는다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "1be2902111210598a163fb0a",
+        "verdict": "strict",
+        "target": "FILM|1982|블레이드 러너",
+        "admitted": true,
+        "identityRepaired": false
+      }
+    ],
+    "acceptedProposal": {
+      "id": "1be2902111210598a163fb0a",
+      "bridge": "방을 다시 보자 단서가 생긴다. 찰리의 기억은 인물 옆에 그려 둔 작은 물건에 시선을 붙이고, 데커드의 기계는 사진 속 시점을 움직여 거울에 숨은 사람을 찾는다.",
+      "visualA": {
+        "text": "10화 19분 25초 무렵 찰리의 기억 속 맥베인과 총을 한 셀 안에 가깝게 그렸다. 총의 모양을 알아볼 수 있을 만큼 세밀해, 이미 본 방이 증거로 다시 읽힌다.",
+        "url": "https://comics.ha.com/itm/animation-art/production-cel/master-keaton-charlie-mcbain-production-cel-with-animation-drawing-madhouse-1998-tota/a/342619-92089.s",
+        "label": "Heritage · 10화 실제 촬영용 셀과 원화 도판",
+        "anchor": "Lot #92089. McBain is the suspect, Charlie remembers; 단일 도판으로 연속 리액션 컷을 추정하지 않음."
+      },
+      "visualB": {
+        "text": "데커드가 분석하는 사진은 한 장을 확대해 만든 게 아니다. 촬영 때 삼각대의 위치를 조금씩 옮겨 찍은 사진들을 이어, 처음엔 가려져 있던 침대의 여자를 거울 속에 드러냈다.",
+        "url": "https://media.bladezone.com/contents/fan/submissions/doug/doug6.php",
+        "label": "특수효과 감독 더글러스 트럼불 · 에스퍼 장면 촬영 증언",
+        "anchor": "Esper photograph: foreground Batty, mirror reflection, tripod markers and single exposures."
+      },
+      "identityRepaired": false,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 446,
+    "originalKRow": 470,
+    "source": "MANGA|2021|블루 자이언트 슈프림",
+    "sourceId": "googlebooks:1TwpEAAAQBAJ",
+    "oldTarget": "FILM|2000|화양연화",
+    "oldTargetId": "fallback:film:in-the-mood",
+    "oldReason": "프레임 안의 배치 · 〈블루 자이언트 슈프림〉: 연주자의 몸과 관악기를 넓은 칸에 배치. 〈화양연화〉: 문틀과 벽 모서리 뒤에 인물을 가두는 구도.",
+    "priority": [
+      "K-unresolved"
+    ],
+    "state": "replaced",
+    "actualTarget": "ANIME|2001|센과 치히로의 행방불명",
+    "actualTargetId": "anilist:199",
+    "oldIndependent": [
+      {
+        "id": "1c6daa9c3d63ae9aabd7d2a7",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "쇼가쿠칸 링크는 SUPREME 2권이라는 점과 공연이 있다는 점을 확인하지만 특정 넓은 연주자 칸은 확인되지 않았다. 공식 미리읽기의 웹 응답도 장면 없이 뷰어만 연다. 크라이테리언이 보이는 문과 벽에 갇힌 복도 프레임은 뒷받침한다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "f24bb1f864739a0e6fed2ec0",
+        "verdict": "strict",
+        "target": "ANIME|2001|센과 치히로의 행방불명",
+        "admitted": true,
+        "identityRepaired": true
+      },
+      {
+        "id": "f9161c2d961fd2cec0f7c4ab",
+        "verdict": "contradiction",
+        "target": "ANIME|2001|센과 치히로의 행방불명",
+        "rejected": "independent strict not achieved"
+      }
+    ],
+    "acceptedProposal": {
+      "id": "f24bb1f864739a0e6fed2ec0",
+      "bridge": "두 장면 모두 상점가가 인물보다 큰 면적을 차지한다. 다이와 색소폰은 상점 건물 아래 작게 놓이고, 치히로의 세 가족은 처마와 사선으로 열린 길 아래 더욱 작게 묶인다.",
+      "visualA": {
+        "text": "2권 표지에서는 건물과 돌바닥이 넓은 면적을 차지한다. 상점 앞에 선 다이 뒤로 황금색 색소폰 몸통과 벨, 구부러진 관이 보이고 주변에도 작은 사람들이 있다.",
+        "url": "https://www.shogakukan.co.jp/thumbnail/snsbooks/09189585",
+        "label": "쇼가쿠칸 SUPREME 2권 표지",
+        "anchor": "한국어판 2권과 같은 표지 그림 / 상점 앞 다이와 노출된 색소폰, 뒤쪽의 사람들"
+      },
+      "visualB": {
+        "text": "화면 아래의 세 사람은 가게 정면과 처마보다 훨씬 작다. 비스듬히 안쪽으로 꺾이는 빈 길이 가족보다 먼저 눈에 들어온다.",
+        "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+        "label": "지브리 공식 장면사진",
+        "anchor": "003 / 가게가 늘어선 길로 들어온 세 사람"
+      },
+      "identityRepaired": true,
+      "specialSource": true
+    },
+    "reason": null
+  },
+  {
+    "row": 455,
+    "originalKRow": 479,
+    "source": "MANGA|2011|치하야후루",
+    "sourceId": "googlebooks:oMIDqAAACAAJ",
+    "oldTarget": "FILM|2014|위플래쉬",
+    "oldTargetId": "tmdb:movie:244786",
+    "oldReason": "프레임 안의 배치 · 〈치하야후루〉: 카드와 손 끝과 눈을 교차 배치한 근접 그림. 〈위플래쉬〉: 스틱과 심벌과 손을 얼굴만큼 크게 잡는 근접 구도.",
+    "priority": [
+      "K-unresolved"
+    ],
+    "state": "legacy-unresolved",
+    "actualTarget": "FILM|2014|위플래쉬",
+    "actualTargetId": "tmdb:movie:244786",
+    "oldIndependent": [
+      {
+        "id": "435af92dec95c7b1046ff4d2",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "등록본은 학산 한국판 12권(2011)이다. 고단샤 12권 안내는 오미신궁 경기와 수록 회차를 식별하지만 카드·손끝·눈의 교차 클로즈업 지면은 입증하지 않는다. 톰 크로스는 장편의 연주 인서트와 마무리 편집을 확인하나 세 소품이 얼굴과 같은 크기라는 근거는 아니다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "9dfa5e42f2bf409dccce45c6",
+        "verdict": "strict",
+        "target": "FILM|2000|화양연화",
+        "rejected": "fresh review: 새 독립 실제 스틸 교차 확인: 집의 커튼 및 사무실 녹색 블라인드와 벽지 무늬 구별. 양쪽 벽지에 옷이 섞인다는 구체 주장 미입증; 비엄격 후보 제외."
+      },
+      {
+        "id": "81d9005d621fd4b65b846c44",
+        "verdict": "strict",
+        "target": "FILM|2000|화양연화",
+        "rejected": "unresolved exact catalog identity or excluded work"
+      }
+    ],
+    "acceptedProposal": null,
+    "reason": null
+  },
+  {
+    "row": 475,
+    "originalKRow": null,
+    "source": "BOOK|2020|변신·단식 광대",
+    "sourceId": "googlebooks:Bo7VDwAAQBAJ",
+    "oldTarget": "ANIME|2001|센과 치히로의 행방불명",
+    "oldTargetId": "catalog:anime:센과치히로의행방불명:2001",
+    "oldReason": "공간을 나누는 방식 · 〈변신·단식 광대〉: 방 안 인물과 닫힌 문 밖 가족의 위치를 묘사하는 문장. 〈센과 치히로의 행방불명〉: 터널과 다리와 계단을 지나 공간의 층을 이동하는 구성.",
+    "priority": [
+      "additional-unverified-first-card"
+    ],
+    "state": "held",
+    "actualTarget": null,
+    "actualTargetId": null,
+    "oldIndependent": [
+      {
+        "id": "af278c4eee8deb4fe9a7d2d0",
+        "verdict": "fail",
+        "nonVisual": true,
+        "reason": "창비의 카프카 단편선은 소설이다. 닫힌 문을 사이에 둔 가족의 서술을 지브리의 터널·다리와 대응시켰을 뿐, 이 판본의 문·공간 도판이나 실제 작화 기법이 아니다."
+      }
+    ],
+    "candidateIndependent": [],
+    "acceptedProposal": null,
+    "reason": "해당 연결의 시각 기법 근거가 확인되지 않았습니다. 다른 연결 방식도 살펴보세요."
+  },
+  {
+    "row": 535,
+    "originalKRow": 560,
+    "source": "FILM|1943|제인 에어",
+    "sourceId": "tmdb:movie:22744",
+    "oldTarget": "FILM|1982|블레이드 러너",
+    "oldTargetId": "catalog:film:블레이드러너:1982",
+    "oldReason": "빛과 그림자의 배치 · 〈제인 에어〉: 흑백 화면에 깊은 그림자와 촛불 계열의 밝은 점을 대비. 〈블레이드 러너〉: 연기와 빗속을 비추는 역광과 네온 조명.",
+    "priority": [
+      "K-unresolved"
+    ],
+    "state": "replaced",
+    "actualTarget": "FILM|1958|현기증",
+    "actualTargetId": "tmdb:movie:426",
+    "oldIndependent": [
+      {
+        "id": "be2e13e2c368324a783c93d7",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "ASC 촬영감독은 스모크·역광·네온을 직접 설명하지만 AFI 스티븐슨판 자료는 안개 속 기마 등장과 크레디트만 확인한다. 제인의 촛불 점광원 배치와 공통 효과는 확인 불가."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "ca64cce5487a31da4eaaf289",
+        "verdict": "strict",
+        "target": "FILM|1958|현기증",
+        "admitted": true,
+        "identityRepaired": false
+      }
+    ],
+    "acceptedProposal": {
+      "id": "ca64cce5487a31da4eaaf289",
+      "bridge": "모호한 윤곽이 한 사람의 얼굴이 되는 등장이다. 로체스터와 말은 황야의 안개에서 튀어나오고, 주디는 스코티의 기억처럼 녹색 안개 안에 나타났다가 다가오며 선명해진다.",
+      "visualA": {
+        "url": "https://catalog.afi.com/Film/712-JANE-EYRE",
+        "label": "AFI 판본 원장·줄거리와 크레디트",
+        "anchor": "황야에서 첫 만남: rider on horseback rises out of the mist",
+        "text": "제인이 걷던 황야에서 말을 탄 인물이 안개 밖으로 나타난다. 실제 사람의 윤곽이 배경에서 늦게 분리되는 등장이다.",
+        "verifiedClaim": "제인이 걷던 황야에서 말을 탄 인물이 안개 밖으로 나타난다. 실제 사람의 윤곽이 배경에서 늦게 분리되는 등장이다.",
+        "claim": "제인이 걷던 황야에서 말을 탄 인물이 안개 밖으로 나타난다. 실제 사람의 윤곽이 배경에서 늦게 분리되는 등장이다."
+      },
+      "visualB": {
+        "url": "https://www.moma.org/interactives/exhibitions/1999/hitchcock/interview/interview_9.html",
+        "label": "MoMA / 앨프리드 히치콕 인터뷰",
+        "anchor": "Vertigo, Empire Hotel and soft fog lens",
+        "text": "주디가 욕실에서 나올 때 초록 네온과 포그 필터를 겹쳤다. 그녀가 다가와 얼굴이 가까워지면 부드러운 효과를 걷었다."
+      },
+      "identityRepaired": false,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 606,
+    "originalKRow": 631,
+    "source": "ANIME|2009|강철의 연금술사 BROTHERHOOD",
+    "sourceId": "tmdb:tv:31911",
+    "oldTarget": "ANIME|2003|텍스놀라이즈",
+    "oldTargetId": "catalog:anime:텍스놀라이즈:2003",
+    "oldReason": "편집과 움직임의 박자 · 〈강철의 연금술사 BROTHERHOOD〉: 짧게 과장된 인물 개그 그림에서 정교한 움직임으로 전환. 〈텍스놀라이즈〉: 도입부에서 대사를 억제하고 동작과 침묵을 길게 배치.",
+    "priority": [
+      "K-unresolved"
+    ],
+    "state": "replaced",
+    "actualTarget": "ANIME|2006|파프리카",
+    "actualTargetId": "catalog:anime:파프리카:2006",
+    "oldIndependent": [
+      {
+        "id": "0856b8062090cbfd9f7c306a",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "2009년판 장면 자료에 과장된 얼굴과 사실적인 얼굴은 있으나 서로 다른 대목이라 인접한 전환의 근거가 아니다. 텍스놀라이즈 첫 화에 현장음과 이미지가 대사를 대신하는 특징은 있지만, 인용된 반다이 링크는 3화이고 지속시간을 특정하지 않는다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "b132e666ea2ee87eda00d18a",
+        "verdict": "partial",
+        "target": "ANIME|2006|파프리카",
+        "rejected": "independent strict not achieved"
+      },
+      {
+        "id": "ad668eaa1715de32140a10d0",
+        "verdict": "strict",
+        "target": "ANIME|2006|파프리카",
+        "admitted": true,
+        "identityRepaired": false
+      }
+    ],
+    "acceptedProposal": {
+      "id": "ad668eaa1715de32140a10d0",
+      "bridge": "얼굴이 화면을 덮는 순간과 티셔츠 그림이 화면을 덮는 순간을 비교해 보세요. 주변 풍경이 잠시 안 보이는 틈에 작화의 시점이, 꿈에서는 아예 거리 자체가 바뀝니다.",
+      "visualA": {
+        "text": "카메다 요시미치는 TV판 원화를 펴 보이며 한 컷 안에서 얼굴이 화면을 채울 때까지 접근했다가 후퇴하고, 다음 컷에서도 접근과 후퇴를 반복하는 구도를 설명한다. 화면이 얼굴로 덮일 때 배경 그림을 갈아 끼울 수 있다.",
+        "url": "https://fullfrontal.moe/kameda/",
+        "label": "원화가 카메다 요시미치 · 원화집 도판과 인터뷰",
+        "anchor": "It’s the way I draw now: 먼저 쓰루 즐겨 쓰던 기법, 이어 Milos와 구분해 TV show 원화의 두 접근·후퇴를 직접 짚음."
+      },
+      "visualB": {
+        "text": "식당 앞에서 스케이터 뒤로 뛰어든 파프리카가 티셔츠의 그림이 된다. 그림이 화면을 가득 채우면, 같은 인물이 다른 거리에서 뒤로 한 발 튕긴다.",
+        "url": "https://mubi.com/en/notebook/posts/one-shot-paprika",
+        "label": "MUBI Notebook · 원 장면 도판과 7초 숏 분석",
+        "anchor": "Dan Schindel, One Shot: Paprika, 2024-11-20, 식당 출구→티셔츠→다른 거리. 콘 소유 사이트 인터뷰 Q4에서 세부 전환을 콘티로 확정한 제작 과정 확인."
+      },
+      "identityRepaired": false,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 615,
+    "originalKRow": null,
+    "source": "ANIME|2005|유리가면",
+    "sourceId": "tmdb:tv:35175",
+    "oldTarget": "FILM|2019|기생충",
+    "oldTargetId": "fallback:film:parasite",
+    "oldReason": "공간을 나누는 방식 · 〈유리가면〉: 무대의 객석과 분장실을 반복 배치해 연극의 공간 구성. 〈기생충〉: 반지하와 저택을 잇는 계단과 높낮이의 반복.",
+    "priority": [
+      "additional-unverified-first-card"
+    ],
+    "state": "replaced",
+    "actualTarget": "ANIME|1989|마녀 배달부 키키",
+    "actualTargetId": "anilist:512",
+    "oldIndependent": [
+      {
+        "id": "bd74f10faac5d7a152564de2",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "봉준호가 기생충 계단과 높은 집·낮은 집의 구성을 설명한다. 2005년 유리가면 TV도쿄 줄거리는 연극·관객·무대를 확인시킬 뿐 객석과 분장실을 반복 배치한 편집 또는 미술 사례를 보여 주지 않는다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "a3a858320565e98e5ba471a1",
+        "verdict": "strict",
+        "target": "ANIME|1989|마녀 배달부 키키",
+        "admitted": true,
+        "identityRepaired": false
+      }
+    ],
+    "acceptedProposal": {
+      "id": "a3a858320565e98e5ba471a1",
+      "bridge": "감긴 눈은 같은 기호인데 느낌이 반대다. 한쪽은 닫힌 입과 텅 빈 하늘을, 다른 쪽은 다닥다닥 붙은 웃는 입들을 붙여 고요와 웃음을 가른다.",
+      "visualA": {
+        "text": "눈을 감은 옆얼굴을 화면 왼쪽에 두고, 닫힌 입과 긴 눈꺼풀 선 앞에는 빈 하늘을 남긴다. 머리칼만 오른쪽을 향해 길게 뻗는다.",
+        "url": "https://www.tms-e.co.jp/alltitles/2000s/587101.html",
+        "label": "TMS 공식 제작사 장면 이미지",
+        "anchor": "작품정보 제목 아래 첫 그림 / 푸른 하늘과 분홍 상의의 옆얼굴"
+      },
+      "visualB": {
+        "text": "키키와 친구들 네 사람의 눈꺼풀을 짧은 곡선으로 닫고 입을 활짝 벌린다. 서로를 향한 얼굴이 양옆에서 겹쳐 화면에 여백이 거의 없다.",
+        "url": "https://www.ghibli.jp/gallery/majo008.jpg",
+        "label": "지브리 공식 장면사진",
+        "anchor": "008 / 빗자루를 쥔 키키 주위의 네 얼굴"
+      },
+      "identityRepaired": false,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 620,
+    "originalKRow": 646,
+    "source": "ANIME|2018|슈타인즈 게이트 제로",
+    "sourceId": "tmdb:tv:78102",
+    "oldTarget": "FILM|2001|멀홀랜드 드라이브",
+    "oldTargetId": "catalog:film:멀홀랜드드라이브:2001",
+    "oldReason": "색의 대비 · 〈슈타인즈 게이트 제로〉: 회색 겨울 풍경과 청색 디지털 이미지가 반복되는 팔레트. 〈멀홀랜드 드라이브〉: 파란 상자와 붉은 무대 커튼의 반복.",
+    "priority": [
+      "K-unresolved"
+    ],
+    "state": "legacy-unresolved",
+    "actualTarget": "FILM|2001|멀홀랜드 드라이브",
+    "actualTargetId": "catalog:film:멀홀랜드드라이브:2001",
+    "oldIndependent": [
+      {
+        "id": "f7bbd4f21858ca1661d69196",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "KADOKAWA가 제시하는 겨울의 시간대는 회색 겨울·청색 디지털 이미지가 반복된다는 증거가 아니다. 멀홀랜드 드라이브 제작진은 실렌시오의 붉은 드레이프를 확인하지만 양쪽의 반복 방식이나 색 전환을 나열한 장면은 없다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "d386b3a9e2ff9ca6a18b5c32",
+        "verdict": "partial",
+        "target": "FILM|2017|블레이드 러너 2049",
+        "rejected": "independent strict not achieved"
+      },
+      {
+        "id": "cc10a6cb861152e2e7d7ae39",
+        "verdict": "contradiction",
+        "target": "FILM|2017|블레이드 러너 2049",
+        "rejected": "independent strict not achieved"
+      }
+    ],
+    "acceptedProposal": null,
+    "reason": null
+  },
+  {
+    "row": 632,
+    "originalKRow": 658,
+    "source": "MANGA|2005|요츠바랑",
+    "sourceId": "googlebooks:X-FGMgAACAAJ",
+    "oldTarget": "MANGA|2003|플루토",
+    "oldTargetId": "catalog:manga:플루토:series",
+    "oldReason": "편집과 움직임의 박자 · 〈요츠바랑〉: 작은 행동을 여러 조용한 칸으로 나누고 대사를 생략. 〈플루토〉: 행동 전후의 표정과 침묵을 작은 칸으로 느리게 분절.",
+    "priority": [
+      "K-unresolved"
+    ],
+    "state": "replaced",
+    "actualTarget": "ANIME|2001|센과 치히로의 행방불명",
+    "actualTargetId": "anilist:199",
+    "oldIndependent": [
+      {
+        "id": "c62d52e6838f33366a5fa914",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "PLUTO Fig.5의 얼굴·신발/눈물·다시 얼굴은 직접 확인했다. 원작의 DRIP은 발소리가 아니라 눈물 소리이다. 반면 요츠바랑 3권의 서지·앞표지만으로는 '여러 조용한 칸'과 대사 생략을 검증할 수 없다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "f9295158a0f623c756940831",
+        "verdict": "strict",
+        "target": "ANIME|2001|센과 치히로의 행방불명",
+        "rejected": "independent source-link correction: 독립 관계 평가는 엄격이나 정확한 ISBN의 구판 실물 링크로 교체해야 함; 현재 예스24 상품 ISBN 불일치."
+      },
+      {
+        "id": "a521d306b5d66f9221b285b2",
+        "verdict": "strict",
+        "target": "ANIME|2001|센과 치히로의 행방불명",
+        "admitted": true,
+        "identityRepaired": true
+      }
+    ],
+    "acceptedProposal": {
+      "id": "a521d306b5d66f9221b285b2",
+      "bridge": "골목에서 세 사람이 걷는 방향을 어떻게 읽을까? 요츠바의 골목에서는 햇빛 속 큰 신발이 종이 바깥으로 다가온다. 치히로의 상점가에서는 높은 지붕 너머 작은 가족을 내려다보게 해 시선이 거리 안으로 따라 들어간다.",
+      "visualA": {
+        "url": "https://image.aladin.co.kr/product/54/44/letslook/8952889991_f.jpg",
+        "source": "https://image.aladin.co.kr/product/54/44/letslook/8952889991_f.jpg",
+        "text": "요츠바의 전신은 햇빛 드는 앞부분을 채우고, 뒤쪽의 그늘진 두 아이는 더 작다. 실외기와 골목 벽이 인물 앞뒤를 나눈다.",
+        "claim": "요츠바의 전신은 햇빛 드는 앞부분을 채우고, 뒤쪽의 그늘진 두 아이는 더 작다. 실외기와 골목 벽이 인물 앞뒤를 나눈다.",
+        "label": "대원 2005 한국어 3권 · 알라딘 구판 실물 표지",
+        "anchor": "ISBN 9788952889997 / 8952889991 한국어 3권 앞표지"
+      },
+      "visualB": {
+        "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+        "source": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+        "text": "상점 사이 낮은 화면에 작게 선 세 사람. 전경의 기와와 상점가 원근이 길의 깊이를 보여 준다.",
+        "claim": "상점 사이 낮은 화면에 작게 선 세 사람. 전경의 기와와 상점가 원근이 길의 깊이를 보여 준다.",
+        "label": "Studio Ghibli",
+        "anchor": "003"
+      },
+      "identityRepaired": true,
+      "specialSource": true
+    },
+    "reason": null
+  },
+  {
+    "row": 635,
+    "originalKRow": null,
+    "source": "BOOK|2015|앵무새 죽이기",
+    "sourceId": "googlebooks:ZTqNCgAAQBAJ",
+    "oldTarget": "ANIME|2001|센과 치히로의 행방불명",
+    "oldTargetId": "catalog:anime:센과치히로의행방불명:2001",
+    "oldReason": "공간을 나누는 방식 · 〈앵무새 죽이기〉: 동네 골목과 집 앞 계단과 법정의 이동을 중심으로 장면을 배치. 〈센과 치히로의 행방불명〉: 터널과 다리와 계단을 지나 공간의 층을 이동하는 구성.",
+    "priority": [
+      "additional-unverified-first-card"
+    ],
+    "state": "held",
+    "actualTarget": null,
+    "actualTargetId": null,
+    "oldIndependent": [
+      {
+        "id": "acbc31ce5b5d0b424ff1c03e",
+        "verdict": "fail",
+        "nonVisual": true,
+        "reason": "열린책들 2015 번역 소설에서 동네·법정은 인물이 서술상 이동하는 장소다. 지브리의 그려진 공간과 짝지을 책의 지면 구성이나 삽화를 지목하지 않았다."
+      }
+    ],
+    "candidateIndependent": [],
+    "acceptedProposal": null,
+    "reason": "해당 연결의 시각 기법 근거가 확인되지 않았습니다. 다른 연결 방식도 살펴보세요."
+  },
+  {
+    "row": 670,
+    "originalKRow": 698,
+    "source": "ANIME|2013|공각기동대 ARISE",
+    "sourceId": "wikidata:Q13511909",
+    "oldTarget": "MANGA|2001|강철의 연금술사",
+    "oldTargetId": "fallback:manga:fullmetal-alchemist",
+    "oldReason": "선과 형태의 움직임 · 〈공각기동대 ARISE〉: 기계 장치의 정교한 선과 매끈한 인물 윤곽. 〈강철의 연금술사〉: 기하학적인 연성진과 둥글고 단순한 인물 외곽선.",
+    "priority": [
+      "K-unresolved"
+    ],
+    "state": "replaced",
+    "actualTarget": "ANIME|2016|모브 사이코 100",
+    "actualTargetId": "catalog:anime:모브사이코100:2016",
+    "oldIndependent": [
+      {
+        "id": "00e7b8f8c76ced081f6cd2ab",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "양쪽 판본의 인물·장치 도판은 있으나, 인용된 만화 자료가 입증하는 것은 주로 형제의 크기 차이다. 연성진과 인물 윤곽을 어느 그림에서 어떻게 대비했는지, 그 효과가 ARISE와 어떻게 이어지는지는 특정되지 않는다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "547e7e90e7db00340b2d307e",
+        "verdict": "strict",
+        "target": "ANIME|2016|모브 사이코 100",
+        "admitted": true,
+        "identityRepaired": true
+      }
+    ],
+    "acceptedProposal": {
+      "id": "547e7e90e7db00340b2d307e",
+      "bridge": "표정은 선을 더 그린다고 잘 보이는 게 아니다. 모토코에서는 눈 위로 물린 앞머리를, 모브에서는 눈과 입 사이에 남은 여백을 보세요.",
+      "visualA": {
+        "text": "키세 카즈치카는 젊은 모토코의 앞머리를 짧고 반듯하게 잘라 그렸다. 얼굴을 덮는 선을 위로 옮기니 표정을 보여줄 수 있었다고 설명한다.",
+        "url": "https://anime.eiga.com/news/101517/",
+        "label": "ARISE 총감독·캐릭터 디자이너 키세 카즈치카 인터뷰",
+        "anchor": "ARISEキャラクターデザイン 및 パッツン·表情 단락."
+      },
+      "visualB": {
+        "text": "모브의 얼굴을 단순한 선으로 옮길수록 오차가 도드라졌다. 카메다는 눈의 크기와 입의 위치를 정확하게 잡아야 얼굴이 제대로 보였다고 회상한다.",
+        "url": "https://fullfrontal.moe/kameda/",
+        "label": "모브 캐릭터 디자이너 카메다 요시미치 인터뷰",
+        "anchor": "Mob Psycho: 눈 크기와 입의 위치 문답, L150–152."
+      },
+      "identityRepaired": true,
+      "specialSource": true
+    },
+    "reason": null
+  },
+  {
+    "row": 701,
+    "originalKRow": null,
+    "source": "ANIME|2001|센과 치히로의 행방불명",
+    "sourceId": "catalog:undefined",
+    "oldTarget": "BOOK|1953|유년기의 끝",
+    "oldTargetId": "fallback:book:childhoods-end",
+    "oldReason": "함께 볼 지점 · 작은 인물과 큰 공간의 크기 대비\n〈센과 치히로의 행방불명〉 과장된 크기의 장식적인 건축물 사이 중앙 아래쪽에 세 사람을 작게 배치해 낯선 세계의 규모를 드러낸 화면.\n〈유년기의 끝〉 첫 장은 우주 발사를 준비하는 라인홀트의 시점에서 냉전기의 경쟁을 먼저 서술한 뒤, 밤하늘을 뒤덮는 낯선 우주선으로 그 경쟁의 규모를 뒤집는다.",
+    "priority": [
+      "prose-cluster"
+    ],
+    "state": "replaced",
+    "actualTarget": "ANIME|1995|공각기동대",
+    "actualTargetId": "anilist:43",
+    "oldIndependent": [
+      {
+        "id": "1d6410afbe5e549aafebe800",
+        "verdict": "fail",
+        "nonVisual": true,
+        "reason": "003에 낮은 쪽의 가족 세 사람과 큰 상가가 그려져 있다. 클라크의 우주선 규모는 문장의 시점과 서사 전환이지 그림 속 조형이 아니다. 1953년판과 Ho 삽화의 훗날 별판을 혼용할 수 없다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "301f3daa300607b96505ed87",
+        "verdict": "strict",
+        "target": "ANIME|1995|공각기동대",
+        "admitted": true,
+        "identityRepaired": true
+      }
+    ],
+    "acceptedProposal": {
+      "id": "301f3daa300607b96505ed87",
+      "bridge": "낯선 도시로 눈을 끌어들이는 배경화 두 장. 지브리는 낮은 쪽의 비스듬한 빈 길을 열어 두고, 공각기동대는 빽빽한 광고판 너머에 빛 한 덩이를 남긴다.",
+      "visualA": {
+        "text": "시선은 화면 앞의 처마에서 알록달록한 상점 줄과 그 앞의 비스듬한 길을 따라 오른쪽 깊은 곳으로 들어간다. 가족 세 사람은 길에 작게 놓인다.",
+        "url": "https://www.ghibli.jp/gallery/chihiro003.jpg",
+        "label": "지브리 공식 장면사진",
+        "anchor": "003 / 초입 상점가와 가족, 욕탕 건물이 아니다"
+      },
+      "visualB": {
+        "text": "도망자가 막 빠져나온 골목 벽을 광고판으로 뒤덮고, 그 끝을 터널 출구처럼 밝힌다. 배경화가는 출구의 햇빛에 닿게 식물을 더했다고 설명한다.",
+        "url": "https://www.riekeles.com/shop/p/ghost-in-the-shell-cut240-solegraph",
+        "label": "고단샤 허가 원화 / 배경화가 구사모리 슈이치",
+        "anchor": "1995 원작 Cut 240의 배경 / 추격 골목 끝"
+      },
+      "identityRepaired": true,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 720,
+    "originalKRow": null,
+    "source": "BOOK|1879|인형의 집",
+    "sourceId": "catalog:undefined",
+    "oldTarget": "ANIME|2001|센과 치히로의 행방불명",
+    "oldTargetId": "catalog:anime:센과치히로의행방불명:2001",
+    "oldReason": "공간을 나누는 방식 · 〈인형의 집〉: 주요 사건을 거실 중심의 한 무대 배치에서 전개. 〈센과 치히로의 행방불명〉: 터널과 다리와 계단을 지나 공간의 층을 이동하는 구성.",
+    "priority": [
+      "additional-unverified-first-card"
+    ],
+    "state": "held",
+    "actualTarget": null,
+    "actualTargetId": null,
+    "oldIndependent": [
+      {
+        "id": "6e039590e21b50f47493bbe7",
+        "verdict": "fail",
+        "nonVisual": true,
+        "reason": "오슬로대의 1879년 1막 원문은 거실과 문의 위치를 괄호 안 무대 지시로 적는다. 어느 공연의 실물 무대나 책의 그림을 본 것이 아니다. 지브리 2001 애니의 실제 장소 연출과 여기서 비교한 것은 문서 속 동선 명세다."
+      }
+    ],
+    "candidateIndependent": [],
+    "acceptedProposal": null,
+    "reason": "해당 연결의 시각 기법 근거가 확인되지 않았습니다. 다른 연결 방식도 살펴보세요."
+  },
+  {
+    "row": 734,
+    "originalKRow": 767,
+    "source": "FILM|1994|쇼생크 탈출",
+    "sourceId": "tmdb:movie:278",
+    "oldTarget": "FILM|2015|하이-라이즈",
+    "oldTargetId": "tmdb:movie:254302",
+    "oldReason": "선과 형태의 움직임 · 〈쇼생크 탈출〉: 감옥의 수직 창살과 반복되는 복도 구조. 〈하이-라이즈〉: 외벽의 규칙적인 수평층과 수직 기둥의 반복.",
+    "priority": [
+      "K-unresolved"
+    ],
+    "state": "replaced",
+    "actualTarget": "FILM|2004|이터널 선샤인",
+    "actualTargetId": "tmdb:movie:38",
+    "oldIndependent": [
+      {
+        "id": "9f4c95a4b9e51774e03760a5",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "다라본트·디킨스의 감방동 세트와 휘틀리의 방 안으로 들어간 콘크리트 리브는 확인된다. 후자의 인터뷰는 카드가 내세운 외벽 수직기둥과 수평층의 구도를 특정하지 않고, 두 구조를 촬영에서 어떻게 움직이게 했는지도 제시하지 않는다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "9c34b560237e25da2beeff18",
+        "verdict": "strict",
+        "target": "FILM|2004|이터널 선샤인",
+        "admitted": true,
+        "identityRepaired": false
+      }
+    ],
+    "acceptedProposal": {
+      "id": "9c34b560237e25da2beeff18",
+      "bridge": "어둠 속에서 무엇을 볼 수 있는지 작은 빛 하나가 정한다. 앤디의 손전등은 몸과 함께 흔들려 좁은 하수관을 조금씩 드러낸다. 조엘의 기억에서는 빛이 배우가 아닌 카메라에 붙어, 그 순간 떠올리는 부분만 관객 앞에 남긴다.",
+      "visualA": {
+        "url": "https://www.dga.org/craft/dgaq/issues/1304-fall-2013/shot-to-remember-shawshank-redemption",
+        "source": "https://www.dga.org/craft/dgaq/issues/1304-fall-2013/shot-to-remember-shawshank-redemption",
+        "text": "하수관 안에서 앤디가 카메라를 향해 기어온다. 손전등으로 관 안을 비추고 몸을 움직일 때 얼굴에도 빛이 움직이게 했다.",
+        "claim": "하수관 안에서 앤디가 카메라를 향해 기어온다. 손전등으로 관 안을 비추고 몸을 움직일 때 얼굴에도 빛이 움직이게 했다.",
+        "label": "Frank Darabont 감독, DGA",
+        "anchor": "카드보드 관과 손전등 사진 설명, “Tim crawling towards us”"
+      },
+      "visualB": {
+        "url": "https://theasc.com/article/forget-me-not-eternal-sunshine-of-the-spotless-mind/",
+        "source": "https://theasc.com/article/forget-me-not-eternal-sunshine-of-the-spotless-mind/",
+        "text": "조엘이 기억 속을 헤매는 추격에서 가까운 숏은 카메라 위 작은 클립 조명 하나로 비췄다. 넓은 숏에서는 같은 효과를 내는 파 라이트를 썼다.",
+        "claim": "조엘이 기억 속을 헤매는 추격에서 가까운 숏은 카메라 위 작은 클립 조명 하나로 비췄다. 넓은 숏에서는 같은 효과를 내는 파 라이트를 썼다.",
+        "label": "Ellen Kuras 촬영감독, American Cinematographer",
+        "anchor": "chase scene / memory light"
+      },
+      "identityRepaired": false,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 742,
+    "originalKRow": null,
+    "source": "FILM|2008|월-E",
+    "sourceId": "tmdb:movie:10681",
+    "oldTarget": "BOOK|1953|유년기의 끝",
+    "oldTargetId": "fallback:book:childhoods-end",
+    "oldReason": "인물과 배경의 크기 차이 · 〈월-E〉: 황량한 도시의 거대한 쓰레기 구조물과 작은 로봇의 대비. 〈유년기의 끝〉: 도시 상공에 떠 있는 거대한 외계 함선과 그 아래 지상을 대비하는 문장 이미지.",
+    "priority": [
+      "prose-cluster"
+    ],
+    "state": "replaced",
+    "actualTarget": "FILM|2021|듄",
+    "actualTargetId": "tmdb:movie:438631",
+    "oldIndependent": [
+      {
+        "id": "50b8cd616568d5744da0f66d",
+        "verdict": "fail",
+        "nonVisual": true,
+        "reason": "스탠턴 각본은 쓰레기 탑 아래 작은 형상을 명시하지만 클라크가 우주선의 크기를 전하는 수단은 호프만의 시점을 따른 문장이다. 특정 책 그림·제판 기법이 아니다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "5a3b3a5d4ac792b67ceffb9d",
+        "verdict": "strict",
+        "target": "FILM|2021|듄",
+        "admitted": true,
+        "identityRepaired": false
+      }
+    ],
+    "acceptedProposal": {
+      "id": "5a3b3a5d4ac792b67ceffb9d",
+      "bridge": "쓰레기 탑의 발치에 로봇이 나타나는 순간과 아라킨의 사람을 비교해 보자. 구조물의 크기를 수치로 설명하지 않아도 화면 속 작은 몸이 자가 된다.",
+      "visualA": {
+        "url": "https://assets.scriptslug.com/live/pdf/scripts/wall-e-2008.pdf#page=2",
+        "label": "앤드루 스탠턴·짐 리어던 각본",
+        "anchor": "도입부 EXT. SPACE / TRASH HEAP",
+        "text": "멀리서 마천루처럼 보인 것이 쓰레기 큐브 수천 개였음을 밝힌 뒤 더미의 발치에 작은 청소 로봇을 놓는다.",
+        "verifiedClaim": "멀리서 마천루처럼 보인 것이 쓰레기 큐브 수천 개였음을 밝힌 뒤 더미의 발치에 작은 청소 로봇을 놓는다.",
+        "claim": "멀리서 마천루처럼 보인 것이 쓰레기 큐브 수천 개였음을 밝힌 뒤 더미의 발치에 작은 청소 로봇을 놓는다."
+      },
+      "visualB": {
+        "url": "https://www.fastcompany.com/90733790/how-did-patrice-vermette-design-dune-he-started-with-two-water-bottles",
+        "label": "파트리스 베르메트 미술감독의 아라킨 세트 인터뷰·화면",
+        "anchor": "Building a grand-scale, colonial city / Arrakeen interiors",
+        "text": "아라킨에서는 끝이 잘 보이지 않는 큰 실내에 사람을 작게 두고, 문이 열릴 때 거대한 돌벽의 두께까지 보인다."
+      },
+      "identityRepaired": false,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 764,
+    "originalKRow": 797,
+    "source": "MANGA|2011|은수저",
+    "sourceId": "catalog:undefined",
+    "oldTarget": "MANGA|2003|데스노트",
+    "oldTargetId": "catalog:manga:데스노트:series",
+    "oldReason": "프레임 안의 배치 · 〈은수저〉: 넓은 농지 풍경과 실내의 작은 사물 근접 그림 교차. 〈데스노트〉: 독백과 대사가 많은 작은 칸과 큰 인물 그림의 교차.",
+    "priority": [
+      "K-unresolved"
+    ],
+    "state": "replaced",
+    "actualTarget": "ANIME|1984|바람계곡의 나우시카",
+    "actualTargetId": "catalog:anime:바람계곡의나우시카:1984",
+    "oldIndependent": [
+      {
+        "id": "238650ccf41741cb7cb0eadd",
+        "verdict": "partial",
+        "nonVisual": false,
+        "reason": "데스노트 3권 54쪽 재수록 도판에 큰 얼굴 그림과 독백이 빽빽한 여러 작은 칸이 있다. 은수저 1권의 출판사 표지는 학생과 소의 크기를 보일 뿐, 넓은 농지와 실내 도구 근접 칸을 교차시키는 본문은 아니다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "43191c47afc3484ddcb6b072",
+        "verdict": "contradiction",
+        "target": "ANIME|1984|바람계곡의 나우시카",
+        "rejected": "independent strict not achieved"
+      },
+      {
+        "id": "83be5217195d87dab6a55102",
+        "verdict": "strict",
+        "target": "ANIME|1984|바람계곡의 나우시카",
+        "admitted": true,
+        "identityRepaired": true
+      }
+    ],
+    "acceptedProposal": {
+      "id": "83be5217195d87dab6a55102",
+      "bridge": "소의 얼룩과 오무의 붉은 눈을 따라 화면을 가로질러 보세요. 사람에게 익숙한 크기인 학생과 활공기를 바로 옆에 두니, 동물이 얼마나 큰지 숫자 없이도 읽힙니다.",
+      "visualA": {
+        "text": "1권 표지에서는 얼룩소 머리와 등이 화면을 가로질러, 그 옆에 두 손을 머리 뒤로 모은 학생의 몸집이 작아 보인다.",
+        "url": "https://www.shogakukan.co.jp/thumbnail/snsbooks/09123180",
+        "label": "쇼가쿠칸 · 아라카와 히로무 원작 1권 정식 표지",
+        "anchor": "ISBN 9784091231802 표지 원화, 넓은 소의 옆면과 오른쪽 학생. 본문 칸 교차라고 주장하지 않음."
+      },
+      "visualB": {
+        "text": "오무의 붉은 눈들이 화면 뒤를 가득 채운다. 그 앞을 가로지르는 흰 활공기와 왼쪽의 새 두 마리(한 마리에는 기수가 보인다)가 자가 되어 오무의 폭을 드러낸다.",
+        "url": "https://www.ghibli.jp/gallery/nausicaa009.jpg",
+        "label": "스튜디오 지브리 공식 장면 사진",
+        "anchor": "nausicaa009, 정면 오무·붉은 눈, 앞쪽 흰 활공기. 015의 날개 달린 곤충과 혼동하지 않음."
+      },
+      "identityRepaired": true,
+      "specialSource": false
+    },
+    "reason": null
+  },
+  {
+    "row": 788,
+    "originalKRow": null,
+    "source": "BOOK|1898|나사의 회전",
+    "sourceId": "catalog:undefined",
+    "oldTarget": "TV|2021|오징어 게임",
+    "oldTargetId": "tmdb:tv:93405",
+    "oldReason": "공간을 나누는 방식 · 〈나사의 회전〉: 저택의 창과 탑의 형상을 멀리 바라보는 문장 이미지의 반복. 〈오징어 게임〉: 서로 엇갈리게 이어지는 계단 통로의 반복.",
+    "priority": [
+      "additional-unverified-first-card"
+    ],
+    "state": "held",
+    "actualTarget": null,
+    "actualTargetId": null,
+    "oldIndependent": [
+      {
+        "id": "d7493167cc5498c9959b3b73",
+        "verdict": "fail",
+        "nonVisual": true,
+        "reason": "제임스 소설 III–IV의 탑 너머 사람, 창밖 얼굴은 가정교사가 문장으로 서술한다. 인터뷰는 2021년 미로형 계단 세트의 설계를 입증하지만 소설의 판면·삽화와 비교한 카드는 아니다."
+      }
+    ],
+    "candidateIndependent": [],
+    "acceptedProposal": null,
+    "reason": "해당 연결의 시각 기법 근거가 확인되지 않았습니다. 다른 연결 방식도 살펴보세요."
+  },
+  {
+    "row": 793,
+    "originalKRow": null,
+    "source": "BOOK|1890|도리언 그레이의 초상",
+    "sourceId": "catalog:undefined",
+    "oldTarget": "FILM|2019|어스",
+    "oldTargetId": "tmdb:movie:458723",
+    "oldReason": "이미지의 반복 · 〈도리언 그레이의 초상〉: 동일한 초상화의 표면 변화를 반복 묘사. 〈어스〉: 거울처럼 반복되는 짝의 움직임.",
+    "priority": [
+      "additional-unverified-first-card"
+    ],
+    "state": "held",
+    "actualTarget": null,
+    "actualTargetId": null,
+    "oldIndependent": [
+      {
+        "id": "7e8b86d09fd7e5f062aa3c57",
+        "verdict": "fail",
+        "nonVisual": true,
+        "reason": "1890년 잡지판 제5장에서는 도리언이 인물화의 달라진 표정을 알아보는 일을 글로 서술한다. 책에 실린 그림 배열을 비교하는 게 아니다. 영화의 위·아래 몸짓 대응은 안무가·편집자 증언에 근거하지만 책 쪽과 시각 기법 비교는 성립하지 않는다."
+      }
+    ],
+    "candidateIndependent": [],
+    "acceptedProposal": null,
+    "reason": "해당 연결의 시각 기법 근거가 확인되지 않았습니다. 다른 연결 방식도 살펴보세요."
+  },
+  {
+    "row": 795,
+    "originalKRow": null,
+    "source": "BOOK|1897|드라큘라",
+    "sourceId": "catalog:undefined",
+    "oldTarget": "FILM|1968|2001 스페이스 오디세이",
+    "oldTargetId": "fallback:film:2001",
+    "oldReason": "장면을 이어 붙이는 시간 · 〈드라큘라〉: 여러 날짜에 쓰인 기록을 나란히 배치해 사건을 구성. 〈2001 스페이스 오디세이〉: 뼈와 우주 물체를 연결하는 시간 도약의 매치 컷.",
+    "priority": [
+      "additional-unverified-first-card"
+    ],
+    "state": "held",
+    "actualTarget": null,
+    "actualTargetId": null,
+    "oldIndependent": [
+      {
+        "id": "07bbc0e17bd278e3a6f6d3e8",
+        "verdict": "fail",
+        "nonVisual": true,
+        "reason": "1897년 원작은 일기·편지 등 서로 다른 날짜의 산문 기록을 시간순으로 연결한다. 영화의 뼈→궤도 물체 전환은 화면 간 연결이지만 전자가 두 장면의 형태를 맞춘 매치 컷이나 실물 지면 시각 설계라는 근거는 없다."
+      }
+    ],
+    "candidateIndependent": [],
+    "acceptedProposal": null,
+    "reason": "해당 연결의 시각 기법 근거가 확인되지 않았습니다. 다른 연결 방식도 살펴보세요."
+  },
+  {
+    "row": 799,
+    "originalKRow": null,
+    "source": "MANGA|1984|드래곤볼",
+    "sourceId": "catalog:undefined",
+    "oldTarget": "BOOK|1953|유년기의 끝",
+    "oldTargetId": "fallback:book:childhoods-end",
+    "oldReason": "함께 볼 지점 · 작은 인물과 큰 공간의 크기 대비\n〈드래곤볼〉 첫 등장 컬러 칸은 통나무를 타고 거대한 톱을 어깨에 멘 작은 손오공과 중국풍 산림 배경을 대비해 모험과 희극의 감각을 함께 드러낸다.\n〈유년기의 끝〉 첫 장은 우주 발사를 준비하는 라인홀트의 시점에서 냉전기의 경쟁을 먼저 서술한 뒤, 밤하늘을 뒤덮는 낯선 우주선으로 그 경쟁의 규모를 뒤집는다.",
+    "priority": [
+      "K-fresh-fail",
+      "prose-cluster"
+    ],
+    "state": "held",
+    "actualTarget": null,
+    "actualTargetId": null,
+    "oldIndependent": [
+      {
+        "id": "92922dcf596716aad9ea5b2f",
+        "verdict": "fail",
+        "nonVisual": true,
+        "reason": "공식 1화 원고의 통나무·큰 톱과 손오공 비례는 확인된다. 클라크의 호프만/외계선은 팽창하는 규모를 시간순으로 서술한 대목이며 인물과 도구를 실제 한 화면에 놓지 않는다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "8eb9453f574fe43dddbbbd30",
+        "verdict": "contradiction",
+        "target": "MANGA|1989|베르세르크",
+        "rejected": "independent strict not achieved"
+      }
+    ],
+    "acceptedProposal": null,
+    "reason": "해당 연결의 시각 기법 근거가 확인되지 않았습니다. 다른 연결 방식도 살펴보세요."
+  },
+  {
+    "row": 844,
+    "originalKRow": null,
+    "source": "BOOK|1865|이상한 나라의 앨리스",
+    "sourceId": "catalog:undefined",
+    "oldTarget": "BOOK|1953|유년기의 끝",
+    "oldTargetId": "fallback:book:childhoods-end",
+    "oldReason": "함께 볼 지점 · 작은 인물과 큰 공간의 크기 대비\n〈이상한 나라의 앨리스〉 작은 문과 높은 탁자, 좁은 방에 비해 몸의 크기가 반복해서 변한다. 글로 기술된 크기의 대비가 새로운 장애물을 번갈아 만들어 낸다.\n〈유년기의 끝〉 첫 장은 우주 발사를 준비하는 라인홀트의 시점에서 냉전기의 경쟁을 먼저 서술한 뒤, 밤하늘을 뒤덮는 낯선 우주선으로 그 경쟁의 규모를 뒤집는다.",
+    "priority": [
+      "prose-cluster"
+    ],
+    "state": "replaced",
+    "actualTarget": "TV|2021|오징어 게임",
+    "actualTargetId": "tmdb:tv:93405",
+    "oldIndependent": [
+      {
+        "id": "7828816f538a5313f83ce90f",
+        "verdict": "fail",
+        "nonVisual": true,
+        "reason": "1865년판 테니얼 삽화가 실제로 있는 것과 별개로, 현재 카드는 앨리스의 글로 기술된 몸 크기와 클라크 소설의 냉전·우주선 서사를 비교한다. 어느 책에서도 지면/도판 제작법을 비교 대상으로 삼지 않았다."
+      }
+    ],
+    "candidateIndependent": [
+      {
+        "id": "b2f340703123888bcabb7bc2",
+        "verdict": "strict",
+        "target": "TV|2021|오징어 게임",
+        "admitted": true,
+        "identityRepaired": true
+      }
+    ],
+    "acceptedProposal": {
+      "id": "b2f340703123888bcabb7bc2",
+      "bridge": "방의 천장을 자로 삼으면 앨리스가 얼마나 커졌는지 보인다. 놀이터 미끄럼틀을 자로 삼으면 이번에는 어른들이 아이만 해진다.",
+      "visualA": {
+        "text": "테니얼의 4장 삽화에서 몸이 자란 앨리스는 천장에 고개를 붙이고 팔 하나를 창밖으로 빼고 있다. 구부린 몸이 방을 거의 채운다.",
+        "url": "https://www.victorianweb.org/victorian/art/illustration/tenniel/alice/4.1.jpg",
+        "label": "존 테니얼 · 토끼 집 장면 원 삽화",
+        "anchor": "4장 도판: 실내, 창밖으로 빠져나간 팔과 낮은 천장. 텍스트나 후대 영상화가 아닌 삽화만 비교."
+      },
+      "visualB": {
+        "text": "채경선 미술감독은 달고나 게임의 놀이터를 어른 배우들의 몸에 비해 터무니없이 크게 세워, 어린 시절에 놀이터를 올려다보던 비율을 되살렸다.",
+        "url": "https://www.thewrap.com/squid-game-production-design-sets-explained-netflix/",
+        "label": "시즌 1 미술감독 채경선 인터뷰와 세트 사진",
+        "anchor": "oversized playground, 달고나 단락과 캐릭터 관점의 scale 답변."
+      },
+      "identityRepaired": true,
+      "specialSource": false
+    },
+    "reason": null
+  }
+]

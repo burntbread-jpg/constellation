@@ -1,0 +1,43 @@
+[WebServer] (node:38) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 28 tests using 2 workers
+
+(node:50) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:51) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   2 [desktop-chromium] › tests/e2e/home-first-v.spec.mjs:4:29 › home entry evangelion puts a checked concrete VISUAL comparison first and can open it (4.2s)
+  ✓   3 [desktop-chromium] › tests/e2e/home-first-v.spec.mjs:4:29 › home entry parasite puts a checked concrete VISUAL comparison first and can open it (3.5s)
+  ✓   4 [desktop-chromium] › tests/e2e/home-first-v.spec.mjs:4:29 › home entry her puts a checked concrete VISUAL comparison first and can open it (3.0s)
+  ✓   1 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:38:1 › guest actual search, keyboard add, 1/3/5 trial signals, persistence, exact edition list and clear (11.3s)
+  ✓   6 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:49:1 › authenticated browser trial stays separate and only explicitly selected entries are imported; prior note and browser list survive (1.3s)
+  ✓   5 [desktop-chromium] › tests/e2e/preview-address-k.spec.mjs:30:1 › explicit 130 preview persists in search, six tab URLs, work navigation, back/forward, refresh, shared fresh URL (2.8s)
+  ✓   7 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:59:1 › blocked browser storage is stated honestly and guest edits stay in memory (2.1s)
+  ✓   8 [desktop-chromium] › tests/e2e/preview-address-k.spec.mjs:68:1 › stable access never inherits preview from a previously opened tab, even if same browser storage (1.9s)
+  ✓   9 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:64:1 › browser-local updates sync across tabs, but a fresh browser context has no guest taste (2.9s)
+  ✓  11 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:75:1 › 20-item trial limit is visible and cannot silently add a 21st edition (2.1s)
+  ✓  10 [desktop-chromium] › tests/e2e/reason-first-u.spec.mjs:37:1 › reason-first actual default: verified and unverified cards stay truthful; one tap reveals exact links and internal score (5.7s)
+  ✓  12 [desktop-chromium] › tests/e2e/guest-trial.spec.mjs:86:2 › offline guest trial › locally cached trial can add a liked work offline and retain it after offline reload (3.6s)
+(node:505) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  13 [desktop-chromium] › tests/e2e/reason-first-u.spec.mjs:50:1 › work details collapse technical numbers by default; keyboard disclosure keeps metadata correction, sources and save controls usable (8.1s)
+  ✓  15 [desktop-chromium] › tests/e2e/reason-first-u.spec.mjs:67:1 › preview keeps exact comparative evidence and exposes source links without claiming source-checked default status (3.1s)
+(node:633) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  16 [mobile-chromium] › tests/e2e/home-first-v.spec.mjs:4:29 › home entry evangelion puts a checked concrete VISUAL comparison first and can open it (5.3s)
+  ✓  17 [mobile-chromium] › tests/e2e/home-first-v.spec.mjs:4:29 › home entry parasite puts a checked concrete VISUAL comparison first and can open it (6.0s)
+  ✓  14 [mobile-chromium] › tests/e2e/guest-trial.spec.mjs:38:1 › guest actual search, keyboard add, 1/3/5 trial signals, persistence, exact edition list and clear (20.1s)
+  ✓  19 [mobile-chromium] › tests/e2e/guest-trial.spec.mjs:49:1 › authenticated browser trial stays separate and only explicitly selected entries are imported; prior note and browser list survive (2.2s)
+  ✓  18 [mobile-chromium] › tests/e2e/home-first-v.spec.mjs:4:29 › home entry her puts a checked concrete VISUAL comparison first and can open it (4.5s)
+  ✓  20 [mobile-chromium] › tests/e2e/guest-trial.spec.mjs:59:1 › blocked browser storage is stated honestly and guest edits stay in memory (1.9s)
+  ✓  21 [mobile-chromium] › tests/e2e/preview-address-k.spec.mjs:30:1 › explicit 130 preview persists in search, six tab URLs, work navigation, back/forward, refresh, shared fresh URL (4.6s)
+  ✓  22 [mobile-chromium] › tests/e2e/guest-trial.spec.mjs:64:1 › browser-local updates sync across tabs, but a fresh browser context has no guest taste (3.5s)
+  ✓  24 [mobile-chromium] › tests/e2e/guest-trial.spec.mjs:75:1 › 20-item trial limit is visible and cannot silently add a 21st edition (2.6s)
+  ✓  23 [mobile-chromium] › tests/e2e/preview-address-k.spec.mjs:68:1 › stable access never inherits preview from a previously opened tab, even if same browser storage (3.1s)
+  ✓  25 [mobile-chromium] › tests/e2e/guest-trial.spec.mjs:86:2 › offline guest trial › locally cached trial can add a liked work offline and retain it after offline reload (1.8s)
+  ✓  26 [mobile-chromium] › tests/e2e/reason-first-u.spec.mjs:37:1 › reason-first actual default: verified and unverified cards stay truthful; one tap reveals exact links and internal score (6.4s)
+  ✓  27 [mobile-chromium] › tests/e2e/reason-first-u.spec.mjs:50:1 › work details collapse technical numbers by default; keyboard disclosure keeps metadata correction, sources and save controls usable (4.7s)
+  ✓  28 [mobile-chromium] › tests/e2e/reason-first-u.spec.mjs:67:1 › preview keeps exact comparative evidence and exposes source links without claiming source-checked default status (2.9s)
+
+  28 passed (1.3m)

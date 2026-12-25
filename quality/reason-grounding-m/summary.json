@@ -1,0 +1,144 @@
+{
+  "schema": "reason-grounding-M-delivery/1",
+  "baseWorkerSha": "48c40d354e50d8a8c375590d562c9075af5f16e6c2e7912af2ed1a9c0edd1c85",
+  "frozenPanelWorkerSha": "105fcabc3b07e04e1c06dfb39887b3b18e60d18ec29eb3a9f44e992b34015708",
+  "deliveryWorkerSha": "595c056c371b12a98a4e25401ecd8e42a07932d962034b8be13f16d303a78327",
+  "seedCount": 556,
+  "decks": 3336,
+  "slots": 10008,
+  "baseline": {
+    "averageUnique": 17.931654676258994,
+    "repeat": 38,
+    "discoveryNoNew": 3,
+    "repeatedTerminalQuestions": 0,
+    "originalBasis": {
+      "pair": 2081,
+      "scene": 321,
+      "parallel": 7606
+    }
+  },
+  "candidate": {
+    "averageUnique": 17.944244604316548,
+    "repeat": 31,
+    "repeatSameReason": 0,
+    "discoveryNoNew": 4,
+    "discoveryNoNewRate": 0.007194244604316547,
+    "repeatedTerminalQuestions": 0,
+    "status": {
+      "facet-leads": 5507,
+      "needs-review": 4149,
+      "source-checked": 352
+    },
+    "byMode": {
+      "deep": {
+        "facet-leads": 968,
+        "needs-review": 612,
+        "source-checked": 88
+      },
+      "story": {
+        "facet-leads": 1003,
+        "source-checked": 6,
+        "needs-review": 659
+      },
+      "mood": {
+        "facet-leads": 1105,
+        "needs-review": 550,
+        "source-checked": 13
+      },
+      "idea": {
+        "facet-leads": 1206,
+        "needs-review": 451,
+        "source-checked": 11
+      },
+      "visual": {
+        "needs-review": 1248,
+        "source-checked": 214,
+        "facet-leads": 206
+      },
+      "discovery": {
+        "facet-leads": 1019,
+        "needs-review": 629,
+        "source-checked": 20
+      }
+    },
+    "changedDecks": {
+      "deep": 76,
+      "story": 45,
+      "mood": 45,
+      "idea": 65,
+      "visual": 182,
+      "discovery": 105
+    },
+    "changedDeckTotal": 518
+  },
+  "previewIsolation": {
+    "equal": true,
+    "baselineRowsSha": "9c01b30de1624674d80c55697c6f07b4e6bb75747ec4deeeeac13056b3abf7f4",
+    "finalRowsSha": "9c01b30de1624674d80c55697c6f07b4e6bb75747ec4deeeeac13056b3abf7f4",
+    "baselineSeedStatesSha": "44c6aa13971815349e7826bb607ba9190ff7a9d38a064004d3ccb2d59a66115e",
+    "finalSeedStatesSha": "44c6aa13971815349e7826bb607ba9190ff7a9d38a064004d3ccb2d59a66115e"
+  },
+  "blind": {
+    "planSha": "95c97db8d9e2ede275c915c7e825cd216869b56789f21f9a2c994120f0a37636",
+    "baselinePanelSha": "11ee7a57032397b94630a174acc1b7c95cc597c38c76d7fb0be0d33e4c108be6",
+    "candidatePanelSha": "a5df6a47fa075a251166d2e93c161bc4768fe7056cba0d76e758e2247b96d06c",
+    "baselineSingleGrader": {
+      "count": {
+        "partial": 27,
+        "strict": 12,
+        "contradiction": 6,
+        "fail": 15
+      },
+      "strict": 12,
+      "denominator": 60
+    },
+    "grader1": {
+      "count": {
+        "fail": 31,
+        "partial": 26,
+        "strict": 2,
+        "contradiction": 1
+      },
+      "strict": 2,
+      "denominator": 60
+    },
+    "grader2": {
+      "count": {
+        "fail": 29,
+        "partial": 23,
+        "contradiction": 6,
+        "strict": 2
+      },
+      "strict": 2,
+      "denominator": 60
+    },
+    "strictAgreement": 2,
+    "strictAgreementIds": [
+      "60cb517c9e21d386",
+      "ebd296d6c32ac169"
+    ],
+    "denominator": 60,
+    "displayed": 60,
+    "labels": {
+      "단서 · 연결 검토 중": 43,
+      "탐색 후보": 15,
+      "양쪽 근거 확인": 2
+    },
+    "targetStrictAgreement": 48,
+    "passed": false
+  },
+  "postPanelFacts": {
+    "fields": 6,
+    "actualAffectedCards": 121,
+    "selectionUnchanged": true,
+    "gradesReused": false
+  },
+  "gates": {
+    "unique": true,
+    "discovery": true,
+    "fullSupply": true,
+    "strictAgreement": false,
+    "previewIsolated": true,
+    "sameDeckQuestionRepeats": true
+  }
+}

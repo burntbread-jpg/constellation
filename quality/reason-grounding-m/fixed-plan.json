@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "denominator": 60,
+  "plan": [
+    {
+      "seedIndex": 45,
+      "edition": "FILM|2019|타오르는 여인의 초상",
+      "id": "tmdb:movie:531428",
+      "creator": "셀린 시아마",
+      "modes": [
+        "story",
+        "visual"
+      ]
+    },
+    {
+      "seedIndex": 57,
+      "edition": "FILM|2006|칠드런 오브 맨",
+      "id": "tmdb:movie:9693",
+      "creator": "알폰소 쿠아론",
+      "modes": [
+        "mood",
+        "idea"
+      ]
+    },
+    {
+      "seedIndex": 123,
+      "edition": "FILM|2003|로스트 인 트랜슬레이션",
+      "id": "tmdb:movie:153",
+      "creator": "소피아 코폴라",
+      "modes": [
+        "deep",
+        "discovery"
+      ]
+    },
+    {
+      "seedIndex": 454,
+      "edition": "FILM|2014|현기증 (2014년 영화)",
+      "id": "wikipedia:1187820",
+      "creator": "이돈구",
+      "modes": [
+        "mood",
+        "story"
+      ]
+    },
+    {
+      "seedIndex": 75,
+      "edition": "ANIME|2005|충사",
+      "id": "catalog:anime:충사:2005",
+      "creator": "나가하마 히로시",
+      "modes": [
+        "visual",
+        "discovery"
+      ]
+    },
+    {
+      "seedIndex": 198,
+      "edition": "ANIME|2024|Mayonaka Punch",
+      "id": "anilist:174044",
+      "creator": "혼마 슈",
+      "modes": [
+        "idea",
+        "deep"
+      ]
+    },
+    {
+      "seedIndex": 96,
+      "edition": "MANGA|1990|슬램덩크",
+      "id": "anilist:30051",
+      "creator": "이노우에 다케히코",
+      "modes": [
+        "story",
+        "visual"
+      ]
+    },
+    {
+      "seedIndex": 518,
+      "edition": "MANGA|2008|신부 이야기",
+      "id": "catalog:undefined",
+      "creator": "모리 카오루",
+      "modes": [
+        "mood",
+        "deep"
+      ]
+    },
+    {
+      "seedIndex": 29,
+      "edition": "BOOK|1965|듄",
+      "id": "openlibrary:/works/OL893414W",
+      "creator": "프랭크 허버트",
+      "modes": [
+        "idea",
+        "discovery"
+      ]
+    },
+    {
+      "seedIndex": 299,
+      "edition": "TV|2025|치하야후루: 메구리",
+      "id": "tmdb:tv:284241",
+      "creator": "코이즈미 노리히로",
+      "modes": [
+        "story",
+        "mood"
+      ]
+    }
+  ],
+  "selection": "SHA256 fixed salt per stratum, no result text used; exact indexed editions, all 3 slots in 2 specified modes per seed"
+}

@@ -1,0 +1,12 @@
+// Existing offline catalogue only, deliberately not a verified comparison.
+export function guestDeck(list,references,withReference,canSuggest,recognition){
+ const reviewed=references.filter(ref=>!ref.searchOnly);
+ return list.map(([mediaType,title,creator,reason,originalTitle])=>{const key=`static:${mediaType.toLowerCase()}:${encodeURIComponent(title)}`;const work=withReference({id:key,title,creator,mediaType,originalTitle,source:'Connection Mode'},reviewed);return {...work,id:work.referenceId||key,curatedReason:reason}}).filter(work=>work.year&&work.posterUrl&&work.editorialIntro&&canSuggest(work)).sort((a,b)=>Number(recognition(b))-Number(recognition(a)));
+}
+const recs={
+ evangelion:{deep:[['BOOK','노르웨이의 숲','무라카미 하루키','신지는 테이프를 되감고 와타나베는 도쿄를 걷는다. 상실을 견디는 반복이다.'],['FILM','시네도키, 뉴욕','찰리 카우프먼','신지의 내면은 세계만큼, 케이든의 무대는 도시만큼 커진다.'],['ANIME','Serial Experiments Lain','나카무라 류타로','신지가 마음의 벽을 허문 자리에 레인은 전선을 깐다.']],story:[['FILM','멜랑콜리아','라스 폰 트리에','지구보다 먼저 저스틴과 신지의 하루가 무너진다.','Melancholia'],['BOOK','유년기의 끝','아서 C. 클라크','인류가 하나가 되면 어제까지 내 아이였던 얼굴은 어디서 찾을까?',"Childhood's End"],['ANIME','건버스터','안노 히데아키','신지와 노리코가 지구를 지키는 동안 두 아이의 학창 시절이 사라진다.','Top wo Nerae! Gunbuster']],mood:[['FILM','릴리 슈슈의 모든 것','이와이 슌지','두 소년의 이어폰은 교실에서 혼자 닫을 수 있는 문이다.'],['BOOK','인간 실격','다자이 오사무','미움받지 않으려고 신지는 에바에 타고 요조는 모두를 웃긴다.'],['GAME','SIGNALIS','rose-engine','에바와 엘스터의 몸에 명령보다 오래된 기억이 깃든다.']],idea:[['BOOK','고독한 군중','데이비드 리스먼','조종석에서조차 남의 눈을 살피는 신지에게 리스먼이 이름을 붙인다.'],['FILM','퍼소나','잉마르 베리만','신지의 머릿속에 뒤섞인 목소리가 두 여자의 겹친 얼굴로 보인다.'],['MANGA','오야스미 푼푼','아사노 이니오','신지는 거인이 되고 푼푼은 새가 된다. 제 얼굴로 살기가 그만큼 어렵다.']],visual:[['FILM','2001: 스페이스 오디세이','스탠리 큐브릭','에바의 입과 HAL의 눈. 기계에 표정이 생기는 순간이 섬뜩하다.'],['ANIME','천사의 알','오시이 마모루','종말의 폐허에 한쪽은 십자가를, 한쪽은 알을 남긴다.'],['FILM','더 폴','타셈 싱','신지의 빈 무대와 병실 소녀의 모험은 아이의 마음을 빌린 세트다.']]},
+ parasite:{deep:[['BOOK','위대한 개츠비','F. 스콧 피츠제럴드','기우가 올려다본 저택을 개츠비는 물 건너 초록 불빛으로 바라본다.'],['FILM','하이-라이즈','벤 웨틀리','반지하와 저택을 한 건물에 포개자 층수가 계급이 된다.'],['MANGA','도박묵시록 카이지','후쿠모토 노부유키','기우의 가짜 재학증명서와 카이지의 카드 한 장에 온 식구의 생계와 빚이 걸린다.']],story:[['FILM','어스','조던 필','계단을 내려가면 지상 가족의 삶을 흉내 내는 지하 가족이 기다린다.'],['BOOK','하녀','프리다 맥파든','고용주의 비밀을 알 때마다 집 안의 서열이 뒤집힌다.'],['ANIME','도쿄 갓파더즈','곤 사토시','폭우와 폭설에 밀려난 사람들이 가족의 경계를 다시 긋는다.']]},
+ her:{deep:[['BOOK','클라라와 태양','가즈오 이시구로','사만다는 귀로, 클라라는 창문으로 주인의 외로움을 배운다.'],['ANIME','공각기동대','오시이 마모루','사만다에게 없는 몸을 소령은 옷처럼 바꿔 입는다.'],['FILM','로스트 인 트랜슬레이션','소피아 코폴라','이어폰을 빼거나 도쿄를 떠나면 끝날 대화라서 더 솔직해진다.']]}
+};
+
+export function fallbackDeck(id,mode,...args){return guestDeck(recs[id]?.[mode]||recs[id]?.deep||[],...args)}

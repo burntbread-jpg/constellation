@@ -1,0 +1,179 @@
+{
+  "method": "Technical development examples only, not blind holdout. Actual built worker and real Chromium, upstream blocked; no production user account or writes.",
+  "workerSha256": "223d7c00c39eea8648bcfdc551a1da76ac008e83610bc48e871ca81f728a6377",
+  "examples": [
+    {
+      "case": {
+        "cohort": "story",
+        "title": "인터스텔라",
+        "year": 2014,
+        "media": "FILM",
+        "mode": "story",
+        "target": "칠드런 오브 맨",
+        "targetYear": 2006,
+        "targetMedia": "FILM",
+        "proof": "481fa0663a1cbd28d1ea"
+      },
+      "status": "pass",
+      "seedId": "catalog:film:인터스텔라:2014",
+      "actual": "칠드런 오브 맨",
+      "targetId": "catalog:film:칠드런오브맨:2006",
+      "proof": {
+        "status": "source-checked",
+        "id": "481fa0663a1cbd28d1ea",
+        "mode": "story",
+        "receipt": "AD-independent:481fa0663a1cbd28d1ea",
+        "citations": [
+          {
+            "edition": "FILM|2014|인터스텔라",
+            "source": "https://www.paramount.com/movies/interstellar",
+            "label": "Paramount 작품 소개",
+            "facet": "story",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|2006|칠드런 오브 맨",
+            "source": "https://www.universalpicturesathome.com/movies/children-of-men",
+            "label": "Universal 공식 배급 소개",
+            "facet": "story",
+            "kind": "observed"
+          }
+        ]
+      },
+      "reason": "〈인터스텔라〉에서 쿠퍼는 지구가 무너져 가자 가족을 떠나 인류가 살 새 터전을 찾아 나선다. 〈칠드런 오브 맨〉의 테오는 새 생명이 태어나지 않는 세상에서 임신부를 국외로 데려다주라는 부탁을 받아 자신의 모든 것을 걸고 호위한다. 개인의 안전보다 인류의 다음 세대가 존재할 가능성을 택하는 두 여정이다.",
+      "links": [
+        "https://www.paramount.com/movies/interstellar",
+        "https://www.universalpicturesathome.com/movies/children-of-men"
+      ],
+      "backAndReloadExact": true,
+      "errors": []
+    },
+    {
+      "case": {
+        "cohort": "mood",
+        "title": "서니 보이",
+        "year": 2021,
+        "media": "ANIME",
+        "mode": "mood",
+        "target": "이상한 나라의 앨리스",
+        "targetYear": 1865,
+        "targetMedia": "BOOK",
+        "proof": "fec97e65a0439efaef44"
+      },
+      "status": "pass",
+      "seedId": "catalog:anime:서니보이:2021",
+      "actual": "이상한 나라의 앨리스",
+      "targetId": "catalog:book:이상한나라의앨리스:series",
+      "proof": {
+        "status": "source-checked",
+        "id": "fec97e65a0439efaef44",
+        "mode": "mood",
+        "receipt": "AD-independent:fec97e65a0439efaef44",
+        "citations": [
+          {
+            "edition": "ANIME|2021|서니 보이",
+            "source": "https://sh-anime.shochiku.co.jp/sonny-boy/introduction.html",
+            "label": "쇼치쿠 공식 애니메이션 소개",
+            "facet": "mood",
+            "kind": "observed"
+          },
+          {
+            "edition": "BOOK|1865|이상한 나라의 앨리스",
+            "source": "https://www.gutenberg.org/cache/epub/11/pg11-images.html",
+            "label": "Project Gutenberg 원문",
+            "facet": "mood",
+            "kind": "observed"
+          }
+        ]
+      },
+      "reason": "〈서니 보이〉에서 무료하던 여름방학의 교실이 통째로 다른 차원으로 떠내려가며 학생들은 이해할 수 없는 환경에 남습니다. 〈이상한 나라의 앨리스〉에서 앨리스는 몸이 작아져 작은 문을 통과할 수도 있다는 기쁨 뒤에 자신의 몸이 아예 사라질까 걱정합니다. 어린 시절의 친숙하고 평온한 공간에서 출발해 기묘한 규칙을 마주하는 호기심이, 도무지 안전을 확신할 수 없는 불안과 뒤섞입니다.",
+      "links": [
+        "https://sh-anime.shochiku.co.jp/sonny-boy/introduction.html",
+        "https://www.gutenberg.org/cache/epub/11/pg11-images.html"
+      ],
+      "backAndReloadExact": true,
+      "errors": []
+    },
+    {
+      "case": {
+        "cohort": "deep",
+        "title": "지. -지구의 운동에 대하여-",
+        "year": 2024,
+        "media": "ANIME",
+        "mode": "deep",
+        "target": "스포트라이트",
+        "targetYear": 2015,
+        "targetMedia": "FILM",
+        "proof": "f422665be856550d7dd9"
+      },
+      "status": "pass",
+      "seedId": "tmdb:tv:204635",
+      "actual": "스포트라이트",
+      "targetId": "tmdb:movie:314365",
+      "proof": {
+        "status": "source-checked",
+        "id": "f422665be856550d7dd9",
+        "mode": "deep",
+        "receipt": "AD-independent:f422665be856550d7dd9",
+        "citations": [
+          {
+            "edition": "ANIME|2024|지. -지구의 운동에 대하여-",
+            "source": "https://www.anime-chi.jp/story/detail.php?id=1",
+            "label": "제작위원회 공식 1화",
+            "facet": "deep",
+            "kind": "observed"
+          },
+          {
+            "edition": "FILM|2015|스포트라이트",
+            "source": "https://www.universalpicturesathome.com/movies/spotlight",
+            "label": "Universal 공식 2015년 영화 소개",
+            "facet": "deep",
+            "kind": "observed"
+          }
+        ]
+      },
+      "reason": "〈지. -지구의 운동에 대하여-〉 1화의 라파우는 출세에 유리한 신학을 전공하겠다고 선언했지만 이단 혐의로 투옥된 후베르트의 우주 가설과 만나게 된다. 〈스포트라이트〉에서는 보스턴 글로브 기자들이 교구의 아동 학대를 조사해 종교·사법·행정에 걸친 은폐를 폭로한다. 애니메이션은 권위가 지식의 질문 자체를 금지하는 시대의 지적 선택을, 실화 영화는 제도 내부의 권위를 공개 검증의 대상으로 바꾸는 집단적 조사 노동을 보여준다.",
+      "links": [
+        "https://www.anime-chi.jp/story/detail.php?id=1",
+        "https://www.universalpicturesathome.com/movies/spotlight"
+      ],
+      "backAndReloadExact": true,
+      "errors": []
+    }
+  ],
+  "regressions": [
+    {
+      "preview": false,
+      "status": "pass",
+      "viewport": [
+        390,
+        844
+      ],
+      "firstReasonTop": 736,
+      "firstReasonBottom": 887,
+      "mobileOverviewDisclosure": true,
+      "navigationExact": true,
+      "guestSaveReloadRemove": true,
+      "archiveRoute": true,
+      "noCloudWrites": true,
+      "errors": []
+    },
+    {
+      "preview": true,
+      "status": "pass",
+      "viewport": [
+        390,
+        844
+      ],
+      "firstReasonTop": 736,
+      "firstReasonBottom": 822,
+      "mobileOverviewDisclosure": true,
+      "navigationExact": true,
+      "guestSaveReloadRemove": true,
+      "archiveRoute": true,
+      "noCloudWrites": true,
+      "errors": []
+    }
+  ],
+  "errors": []
+}

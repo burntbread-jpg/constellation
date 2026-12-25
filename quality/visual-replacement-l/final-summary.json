@@ -1,0 +1,77 @@
+{
+  "schema": "constellation-L-delivery/1",
+  "denominator": {
+    "editions": 46,
+    "exposures": 68,
+    "originalKUnresolved": 18
+  },
+  "review": {
+    "initialCandidate": {
+      "strict": 38,
+      "contradiction": 9,
+      "partial": 3
+    },
+    "initialLegacy": {
+      "fail": 28,
+      "partial": 36,
+      "unverified": 4
+    },
+    "repairs": {
+      "strict": 8,
+      "partial": 1
+    }
+  },
+  "coverage": {
+    "replaced": 43,
+    "held": 18,
+    "legacy-unresolved": 7
+  },
+  "original18": {
+    "replaced": 14,
+    "legacy-unresolved": 4
+  },
+  "other50": {
+    "replaced": 29,
+    "held": 18,
+    "legacy-unresolved": 3
+  },
+  "approvedCandidates": 43,
+  "crossMediumReplacements": 24,
+  "uniqueTargetEditions": 32,
+  "checkedPairURLs": 72,
+  "specialSourceReplacements": 3,
+  "priorProtected": {
+    "KReplacements": 103,
+    "KReverified": 2,
+    "JVerified": 29
+  },
+  "baseline": {
+    "visual": 890,
+    "visualBilateral": 525,
+    "zeroVisual": 225,
+    "averageUnique": 12.18705035971223,
+    "discoveryNoNew": 4
+  },
+  "after": {
+    "visual": 872,
+    "visualBilateral": 556,
+    "zeroVisual": 227,
+    "averageUnique": 12.154676258992806,
+    "discoveryNoNew": 4,
+    "repeatSameReason": 0,
+    "otherTabsDelta": {
+      "discovery": 7
+    }
+  },
+  "gates": {
+    "diversity": false,
+    "discovery": true,
+    "verifiedFixedRowAccounting": true
+  },
+  "hashes": {
+    "queue": "e0b69d7f09637723c6d54637a479f203e759b376e92bc3586288dac9df12e90c",
+    "worker": "48c40d354e50d8a8c375590d562c9075af5f16e6c2e7912af2ed1a9c0edd1c85",
+    "admission": "364b239150fc732ae0fd4918c05820427b0f7525bc6d8cb70eceb996eef7d320",
+    "replay": "8cd79738b74540e46e715ee33f001702c8fe0f71de1e1f3abf57d647f2495c3b"
+  }
+}

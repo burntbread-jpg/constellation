@@ -1,0 +1,365 @@
+[
+  {
+    "id": "6e5d8499063838995863",
+    "source": "FILM|1990|대부 3",
+    "sourceId": "tmdb:movie:242",
+    "sourceCreator": "프랜시스 포드 코폴라",
+    "mode": "idea",
+    "target": "BOOK|1866|죄와 벌",
+    "targetId": "catalog:book:죄와벌:series",
+    "targetCreator": "표도르 도스토옙스키",
+    "reason": "마이클은 가문의 재산을 합법으로 돌려놓아도 용서까지 결재받을 순 없다. 라스콜니코프는 자신에게 살인할 자격이 있다는 가설을 자기 손으로 시험한다.",
+    "sources": []
+  },
+  {
+    "id": "5c1c13f4f1b27987ee4d",
+    "source": "BOOK|2024|퍼펙트 블루 (Perfect blue) 1",
+    "sourceId": "googlebooks:AvsXEQAAQBAJ",
+    "sourceCreator": "곡벽",
+    "mode": "visual",
+    "target": "FILM|1972|솔라리스",
+    "targetId": "catalog:film:솔라리스:1972",
+    "targetCreator": "안드레이 타르콥스키",
+    "reason": "〈퍼펙트 블루 (Perfect blue) 1〉과 〈솔라리스〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "3b933e1df85783d3f2b2",
+    "source": "FILM|1968|2001 스페이스 오디세이",
+    "sourceId": "tmdb:movie:62",
+    "sourceCreator": "스탠리 큐브릭",
+    "mode": "visual",
+    "target": "ANIME|2003|텍스놀라이즈",
+    "targetId": "catalog:anime:텍스놀라이즈:2003",
+    "targetCreator": "하마사키 히로시",
+    "reason": "〈2001 스페이스 오디세이〉과 〈텍스놀라이즈〉 사이의 영상·작화·화면 구성은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "971d5e55ef48186d357a",
+    "source": "FILM|1981|버닝",
+    "sourceId": "tmdb:movie:24124",
+    "sourceCreator": "토니 메일럼",
+    "mode": "discovery",
+    "target": "MANGA|1989|베르세르크",
+    "targetId": "catalog:manga:베르세르크:series",
+    "targetCreator": "미우라 켄타로",
+    "reason": "캠프의 나뭇가지 사이에서 관리인이 들고 돌아온 전지가위가 원래 용도를 잃는다. 가츠에게 숲속의 해가 진다는 건 잠들 수 없는 싸움의 시작이다.",
+    "sources": []
+  },
+  {
+    "id": "028b6918e694bf54fab0",
+    "source": "BOOK|2024|변신",
+    "sourceId": "googlebooks:wfb-EAAAQBAJ",
+    "sourceCreator": "김남열",
+    "mode": "discovery",
+    "target": "FILM|2019|타오르는 여인의 초상",
+    "targetId": "catalog:film:타오르는여인의초상:2019",
+    "targetCreator": "셀린 시아마",
+    "reason": "〈변신〉과 〈타오르는 여인의 초상〉 사이의 새롭게 발견할 구체적인 지점은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "1781ab6ab7d2222ec49e",
+    "source": "BOOK|2011|Persona normal",
+    "sourceId": "openlibrary:/works/OL19953446W",
+    "sourceCreator": "Benito Taibo",
+    "mode": "idea",
+    "target": "FILM|2014|인터스텔라",
+    "targetId": "catalog:film:인터스텔라:2014",
+    "targetCreator": "크리스토퍼 놀런",
+    "reason": "〈Persona normal〉과 〈인터스텔라〉 사이의 가치와 질문은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "5925eeb13bd9518e2631",
+    "source": "BOOK|2017|저스트 더 투 오브 어스",
+    "sourceId": "googlebooks:pCJEDwAAQBAJ",
+    "sourceCreator": "류향(오렌지향기)",
+    "mode": "mood",
+    "target": "FILM|2000|화양연화",
+    "targetId": "fallback:film:in-the-mood",
+    "targetCreator": "왕가위",
+    "reason": "《저스트 더 투 오브 어스》의 수혁은 매일 세 끼를 마련해 주는 도시락집 주인 윤아가 자신에게 거리를 두는 것을 느끼면서 점점 그 사람을 궁금해한다. 《화양연화》에서는 정중한 이웃 관계였던 차우와 수리전이 배우자에 대한 발견 뒤 가까워진다. 생활에 반복해서 들어오는 사람이 낯선 친밀함으로 다가오는 섬세한 설렘과 조심스러움을 이어 볼 수 있다.",
+    "sources": [
+      {
+        "edition": "BOOK|2017|저스트 더 투 오브 어스",
+        "source": "https://www.yes24.com/product/goods/40214728",
+        "label": "신영미디어 제공 소설 소개·2017년 1권",
+        "facet": "mood",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2000|화양연화",
+        "source": "https://www.criterion.com/films/198-in-the-mood-for-love",
+        "label": "Criterion 감독 발언 포함",
+        "facet": "mood",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "30d0f2d7ec6d88f143aa",
+    "source": "BOOK|2017|나를 보는 당신을 바라보았다",
+    "sourceId": "googlebooks:txNkDwAAQBAJ",
+    "sourceCreator": "김혜리",
+    "mode": "deep",
+    "target": "FILM|2022|애프터썬",
+    "targetId": "catalog:film:애프터썬:2022",
+    "targetCreator": "샬롯 웰스",
+    "reason": "《나를 보는 당신을 바라보았다》는 김혜리가 영화로 마주한 개인적인 기억과 감각을 자신의 관람 경험을 통해 기록한 영화 일기를 엮는다. 《애프터썬》에서 성인 소피는 아버지와 보낸 휴가의 미니DV 영상 사이에 실제 기억과 상상으로 빈틈을 채운다. 파편적 화면을 다시 바라보는 이의 경험으로 재구성한다는 공통된 구조가 비평 에세이와 기억의 영화라는 서로 다른 매체에서 드러난다.",
+    "sources": [
+      {
+        "edition": "BOOK|2017|나를 보는 당신을 바라보았다",
+        "source": "https://acrossbook.com/upload/book/press/59-%EB%82%98%EB%A5%BC%20%EB%B3%B4%EB%8A%94%20%EB%8B%B9%EC%8B%A0%EC%9D%84%20%EB%B0%94%EB%9D%BC%EB%B3%B4%EC%95%98%EB%8B%A4-%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C.pdf#page=1",
+        "label": "어크로스 초판 공식 신간 소개 자료",
+        "facet": "deep",
+        "kind": "observed"
+      },
+      {
+        "edition": "FILM|2022|애프터썬",
+        "source": "https://www.semainedelacritique.com/en/edition/2022/movie/aftersun",
+        "label": "칸 비평가주간 공식 소개",
+        "facet": "deep",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "9c08bcfc52b6a043fc77",
+    "source": "BOOK|2026|생각이 크는 인문학 31 - 인구",
+    "sourceId": "googlebooks:WtkDEgAAQBAJ",
+    "sourceCreator": "이상림",
+    "mode": "idea",
+    "target": "BOOK|1985|시녀 이야기",
+    "targetId": "catalog:book:시녀이야기:series",
+    "targetCreator": "마거릿 애트우드",
+    "reason": "《생각이 크는 인문학 31 - 인구》는 출산율과 인구 변화의 사회적 영향을 설명하고 국가가 출산을 정해도 되는지 질문한다. 《시녀 이야기》에서는 출산을 통치의 도구로 삼은 길리어드가 오브프레드에게 정해진 역할을 강요한다. 인구 문제에 대응하는 집단의 목적이 개인의 신체 결정권을 어디까지 제한할 수 있는지, 현실 논의와 디스토피아를 함께 살펴볼 수 있다.",
+    "sources": [
+      {
+        "edition": "BOOK|2026|생각이 크는 인문학 31 - 인구",
+        "source": "https://www.book21.com/book/book_view.html?bookSID=7504",
+        "label": "북이십일/을파소 공식 소개·목차",
+        "facet": "idea",
+        "kind": "observed"
+      },
+      {
+        "edition": "BOOK|1985|시녀 이야기",
+        "source": "https://www.penguinrandomhouse.com/books/815632/the-handmaids-tale-deluxe-edition-by-margaret-atwood/9798217009114/",
+        "label": "Penguin Random House 원작 출판사 소개·독서 자료",
+        "facet": "idea",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "cf45f5fc10cb0aa95181",
+    "source": "BOOK|2022|유리가면: 무서운 아이",
+    "sourceId": "googlebooks:QgubEQAAQBAJ",
+    "sourceCreator": "조영주",
+    "mode": "deep",
+    "target": "ANIME|1984|유리가면",
+    "targetId": "tmdb:tv:76472",
+    "targetCreator": "스기이 기사부로 · 츠노다 토시타카 · 사카모토 유사쿠",
+    "reason": "《유리가면: 무서운 아이》의 유경은 교실에서 따돌림을 겪는 가운데 좋아하는 글을 쓰며 자기 길을 찾으려 한다. 작가가 제목을 빌린 《유리가면》 1984년 애니에서는 마야가 엄격한 훈련을 받아 자신이 원하는 연극 배역에 도전한다. 만화 속 창작자의 열망이 다른 청소년의 자전적 성장 소설에서 자기 자신을 지키는 이야기로 바뀌었다는 실제 창작 연결이다.",
+    "sources": [
+      {
+        "edition": "BOOK|2022|유리가면: 무서운 아이",
+        "source": "https://www.yes24.com/product/goods/114333343?ReviewYn=Y",
+        "label": "생각학교 출판사 제공 책 소개·본문 인용",
+        "facet": "deep",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|1984|유리가면",
+        "source": "https://eiken-anime.jp/project/garakame/",
+        "label": "에이켄 1984년 애니 공식 소개",
+        "facet": "deep",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "63aed1aacb273850d1f3",
+    "source": "BOOK|1990|Sexual Personae",
+    "sourceId": "openlibrary:/works/OL15839803W",
+    "sourceCreator": "Camille Paglia",
+    "mode": "idea",
+    "target": "ANIME|1999|소녀혁명 우테나 - Adolescence 묵시록",
+    "targetId": "tmdb:movie:19738",
+    "targetCreator": "이쿠하라 쿠니히코",
+    "reason": "《Sexual Personae》에서 파글리아는 양성성, 에로티시즘, 예술 속 인물 유형이 서구 문화에 반복되어 나타나는 방식을 살핀다. 1999년 극장판 《소녀혁명 우테나 - Adolescence 묵시록》에서는 왕자가 되려는 소녀 우테나와 결투의 보상 역할을 강요받는 장미의 신부 안시가 만난다. 왕자와 신부 같은 문화적 표상은 개인의 성별과 욕망을 어떻게 규정하고, 그 표상의 규칙을 거부하면 어떤 자유가 가능한지 함께 생각하게 한다.",
+    "sources": [
+      {
+        "edition": "BOOK|1990|Sexual Personae",
+        "source": "https://yalebooks.yale.edu/book/9780300182132/sexual-personae/",
+        "label": "Yale University Press 원저 소개",
+        "facet": "idea",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|1999|소녀혁명 우테나 - Adolescence 묵시록",
+        "source": "https://gkids.com/2026/05/28/gkids-acquires-north-american-theatrical-rights-and-sets-nationwide-release-for-adolescence-of-utena-in-theatres-for-two-nights-only-on-june-21-22/",
+        "label": "GKIDS 1999 극장판 공식 재개봉 발표",
+        "facet": "idea",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "5c2d7dadba52512514c4",
+    "source": "FILM|2003|올드보이",
+    "sourceId": "tmdb:movie:670",
+    "sourceCreator": "박찬욱",
+    "mode": "story",
+    "target": "ANIME|2004|몬스터",
+    "targetId": "catalog:anime:몬스터:2004",
+    "targetCreator": "코지마 마사유키",
+    "reason": "〈올드보이〉의 오대수는 이유도 모른 채 15년간 갇혔다가 풀려난 뒤 닷새 안에 자신의 과거와 가해자를 찾아야 한다. 〈몬스터〉의 덴마는 과거에 자신이 살려 준 요한을 뒤쫓으면서도 경찰에게 범인으로 의심받는다. 두 인물 모두 현재의 사건을 해결하려면 과거의 인간관계를 다시 추적해야 하지만, 한쪽은 복수의 대상과 감금 이유를, 다른 쪽은 자신이 살린 생명이 남긴 폭력과 책임을 마주한다.",
+    "sources": [
+      {
+        "edition": "FILM|2003|올드보이",
+        "source": "https://www.neonrated.com/film/oldboy",
+        "label": "NEON 2003 원판 재개봉 공식 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2004|몬스터",
+        "source": "https://www.b-ch.com/titles/2479/",
+        "label": "Bandai Channel 2004 TV 애니",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "1a1cac2327d18e7097d4",
+    "source": "TV|2022|상점가의 피아니스트",
+    "sourceId": "tmdb:tv:209114",
+    "sourceCreator": "川島直人·吉川鮎太",
+    "mode": "story",
+    "target": "ANIME|2014|바라카몬",
+    "targetId": "anilist:20722",
+    "targetCreator": "타치바나 마사키",
+    "reason": "《상점가의 피아니스트》에서 렌은 전기 기술자로 방문한 악기점의 스트리트 피아노를 통해 음악과 사람들을 다시 만난다. 《바라카몬》 4화에서는 창작 슬럼프에 빠진 한다가 주민의 배에 이름을 써 달라는 부탁을 받고 익숙한 도구가 아닌 페인트와 철판에서 예술을 다시 시도한다. 예술의 재출발이 거창한 무대가 아니라 생활 속 작은 의뢰에서 비롯된다는 흐름이 닮았다.",
+    "sources": [
+      {
+        "edition": "TV|2022|상점가의 피아니스트",
+        "source": "https://member.jp.yamaha.com/topics/myujin/2022/wm-59459",
+        "label": "악기 협력사 Yamaha의 주연 배우 직접 인터뷰",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2014|바라카몬",
+        "source": "https://www.vap.co.jp/barakamon/story/s04.html",
+        "label": "VAP · 2014년 TV 애니메이션 4화 공식 줄거리와 장면 10점",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "23f8e31abfe953a3d7bb",
+    "source": "BOOK|2005|실크로드를달려온신라왕족",
+    "sourceId": "googlebooks:AIpEAAAAMAAJ",
+    "sourceCreator": "정형진",
+    "mode": "mood",
+    "target": "FILM|2004|이터널 선샤인",
+    "targetId": "fallback:film:eternal-sunshine",
+    "targetCreator": "미셸 공드리",
+    "reason": "〈실크로드를달려온신라왕족〉과 〈이터널 선샤인〉 사이의 정서와 여운은 아직 구체 근거를 확인하지 못했어요. 탐색 후보로만 제안합니다.",
+    "sources": []
+  },
+  {
+    "id": "f0b63eb69b254f1a1eb4",
+    "source": "BOOK|2025|사랑해요 보물섬 남해 탐방",
+    "sourceId": "googlebooks:SHKDEQAAQBAJ",
+    "sourceCreator": "강선영원 행복여행",
+    "mode": "deep",
+    "target": "ANIME|2014|바라카몬",
+    "targetId": "anilist:20722",
+    "targetCreator": "타치바나 마사키",
+    "reason": "《사랑해요 보물섬 남해 탐방》은 관광지 목록 대신 관광창업 사례 발표와 마을활력 커뮤니티 활동을 위한 탐방을 기록한다. 《바라카몬》 4화에서는 섬 주민이 슬럼프에 빠진 서예가 한다에게 배 옆면에 이름을 써 달라고 부탁한다. 방문한 지역을 소비하는 데 그치지 않고 그곳에 사는 사람의 생활 문제에 직접 참여한다는 관점을 연결한다.",
+    "sources": [
+      {
+        "edition": "BOOK|2025|사랑해요 보물섬 남해 탐방",
+        "source": "https://ridibooks.com/books/5273008116",
+        "label": "작가와 출판사 제공 도서 목차",
+        "facet": "deep",
+        "kind": "observed"
+      },
+      {
+        "edition": "ANIME|2014|바라카몬",
+        "source": "https://www.vap.co.jp/barakamon/story/s04.html",
+        "label": "VAP 2014년 TV 애니 4화 공식 줄거리",
+        "facet": "deep",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "bb979c05c96d7b3a4476",
+    "source": "FILM|2016|빙하: 살인의 추억",
+    "sourceId": "tmdb:movie:397014",
+    "sourceCreator": "Xu Wei",
+    "mode": "deep",
+    "target": "MANGA|2020|장송의 프리렌",
+    "targetId": "catalog:manga:장송의프리렌:series",
+    "targetCreator": "야마다 카네히토 · 아베 츠카사",
+    "reason": "연결 적합성은 미검증이에요. 기존 매체를 건너 잇는 구조 출처 조사에서 찾은 비교용 단서입니다.\n〈빙하: 살인의 추억〉 얼어붙은 강의 사건을 조사하는 노련한 형사와 상하이 납치 사건을 맡은 신참 형사는 화학공장의 폐수 문제에서 두 사건의 연결고리를 발견한다.\n〈장송의 프리렌〉 승리 후 수십 년이 지나 옛 동료의 장례에 참석한 프리렌은 동료들의 마지막 소망을 이루려고 새 여정을 시작한다.",
+    "sources": [
+      {
+        "edition": "FILM|2016|빙하: 살인의 추억",
+        "source": "https://www.tving.com/contents/M000145875",
+        "label": "TVING 공식 영화 소개",
+        "facet": "story",
+        "kind": "observed"
+      },
+      {
+        "edition": "MANGA|2020|장송의 프리렌",
+        "source": "https://www.viz.com/manga-books/manga/frieren-beyond-journey-s-end-volume-1/product/6872",
+        "label": "VIZ 원작 만화 출판사 안내",
+        "facet": "story",
+        "kind": "observed"
+      }
+    ]
+  },
+  {
+    "id": "417f44a381324ad69f40",
+    "source": "FILM|1984|아마데우스",
+    "sourceId": "tmdb:movie:279",
+    "sourceCreator": "밀로시 포르만",
+    "mode": "mood",
+    "target": "ANIME|1997|퍼펙트 블루",
+    "targetId": "fallback:anime:perfect-blue",
+    "targetCreator": "콘 사토시",
+    "reason": "살리에리가 듣고 싶은 모차르트와 팬이 보고 싶은 미마에게는 정작 무대 위의 본인이 끼어들 자리가 없다.",
+    "sources": []
+  },
+  {
+    "id": "10601040aae3a5590ead",
+    "source": "BOOK|2026|풍진동 시네마 천국",
+    "sourceId": "googlebooks:JSbSEQAAQBAJ",
+    "sourceCreator": "임진평, 고희은 ",
+    "mode": "story",
+    "target": "FILM|2019|작은 아씨들",
+    "targetId": "tmdb:movie:331482",
+    "targetCreator": "그레타 거윅",
+    "reason": "동네 극장이 표를 사지 않은 이웃에게도 문을 열고 마치 자매의 다락방 극장은 외로운 이웃 소년까지 단원으로 받아들인다.",
+    "sources": []
+  },
+  {
+    "id": "139144e29796114ee59e",
+    "source": "MANGA|2015|From the Sky",
+    "sourceId": "googlebooks:k3EBCwAAQBAJ",
+    "sourceCreator": "Andrew Schroeder",
+    "mode": "idea",
+    "target": "FILM|2014|인터스텔라",
+    "targetId": "catalog:film:인터스텔라:2014",
+    "targetCreator": "크리스토퍼 놀런",
+    "reason": "2015년 Andrew Schroeder의 〈From the Sky〉는 Google Books의 소설 전자책 기록이며 만화 판본 여부가 확인되지 않았어요. 이 연결은 탐색 후보로만 제안합니다.",
+    "sources": []
+  }
+]

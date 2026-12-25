@@ -1,0 +1,79 @@
+[
+  {
+    "priorPanel": 1,
+    "id": "9dbd0df21dfab8eff3d6",
+    "source": "ANIME|2019|Sora no Aosa wo Shiru Hito yo",
+    "target": "BOOK|1981|한밤의 아이들",
+    "mode": "story",
+    "originalReason": "고향에 돌아온 남자 옆에 그 동네를 떠나지 않은 열일곱 살의 자신이 서 있다. 살림의 출생 시각이 곧 인도의 독립 시각이라 그의 나이가 나라의 나이다.",
+    "originalGrade": "contradiction",
+    "rationale": "Official Aniplex identifies returning adult Shinnosuke and 18-year-old younger Shinnosuke from 13 years before, not 17; 17 is Aoi. Rushdie publisher verifies Saleem's birth synchronized with Indian independence. A time/age juxtaposition also lacks causal narrative bridge.",
+    "checked": [
+      "https://www.aniplex.co.jp/lineup/soraao/",
+      "https://www.penguin.co.uk/books/353449/midnights-children-by-rushdie-salman/9780099578512"
+    ],
+    "action": "Quarantine exact unsupported legacy phrase in default reason layer; no promotion or score revision."
+  },
+  {
+    "priorPanel": 1,
+    "id": "8c847f258bcb8226b65c",
+    "source": "ANIME|2026|장송의 프리렌 2기",
+    "target": "BOOK|1925|위대한 개츠비",
+    "mode": "deep",
+    "originalReason": "천 년을 산 프리렌은 페른의 생일 선물을 고르느라 하루가 짧다. 개츠비가 만 건너 데이지에게서 돌려받으려는 건 함께 살지 못한 오 년이다.",
+    "originalGrade": "contradiction",
+    "rationale": "Frieren gifting Fern the birthday hair ornament is an explicit season 1 episode 3 scene, confirmed by actor interview answer on FIRST season and official first-season episode. No second-season episode support. Gatsby's five years and Daisy are genuine, but wrong source season blocks strict.",
+    "checked": [
+      "https://frieren-anime.jp/story/1st/ep03/",
+      "https://www.crank-in.net/interview/180715/1",
+      "https://www.gutenberg.org/ebooks/64317"
+    ],
+    "action": "Quarantine exact unsupported legacy phrase in default reason layer; no promotion or score revision."
+  },
+  {
+    "priorPanel": 1,
+    "id": "85d53e3ce4687648b01c",
+    "source": "BOOK|2017|강철의 꽃",
+    "target": "ANIME|2026|장송의 프리렌 2기",
+    "mode": "discovery",
+    "originalReason": "첫사랑과 체스를 두던 소녀는 황성에서 제 마음을 들키지 않고 다음 수를 둬야 한다. 천 년을 산 프리렌은 페른의 생일 선물을 고르느라 하루가 짧다.",
+    "originalGrade": "contradiction",
+    "rationale": "2017 ebook retailer's publisher-supplied plot verifies childhood chess encounter in imperial palace and later career/reunion, though secret identity belongs chiefly to first love. Frieren's birthday gift episode is first-season episode 3, not 2026 season 2, verified by official listing and voice actor; no relevant discovery relation.",
+    "checked": [
+      "https://www.yes24.com/product/goods/45018435",
+      "https://frieren-anime.jp/story/1st/ep03/",
+      "https://www.crank-in.net/interview/180715/1"
+    ],
+    "action": "Quarantine exact unsupported legacy phrase in default reason layer; no promotion or score revision."
+  },
+  {
+    "priorPanel": 2,
+    "id": "766a39406628b16fed13",
+    "source": "FILM|2014|위플래쉬",
+    "target": "BOOK|1868|작은 아씨들",
+    "mode": "story",
+    "originalReason": "앤드루는 스승이 요구한 박자에, 조는 출판사가 요구한 결말에 자기 이름을 얼마나 남길 수 있을까?",
+    "originalGrade": "contradiction",
+    "rationale": "AFI confirms Fletcher’s coercive tempo demands. Original Little Women chapter 27 confirms Jo’s publisher demands abridgment and removal of parts, not a particular ending; pressure to marry Jo was on Alcott and dramatized in the 2019 film, not the stated novel’s Jo. This conflates adaptation/author with character.",
+    "checked": [
+      "https://catalog.afi.com/Catalog/moviedetails/70240",
+      "https://www.gutenberg.org/files/514/514-h/514-h.htm"
+    ],
+    "action": "Quarantine exact unsupported legacy phrase in default reason layer; no promotion or score revision."
+  },
+  {
+    "priorPanel": 3,
+    "id": "b3905ee68c84f0578119",
+    "source": "FILM|1997|가타카",
+    "target": "ANIME|1988|건버스터",
+    "mode": "deep",
+    "originalReason": "빈센트는 출생 때 미리 인쇄된 인생을 거슬러 남의 이름으로 우주에 지원한다. 건버스터의 두 기체가 합쳐지려면 선배가 먼저 후배에게 약한 모습을 보여야 한다.",
+    "originalGrade": "partial",
+    "rationale": "Sony는 빈센트의 우주 진출을 위한 신분 도용을 확인한다. 5화 비공식 에피소드 기록에는 카즈미가 울음을 터뜨리고 노리코가 진정시킨 뒤 두 기체가 합쳐진다고 나오지만, 약한 모습을 반드시 먼저 보여야 하는 기계적 조건은 아니다. 두 사건 사이 공통 메커니즘이나 중요한 차이도 제시되지 않았다.",
+    "checked": [
+      "https://www.sonypictures.com/movies/gattaca",
+      "https://www.gunbuster.net/gb_story_5.html"
+    ],
+    "action": "Quarantine exact unsupported legacy phrase in default reason layer; no promotion or score revision."
+  }
+]

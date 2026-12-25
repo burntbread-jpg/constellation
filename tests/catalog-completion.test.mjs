@@ -87,12 +87,13 @@ test('new art is edition-bound HTTPS metadata and each publication change cites 
 test('all searchable illustrated rows survive provider failure; held IDs and secondary volumes stay out',async t=>{
   t.mock.method(globalThis,'fetch',async()=>new Response(null,{status:503}));
   const blocked=new Set(current.filter(w=>w.directOnly||w.catalogStatus==='quarantined').map(w=>w.id));
+  const exactAE=new Map(JSON.parse(await readFile('dist/client/search-editions-AE.json','utf8')).map(x=>[x.record.id,x.record]));
   const ids=new Set();
   for(const [index,work] of current.entries()){
     const result=await worker.fetch(request('search?q='+encodeURIComponent(work.title),index),{});
     assert.equal(result.status,200,work.title);
     const {items}=await result.json();
-    assert.ok(!items.some(w=>blocked.has(w.id)),work.title);
+    assert.ok(!items.some(w=>blocked.has(w.id)&&!(exactAE.has(w.id)&&w.searchIdentityVerifiedAE&&w.searchOnly&&w.editionLabel===exactAE.get(w.id).editionLabel)),work.title);
     if(!work.posterUrl||blocked.has(work.id))continue;
     const local=localReference(work);
     assert.ok(!ids.has(local.id),local.id);
