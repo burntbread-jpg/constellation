@@ -532,7 +532,7 @@ if(current===id&&arrival===origin)queueRecEvent('open',dimensions);
 }
 
 let reasonCardJob;
-function loadReasonCards(){return reasonCardJob ||= import('/reason-cards.js?v=6').catch(error=>{reasonCardJob=null;throw error})}
+function loadReasonCards(){return reasonCardJob ||= import('/reason-cards.js?v=7').catch(error=>{reasonCardJob=null;throw error})}
 async function renderRecs(){
 window.facetAF?.(0);
 const box=$('#recommendations'), selected=current, tabId=mode, key=`${current}:${mode}`;
@@ -608,7 +608,7 @@ recAbort?.abort();deckCache.clear();
 if(restore){recentTitles=[];recTrail.length=0;}
 else if(id!==current)recentTitles=origin||!scrollToDetails?[...recentTitles,works[current].title].slice(-10):[];
 arrival=origin;
-if(id!==current)$('#workDetails').open=false;
+if(id!==current)$('#workDetails').open=true;
 current=id;
 mode=restore?.mode||'deep';
 $$('#modeTabs button').forEach(b=>{
@@ -638,7 +638,7 @@ async function loadTasteProfile(){const owner=authUser;try{const r=await fetch('
 async function loadSimilarities(){const owner=authUser;try{const r=await fetch('/api/taste-similarities'),data=await r.json();if(owner===authUser)similarityEdges=r.ok?data.edges||[]:[]}catch{if(owner===authUser)similarityEdges=[]}}
 async function loadConnections(){const owner=authUser;try{const r=await fetch('/api/connections'),data=await r.json();if(owner!==authUser)return;connectionGraph=r.ok?(data.items||[]).filter(w=>w.mode!=='archive'):[];connectionGraph.forEach(w=>works[w.id]={...w,...works[w.id]})}catch{if(owner===authUser)connectionGraph=[]}}
 let graphTurn=0,graphLoading=false,meaningJob;
-function openMeaning(){meaningJob||=import('/archive-meaning.js?v=1').catch(()=>{meaningJob=null});void meaningJob.then(()=>window.archiveMeaning?.sync())}
+function openMeaning(){meaningJob||=import('/archive-meaning.js?v=2').catch(()=>{meaningJob=null});void meaningJob.then(()=>window.archiveMeaning?.sync())}
 async function loadConstellationGraph(){const owner=authUser,turn=++graphTurn,key=archive.join('|');graphLoading=true;window.archiveMeaning?.sync();try{const r=await fetch('/api/constellation'),data=await r.json();if(owner!==authUser||turn!==graphTurn||key!==archive.join('|'))return null;if(!r.ok)throw new Error(data.error||'constellation');constellationGraph={...data,archiveKey:key};(data.nodes||[]).forEach(w=>works[w.id]={...w,...works[w.id]});similarityEdges=(data.edges||[]).map(edge=>({sourceId:edge.sourceId,targetId:edge.targetId,similarity:edge.score}));return data}catch{if(owner===authUser&&turn===graphTurn){constellationGraph=null;await loadSimilarities()}return null}finally{if(owner===authUser&&turn===graphTurn){graphLoading=false;window.archiveMeaning?.sync()}}}
 const privateArchiveFields=['rating','myComment','aiComment','analysisStatus','analysis','archiveState','savedAt','updatedAt'];
 function clearArchiveSession(){
@@ -1138,18 +1138,7 @@ $('#orbitStatus').textContent = `${works[id].title} 선택됨`;
 });
 });
 $('#archiveCount').textContent='…';
-const mobileFirstMediaY=window.matchMedia('(max-width: 800px)');
-const mobileFirstOverviewY=$('#mobileWorkOverview'),mobileFirstStageY=$('#nebulaStage'),mobileFirstQuoteY=$('#workQuote');
-const stageHomeY=document.createComment('poster stage home'),quoteHomeY=document.createComment('editorial introduction home');
-mobileFirstStageY.before(stageHomeY);mobileFirstQuoteY.before(quoteHomeY);
-function syncMobileFirstY(){
-if(mobileFirstMediaY.matches){
-mobileFirstOverviewY.append(mobileFirstQuoteY,mobileFirstStageY);
-}else{
-stageHomeY.after(mobileFirstStageY);quoteHomeY.after(mobileFirstQuoteY);
-}
-}
-syncMobileFirstY();mobileFirstMediaY.addEventListener('change',syncMobileFirstY);
+// Legacy-design CH: the poster nebula and editorial quotation stay in their original hero/work positions at every viewport.
 if(!new URLSearchParams(location.search).has('work'))renderWork();
 initializeAuth().then(async()=>{
 authResolved=true;

@@ -184,21 +184,7 @@ $$('[data-orbit-pick]').forEach(button => {
   });
 });
 $('#archiveCount').textContent='…';
-// @internal On a narrow first view, keep the selected artwork and long editorial
-// @internal introduction available through the existing native disclosure. Reuse nodes
-// @internal (not duplicate IDs or controls), and restore the original desktop positions.
-const mobileFirstMediaY=window.matchMedia('(max-width: 800px)');
-const mobileFirstOverviewY=$('#mobileWorkOverview'),mobileFirstStageY=$('#nebulaStage'),mobileFirstQuoteY=$('#workQuote');
-const stageHomeY=document.createComment('poster stage home'),quoteHomeY=document.createComment('editorial introduction home');
-mobileFirstStageY.before(stageHomeY);mobileFirstQuoteY.before(quoteHomeY);
-function syncMobileFirstY(){
-  if(mobileFirstMediaY.matches){
-    mobileFirstOverviewY.append(mobileFirstQuoteY,mobileFirstStageY);
-  }else{
-    stageHomeY.after(mobileFirstStageY);quoteHomeY.after(mobileFirstQuoteY);
-  }
-}
-syncMobileFirstY();mobileFirstMediaY.addEventListener('change',syncMobileFirstY);
+// Legacy-design CH: the poster nebula and editorial quotation stay in their original hero/work positions at every viewport.
 if(!new URLSearchParams(location.search).has('work'))renderWork();
 initializeAuth().then(async()=>{
   authResolved=true;

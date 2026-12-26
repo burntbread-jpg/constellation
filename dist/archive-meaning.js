@@ -39,11 +39,14 @@ function paint(data,list){
  if(activePairs.length){const first=activePairs.slice(0,3),rest=activePairs.slice(3);body.innerHTML=first.map(a=>pairMarkup(a,list)).join('')+(rest.length?'<details class="meaning-more"><summary>연결 더 보기 · '+rest.length+'개</summary><div>'+rest.map(a=>pairMarkup(a,list)).join('')+'</div></details>':'')+(Number(data?.associationSummary?.verifiedConnections)>Number(data?.associations?.length)?'<p class="meaning-limit">확인된 연결 중 일부를 보여드려요.</p>':'');body.querySelectorAll('img').forEach(im=>{im.onerror=()=>im.remove()});return}
  notice('아직 저장한 작품 사이의 구체적인 연결 이유를 확인하지 못했어요. 다른 작품을 더 담으면 연결을 다시 찾아볼게요.','<button type="button" data-meaning-discover>다른 작품 탐색</button>');
 }
-function reset(){request?.abort();request=null;guestKey='';visibleKey='';activePairs=[];body.textContent='';panel.hidden=true;$('#archiveAnalysisDetails').open=false}
+function reset(){request?.abort();request=null;guestKey='';visibleKey='';activePairs=[];body.textContent='';panel.hidden=true;$('#archiveAnalysisDetails').open=true}
 function sync(){
  if($('#archiveView').hidden||!authResolved||(!authUser&&!window.trial?.active())){request?.abort();request=null;guestKey='';visibleKey='';activePairs=[];body.textContent='';panel.hidden=true;return}
  const list=saved(),key=fingerprint(list),owner=authUser,epoch=accountEpoch;
  const identity=(owner?'account:'+epoch:'trial')+key;
+ // Legacy visual map leads for signed-in owners; guest associations stay in the trial view.
+ const visualMap=$('#archiveAnalysisDetails'),archiveView=$('#archiveView');
+ if(owner){if(panel.previousElementSibling!==visualMap)visualMap.after(panel);}else if(panel.parentElement!==archiveView)archiveView.prepend(panel);
  panel.hidden=false;
  panel.querySelector('#meaningTitle').textContent=owner?'내 성좌의 이야기':'나의 첫 성좌 이야기';
  if(identity!==visibleKey){activePairs=[];body.textContent='';visibleKey=identity;$('#connectionDetail').textContent='별이나 연결선을 선택하면 확인된 이유를 볼 수 있어요.'}

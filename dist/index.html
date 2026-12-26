@@ -15,12 +15,12 @@
   <title>취향 성좌 — 장르 밖으로 이어지는 작품</title>
   <link rel="stylesheet" href="styles.css?v=3" />
   <link rel="stylesheet" href="live-search.css" />
-  <link rel="stylesheet" href="archive.css?v=56" />
+  <link rel="stylesheet" href="archive.css?v=57" />
   <link rel="stylesheet" href="pwa.css?v=45" />
   <link rel="stylesheet" href="accessibility.css?v=45" />
   <link rel="stylesheet" href="metadata.css?v=87" />
   <link rel="stylesheet" href="ai-ab.css?v=1" />
-  <link rel="stylesheet" href="poster-nebula.css?v=6" />
+  <link rel="stylesheet" href="poster-nebula.css?v=7" />
 </head>
 <body>
   <a class="skip-link" href="#mainContent">본문으로 건너뛰기</a>
@@ -44,8 +44,8 @@
       <div class="nebula-hero">
       <div class="intro">
         <p class="eyebrow">CROSS-MEDIA TASTE ARCHIVE</p>
-        <h1><span class="desktop-hero-copy">당신은 장르를 좋아하는 것이 아닐지도 모릅니다.</span><span class="mobile-hero-copy">취향이 이끄는 다음 작품</span></h1>
-        <p class="lead"><span class="desktop-hero-copy">좋아하는 작품 하나를 골라보세요. 작품을 좋아한 <em>이유</em>를 따라 장르 밖으로 데려가 드릴게요.</span><span class="mobile-hero-copy">좋아하는 작품을 고르고, 장르 밖의 연결을 발견하세요.</span></p>
+        <h1>당신은 장르를 좋아하는 것이 아닐지도 모릅니다.</h1>
+        <p class="lead">좋아하는 작품 하나를 골라보세요. 작품을 좋아한 <em>이유</em>를 따라 장르 밖으로 데려가 드릴게요.</p>
         <div class="search-wrap">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 5 5"></path></svg>
           <input id="searchInput" type="search" role="combobox" placeholder="영화·책·애니 제목을 검색하세요" autocomplete="off" aria-label="작품 검색" aria-autocomplete="list" aria-controls="searchResults" aria-expanded="false" />
@@ -82,10 +82,11 @@
         <div class="selected-work">
           <div class="work-copy">
             <img id="detailPoster" class="detail-poster" alt="" width="64" height="94" hidden />
-            <div class="work-meta"><span id="workType">ANIME</span><span>·</span><span id="workYear">1995</span></div>
+            <div class="work-meta"><span id="workType">ANIME</span><span>·</span><span id="workYear">1995</span><span id="workSource" class="award" hidden></span></div>
             <h2 id="workTitle">신세기 에반게리온</h2>
             <p id="workCreator">안노 히데아키</p>
             <blockquote id="workQuote">“고슴도치의 딜레마를 세계의 종말까지 밀어붙인 작품.”</blockquote>
+            <div id="tasteTags" class="tags"></div>
             <button id="saveBtn" class="save-btn"><span>＋</span> 내 성좌에 담기</button>
             <section id="saveAuthCard" class="inline-auth" aria-labelledby="saveAuthTitle" hidden>
               <h3 id="saveAuthTitle">이 작품을 내 성좌에 담으세요</h3>
@@ -94,14 +95,12 @@
               <p class="auth-message" role="status"></p>
             </section>
           </div>
-          <details class="work-facts" id="workDetails">
-            <summary>작품 상세 정보 <span class="desktop-hero-copy">수상·정보 출처·연결 지표</span><span class="mobile-hero-copy">소개·포스터·정보 출처</span></summary>
-            <div id="mobileWorkOverview"></div>
+          <details open class="work-facts" id="workDetails">
+            <summary>작품 정보 · 출처 <span>접기/펼치기</span></summary>
+            <div id="mobileWorkOverview" hidden></div>
             <div class="work-detail-grid">
               <section>
-                <div class="work-detail-label">작품 정보 출처 <span id="workSource" class="award" hidden></span></div>
-                <div id="tasteTags" class="tags"></div>
-                <div class="score-row"><span>연결 지표</span><strong id="bridgeScore">94</strong><div class="meter"><i id="bridgeMeter" style="width:94%"></i></div><small>작품 평점이 아닌 내부 연결 지표</small></div>
+                <div class="score-row"><span>BRIDGE SCORE</span><strong id="bridgeScore">94</strong><div class="meter"><i id="bridgeMeter" style="width:94%"></i></div><small>작품 평점이 아닌 내부 연결 지표</small></div>
                 <div id="bridgeAxes" class="bridge-axes" aria-label="매체별 연결 가능성"></div>
               </section>
               <section class="bridge-context">
@@ -135,7 +134,7 @@
         <p class="auth-message" role="status"></p>
       </section>
       <div id="archiveContent">
-      <details id="archiveAnalysisDetails" class="archive-analysis"><summary>취향 지도 · 분석 지표 · 리포트 보기</summary>
+      <details open id="archiveAnalysisDetails" class="archive-analysis"><summary>취향 지도 · 분석 지표 · 리포트 보기</summary>
       <div class="archive-head"><div><p class="eyebrow">MY CONSTELLATION</p><h1>나의 취향은<br />어떤 모양일까?</h1></div><p id="tasteStatement">저장한 작품의 취향 단서를 분석하고 있어요.</p></div>
       <div class="archive-grid">
         <div class="map-card">
@@ -315,6 +314,6 @@
     <p id="authMessage" class="auth-message" role="status"></p>
     <a class="auth-privacy" href="/privacy.html">개인정보 안내</a>
   </dialog>
-  <script src="app.js?v=131.4"></script>
+  <script src="app.js?v=131.5"></script>
 </body>
 </html>

@@ -87,7 +87,7 @@ async function openRecommendation(card){
 }
 
 let reasonCardJob;
-function loadReasonCards(){return reasonCardJob ||= import('/reason-cards.js?v=6').catch(error=>{reasonCardJob=null;throw error})}
+function loadReasonCards(){return reasonCardJob ||= import('/reason-cards.js?v=7').catch(error=>{reasonCardJob=null;throw error})}
 async function renderRecs(){
   window.facetAF?.(0);
   const box=$('#recommendations'), selected=current, tabId=mode, key=`${current}:${mode}`;
@@ -165,7 +165,7 @@ async function selectWork(id,{scrollToDetails=true,origin=null,restore=null}={})
   if(restore){recentTitles=[];recTrail.length=0;}
   else if(id!==current)recentTitles=origin||!scrollToDetails?[...recentTitles,works[current].title].slice(-10):[];
   arrival=origin;
-  if(id!==current)$('#workDetails').open=false;
+  if(id!==current)$('#workDetails').open=true;
   current=id;
   mode=restore?.mode||'deep';
   $$('#modeTabs button').forEach(b=>{
