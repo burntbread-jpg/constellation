@@ -108,7 +108,8 @@ function knownLegacyErrorAD(a,b,reason) {
  return keys.includes('ANIME|2026|장송의 프리렌 2기')&&/페른의 생일 선물/.test(reason)
  ||keys.includes('ANIME|2019|Sora no Aosa wo Shiru Hito yo')&&/열일곱 살의 자신/.test(reason)
  ||both('FILM|2014|위플래쉬','BOOK|1868|작은 아씨들')&&/출판사가 요구한 결말/.test(reason)
- ||both('FILM|1997|가타카','ANIME|1988|건버스터')&&/합쳐지려면 선배가 먼저 후배에게 약한 모습을/.test(reason);
+ ||both('FILM|1997|가타카','ANIME|1988|건버스터')&&/합쳐지려면 선배가 먼저 후배에게 약한 모습을/.test(reason)
+ ||keys.includes('FILM|1999|어스')&&/유모를 하루 만에 다른 나라 사람/.test(reason);
 }
 function legacyHypothesisM(a,b,mode,reason,basis){
  if(knownLegacyErrorAD(a,b,reason))return null;
@@ -190,7 +191,12 @@ function checkedCandidatesAC(source,mode){
   if(ref.length!==1||ref[0].directOnly||ref[0].catalogStatus==='quarantined')continue;
   const w=ref[0],ids=[w.id,w.providerId,w.canonicalKey?'catalog:'+w.canonicalKey:null,...p.targetIds].filter(id=>id&&p.targetIds.includes(id)&&!CATALOG_NON_WORK_IDS.has(id)&&id!=='catalog:undefined');
   const candidate=publicCandidates.find(w=>matchesReasonIdentityM(w,p.target,p.targetIds,p.targetCreator))||ids[0]&&{...w,id:ids[0],description:w.description||w.editorialIntro,source:'검수 카탈로그',editionVerified:w.mediaType==='BOOK'};
-  if(!candidate||!recommendationReady(candidate)||!exactReasonAC(source,candidate,mode))continue;
+  // An exact vetted comparison may refer to a title with a poetic editorial
+  // line but no provider synopsis. Use the factual target receipt only for the
+  // catalog eligibility check, never alter the text used by ranking. Explicit
+  // study metadata (title/category/tags), direct-only and identity vetoes stay.
+  const exactFact=!w.description&&candidate&&!recommendationReady(candidate)&&!isStudyBookMetadata({...candidate,description:''})&&p.citations.filter(c=>c.edition===p.target&&c.kind==='observed'&&c.anchor).map(c=>c.anchor).join(' · ');
+  if(!candidate||(!recommendationReady(candidate)&&!(exactFact&&recommendationReady({...candidate,description:exactFact})))||!exactReasonAC(source,candidate,mode))continue;
   const k=cardKey(candidate.title);if(!items.has(k))items.set(k,candidate);
  }
  return [...items.values()];
@@ -208,4 +214,207 @@ function allocateDirectTitlesAC(pools){
  }
  for(const mode of order)claim(mode,new Set());
  return {owners,byMode};
+}
+
+// Experimental opt-in read-only bridge finder. This does not alter the default
+// recommendation deck or infer why a user liked a work. Each offered observation
+// is literally the saved-work side of an already attested exact relation.
+function personalFacetObservationAF(p){
+ const a=p.source.split('|').slice(2).join('|'),b=p.target.split('|').slice(2).join('|');
+ const escap=x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+ const patterns=[new RegExp('〈'+escap(a)+'〉\\s*[:：]?\\s*([^\\n]+)','g'),new RegExp('《'+escap(a)+'》[^\\n。.!?]+','g')];
+ for(let i=0;i<patterns.length;i++)for(const m of p.reason.matchAll(patterns[i])){
+  let v=(i===0?m[1].split(/[〈《]/)[0]:m[0]).trim();
+  if(v.length>15&&!v.includes(b))return v;
+ }
+ return null;
+}
+function personalFacetPreviewAF(source,mode,archiveRows,available,shown,exposed,previousReasons,request,discovery){
+ const blank={items:[],mode,scope:'facet-preview',engine:'explicit-saved-observation-experiment',cached:false,facetPreview:{choices:[],matches:[],selected:null}};
+ if(discovery)return blank;
+ const checked=(a,b)=>{const p=exactReasonM(a,b,mode);return catalogProofW(p)&&!p.discoveryFrom?p:null;};
+ const eligible=c=>available(c)&&!shown.has(cardKey(c.title))&&!exposed.has(cardKey(c.title))&&!reasonWasSeenM(previousReasons.get(cardKey(c.title)),checked(source,c)?.reason);
+ // Independent opt-in blind panel 2026-12-25 found this precise source-side
+ // VISUAL comparison partial; do not expose it as a verified personal bridge.
+ // Ordinary recommendations and other modes/editions remain unchanged.
+ const partialHold=c=>mode==='visual'&&editionKey(source)==='FILM|2019|어스'&&editionKey(c)==='FILM|2000|화양연화';
+ const sourceCandidates=exactReasonCandidatesM(source,mode).filter(c=>checked(source,c)&&eligible(c)&&!partialHold(c));
+ const choices=[],links=[];
+ for(const row of archiveRows){
+  if(!row.work_json?.title||!row.work_id)continue;
+  const saved=row.work_json.media_type?{...row.work_json,id:row.work_id}:normalizeWork({...row.work_json,id:row.work_id});
+  if(editionKey(saved)===editionKey(source)){
+   const same=sameSavedFocusAG(source,saved,mode,row.work_id,request,c=>available(c)&&!shown.has(cardKey(c.title))&&!exposed.has(cardKey(c.title)),previousReasons);choices.push(...same.choices);links.push(...same.links);continue;
+  }
+  const options=new Map();
+  // Options are not restricted to currently matching candidates, so an unmet
+  // motivating observation is an honest empty result rather than disappearing.
+  for(const candidate of exactReasonCandidatesM(saved,mode)){
+    const p=checked(saved,candidate),observation=p&&personalFacetObservationAF(p);
+    if(!observation)continue;
+    if(!options.has(observation))options.set(observation,[]);
+    options.get(observation).push({candidate,p});
+  }
+  for(const [observation,refs] of options){
+    const observationId=reasonTokenM('facet-af|'+editionKey(saved)+'|'+row.work_id+'|'+mode+'|'+observation);
+    const choice={savedId:row.work_id,savedTitle:saved.title,mode,observation,observationId};
+    choices.push(choice);
+    if(request.savedId!==row.work_id||request.observationId!==observationId)continue;
+    for(const c of sourceCandidates){
+      const q=checked(saved,c),r=checked(source,c);
+      if(!q||!r||personalFacetObservationAF(q)!==observation)continue;
+      links.push({work:c,sourceProof:{reason:r.reason,receipt:r.receipt,citations:r.citations},savedProof:{reason:q.reason,receipt:q.receipt,citations:q.citations}});
+    }
+  }
+ }
+ blank.facetPreview.choices=choices;
+ const selected=choices.find(x=>x.savedId===request.savedId&&x.observationId===request.observationId)||null;
+ blank.facetPreview.selected=selected;
+ if(selected&&choices.filter(x=>x.savedId===request.savedId&&x.observationId===request.observationId).length===1)blank.facetPreview.matches=links;
+ return blank;
+}
+
+// Exact same saved/current work: one individually verified comparison, not
+// two separate bridges. Curated motives and reusable observed source anchors
+// never change the ordinary deck or infer a taste from a rating.
+const focusAGKey=x=>String(x??'').normalize('NFKC').replace(/\s+/g,'').toLowerCase();
+function focusAGAnchor(p){return p.citations?.find(c=>c.edition===p.source&&c.kind==='observed'&&c.anchor?.trim())?.anchor?.trim()||null}
+function focusAGReady(p){
+ if(!catalogProofW(p)||p.discoveryFrom||!focusAGAnchor(p)||!p.citations?.some(c=>c.edition===p.target&&c.kind==='observed'&&c.anchor?.trim()))return null;
+ const refs=[...WORK_REFERENCES,...bridgeWorks].filter(w=>editionKey(w)===p.target&&creatorKeyM(w.creator)===creatorKeyM(p.targetCreator));
+ if(refs.length!==1||refs[0].directOnly||refs[0].catalogStatus==='quarantined')return null;
+ const ref=refs[0],rawId=[ref.id,ref.providerId,ref.canonicalKey?'catalog:'+ref.canonicalKey:null].find(x=>x&&p.targetIds.includes(x)&&!CATALOG_NON_WORK_IDS.has(x)&&x!=='catalog:undefined');
+ // AI edges bind an actual 553-edition exact-search receipt at build time.
+ // Search-only refs may lack raw canonicalKey entirely. Use that verified ID
+ // only for this exact newly adjudicated edge; never invent an alias/title ID.
+ const checkedAIId=/^(?:AI|AK|AL)-independent:|^AL-repair:/.test(p.receipt||'')&&Number.isInteger(p.verifiedTargetIndexAI)&&p.targetIds.includes(p.verifiedTargetIdAI)&&!CATALOG_NON_WORK_IDS.has(p.verifiedTargetIdAI)&&p.verifiedTargetIdAI!=='catalog:undefined'?p.verifiedTargetIdAI:null;
+ const id=rawId||checkedAIId;
+ const candidate=publicCandidates.find(w=>matchesReasonIdentityM(w,p.target,p.targetIds,p.targetCreator))||id&&{...ref,id,description:ref.description||ref.editorialIntro,source:'검수 카탈로그',editionVerified:ref.mediaType==='BOOK'};
+ if(!candidate||!matchesReasonIdentityM(candidate,p.target,p.targetIds,p.targetCreator))return null;
+ const exactFact=!ref.description&&!recommendationReady(candidate)&&!isStudyBookMetadata({...candidate,description:''})&&p.citations.filter(c=>c.edition===p.target&&c.kind==='observed'&&c.anchor).map(c=>c.anchor).join(' · ');
+ if(!recommendationReady(candidate)&&!(exactFact&&recommendationReady({...candidate,description:exactFact})))return null;
+ return candidate;
+}
+// Restore an already admitted comparison's independently observed anchors
+// only for the explicit saved-current-work explorer. The ordinary proof and
+// ranker remain byte-for-byte unchanged. No new facts from keywords or prose.
+const focusAHKey=p=>JSON.stringify([p.id,p.source,p.target,p.mode,p.receipt]);
+const focusAHRestored=new Map(PERSONAL_FACET_AH.restored.map(x=>[focusAHKey(x),x]));
+function focusAHProof(p){
+ const r=focusAHRestored.get(focusAHKey(p)),f=PERSONAL_FACET_AH.fix;
+ let e=r?{...p,citations:r.citations}:p;
+ if(e.id===f.id&&e.receipt===f.receipt&&e.source===f.source&&e.target===f.target&&e.mode===f.mode)
+  e={...e,citations:e.citations.map(c=>c.edition===f.target&&c.source===f.oldURL&&c.label===f.label?{...c,source:f.newURL}:c)};
+ return e;
+}
+// AI: same-source observation recovery is separate from relationship supply.
+// A previous independently reviewed pair may have a valid source fact even
+// when the other work is not an eligible new card. Do not turn it into a pair.
+const focusAIIndex=new Map(),focusAIKey=(ed,m)=>JSON.stringify([ed,m]),focusAILiteral=x=>String(x||'').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+const focusAIField={story:'story',mood:'mood',idea:'idea',visual:'form',deep:'story'};
+const focusAIFieldMode={story:'story',mood:'mood',idea:'idea',form:'visual'};
+const focusAISourceCitation=(c,ed)=>c.edition===ed&&c.kind==='observed'&&c.anchor?.trim()&&c.label?.trim()&&/^https:\/\//.test(c.source||'')&&!v130DisprovenSourceText(c.anchor);
+function focusAISourceObservationValid(c,mode,ed){
+ if(!focusAISourceCitation(c,ed)||focusAILiteral(c.anchor).length<18)return false;
+ if(mode==='visual'&&(!['form','supplement'].includes(c.facet)||ed.startsWith('BOOK|')&&!/표지|삽화|도판|인쇄|판면|페이지|지면|그림|지도|판화|인화 사진/.test(c.anchor)))return false;
+ if(/^(?:ISBN|Google Books(?: ID)?|AniList(?: ID)?|TMDB(?: ID)?|Open Library(?: ID)?)\b/i.test(c.anchor.trim()))return false;
+ return true;
+}
+function focusAIAddObservation(row){
+ const k=focusAIKey(row.source,row.mode);if(!focusAIIndex.has(k))focusAIIndex.set(k,[]);
+ const list=focusAIIndex.get(k),i=list.findIndex(e=>focusAGKey(e.observation)===focusAGKey(row.observation));if(i<0)list.push(row);else if(/^(?:AI|AJ)-source-independent:/.test(row.receipt)&&!/^(?:AI|AJ)-source-independent:/.test(list[i].receipt))list[i]=row;
+}
+// Build once from all existing exact approved directions, never from generic
+// tags or standalone unadjudicated inferred facts. Source-only recovery keeps
+// the role of the fact and mode provenance, not the earlier target claim.
+for(const e of [...VERIFIED_REASONS_M,...FIRST_CHECKED_AC,...PERSONAL_FACET_AH.reverse,...PERSONAL_FACET_AG]){
+ if(e.mode==='discovery'||REASON_HOLDS_X.has(e.id)||!catalogProofW(e)||v130DisprovenSourceText(e.reason))continue;
+ let p=focusAHProof(e);const f=PERSONAL_FACET_AI.generalFix;
+ p={...p,citations:p.citations.map(c=>c.edition===f.edition&&c.source===f.oldURL&&PERSONAL_FACET_AI.generalAllowed.some(x=>x.source===c.edition&&x.citations.some(v=>v.anchor===c.anchor&&v.source===c.source))?{...c,source:f.newURL,label:f.label}:c)};
+ for(const side of ['source','target']){
+  const ed=p[side],ids=p[side+'Ids'],creator=p[side+'Creator'];if(!ids?.length||!creator)continue;
+  for(const c of p.citations.filter(c=>focusAISourceCitation(c,ed))){
+   const modes=new Set([p.mode,focusAIFieldMode[c.facet]].filter(Boolean));
+   for(const mode of modes){
+    if(!focusAISourceObservationValid(c,mode,ed))continue;
+    focusAIAddObservation({source:ed,sourceCreator:creator,sourceIds:ids,mode,observation:c.anchor,receipt:p.receipt,citations:[c],sameOriginalMode:mode===p.mode,sourceSide:side==='source'});
+   }
+  }
+ }
+}
+for(const p of PERSONAL_FACET_AI.standalone)focusAIAddObservation({...p,sameOriginalMode:true,sourceSide:true});
+// AJ contains source-only observations, not candidates, and the build admits
+// only previously missing exact source/mode slots. Never create a relationship.
+const isAJSource=p=>/^AJ-(?:source-independent|general-individual|prior-source):|^AK-general-individual:/.test(p?.receipt||'');
+for(const p of PERSONAL_FACET_AJ.observations)focusAIAddObservation({...p,sameOriginalMode:true,sourceSide:true});
+// AK only fills previously missing exact identity/mode. If identical prose
+// is indexed under a different provider or unapproved receipt, keep the new
+// independently checked binding rather than treating prose as identity.
+for(const p of PERSONAL_FACET_AK.observations){
+ const k=focusAIKey(p.source,p.mode),old=focusAIIndex.get(k)||[];
+ if(!old.some(x=>x.receipt===p.receipt))focusAIIndex.set(k,[...old,{...p,sameOriginalMode:true,sourceSide:true}]);
+}
+function validAJSource(p){return isAJSource(p)&&p.factualBasis?.trim().length>=16&&p.observation?.trim()&&['observed','grounded-interpretation'].includes(p.readingType)&&!v130DisprovenSourceText(p.observation)&&!v130DisprovenSourceText(p.factualBasis)&&p.citations.every(c=>focusAISourceCitation(c,p.source))&&(p.mode!=='visual'||p.citations.some(c=>['form','supplement'].includes(c.facet)));}
+
+function focusAIObservedAlias(source,p){
+ const mode=p.mode,field=focusAIField[mode],f=INDEPENDENT_V130.get(p.source)?.[field];
+ if(!f||f.kind!=='observed'||v130QuarantinedLegacy.has(p.source)||REASON_FACT_CORRECTIONS_M.has(p.source+'|'+field)||v130DisprovenSourceText(f.text)||focusAILiteral(f.text).length<22)return null;
+ // An exact existing source observation may be a literal substring of the
+ // independently checked cited observation. No lexical similarity or topic
+ // threshold: every factual word is already in the approved source anchor.
+ const cites=p.citations.filter(c=>focusAISourceCitation(c,p.source)&&c.source===f.url&&focusAILiteral(c.anchor).includes(focusAILiteral(f.text)));
+ if(!cites.length||mode==='visual'&&!cites.some(c=>['form','supplement'].includes(c.facet)))return null;
+ return f.text;
+}
+function sameSavedFocusAG(source,saved,mode,savedId,request,eligible,previousReasons){
+ const choices=[],links=[],groups=new Map(),targets=new Set(),fits=p=>p.mode===mode&&matchesReasonIdentityM(source,p.source,p.sourceIds,p.sourceCreator)&&matchesReasonIdentityM(saved,p.source,p.sourceIds,p.sourceCreator);
+ const curated=PERSONAL_FACET_AG.filter(fits).slice().sort((a,b)=>a.priority-b.priority||a.id.localeCompare(b.id));
+ const ordinary=directEdgesAC(source,mode).filter(fits).map(focusAHProof),newDirections=PERSONAL_FACET_AH.reverse.filter(fits);
+ const initial=[...curated,...ordinary,...newDirections];
+ function add(p,{extra=false,alias=null}={}){
+  const obs=alias||p.observationAI||(p.motive?p.observation:focusAGAnchor(p));if(!obs||!extra&&targets.has(p.target))return;
+  const candidate=focusAGReady(p);
+  if(!candidate||!allowsScopedClaimH(source,candidate,mode,p.reason)||v130DisprovenSourceText(p.reason))return;
+  const group=p.motive?'motive:'+p.motive:'anchor:'+focusAGKey(obs);
+  if(!groups.has(group))groups.set(group,{observation:obs,entries:[],motive:p.motive||null});
+  const value=groups.get(group);if(/^(?:AK|AL)-independent:/.test(p.receipt||'')&&p.originalSourceProof)value.originalSourceProof=p.originalSourceProof;
+  const entries=value.entries;if(entries.some(x=>x.p.target===p.target))return;
+  entries.push({p,candidate});targets.add(p.target);
+ }
+ for(const p of initial)add(p);
+ // Preserve the curated Evangelion controls. For every other exact edition,
+ // recover receipts lost by early target dedup and literal observation aliases.
+ if(!curated.length){
+  const extras=[...exactReasonEdgesM(source,mode),...(firstACIndex.get(focusAIKey(editionKey(source),mode))||[])].filter(p=>!p.discoveryFrom&&fits(p)&&catalogProofW(p)).map(focusAHProof);
+  const oldKeys=new Set(initial.map(focusAHKey));
+  for(const p of extras)if(!oldKeys.has(focusAHKey(p)))add(p,{extra:true});
+  for(const p of [...initial,...extras]){
+   const alias=focusAIObservedAlias(source,p);
+   if(alias&&focusAGKey(alias)!==focusAGKey(focusAGAnchor(p)))add(p,{extra:true,alias});
+  }
+  for(const p of PERSONAL_FACET_AI.edges.filter(fits))add(p,{extra:true});
+  for(const p of PERSONAL_FACET_AK.edges.filter(fits))add(p,{extra:true});
+  for(const p of PERSONAL_FACET_AL.edges.filter(fits))add(p,{extra:true});
+  if(PERSONAL_FACET_AL.repair&&fits(PERSONAL_FACET_AL.repair))add(PERSONAL_FACET_AL.repair,{extra:true});
+  // If not a single valid paired interest is available, surface precisely
+  // one observed source fact, with its actual source. Never claim an alternative.
+  if(!groups.size){
+   const options=(focusAIIndex.get(focusAIKey(editionKey(source),mode))||[]).filter(fits).filter(p=>isAJSource(p)?validAJSource(p):p.citations.some(c=>focusAISourceObservationValid(c,mode,p.source))).filter(p=>isAJSource(p)||p.receipt.startsWith('AI-source-independent:')||PERSONAL_FACET_AI.generalModes.includes(mode)||PERSONAL_FACET_AI.generalAllowed.some(x=>x.source===p.source&&x.sourceId===source.id&&x.mode===mode&&focusAGKey(x.observation)===focusAGKey(p.observation)&&x.citations.some(v=>p.citations.some(c=>c.source===v.source&&c.anchor===v.anchor))));
+   options.sort((a,b)=>Number(/^(?:AI|AJ)-source-independent:/.test(b.receipt))-Number(/^(?:AI|AJ)-source-independent:/.test(a.receipt))||Number(b.sameOriginalMode)-Number(a.sameOriginalMode)||Number(b.sourceSide)-Number(a.sourceSide)||a.observation.localeCompare(b.observation,'ko')||a.receipt.localeCompare(b.receipt));
+   const p=options[0];if(p)groups.set('anchor:'+focusAGKey(p.observation),{observation:p.observation,entries:[],motive:null,sourceOnly:true,sourceObservationProof:{reason:p.observation,receipt:p.receipt,citations:p.citations,...(isAJSource(p)?{fact:p.factualBasis,readingType:p.readingType,sourceOrigin:p.sourceOrigin}:{})}});
+  }
+ }
+ for(const [group,v] of groups){
+  const observationId=reasonTokenM('facet-ag|'+editionKey(saved)+'|'+savedId+'|'+mode+'|'+group+'|'+v.observation);
+  choices.push({savedId,savedTitle:saved.title,mode,observation:v.observation,observationId,kind:'same-work',...(v.motive?{motive:v.motive}:{}),...(v.sourceOnly?{sourceOnly:true,sourceObservationProof:v.sourceObservationProof}:v.originalSourceProof?{sourceObservationProof:v.originalSourceProof}:{})});
+  if(request.savedId!==savedId||request.observationId!==observationId)continue;
+  const distinct=new Set();
+  for(const {p,candidate} of v.entries){
+   const title=cardKey(candidate.title);
+   if(!eligible(candidate)||reasonWasSeenM(previousReasons.get(title),p.reason)||distinct.has(title))continue;
+   distinct.add(title);links.push({work:candidate,sameSource:true,sourceProof:{reason:p.reason,receipt:p.receipt,citations:p.citations}});
+   if(links.length===3)break;
+  }
+ }
+ return {choices,links};
 }

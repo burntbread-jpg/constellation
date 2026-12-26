@@ -66,7 +66,7 @@ const v130WeakRelationalClaims=[
 const v130WeakRelationKeys=new Set(v130WeakRelationalClaims.map(([mode,...pair])=>mode+'~'+pair.sort().join('~')));
 const v130TrustsLegacy=(a,b,mode)=>!v130QuarantinedLegacy.has(editionKey(a))&&!v130QuarantinedLegacy.has(editionKey(b))&&!v130WeakRelationKeys.has(mode+'~'+[editionKey(a),editionKey(b)].sort().join('~'));
 // Some draft sentences are shared across provider aliases and adaptations.
-const v130DisprovenSourceText=t=>/자기 일기장에만 오늘 날짜를 있는 그대로 적는다|빈집에서 찾아낸 콜라|별의 움직임을 종이에 적는 순간 금서|집도의로서 자기 서명|아들의 사소한 버릇에서 수사를 다시 시작|자기 살인 사건의 결말을 취재하려고 자기 죽음부터 연기|둘이 떠나지 못한 가고시마|비자금의 규모를 안 순간 월급|격리된 사람들이 식량을 구하려면 먼저 눈을 뜰 수 있는|주운 카메라가 다시 식구들 앞에|사무실 규칙보다 중력의 법칙을 먼저/.test(t||'');
+const v130DisprovenSourceText=t=>/자기 일기장에만 오늘 날짜를 있는 그대로 적는다|빈집에서 찾아낸 콜라|별의 움직임을 종이에 적는 순간 금서|집도의로서 자기 서명|아들의 사소한 버릇에서 수사를 다시 시작|자기 살인 사건의 결말을 취재하려고 자기 죽음부터 연기|둘이 떠나지 못한 가고시마|비자금의 규모를 안 순간 월급|격리된 사람들이 식량을 구하려면 먼저 눈을 뜰 수 있는|주운 카메라가 다시 식구들 앞에|사무실 규칙보다 중력의 법칙을 먼저|실종된 마일로를 찾는 데 도움이 될 수 있으나 자신의 도덕에 반하는 제안|수사관 알카라스는 자신의 도덕적 신념에 어긋나는 제안에 흔들린다\. 아이를 찾기 위해 원칙을 어디까지 양보할 수 있을까/.test(t||'');
 function modeProof(source,target,mode){
   if(mode==='deep')return deepExactProofV130(source,target);
   if(!v130TrustsLegacy(source,target,mode))return independentFacetProof(source,target,mode)||typedFacetProofV130(source,target,mode);

@@ -1,0 +1,216 @@
+{
+  "schema": "AL-public-guest-smoke/1",
+  "examples": [
+    {
+      "mode": "story",
+      "work": {
+        "title": "인간 실격",
+        "mediaType": "BOOK",
+        "year": 1948,
+        "creator": "다자이 오사무",
+        "editorialIntro": "웃는 얼굴을 가면으로 쓴 사람이 그 가면에 질식해 가는 작품.",
+        "description": "1948년 다자이 오사무의 책으로, 웃는 얼굴을 가면으로 쓴 사람이 그 가면에 질식해 가는 작품.",
+        "posterUrl": "https://books.google.com/books/content?id=8DW4EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+        "canonicalKey": "book:인간실격:1948",
+        "providerId": "googlebooks:8DW4EAAAQBAJ",
+        "id": "catalog:book:인간실격:series",
+        "identityAliases": [
+          "인간실격"
+        ],
+        "source": "검수 카탈로그"
+      },
+      "choice": {
+        "savedId": "catalog:book:인간실격:series",
+        "observationId": "rk1:22d3ca1:7a622b89:210",
+        "observation": "다른 사람과 자연스럽게 어울리지 못하는 요조는 학창 시절 익살스러운 역할을 연기한다. 자신을 드러내기보다 남에게 맞추는 행동이 관계의 조건이 된다."
+      },
+      "expected": {
+        "id": "anilist:145",
+        "reason": "요조는 다른 사람과 자연스럽게 어울리지 못해 학교에서 익살꾼 역할을 맡으며 자신의 소외감을 감춘다. 유키노도 학교에서 완벽한 우등생을 연기하다 아리마에게 본모습을 들킨다. 학생이 친구에게 호감을 얻는 역할을 스스로 만들고 실제 자신의 모습을 숨기면서 관계가 시작되는 두 인물의 서사적 조건이 닮았으며 이후 공개의 결과는 대조할 수 있다.",
+        "citationUrls": [
+          "https://www.ndbooks.com/book/no-longer-human/",
+          "https://king-cr.jp/special/karekano_bdbox/"
+        ]
+      }
+    },
+    {
+      "mode": "mood",
+      "work": {
+        "title": "유년기의 끝",
+        "mediaType": "BOOK",
+        "year": 1953,
+        "creator": "아서 C. 클라크",
+        "editorialIntro": "인류를 지켜 준다는 외계인들이 정작 자기 얼굴은 보여 주지 않는 작품.",
+        "description": "1953년 아서 C. 클라크의 책으로, 인류의 졸업식이 곧 인류의 장례식이 되는 작품.",
+        "posterUrl": "https://books.google.com/books/content?id=uQKKDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+        "canonicalKey": "book:유년기의끝:1953",
+        "providerId": "googlebooks:uQKKDwAAQBAJ",
+        "edited": true,
+        "id": "catalog:book:유년기의끝:series",
+        "identityAliases": [
+          "유년기의끝"
+        ],
+        "source": "검수 카탈로그"
+      },
+      "choice": {
+        "savedId": "catalog:book:유년기의끝:series",
+        "observationId": "rk1:52db3b95:d459930d:169",
+        "observation": "오버로드의 도착 뒤 전쟁과 빈곤이 사라지지만 아이들이 부모가 이해할 수 없는 꿈을 꾸고 변화하기 시작한다."
+      },
+      "expected": {
+        "id": "catalog:anime:늑대아이:2012",
+        "reason": "유년기의 끝에서 평화와 안정 뒤 아이들만 부모가 이해할 수 없는 꿈과 변화를 겪자 익숙한 인간의 삶이 멀어지는 불안이 생긴다. 늑대아이에서는 하나가 성장하는 두 아이의 인간과 늑대라는 서로 다른 모습을 지켜보며 그들이 택할 길을 알 수 없게 된다. 부모가 사랑하는 아이가 자신이 아는 세계를 떠날 수도 있다는 애틋함과 두려움을 이어 볼 수 있다.",
+        "citationUrls": [
+          "https://store.gollancz.co.uk/products/childhoods-end",
+          "https://gkids.com/films/wolf-children/"
+        ]
+      }
+    },
+    {
+      "mode": "idea",
+      "work": {
+        "title": "빌러비드",
+        "mediaType": "BOOK",
+        "year": 1987,
+        "creator": "토니 모리슨",
+        "editorialIntro": "묻어 둔 과거가 문을 두드리며 돌아와 가족의 밥상에 앉는 작품.",
+        "description": "1987년 토니 모리슨의 책으로, 묻어 둔 과거가 문을 두드리며 돌아와 가족의 밥상에 앉는 작품.",
+        "posterUrl": "https://covers.openlibrary.org/b/id/8261367-L.jpg",
+        "canonicalKey": "book:빌러비드:1987",
+        "aliases": [
+          "Beloved"
+        ],
+        "recognition": [
+          {
+            "kind": "award",
+            "label": "퓰리처상 소설 부문",
+            "url": "https://www.pulitzer.org/winners/toni-morrison"
+          },
+          {
+            "kind": "selection",
+            "label": "노르웨이 북클럽 세계문학 100선",
+            "url": "https://www.theguardian.com/world/2002/may/08/books.booksnews"
+          }
+        ],
+        "id": "catalog:book:빌러비드:series",
+        "identityAliases": [
+          "빌러비드",
+          "beloved"
+        ],
+        "source": "검수 카탈로그"
+      },
+      "choice": {
+        "savedId": "catalog:book:빌러비드:series",
+        "observationId": "rk1:9cf4c6f4:8b4bf96c:384",
+        "observation": "세서는 과거의 노예 생활을 떠올리게 하는 낯선 젊은 여성 빌러비드와 마주한다. 어렵게 이어 오던 현재의 가족 생활과 오래된 기억이 충돌한다. / 가치 질문: 세서에게 과거는 자신의 가족을 지키려 했던 선택과 깊이 결부되어 있다. 과거에 대한 책임을 다하는 일과 살아남은 자신과 가족의 삶을 이어 가는 일은 어떻게 양립할 수 있을까?"
+      },
+      "expected": {
+        "id": "catalog:film:솔라리스:1972",
+        "reason": "과거 가족에게 끼친 상처를 되돌릴 수 없는 사람이 다시 나타난 가족에게 매달릴 때, 자기 죄책감의 해결과 현재 삶의 책임이 어떻게 구분되는지 비교한다.",
+        "citationUrls": [
+          "https://www.penguinrandomhouse.com/books/117647/beloved-by-toni-morrison/readers-guide",
+          "https://www.bfi.org.uk/features/andrei-tarkovsky-solaris-stalker"
+        ]
+      }
+    },
+    {
+      "mode": "visual",
+      "work": {
+        "title": "패스트 라이브즈",
+        "mediaType": "FILM",
+        "year": 2023,
+        "creator": "셀린 송",
+        "editorialIntro": "만나지 못한 시간들이 두 사람 사이에 또 하나의 생처럼 앉아 있는 작품.",
+        "description": "2023년 셀린 송의 영화로, 만나지 못한 시간들이 두 사람 사이에 또 하나의 생처럼 앉아 있는 작품.",
+        "posterUrl": "https://image.tmdb.org/t/p/original/5igEts2tRTgUd2gz0uuldAx0tcD.jpg",
+        "canonicalKey": "film:패스트라이브즈:2023",
+        "providerId": "tmdb:movie:666277",
+        "id": "catalog:film:패스트라이브즈:2023",
+        "identityAliases": [
+          "패스트라이브즈"
+        ],
+        "source": "검수 카탈로그"
+      },
+      "choice": {
+        "savedId": "catalog:film:패스트라이브즈:2023",
+        "observationId": "rk1:1599f059:8f163651:150",
+        "observation": "24년의 시간을 오가는 인물들을 35mm 3-perf 필름으로 포착한 촬영의 질감"
+      },
+      "expected": {
+        "id": "catalog:film:어느가족:2018",
+        "reason": "《패스트 라이브즈》와 《어느 가족》은 실제로 모두 35mm 3-perf 촬영을 택했다. 전자는 샤비어 커치너가 시간의 경과를 담으면서 시대에 얽매이지 않는 질감을 위해 이 매체를 골랐고, 후자는 곤도 류토가 동일한 3-perf 방식의 5219 네거티브를 촬영하고 부드러운 스캔 질감을 선택했다. 서로 다른 기술처럼 설명하기보다 같은 필름 포맷에서 서로 달리 결정한 질감과 촬영 목적을 비교할 수 있다.",
+        "citationUrls": [
+          "https://www.kodak.com/en/motion/blog-post/past-lives/",
+          "https://www.kodak.com/en/motion/blog-post/ryuto-kondo/"
+        ]
+      }
+    },
+    {
+      "mode": "deep",
+      "work": {
+        "title": "어둠의 왼손",
+        "mediaType": "BOOK",
+        "year": 1969,
+        "creator": "어슐러 K. 르 귄",
+        "editorialIntro": "성별이 계절처럼 바뀌는 별에서 고정된 편견이 더 낯선 생물이 되는 작품.",
+        "description": "1969년 어슐러 K. 르 귄의 책으로, 성별이 계절처럼 바뀌는 별에서 고정된 편견이 더 낯선 생물이 되는 작품.",
+        "posterUrl": "https://books.google.com/books/content?id=r1_PEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+        "canonicalKey": "book:어둠의왼손:1969",
+        "providerId": "googlebooks:r1_PEAAAQBAJ",
+        "aliases": [
+          "The Left Hand of Darkness"
+        ],
+        "recognition": [
+          {
+            "kind": "award",
+            "label": "Hugo",
+            "url": "https://www.thehugoawards.org/hugo-history/1970-hugo-awards/"
+          }
+        ],
+        "id": "catalog:book:어둠의왼손:series",
+        "identityAliases": [
+          "어둠의왼손",
+          "thelefthandofdarkness"
+        ],
+        "source": "검수 카탈로그"
+      },
+      "choice": {
+        "savedId": "catalog:book:어둠의왼손:series",
+        "observationId": "rk1:483f16df:9a1bc9d7:353",
+        "observation": "특사 겐리 아이는 게센의 사람들과 우호 관계를 맺으려 한다. 하지만 자신이 당연하게 여기는 관념과 현지의 관습이 달라 그 차이를 이해하는 과정이 필요해진다. / 본질 질문: 다른 문화에 협력을 요청할 때 자신이 가진 성별과 사회에 관한 관념을 상대에게 강요하지 않으려면 무엇을 먼저 바꿔야 할까?"
+      },
+      "expected": {
+        "id": "anilist:164",
+        "reason": "겐리 아이는 게센인에게 협력을 요청하려면 자신의 성별과 사회 관념을 일방적으로 적용하지 않아야 한다. 아시타카는 인간 마을과 숲의 분쟁에 끼어들며 에보시와 산 양쪽의 존재 조건을 마주한다. 외부 문화 또는 삶의 방식과 협력하려면 먼저 다른 집단을 이해하거나 상대의 존립 조건을 인정해야 한다는 본질적인 문제를 다룬다.",
+        "citationUrls": [
+          "https://www.ursulakleguin.com/left-hand-darkness",
+          "https://gkids.com/films/princess-mononoke/"
+        ]
+      }
+    }
+  ],
+  "repair": {
+    "oldChoice": {
+      "savedId": "tmdb:tv:246386",
+      "savedTitle": "올 허 폴트: 그날의 책임",
+      "mode": "idea",
+      "observation": "4화에서 수사관 알카라스는 실종된 마일로를 찾는 데 도움이 될 수 있으나 자신의 도덕에 반하는 제안에 흔들린다.",
+      "observationId": "rk1:961a4891:59e69419:169",
+      "kind": "same-work"
+    },
+    "currentChoice": {
+      "savedId": "tmdb:tv:246386",
+      "savedTitle": "올 허 폴트: 그날의 책임",
+      "mode": "idea",
+      "observation": "수사관 알카라스는 아들 샘의 특수교육 기관 입학을 위해 공적 수사 기록을 부정하게 바꾸라는 제안을 받고 갈등한다.",
+      "observationId": "rk1:4cced8b:895b2933:171",
+      "kind": "same-work"
+    },
+    "targetId": "catalog:film:다크나이트:2008",
+    "reason": "알카라스는 아들의 교육 기회를 얻기 위해 수사관의 공적 책임을 사적 목적과 맞바꾸는 결정을 한다. 반대로 루시어스 폭스는 도시를 위협하는 범인을 찾자는 공적 목적에도 시민의 사생활을 감시하는 수단에 항의하고 단 한 번의 사용으로 한정하려 한다. 목적의 절박함만으로 공적 권한을 사용하는 수단이 정당해지는지, 가족을 향한 사적 책임과 시민에 대한 공적 책임이라는 다른 조건에서 비교할 수 있다.",
+    "citationUrls": [
+      "https://www.sky.com/watch/all-her-fault/episode-4",
+      "https://www.sellingyourscreenplay.com/wp-content/uploads/screenplay/scripts/The-Dark-Knight.pdf#page=114"
+    ]
+  }
+}

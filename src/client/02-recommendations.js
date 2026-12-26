@@ -21,6 +21,7 @@ function refreshArchiveTitles(){
   alreadyArchived=archiveTitleIndex([...archive.map(id=>works[id]),...(window.trial?.activeWorks()||[])],cardKey).has;
 }
 function invalidateRecommendations(){
+  window.facetAF?.(0);
   recAbort?.abort();
   deckCache.clear();
   refreshArchiveTitles();
@@ -84,9 +85,11 @@ async function openRecommendation(card){
   await selectWork(id,{origin});
   if(current===id&&arrival===origin)queueRecEvent('open',dimensions);
 }
+
 let reasonCardJob;
-function loadReasonCards(){return reasonCardJob ||= import('/reason-cards.js?v=1').catch(error=>{reasonCardJob=null;throw error})}
+function loadReasonCards(){return reasonCardJob ||= import('/reason-cards.js?v=6').catch(error=>{reasonCardJob=null;throw error})}
 async function renderRecs(){
+  window.facetAF?.(0);
   const box=$('#recommendations'), selected=current, tabId=mode, key=`${current}:${mode}`;
   observer?.disconnect();
   if(observationKey!==key){observationKey=key;seenCards.clear()}
@@ -140,9 +143,10 @@ async function paintDeck(items,signal){
     ?intro+(window.trial?.active()?' · 임시 성좌에서 좋아한 작품의 특징도 반영했어요.':' · 내 성좌에서 별점 4점 이상을 준 작품의 특징도 반영했어요.') : intro;
   // @internal Matches describe this recommendation, never a reusable work.
   items.forEach(({archiveMatch,personalization,...w})=>works[w.id]={...works[w.id],...w});
-  paintPosterOrbit(works[current],items);$('#recommendations').innerHTML=items.length?items.map(renderRecCard).join(''):'<div class="recommendation-loading">이 모드에서 충분히 닮은 작품을 찾지 못했습니다.</div>';observeCards()}
+  paintPosterOrbit(works[current],items);$('#recommendations').innerHTML=items.length?items.map(renderRecCard).join(''):'<div class="recommendation-loading">이 모드에서 충분히 닮은 작품을 찾지 못했습니다.</div>';observeCards();window.facetAF?.(1)}
 async function sendRecommendationFeedback(button){if(window.trial?.feedback(button))return;const value=Number(button.dataset.feedback),card=button.closest('.rec-card');let sharedTags=[];try{sharedTags=JSON.parse(button.dataset.shared||'[]')}catch{}button.disabled=true;try{const r=await fetch('/api/recommendation-feedback',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({fromWorkId:button.dataset.from,toWorkId:button.dataset.to,mode:button.dataset.mode,value,sharedTags,discovery:mode==='discovery',sourceMediaType:button.dataset.sourceMedia,targetMediaType:button.dataset.targetMedia})}),data=await r.json();if(!r.ok)throw new Error(data.error||'feedback');if(value===-1){
   hiddenTitles.add(cardKey(works[button.dataset.to].title));
+  window.facetAF?.(1);
   const key=`${current}:${mode}`, visible=deckCache.get(key);
   for(const [cachedKey,items] of deckCache){
     if(items.some(item=>!canSuggest(item)))deckCache.delete(cachedKey);
@@ -155,6 +159,7 @@ async function sendRecommendationFeedback(button){if(window.trial?.feedback(butt
 async function selectWork(id,{scrollToDetails=true,origin=null,restore=null}={}){
   if(!Object.hasOwn(works,id))return;
   const turn=++navigationTurn;
+  window.facetAF?.(0);
   setSearchOpen(false);
   recAbort?.abort();deckCache.clear();
   if(restore){recentTitles=[];recTrail.length=0;}

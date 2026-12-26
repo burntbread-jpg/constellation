@@ -1,0 +1,8 @@
+# AL production runtime release
+This deployment release retains the exact runtime behavior and all 74 compiled `dist/` assets of the independently tested local AL checkpoint `1911dc88fb43721bfbf54260e4c00d46e33168f1` (tree `d7fb78cc88b8892de65fa8364d29f279c084dacf`), built server SHA-256 `b954747252b640d064bfcca4dfd1678df123f3b7ae73f2b436a8add5797b3ca7`.
+
+The previous public GitHub master is the base. All its prior files are retained. The seven AL client and server source updates and built assets are copied unaltered. The production build uses a hash-bound compact snapshot of the admitted AF–AL registries rather than republishing raw review logs. A clean build verifies the prior first-card registry prefix, all fragment hashes, whole registry hashes, exact server bytes and all 74 output asset hashes. Future source/data edits require a corresponding validated release snapshot update. There is no change to recommendation selection or data beyond the approved AL runtime.
+
+Raw evaluation panels, logs (including two logs over 40MB), screenshots, cohort records, research scripts and full local test evidence remain in the owner's preserved AL recovery archive. They are not necessary to serve the site and are not published into this public GitHub repository. The local checkpoint's full 290 unit, 34 browser and 18,991 independent technical tests passed. Production-specific tests independently replay five approved guest taste cases and the separate repaired All Her Fault fact.
+
+AL: 289 of 535 fixed conditions newly supply actual first recommendations, 246 remain; full explicit taste selection 1371/2780. New independent random 60 strict17/60 before and after. This is not a claim of 95% quality.

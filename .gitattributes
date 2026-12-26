@@ -1,0 +1,3 @@
+
+# Hash-bound generated release fragments: preserve bytes, do not text-normalize.
+data/releases/AL/*.part -text -diff

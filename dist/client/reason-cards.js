@@ -17,3 +17,27 @@ export function renderRecCard(w,i){
  const feedback=modePreview||w.curatedReason?'':'<div class="rec-feedback" aria-label="이 추천이 마음에 드나요?"><span>이 연결은 어때요?</span><button data-feedback="1"'+attrs+' class="'+(w.feedback===1?'selected':'')+'" aria-label="좋은 추천">♥</button><button data-feedback="-1"'+attrs+' aria-label="숨기기 · 관심 없는 추천">숨기기</button></div>';
  return '<article class="rec-card rec-action" data-card-id="'+id+'"><button type="button" class="rec-open" data-recommendation="'+id+'"><span class="rec-kicker"><span class="type">'+type+(w.year?' · '+esc(w.year):'')+'</span><span id="'+n+'a" class="rec-open-hint">작품 보기 ↗</span></span><h4 id="'+n+'t">'+esc(w.title)+'</h4><span class="creator">'+esc(w.creator||'창작자 확인 중')+'</span><span class="rec-reason-heading">추천 이유 <span id="'+n+'s" class="match-score" data-reliability="'+tone+'">'+esc(label)+'</span></span><p id="'+n+'r" class="reason'+(modePreview?'':' bridge-note')+'">'+esc(reason)+'</p>'+personal+'</button>'+details+corrected+feedback+'</article>';
 }
+
+// The collapsed entry is cheap; the separate module and API load only when opened.
+let facetModule,facetLoad,facetVersion=0;
+window.facetAF=show=>{
+ const turn=++facetVersion;
+ facetModule?.resetPersonalFacetAF(false);
+ $('#personalFacetAF')?.remove();
+ const eligible=show&&!modePreview&&mode!=='discovery'&&$('#archiveView').hidden&&authResolved&&(authUser?archiveReady&&archive.length:window.trial?.activeWorks().length);
+ if(!eligible)return;
+ const panel=document.createElement('details');panel.id='personalFacetAF';panel.className='trial-panel';panel.style.marginTop='16px';panel.style.minWidth='0';
+ const summary=document.createElement('summary');summary.textContent='내가 저장한 작품의 관심 지점으로 다시 찾아보기';panel.append(summary);
+ const status=document.createElement('p');status.setAttribute('role','status');panel.append(status);
+ $('#recommendations').after(panel);
+ async function open(){
+  if(!panel.open)return;
+  status.textContent='관심 지점을 불러오는 중…';
+  facetLoad||=import('/personal-facet-af.js?v=5').then(m=>facetModule=m).catch(()=>{facetLoad=null;return null;});
+  const m=await facetLoad;
+  if(turn!==facetVersion||!panel.isConnected||!panel.open)return;
+  if(!m){status.textContent='관심 지점을 불러오지 못했어요. 다시 열어 주세요.';return;}
+  panel.removeEventListener('toggle',open);m.resetPersonalFacetAF(true,panel);
+ }
+ panel.addEventListener('toggle',open);
+};

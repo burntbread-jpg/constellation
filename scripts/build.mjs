@@ -1,3 +1,4 @@
+import {loadALRuntimeSnapshot,verifyALAssets} from './release-runtime-al.mjs';
 import {reasonGroundingLedgerM} from './reason-grounding-ledger-m.mjs';
 import {archiveMeaningAB} from './archive-meaning-AB-ledger.mjs';
 import {firstCardLedgerAC} from './first-card-quality-AC-ledger.mjs';
@@ -261,10 +262,20 @@ export async function composeServer(references = null) {
   const firstPairsAC=await firstCardLedgerAC(cases,excludedIds,verifiedReasonsM,archiveReasonsAB,x.oldHolds);
   const additionalAD=await threeModesLedgerAD(cases,excludedIds,[...verifiedReasonsM,...firstPairsAC]);
   const additionalAE=await deepLedgerAE(cases,excludedIds,[...verifiedReasonsM,...firstPairsAC,...additionalAD]);
+  // The full independently adjudicated AL source tree is retained privately.
+  // Production rebuilds use only the exact hash-bound admitted runtime values.
+  const alRelease=await loadALRuntimeSnapshot();
+  const firstCombined=alRelease.FIRST_CHECKED_AC;
+  const priorFirst=[...firstPairsAC,...additionalAD,...additionalAE];
+  if(JSON.stringify(firstCombined.slice(0,priorFirst.length))!==JSON.stringify(priorFirst))
+    throw Error('AL release previous exact first-card registry drift');
+  const personalAG=alRelease.PERSONAL_FACET_AG,personalAH=alRelease.PERSONAL_FACET_AH;
+  const personalAI=alRelease.PERSONAL_FACET_AI,personalAJ=alRelease.PERSONAL_FACET_AJ;
+  const personalAK=alRelease.PERSONAL_FACET_AK,personalAL=alRelease.PERSONAL_FACET_AL;
   const search18AE=await search18LedgerAE(cases);
   const reasonFactCorrectionsM=JSON.parse(await readFile(join(root,'quality/reason-grounding-m/post-panel-fact-corrections.json'),'utf8'));
   const reasonFacetIndexM=new Map(compact),reasonFactKeysM=new Set();for(const r of reasonFactCorrectionsM){const k=r.edition+'|'+r.facet;if(reasonFactKeysM.has(k)||reasonFacetIndexM.get(r.edition)?.[r.facet]?.text!==r.old||!r.replacement?.trim()||!r.url?.startsWith('https://')||!r.anchor||!r.label)throw Error('M fact correction not bound to old exact field '+k);reasonFactKeysM.add(k);}
-  return `const REASON_FACT_CORRECTIONS_M=new Map(${JSON.stringify(reasonFactCorrectionsM.map(x=>[x.edition+'|'+x.facet,x]))});\nconst MISSING_COVERAGE_X=new Set(${JSON.stringify(x.missing)});\nconst REASON_HOLDS_X=new Set(${JSON.stringify(x.oldHolds)});\nconst SEARCH_IDENTITY_RECOVERY_Y=${JSON.stringify(y.identity)};\nconst SEARCH_IDENTITIES_AE=${JSON.stringify(search18AE)};\nconst VERIFIED_REASONS_M=${JSON.stringify(verifiedReasonsM)};\nconst ARCHIVE_CHECKED_AB=${JSON.stringify(archiveReasonsAB)};\nconst FIRST_CHECKED_AC=${JSON.stringify([...firstPairsAC,...additionalAD,...additionalAE])};\nconst VISUAL_LEGACY_J=new Map(${JSON.stringify(legacyVisualJ)});\nconst VISUAL_REPLACEMENTS_K=new Map(${JSON.stringify(replacementsK.edges)});\nconst VISUAL_HOLDS_K=new Map(${JSON.stringify(replacementsK.holds)});\nconst VISUAL_RETAINED_K=new Map(${JSON.stringify(replacementsK.legacy)});\nconst VISUAL_REPLACEMENTS_L=new Map(${JSON.stringify(replacementsL.edges)});\nconst VISUAL_HOLDS_L=new Map(${JSON.stringify(replacementsL.holds)});\nconst VISUAL_RETAINED_L=new Map(${JSON.stringify(replacementsL.legacy)});\nconst VISUAL_FACTS_J=new Map(${JSON.stringify(legacyFactsJ)});\nconst VISUAL_PAIRS_I=${JSON.stringify(visualI.pairs)};\nconst VISUAL_IDENTITIES_I=new Map(${JSON.stringify(visualI.sources)});\nconst DEEP_ONLY_H=new Map(${JSON.stringify(deepOnly)});\nconst VERIFIED_PUBLIC_DEEP_IDS_V130=new Map(${JSON.stringify([...verifiedIds])});\nconst DEEP_PAIRS_V130 = ${JSON.stringify(deepPairs.entries)};\nconst INDEPENDENT_V130 = new Map(${JSON.stringify(compact)});\nconst WORK_REFERENCES = ${JSON.stringify(data)};\nconst EDITORIAL_EDITIONS = new Map(${JSON.stringify(editions)});\nconst CATALOG_NON_WORK_IDS = new Set(${JSON.stringify(excludedIds)});\n${await compose(bundles.server)}`;
+  return `const REASON_FACT_CORRECTIONS_M=new Map(${JSON.stringify(reasonFactCorrectionsM.map(x=>[x.edition+'|'+x.facet,x]))});\nconst MISSING_COVERAGE_X=new Set(${JSON.stringify(x.missing)});\nconst REASON_HOLDS_X=new Set(${JSON.stringify(x.oldHolds)});\nconst SEARCH_IDENTITY_RECOVERY_Y=${JSON.stringify(y.identity)};\nconst SEARCH_IDENTITIES_AE=${JSON.stringify(search18AE)};\nconst VERIFIED_REASONS_M=${JSON.stringify(verifiedReasonsM)};\nconst ARCHIVE_CHECKED_AB=${JSON.stringify(archiveReasonsAB)};\nconst PERSONAL_FACET_AL=${JSON.stringify(personalAL)};\nconst PERSONAL_FACET_AK=${JSON.stringify(personalAK)};\nconst PERSONAL_FACET_AJ=${JSON.stringify(personalAJ)};\nconst PERSONAL_FACET_AI=${JSON.stringify(personalAI)};\nconst PERSONAL_FACET_AH=${JSON.stringify(personalAH)};\nconst PERSONAL_FACET_AG=${JSON.stringify(personalAG)};\nconst FIRST_CHECKED_AC=${JSON.stringify(firstCombined)};\nconst VISUAL_LEGACY_J=new Map(${JSON.stringify(legacyVisualJ)});\nconst VISUAL_REPLACEMENTS_K=new Map(${JSON.stringify(replacementsK.edges)});\nconst VISUAL_HOLDS_K=new Map(${JSON.stringify(replacementsK.holds)});\nconst VISUAL_RETAINED_K=new Map(${JSON.stringify(replacementsK.legacy)});\nconst VISUAL_REPLACEMENTS_L=new Map(${JSON.stringify(replacementsL.edges)});\nconst VISUAL_HOLDS_L=new Map(${JSON.stringify(replacementsL.holds)});\nconst VISUAL_RETAINED_L=new Map(${JSON.stringify(replacementsL.legacy)});\nconst VISUAL_FACTS_J=new Map(${JSON.stringify(legacyFactsJ)});\nconst VISUAL_PAIRS_I=${JSON.stringify(visualI.pairs)};\nconst VISUAL_IDENTITIES_I=new Map(${JSON.stringify(visualI.sources)});\nconst DEEP_ONLY_H=new Map(${JSON.stringify(deepOnly)});\nconst VERIFIED_PUBLIC_DEEP_IDS_V130=new Map(${JSON.stringify([...verifiedIds])});\nconst DEEP_PAIRS_V130 = ${JSON.stringify(deepPairs.entries)};\nconst INDEPENDENT_V130 = new Map(${JSON.stringify(compact)});\nconst WORK_REFERENCES = ${JSON.stringify(data)};\nconst EDITORIAL_EDITIONS = new Map(${JSON.stringify(editions)});\nconst CATALOG_NON_WORK_IDS = new Set(${JSON.stringify(excludedIds)});\n${await compose(bundles.server)}`;
 }
 
 async function build() {
@@ -274,6 +285,7 @@ async function build() {
   await writeFile(join(root, 'dist/client/ai-ab.js'), await compose(bundles.review));
   await writeFile(join(root, 'dist/client/guest-trial.js'), await compose(bundles.trial));
   await writeFile(join(root, 'dist/client/reason-cards.js'), await compose(bundles.reasonCards));
+  await writeFile(join(root, 'dist/client/personal-facet-af.js'), await readFile(join(root, 'src/client/personal-facet-af.js'), 'utf8'));
   const references = await workReferences();
   await writeFile(join(root, 'dist/server/index.js'), await composeServer(references));
   await writeFile(join(root, 'dist/client/work-reference.json'), JSON.stringify(references));
@@ -290,4 +302,5 @@ async function build() {
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1])) {
   await build();
+  await verifyALAssets();
 }

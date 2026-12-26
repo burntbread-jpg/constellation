@@ -115,6 +115,7 @@ function showView(view,{restore=false,render=true}={}){
  const changed=$('#archiveView').hidden===(view==='archive');
  if(changed&&!restore&&navReady){saveWorkLocation(false,{view,keep:true});recAbort?.abort();deckCache.clear();}
  $('#discoverView').hidden=view!=='discover';$('#archiveView').hidden=view!=='archive';$$('[data-view]').forEach(b=>b.classList.toggle('active',b.dataset.view===view));if(view==='discover'&&render)renderRecs();if(view==='archive'){
+  window.facetAF?.(0);
   openMeaning();
   if(!$('#mapStyles')){
     const link=document.createElement('link');
