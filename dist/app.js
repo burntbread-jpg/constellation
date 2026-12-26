@@ -937,13 +937,7 @@ if(exact.length===1){
 const record=exact[0];
 match=record.id===requestedId?record:{...record,id:record.providerId};
 }
-if(!match&&title&&media){
-try{
-const response=await fetch('/api/search?q='+encodeURIComponent(edition?title+' '+edition:title));
-const items=response.ok?(await response.json()).items||[]:[];
-match=items.find(w=>w.id===requestedId&&matches(w));
-}catch{}
-}
+if(!match&&title&&media)try{match=await (await import('/navigation-aliases-av1.js?v=1')).resolveAV1(requestedId,title,media,year,edition,{matches,localReference,referenceKey,loadWorkReferences});}catch{}
 if(turn!==navigationTurn)return;
 if(match){
 workId=match.id;

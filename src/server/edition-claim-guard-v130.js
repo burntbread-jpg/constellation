@@ -2,6 +2,7 @@
 // Reject contradictory pair claims before ranking AND again when building prose;
 // structured factual repairs should be made in the source sheet, not in the UI.
 const scopedClaimVetoH=[
+ ['FILM|2009|마더',/유죄 판결을 받자/], // AN: investigation begins at detention/charge, not after verdict.
  ['MANGA|2026|블루 자이언트 모멘텀',/콩쿠르|음반 녹음|녹음실|개인 대회/],
  ['BOOK|1874|The Two Shipmates',/근속|연차|먼저 배에/],
  ['MANGA|2001|강철의 연금술사',/몸을 (?:전부 |통째로 )?잃은 형/],
@@ -10,6 +11,9 @@ const scopedClaimVetoH=[
  ['BOOK|1897|드라큘라',/처음 들어온 이유는 환대|환대를 받으러/]
 ];
 const blockedModeRelationsH=[
+ // AN: independently reconfirmed generic community participation is not a DEEP structural analogy.
+ ['deep','BOOK|2025|사랑해요 보물섬 남해 탐방','ANIME|2014|바라카몬'],
+ ['deep','ANIME|1984|유리가면','BOOK|2022|유리가면: 무서운 아이'], // AQ: publisher credits original manga, not 1984 animation.
  ['story','FILM|2017|코코','TV|2017|작은 아씨들'], // Jo's wish to publish is NOT her family banning art.
  ['story','TV|2001|HERO (드라마)','FILM|2008|다크 나이트'], // No equivalent duty/conflict in evidence.
  ['idea','FILM|2022|에브리씽 에브리웨어 올 앳 원스','FILM|2013|어바웃 타임'], // Branching lives ≠ undoing a past event.

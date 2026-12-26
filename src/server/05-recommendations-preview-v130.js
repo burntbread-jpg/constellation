@@ -338,7 +338,7 @@ if(activeMode==='visual'){
   }
  }
 }
-return json({items:finalItems.map(canonicalPreviewIDH),mode,scope:discovery?'discovery':'featured',
+return json({items:finalItems.map(canonicalPreviewIDH).map(item=>safeFactItemBB(source,azNameItem(source,item),mode)),mode,scope:discovery?'discovery':'featured',
   engine:'mode-evidence-v130-preview',cached:false,
   diagnostics:{...diagnostics,policy:activeMode,strictEvidence:!!motifDetails(source)||['deep','visual'].includes(activeMode),queries:catalogFirst?[]:queries,candidates:ranked.length,pgvectorCandidates:catalog.length,
     catalogFirst,catalogIndexed:indexed,modeWeighting:mode==='deep'?'all':'weighted',

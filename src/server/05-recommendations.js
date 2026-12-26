@@ -33,7 +33,7 @@ function finishRecommendationWrite(context,job){
   context.waitUntil(job);
 }
 async function recommendationMetricsResponse(data,env,source,mode,context){const items=(data.items||[]).map(item=>({...item,fromMediaType:source.media_type,editorialIntro:editedWork(item)?.editorialIntro||item.editorialIntro}));return json({...data,items})}
-async function trackedRecommendations(request,env,context){let payload={};try{payload=await request.clone().json()}catch{}const user=await currentUser(request);if(!user&&payload&&Object.hasOwn(payload,'trialWorks')&&(!Array.isArray(payload.trialWorks)||payload.trialWorks.length>TRIAL_MAX_WORKS))return json({error:'임시 성좌는 최대 20개 작품까지 가능합니다.'},400);if(payload?.facetPreview&&typeof payload.facetPreview==='object'&&!Array.isArray(payload.facetPreview)&&payload?.modePreview!=='v130')return recommendationsV5(request,env,context);const response=payload?.modePreview==='v130'?await recommendationsPreviewV130(request,env,context):await recommendationsV5(request,env,context);if(!response.ok)return response;const data=await response.json(),source=normalizeWork(payload.work||{}),mode=recommendationMetricMode(payload.mode);if(payload.modePreview!=='v130'){data.items=(data.items||[]).map(item=>attachVerifiedReasonM(source,item,reasonModeM(payload),!user&&!guestTrialRows(payload,user).length&&!['evangelion','parasite','her'].includes(source.id)));data.diagnostics={...data.diagnostics,verifiedReasons:data.items.filter(x=>x.reasonEvidence.status==='source-checked').length,hypothesisReasons:data.items.filter(x=>x.reasonEvidence.status==='editorial-hypothesis').length,pendingReasons:data.items.filter(x=>x.reasonEvidence.status==='needs-review').length};}if(!user&&Array.isArray(payload.trialWorks)&&payload.trialWorks.length)data.trial=trialTasteSummary(guestTrialRows(payload,user));return recommendationMetricsResponse(data,env,source,mode,context)}
+async function trackedRecommendations(request,env,context){let payload={};try{payload=await request.clone().json()}catch{}const user=await currentUser(request);if(!user&&payload&&Object.hasOwn(payload,'trialWorks')&&(!Array.isArray(payload.trialWorks)||payload.trialWorks.length>TRIAL_MAX_WORKS))return json({error:'임시 성좌는 최대 20개 작품까지 가능합니다.'},400);if(payload?.facetPreview&&typeof payload.facetPreview==='object'&&!Array.isArray(payload.facetPreview)&&payload?.modePreview!=='v130')return recommendationsV5(request,env,context);const response=payload?.modePreview==='v130'?await recommendationsPreviewV130(request,env,context):await recommendationsV5(request,env,context);if(!response.ok)return response;const data=await response.json(),source=normalizeWork(payload.work||{}),mode=recommendationMetricMode(payload.mode);if(payload.modePreview!=='v130'){data.items=(data.items||[]).map(item=>attachVerifiedReasonM(source,item,reasonModeM(payload),!user&&!guestTrialRows(payload,user).length&&!['evangelion','parasite','her'].includes(source.id)));if(!user&&!guestTrialRows(payload,user).length&&!['evangelion','parasite','her'].includes(source.id))data.items=applyFacetConversionBY(source,applyFactSafetyBX(source,applyDeepQualityBV(source,data.items,reasonModeM(payload)),reasonModeM(payload)),reasonModeM(payload));data.diagnostics={...data.diagnostics,verifiedReasons:data.items.filter(x=>x.reasonEvidence.status==='source-checked').length,qualifiedReasons:data.items.filter(x=>!!x.reasonEvidence.qualification).length,hypothesisReasons:data.items.filter(x=>x.reasonEvidence.status==='editorial-hypothesis').length,pendingReasons:data.items.filter(x=>x.reasonEvidence.status==='needs-review').length};}if(!user&&Array.isArray(payload.trialWorks)&&payload.trialWorks.length)data.trial=trialTasteSummary(guestTrialRows(payload,user));return recommendationMetricsResponse(data,env,source,mode,context)}
 async function trackedRecommendationFeedback(request,env){let payload={};try{payload=await request.clone().json()}catch{}const user=await currentUser(request),fromWorkId=String(payload?.fromWorkId||'').slice(0,240),toWorkId=String(payload?.toWorkId||'').slice(0,240),mode=recommendationMetricMode(payload?.mode),value=Number(payload?.value);let previous=[];if(user&&dbReady(env)&&fromWorkId&&toWorkId)try{previous=await supabase(env,`recommendation_feedback?user_id=eq.${encodeURIComponent(user.id)}&from_work_id=eq.${encodeURIComponent(fromWorkId)}&to_work_id=eq.${encodeURIComponent(toWorkId)}&connection_mode=eq.${encodeURIComponent(mode)}&select=value&limit=1`)}catch{}const response=await recommendationFeedbackV2(request,env);if(response.ok&&!previous.some(row=>Number(row.value)===value))await recordRecommendationMetrics(env,[{eventType:value===1?'like':'hide',mode:payload.discovery?'discovery':mode,sourceMediaType:payload?.sourceMediaType,targetMediaType:payload?.targetMediaType}],request);return response}
 async function recommendationSearch(query,env,signal){const settled=await Promise.allSettled([tmdb(query,env,signal),googleBooks(query,env,signal),openLibrary(query,signal),aniList(query,signal)]);return settled.flatMap(result=>result.status==='fulfilled'?result.value:[])}
 const cardKey=cardTitleKey(WORK_REFERENCES.filter(w=>!w.searchOnly));
@@ -288,7 +288,9 @@ const alreadySaved=archiveTitleIndex(archiveRows.map(r=>r.work_json),cardKey).ha
 const sourceFeedback=new Map(feedback.filter(row=>row.from_work_id===source.id&&row.connection_mode===mode).map(row=>[row.to_work_id,Number(row.value)||0]));
 const excluded=new Set([source.id,...archiveRows.map(row=>row.work_id),...rejected]);
 const uncertainSourceW=!user&&!archiveRows.length&&editionKey(source)==='MANGA|2015|From the Sky'&&source.id==='googlebooks:k3EBCwAAQBAJ';
-const available=work=>(!uncertainSourceW||!shown.has(cardKey(work.title))&&!exposed.has(cardKey(work.title)))&&!excluded.has(work.id)&&!rejectedTitleKeys.has(cardKey(work.title))&&!rejectedTitleKeys.has(cardKey(work.originalTitle))&&!wasVisited(work)&&!alreadySaved(work);
+const blockedDeepAN=work=>mode==='deep'&&!discovery&&[ ['BOOK|2025|사랑해요 보물섬 남해 탐방','ANIME|2014|바라카몬'],[RISK_AQ.hold.source,RISK_AQ.hold.target] ].some(pair=>[editionKey(source),editionKey(work)].sort().join('~')===pair.sort().join('~'));
+const affectedDeepAQ=mode==='deep'&&!discovery&&RISK_AQ.retained.some(x=>x.source===editionKey(source)&&x.sourceId===source.id);
+const available=work=>!blockedDeepAN(work)&&(!affectedDeepAQ||editionKey(work).split('|')[0]!==editionKey(source).split('|')[0])&&(!uncertainSourceW||!shown.has(cardKey(work.title))&&!exposed.has(cardKey(work.title)))&&!excluded.has(work.id)&&!rejectedTitleKeys.has(cardKey(work.title))&&!rejectedTitleKeys.has(cardKey(work.originalTitle))&&!wasVisited(work)&&!alreadySaved(work);
 for(const candidate of publicCandidates)if(rejected.has(candidate.id))rejectedTitleKeys.add(cardKey(candidate.title));
 if(facetExperiment){
  return json(personalFacetPreviewAF(source,mode,archiveRows,available,shown,exposed,previousReasons,payload.facetPreview,discovery));
@@ -603,6 +605,87 @@ if(acEligible){
  // revive a repeated reason or replace a prior known checked comparison.
  for(const item of chosen){const p=proof(item);if(p&&permitted(item)&&!promotedAC.has(item.work.id))promotedAC.set(item.work.id,p);}
 }
+// Ordinary supplement: AM/AN direct modes; AP independently reviewed DISCOVERY only.
+// Never for a signed-in or trial archive, the home pilot or v130 preview.
+// Keep any existing exact lead and do not consume an already displayed title.
+// CA: a prior wide lead must still be in the actual selected slate to protect it.
+if(acEligible&&!leadAC&&!chosen.some(x=>x.work.id===wideLeadIdW)&&!chosen.some(x=>!x.exploratory&&exactReasonAC(source,x.work,activeReasonMode))){
+ const fresh=w=>available(w)&&!shown.has(cardKey(w.title))&&!exposed.has(cardKey(w.title));
+ const proof=x=>x&&!x.exploratory&&(exactReasonAM(source,x.work,activeReasonMode)||(restoreIds.has(x.work.id)?exactRestorableBY(source,x.work,activeReasonMode):null));
+ const protect=new Set(directModesAC.filter(m=>m!==activeReasonMode).flatMap(m=>directEdgesAC(source,m)).map(p=>cardKey(p.target.split('|').slice(2).join('|'))));
+ const canSwap=(index,next)=>{
+  const copy=chosen.map((x,i)=>i===index?next:x),minimum=Math.min(2,chosen.filter(cross).length);
+  return copy.filter(cross).length>=minimum&&(chosen.length<2||new Set(chosen.map(x=>x.work.mediaType)).size<2||new Set(copy.map(x=>x.work.mediaType)).size>=2);
+ };
+ const priorRestore=checkedCandidatesAM(source,activeReasonMode,false,false,true).filter(w=>!exactReasonAM(source,w,activeReasonMode)&&!chosen.some(x=>cardKey(x.work.title)===cardKey(w.title)));
+ const restoreIds=new Set(priorRestore.map(w=>w.id));
+ const pool=rank([...priorRestore,...checkedCandidatesAM(source,activeReasonMode)]).filter(x=>{
+  const p=proof(x),k=cardKey(x.work.title);return p&&fresh(x.work)&&!protect.has(k)&&!reasonWasSeenM(previousReasons.get(k),p.reason)&&!(restoreIds.has(x.work.id)&&p.receipt?.startsWith('BY-independent:')&&(previousReasons.get(k)?.has(p.priorToken)||reasonWasSeenM(previousReasons.get(k),p.oldReason)))&&(activeReasonMode!=='deep'||cross(x))&&!(discovery&&/^(?:BP|BR|BU|CA|BZ|CB|CD|CE|CF|CG)-independent:/.test(p.receipt||'')&&hasWorkRecognition(x.work));
+ }).sort((a,b)=>Number(restoreIds.has(b.work.id))-Number(restoreIds.has(a.work.id))||Number(cross(b))-Number(cross(a))||Number(chosen.some(x=>cardKey(x.work.title)===cardKey(b.work.title)))-Number(chosen.some(x=>cardKey(x.work.title)===cardKey(a.work.title)))||b.score-a.score);
+ for(const candidate of pool){
+  const family=chosen.findIndex(x=>cardKey(x.work.title)===cardKey(candidate.work.title));
+  if(family>=0){if(!canSwap(family,candidate))continue;chosen[family]=candidate;}
+  else if(chosen.length<3)chosen.push(candidate);
+  else{
+   const replace=chosen.map((x,i)=>({x,i})).filter(({x,i})=>!exactReasonAC(source,x.work,activeReasonMode)&&(!restoreIds.has(candidate.work.id)||!promotedAC.has(x.work.id)&&!proofFor(x)&&!exactReasonAM(source,x.work,activeReasonMode))&&canSwap(i,candidate)).sort((a,b)=>a.x.score-b.x.score)[0];
+   if(!replace)continue;chosen[replace.i]=candidate;
+  }
+  leadAC=candidate.work.id;promotedAC.set(leadAC,proof(candidate));break;
+ }
+}
+// A reviewed reference or identity warning is not an exact bilateral check.
+// A new independently checked exact alternative may replace that *qualified*
+// lead only; all existing genuinely verified first cards remain protected.
+if(acEligible){
+ const current=chosen.find(x=>x.work.id===(leadAC||wideLeadIdW));
+ if(current&&!current.exploratory){
+  const prior=promotedAC.get(current.work.id)||proofFor(current)||exactReasonAC(source,current.work,activeReasonMode);
+  const qualified=prior?qualifiedProofViewAV(source,current.work,activeReasonMode,prior)?.qualification:null;
+  if(qualified&&prior?.receipt){
+   const protectedTitles=new Set(directModesAC.filter(m=>m!==activeReasonMode).flatMap(m=>directEdgesAC(source,m)).map(e=>cardKey(e.target.split('|').slice(2).join('|'))));
+   const i=chosen.indexOf(current);
+   for(const candidate of rank(checkedCandidatesAM(source,activeReasonMode,true))){
+    const p=exactReasonAM(source,candidate.work,activeReasonMode),old=p?.qualifiedPrior,k=cardKey(candidate.work.title);
+    if(!old||old.source!==editionKey(source)||old.sourceId!==source.id||old.sourceCreator!==source.creator||old.mode!==activeReasonMode||old.target!==editionKey(current.work)||old.targetId!==current.work.id||old.targetCreator!==current.work.creator||old.receipt!==prior.receipt||old.status!==qualified.status)continue;
+    if(!available(candidate.work)||shown.has(k)||exposed.has(k)||protectedTitles.has(k)||chosen.some((x,j)=>j!==i&&cardKey(x.work.title)===k)||reasonWasSeenM(previousReasons.get(k),p.reason)||(activeReasonMode==='deep'&&!cross(candidate))||(discovery&&hasWorkRecognition(candidate.work)))continue;
+    const swapped=chosen.map((x,j)=>j===i?candidate:x);
+    if(swapped.filter(cross).length<Math.min(2,chosen.filter(cross).length)||chosen.length>=2&&new Set(chosen.map(x=>x.work.mediaType)).size>=2&&new Set(swapped.map(x=>x.work.mediaType)).size<2)continue;
+    chosen[i]=candidate;promotedAC.delete(current.work.id);leadAC=candidate.work.id;promotedAC.set(leadAC,p);break;
+   }
+  }
+ }
+}
+// BV: specific independently compared DEEP alternatives. Keep old strict lead
+// and all previously checked cards. A new strict lead may replace priority only
+// when the OLD actual relation itself was independently semantically partial,
+// not simply because two works share print/screen family or a link was down.
+if(acEligible&&!discovery&&activeReasonMode==='deep'){
+ const current=chosen.find(x=>x.work.id===(leadAC||wideLeadIdW));
+ if(current&&!current.exploratory){
+  const prior=promotedAC.get(current.work.id)||proofFor(current)||exactReasonAC(source,current.work,activeReasonMode)||exactReasonAM(source,current.work,activeReasonMode);
+  const view=prior&&qualifiedProofViewAV(source,current.work,activeReasonMode,prior);
+  if(prior?.receipt&&view&&!view.qualification){
+   const protectedTitles=new Set(directModesAC.filter(m=>m!==activeReasonMode).flatMap(m=>directEdgesAC(source,m)).map(e=>cardKey(e.target.split('|').slice(2).join('|'))));
+   for(const candidate of rank(checkedCandidatesAM(source,activeReasonMode,false,true))){
+    const p=exactReasonAM(source,candidate.work,activeReasonMode),old=p?.qualityPrior,k=cardKey(candidate.work.title);
+    if(!old||old.source!==editionKey(source)||old.sourceId!==source.id||old.sourceCreator!==source.creator||old.mode!==activeReasonMode||old.target!==editionKey(current.work)||old.targetId!==current.work.id||old.targetCreator!==current.work.creator||old.receipt!==prior.receipt||old.reason!==view.reason)continue;
+    if(!cross(candidate)||!available(candidate.work)||shown.has(k)||exposed.has(k)||protectedTitles.has(k)||chosen.some(x=>cardKey(x.work.title)===k)||reasonWasSeenM(previousReasons.get(k),p.reason))continue;
+    const currentIndex=chosen.indexOf(current),minCross=Math.min(2,chosen.filter(cross).length),hasDiverse=new Set(chosen.map(x=>x.work.mediaType)).size>=2;
+    const canSwap=i=>{const copy=chosen.map((x,j)=>i===j?candidate:x);return copy.filter(cross).length>=minCross&&(!hasDiverse||new Set(copy.map(x=>x.work.mediaType)).size>=2)};
+    const weak=chosen.map((x,i)=>({x,i})).filter(({x,i})=>x!==current&&!promotedAC.has(x.work.id)&&!proofFor(x)&&!exactReasonAC(source,x.work,activeReasonMode)&&!exactReasonAM(source,x.work,activeReasonMode)&&canSwap(i)).sort((a,b)=>a.x.score-b.x.score)[0];
+    if(chosen.length<3)chosen.push(candidate);
+    else if(weak)chosen[weak.i]=candidate;
+    else if(old.upgrade&&canSwap(currentIndex)){chosen[currentIndex]=candidate;promotedAC.delete(current.work.id);}
+    else continue;
+    promotedAC.set(candidate.work.id,p);
+    if(old.upgrade)leadAC=candidate.work.id;
+    else leadAC=current.work.id;
+    break;
+   }
+  }
+ }
+}
+
 const usedLenses=new Set(),directReasons=new Set(),usedTitles=new Set();
 function compose(item){
   let reason,basis;
@@ -722,7 +805,7 @@ function verifiedArchiveAssociations(rows){
   for(const {work:b,uiId:targetId} of index.get(edge.target)||[]){
    if(sourceId===targetId||editionKey(a)===editionKey(b))continue;
    const proof=edge;
-   if(!matchesReasonIdentityM(b,proof.target,proof.targetIds,proof.targetCreator)||!allowsScopedClaimH(a,b,mode,proof.reason)||v130DisprovenSourceText(proof.reason))continue;
+   if(!matchesReasonIdentityM(b,proof.target,proof.targetIds,proof.targetCreator)||!allowsScopedClaimH(a,b,mode,proof.reason)||v130DisprovenSourceText(proof.reason)||qualificationAV(a,b,mode,proof))continue;
    const key=JSON.stringify([mode,...[sourceId,targetId].sort()]);
    if(seen.has(key))continue;
    seen.add(key);paired.add(sourceId);paired.add(targetId);

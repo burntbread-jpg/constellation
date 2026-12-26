@@ -3,10 +3,24 @@ function resolveTrialWork(input){
   const known=WORK_REFERENCES.filter(x=>x.catalogStatus!=='quarantined'&&([x.id,x.providerId].includes(w.id)||trialSameEdition(w,x,cardKey)));
   const exact=known.find(x=>[x.id,x.providerId].includes(w.id));
   const same=known.filter(x=>trialSameEdition({...w,id:''},{...x,id:''},cardKey));
-  const ref=exact&&trialSameEdition({...w,id:''},{...exact,id:''},cardKey)?exact:(!exact&&same.length===1?same[0]:null);
+  // A known, literal, unique public catalog ID may distinguish two aliases of the
+  // same original without allowing both to be saved. Keep prior exact behavior.
+  const stableCatalog=(!exact&&same.length>1&&w.id.startsWith('catalog:'))?same.filter(x=>!x.id&&w.id==='catalog:'+canonicalIdentity(x)&&referenceKey(w.title)===referenceKey(x.title)&&creatorKeyM(w.creator)===creatorKeyM(x.creator)&&w.mediaType===x.mediaType&&Number(w.year)===Number(x.year)):[];
+  // A reused provider ID is not proof of the original/translation/anthology.
+  // Require one exact direct record in an actual collision, fail closed otherwise.
+  const exactIdRecords=known.filter(x=>[x.id,x.providerId].includes(w.id));
+  const exactLiteral=x=>referenceKey(w.title)===referenceKey(x.title)&&creatorKeyM(w.creator)===creatorKeyM(x.creator)&&w.mediaType===x.mediaType&&Number(w.year)===Number(x.year);
+  const exactDirectRecords=exactIdRecords.filter(x=>x.id===w.id&&exactLiteral(x));
+  // Historic guest records can contain the borrowed provider ID of a different
+  // direct edition. Do not discard the reader's exact original-work metadata:
+  // only repair to a unique, actual local catalog key and never retain the
+  // borrowed provider ID. No stored row is changed here.
+  const historicalOriginals=exactIdRecords.length>1&&!exactDirectRecords.length?exactIdRecords.filter(x=>!x.id&&!x.providerOnly&&!x.directOnly&&x.providerId===w.id&&exactLiteral(x)&&WORK_REFERENCES.filter(y=>!y.id&&!y.directOnly&&y.catalogStatus!=='quarantined'&&canonicalIdentity(y)===canonicalIdentity(x)).length===1):[];
+  const historicalOriginal=historicalOriginals.length===1?historicalOriginals[0]:null;
+  const ref=exactIdRecords.length>1?(exactDirectRecords.length===1?exactDirectRecords[0]:historicalOriginal):exact&&trialSameEdition({...w,id:''},{...exact,id:''},cardKey)?exact:(!exact&&same.length===1?same[0]:stableCatalog.length===1?stableCatalog[0]:null);
   if(exact&&!ref)return null;
   if(!ref){if(!/^(?:tmdb:(?:movie|tv):\d+|anilist:\d+|wikidata:Q\d+|googlebooks:[\w-]+|openlibrary:\/works\/OL\d+W|wikipedia:\d+)$/i.test(w.id))return null;return w;}
-  const publicId=publicReference(ref).id;
+  const publicId=historicalOriginal===ref?'catalog:'+canonicalIdentity(ref):publicReference(ref).id;
   return trialWorkSnapshot({...ref,id:publicId&&!/catalog:undefined/.test(publicId)?publicId:w.id});
 }
 function guestTrialRows(payload,user){
