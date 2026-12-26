@@ -532,7 +532,7 @@ if(current===id&&arrival===origin)queueRecEvent('open',dimensions);
 }
 
 let reasonCardJob;
-function loadReasonCards(){return reasonCardJob ||= import('/reason-cards.js?v=7').catch(error=>{reasonCardJob=null;throw error})}
+function loadReasonCards(){return reasonCardJob ||= import('/reason-cards.js?v=8').catch(error=>{reasonCardJob=null;throw error})}
 async function renderRecs(){
 window.facetAF?.(0);
 const box=$('#recommendations'), selected=current, tabId=mode, key=`${current}:${mode}`;

@@ -109,3 +109,7 @@
 #archiveAnalysisDetails[open]{padding:0;margin:0 0 18px}
 #archiveAnalysisDetails .archive-head{margin:0 0 58px}
 #archiveAnalysisDetails .archive-head h1{font-size:clamp(38px,5vw,62px)}
+
+/* CI: no recommendation reasons occupy card space; work information is unchanged. */
+.rec-action{min-height:0}
+.rec-open .rec-open-hint{display:block;align-self:flex-end;margin-top:auto;padding-top:12px}
