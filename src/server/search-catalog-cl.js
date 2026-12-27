@@ -1,0 +1,25 @@
+// Independent, edition-bound CL metadata: original AE ledger stays immutable.
+const CL_SEARCH_PATCHES=[{"index":441,"id":"wikidata:Q13511909","edition":"ANIME|2013|공각기동대 ARISE","posterUrl":"https://d1admssb6xldlj.cloudfront.net/images/series/kv/arise_1_new.jpg","posterEvidenceUrl":"https://theghostintheshell.jp/en/series/arise","posterDimensions":[367,493]},{"index":554,"id":"tmdb:movie:947","edition":"FILM|1962|아라비아의 로렌스","posterUrl":"https://www.sonypicturesmuseum.com/collection/content/680/poster.jpg","posterEvidenceUrl":"https://www.sonypicturesmuseum.com/collection/film/680/lawrence-of-arabia.html","posterDimensions":[450,653]},{"index":555,"id":"tmdb:tv:27660","edition":"ANIME|1988|은하영웅전설","posterUrl":"https://image.tmdb.org/t/p/w500/j6amUPH88lc7cJf54MKZCf4a9NA.jpg","posterEvidenceUrl":"https://www.themoviedb.org/tv/27660","posterDimensions":[500,749]},{"index":442,"id":"wikidata:Q18685033","edition":"MANGA|null|인형의 집","year":1998,"releaseDate":"1998-07-15","isbn10":"4257903228","editionEvidenceUrl":"https://www.netoff.co.jp/detail/0000011437/"}];
+const CL_SEPARATE_SEARCH_EDITION={"index":379,"historicalOriginalHeld":true,"record":{"id":"local:isbn:9781682334508","canonicalKey":"local:isbn:9781682334508","title":"The Ghost in the Shell, Volume 1.5","creator":"시로 마사무네","creatorOriginal":"Shirow Masamune","year":2016,"releaseDate":"2016-12-13","mediaType":"MANGA","editionLabel":"Kodansha 영어 전자책 · 2016-12-13 · ISBN 9781682334508","publisher":"Kodansha USA Publishing","publisherAppleListing":"Kodansha Advanced Media LLC","format":"ebook","language":"en","isbn13":"9781682334508","isbn10":"1682334503","externalIds":{"applebooks":"1186145939"},"evidenceUrl":"https://kodansha.us/book/the-ghost-in-the-shell/the-ghost-in-the-shell-volume-1-5/","alternateEvidenceUrl":"https://books.apple.com/us/book/the-ghost-in-the-shell-volume-1-5/id1186145939","editorialIntro":"신체 개조와 로봇이 일상화된 미래에서 공안 9과의 수사관들이 기계의 오작동과 사이버 범죄를 추적한다. 원작과 2권 사이에 그린 네 편의 사건을 묶은 만화다.","aliases":["The Ghost in the Shell, Volume 1.5","The Ghost in the Shell Volume 1.5 Kodansha 영어 전자책 2016","Ghost in the Shell 1.5 Human-Error Processor 2016 영어 전자책","9781682334508","공각기동대 1.5 Kodansha 영어 전자책 2016","Ghost in the Shell 1.5 - Human-Error Processor","The Ghost in the Shell, Volume 1.5 2016","공각기동대 1.5 2016"],"source":"검수 카탈로그 · 현지 ISBN 식별자","searchOnly":true,"searchable":true,"editionVerified":true,"posterUrl":null,"reviewedPosterUrl":null,"posterVerified":false,"contentRating":"18+","searchIdentityVerifiedAE":true,"directOnly":true,"description":"신체 개조와 로봇이 일상화된 미래에서 공안 9과의 수사관들이 기계의 오작동과 사이버 범죄를 추적한다. 원작과 2권 사이에 그린 네 편의 사건을 묶은 만화다."},"aliases":["The Ghost in the Shell, Volume 1.5","The Ghost in the Shell Volume 1.5 Kodansha 영어 전자책 2016","Ghost in the Shell 1.5 Human-Error Processor 2016 영어 전자책","9781682334508","공각기동대 1.5 Kodansha 영어 전자책 2016","Ghost in the Shell 1.5 - Human-Error Processor","The Ghost in the Shell, Volume 1.5 2016","공각기동대 1.5 2016"],"query":"The Ghost in the Shell Volume 1.5 Kodansha 영어 전자책 2016","posterVerified":false};
+function clEditionKey(w){return `${w.mediaType}|${w.year}|${w.title}`}
+function clChangedSearchRecords(original){
+ const out=[];
+ for(const p of CL_SEARCH_PATCHES){const prior=original.find(x=>x.index===p.index&&x.record?.id===p.id&&clEditionKey(x.record)===p.edition);if(!prior)continue;
+  const {index,id,edition,...changes}=p;const record={...prior.record,...changes};let aliases=prior.aliases.slice(),query=prior.query,posterVerified=prior.posterVerified;
+  if(changes.posterUrl){record.reviewedPosterUrl=changes.posterUrl;posterVerified=true;}
+  if(changes.year){aliases=[...new Set([...aliases,record.title+' '+record.year,record.title+' '+record.editionLabel,record.title+' '+record.isbn10,record.isbn10])];record.aliases=[...new Set([...(record.aliases||[]),...aliases])];query=record.title+' '+record.editionLabel;}
+  out.push({...prior,record,aliases,query,posterVerified});
+ }
+ out.push(CL_SEPARATE_SEARCH_EDITION);return out;
+}
+function clSearchRecords(original){const changed=clChangedSearchRecords(original),ids=new Set(changed.map(x=>x.record.id));return [...original.filter(x=>!ids.has(x.record.id)),...changed];}
+function clExactTrialRecord(raw,original){
+ if(!raw||typeof raw!=='object')return null;const id=String(raw.id||'');if(!['wikidata:Q18685033','local:isbn:9781682334508'].includes(id))return null;
+ const entry=clChangedSearchRecords(original).find(x=>x.record.id===id),ref=entry?.record;if(!ref)return null;
+ const key=s=>String(s||'').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+ if(key(raw.title)!==key(ref.title)||key(raw.creator)!==key(ref.creator)||String(raw.mediaType||raw.media_type||raw.type||'').toUpperCase()!==ref.mediaType)return null;
+ // Only Q18685033 has a reviewed historical null publication year. No
+ // arbitrary title/creator alias or mismatching volume can enter this repair.
+ const y=raw.year??raw.release_year??null;if(Number(y)!==ref.year&&!(id==='wikidata:Q18685033'&&(y===null||y==='')))return null;
+ return ref;
+}

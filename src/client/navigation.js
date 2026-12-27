@@ -1,7 +1,7 @@
 let navigationTurn=0,navReady=false;
 const navContexts=new Map(),navStorage='taste-nav-v1';
 let exactSearchEditionJobAE;
-const verifiedSearchEditionsAE=()=>exactSearchEditionJobAE||=(fetch('/search-editions-AE.json?v=1').then(r=>r.ok?r.json():[]).catch(()=>[]));
+const verifiedSearchEditionsAE=()=>exactSearchEditionJobAE||=(Promise.all(['/search-editions-AE.json?v=1','/search-editions-CL.json?v=1'].map(url=>fetch(url).then(r=>r.ok?r.json():[]).catch(()=>[]))).then(([ae,cl])=>{const ids=new Set(cl.map(x=>x.record?.id));return [...ae.filter(x=>!ids.has(x.record?.id)),...cl]}));
 let navSalt;
 function navSession(){
 if(!navSalt){try{navSalt=sessionStorage.getItem(navStorage)||crypto.randomUUID();sessionStorage.setItem(navStorage,navSalt)}catch{navSalt=crypto.randomUUID()}}
@@ -63,6 +63,13 @@ const matches=w=>(!media||cardMedia(w)===media)&&(!year||Number(w.year)===Number
 (!title||[w.title,w.originalTitle,...(w.aliases||[])].some(name=>name&&referenceKey(name)===referenceKey(title)))&&(!edition||w.editionLabel===edition);
 // @internal A link may select an existing entry; only validated records supply a registration key.
 let workId=Object.keys(works).find(key=>key===requestedId);
+// Refresh only independently corrected exact IDs, including pre-CL shared
+// links and same-session snapshots. Never replace another similarly named edition.
+if(['wikidata:Q18685033','local:isbn:9781682334508','wikidata:Q13511909','tmdb:movie:947','tmdb:tv:27660'].includes(requestedId)){
+ const rec=await verifiedSearchEditionsAE();if(turn!==navigationTurn)return;
+ const current=rec.filter(x=>x.record?.searchIdentityVerifiedAE&&x.record.id===requestedId&&matches(x.record));
+ if(current.length===1){works[requestedId]={...works[requestedId],...current[0].record};workId=requestedId;}
+}
 if(workId&&edition&&!matches(works[workId]))workId=null;
 if(!workId&&requestedId.length<=500&&(!title||title.length<=500)){
 const saved=trusted&&state.work;

@@ -1,4 +1,5 @@
 function resolveTrialWork(input){
+  const corrected=clExactTrialRecord(input,SEARCH_IDENTITIES_AE);if(corrected)return trialWorkSnapshot(corrected);
   const w=trialWorkSnapshot(input);if(!w)return null;
   const known=WORK_REFERENCES.filter(x=>x.catalogStatus!=='quarantined'&&([x.id,x.providerId].includes(w.id)||trialSameEdition(w,x,cardKey)));
   const exact=known.find(x=>[x.id,x.providerId].includes(w.id));

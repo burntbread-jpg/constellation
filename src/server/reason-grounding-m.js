@@ -471,6 +471,8 @@ function focusAIObservedAlias(source,p){
  if(!cites.length||mode==='visual'&&!cites.some(c=>['form','supplement'].includes(c.facet)))return null;
  return f.text;
 }
+// Isolated actual selected-interest adjudication: 36/53 strict.
+const CK_EXPLICIT_RECEIPTS=new Set(["CJ-independent:CJ-D-39-idea-2","CJ-independent:CJ-C-62-mood-1","CJ-independent:CJ-C-112-mood-1","CJ-independent:CJ-C-112-mood-2","CJ-independent:CJ-C-115-visual-1","CJ-independent:CJ-D-141-deep-1","CJ-independent:CJ-D-141-deep-2","CJ-independent:CJ-B-154-idea-1","CJ-independent:CJ-B-154-idea-2","CJ-independent:CJ-B-223-story-1","CJ-independent:CJ-D-236-deep-2","CJ-independent:CJ-D-237-visual-1","CJ-independent:CJ-D-241-story-1","CJ-independent:CJ-D-260-mood-1","CJ-independent:CJ-D-265-mood-1","CJ-independent:CJ-D-265-mood-2","CJ-independent:CJ-B-295-mood-1","CJ-independent:CJ-D-296-deep-1","CJ-independent:CJ-A-317-mood-2","CJ-independent:CJ-C-342-deep-1","CJ-independent:CJ-C-342-deep-2","CJ-independent:CJ-A-344-deep-1","CJ-independent:CJ-D-352-idea-2","CJ-independent:CJ-B-353-deep-1","CJ-independent:CJ-B-353-deep-2","CJ-independent:CJ-B-362-story-1","CJ-independent:CJ-B-362-story-2","CJ-independent:CJ-D-405-idea-1","CJ-independent:CJ-D-405-idea-2","CJ-independent:CJ-C-451-mood-1","CJ-independent:CJ-A-476-mood-2","CJ-independent:CJ-D-486-story-1","CJ-independent:CJ-D-486-story-2","CJ-independent:CJ-C-513-story-2","CJ-independent:CJ-C-539-idea-2","CJ-independent:CJ-D-554-visual-2"]);
 function sameSavedFocusAG(source,saved,mode,savedId,request,eligible,previousReasons){
  const choices=[],links=[],groups=new Map(),targets=new Set(),fits=p=>p.mode===mode&&matchesReasonIdentityM(source,p.source,p.sourceIds,p.sourceCreator)&&matchesReasonIdentityM(saved,p.source,p.sourceIds,p.sourceCreator);
  const curated=PERSONAL_FACET_AG.filter(fits).slice().sort((a,b)=>a.priority-b.priority||a.id.localeCompare(b.id));
@@ -553,6 +555,21 @@ function sameSavedFocusAG(source,saved,mode,savedId,request,eligible,previousRea
    if(!hasBKPair()&&!hasBKSource()){
     if(!oldBKSelected)groups.clear();groups.set('anchor:'+focusAGKey(bkObserved.observation),{observation:bkObserved.observation,entries:[],motive:null,sourceOnly:true,sourceObservationProof:{reason:bkObserved.observation,receipt:bkObserved.receipt,citations:bkObserved.citations,fact:bkObserved.factualBasis,readingType:bkObserved.readingType,sourceOrigin:bkObserved.sourceOrigin}});
    }
+  }
+
+  // CK explicit interest: reuse individually admitted CJ two-sided relations.
+  // The reader must actively select a concrete original source observation.
+  // Keep existing option IDs and order; append only a new exact alternative,
+  // or complete the identical observed source-only group with an actual pair.
+  for(const e of deckPoolsCJ(source).pools.get(mode)||[]){
+   const p=e.proof,candidate=e.work;
+   if(!CK_EXPLICIT_RECEIPTS.has(p.receipt)||!fits(p)||!bkPairAvailable({p,candidate})||!focusAGAnchor(p))continue;
+   const obs=focusAGAnchor(p);if(!p.citations.some(c=>focusAISourceObservationValid(c,mode,p.source)&&c.anchor===obs))continue;
+   const group='anchor:'+focusAGKey(obs);let v=groups.get(group);
+   if(!v){v={observation:obs,entries:[],motive:null};groups.set(group,v);}
+   if(v.entries.some(r=>r.p.target===p.target))continue;
+   v.entries.push({p,candidate});
+   if(v.sourceOnly){v.sourceOnly=false;v.originalSourceProof=v.sourceObservationProof;delete v.sourceObservationProof;}
   }
 
  }

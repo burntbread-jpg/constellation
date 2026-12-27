@@ -829,8 +829,21 @@ async function recommendationFeedbackV2(request,env){const user=await currentUse
 // Independent archive-only pairs do not participate in recommendations.
 const archiveABIndex=new Map();
 for(const edge of ARCHIVE_CHECKED_AB){const key=JSON.stringify([edge.source,edge.mode]);if(!archiveABIndex.has(key))archiveABIndex.set(key,[]);archiveABIndex.get(key).push(edge);}
-function archiveProofsAB(work,mode){
- return [...exactReasonEdgesM(work,mode),...(archiveABIndex.get(JSON.stringify([editionKey(work),mode]))||[]).filter(p=>matchesReasonIdentityM(work,p.source,p.sourceIds,p.sourceCreator))];
+const CL_ARCHIVE_HOLD=new Set(["[\"story\",\"BOOK|1970|This Perfect Day\",\"FILM|1997|가타카\"]","[\"story\",\"ANIME|1989|마녀 배달부 키키\",\"ANIME|1995|귀를 기울이면\"]","[\"mood\",\"BOOK|1949|1984\",\"FILM|1954|동물농장\"]","[\"mood\",\"ANIME|1985|천사의 알\",\"FILM|1979|스토커\"]","[\"mood\",\"BOOK|1818|프랑켄슈타인\",\"BOOK|2021|클라라와 태양\"]","[\"idea\",\"MANGA|2013|블루 자이언트\",\"TV|2022|상점가의 피아니스트\"]","[\"story\",\"FILM|1958|현기증\",\"FILM|2001|멀홀랜드 드라이브\"]","[\"idea\",\"MANGA|1998|배가본드\",\"MANGA|2005|빈란드 사가\"]"]);
+function archiveProofsAB(work,mode,extraOnly=false){
+ const prior=[...exactReasonEdgesM(work,mode),...(archiveABIndex.get(JSON.stringify([editionKey(work),mode]))||[]).filter(p=>matchesReasonIdentityM(work,p.source,p.sourceIds,p.sourceCreator))];
+ // CL: reuse only admitted exact catalogue links between already saved
+ // editions. Never infer from generic tags, notes or recommendation events.
+ if(!extraOnly)return prior;
+ const source=normalizeWork(work),extra=[];
+ for(const entry of deckPoolsCJ(source).pools.get(mode)||[]){
+  const p=entry.proof,v=entry.checked;if(!v||v.qualification||p.discoveryFrom||!catalogProofW(p)||CL_ARCHIVE_HOLD.has(JSON.stringify([mode,...[p.source,p.target].sort()])))continue;
+  const checked=applyFactSafetyBX(source,[{...entry.work,reason:v.reason,reasonEvidence:{status:'source-checked',receipt:p.receipt,citations:v.citations}}],mode)[0];
+  if(checked?.reasonEvidence?.status!=='source-checked')continue;
+  const proof={...p,reason:checked.reason,citations:checked.reasonEvidence.citations};if(!catalogProofW(proof)||v130DisprovenSourceText(proof.reason))continue;
+  extra.push(proof);
+ }
+ return extra;
 }
 function verifiedArchiveAssociations(rows){
  const modes=['story','mood','idea'],index=new Map(),byId=new Map();
@@ -849,7 +862,8 @@ function verifiedArchiveAssociations(rows){
  }
  const seen=new Set(),paired=new Set(),found=[];
  const ordered=[...byId.values()].sort((a,b)=>editionKey(a.work).localeCompare(editionKey(b.work),'ko')||a.uiId.localeCompare(b.uiId));
- for(const {work:a,uiId:sourceId} of ordered)for(const mode of modes)for(const edge of archiveProofsAB(a,mode)){
+ // Run every historical proof first, so a new reverse edge cannot replace an existing exact pair/mode receipt.
+ for(const extraOnly of [false,true])for(const {work:a,uiId:sourceId} of ordered)for(const mode of modes)for(const edge of archiveProofsAB(a,mode,extraOnly)){
   if(!catalogProofW(edge)||edge.discoveryFrom)continue;
   for(const {work:b,uiId:targetId} of index.get(edge.target)||[]){
    if(sourceId===targetId||editionKey(a)===editionKey(b))continue;
@@ -883,7 +897,7 @@ async function guestArchiveAssociations(request){
  if(!Array.isArray(payload?.trialWorks)||payload.trialWorks.length>TRIAL_MAX_WORKS)return json({error:'임시 성좌는 최대 20개 작품까지 가능합니다.'},400);
  const rows=[];
  for(const proposed of payload.trialWorks){
-  const input=trialWorkSnapshot(proposed),work=resolveTrialWork(proposed);
+  const input=trialWorkSnapshot(proposed)||trialWorkSnapshot(clExactTrialRecord(proposed,SEARCH_IDENTITIES_AE)),work=resolveTrialWork(proposed);
   if(!input||!work||creatorKeyM(input.creator)!==creatorKeyM(work.creator)||rows.some(row=>trialSameEdition(row.trialWork,work,cardKey)))continue;
   rows.push({work_id:work.id,trialWork:work,inputId:input.id});
  }

@@ -181,7 +181,7 @@ for(const record of WORK_REFERENCES){
 // or existing saved-work keys. A documented edition without authenticated
 // cover is searchable with a blank cover, never another edition's artwork.
 const verifiedEditionIndexAE=new Map();
-for(const receipt of SEARCH_IDENTITIES_AE){
+for(const receipt of clSearchRecords(SEARCH_IDENTITIES_AE)){
  const w=receipt.record;if(w.catalogStatus==='quarantined'||isExcludedDigitalFiction(w)||isStudyBookMetadata(w))continue;
  for(const alias of receipt.aliases){
   const key=reviewedTitleKey(alias);if(!key)continue;
