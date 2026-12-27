@@ -1,3 +1,16 @@
+// Narrow rollout for independently reviewed default DEEP third cards. Evidence never sets
+// exposure: use only the actual trail. Signatures admit measured initial decks, not users;
+// unknown histories, signed-in/guest archives, and all protected incumbent cards stay on CN.
+const CO_DIRECT_DECKS=new Map([["catalog:manga:잘자푼푼:series",{"source":"MANGA|2007|잘 자, 푼푼","creator":"아사노 이니오","context":"empty","incumbents":["tmdb:movie:16664","fallback:book:human-disqualification","fallback:film:in-the-mood"],"target":"catalog:book:변신:series","receipt":"CN-independent:CN-2-92-deep"}],["tmdb:movie:593240",{"source":"ANIME|2019|인간 실격","creator":"키자키 후미노리","context":"empty","incumbents":["tmdb:movie:254302","tmdb:movie:4960","tmdb:tv:93405"],"target":"catalog:book:시녀이야기:series","receipt":"CN-independent:CN-3-206-deep"}],["catalog:anime:텍스놀라이즈:2003",{"source":"ANIME|2003|텍스놀라이즈","creator":"하마사키 히로시","context":"home","incumbents":["catalog:book:나를보내지마:series","catalog:manga:아키라:series","tmdb:movie:153"],"target":"catalog:book:클라라와태양:series","receipt":"CN-independent:CN-3-69-deep"}],["catalog:manga:우주형제:series",{"source":"MANGA|2007|우주형제","creator":"코야마 츄야","context":"home","incumbents":["catalog:film:인터스텔라:2014","catalog:book:작은아씨들:series","fallback:film:2001"],"target":"tmdb:movie:244786","receipt":"CN-independent:CN-3-522-deep"}]]);
+function directDeckAdmissionCO(source,items,payload,shown,exposed,previousReasons){
+ if(!Array.isArray(payload.priorModes)||payload.priorModes.length!==0||shown.size||payload.recent?.length||payload.trialHidden?.length||payload.facetPreview||payload.modePreview)return null;
+ const rule=CO_DIRECT_DECKS.get(source.id);if(!rule||rule.source!==editionKey(source)||rule.creator!==source.creator||items.length!==3||!items.every((x,i)=>x.id===rule.incumbents[i]))return null;
+ if(rule.context==='empty')return !exposed.size&&!previousReasons.size?rule:null;
+ // Only the actual initial Evangelion home deck, with all three cards really seen;
+ // do not synthesize titles, add reason tokens, or mark any skipped candidate viewed.
+ const opening=['강철의 연금술사','데미안','유년기의 끝'].map(cardKey);
+ return exposed.size===3&&previousReasons.size===3&&opening.every(k=>exposed.has(k)&&previousReasons.has(k))?rule:null;
+}
 const RECOMMENDATION_CACHE_VERSION='v6';
 function recommendationTitleKey(value){return String(value||'').normalize('NFKC').toLowerCase().replace(/[^a-z0-9가-힣]/g,'')}
 function recommendationDedupe(items){
@@ -818,14 +831,15 @@ if(!user&&!archiveRows.length&&items.length){
  // cards, protect prior lens commitments, and keep all existing exclusion
  // and minimum cross-media/diversity gates from CJ.
  // Earlier modes can depend on the original third-card exposure. CN is
- // enabled only when all five distinct other lenses were actually visited
- // for this source. Old clients/direct DEEP entry keep their prior order.
+ // enabled after all five distinct other lenses were actually visited, or
+ // for an explicitly admitted clean-entry deck. All other contexts retain CN.
  const priorModesCN=new Set(Array.isArray(payload.priorModes)?payload.priorModes.filter(x=>typeof x==='string'):[]);
  const priorLensCompleteCN=['discovery','story','mood','idea','visual'].every(m=>priorModesCN.has(m));
- if(currentMode==='deep'&&priorLensCompleteCN&&!competingFuture&&!unservedRestore&&items.length>=2&&shownProofCJ(items[0])&&shownProofCJ(items[1])&&(!items[2]||!shownProofCJ(items[2])&&!protectedCJ(items[2]))){
+ const directCO=currentMode==='deep'&&!discovery&&!user&&!archiveRows.length?directDeckAdmissionCO(source,items,payload,shown,exposed,previousReasons):null;
+ if(currentMode==='deep'&&((priorLensCompleteCN&&!competingFuture&&!unservedRestore&&items.length>=2&&shownProofCJ(items[0])&&shownProofCJ(items[1]))||directCO)&&(!items[2]||!shownProofCJ(items[2])&&!protectedCJ(items[2]))){
   const cn=new Map();
-  for(const proof of laterProofsCJ(source,'deep').filter(p=>p.rank3Only)){
-   const work=laterCandidateCJ(source,'deep',proof);if(!work)continue;
+  for(const proof of laterProofsCJ(source,'deep').filter(p=>p.rank3Only&&(!directCO||p.receipt===directCO.receipt))){
+   const work=laterCandidateCJ(source,'deep',proof);if(!work||directCO&&work.id!==directCO.target)continue;
    const k=cardKey(work.title);
    if(work.mediaType===source.media_type||![work.mediaType,source.media_type].some(t=>['BOOK','MANGA'].includes(t))||alreadyCJ(work)||!freshCJ(work)||protectedCJ(work))continue;
    const checked=qualifiedProofViewAV(source,work,'deep',proof);
