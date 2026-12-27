@@ -554,11 +554,14 @@ try {
 const ctx=await navContext(signal);if(!ctx)return;
 const trail=ctx.trail,own=trail.filter(e=>e.key.slice(0,e.key.lastIndexOf(':'))===selected);
 const shown=own.slice(-18).map(e=>e.title);
+// Only actual previously presented decks of this source establish
+// mode history; no synthetic exposure, user account, or fake save.
+const priorModes=[...new Set(own.map(e=>e.key.slice(e.key.lastIndexOf(':')+1)).filter(m=>['discovery','story','mood','idea','visual','deep'].includes(m)))];
 const rest=trail.filter(e=>!own.includes(e)).map(e=>e.title);
 const rs=trail.map(e=>[e.title,e.reason]);
 const response=await fetch('/api/recommendations',{
 method:'POST',headers:{'content-type':'application/json'},signal,
-body:JSON.stringify({modePreview,work:{...works[selected],id:selected},mode:scope==='discovery'?'deep':tabId,scope,recent:ctx.recent,shown,exposed:rest,previousReasons:rs,...window.trial?.payload()})
+body:JSON.stringify({modePreview,work:{...works[selected],id:selected},mode:scope==='discovery'?'deep':tabId,scope,recent:ctx.recent,shown,exposed:rest,previousReasons:rs,priorModes,...window.trial?.payload()})
 });
 const data=await response.json();
 if(!response.ok)throw new Error(data.error);

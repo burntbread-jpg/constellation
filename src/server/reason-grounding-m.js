@@ -637,6 +637,7 @@ function applyFacetConversionBY(source,items,mode){
 // may not be broadly applied to another edition.
 const deckCJExtraIndex=new Map(),deckCJExtraAdd=e=>{const k=JSON.stringify([e.source,e.mode]),xs=deckCJExtraIndex.get(k)||[];xs.push(e);deckCJExtraIndex.set(k,xs)};
 for(const e of DECK_EXTRA_CJ)deckCJExtraAdd(e);
+for(const e of DECK_EXTRA_CN)deckCJExtraAdd(e);
 const cjOptinSources=[...PERSONAL_FACET_AG,...PERSONAL_FACET_AH.reverse,...PERSONAL_FACET_AI.edges,...PERSONAL_FACET_AK.edges,...PERSONAL_FACET_AL.edges,...PERSONAL_FACET_AO.edges,...PERSONAL_FACET_AY.edges,...PERSONAL_FACET_BC.edges,...PERSONAL_FACET_BE.edges,...FACTUAL_SAFETY_BF.edges,...PERSONAL_FACET_BH.edges,...PERSONAL_FACET_BI.edges,...PERSONAL_FACET_BK.edges,...PERSONAL_FACET_BL.edges,...(PERSONAL_FACET_AL.repair?[PERSONAL_FACET_AL.repair]:[])];
 const cjOptinByReceipt=new Map();for(const p of cjOptinSources){const xs=cjOptinByReceipt.get(p.receipt)||[];xs.push(p);cjOptinByReceipt.set(p.receipt,xs)}
 for(const [receipt,sourceId,mode,targetId] of DECK_OPTIN_PUBLIC_CJ){
@@ -671,12 +672,12 @@ function deckPoolsCJ(source){
   };
   for(const work of checkedCandidatesAC(source,m))add(work,exactReasonAC(source,work,m));
   for(const work of checkedCandidatesAM(source,m))add(work,exactReasonAM(source,work,m));
-  for(const proof of laterProofsCJ(source,m)){const work=laterCandidateCJ(source,m,proof);if(work)add(work,proof,true);}
+  for(const proof of laterProofsCJ(source,m)){if(proof.rank3Only)continue;const work=laterCandidateCJ(source,m,proof);if(work)add(work,proof,true);}
   pools.set(m,entries);
   // Include even conditional, qualified, or non-candidate proof titles in
   // preservation reservations: a later lens must have its previous chance
   // at a genuinely independent existing lead.
-  const all=[...exactReasonEdgesM(source,m),...directEdgesAC(source,m),...ordinaryEdgesAM(source,m),...restorableEdgesBY(source,m),...laterProofsCJ(source,m)];
+  const all=[...exactReasonEdgesM(source,m),...directEdgesAC(source,m),...ordinaryEdgesAM(source,m),...restorableEdgesBY(source,m),...laterProofsCJ(source,m).filter(p=>!p.rank3Only)];
   titles.set(m,new Set(all.map(p=>cardKey(p.target.split('|').slice(2).join('|')))));
  }
  const result={pools,titles};

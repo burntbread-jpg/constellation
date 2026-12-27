@@ -811,6 +811,34 @@ if(!user&&!archiveRows.length&&items.length){
    if(prior)items[i]=raw;else if(items.length===i)items.push(raw);else continue;
    break;
   }
+
+ }
+ // CN is strictly an additional ordinary DEEP slot-three proof, not a
+ // general ranking/opt-in candidate. Do not alter checked first/second
+ // cards, protect prior lens commitments, and keep all existing exclusion
+ // and minimum cross-media/diversity gates from CJ.
+ // Earlier modes can depend on the original third-card exposure. CN is
+ // enabled only when all five distinct other lenses were actually visited
+ // for this source. Old clients/direct DEEP entry keep their prior order.
+ const priorModesCN=new Set(Array.isArray(payload.priorModes)?payload.priorModes.filter(x=>typeof x==='string'):[]);
+ const priorLensCompleteCN=['discovery','story','mood','idea','visual'].every(m=>priorModesCN.has(m));
+ if(currentMode==='deep'&&priorLensCompleteCN&&!competingFuture&&!unservedRestore&&items.length>=2&&shownProofCJ(items[0])&&shownProofCJ(items[1])&&(!items[2]||!shownProofCJ(items[2])&&!protectedCJ(items[2]))){
+  const cn=new Map();
+  for(const proof of laterProofsCJ(source,'deep').filter(p=>p.rank3Only)){
+   const work=laterCandidateCJ(source,'deep',proof);if(!work)continue;
+   const k=cardKey(work.title);
+   if(work.mediaType===source.media_type||![work.mediaType,source.media_type].some(t=>['BOOK','MANGA'].includes(t))||alreadyCJ(work)||!freshCJ(work)||protectedCJ(work))continue;
+   const checked=qualifiedProofViewAV(source,work,'deep',proof);
+   if(!checked||checked.qualification||reasonWasSeenM(previousReasons.get(k),proof.reason)||reasonWasSeenM(previousReasons.get(k),checked.reason))continue;
+   if(!cn.has(k))cn.set(k,{work,proof});
+  }
+  for(const next of rank([...cn.values()].map(x=>x.work))){
+   const e=cn.get(cardKey(next.work.title));if(!e||alreadyCJ(next.work)||!freshCJ(next.work))continue;
+   const raw=present({...stripCatalogMeta(next.work),similarity:Number(next.similarity.toFixed(4)),sharedTags:next.shared.slice(0,3).map(t=>t.tag),exploratory:false,reason:e.proof.reason,connectionBasis:'pair',_deckCJReceipt:e.proof.receipt,fromWorkId:source.id,mode,feedback:sourceFeedback.get(next.work.id)||0,persisted:false},next.match);
+   if(!shownProofCJ(raw)||!fitsCJ(items,2,raw))continue;
+   if(items[2])items[2]=raw;else if(items.length===2)items.push(raw);
+   break;
+  }
  }
 }
 return json({items,mode,scope:discovery?'discovery':'featured',
