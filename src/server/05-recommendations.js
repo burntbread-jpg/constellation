@@ -764,6 +764,55 @@ const items=baseItems.map((item,i)=>present({...item,persisted},byId.get(item.id
 const leadIndexV=homeLeadIdV?items.findIndex(item=>item.id===homeLeadIdV):-1;if(leadIndexV>0)items.unshift(items.splice(leadIndexV,1)[0]);
 const leadIndexW=wideLeadIdW?items.findIndex(item=>item.id===wideLeadIdW):-1;if(leadIndexW>0)items.unshift(items.splice(leadIndexW,1)[0]);
 const leadIndexAC=leadAC?items.findIndex(item=>item.id===leadAC):-1;if(leadIndexAC>0)items.unshift(items.splice(leadIndexAC,1)[0]);
+// CJ: enrich positions 2/3 only, without changing the existing leading card,
+// the actual previously selected checked cards, or personalized/preview decks.
+// Later eligibility uses the same ranked candidates and exclusions, not prose.
+if(!user&&!archiveRows.length&&items.length){
+ const {pools,titles}=deckPoolsCJ(source);
+ const currentMode=activeReasonMode;
+ // Avoid changing exposure context before an as-yet-unserved lens that has
+ // several genuine competing verified first candidates. A future first lead
+ // must not be re-ordered by our lower-slot enrichment. Once that lens has
+ // actually shown a documented comparison, further enrichment is allowed.
+ const competingFuture=[...pools].some(([m,entries])=>m!==currentMode&&entries.filter(x=>!x.later&&!shown.has(x.key)&&!exposed.has(x.key)&&available(x.work)).length>1&&!entries.filter(x=>!x.later).some(x=>reasonWasSeenM(previousReasons.get(x.key),x.proof.reason)||reasonWasSeenM(previousReasons.get(x.key),x.checked.reason)));
+ // BY is a historically recovered proof route. Even a single as-yet-unseen
+ // restored comparison can disappear if earlier context chooses its title
+ // merely as an unrelated hypothesis. Give that pending lens its chance.
+ const unservedRestore=directModesAC.some(m=>m!==currentMode&&restorableEdgesBY(source,m).some(p=>{const k=cardKey(p.target.split('|').slice(2).join('|'));return !shown.has(k)&&!exposed.has(k)&&!previousReasons.get(k)?.has(p.priorToken)&&!reasonWasSeenM(previousReasons.get(k),p.reason)}));
+ const otherTitles=new Set([...titles].filter(([m])=>m!==currentMode).flatMap(([,v])=>[...v]));
+ const proofByKey=new Map((pools.get(currentMode)||[]).map(x=>[x.key,x]));
+ const freshCJ=w=>available(w)&&!shown.has(cardKey(w.title))&&!exposed.has(cardKey(w.title));
+ const protectedCJ=w=>otherTitles.has(cardKey(w.title));
+ const alreadyCJ=w=>items.some(x=>cardKey(x.title)===cardKey(w.title));
+ const shownProofCJ=x=>{const a=attachVerifiedReasonM(source,x,currentMode,true);return applyFactSafetyBX(source,[a],currentMode)[0]?.reasonEvidence?.status==='source-checked'};
+ const candidateCJ=rank([...proofByKey.values()].filter(x=>freshCJ(x.work)&&!protectedCJ(x.work)&&!alreadyCJ(x.work)&&!reasonWasSeenM(previousReasons.get(x.key),x.proof.reason)&&!reasonWasSeenM(previousReasons.get(x.key),x.checked.reason)).map(x=>x.work));
+ // Re-ground an already displayed identical edition in slot 2/3 if the
+ // complete independent proof actually exists. This is not a badge upgrade:
+ // it retains the exact title, and stores the real two-sided reason/citations.
+ for(let i=1;i<items.length&&!unservedRestore;i++){
+  const x=items[i],entry=proofByKey.get(cardKey(x.title));
+  if(!entry||shownProofCJ(x)||entry.work.id!==x.id||!freshCJ(entry.work)||reasonWasSeenM(previousReasons.get(entry.key),entry.proof.reason)||reasonWasSeenM(previousReasons.get(entry.key),entry.checked.reason))continue;
+  const copy={...x,reason:entry.proof.reason,connectionBasis:'pair',...(entry.later?{_deckCJReceipt:entry.proof.receipt}:{})};
+  if(shownProofCJ(copy))items[i]=copy;
+ }
+ const fitsCJ=(arr,index,next)=>{
+  const copy=arr.map((x,i)=>i===index?next:x),minimum=Math.min(2,arr.filter(x=>x.mediaType!==source.media_type).length);
+  return copy.filter(x=>x.mediaType!==source.media_type).length>=minimum&&(arr.length<2||new Set(arr.map(x=>x.mediaType)).size<2||new Set(copy.map(x=>x.mediaType)).size>=2);
+ };
+ for(let i=1;i<3&&!competingFuture&&!unservedRestore;i++){
+  const prior=items[i];
+  if(prior&&(shownProofCJ(prior)||protectedCJ(prior)))continue;
+  for(const next of candidateCJ){
+   if(alreadyCJ(next.work))continue;
+   const e=proofByKey.get(cardKey(next.work.title));
+   if(!e||!freshCJ(next.work))continue;
+   const raw=present({...stripCatalogMeta(next.work),similarity:Number(next.similarity.toFixed(4)),sharedTags:next.shared.slice(0,3).map(t=>t.tag),exploratory:false,reason:e.proof.reason,connectionBasis:'pair',...(e.later?{_deckCJReceipt:e.proof.receipt}:{}),fromWorkId:source.id,mode,feedback:sourceFeedback.get(next.work.id)||0,persisted:false},next.match);
+   if(!shownProofCJ(raw)||!fitsCJ(items,i,raw))continue;
+   if(prior)items[i]=raw;else if(items.length===i)items.push(raw);else continue;
+   break;
+  }
+ }
+}
 return json({items,mode,scope:discovery?'discovery':'featured',
   engine:catalog.length?'pgvector-catalog-feedback-v1':'metadata-catalog-safety-net-v1',cached:false,
   diagnostics:{...diagnostics,queries:catalogFirst?[]:queries,candidates:ranked.length,pgvectorCandidates:catalog.length,

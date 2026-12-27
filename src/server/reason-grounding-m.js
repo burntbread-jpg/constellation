@@ -197,7 +197,7 @@ function qualifiedOriginalProofAV(source,target,mode,proof){
 function safeFactItemBS(source,item,mode){if(!item?.reasonEvidence)return item;const r=EVIDENCE_BS.repairs.find(r=>sameBSIdentity(source,item,mode,r)&&item.reason===r.oldReason&&item.reasonEvidence.status===r.oldStatus&&(item.reasonEvidence.receipt??null)===(r.oldReceipt??null));if(!r)return item;if(r.action==='suppress-false-copy')return {...item,reason:r.reason,connectionBasis:'pending-reason',reasonEvidence:{status:'needs-review',mode,citations:[]}};return {...item,reason:r.reason,reasonEvidence:{...item.reasonEvidence,citations:r.citations.map(({edition,source,label,facet,kind})=>({edition,source,label,facet,kind}))}};}
 // CD: exact prior hypothesis only; the citations establish two facts, not a recommendation relationship.
 function safeFactItemCD(source,item,mode){const f=EVIDENCE_CD.factual181;if(!f||!item?.reasonEvidence||mode!==f.mode||editionKey(source)!==f.source||source.id!==f.sourceId||source.creator!==f.sourceCreator||editionKey(item)!==f.target||item.id!==f.targetId||item.creator!==f.targetCreator||item.reason!==f.oldReason||item.reasonEvidence.status!==f.oldStatus||item.reasonEvidence.receipt)return item;return {...item,reason:f.reason,connectionBasis:'pending-reason',reasonEvidence:{status:f.replacementStatus,mode,citations:f.citations.map(({edition,source,label,facet,kind})=>({edition,source,label,facet,kind}))}};}
-function attachVerifiedReasonM(source,item,mode,ac=false){return safeFactItemCD(source,safeFactItemBS(source,safeFactItemBB(source,azNameItem(source,attachVerifiedOriginalReasonM(source,item,mode,ac)),mode),mode),mode);}
+function attachVerifiedReasonM(source,item,mode,ac=false){const verified=safeFactItemCD(source,safeFactItemBS(source,safeFactItemBB(source,azNameItem(source,attachVerifiedOriginalReasonM(source,item,mode,ac)),mode),mode),mode);if(!verified)return verified;const {_deckCJReceipt,...out}=verified;return out;}
 function safeFactItemBB(source,item,mode){
  if(!item)return item;const reason0=item.reason;if(typeof reason0!=='string')return item;
  // Source-bound repeated false hypotheses are not user taste. Never reuse
@@ -221,7 +221,8 @@ function attachVerifiedOriginalReasonM(source,item,mode,ac=false){
  const fBN=EVIDENCE_BN.factOnlyRepair;
  if(fBN&&mode===fBN.mode&&editionKey(source)===fBN.source&&source.id===fBN.sourceExactId&&source.creator===fBN.sourceCreator&&editionKey(item)===fBN.target&&item.id===fBN.targetExactId&&item.creator===fBN.targetCreator&&item.reason===fBN.oldReason)return {...item,reasonToken,reason:fBN.reason,connectionBasis:'pending-reason',reasonEvidence:{status:'needs-review',mode,citations:fBN.citations.filter(c=>c.edition==='source').map(({source:s,label,facet,kind})=>({edition:fBN.source,source:s,label,facet,kind}))}};
  const selectedAC=ac&&[exactReasonAC(source,item,mode),exactReasonAM(source,item,mode),restoredBY].find(p=>p?.reason===item.reason);
- const proof=selectedAC||exactReasonM(source,item,mode)||exactOrdinaryRepairAP(source,item,mode);
+ const selectedCJ=item._deckCJReceipt?exactLaterProofCJ(source,item,mode,item._deckCJReceipt):null;
+ const proof=selectedCJ&&selectedCJ.reason===item.reason?selectedCJ:(selectedAC||exactReasonM(source,item,mode)||exactOrdinaryRepairAP(source,item,mode));
  if(proof&&!item.exploratory){const v=qualifiedProofViewAV(source,item,mode,proof),q=v.qualification;return {...item,reasonToken,reason:v.reason,connectionBasis:q?'qualified-reference':'verified-pair',reasonEvidence:{status:q?.status||'source-checked',id:proof.id,mode,receipt:proof.receipt,...(q?{qualification:q}:{}),...(proof.discoveryFrom?{lens:proof.discoveryFrom}:{}),citations:v.citations.map(({edition,source,label,facet,kind})=>({edition,source,label,facet,kind}))}};}
  const hypothesis=!item.exploratory&&legacyHypothesisM(source,item,mode,item.reason,item.connectionBasis);const g=FACTUAL_SAFETY_AZ.gatsby;if(hypothesis&&hypothesis.reason===g.oldReason&&matchQualificationIdentityAV(source,item,mode,g))return {...item,reasonToken,reason:g.revisedReason,connectionBasis:'qualified-reference',reasonEvidence:{status:g.qualifiedStatus,mode,qualification:qualificationViewAV(g),citations:g.citations.map(({edition,source,label,facet,kind})=>({edition,source,label,facet,kind}))}};
  const f=QUALIFIED_AV.fact;if(hypothesis&&hypothesis.reason===f.oldReason&&matchQualificationIdentityAV(source,item,mode,f))return {...item,reasonToken,reason:f.revisedReason,connectionBasis:'qualified-reference',reasonEvidence:{status:'identity-review',mode,qualification:qualificationViewAV(f),citations:f.citations.map(({edition,source,label,facet,kind})=>({edition,source,label,facet,kind}))}};if(hypothesis)return {...item,reasonToken,reason:([source,item].some(w=>editionKey(w)==='ANIME|1995|신세기 에반게리온')?hypothesis.reason.replace('신지가 기다리던 아버지의 편지에는 아들이 맡아야 할 전투가 들어 있다','아버지의 부름을 받고 네르프 기지에 도착한 신지는 그 자리에서 사도와 싸우라는 임무를 받는다'):hypothesis.reason).replace('박 사장네 식탁 밑으로 숨는 순간 기택네는 고용주가 저녁에 나누는 진짜 대화를 듣는다','박 사장네 거실의 낮은 커피테이블 밑에 숨은 기택·기우·기정은 소파의 박 부부 대화를 듣는다'),connectionBasis:hypothesis.basis,reasonEvidence:{status:'editorial-hypothesis',mode,citations:[],legacyBasis:item.connectionBasis,modeFitUnverified:true}};
@@ -607,4 +608,62 @@ function applyFacetConversionBY(source,items,mode){
   if(!r)return item;
   return {...item,reason:r.reason,connectionBasis:'verified-pair',reasonEvidence:{status:'source-checked',id:r.id,mode,receipt:r.receipt,...(r.discoveryFrom?{lens:r.discoveryFrom}:{}),citations:r.citations.map(({edition,source,label,facet,kind})=>({edition,source,label,facet,kind}))}};
  });
+}
+
+
+// CJ: ordinary later-deck candidates from the existing independently reviewed
+// graph. This does not infer a relationship from tags or the existence of
+// citations. The cache contains immutable public work identity and proofs only.
+// Borrow only actual, independently approved public same-source comparison
+// receipts. Do not import private saved choices or inferred taste. Require the
+// exact observed source and target provider IDs; one initial judged relation
+// may not be broadly applied to another edition.
+const deckCJExtraIndex=new Map(),deckCJExtraAdd=e=>{const k=JSON.stringify([e.source,e.mode]),xs=deckCJExtraIndex.get(k)||[];xs.push(e);deckCJExtraIndex.set(k,xs)};
+for(const e of DECK_EXTRA_CJ)deckCJExtraAdd(e);
+const cjOptinSources=[...PERSONAL_FACET_AG,...PERSONAL_FACET_AH.reverse,...PERSONAL_FACET_AI.edges,...PERSONAL_FACET_AK.edges,...PERSONAL_FACET_AL.edges,...PERSONAL_FACET_AO.edges,...PERSONAL_FACET_AY.edges,...PERSONAL_FACET_BC.edges,...PERSONAL_FACET_BE.edges,...FACTUAL_SAFETY_BF.edges,...PERSONAL_FACET_BH.edges,...PERSONAL_FACET_BI.edges,...PERSONAL_FACET_BK.edges,...PERSONAL_FACET_BL.edges,...(PERSONAL_FACET_AL.repair?[PERSONAL_FACET_AL.repair]:[])];
+const cjOptinByReceipt=new Map();for(const p of cjOptinSources){const xs=cjOptinByReceipt.get(p.receipt)||[];xs.push(p);cjOptinByReceipt.set(p.receipt,xs)}
+for(const [receipt,sourceId,mode,targetId] of DECK_OPTIN_PUBLIC_CJ){
+ const xs=(cjOptinByReceipt.get(receipt)||[]).filter(p=>p.mode===mode&&p.sourceIds.includes(sourceId)&&p.targetIds.includes(targetId)&&!p.discoveryFrom&&catalogProofW(p)&&!PERSONAL_FACET_BK.legacyHolds.some(h=>h.source===p.source&&h.target===p.target&&h.mode===p.mode&&h.receipt===p.receipt));
+ if(xs.length===1)deckCJExtraAdd({...xs[0],sourceIds:[sourceId],targetIds:[targetId],targetExactId:targetId,sourceExactId:sourceId,deckCJImported:true});
+}
+function laterProofsCJ(source,mode){return (deckCJExtraIndex.get(JSON.stringify([editionKey(source),mode]))||[]).filter(p=>matchesReasonIdentityM(source,p.source,p.sourceIds,p.sourceCreator)&&catalogProofW(p));}
+function exactLaterProofCJ(source,target,mode,receipt){return laterProofsCJ(source,mode).find(p=>p.receipt===receipt&&matchesReasonIdentityM(target,p.target,p.targetIds,p.targetCreator)&&allowsScopedClaimH(source,target,p.discoveryFrom||mode,p.reason)&&!v130DisprovenSourceText(p.reason))||null;}
+function laterCandidateCJ(source,mode,p){
+ const refs=WORK_REFERENCES.filter(w=>editionKey(w)===p.target&&creatorKeyM(w.creator)===creatorKeyM(p.targetCreator));
+ if(refs.length!==1||refs[0].directOnly||refs[0].catalogStatus==='quarantined'||!p.targetIds.includes(p.targetExactId)||p.targetExactId==='catalog:undefined'||CATALOG_NON_WORK_IDS.has(p.targetExactId))return null;
+ const ref=refs[0],work=publicCandidates.find(w=>w.id===p.targetExactId&&matchesReasonIdentityM(w,p.target,p.targetIds,p.targetCreator))||{...ref,id:p.targetExactId,description:ref.description||ref.editorialIntro,source:'검수 카탈로그',editionVerified:ref.mediaType==='BOOK'};
+ const factual=!ref.description&&!recommendationReady(work)&&!isStudyBookMetadata({...work,description:''})&&p.citations.filter(c=>c.edition===p.target&&c.kind==='observed').map(c=>c.anchor).join(' · ');
+ return exactLaterProofCJ(source,work,mode,p.receipt)&&(recommendationReady(work)||factual&&recommendationReady({...work,description:factual}))?work:null;
+}
+const deckCJPoolCache=new Map();
+function deckPoolsCJ(source){
+ const cacheKey=[editionKey(source),source.id,creatorKeyM(source.creator)].join('~');
+ if(deckCJPoolCache.has(cacheKey))return deckCJPoolCache.get(cacheKey);
+ const modes=['discovery','story','mood','idea','visual','deep'],pools=new Map(),titles=new Map();
+ for(const m of modes){
+  const seen=new Set(),entries=[];
+  const add=(work,proof,later=false)=>{if(!proof||!catalogProofW(proof)||!matchesReasonIdentityM(work,proof.target,proof.targetIds,proof.targetCreator)||!matchesReasonIdentityM(source,proof.source,proof.sourceIds,proof.sourceCreator))return;
+   const key=cardKey(work.title);if(seen.has(key)||key===cardKey(source.title)||m==='discovery'&&hasWorkRecognition(work)||m==='deep'&&(work.mediaType===source.media_type||![work.mediaType,source.media_type].some(t=>['BOOK','MANGA'].includes(t))))return;
+   const checked=qualifiedProofViewAV(source,work,m,proof);if(!checked||checked.qualification)return;
+   if(proof.discoveryFrom&&m!=='discovery')return;
+   // Visual book material needs an actual published/printed/image artifact
+   // documented on that exact work's own side, not merely a prose metaphor.
+   const facet=proof.discoveryFrom||m;
+   if(facet==='visual'&&[proof.source,proof.target].filter(e=>e.startsWith('BOOK|')).some(ed=>!proof.citations.some(c=>c.edition===ed&&c.kind==='observed'&&['form','supplement'].includes(c.facet)&&/실제.*(?:표지|도판|그림|사진)|표지|도판|삽화|장정|판면|인쇄|지도|컬러면|지면|페이지|cover|plate|illustration|photograph|engraving/i.test(c.anchor||''))))return;
+   seen.add(key);entries.push({work,proof,checked,key,later});
+  };
+  for(const work of checkedCandidatesAC(source,m))add(work,exactReasonAC(source,work,m));
+  for(const work of checkedCandidatesAM(source,m))add(work,exactReasonAM(source,work,m));
+  for(const proof of laterProofsCJ(source,m)){const work=laterCandidateCJ(source,m,proof);if(work)add(work,proof,true);}
+  pools.set(m,entries);
+  // Include even conditional, qualified, or non-candidate proof titles in
+  // preservation reservations: a later lens must have its previous chance
+  // at a genuinely independent existing lead.
+  const all=[...exactReasonEdgesM(source,m),...directEdgesAC(source,m),...ordinaryEdgesAM(source,m),...restorableEdgesBY(source,m),...laterProofsCJ(source,m)];
+  titles.set(m,new Set(all.map(p=>cardKey(p.target.split('|').slice(2).join('|')))));
+ }
+ const result={pools,titles};
+ if(deckCJPoolCache.size>=1024)deckCJPoolCache.delete(deckCJPoolCache.keys().next().value);
+ deckCJPoolCache.set(cacheKey,result);
+ return result;
 }
