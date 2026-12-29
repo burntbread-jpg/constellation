@@ -70,7 +70,7 @@
         </svg>
         <button class="orbit-pick" type="button" data-orbit-pick hidden><span class="orbit-art"><img alt="" /></span><span class="orbit-title"></span></button>
         <a class="nebula-featured" href="#workSection">
-          <div id="workPoster" class="poster poster-eva" role="img" aria-label="신세기 에반게리온 포스터"><span>NEON<br />GENESIS<br /><b>EVANGELION</b></span></div>
+          <div id="workPoster" class="poster" role="img" aria-label="작품 포스터를 불러오는 중"><span></span></div>
           <span class="poster-jump">작품 정보 ↓</span>
         </a>
         <button class="orbit-pick" type="button" data-orbit-pick hidden><span class="orbit-art"><img alt="" /></span><span class="orbit-title"></span></button>
@@ -82,12 +82,12 @@
         <div class="selected-work">
           <div class="work-copy">
             <img id="detailPoster" class="detail-poster" alt="" width="64" height="94" hidden />
-            <div class="work-meta"><span id="workType">ANIME</span><span>·</span><span id="workYear">1995</span><span id="workSource" class="award" hidden></span></div>
-            <h2 id="workTitle">신세기 에반게리온</h2>
-            <p id="workCreator">안노 히데아키</p>
-            <blockquote id="workQuote">“고슴도치의 딜레마를 세계의 종말까지 밀어붙인 작품.”</blockquote>
+            <div class="work-meta"><span id="workType"></span><span>·</span><span id="workYear"></span><span id="workSource" class="award" hidden></span></div>
+            <h2 id="workTitle">작품을 불러오는 중…</h2>
+            <p id="workCreator"></p>
+            <blockquote id="workQuote" hidden></blockquote>
             <div id="tasteTags" class="tags"></div>
-            <button id="saveBtn" class="save-btn"><span>＋</span> 내 성좌에 담기</button>
+            <button id="saveBtn" class="save-btn" disabled><span>＋</span> 내 성좌에 담기</button>
             <section id="saveAuthCard" class="inline-auth" aria-labelledby="saveAuthTitle" hidden>
               <h3 id="saveAuthTitle">이 작품을 내 성좌에 담으세요</h3>
               <p>로그인하면 이 작품과 감상을 저장할 수 있어요.</p>
@@ -100,7 +100,7 @@
             <div id="mobileWorkOverview" hidden></div>
             <div class="work-detail-grid">
               <section>
-                <div class="score-row"><span>BRIDGE SCORE</span><strong id="bridgeScore">94</strong><div class="meter"><i id="bridgeMeter" style="width:94%"></i></div><small>작품 평점이 아닌 내부 연결 지표</small></div>
+                <div class="score-row"><span>BRIDGE SCORE</span><strong id="bridgeScore"></strong><div class="meter"><i id="bridgeMeter" style="width:0%"></i></div><small>작품 평점이 아닌 내부 연결 지표</small></div>
                 <div id="bridgeAxes" class="bridge-axes" aria-label="매체별 연결 가능성"></div>
               </section>
               <section class="bridge-context">
@@ -314,6 +314,6 @@
     <p id="authMessage" class="auth-message" role="status"></p>
     <a class="auth-privacy" href="/privacy.html">개인정보 안내</a>
   </dialog>
-  <script src="app.js?v=131.8"></script>
+  <script src="app.js?v=131.9"></script>
 </body>
 </html>

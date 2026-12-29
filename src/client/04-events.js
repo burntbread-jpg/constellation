@@ -185,11 +185,11 @@ $$('[data-orbit-pick]').forEach(button => {
 });
 $('#archiveCount').textContent='…';
 // Legacy-design CH: the poster nebula and editorial quotation stay in their original hero/work positions at every viewport.
-if(!new URLSearchParams(location.search).has('work'))renderWork();
+// Restore the intended route before painting a work, including on authenticated startup.
 initializeAuth().then(async()=>{
   authResolved=true;
   if(authUser){recTrail.length=0;invalidateRecommendations();}
-  await import('/guest-trial.js?v=3').catch(()=>{});
+  await import('/guest-trial.js?v=4').catch(()=>{});
   paintArchiveAuth();
   const archiveJob=authUser||!window.trial?loadArchive():Promise.resolve();
   await archiveJob;navUnhide();navReady=true;await restoreWorkLocation();

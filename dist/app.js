@@ -442,7 +442,7 @@ function paintPoster(w){
     }).catch(()=>{});
   paintDetailPoster(w,poster,base);
   p.className='poster '+(poster?'poster-live':(w.poster||'type-cover'));p.style.backgroundImage=poster?`linear-gradient(0deg,rgba(8,10,14,.36),rgba(8,10,14,.02)),url("${poster}")`:'';p.innerHTML=poster?`<span></span><i>${esc(w.year||'')}</i>`:`<span>${esc(w.posterText||w.title)}</span><i>${esc(w.year||'')}</i>`;p.title=w.artwork?.selection||'';p.setAttribute('aria-label',poster?`${w.title} 대표 이미지. ${w.artwork?.selection||'공식 데이터 제공처 이미지'}`:`${w.title} 이미지 준비 중`)}
-function renderWork(){$('#saveAuthCard').hidden=true;const w=works[current];paintPoster(w);$('#workType').textContent=w.type||w.mediaType;$('#workYear').textContent=w.year||(w.searchIdentityVerifiedAE?'연도 미상':'연도 확인 중');paintBridgeContext(w);paintPublishers(w);paintMetadataProvenance(w);const source=$('#workSource');source.textContent=w.source||'';source.hidden=!w.source;$('#workTitle').textContent=w.title;$('#workCreator').textContent=[w.creator,w.editionLabel].filter(Boolean).join(' · ');const intro=w.quote||(!isGenericEditorial(w.editorialIntro)&&w.editorialIntro),quote=$('#workQuote');quote.textContent=intro?`“${intro.replace(/^[“"]|[”"]$/g,'')}”`:w.description?'줄거리 · '+w.description.slice(0,180):'';quote.hidden=!quote.textContent;delete quote.dataset.editorialEngine;const dna=w.analysis?.tags?.map(t=>t.tag)||w.tags||[];$('#tasteTags').innerHTML=(dna.length?dna:['Taste DNA 분석 전']).map(t=>`<span class="tag">#${esc(t)}</span>`).join('');$('#saveBtn').classList.toggle('saved',archive.includes(current));$('#saveBtn').innerHTML=archive.includes(current)?'<span>✓</span> 내 성좌에서 빼기':'<span>＋</span> 내 성좌에 담기';window.trial?.paintButton();renderRecs();loadArtwork(current,w);loadCulturalContext(current,w);loadBookPublishers(current,w);loadMetadataProvenance(current,w);loadEditorialIntro(current,w);resolveWorkMetadata(current,w)}
+function renderWork(){if(!navReady)return;$('#saveBtn').disabled=false;$('#saveAuthCard').hidden=true;const w=works[current];paintPoster(w);$('#workType').textContent=w.type||w.mediaType;$('#workYear').textContent=w.year||(w.searchIdentityVerifiedAE?'연도 미상':'연도 확인 중');paintBridgeContext(w);paintPublishers(w);paintMetadataProvenance(w);const source=$('#workSource');source.textContent=w.source||'';source.hidden=!w.source;$('#workTitle').textContent=w.title;$('#workCreator').textContent=[w.creator,w.editionLabel].filter(Boolean).join(' · ');const intro=w.quote||(!isGenericEditorial(w.editorialIntro)&&w.editorialIntro),quote=$('#workQuote');quote.textContent=intro?`“${intro.replace(/^[“"]|[”"]$/g,'')}”`:w.description?'줄거리 · '+w.description.slice(0,180):'';quote.hidden=!quote.textContent;delete quote.dataset.editorialEngine;const dna=w.analysis?.tags?.map(t=>t.tag)||w.tags||[];$('#tasteTags').innerHTML=(dna.length?dna:['Taste DNA 분석 전']).map(t=>`<span class="tag">#${esc(t)}</span>`).join('');$('#saveBtn').classList.toggle('saved',archive.includes(current));$('#saveBtn').innerHTML=archive.includes(current)?'<span>✓</span> 내 성좌에서 빼기':'<span>＋</span> 내 성좌에 담기';window.trial?.paintButton();renderRecs();loadArtwork(current,w);loadCulturalContext(current,w);loadBookPublishers(current,w);loadMetadataProvenance(current,w);loadEditorialIntro(current,w);resolveWorkMetadata(current,w)}
 async function batchMetadataRepair(){const button=$('#metadataQualityBatch'),selected=metadataQualityItems.filter(item=>metadataQualitySelected.has(item.work.id)).slice(0,10);if(!selected.length)return;if(!confirm(`선택한 ${selected.length}개 작품의 누락 정보를 조사해 검수 대기에 등록할까요? 작품 정보는 자동 변경되지 않습니다.`))return;button.disabled=true;button.textContent='무료 데이터 조사 중…';let submitted=0,skipped=0;try{for(const entry of selected){const w=entry.work,r=await fetch(`/api/search?q=${encodeURIComponent(w.originalTitle||w.title||'')}`),data=await r.json();if(!r.ok){skipped++;continue}const best=(data.items||[]).map(item=>({item,assessment:scoreMetadataCandidate(item,w)})).sort((a,b)=>b.assessment.score-a.assessment.score)[0];if(!best||best.assessment.score<55){skipped++;continue}let usedOther=false;for(const field of entry.missing){if(submitted>=20)break;const issue={year:'year',creator:'creator',poster:'poster',media_type:'media_type',intro:'other',source:'other'}[field]||'other';if(issue==='other'&&usedOther)continue;const value=metadataCandidateValue(best.item,field);if(value===null||value===undefined||String(value).trim()==='')continue;if(issue==='other')usedOther=true;const response=await fetch('/api/metadata-reports',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({work:{...w,id:w.id},issueType:issue,suggestedValue:String(value),evidenceType:'authority_database',sourceUrl:metadataCandidateUrl(best.item),note:`${best.item.source||'무료 메타데이터'} 일괄 보강 후보 · 작품 일치 참고 점수 ${best.assessment.score}점. 원문 확인 후 승인해 주세요.`})});if(response.ok)submitted++;else skipped++}}metadataQualitySelected.clear();renderMetadataQuality();await loadMetadataReviewQueue();toast(`${submitted}건을 검수 대기에 등록했어요.${skipped?` ${skipped}건은 근거 부족으로 건너뛰었습니다.`:''}`)}catch{toast('일괄 보강 중 일부 데이터를 불러오지 못했습니다.')}finally{button.textContent='선택 작품 일괄 보강';paintMetadataQualitySelection()}}
 const modePreview=new URLSearchParams(location.search).get('modePreview')==='130'?'v130':undefined;
 modePreview&&import('/e.js?v=130.7');
@@ -695,7 +695,7 @@ async function openSaveNote(id){
   dialog.showModal();
 }
 async function save(){
-  if(!authUser&&!window.trial)await import('/guest-trial.js?v=3').catch(()=>{});
+  if(!authUser&&!window.trial)await import('/guest-trial.js?v=4').catch(()=>{});
   if(window.trial?.active())return window.trial.toggle(current);
   if(!archiveReady){
     if(!authUser){
@@ -906,14 +906,44 @@ if(keep&&old&&navContexts.has(old.entry))navContexts.set(state.entry,navContexts
 history[replace||same?'replaceState':'pushState'](state,'',url);
 document.title=view==='archive'?'내 성좌 · 취향 성좌':url.searchParams.has('work')?work.title+' · 취향 성좌':'취향 성좌';
 }
+// These are exact editions with reviewed covers and three real CO opening cards.
+// Select the medium before the work; never learn from or score this random draw.
+const homeEditions=new Set([
+'FILM|2016|컨택트','FILM|1984|아마데우스','FILM|2019|작은 아씨들','FILM|1997|가타카','FILM|2022|에브리씽 에브리웨어 올 앳 원스',
+'BOOK|2005|나를 보내지 마','BOOK|1949|1984','BOOK|1847|제인 에어','BOOK|1969|어둠의 왼손',
+'MANGA|2001|강철의 연금술사','MANGA|1990|슬램덩크','MANGA|2003|플루토','MANGA|1982|바람계곡의 나우시카','MANGA|2000|NANA',
+'ANIME|2001|센과 치히로의 행방불명','ANIME|2006|시간을 달리는 소녀','ANIME|2014|핑퐁','ANIME|1995|신세기 에반게리온','ANIME|2023|장송의 프리렌'
+]);
+const homeKey=w=>w&&[cardMedia(w),w.year,w.title].join('|');
+const homeStorage='taste-home-edition-v1';
+function homeRead(tab){try{return (tab?sessionStorage:localStorage).getItem(homeStorage)}catch{return null}}
+function homeWrite(tab,value){try{(tab?sessionStorage:localStorage).setItem(homeStorage,value)}catch{}}
+function chooseHomeEdition(refs,previous,session,last,random=Math.random){
+const pool=refs.filter(w=>homeEditions.has(homeKey(w))&&w.posterUrl&&w.creator&&!w.directOnly&&!w.searchOnly&&!w.adult&&w.catalogStatus!=='quarantined'&&!hiddenTitles.has(cardKey(w.title)));
+const existing=[previous,session].map(k=>pool.find(w=>homeKey(w)===k)).find(Boolean);
+if(existing)return existing;
+let choices=pool.filter(w=>!alreadyArchived(w));if(!choices.length)choices=pool;
+if(choices.length>1)choices=choices.filter(w=>homeKey(w)!==last);
+const groups=new Map();for(const w of choices){if(!groups.has(w.mediaType))groups.set(w.mediaType,[]);groups.get(w.mediaType).push(w)}
+const pick=a=>a[Math.floor(random()*a.length)];return groups.size?pick(pick([...groups.values()])):null;
+}
 async function restoreWorkLocation(){
 setSearchOpen(false);
 $('#searchInput').value='';
 const turn=++navigationTurn;recAbort?.abort();deckCache.clear();
-const params=new URLSearchParams(location.search),requestedId=params.get('work')||'evangelion';
+const params=new URLSearchParams(location.search),requestedId=params.get('work');
 const title=params.get('title'),media=params.get('media'),year=params.get('year'),edition=params.get('edition');
 const mode=Array.from(document.querySelectorAll('#modeTabs button')).find(b=>b.dataset.mode===params.get('mode'))?.dataset.mode||'deep';
 const state=navState()||{},view=params.get('view')==='archive'?'archive':'discover',trusted=state.context?.scope===await navScope();if(turn!==navigationTurn)return;
+if(!params.has('work')){
+const refs=await instantJob;if(turn!==navigationTurn)return;
+const previous=homeKey(state.work),session=homeRead(true),chosen=chooseHomeEdition(refs,previous,session,homeRead(false));
+if(!chosen){if(view==='archive')showView(view,{restore:true});else{$('#workTitle').textContent='작품을 검색해 시작해 보세요.';$('#saveBtn').disabled=true;}return;}
+const key=homeKey(chosen),known=['evangelion','parasite','her'].find(id=>homeKey(works[id])===key);
+const seed=localReference(chosen),id=known||seed.id;works[id]={...seed,...works[id],id};
+homeWrite(true,key);if(key!==previous&&key!==session)homeWrite(false,key);
+await selectWork(id,{scrollToDetails:false,restore:{mode,view},origin:trusted?state.origin:null});if(!new URLSearchParams(location.search).has('work'))scrollTo(0,0);return;
+}
 const matches=w=>(!media||cardMedia(w)===media)&&(!year||Number(w.year)===Number(year))&&
 (!title||[w.title,w.originalTitle,...(w.aliases||[])].some(name=>name&&referenceKey(name)===referenceKey(title)))&&(!edition||w.editionLabel===edition);
 let workId=Object.keys(works).find(key=>key===requestedId);
@@ -948,9 +978,6 @@ if(turn!==navigationTurn)return;
 if(!workId||(params.has('work')&&!matches(works[workId]))){
 toast('해당 작품을 찾지 못했습니다. 제목을 다시 검색해 주세요.');
 if(view==='archive')showView(view,{restore:true});else if($('#discoverView').hidden)showView('discover',{restore:true});else renderWork();return;
-}
-if(!params.has('work')){
-await selectWork('evangelion',{scrollToDetails:false,restore:{mode,view},origin:trusted?state.origin:null});scrollTo(0,0);return;
 }
 await selectWork(workId,{scrollToDetails:view==='discover',restore:{mode,view},origin:trusted?state.origin:null});
 }
@@ -1139,11 +1166,11 @@ $('#orbitStatus').textContent = `${works[id].title} 선택됨`;
 });
 $('#archiveCount').textContent='…';
 // Legacy-design CH: the poster nebula and editorial quotation stay in their original hero/work positions at every viewport.
-if(!new URLSearchParams(location.search).has('work'))renderWork();
+// Restore the intended route before painting a work, including on authenticated startup.
 initializeAuth().then(async()=>{
 authResolved=true;
 if(authUser){recTrail.length=0;invalidateRecommendations();}
-await import('/guest-trial.js?v=3').catch(()=>{});
+await import('/guest-trial.js?v=4').catch(()=>{});
 paintArchiveAuth();
 const archiveJob=authUser||!window.trial?loadArchive():Promise.resolve();
 await archiveJob;navUnhide();navReady=true;await restoreWorkLocation();

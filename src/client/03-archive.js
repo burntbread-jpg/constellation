@@ -64,7 +64,7 @@ async function openSaveNote(id){
   dialog.showModal();
 }
 async function save(){
-  if(!authUser&&!window.trial)await import('/guest-trial.js?v=3').catch(()=>{});
+  if(!authUser&&!window.trial)await import('/guest-trial.js?v=4').catch(()=>{});
   if(window.trial?.active())return window.trial.toggle(current);
   if(!archiveReady){
     if(!authUser){

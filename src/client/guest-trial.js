@@ -34,6 +34,7 @@ function toggleTrialWork(id){
 }
 function paintTrialSaveButton(){
   const btn=$('#saveBtn'),guest=guestTrialActive(),saved=guest?!!findTrialWork({...works[current],id:current}):archive.includes(current);
+  if(!navReady){btn.disabled=true;return}
   btn.classList.toggle('saved',saved);
   btn.disabled=false;
   btn.innerHTML=guest?(saved?'<span>✓</span> 임시 성좌에서 빼기':'<span>＋</span> 좋아한 작품 · 임시 성좌에 담기'):(saved?'<span>✓</span> 내 성좌에서 빼기':'<span>＋</span> 내 성좌에 담기');

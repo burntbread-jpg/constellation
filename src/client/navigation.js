@@ -51,14 +51,44 @@ if(keep&&old&&navContexts.has(old.entry))navContexts.set(state.entry,navContexts
 history[replace||same?'replaceState':'pushState'](state,'',url);
 document.title=view==='archive'?'내 성좌 · 취향 성좌':url.searchParams.has('work')?work.title+' · 취향 성좌':'취향 성좌';
 }
+// These are exact editions with reviewed covers and three real CO opening cards.
+// Select the medium before the work; never learn from or score this random draw.
+const homeEditions=new Set([
+'FILM|2016|컨택트','FILM|1984|아마데우스','FILM|2019|작은 아씨들','FILM|1997|가타카','FILM|2022|에브리씽 에브리웨어 올 앳 원스',
+'BOOK|2005|나를 보내지 마','BOOK|1949|1984','BOOK|1847|제인 에어','BOOK|1969|어둠의 왼손',
+'MANGA|2001|강철의 연금술사','MANGA|1990|슬램덩크','MANGA|2003|플루토','MANGA|1982|바람계곡의 나우시카','MANGA|2000|NANA',
+'ANIME|2001|센과 치히로의 행방불명','ANIME|2006|시간을 달리는 소녀','ANIME|2014|핑퐁','ANIME|1995|신세기 에반게리온','ANIME|2023|장송의 프리렌'
+]);
+const homeKey=w=>w&&[cardMedia(w),w.year,w.title].join('|');
+const homeStorage='taste-home-edition-v1';
+function homeRead(tab){try{return (tab?sessionStorage:localStorage).getItem(homeStorage)}catch{return null}}
+function homeWrite(tab,value){try{(tab?sessionStorage:localStorage).setItem(homeStorage,value)}catch{}}
+function chooseHomeEdition(refs,previous,session,last,random=Math.random){
+const pool=refs.filter(w=>homeEditions.has(homeKey(w))&&w.posterUrl&&w.creator&&!w.directOnly&&!w.searchOnly&&!w.adult&&w.catalogStatus!=='quarantined'&&!hiddenTitles.has(cardKey(w.title)));
+const existing=[previous,session].map(k=>pool.find(w=>homeKey(w)===k)).find(Boolean);
+if(existing)return existing;
+let choices=pool.filter(w=>!alreadyArchived(w));if(!choices.length)choices=pool;
+if(choices.length>1)choices=choices.filter(w=>homeKey(w)!==last);
+const groups=new Map();for(const w of choices){if(!groups.has(w.mediaType))groups.set(w.mediaType,[]);groups.get(w.mediaType).push(w)}
+const pick=a=>a[Math.floor(random()*a.length)];return groups.size?pick(pick([...groups.values()])):null;
+}
 async function restoreWorkLocation(){
 setSearchOpen(false);
 $('#searchInput').value='';
 const turn=++navigationTurn;recAbort?.abort();deckCache.clear();
-const params=new URLSearchParams(location.search),requestedId=params.get('work')||'evangelion';
+const params=new URLSearchParams(location.search),requestedId=params.get('work');
 const title=params.get('title'),media=params.get('media'),year=params.get('year'),edition=params.get('edition');
 const mode=Array.from(document.querySelectorAll('#modeTabs button')).find(b=>b.dataset.mode===params.get('mode'))?.dataset.mode||'deep';
 const state=navState()||{},view=params.get('view')==='archive'?'archive':'discover',trusted=state.context?.scope===await navScope();if(turn!==navigationTurn)return;
+if(!params.has('work')){
+const refs=await instantJob;if(turn!==navigationTurn)return;
+const previous=homeKey(state.work),session=homeRead(true),chosen=chooseHomeEdition(refs,previous,session,homeRead(false));
+if(!chosen){if(view==='archive')showView(view,{restore:true});else{$('#workTitle').textContent='작품을 검색해 시작해 보세요.';$('#saveBtn').disabled=true;}return;}
+const key=homeKey(chosen),known=['evangelion','parasite','her'].find(id=>homeKey(works[id])===key);
+const seed=localReference(chosen),id=known||seed.id;works[id]={...seed,...works[id],id};
+homeWrite(true,key);if(key!==previous&&key!==session)homeWrite(false,key);
+await selectWork(id,{scrollToDetails:false,restore:{mode,view},origin:trusted?state.origin:null});if(!new URLSearchParams(location.search).has('work'))scrollTo(0,0);return;
+}
 const matches=w=>(!media||cardMedia(w)===media)&&(!year||Number(w.year)===Number(year))&&
 (!title||[w.title,w.originalTitle,...(w.aliases||[])].some(name=>name&&referenceKey(name)===referenceKey(title)))&&(!edition||w.editionLabel===edition);
 // @internal A link may select an existing entry; only validated records supply a registration key.
@@ -104,9 +134,6 @@ if(turn!==navigationTurn)return;
 if(!workId||(params.has('work')&&!matches(works[workId]))){
 toast('해당 작품을 찾지 못했습니다. 제목을 다시 검색해 주세요.');
 if(view==='archive')showView(view,{restore:true});else if($('#discoverView').hidden)showView('discover',{restore:true});else renderWork();return;
-}
-if(!params.has('work')){
-await selectWork('evangelion',{scrollToDetails:false,restore:{mode,view},origin:trusted?state.origin:null});scrollTo(0,0);return;
 }
 await selectWork(workId,{scrollToDetails:view==='discover',restore:{mode,view},origin:trusted?state.origin:null});
 }
