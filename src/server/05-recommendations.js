@@ -46,7 +46,7 @@ function finishRecommendationWrite(context,job){
   context.waitUntil(job);
 }
 async function recommendationMetricsResponse(data,env,source,mode,context){const items=(data.items||[]).map(item=>({...item,fromMediaType:source.media_type,editorialIntro:editedWork(item)?.editorialIntro||item.editorialIntro}));return json({...data,items})}
-async function trackedRecommendations(request,env,context){let payload={};try{payload=await request.clone().json()}catch{}const user=await currentUser(request);if(!user&&payload&&Object.hasOwn(payload,'trialWorks')&&(!Array.isArray(payload.trialWorks)||payload.trialWorks.length>TRIAL_MAX_WORKS))return json({error:'임시 성좌는 최대 20개 작품까지 가능합니다.'},400);if(payload?.facetPreview&&typeof payload.facetPreview==='object'&&!Array.isArray(payload.facetPreview)&&payload?.modePreview!=='v130')return recommendationsV5(request,env,context);const response=payload?.modePreview==='v130'?await recommendationsPreviewV130(request,env,context):await recommendationsV5(request,env,context);if(!response.ok)return response;const data=await response.json(),source=normalizeWork(payload.work||{}),mode=recommendationMetricMode(payload.mode);if(payload.modePreview!=='v130'){data.items=(data.items||[]).map(item=>{const {_personalSupplyPC,...raw}=item;const v=attachVerifiedReasonM(source,raw,reasonModeM(payload),Boolean(_personalSupplyPC)||!user&&!guestTrialRows(payload,user).length&&!['evangelion','parasite','her'].includes(source.id));return _personalSupplyPC?applyFactSafetyBX(source,[v],reasonModeM(payload))[0]:v});if(!user&&!guestTrialRows(payload,user).length&&!['evangelion','parasite','her'].includes(source.id))data.items=applyFacetConversionBY(source,applyFactSafetyBX(source,applyDeepQualityBV(source,data.items,reasonModeM(payload)),reasonModeM(payload)),reasonModeM(payload));data.diagnostics={...data.diagnostics,verifiedReasons:data.items.filter(x=>x.reasonEvidence.status==='source-checked').length,qualifiedReasons:data.items.filter(x=>!!x.reasonEvidence.qualification).length,hypothesisReasons:data.items.filter(x=>x.reasonEvidence.status==='editorial-hypothesis').length,pendingReasons:data.items.filter(x=>x.reasonEvidence.status==='needs-review').length};}if(!user&&Array.isArray(payload.trialWorks)&&payload.trialWorks.length)data.trial=trialTasteSummary(guestTrialRows(payload,user));return recommendationMetricsResponse(data,env,source,mode,context)}
+async function trackedRecommendations(request,env,context){let payload={};try{payload=await request.clone().json()}catch{}const user=await currentUser(request);if(!user&&payload&&Object.hasOwn(payload,'trialWorks')&&(!Array.isArray(payload.trialWorks)||payload.trialWorks.length>TRIAL_MAX_WORKS))return json({error:'임시 성좌는 최대 20개 작품까지 가능합니다.'},400);if(payload?.facetPreview&&typeof payload.facetPreview==='object'&&!Array.isArray(payload.facetPreview)&&payload?.modePreview!=='v130')return recommendationsV5(request,env,context);const response=payload?.modePreview==='v130'?await recommendationsPreviewV130(request,env,context):await recommendationsV5(request,env,context);if(!response.ok)return response;const data=await response.json(),source=normalizeWork(payload.modePreview!=='v130'&&reasonModeM(payload)==='visual'?normalizeVisualSearchR10(payload.work||{}):payload.work||{}),mode=recommendationMetricMode(payload.mode);if(payload.modePreview!=='v130'){data.items=(data.items||[]).map(item=>{const {_personalSupplyPC,...raw}=item;const v=attachVerifiedReasonM(source,raw,reasonModeM(payload),Boolean(_personalSupplyPC)||!user&&!guestTrialRows(payload,user).length&&!['evangelion','parasite','her'].includes(source.id));return _personalSupplyPC?applyFactSafetyBX(source,[v],reasonModeM(payload))[0]:v});if(!user&&!guestTrialRows(payload,user).length&&!['evangelion','parasite','her'].includes(source.id))data.items=applyFacetConversionBY(source,applyFactSafetyBX(source,applyDeepQualityBV(source,data.items,reasonModeM(payload)),reasonModeM(payload)),reasonModeM(payload));data.diagnostics={...data.diagnostics,verifiedReasons:data.items.filter(x=>x.reasonEvidence.status==='source-checked').length,qualifiedReasons:data.items.filter(x=>!!x.reasonEvidence.qualification).length,hypothesisReasons:data.items.filter(x=>x.reasonEvidence.status==='editorial-hypothesis').length,pendingReasons:data.items.filter(x=>x.reasonEvidence.status==='needs-review').length};}if(!user&&Array.isArray(payload.trialWorks)&&payload.trialWorks.length)data.trial=trialTasteSummary(guestTrialRows(payload,user));return recommendationMetricsResponse(data,env,source,mode,context)}
 async function trackedRecommendationFeedback(request,env){let payload={};try{payload=await request.clone().json()}catch{}const user=await currentUser(request),fromWorkId=String(payload?.fromWorkId||'').slice(0,240),toWorkId=String(payload?.toWorkId||'').slice(0,240),mode=recommendationMetricMode(payload?.mode),value=Number(payload?.value);let previous=[];if(user&&dbReady(env)&&fromWorkId&&toWorkId)try{previous=await supabase(env,`recommendation_feedback?user_id=eq.${encodeURIComponent(user.id)}&from_work_id=eq.${encodeURIComponent(fromWorkId)}&to_work_id=eq.${encodeURIComponent(toWorkId)}&connection_mode=eq.${encodeURIComponent(mode)}&select=value&limit=1`)}catch{}const response=await recommendationFeedbackV2(request,env);if(response.ok&&!previous.some(row=>Number(row.value)===value))await recordRecommendationMetrics(env,[{eventType:value===1?'like':'hide',mode:payload.discovery?'discovery':mode,sourceMediaType:payload?.sourceMediaType,targetMediaType:payload?.targetMediaType}],request);return response}
 async function recommendationSearch(query,env,signal){const settled=await Promise.allSettled([tmdb(query,env,signal),googleBooks(query,env,signal),openLibrary(query,signal),aniList(query,signal)]);return settled.flatMap(result=>result.status==='fulfilled'?result.value:[])}
 const cardKey=cardTitleKey(WORK_REFERENCES.filter(w=>!w.searchOnly));
@@ -252,7 +252,7 @@ function relatedObservation(a,b,mode){
   }
   return pairs.sort((a,b)=>b.priority-a.priority)[0]||null;
 }
-async function recommendationsV5(request,env,context){let payload;try{payload=await request.json()}catch{return json({error:'JSON 요청 본문이 올바르지 않습니다.'},400)}if(!payload||typeof payload!=='object'||Array.isArray(payload))return json({error:'추천할 작품 정보가 올바르지 않습니다.'},400);const source=normalizeWork(payload.work||{}),mode=['story','mood','idea','visual','deep'].includes(payload.mode)?payload.mode:'deep';if(!source.id||!source.title)return json({error:'추천할 작품 정보가 올바르지 않습니다.'},400);
+async function recommendationsV5(request,env,context){let payload;try{payload=await request.json()}catch{return json({error:'JSON 요청 본문이 올바르지 않습니다.'},400)}if(!payload||typeof payload!=='object'||Array.isArray(payload))return json({error:'추천할 작품 정보가 올바르지 않습니다.'},400);const source=normalizeWork(reasonModeM(payload)==='visual'?normalizeVisualSearchR10(payload.work||{}):payload.work||{}),mode=['story','mood','idea','visual','deep'].includes(payload.mode)?payload.mode:'deep';if(!source.id||!source.title)return json({error:'추천할 작품 정보가 올바르지 않습니다.'},400);
 const user=await currentUser(request),sourceAnalysis=connectionAnalysis(source,payload.work?.analysis),cacheKey=`${mode}:${RECOMMENDATION_CACHE_VERSION}`,discovery=payload.scope==='discovery';
 let feedback=[],archiveRows=[],cachedRows=[],userPersistence=false;
 const facetExperiment=payload.facetPreview&&typeof payload.facetPreview==='object'&&!Array.isArray(payload.facetPreview);
@@ -298,6 +298,49 @@ for(const key of prior)shown.set(key,(shown.get(key)||0)+1);
 let continuityProjectionActive=false;
 const visualRankProjectionR8=new Set();
 const actualExposed=new Set(exposed),actualPreviousReasons=new Map([...previousReasons].map(([k,v])=>[k,new Set(v)]));
+// P1 exact candidate reservation against real observations, never mutate stored exposure.
+if((!user||userPersistence)&&Array.isArray(payload.continuityReservations)){
+ const processed=new Set();
+ for(const v of payload.continuityReservations.slice(-18)){
+  const p=priority1Proofs.find(p=>v&&p.receipt===v.receipt&&p.mode===v.mode&&p.source===v.sourceEdition&&p.sourceIds.includes(v.source)&&p.targetIds.includes(v.target)&&creatorKeyM(p.sourceCreator)===creatorKeyM(v.sourceCreator)&&reasonTokenM(p.reason)===v.targetToken);
+  if(!p||processed.has(p.receipt))continue;
+  const o=priority1Replaceable.find(x=>x.source.id===v.source&&x.source.edition===p.source&&x.mode===p.mode&&x.target.id===v.displaced&&x.oldToken===v.displacedToken&&cardKey(x.target.title)===cardKey(v.displacedTitle));
+  if(!o)continue;
+  const k=cardKey(v.targetTitle),d=cardKey(v.displacedTitle);
+  if(k!==cardKey(p.target.split('|').slice(2).join('|'))||!d||k===d||!actualPreviousReasons.get(k)?.has(v.targetToken))continue;
+  const same=matchesReasonIdentityM(source,p.source,p.sourceIds,p.sourceCreator);
+  if(same){
+    if(reasonModeM(payload)===p.mode||!shown.has(k)||!Array.isArray(payload.priorModes)||!payload.priorModes.includes(p.mode))continue;
+    if(shown.get(k)>1)shown.set(k,shown.get(k)-1);else shown.delete(k);
+    shown.set(d,(shown.get(d)||0)+1);
+  }else{
+    if(!actualExposed.has(k))continue;
+    if(actualPreviousReasons.get(k).size<=1+(shown.get(k)||0))exposed.delete(k);
+    exposed.add(d);
+  }
+  previousReasons.get(k)?.delete(v.targetToken);
+  if(!previousReasons.get(k)?.size)previousReasons.delete(k);
+  if(!previousReasons.has(d))previousReasons.set(d,new Set());
+  previousReasons.get(d).add(v.displacedToken);
+  // Real new title is never eligible for a repeated insertion.
+  visualRankProjectionR8.add(k);
+  continuityProjectionActive=true;processed.add(p.receipt);
+ }
+}
+// R10 reservations use real observations; separate rank projection from user-facing history.
+if((!user||userPersistence)&&Array.isArray(payload.continuityReservations)){
+ const proof=visualFormProofsR8.find(p=>p.id==='VR04'),aliases=visualIdentityBridgesR10[proof.source],targetAliases=visualIdentityBridgesR10[proof.target];
+ for(const v of payload.continuityReservations.slice(-18)){
+  if(!v||v.receipt!==proof.receipt||v.mode!=='visual'||v.sourceEdition!==proof.source||creatorKeyM(v.sourceCreator)!==creatorKeyM(proof.sourceCreator)||!aliases.ids.includes(v.source)||proof.sourceIds.includes(v.source)||!targetAliases.ids.includes(v.target)||v.targetToken!==reasonTokenM(proof.reason)||typeof v.displacedToken!=='string'||!/^rk1:[0-9a-f]+:[0-9a-f]+:[0-9]+$/.test(v.displacedToken))continue;
+  const k=cardKey(v.targetTitle),d=cardKey(v.displacedTitle);if(k!==cardKey(proof.target.split('|').slice(2).join('|'))||!d||d===k||!publicCandidates.some(w=>w.id===v.displaced&&cardKey(w.title)===d)||!actualPreviousReasons.get(k)?.has(v.targetToken))continue;
+  const same=matchesVisualIdentityR10(source,proof.source,proof.sourceIds,proof.sourceCreator),other=!same;
+  if(same){if(reasonModeM(payload)==='visual'||!shown.has(k)||!Array.isArray(payload.priorModes)||!payload.priorModes.includes('visual'))continue;if(shown.get(k)>1)shown.set(k,shown.get(k)-1);else shown.delete(k);shown.set(d,(shown.get(d)||0)+1);}
+  else{if(!actualExposed.has(k))continue;if(actualPreviousReasons.get(k).size<=1+(shown.get(k)||0))exposed.delete(k);exposed.add(d);}
+  previousReasons.get(k)?.delete(v.targetToken);if(!previousReasons.get(k)?.size)previousReasons.delete(k);if(!previousReasons.has(d))previousReasons.set(d,new Set());previousReasons.get(d).add(v.displacedToken);
+  continuityProjectionActive=true;
+  break;
+ }
+}
 if(archiveRows.length&&(!user||userPersistence)&&Array.isArray(payload.continuityReservations)){
  for(const v of payload.continuityReservations.slice(-18)){
   if(!v||typeof v!=="object"||typeof v.displacedTitle!=="string"||v.displacedTitle.length>240||typeof v.displacedToken!=="string"||!/^rk1:[0-9a-f]+:[0-9a-f]+:[0-9]+$/.test(v.displacedToken))continue;
@@ -320,7 +363,7 @@ if(archiveRows.length&&(!user||userPersistence)&&Array.isArray(payload.continuit
   // VISUAL duplicate. Apply the counterfactual only to this ranker invocation.
   for(const p of visualFormProofsR8){
    if(!p.replaces||(mode==='visual'&&!discovery)||v.receipt!==p.replaces.originReceipt||!p.replaces.targetIds.includes(v.target)||
-     !matchesReasonIdentityM(source,p.source,p.sourceIds,p.sourceCreator)||!Array.isArray(payload.priorModes)||!payload.priorModes.includes('visual'))continue;
+     !matchesVisualIdentityR10(source,p.source,p.sourceIds,p.sourceCreator)||!Array.isArray(payload.priorModes)||!payload.priorModes.includes('visual'))continue;
    const observedKey=cardKey(p.target.split('|').slice(2).join('|')),observedToken=reasonTokenM(p.reason);
    if(shown.get(observedKey)!==1||actualPreviousReasons.get(observedKey)?.size!==1||
      !actualPreviousReasons.get(observedKey).has(observedToken)||actualExposed.has(observedKey)||
@@ -348,6 +391,7 @@ const blockedDeepAN=work=>mode==='deep'&&!discovery&&[ ['BOOK|2025|사랑해요 
 const affectedDeepAQ=mode==='deep'&&!discovery&&RISK_AQ.retained.some(x=>x.source===editionKey(source)&&x.sourceId===source.id);
 const available=work=>!visualRankProjectionR8.has(cardKey(work.title))&&!blockedDeepAN(work)&&(!affectedDeepAQ||editionKey(work).split('|')[0]!==editionKey(source).split('|')[0])&&(!uncertainSourceW||!shown.has(cardKey(work.title))&&!exposed.has(cardKey(work.title)))&&!excluded.has(work.id)&&!rejectedTitleKeys.has(cardKey(work.title))&&!rejectedTitleKeys.has(cardKey(work.originalTitle))&&!wasVisited(work)&&!alreadySaved(work);
 for(const candidate of publicCandidates)if(rejected.has(candidate.id))rejectedTitleKeys.add(cardKey(candidate.title));
+if(reasonModeM(payload)==='visual'){const p=visualFormProofsR8.find(p=>p.id==='VR04'&&matchesVisualIdentityR10(source,p.source,p.sourceIds,p.sourceCreator));if(p&&visualIdentityBridgesR10[p.target].ids.some(id=>rejected.has(id)))rejectedTitleKeys.add(cardKey(p.target.split('|').slice(2).join('|')));}
 if(facetExperiment){
  return json(personalFacetPreviewAF(source,mode,archiveRows,available,shown,exposed,previousReasons,payload.facetPreview,discovery));
 }
@@ -514,6 +558,71 @@ function personalSupplyCoreR4(baseline,r4Only){
  return result;
 }
 
+function applyVisualEvidenceR10(baseline,{allowNew=true}={}){
+ if(reasonModeM(payload)!=='visual'||user&&!userPersistence)return baseline;
+ const result=[...baseline], fresh=w=>{const k=cardKey(w.title);return available(w)&&!actualExposed.has(k)&&!exposed.has(k)&&!shown.has(k)&&!actualPreviousReasons.has(k)&&!previousReasons.has(k);};
+ const view=w=>applyFactSafetyBX(source,[attachVerifiedReasonM(source,w,'visual',Boolean(w._personalSupplyPC))],'visual')[0];
+ const canReplace=w=>{const v=view(w);return !w.exploratory&&!v?.reasonEvidence?.qualification&&['needs-review','facet-leads'].includes(v?.reasonEvidence?.status);};
+ const proof=visualFormProofsR8.find(p=>p.id==='VR04'&&matchesVisualIdentityR10(source,p.source,p.sourceIds,p.sourceCreator));
+ if(!proof)return baseline;
+ const targetAliases=visualIdentityBridgesR10[proof.target]?.ids||proof.targetIds;
+ if(targetAliases.some(id=>rejected.has(id)||excluded.has(id)))return baseline;
+ const targetIndex=result.findIndex(w=>matchesVisualIdentityR10(w,proof.target,proof.targetIds,proof.targetCreator));
+ const decorate=w=>({...w,reason:proof.reason,connectionBasis:'verified-pair',_visualR8Receipt:proof.receipt});
+ if(targetIndex>=0){
+  const w=result[targetIndex];if(fresh(w)&&canReplace(w)&&view(decorate(w))?.reasonEvidence?.receipt===proof.receipt)result[targetIndex]=decorate(w);
+  return result;
+ }
+ // Never broaden old fallback ranking or force a new title into a strong deck.
+ // Exact search aliases can nominate the same verified comparison only in a
+ // later weak slot with no new loss of diversity or protected future evidence.
+ if(!allowNew||proof.sourceIds.includes(source.id)||result.length!==3)return result;
+ const w=publicCandidates.find(x=>matchesVisualIdentityR10(x,proof.target,proof.targetIds,proof.targetCreator));
+ if(!w||!recommendationReady(w)||!fresh(w)||result.some(x=>cardKey(x.title)===cardKey(w.title)))return result;
+ const fit=rank([w])[0];if(!fit)return result;
+ const seenModes=new Set(Array.isArray(payload.priorModes)?payload.priorModes:[]);
+ const nextModes=['story','mood','idea','deep','discovery'].filter(m=>!seenModes.has(m));
+ if(nextModes.some(m=>exactReasonM(source,w,m)))return result;
+ const next=decorate(present({...stripCatalogMeta(w),similarity:Number(fit.similarity.toFixed(4)),sharedTags:fit.shared.slice(0,3).map(t=>t.tag),exploratory:false,fromWorkId:source.id,mode,feedback:sourceFeedback.get(w.id)||0,persisted:false},fit.match));
+ if(view(next)?.reasonEvidence?.receipt!==proof.receipt)return result;
+ const mediaCount=xs=>new Set(xs.map(x=>x.mediaType)).size,cross=xs=>xs.filter(x=>x.mediaType!==source.media_type).length;
+ const slots=[2,1].filter(i=>canReplace(result[i])).sort((a,b)=>Number(view(result[a])?.reasonEvidence?.status==='facet-leads')-Number(view(result[b])?.reasonEvidence?.status==='facet-leads'));
+ for(const i of slots){if((result[i].personalization||0)>(next.personalization||0)+.02)continue;const test=[...result];test[i]=next;if(mediaCount(test)<mediaCount(result)||cross(test)<cross(result))continue;test[i]={...next,continuityReservation:{receipt:proof.receipt,source:source.id,sourceEdition:proof.source,sourceCreator:proof.sourceCreator,mode:'visual',target:next.id,targetTitle:next.title,displaced:result[i].id,displacedTitle:result[i].title,displacedToken:view(result[i])?.reasonToken||reasonTokenM(result[i].reason||''),targetToken:reasonTokenM(proof.reason)}};return test;}
+ return result;
+}
+// Trial only: exact independently rejected/held lower slot and approved fresh pair.
+// Existing rank function and exposure constraints remain the sole ordering mechanism.
+function applyPriority1Supply(baseline){
+ const m=reasonModeM(payload);
+ if(!['visual','discovery'].includes(m)||user||archiveRows.length||baseline.length!==3||shown.size||exposed.size||actualExposed.size||previousReasons.size||(payload.priorModes||[]).length)return baseline;
+ const result=[...baseline];
+ const oldView=w=>applyFactSafetyBX(source,[attachVerifiedReasonM(source,w,m,Boolean(w._personalSupplyPC))],m)[0];
+ const availableProofs=priority1Proofs.filter(p=>p.mode===m&&matchesReasonIdentityM(source,p.source,p.sourceIds,p.sourceCreator));
+ if(!availableProofs.length)return baseline;
+ const {titles,pools}=deckPoolsCJ(source);
+ const protectedIds=new Set(priority1Protected.filter(x=>x.source===editionKey(source)&&x.mode!==m).flatMap(x=>x.ids));
+ const candidates=[];
+ for(const p of availableProofs){
+  const w=publicCandidates.find(w=>matchesReasonIdentityM(w,p.target,p.targetIds,p.targetCreator))||personalPoolR4(source,m,pools.get(m)||[]).find(e=>matchesReasonIdentityM(e.work,p.target,p.targetIds,p.targetCreator))?.work;
+  if(!w||!recommendationReady(w)||!available(w)||protectedIds.has(w.id)||result.some(x=>cardKey(x.title)===cardKey(w.title))||m==='discovery'&&hasWorkRecognition(w))continue;
+  candidates.push({w,p});
+ }
+ const lookup=new Map(candidates.map(x=>[x.w.id,x.p]));
+ const fits=xs=>new Set(xs.map(x=>x.mediaType)).size>=new Set(baseline.map(x=>x.mediaType)).size&&xs.filter(x=>x.mediaType!==source.media_type).length>=baseline.filter(x=>x.mediaType!==source.media_type).length;
+ for(const i of [1,2]){
+  const old=result[i],v=oldView(old);
+  if(!v||v.reasonEvidence?.qualification||!priority1Replaceable.some(x=>x.rank===i+1&&x.mode===m&&matchesReasonIdentityM(source,x.source.edition,[x.source.id],x.source.creator)&&matchesReasonIdentityM(old,[x.target.media,x.target.year,x.target.title].join('|'),[x.target.id],x.target.creator)&&v.reason===x.oldReason&&v.reasonEvidence?.status===x.oldStatus))continue;
+  for(const x of rank(candidates.map(x=>x.w)).sort((a,b)=>Number(priorP1Admitted.has(lookup.get(b.work.id)?.receipt))-Number(priorP1Admitted.has(lookup.get(a.work.id)?.receipt)))){
+   if(result.some(w=>cardKey(w.title)===cardKey(x.work.title)))continue;
+   const p=lookup.get(x.work.id);if(!p)continue;
+   const next=present({...stripCatalogMeta(x.work),similarity:Number(x.similarity.toFixed(4)),sharedTags:x.shared.slice(0,3).map(t=>t.tag),exploratory:false,fromWorkId:source.id,mode,feedback:sourceFeedback.get(x.work.id)||0,persisted:false,reason:p.reason,connectionBasis:'verified-pair',_priority1Receipt:p.receipt},x.match);
+   if(oldView(next)?.reasonEvidence?.receipt!==p.receipt)continue;
+   const test=[...result];test[i]=next;if(!fits(test))continue;
+   result[i]={...next,continuityReservation:{receipt:p.receipt,source:source.id,sourceEdition:p.source,sourceCreator:p.sourceCreator,mode:m,target:next.id,targetTitle:next.title,displaced:old.id,displacedTitle:old.title,displacedToken:v.reasonToken,targetToken:reasonTokenM(p.reason)}};break;
+  }
+ }
+ return result;
+}
 if(stamp){
   const fresh=cachedRows.filter(row=>row.work_json?._rankKey===stamp&&Array.isArray(row.work_json._rankTags))
     .sort((a,b)=>a.work_json._rankIndex-b.work_json._rankIndex);
@@ -524,7 +633,7 @@ if(stamp){
       const match=archiveFit(taste,evidence,mode);
       return present({...item,exploratory:false,mode,feedback:sourceFeedback.get(item.id)||0},match);
     }).sort(compareConnectionRank);
-    const supplemented=personalSupplyPC(items);
+    const supplemented=applyVisualEvidenceR10(personalSupplyPC(items));
     return json({items:supplemented,mode,scope:'featured',engine:'pgvector-catalog-feedback-v1',cached:true,
       diagnostics:{...diagnostics,pgvectorCandidates:items.length,catalogCache:true}});
   }
@@ -1063,7 +1172,7 @@ if(activeReasonMode==='visual'&&(!user||userPersistence)){
   if(visible(enriched)?.reasonEvidence?.receipt===p.receipt)finalItems[i]=enriched;
  }
 }
-return json({items:finalItems,mode,scope:discovery?'discovery':'featured',
+return json({items:applyPriority1Supply(applyVisualEvidenceR10(finalItems)),mode,scope:discovery?'discovery':'featured',
   engine:catalog.length?'pgvector-catalog-feedback-v1':'metadata-catalog-safety-net-v1',cached:false,
   diagnostics:{...diagnostics,queries:catalogFirst?[]:queries,candidates:ranked.length,pgvectorCandidates:catalog.length,
     catalogFirst,catalogIndexed:indexed,continuityDistinctRepeats,modeWeighting:mode==='deep'?'all':'weighted',

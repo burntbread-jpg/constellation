@@ -1,8 +1,8 @@
 {
   "schema": "constellation-pinned-runtime/2",
-  "label": "CO-R8",
+  "label": "CO-R11-P1",
   "serverPath": "dist/server/index.js",
-  "serverSha256": "28b4cb20061c14676ca1ea560e7c6f1171ebeaf938ee021d681516dd39fee510",
+  "serverSha256": "1026f63854ce099bfaf06a2a12c92e0b041edf5b54b2e27ca9fd2f5539b4209c",
   "prefix": {
     "bytes": 10986954,
     "sha256": "db3d05cbde53936865bfebeeb1992936b413ce44aede458e7366cda31064af44",
@@ -172,7 +172,7 @@
   "sourceHashes": {
     "src/work-reference.js": "abc4bb5184b68bebff1ef81276ac8298428cc5aefb976790bee084437f779f48",
     "src/guest-trial.js": "f2b547b86a0f015447de7feb95a5ef609238bcabfccf3ba6725cdbed4372c282",
-    "src/server/01-providers.js": "539b1678f15dfb18cee0148546b4b044a3a2316fd4d8c934d110b6a4a2eb2f4e",
+    "src/server/01-providers.js": "d1b2d26794dd53abf110c06447fa8f39c91170836d4e04004ed1712637b7caca",
     "src/server/02-storage.js": "fdeaa528d769b0d1b410f71194c660d3a95d11cc259c9b1f405ccacb1cb1f8c0",
     "src/server/03-taste-engine.js": "04023894a6147f5332084c5bf98d4478446d748deee0a87de8d1747bcbd06016",
     "src/server/04-archive.js": "23c03332e850c5fdb29ab52f9206df07cb13a62e85200bb0e83c69de8d8b679e",
@@ -197,8 +197,8 @@
     "src/server/edition-claim-guard-v130.js": "855ba80fa1a95ff75144e912f94ea45bb3473640f0920b397f04f4c1599f1eee",
     "src/server/mode-policy-v130.js": "22296a17034f7d8795b51508d98c94ecc0b0e2850274c6a3e4c929cf8392ef31",
     "src/server/deck-proof-cj.js": "10b601c7bd0bf08b40c09b9fd92497c9e4e904731c4ef3756e5ddcd106b485eb",
-    "src/server/reason-grounding-m.js": "53a41418d75ac8bdbefc803e2e0c5d9f4ffeb45208236104d743e7ec8a33304c",
-    "src/server/05-recommendations.js": "104c7712affee887b40934ba1f43c6e566b8cb30adf91d8a1cbbaa449fa4ac10",
+    "src/server/reason-grounding-m.js": "8ac7f3f7ff9db383cc41bc8f7f8b22c87822399c01a1bb8e0183f246434008a2",
+    "src/server/05-recommendations.js": "80c3424ca0453889a519d8bc79616da211c855a84513e792869cac03a7e32ab7",
     "src/server/05-recommendations-preview-v130.js": "62a6be2a81f93750f82c0bcc5702afd5e69c373565b780f883dcd54400da7109",
     "src/server/guest-trial.js": "ea09a99bebef11a0ae8d7a3c38a013c35f07df46931275827a6932d1c530b94e",
     "src/server/06-router.js": "d3d38ec0c561a952b298084265f6e1b48b823640daf7ddccca825aa5a2ce6c85",
@@ -284,7 +284,7 @@
     "dist/reason-evidence.js": "255ea53fde0af5e427bb639e366bb258854855c6831a85159a963886fbc4f7c1",
     "dist/search-catalog.json": "c64ebe4581ca04c6b0edeb9dbd40d3d934bb2b538d9ae3691d2678f6e58a0fd3",
     "dist/search-editions-AE.json": "a46e88b59b27712dc678138877ed6c0f92145bbac794d7f636b8ae09a40399a1",
-    "dist/server/index.js": "28b4cb20061c14676ca1ea560e7c6f1171ebeaf938ee021d681516dd39fee510",
+    "dist/server/index.js": "1026f63854ce099bfaf06a2a12c92e0b041edf5b54b2e27ca9fd2f5539b4209c",
     "dist/service-worker.js": "374d006afd30d778a51aaa8c3f4e053eae9c43a5c1bfa18fe8b35714ba60ebfb",
     "dist/styles.css": "a19fe51712ecfe9f545cd6d41cf1e7a2d2c5deefd4906dc5d056b974bb5f3b1c",
     "dist/taste-note.css": "651cc8984e0081d374fcb17c308ec154eeb56d943da09adb8809dc9a6a0f6d1e",
@@ -292,11 +292,21 @@
     "dist/client/search-editions-CL.json": "eb6f4805f31411735fd517e827b63890adef88daaf20cfd408090efef0bee34e"
   },
   "staticAssetsPolicy": "CO registry and visual design retained; R8 evidence-backed recommendation and continuity adapter, client history transport, and shell cache revision 131.10. testedSnapshotCommit and Tree identify the frozen base registry, not this release commit.",
-  "parentPublicCommit": "a13c2fdcaf69847361f9cae506dab928e109c00a",
+  "parentPublicCommit": "ee518b138c54e94a0073799d315fd4da3ffae956",
   "priorFullCheckpoint": "97904247b8f1ba6eee064d5eb6e2ea3a04548d63",
   "priorFullTree": "eb1ae06e49bcf5e8c10bbf99cf83d32b9d770fbb",
   "testedSnapshotCommit": "3e5afd53b5da81bea126d68a8d814036f3ebb694",
   "testedSnapshotTree": "995c43d020f9133abaa54500725b4fd645f9924f",
   "r8VerifiedCandidate": "ab1a6b676f6efe61da653fb201f5f98ea462f3eb4fd30bb5ed8f2624371ab9db",
-  "r8ReleaseNormalization": "One whitespace-only line removed from verified candidate server source and generated server. Candidate tests repeated on normalized release."
+  "r8ReleaseNormalization": "One whitespace-only line removed from verified candidate server source and generated server. Candidate tests repeated on normalized release.",
+  "r10VerifiedCandidate": {
+    "base": "ee518b138c54e94a0073799d315fd4da3ffae956",
+    "runtimeSha256": "6ff02946ac94dc306154be499a989f939e3abb278b3911beb76936611a9aa071",
+    "scope": "Exact 1995 theatrical VISUAL provider identity; no new P1 data or client changes"
+  },
+  "r11P1VerifiedCandidate": {
+    "base": "ee518b138c54e94a0073799d315fd4da3ffae956",
+    "runtimeSha256": "1026f63854ce099bfaf06a2a12c92e0b041edf5b54b2e27ca9fd2f5539b4209c",
+    "scope": "R10 exact provider search identity + R11 exact edition metadata + 15 independently verified P1 lower-slot guest recommendation links, client unchanged"
+  }
 }

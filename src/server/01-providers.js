@@ -158,10 +158,28 @@ async function enrichSeriesCovers(items,candidates,signal){
     }catch{return item}
   }));
 }
+// R11: exact provider volume labels; identical series titles do not establish identity.
+const volumeIdentityR11=[
+ {id:'googlebooks:B3eDEQAAQBAJ',year:2025,media:'BOOK',creator:'김충진',title:'구조의 변신을 추구하는 폴리매스',label:'제1편 · 접이식 패널 시스템',isbn:'9791142136733',aliases:['구조의 변신을 추구하는 폴리매스 제1편','구조의 변신을 추구하는 폴리매스 접이식 패널 시스템','구조의 변신을 추구하는 폴리매스 제1편 접이식 패널 시스템'],source:'https://play.google.com/store/books/details?id=B3eDEQAAQBAJ',isbnSource:'https://www.yes24.com/product/goods/147752008'},
+ {id:'googlebooks:vgWFEQAAQBAJ',year:2025,media:'BOOK',creator:'김충진',title:'구조의 변신을 추구하는 폴리매스',label:'제2편 · 부유식 패널 시스템',isbn:'9791142142185',aliases:['구조의 변신을 추구하는 폴리매스 제2편','구조의 변신을 추구하는 폴리매스 부유식 패널 시스템','구조의 변신을 추구하는 폴리매스 제2편 부유식 패널 시스템'],source:'https://play.google.com/store/books/details?id=vgWFEQAAQBAJ',isbnSource:'https://ebook-product.kyobobook.co.kr/dig/epd/sam/E000011694410'}
+];
+function exactVolumeIdentityR11(w){
+ const v=volumeIdentityR11.find(v=>w.id===v.id&&w.title===v.title&&w.creator===v.creator&&Number(w.year)===v.year&&w.mediaType===v.media);
+ return v?{...w,editionLabel:v.label,aliases:[...new Set([...(w.aliases||[]),...v.aliases])]}:w;
+}
+
+const filmIdentityR11=[{"id": "tmdb:movie:2015", "externalId": "2015", "rawTitle": "밀양", "rawOriginalTitle": "밀양", "rawYear": 2007, "media": "FILM", "rawCreator": "영화", "title": "밀양", "year": 2007, "creator": "이창동", "canonical": "film:밀양:2007", "label": "2007 극영화", "source": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20070115", "crossSource": "https://www.criterion.com/films/27750-secret-sunshine"}, {"id": "tmdb:movie:687163", "externalId": "687163", "rawTitle": "프로젝트 헤일메리", "rawOriginalTitle": "Project Hail Mary", "rawYear": 2026, "media": "FILM", "rawCreator": "영화", "title": "프로젝트 헤일메리", "year": 2026, "creator": "필 로드 · 크리스토퍼 밀러", "canonical": "film:프로젝트헤일메리:2026", "label": "2026 극영화 · 소설과 구분", "source": "https://www.sonypictures.co.uk/movies/project-hail-mary", "crossSource": "https://www.acmi.net.au/works/127017--project-hail-mary/"}, {"id": "wikidata:Q6434144", "externalId": "Q6434144", "rawTitle": "신 에반게리온 극장판", "rawOriginalTitle": null, "rawYear": 2021, "media": "ANIME", "rawCreator": "Wikidata 작품 정보", "title": "신 에반게리온 극장판", "year": 2021, "creator": "안노 히데아키", "canonical": "anime:신에반게리온극장판:2021", "label": "2021 완결 극장판 · 세부 수정판 미지정", "source": "https://jfdb.jp/en/title/9568", "crossSource": "https://www.wikidata.org/wiki/Q6434144", "additionalSource": "https://www.youtube.com/watch?v=d8mf0qDD3Qg"}, {"id": "tmdb:movie:283566", "externalId": "283566", "rawTitle": "신 에반게리온 극장판 :ll", "rawOriginalTitle": "シン・エヴァンゲリオン劇場版:||", "rawYear": 2021, "media": "ANIME", "rawCreator": "일본 애니메이션", "title": "신 에반게리온 극장판", "year": 2021, "creator": "안노 히데아키", "canonical": "anime:신에반게리온극장판:2021", "label": "2021 완결 극장판 · 세부 수정판 미지정", "source": "https://jfdb.jp/en/title/9568", "crossSource": "https://www.wikidata.org/wiki/Q6434144", "additionalSource": "https://www.youtube.com/watch?v=d8mf0qDD3Qg"}, {"id": "tmdb:movie:122", "externalId": "122", "rawTitle": "반지의 제왕: 왕의 귀환", "rawOriginalTitle": "The Lord of the Rings: The Return of the King", "rawYear": 2003, "media": "FILM", "rawCreator": "영화", "title": "반지의 제왕: 왕의 귀환", "year": 2003, "creator": "피터 잭슨", "canonical": "film:반지의제왕왕의귀환:2003", "label": "2003 극영화 · 확장판 여부 미지정", "source": "https://catalog.afi.com/Catalog/moviedetails/54279", "crossSource": "https://www.acmi.net.au/works/102343--the-lord-of-the-rings-the-return-of-the-king/"}, {"id": "tmdb:movie:17962", "externalId": "17962", "rawTitle": "원더풀 라이프", "rawOriginalTitle": "ワンダフルライフ", "rawYear": 1999, "media": "FILM", "rawCreator": "영화", "title": "원더풀 라이프", "year": 1998, "creator": "고레에다 히로카즈", "canonical": "film:원더풀라이프:1998", "label": "1998 제작·영화제 / 1999 일본 개봉", "source": "https://jfdb.jp/en/title/10037", "crossSource": "https://www.wikidata.org/wiki/Q1139458"}, {"id": "wikidata:Q1139458", "externalId": "Q1139458", "rawTitle": "원더풀 라이프", "rawOriginalTitle": null, "rawYear": 1998, "media": "FILM", "rawCreator": "Wikidata 작품 정보", "title": "원더풀 라이프", "year": 1998, "creator": "고레에다 히로카즈", "canonical": "film:원더풀라이프:1998", "label": "1998 제작·영화제 / 1999 일본 개봉", "source": "https://jfdb.jp/en/title/10037", "crossSource": "https://www.wikidata.org/wiki/Q1139458"}, {"id": "tmdb:movie:8587", "externalId": "8587", "rawTitle": "라이온 킹", "rawOriginalTitle": "The Lion King", "rawYear": 1994, "media": "FILM", "rawCreator": "영화", "title": "라이온 킹", "year": 1994, "creator": "로저 알러스 · 롭 민코프", "canonical": "film:라이온킹:1994", "label": "1994 애니메이션 극영화 · 2019판 아님", "source": "https://movies.disney.com/the-lion-king", "crossSource": "https://d23.com/a-to-z/lion-king-the-film/"}];
+function exactFilmIdentityR11(w){
+ const v=filmIdentityR11.find(v=>v.id===w.id&&String(w.externalId||'')===v.externalId&&w.mediaType===v.media&&
+   ((w.title===v.rawTitle&&Number(w.year)===v.rawYear&&w.creator===v.rawCreator&&(w.originalTitle||null)===v.rawOriginalTitle)||
+    (w.title===v.title&&Number(w.year)===v.year&&w.creator===v.creator)));
+ if(!v)return w;
+ return {...w,title:v.title,year:v.year,creator:v.creator,canonicalKey:v.canonical,editionLabel:v.label,evidenceUrl:v.source};
+}
 // Index only public, immutable references; never retain a reader's query or result.
 const reviewedTitleIndex=new Map(), exactCatalogTitles=new Set();
 for(const record of WORK_REFERENCES){
-  let work=publicReference(record);
+  let work=exactVolumeIdentityR11(publicReference(record));
   // The original short story has a stable, work-level authority record but
   // no verified first-publication cover. Label a later collection explicitly.
   // This is search-only; it does not alter the frozen recommendation catalog.
@@ -188,6 +206,15 @@ for(const receipt of clSearchRecords(SEARCH_IDENTITIES_AE)){
   exactCatalogTitles.add(referenceKey(alias));
   if(!verifiedEditionIndexAE.has(key))verifiedEditionIndexAE.set(key,[]);
   verifiedEditionIndexAE.get(key).push(w);
+ }
+}
+const originalSeriesR11=[{"id": "catalog:manga:chi-chikyuu-no-undou-ni-tsuite:2020-series", "canonicalKey": "manga:chi-chikyuu-no-undou-ni-tsuite:2020-series", "title": "지. -지구의 운동에 대하여-", "originalTitle": "チ。―地球の運動について―", "creator": "우오토", "year": 2020, "mediaType": "MANGA", "editionLabel": "2020–2022 일본 원작 시리즈 · 번역 1권/애니와 구분", "evidenceUrl": "https://www.shogakukan.co.jp/news/331744", "publisherSource": "https://adpocket.shogakukan.co.jp/adnews/19488/", "description": "15세기 유럽을 배경으로 여러 인물이 금지된 지동설을 탐구하고, 목숨을 걸고 지식의 단서를 이어 가는 만화.", "tags": ["지식", "천문학", "진실", "세대 계승"], "aliases": ["지. 지구의 운동에 대하여", "지. -지구의 운동에 대하여-", "지. (지구의 운동에 대하여)", "チ。―地球の運動について―", "Orb: On the Movements of the Earth"], "searchOnly": true, "searchable": true, "searchIdentityVerifiedAE": true, "editionVerified": true, "source": "검수 카탈로그 · 원작 서지", "posterUrl": null, "catalogStatus": "verified", "editorialIntro": "15세기 유럽을 배경으로 여러 인물이 금지된 지동설을 탐구하고, 목숨을 걸고 지식의 단서를 이어 가는 만화."}, {"id": "catalog:manga:hoshin-engi-fujisaki:1996-series", "canonicalKey": "manga:hoshin-engi-fujisaki:1996-series", "title": "봉신연의", "originalTitle": "封神演義", "creator": "후지사키 류", "year": 1996, "mediaType": "MANGA", "editionLabel": "1996 후지사키 류 일본 원작 시리즈 · 각색과 구분", "evidenceUrl": "https://www.shueisha.co.jp/books/items/contents_amp.html?jdcn=08872141872141315501", "publisherSource": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-619584-3&mode=1", "description": "중국 은나라 말기를 배경으로 선인 태공망이 봉신 계획을 수행하며 인간계와 선인계의 갈등에 맞서는 일본 만화.", "tags": ["신화", "판타지", "역사", "선택"], "aliases": ["봉신연의", "봉신 연의", "封神演義", "Hoshin Engi", "후지사키 류 봉신연의"], "searchOnly": true, "searchable": true, "searchIdentityVerifiedAE": true, "editionVerified": true, "source": "검수 카탈로그 · 원작 서지", "posterUrl": null, "catalogStatus": "verified", "editorialIntro": "중국 은나라 말기를 배경으로 선인 태공망이 봉신 계획을 수행하며 인간계와 선인계의 갈등에 맞서는 일본 만화."}, {"id": "catalog:manga:one-outs-kaitani:1998-series", "canonicalKey": "manga:one-outs-kaitani:1998-series", "title": "원 아웃", "originalTitle": "ONE OUTS", "creator": "카이타니 시노부", "year": 1998, "mediaType": "MANGA", "editionLabel": "1998 일본 원작 시리즈 · 1999 단행본 시작", "evidenceUrl": "https://www.ntv.co.jp/oneouts/", "publisherSource": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08875799875799315501", "description": "프로 야구 팀의 타자 코지마가 내기 야구에서 무패인 투수 도쿠치 토아를 만나며, 계약과 규칙을 둘러싼 심리전이 벌어진다.", "tags": ["야구", "심리전", "계약", "스포츠"], "aliases": ["원 아웃", "원아웃", "ONE OUTS", "원 아웃(ONE OUTS)", "카이타니 시노부 원 아웃"], "searchOnly": true, "searchable": true, "searchIdentityVerifiedAE": true, "editionVerified": true, "source": "검수 카탈로그 · 원작 서지", "posterUrl": null, "catalogStatus": "verified", "editorialIntro": "프로 야구 팀의 타자 코지마가 내기 야구에서 무패인 투수 도쿠치 토아를 만나며, 계약과 규칙을 둘러싼 심리전이 벌어진다."}];
+for(const w of originalSeriesR11){
+ for(const alias of w.aliases){
+  const key=reviewedTitleKey(alias);if(!key)continue;
+  exactCatalogTitles.add(referenceKey(alias));
+  if(!verifiedEditionIndexAE.has(key))verifiedEditionIndexAE.set(key,[]);
+  if(!verifiedEditionIndexAE.get(key).some(x=>x.id===w.id))verifiedEditionIndexAE.get(key).push(w);
  }
 }
 function reviewedSearchMatches(key, mediaType, searchableOnly = false) {
@@ -321,6 +348,8 @@ async function search(request,env,context){
     items.push(...reviewedSearchMatches(key, mediaType).slice(0,18));
     if (items.length) sources['검수 카탈로그'] = 'ok';
   }
+  // Correct the exact provider credit without migrating the provider ID.
+  for(let i=0;i<items.length;i++)items[i]=exactFilmIdentityR11(exactVolumeIdentityR11(normalizeVisualSearchR10(items[i])));
   const printed=items.filter(item=>identityFamily(item)==='PRINT'&&item.canonicalKey);
   const keys=printed.map(w=>w.canonicalKey);
   for(const work of printed){
