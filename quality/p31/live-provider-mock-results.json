@@ -1,0 +1,38 @@
+[
+  {
+    "source": "tmdb:movie:687163",
+    "mode": "story",
+    "before": [
+      "tmdb:tv:209867",
+      "catalog:book:듄:series",
+      "fallback:anime:gunbuster"
+    ],
+    "after": [
+      "tmdb:tv:209867",
+      "catalog:book:듄:series",
+      "catalog:book:허클베리핀의모험:series"
+    ],
+    "newReceipts": [
+      "OWNER-p31:P31-new:P31-S07-01-catalog:book:허클베리핀의모험:series"
+    ],
+    "mockCalls": 2
+  },
+  {
+    "source": "catalog:manga:chi-chikyuu-no-undou-ni-tsuite:2020-series",
+    "mode": "visual",
+    "before": [
+      "catalog:film:살인의추억:2003",
+      "catalog:film:드라이브마이카:2021",
+      "catalog:anime:건버스터:1988"
+    ],
+    "after": [
+      "catalog:film:살인의추억:2003",
+      "catalog:film:드라이브마이카:2021",
+      "catalog:anime:건버스터:1988"
+    ],
+    "newReceipts": [
+      "OWNER-p31:P31-new:P31-S43-19-catalog:anime:건버스터:1988"
+    ],
+    "mockCalls": 2
+  }
+]

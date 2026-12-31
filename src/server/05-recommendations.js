@@ -621,6 +621,50 @@ function applyPriority1Supply(baseline){
  const availableProofs=priority1Proofs.filter(p=>!p.receipt.startsWith("OWNER-bottleneck:")&&!p.receipt.startsWith("OWNER-p47:")&&!p.receipt.startsWith("OWNER-p31:")&&p.mode===m&&matchesReasonIdentityM(source,p.source,p.sourceIds,p.sourceCreator));
  if(!availableProofs.length)return baseline;
  const {titles,pools}=deckPoolsCJ(source);
+ // Exact source evidence can compete against actual live pgvector results
+ // even when the replay-specific baseline trio does not match. The first
+ // card and every credible or independently checked card are protected.
+ function p31LiveFallback(deck){
+  const plan=ownerP31Plans.find(p=>p.source===source.id&&p.mode===m);
+  const rule=ownerP31Rules.find(q=>q.mode===m&&matchesReasonIdentityM(source,q.source.edition,[q.source.id],q.source.creator));
+  if(!plan||!rule||deck.length!==3)return deck;
+  const current=[...deck],planned=new Set();
+  const minMedia=Math.min(2,new Set(deck.map(w=>w.mediaType)).size),minCross=Math.min(2,deck.filter(w=>w.mediaType!==source.media_type).length);
+  const protectedCard=w=>{
+   const v=oldView(w);
+   return v?.reasonEvidence?.status!=='needs-review'||Boolean(v?.reasonEvidence?.qualification)||
+    rule.cards.some(c=>!c.partial&&matchesReasonIdentityM(w,[c.media,c.year,c.title].join('|'),[c.id],c.creator))||
+    Boolean(priority1Proof(source,w,m))||planned.has(cardKey(w.title));
+  };
+  for(const change of plan.changes){
+   const p=priority1Proofs.find(p=>p.receipt===change.receipt&&p.mode===m&&matchesReasonIdentityM(source,p.source,p.sourceIds,p.sourceCreator));
+   if(!p)continue;
+   const existing=current.findIndex(w=>matchesReasonIdentityM(w,p.target,p.targetIds,p.targetCreator));
+   if(existing>=0){
+    if(existing===0||oldView(current[existing])?.reasonEvidence?.status!=='needs-review')continue;
+    const upgraded={...current[existing],exploratory:false,reason:p.reason,connectionBasis:'verified-pair',_priority1Receipt:p.receipt};
+    if(available(upgraded)&&oldView(upgraded)?.reasonEvidence?.receipt===p.receipt){current[existing]=upgraded;planned.add(cardKey(upgraded.title));}
+    continue;
+   }
+   let w=publicCandidates.find(w=>matchesReasonIdentityM(w,p.target,p.targetIds,p.targetCreator))||personalPoolR4(source,m,pools.get(m)||[]).find(e=>matchesReasonIdentityM(e.work,p.target,p.targetIds,p.targetCreator))?.work;
+   if(!w&&p.verifiedDescription){
+    const refs=WORK_REFERENCES.filter(z=>editionKey(z)===p.target&&creatorKeyM(z.creator)===creatorKeyM(p.targetCreator)&&!z.directOnly&&z.catalogStatus!=='quarantined'&&(z.searchOnly||p.targetIds.some(id=>id===z.id||id===('catalog:'+z.canonicalKey))));
+    if(refs.length===1&&p.targetIds.length===1&&!CATALOG_NON_WORK_IDS.has(p.targetIds[0]))w={...refs[0],id:p.targetIds[0],description:p.verifiedDescription,editionVerified:refs[0].mediaType==='BOOK'||(refs[0].mediaType==='GAME'&&refs[0].editionVerified===true),source:'검수 카탈로그'};
+   }
+   if(!w||!matchesReasonIdentityM(w,p.target,p.targetIds,p.targetCreator)||!recommendationReady(w)||!available(w)||w.id!==change.targetId||(m==='discovery'&&hasWorkRecognition(w))||current.some(z=>cardKey(z.title)===cardKey(w.title)))continue;
+   const x=rank([w])[0];if(!x)continue;
+   const next=present({...stripCatalogMeta(w),similarity:Number(x.similarity.toFixed(4)),sharedTags:x.shared.slice(0,3).map(t=>t.tag),exploratory:false,fromWorkId:source.id,mode,feedback:sourceFeedback.get(w.id)||0,persisted:false,reason:p.reason,connectionBasis:'verified-pair',_priority1Receipt:p.receipt},x.match);
+   if(oldView(next)?.reasonEvidence?.receipt!==p.receipt)continue;
+   for(const i of [change.rank-1,2,1].filter((i,j,a)=>i>0&&i<3&&a.indexOf(i)===j)){
+    if(protectedCard(current[i]))continue;
+    const after=current.map((z,j)=>j===i?next:z);
+    if(new Set(after.map(z=>cardKey(z.title))).size!==3||new Set(after.map(z=>z.mediaType)).size<minMedia||after.filter(z=>z.mediaType!==source.media_type).length<minCross)continue;
+    current[i]=next;planned.add(cardKey(w.title));break;
+   }
+  }
+  // No fictional continuity reservations for a different live baseline.
+  return current;
+ }
  const protectedIds=new Set(priority1Protected.filter(x=>x.source===editionKey(source)&&x.mode!==m).flatMap(x=>x.ids));
  const candidates=[];
  for(const p of availableProofs){
@@ -651,7 +695,7 @@ function applyPriority1Supply(baseline){
  // Joint 3-slot selection: only exact independently audited source/mode and baseline deck.
  // Protect every previously strict, credible PARTIAL, HOLD and still-unreviewed card.
  const joint=ownerJointRules.find(q=>q.mode===m&&matchesReasonIdentityM(source,q.source.edition,[q.source.id],q.source.creator));
- if(!joint||!joint.cards.every((c,i)=>matchesReasonIdentityM(result[i],[c.media,c.year,c.title].join('|'),[c.id],c.creator)&&oldView(result[i])?.reason===c.reason&&oldView(result[i])?.reasonEvidence?.status===c.status&&(!c.receipt||oldView(result[i])?.reasonEvidence?.receipt===c.receipt)))return result;
+ if(!joint||!joint.cards.every((c,i)=>matchesReasonIdentityM(result[i],[c.media,c.year,c.title].join('|'),[c.id],c.creator)&&oldView(result[i])?.reason===c.reason&&oldView(result[i])?.reasonEvidence?.status===c.status&&(!c.receipt||oldView(result[i])?.reasonEvidence?.receipt===c.receipt)))return p31LiveFallback(result);
  const otherProtected=new Set(ownerJointRules.filter(q=>q.source.id===joint.source.id&&q.mode!==m).flatMap(q=>q.cards.filter(c=>!c.replaceable).map(c=>c.id)));
  const native=[];
  for(const p of availableProofs){
@@ -787,7 +831,7 @@ function applyPriority1Supply(baseline){
  }
  const base31=ownerP47Pass();
  const r31=ownerP31Rules.find(q=>q.mode===m&&matchesReasonIdentityM(source,q.source.edition,[q.source.id],q.source.creator));
- if(!r31||!r31.cards.every((c,i)=>matchesReasonIdentityM(base31[i],[c.media,c.year,c.title].join('|'),[c.id],c.creator)&&oldView(base31[i])?.reason===c.reason&&oldView(base31[i])?.reasonEvidence?.status===c.status&&(!c.receipt||oldView(base31[i])?.reasonEvidence?.receipt===c.receipt)))return base31;
+ if(!r31||!r31.cards.every((c,i)=>matchesReasonIdentityM(base31[i],[c.media,c.year,c.title].join('|'),[c.id],c.creator)&&oldView(base31[i])?.reason===c.reason&&oldView(base31[i])?.reasonEvidence?.status===c.status&&(!c.receipt||oldView(base31[i])?.reasonEvidence?.receipt===c.receipt)))return p31LiveFallback(base31);
  const upgraded31=(cards)=>cards.map((card,i)=>{
    const u=ownerP31Upgrades.find(z=>z.source===source.id&&z.mode===m&&z.id===card.id&&i>0);
    if(!u)return card;

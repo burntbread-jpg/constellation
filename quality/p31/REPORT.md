@@ -14,3 +14,8 @@ This release integrates the previously tested R11/R12 favorite-work evidence and
 - The actual production account/personalization effect and fresh holdout remain unverified. No claimed whole-project 95/100.
 
 The direct-results.json, source research JSONL, approved plans, and regression summary in this folder reproduce the audit. Pinned generated registry contents are hash-checked at build time. No diagnostic rank override ships.
+
+## Live provider follow-up
+The first deployment was successful, but public API checks found two exact source/mode cases where live pgvector returned a different initial trio from the offline replay: Project Hail Mary STORY and Orb VISUAL. The P31 clean-entry eligibility is now guarded against actual live deck variation: on a mismatch, only independently approved exact-edition candidates may fill an unverified lower card, never the first card or an existing checked/credible card. No fictional continuity reservations are generated for a new provider deck. The new lower-card evidence is checked against actual availability and minimum media diversity. The previously tested fixture deck path is unchanged. Captured public API variation fixtures and mock pgvector tests accompany the patch; production personal account satisfaction is still not measured.
+
+Follow-up pinned runtime SHA: cd49876c52dfee6388b22174b49423dcea2fa90e11342f865646cd845d8b5913. Both P31 release and live-provider mock tests pass.
