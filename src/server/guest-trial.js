@@ -1,4 +1,14 @@
 function resolveTrialWork(input){
+  // The exact independently verified work-level series are search-only by design.
+  // Guest trial can retain them as sources without merging a translation or adaptation,
+  // or accepting a crafted catalog ID with different metadata.
+  const series=originalSeriesR11.find(w=>w.id===input?.id);
+  if(series){
+    const proposed=trialWorkSnapshot(input);
+    if(!proposed||referenceKey(proposed.title)!==referenceKey(series.title)||creatorKeyM(proposed.creator)!==creatorKeyM(series.creator)||proposed.mediaType!==series.mediaType||proposed.year!==series.year)return null;
+    return trialWorkSnapshot(series);
+  }
+
   const corrected=clExactTrialRecord(input,SEARCH_IDENTITIES_AE);if(corrected)return trialWorkSnapshot(corrected);
   const w=trialWorkSnapshot(input);if(!w)return null;
   const known=WORK_REFERENCES.filter(x=>x.catalogStatus!=='quarantined'&&([x.id,x.providerId].includes(w.id)||trialSameEdition(w,x,cardKey)));

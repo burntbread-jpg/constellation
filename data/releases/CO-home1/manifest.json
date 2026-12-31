@@ -1,8 +1,8 @@
 {
   "schema": "constellation-pinned-runtime/2",
-  "label": "CO-R11-P1",
+  "label": "CO-R11-P1-guest",
   "serverPath": "dist/server/index.js",
-  "serverSha256": "1026f63854ce099bfaf06a2a12c92e0b041edf5b54b2e27ca9fd2f5539b4209c",
+  "serverSha256": "a83f7e9668ed3c075029b25c10e92219f9f57ce74f3f52fabffcb3beaa007bfd",
   "prefix": {
     "bytes": 10986954,
     "sha256": "db3d05cbde53936865bfebeeb1992936b413ce44aede458e7366cda31064af44",
@@ -200,7 +200,7 @@
     "src/server/reason-grounding-m.js": "8ac7f3f7ff9db383cc41bc8f7f8b22c87822399c01a1bb8e0183f246434008a2",
     "src/server/05-recommendations.js": "80c3424ca0453889a519d8bc79616da211c855a84513e792869cac03a7e32ab7",
     "src/server/05-recommendations-preview-v130.js": "62a6be2a81f93750f82c0bcc5702afd5e69c373565b780f883dcd54400da7109",
-    "src/server/guest-trial.js": "ea09a99bebef11a0ae8d7a3c38a013c35f07df46931275827a6932d1c530b94e",
+    "src/server/guest-trial.js": "c9b2d2e7831c419fcbb8acd6ae92f9449f44e6ffdbfc430a61b3b769f82a0d9b",
     "src/server/06-router.js": "d3d38ec0c561a952b298084265f6e1b48b823640daf7ddccca825aa5a2ce6c85",
     "src/server/search-catalog-cl.js": "21ff0f1e0c08584a35d9436cc85275772fd44792078567d590ffebde048f948a",
     "src/client/navigation.js": "a4c304678219f11d5988aa23a06184a0fecaf766d026e51005884e0f9d11227a",
@@ -284,7 +284,7 @@
     "dist/reason-evidence.js": "255ea53fde0af5e427bb639e366bb258854855c6831a85159a963886fbc4f7c1",
     "dist/search-catalog.json": "c64ebe4581ca04c6b0edeb9dbd40d3d934bb2b538d9ae3691d2678f6e58a0fd3",
     "dist/search-editions-AE.json": "a46e88b59b27712dc678138877ed6c0f92145bbac794d7f636b8ae09a40399a1",
-    "dist/server/index.js": "1026f63854ce099bfaf06a2a12c92e0b041edf5b54b2e27ca9fd2f5539b4209c",
+    "dist/server/index.js": "a83f7e9668ed3c075029b25c10e92219f9f57ce74f3f52fabffcb3beaa007bfd",
     "dist/service-worker.js": "374d006afd30d778a51aaa8c3f4e053eae9c43a5c1bfa18fe8b35714ba60ebfb",
     "dist/styles.css": "a19fe51712ecfe9f545cd6d41cf1e7a2d2c5deefd4906dc5d056b974bb5f3b1c",
     "dist/taste-note.css": "651cc8984e0081d374fcb17c308ec154eeb56d943da09adb8809dc9a6a0f6d1e",
@@ -292,7 +292,7 @@
     "dist/client/search-editions-CL.json": "eb6f4805f31411735fd517e827b63890adef88daaf20cfd408090efef0bee34e"
   },
   "staticAssetsPolicy": "CO registry and visual design retained; R8 evidence-backed recommendation and continuity adapter, client history transport, and shell cache revision 131.10. testedSnapshotCommit and Tree identify the frozen base registry, not this release commit.",
-  "parentPublicCommit": "ee518b138c54e94a0073799d315fd4da3ffae956",
+  "parentPublicCommit": "cfbbfa40e58e85e0a995126e9c9bcecfdfb3c540",
   "priorFullCheckpoint": "97904247b8f1ba6eee064d5eb6e2ea3a04548d63",
   "priorFullTree": "eb1ae06e49bcf5e8c10bbf99cf83d32b9d770fbb",
   "testedSnapshotCommit": "3e5afd53b5da81bea126d68a8d814036f3ebb694",
@@ -308,5 +308,10 @@
     "base": "ee518b138c54e94a0073799d315fd4da3ffae956",
     "runtimeSha256": "1026f63854ce099bfaf06a2a12c92e0b041edf5b54b2e27ca9fd2f5539b4209c",
     "scope": "R10 exact provider search identity + R11 exact edition metadata + 15 independently verified P1 lower-slot guest recommendation links, client unchanged"
+  },
+  "r11GuestCorrection": {
+    "parent": "cfbbfa40e58e85e0a995126e9c9bcecfdfb3c540",
+    "scope": "Exact three source-only manga IDs in guest archive, identity guard; no recommendation ranking changes",
+    "runtimeSha256": "a83f7e9668ed3c075029b25c10e92219f9f57ce74f3f52fabffcb3beaa007bfd"
   }
 }
