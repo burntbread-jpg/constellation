@@ -46,7 +46,7 @@ function finishRecommendationWrite(context,job){
   context.waitUntil(job);
 }
 async function recommendationMetricsResponse(data,env,source,mode,context){const items=(data.items||[]).map(item=>({...item,fromMediaType:source.media_type,editorialIntro:editedWork(item)?.editorialIntro||item.editorialIntro}));return json({...data,items})}
-async function trackedRecommendations(request,env,context){let payload={};try{payload=await request.clone().json()}catch{}const user=await currentUser(request);if(!user&&payload&&Object.hasOwn(payload,'trialWorks')&&(!Array.isArray(payload.trialWorks)||payload.trialWorks.length>TRIAL_MAX_WORKS))return json({error:'임시 성좌는 최대 20개 작품까지 가능합니다.'},400);if(payload?.facetPreview&&typeof payload.facetPreview==='object'&&!Array.isArray(payload.facetPreview)&&payload?.modePreview!=='v130')return recommendationsV5(request,env,context);const response=payload?.modePreview==='v130'?await recommendationsPreviewV130(request,env,context):await recommendationsV5(request,env,context);if(!response.ok)return response;const data=await response.json(),source=normalizeWork(payload.work||{}),mode=recommendationMetricMode(payload.mode);if(payload.modePreview!=='v130'){data.items=(data.items||[]).map(item=>attachVerifiedReasonM(source,item,reasonModeM(payload),!user&&!guestTrialRows(payload,user).length&&!['evangelion','parasite','her'].includes(source.id)));if(!user&&!guestTrialRows(payload,user).length&&!['evangelion','parasite','her'].includes(source.id))data.items=applyFacetConversionBY(source,applyFactSafetyBX(source,applyDeepQualityBV(source,data.items,reasonModeM(payload)),reasonModeM(payload)),reasonModeM(payload));data.diagnostics={...data.diagnostics,verifiedReasons:data.items.filter(x=>x.reasonEvidence.status==='source-checked').length,qualifiedReasons:data.items.filter(x=>!!x.reasonEvidence.qualification).length,hypothesisReasons:data.items.filter(x=>x.reasonEvidence.status==='editorial-hypothesis').length,pendingReasons:data.items.filter(x=>x.reasonEvidence.status==='needs-review').length};}if(!user&&Array.isArray(payload.trialWorks)&&payload.trialWorks.length)data.trial=trialTasteSummary(guestTrialRows(payload,user));return recommendationMetricsResponse(data,env,source,mode,context)}
+async function trackedRecommendations(request,env,context){let payload={};try{payload=await request.clone().json()}catch{}const user=await currentUser(request);if(!user&&payload&&Object.hasOwn(payload,'trialWorks')&&(!Array.isArray(payload.trialWorks)||payload.trialWorks.length>TRIAL_MAX_WORKS))return json({error:'임시 성좌는 최대 20개 작품까지 가능합니다.'},400);if(payload?.facetPreview&&typeof payload.facetPreview==='object'&&!Array.isArray(payload.facetPreview)&&payload?.modePreview!=='v130')return recommendationsV5(request,env,context);const response=payload?.modePreview==='v130'?await recommendationsPreviewV130(request,env,context):await recommendationsV5(request,env,context);if(!response.ok)return response;const data=await response.json(),source=normalizeWork(payload.work||{}),mode=recommendationMetricMode(payload.mode);if(payload.modePreview!=='v130'){data.items=(data.items||[]).map(item=>{const {_personalSupplyPC,...raw}=item;const v=attachVerifiedReasonM(source,raw,reasonModeM(payload),Boolean(_personalSupplyPC)||!user&&!guestTrialRows(payload,user).length&&!['evangelion','parasite','her'].includes(source.id));return _personalSupplyPC?applyFactSafetyBX(source,[v],reasonModeM(payload))[0]:v});if(!user&&!guestTrialRows(payload,user).length&&!['evangelion','parasite','her'].includes(source.id))data.items=applyFacetConversionBY(source,applyFactSafetyBX(source,applyDeepQualityBV(source,data.items,reasonModeM(payload)),reasonModeM(payload)),reasonModeM(payload));data.diagnostics={...data.diagnostics,verifiedReasons:data.items.filter(x=>x.reasonEvidence.status==='source-checked').length,qualifiedReasons:data.items.filter(x=>!!x.reasonEvidence.qualification).length,hypothesisReasons:data.items.filter(x=>x.reasonEvidence.status==='editorial-hypothesis').length,pendingReasons:data.items.filter(x=>x.reasonEvidence.status==='needs-review').length};}if(!user&&Array.isArray(payload.trialWorks)&&payload.trialWorks.length)data.trial=trialTasteSummary(guestTrialRows(payload,user));return recommendationMetricsResponse(data,env,source,mode,context)}
 async function trackedRecommendationFeedback(request,env){let payload={};try{payload=await request.clone().json()}catch{}const user=await currentUser(request),fromWorkId=String(payload?.fromWorkId||'').slice(0,240),toWorkId=String(payload?.toWorkId||'').slice(0,240),mode=recommendationMetricMode(payload?.mode),value=Number(payload?.value);let previous=[];if(user&&dbReady(env)&&fromWorkId&&toWorkId)try{previous=await supabase(env,`recommendation_feedback?user_id=eq.${encodeURIComponent(user.id)}&from_work_id=eq.${encodeURIComponent(fromWorkId)}&to_work_id=eq.${encodeURIComponent(toWorkId)}&connection_mode=eq.${encodeURIComponent(mode)}&select=value&limit=1`)}catch{}const response=await recommendationFeedbackV2(request,env);if(response.ok&&!previous.some(row=>Number(row.value)===value))await recordRecommendationMetrics(env,[{eventType:value===1?'like':'hide',mode:payload.discovery?'discovery':mode,sourceMediaType:payload?.sourceMediaType,targetMediaType:payload?.targetMediaType}],request);return response}
 async function recommendationSearch(query,env,signal){const settled=await Promise.allSettled([tmdb(query,env,signal),googleBooks(query,env,signal),openLibrary(query,signal),aniList(query,signal)]);return settled.flatMap(result=>result.status==='fulfilled'?result.value:[])}
 const cardKey=cardTitleKey(WORK_REFERENCES.filter(w=>!w.searchOnly));
@@ -295,6 +295,49 @@ const keys=(input,limit)=>Array.isArray(input)?input.slice(-limit).filter(t=>typ
 // A visit is different: exclude the entire reviewed title, even if its provider ID changes.
 const shown=new Map(),prior=keys(payload.shown,18),exposed=new Set(keys(payload.exposed,90));
 for(const key of prior)shown.set(key,(shown.get(key)||0)+1);
+let continuityProjectionActive=false;
+const visualRankProjectionR8=new Set();
+const actualExposed=new Set(exposed),actualPreviousReasons=new Map([...previousReasons].map(([k,v])=>[k,new Set(v)]));
+if(archiveRows.length&&(!user||userPersistence)&&Array.isArray(payload.continuityReservations)){
+ for(const v of payload.continuityReservations.slice(-18)){
+  if(!v||typeof v!=="object"||typeof v.displacedTitle!=="string"||v.displacedTitle.length>240||typeof v.displacedToken!=="string"||!/^rk1:[0-9a-f]+:[0-9a-f]+:[0-9]+$/.test(v.displacedToken))continue;
+  const modern=typeof v.sourceEdition==="string"&&v.sourceEdition.length<=240&&typeof v.sourceCreator==="string"&&v.sourceCreator.length<=240;
+  const oldProof=modern?null:personalSupplyR4Receipts.find(p=>p.receipt===v.receipt&&p.sourceIds?.includes(v.source)&&p.targetIds?.includes(v.target));
+  const edition=modern?v.sourceEdition:oldProof?.source,creator=modern?v.sourceCreator:oldProof?.sourceCreator;
+  if(!edition||!creator)continue;
+  const ref=WORK_REFERENCES.find(w=>editionKey(w)===edition&&creatorKeyM(w.creator)===creatorKeyM(creator));
+  const origin=publicCandidates.find(w=>w.id===v.source&&editionKey(w)===edition&&creatorKeyM(w.creator)===creatorKeyM(creator))||(ref&&{...ref,id:v.source});
+  if(!origin||!['story','mood','idea','visual','deep','discovery'].includes(v.mode))continue;
+  const priorSource=normalizeWork(origin),pool=deckPoolsCJ(priorSource).pools.get(v.mode)||[];
+  const entry=personalPoolR4(priorSource,v.mode,pool).find(e=>e.proof.receipt===v.receipt&&e.work.id===v.target);
+  if(!entry||v.source===source.id||editionKey(priorSource)===editionKey(source))continue;
+  if(modern&&(!v.targetToken||v.targetToken!==reasonTokenM(entry.checked.reason)))continue;
+  const targetKey=cardKey(v.targetTitle),displacedKey=cardKey(v.displacedTitle);
+  if(!targetKey||!exposed.has(targetKey)||targetKey===displacedKey||!publicCandidates.some(w=>w.id===v.displaced&&cardKey(w.title)===displacedKey))continue;
+  if(cardKey(entry.work.title)!==targetKey)continue;
+  // Keep the next lens's rank context after a verified same-source VISUAL repair.
+  // The user saw the new card and the earlier IDEA candidate, not its stale
+  // VISUAL duplicate. Apply the counterfactual only to this ranker invocation.
+  for(const p of visualFormProofsR8){
+   if(!p.replaces||(mode==='visual'&&!discovery)||v.receipt!==p.replaces.originReceipt||!p.replaces.targetIds.includes(v.target)||
+     !matchesReasonIdentityM(source,p.source,p.sourceIds,p.sourceCreator)||!Array.isArray(payload.priorModes)||!payload.priorModes.includes('visual'))continue;
+   const observedKey=cardKey(p.target.split('|').slice(2).join('|')),observedToken=reasonTokenM(p.reason);
+   if(shown.get(observedKey)!==1||actualPreviousReasons.get(observedKey)?.size!==1||
+     !actualPreviousReasons.get(observedKey).has(observedToken)||actualExposed.has(observedKey)||
+     actualPreviousReasons.get(targetKey)?.size!==1||!actualPreviousReasons.get(targetKey).has(v.targetToken))continue;
+   shown.delete(observedKey);
+   previousReasons.delete(observedKey);
+   shown.set(targetKey,(shown.get(targetKey)||0)+1);
+   previousReasons.get(targetKey).add(p.replaces.reasonToken);
+   visualRankProjectionR8.add(observedKey);
+  }
+  if(typeof v.targetToken==="string"&&/^rk1:[0-9a-f]+:[0-9a-f]+:[0-9]+$/.test(v.targetToken)&&previousReasons.get(targetKey)?.size===1&&previousReasons.get(targetKey).has(v.targetToken)){exposed.delete(targetKey);previousReasons.delete(targetKey);}
+  continuityProjectionActive=true;
+  exposed.add(displacedKey);
+  if(!previousReasons.has(displacedKey))previousReasons.set(displacedKey,new Set());
+  previousReasons.get(displacedKey).add(v.displacedToken);
+ }
+}
 const visited=new Set([cardKey(source.title),...keys(payload.recent,10)].filter(Boolean));
 const wasVisited=w=>visited.has(cardKey(w.title))||visited.has(cardKey(w.originalTitle));
 const alreadySaved=archiveTitleIndex(archiveRows.map(r=>r.work_json),cardKey).has;
@@ -303,7 +346,7 @@ const excluded=new Set([source.id,...archiveRows.map(row=>row.work_id),...reject
 const uncertainSourceW=!user&&!archiveRows.length&&editionKey(source)==='MANGA|2015|From the Sky'&&source.id==='googlebooks:k3EBCwAAQBAJ';
 const blockedDeepAN=work=>mode==='deep'&&!discovery&&[ ['BOOK|2025|사랑해요 보물섬 남해 탐방','ANIME|2014|바라카몬'],[RISK_AQ.hold.source,RISK_AQ.hold.target] ].some(pair=>[editionKey(source),editionKey(work)].sort().join('~')===pair.sort().join('~'));
 const affectedDeepAQ=mode==='deep'&&!discovery&&RISK_AQ.retained.some(x=>x.source===editionKey(source)&&x.sourceId===source.id);
-const available=work=>!blockedDeepAN(work)&&(!affectedDeepAQ||editionKey(work).split('|')[0]!==editionKey(source).split('|')[0])&&(!uncertainSourceW||!shown.has(cardKey(work.title))&&!exposed.has(cardKey(work.title)))&&!excluded.has(work.id)&&!rejectedTitleKeys.has(cardKey(work.title))&&!rejectedTitleKeys.has(cardKey(work.originalTitle))&&!wasVisited(work)&&!alreadySaved(work);
+const available=work=>!visualRankProjectionR8.has(cardKey(work.title))&&!blockedDeepAN(work)&&(!affectedDeepAQ||editionKey(work).split('|')[0]!==editionKey(source).split('|')[0])&&(!uncertainSourceW||!shown.has(cardKey(work.title))&&!exposed.has(cardKey(work.title)))&&!excluded.has(work.id)&&!rejectedTitleKeys.has(cardKey(work.title))&&!rejectedTitleKeys.has(cardKey(work.originalTitle))&&!wasVisited(work)&&!alreadySaved(work);
 for(const candidate of publicCandidates)if(rejected.has(candidate.id))rejectedTitleKeys.add(cardKey(candidate.title));
 if(facetExperiment){
  return json(personalFacetPreviewAF(source,mode,archiveRows,available,shown,exposed,previousReasons,payload.facetPreview,discovery));
@@ -317,21 +360,8 @@ const feedbackValue=item=>Math.max(-.12,Math.min(.12,(item.sharedTags||[]).reduc
 const present=(item,match)=>({...item,...(match?{archiveMatch:match}:{}),personalization:Number((feedbackValue(item)+(match?.boost||0)).toFixed(4))});
 // Never let a stale deck become an additional candidate source. Contextual
 // runs are still recorded as graph edges but never reused as a fresh trio.
-if(stamp){
-  const fresh=cachedRows.filter(row=>row.work_json?._rankKey===stamp&&Array.isArray(row.work_json._rankTags))
-    .sort((a,b)=>a.work_json._rankIndex-b.work_json._rankIndex);
-  const cachedItems=recommendationDedupe(connectionItems(fresh)).filter(available);
-  if(cachedItems.length===3&&new Set(cachedItems.map(w=>cardKey(w.title))).size===3&&cachedItems.every(item=>item.connectionBasis)){
-    const items=cachedItems.map(item=>{
-      const evidence=fresh.find(row=>row.work_json.id===item.id)?.work_json._rankTags||[];
-      const match=archiveFit(taste,evidence,mode);
-      return present({...item,exploratory:false,mode,feedback:sourceFeedback.get(item.id)||0},match);
-    }).sort(compareConnectionRank);
-    return json({items,mode,scope:'featured',engine:'pgvector-catalog-feedback-v1',cached:true,
-      diagnostics:{...diagnostics,pgvectorCandidates:items.length,catalogCache:true}});
-  }
-}
-const queries=[];for(const tag of sourceAnalysis.tags){const seed=PUBLIC_TAG_SEEDS[tag.tag];if(seed&&!queries.includes(seed))queries.push(seed);if(queries.length===2)break}if(!queries.includes(source.title))queries.push(source.title);for(const seed of PUBLIC_MODE_SEEDS[mode]||PUBLIC_MODE_SEEDS.deep){if(queries.length>=3)break;if(!queries.includes(seed))queries.push(seed)}const catalog=await catalogMatches(env,sourceAnalysis,excluded,mode);
+
+const queries=[];for(const tag of sourceAnalysis.tags){const seed=PUBLIC_TAG_SEEDS[tag.tag];if(seed&&!queries.includes(seed))queries.push(seed);if(queries.length===2)break}if(!queries.includes(source.title))queries.push(source.title);for(const seed of PUBLIC_MODE_SEEDS[mode]||PUBLIC_MODE_SEEDS.deep){if(queries.length>=3)break;if(!queries.includes(seed))queries.push(seed)}
 const sourceTitle=recommendationTitleKey(source.title),sourceModeVector=weightedVectorValues(sourceAnalysis.tags,mode),sourceOverallVector=vectorValues(sourceAnalysis.tags);
 const sourceSupport=supportedTasteTags(source,sourceAnalysis);
 const rank=pool=>pool
@@ -385,6 +415,121 @@ const rank=pool=>pool
     return{work,shared,scene,motif,related,overallSimilarity,supportedCount:supported.length,pgSimilarity,repeatCost,match,evidence,similarity:Math.max(.2,similarity),score:similarity+(crossMedia?.16:0)+(mode==='deep'&&crossMedia?.06:0)+metadataBonus+feedbackBoost+relevance+recognitionBoost(work)*.52+(match?.boost||0)*2-repeatCost};
   }).filter(Boolean).sort((a,b)=>b.score-a.score);
 
+// PC: supply exact, independently documented candidates to the existing
+// personal ranker. Do not change the non-personalized engine. Eligibility is
+// independent of taste; archive fit is a soft tie-break using the same rank.
+// Keep an existing checked/credible card and the lead. At most one later
+// weak slot may improve, without consuming another direct lens's proof.
+// Preserve the ORIGINAL PC result before adding R4. New evidence may not
+// compete against or displace a prior independently grounded supplement.
+function personalSupplyPC(baseline){
+ const prior=personalSupplyCoreR4(baseline,false);
+ if(prior.some(x=>!baseline.some(y=>y.id===x.id)))return prior;
+ const r4=personalSupplyCoreR4(prior,true);
+ if(r4.some(x=>!baseline.some(y=>y.id===x.id)))return r4;
+ return personalSupplyCoreR4(r4,"R5");
+}
+const roleEvidenceR6={"schema":"evidence-role-ranking-r6-dev","scope":"Independent event/choice/outcome observations; positive soft ranking only after R5 proof eligibility; source itself is not an implicit affinity vote.","roles":[{"id":"catalog:book:파리대왕:series","edition":"BOOK|1954|파리대왕","creator":"윌리엄 골딩","roles":{"group-fear-choice":"collapse","anonymity-responsibility":"collapse"},"anchor":"R5 X003/X055; island fear, Jack's mask, collective violence","sources":["https://william-golding.co.uk/books/lord-of-the-flies/","https://images.penguinrandomhouse.com/promo_image/9780399501487_5119.pdf"]},{"id":"tmdb:movie:254302","edition":"FILM|2015|하이-라이즈","creator":"벤 웨틀리","roles":{"group-fear-choice":"collapse"},"anchor":"R5 X003; lower-floor outages and class conflict","sources":["https://tv.apple.com/us/movie/high-rise/umc.cmc.1mlz498qzx40j1lmp9pyq2xbp"]},{"id":"tmdb:movie:643065","edition":"FILM|2019|더 폴","creator":"조너선 글레이저","roles":{"anonymity-responsibility":"collapse"},"anchor":"R5 X055; masked group attacking a person, director connects mob and abandonment of responsibility","sources":["https://www.theskinny.co.uk/film/news/jonathan-glazer-the-fall-bbc-two"]},{"id":"catalog:film:다크나이트:2008","edition":"FILM|2008|다크 나이트","creator":"크리스토퍼 놀런","roles":{"group-fear-choice":"refusal"},"anchor":"A19-1; threatened two ferries, vote vs refusal to trigger other boat","sources":["https://www.filmsite.org/darkknight.html","https://assets.scriptslug.com/live/pdf/scripts/the-dark-knight-2008.pdf?v=1729115013","https://www.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf#page=23"]},{"id":"catalog:book:제인에어:series","edition":"BOOK|1847|제인 에어","creator":"샬럿 브론테","roles":{"love-boundary":"leave-for-self-respect"},"anchor":"R5 X019; chapter 27, refuses Rochester's proposal after learning wife exists","sources":["https://www.gutenberg.org/cache/epub/1260/pg1260-images.html"]},{"id":"catalog:film:화양연화:2000","edition":"FILM|2000|화양연화","creator":"왕가위","roles":{"love-boundary":"mutual-restraint"},"anchor":"R5 X019; neighbors reenact spouses' affair but establish a boundary","sources":["https://www.criterion.com/current/posts/2494-in-the-mood-for-love-haunted-heart"]},{"id":"tmdb:movie:662724","edition":"FILM|2020|90년대생: 멜랑콜리아","creator":"M. Irfan Ramli","roles":{"bereavement-through-third-person":"bereaved-sibling-friend"},"anchor":"R5 X034; approaches late sister's close friend","sources":["https://www.netflix.com/id/title/81362656"]},{"id":"catalog:book:노르웨이의숲:series","edition":"BOOK|1987|노르웨이의 숲","creator":"무라카미 하루키","roles":{"bereavement-through-third-person":"shared-friend-loss"},"anchor":"R5 X034; Watanabe and Naoko after Kizuki's death; obligation and new future diverge","sources":["https://www.penguinrandomhouse.com/books/118720/norwegian-wood-by-haruki-murakami/readers-guide/"]},{"id":"googlebooks:Eb-fEAAAQBAJ","edition":"MANGA|2022|지. (지구의 운동에 대하여)","creator":"Uoto","roles":{"truth-against-enforced-belief":"inquiry"},"anchor":"R5 X066 exact Korean vol1; Rafau risks safe theological career to inquire into forbidden claim, no later volumes","sources":["https://books.google.com/books/about/%EC%A7%80_%EC%A7%80%EA%B5%AC%EC%9D%98_%EC%9A%B4%EB%8F%99%EC%97%90_%EB%8C%80%ED%95%98%EC%97%AC_01.html?id=Eb-fEAAAQBAJ"]},{"id":"catalog:book:1984:series","edition":"BOOK|1949|1984","creator":"조지 오웰","roles":{"truth-against-enforced-belief":"resistance-under-control"},"anchor":"R5 X066 + B01-1; edits history for party; later begins forbidden diary, not aesthetic pursuit of truth","sources":["https://www.orwellfoundation.com/the-orwell-foundation/orwell/books-by-orwell/nineteen-eighty-four/","https://www.orwellfoundation.com/wp-content/uploads/2010/09/Nineteen-Eighty-Four.pdf"]},{"id":"catalog:film:트루먼쇼:1998","edition":"FILM|1998|트루먼 쇼","creator":"피터 위어","roles":{"truth-against-enforced-belief":"autonomy-after-revelation"},"anchor":"B11-R3/B11-2; Sylvia breaks scripted role, later Truman leaves constructed world; truth is means to personal self-determination","sources":["https://www.festival-cannes.com/en/press/press-releases/the-official-poster-of-the-75th-festival-de-cannes/","https://pages.charlotte.edu/tony-jackson/wp-content/uploads/sites/304/2012/10/Televisual-Realism-The-Truman-Show.pdf#page=13","https://www.rogerebert.com/reviews/the-truman-show-1998"]}],"pairRoles":{"R5-Q0102-2":"group-fear-choice","R5-Q0087-3":"love-boundary","R5-Q0120-2":"bereavement-through-third-person","R5-Q0117-3":"anonymity-responsibility","R5-Q0412-1":"truth-against-enforced-belief"},"weights":{"sameRoleSameDirection":0.065,"sameQuestionDifferentDirection":0.025,"cap":0.1,"fourStarMultiplier":0.55},"limitations":"Role mapping is analyst interpretation, not proof individual liked the role. No unrelated/merely thematic role mapping. Full weight same mechanism/outcome; smaller contrast weight when specific question shared but outcome/purpose different. Saved source and target excluded from role voting; no claims about unseen works."};
+function evidenceRoleFitR6(entry){
+ const axis=roleEvidenceR6.pairRoles[entry?.proof?.id];
+ if(!axis||!entry.proof.receipt.startsWith("R5-development-only:"))return {boost:0,signals:[]};
+ const target=roleEvidenceR6.roles.find(r=>r.id===entry.work.id&&matchesReasonIdentityM(entry.work,r.edition,[r.id],r.creator));
+ if(!target?.roles[axis])return {boost:0,signals:[]};
+ const seen=new Set(),signals=[];
+ for(const row of archiveRows){
+  if(row.archive_state!=="completed"||![4,5].includes(Number(row.rating)))continue;
+  const w=row.work_json;if(!w)continue;
+  const known=roleEvidenceR6.roles.find(r=>matchesReasonIdentityM(w,r.edition,[r.id],r.creator));
+  if(!known?.roles[axis]||seen.has(known.edition)||known.edition===entry.proof.source||known.edition===target.edition)continue;
+  seen.add(known.edition);
+  const same=known.roles[axis]===target.roles[axis];
+  const value=(same?roleEvidenceR6.weights.sameRoleSameDirection:roleEvidenceR6.weights.sameQuestionDifferentDirection)*(Number(row.rating)===4?roleEvidenceR6.weights.fourStarMultiplier:1);
+  signals.push({edition:known.edition,axis,relation:same?"same-direction":"contrast",value,anchor:known.anchor});
+ }
+ return {boost:Number(Math.min(roleEvidenceR6.weights.cap,signals.reduce((n,x)=>n+x.value,0)).toFixed(4)),signals};
+}
+function personalSupplyCoreR4(baseline,r4Only){
+ if((taste.count<3&&r4Only!=="R5")||!archiveRows.length||baseline.length<1||user&&!userPersistence)return baseline;
+ const currentMode=reasonModeM(payload),{pools}=deckPoolsCJ(source);
+ const before=pools.get(currentMode)||[];const entries=r4Only?personalPoolR4(source,currentMode,before).filter(e=>e.proof.receipt.startsWith(r4Only==="R5"?"R5-development-only:":"R4-development-only:")):before;
+ const fresh=w=>available(w)&&!shown.has(cardKey(w.title))&&!exposed.has(cardKey(w.title))&&!actualExposed.has(cardKey(w.title));
+ const priorModes=new Set(Array.isArray(payload.priorModes)?payload.priorModes:[]);
+ const entryMap=new Map(entries.filter(e=>fresh(e.work)&&!reasonWasSeenM(actualPreviousReasons.get(e.key),e.proof.reason)&&!reasonWasSeenM(actualPreviousReasons.get(e.key),e.checked.reason)).map(e=>[e.work.id,e]));
+ const rankedSupply=rank([...entryMap.values()].map(e=>e.work));
+ if(r4Only==="R5"){
+  if(taste.count<3){
+   const liked=new Set(archiveRows.filter(r=>r.archive_state==="completed"&&[4,5].includes(Number(r.rating))&&r.work_json?.title).map(r=>cardKey(r.work_json.title)));
+   if(liked.size<3||![...entryMap.values()].some(e=>evidenceRoleFitR6(e).boost>0))return baseline;
+  }
+  for(const x of rankedSupply){x.roleFit=evidenceRoleFitR6(entryMap.get(x.work.id));x.score+=x.roleFit.boost;}
+  rankedSupply.sort((a,b)=>b.score-a.score);
+ }
+ // The wrapper normally omits AC/AM for an archive deck. Only a supplied
+ // exact receipt may opt in; never change evidence flags on existing cards.
+ const displayed=x=>applyFactSafetyBX(source,[attachVerifiedReasonM(source,x,currentMode,Boolean(x._personalSupplyPC))],currentMode)[0];
+ const approved=x=>x?.reasonEvidence?.status==='source-checked'&&!x.reasonEvidence.qualification;
+ const guarded=x=>{const v=x._personalSupplyPC?displayed(x):attachVerifiedReasonM(source,x,currentMode,false);return approved(v)||v?.reasonEvidence?.status==='editorial-hypothesis'||Boolean(v?.reasonEvidence?.qualification)};
+ const result=[...baseline],used=new Set(result.map(x=>cardKey(x.title)));
+ const distinct=arr=>new Set(arr.map(x=>x.mediaType)).size;
+ const crossCount=arr=>arr.filter(x=>x.mediaType!==source.media_type).length;
+ const fits=arr=>distinct(arr)>=distinct(baseline)&&crossCount(arr)>=crossCount(baseline);
+ // The initial ranked pool is available in every lens, even if no slot
+ // is safe to change. A later proof must pass the actual public formatter.
+ const candidates=[];
+ for(const x of rankedSupply){
+  const e=entryMap.get(x.work.id);
+  const raw=present({...stripCatalogMeta(x.work),similarity:Number(x.similarity.toFixed(4)),sharedTags:x.shared.slice(0,3).map(t=>t.tag),exploratory:false,reason:e.proof.reason,connectionBasis:'pair',...(e.later?{_deckCJReceipt:e.proof.receipt}:{}),_personalSupplyPC:true,fromWorkId:source.id,mode,feedback:sourceFeedback.get(x.work.id)||0,persisted:false},x.match);
+  if(x.roleFit?.boost)raw.personalization=Number(((raw.personalization||0)+x.roleFit.boost).toFixed(4));
+  const rendered=displayed(raw);
+  if(!approved(rendered)||rendered.reasonEvidence.receipt!==e.proof.receipt)continue;
+  candidates.push({raw,e,score:x.score});
+ }
+
+ // Re-ground an identical already selected exact edition without changing
+ // its position or personalization. Do not rewrite a credible old reason.
+ for(let i=1;i<result.length;i++){
+  const old=result[i],next=candidates.find(x=>x.raw.id===old.id&&editionKey(x.raw)===editionKey(old));
+  if(next&&!guarded(old))result[i]={...old,reason:next.raw.reason,connectionBasis:'pair',_personalSupplyPC:true,...(next.raw._deckCJReceipt?{_deckCJReceipt:next.raw._deckCJReceipt}:{})};
+ }
+ // New titles are introduced only after the five other lenses have had
+ // their opportunity. No first-card promotion. This avoids changing the
+ // exposure input of a future unvisited lens.
+ const finalLens=['discovery','story','mood','idea','visual','deep'].filter(m=>m!==currentMode).every(m=>priorModes.has(m));
+ if(!finalLens){return result;}
+ for(let i=Math.min(2,result.length);i>=1;i--){
+  const old=result[i];
+  if(old&&guarded(old)){continue;}
+  for(const {raw,e} of candidates){
+   if(used.has(e.key)){continue;}
+
+   // Don't trade a well-matched card for a worse fit. This compares the
+   // same bounded, existing archive-match signal, not explanation length.
+   if(old&&!publicCandidates.some(w=>w.id===old.id&&cardKey(w.title)===cardKey(old.title)))continue;
+   if(old&&(old.personalization||0)>(raw.personalization||0)+.02){continue;}
+   const copy=[...result];copy[i]=old?{...raw,continuityReservation:{receipt:e.proof.receipt,source:source.id,sourceEdition:editionKey(source),sourceCreator:source.creator,mode:currentMode,target:raw.id,targetTitle:raw.title,displaced:old.id,displacedTitle:old.title,displacedToken:displayed(old)?.reasonToken||reasonTokenM(old.reason||''),targetToken:displayed(raw)?.reasonToken||reasonTokenM(raw.reason||'')}}:raw;
+   if(!fits(copy)){continue;}
+   return copy;
+  }
+ }
+ return result;
+}
+
+if(stamp){
+  const fresh=cachedRows.filter(row=>row.work_json?._rankKey===stamp&&Array.isArray(row.work_json._rankTags))
+    .sort((a,b)=>a.work_json._rankIndex-b.work_json._rankIndex);
+  const cachedItems=recommendationDedupe(connectionItems(fresh)).filter(available);
+  if(cachedItems.length===3&&new Set(cachedItems.map(w=>cardKey(w.title))).size===3&&cachedItems.every(item=>item.connectionBasis)){
+    const items=cachedItems.map(item=>{
+      const evidence=fresh.find(row=>row.work_json.id===item.id)?.work_json._rankTags||[];
+      const match=archiveFit(taste,evidence,mode);
+      return present({...item,exploratory:false,mode,feedback:sourceFeedback.get(item.id)||0},match);
+    }).sort(compareConnectionRank);
+    const supplemented=personalSupplyPC(items);
+    return json({items:supplemented,mode,scope:'featured',engine:'pgvector-catalog-feedback-v1',cached:true,
+      diagnostics:{...diagnostics,pgvectorCandidates:items.length,catalogCache:true}});
+  }
+}
+const catalog=await catalogMatches(env,sourceAnalysis,excluded,mode);
 const localCandidates=[...PREFERRED_LITERARY_BOOKS,...catalog,...PUBLIC_FALLBACK_CATALOG];
 let ranked=rank(catalog.length?connectionPool(localCandidates):publicCandidates);
 const relevant=item=>item.similarity>=.32&&item.shared.length;
@@ -724,7 +869,7 @@ function compose(item){
     }
     usedLenses.add('sentence:'+first);
   }
-  const old=previousReasons.get(cardKey(item.work.title));
+  const old=new Set([...(previousReasons.get(cardKey(item.work.title))||[]),...(actualPreviousReasons.get(cardKey(item.work.title))||[])]);
   if(!reasonWasSeenM(old,reason))return {reason,basis};
   // Only another documented pair of observations counts as a changed lens.
   const left=motifDetails(source)||{},right=motifDetails(item.work)||{};
@@ -762,7 +907,7 @@ if(baseItems.length<chosen.length){
   for(const x of backups){if(baseItems.length>=3)break;admit(x)}
 }
 let persisted=false;
-if(userPersistence&&!discovery&&baseItems.length&&!baseItems.some(item=>item.exploratory)){
+if(userPersistence&&!discovery&&baseItems.length&&!baseItems.some(item=>item.exploratory)&&!continuityProjectionActive){
   try{
     await supabase(env,'rpc/save_connections',{method:'POST',body:{p_user_id:user.id,
       // Keep only public candidate features so a warm hit can reproduce
@@ -855,10 +1000,73 @@ if(!user&&!archiveRows.length&&items.length){
   }
  }
 }
-return json({items,mode,scope:discovery?'discovery':'featured',
+const finalItems=personalSupplyPC(items);
+const r7Modes=new Set(Array.isArray(payload.priorModes)?payload.priorModes:[]);
+const upcomingModes=['story','mood','idea','visual','deep','discovery'].filter(m=>m!==activeReasonMode&&!r7Modes.has(m));
+let continuityDistinctRepeats=0;
+const visible=x=>applyFactSafetyBX(source,[attachVerifiedReasonM(source,x,activeReasonMode,Boolean(x._personalSupplyPC))],activeReasonMode)[0];
+function credibleR7(x){const a=visible(x);return a?.reasonEvidence?.status==='source-checked'||a?.reasonEvidence?.status==='editorial-hypothesis'||Boolean(a?.reasonEvidence?.qualification);}
+for(let i=0;i<finalItems.length;i++){
+ const old=finalItems[i],k=cardKey(old.title);
+ if(!actualExposed.has(k)||exposed.has(k))continue;
+ const oldView=visible(old);
+ if(credibleR7(old)&&!actualPreviousReasons.get(k)?.has(oldView.reasonToken))continue;
+ const others=finalItems.filter((_,j)=>j!==i),ids=new Set(others.map(x=>cardKey(x.title)));
+
+ // A real exposure projected out by R7 must not crowd out verified form.
+ // This exact VISUAL repair can change medium only without a diversity loss.
+ if(activeReasonMode==='visual'&&oldView?.reasonEvidence?.status==='needs-review'&&archiveRows.length&&(!user||userPersistence)){
+  const mediaCount=arr=>new Set(arr.map(y=>y.mediaType)).size;
+  const crossCount=arr=>arr.filter(y=>y.mediaType!==source.media_type).length;
+  for(const p of visualFormProofsR8){
+   if(!p.replaces?.targetIds.includes(old.id)||editionKey(old)!==p.replaces.target||oldView.reasonToken!==p.replaces.reasonToken||
+     creatorKeyM(old.creator)!==creatorKeyM(p.replaces.targetCreator))continue;
+   const w=publicCandidates.find(y=>p.targetIds.includes(y.id)),freshKey=w&&cardKey(w.title);
+   if(!w||!recommendationReady(w)||!visualFormProofR8(source,w,activeReasonMode,p.receipt)||
+     !available(w)||ids.has(freshKey)||actualExposed.has(freshKey)||exposed.has(freshKey)||shown.has(freshKey)||
+     actualPreviousReasons.has(freshKey)||previousReasons.has(freshKey))continue;
+   const fit=rank([w])[0];
+   if(!fit||upcomingModes.some(m=>exactReasonM(source,w,m)||prospectiveHypothesisM(source,fit,m)))continue;
+   if(mediaCount([...others,w])<mediaCount(finalItems)||crossCount([...others,w])<crossCount(finalItems))continue;
+   const next=present({...stripCatalogMeta(w),similarity:Number(fit.similarity.toFixed(4)),sharedTags:fit.shared.slice(0,3).map(t=>t.tag),
+    exploratory:false,reason:p.reason,connectionBasis:'verified-pair',_visualR8Receipt:p.receipt,fromWorkId:source.id,mode,
+    feedback:sourceFeedback.get(w.id)||0,persisted:false},fit.match);
+   if(visible(next)?.reasonEvidence?.receipt!==p.receipt)continue;
+   finalItems[i]=next;
+   break;
+  }
+  if(finalItems[i]!==old)continue;
+ }
+
+ const alternatives=ranked.filter(x=>x.work.mediaType===old.mediaType&&available(x.work)&&linkedEnough(x)&&(!motifDetails(source)||x.scene||x.related)&&!ids.has(cardKey(x.work.title))&&!actualExposed.has(cardKey(x.work.title))&&!exposed.has(cardKey(x.work.title))&&!shown.has(cardKey(x.work.title))&&!upcomingModes.some(m=>exactReasonM(source,x.work,m)||prospectiveHypothesisM(source,x,m))).sort((a,b)=>b.score-a.score);
+ for(const x of alternatives){
+  const c=compose(x);if(!c)continue;
+  const candidate=present({...stripCatalogMeta(x.work),similarity:Number(x.similarity.toFixed(4)),sharedTags:x.shared.slice(0,3).map(t=>t.tag),exploratory:false,reason:c.reason,connectionBasis:c.basis,fromWorkId:source.id,mode,feedback:sourceFeedback.get(x.work.id)||0,persisted:false},x.match);
+  finalItems[i]=candidate;break;
+ }
+ // In a thin non-discovery pool, the original distinct-reason repeat may
+ // survive rather than losing a credible future card. Never repeat identical text.
+ if(finalItems[i]===old){
+  if(!discovery&&oldView?.reasonToken&&!actualPreviousReasons.get(k)?.has(oldView.reasonToken)){continuityDistinctRepeats++;continue;}
+  finalItems.splice(i,1);i--;
+ }
+}
+// Existing-card explanation only: never add a title or resort the deck.
+if(activeReasonMode==='visual'&&(!user||userPersistence)){
+ for(let i=0;i<finalItems.length;i++){
+  const w=finalItems[i],k=cardKey(w.title);
+  if(w.exploratory||!available(w)||actualExposed.has(k)||shown.has(k)||actualPreviousReasons.has(k)||
+    visible(w)?.reasonEvidence?.status!=='needs-review')continue;
+  const p=visualFormProofR8(source,w,activeReasonMode);
+  if(!p||p.replaces)continue;
+  const enriched={...w,reason:p.reason,connectionBasis:'verified-pair',_visualR8Receipt:p.receipt};
+  if(visible(enriched)?.reasonEvidence?.receipt===p.receipt)finalItems[i]=enriched;
+ }
+}
+return json({items:finalItems,mode,scope:discovery?'discovery':'featured',
   engine:catalog.length?'pgvector-catalog-feedback-v1':'metadata-catalog-safety-net-v1',cached:false,
   diagnostics:{...diagnostics,queries:catalogFirst?[]:queries,candidates:ranked.length,pgvectorCandidates:catalog.length,
-    catalogFirst,catalogIndexed:indexed,modeWeighting:mode==='deep'?'all':'weighted',
+    catalogFirst,catalogIndexed:indexed,continuityDistinctRepeats,modeWeighting:mode==='deep'?'all':'weighted',
     mediaTypes:[...new Set(items.map(item=>item.mediaType))],builtInSafetyNet:true}});
 }
 async function recommendationFeedbackV2(request,env){const user=await currentUser(request);if(!user)return json({error:'로그인이 필요합니다.'},401);if(!dbReady(env))return json({error:'Supabase가 아직 연결되지 않았습니다.'},503);let payload;try{payload=await request.json()}catch{return json({error:'JSON 요청 본문이 올바르지 않습니다.'},400)}const fromWorkId=String(payload?.fromWorkId||'').slice(0,240),toWorkId=String(payload?.toWorkId||'').slice(0,240),mode=['story','mood','idea','visual','deep'].includes(payload?.mode)?payload.mode:'deep',value=Number(payload?.value),sharedTags=Array.isArray(payload?.sharedTags)?payload.sharedTags.slice(0,8).map(tag=>String(tag).slice(0,100)):[];if(!fromWorkId||!toWorkId||![1,-1].includes(value))return json({error:'추천 반응 정보가 올바르지 않습니다.'},400);await ensureProfile(env,user,false);let targetRows=[];try{targetRows=await supabase(env,'works?id=eq.'+encodeURIComponent(toWorkId)+'&select=title&limit=1')}catch{}const toWorkTitleKey=cardKey(targetRows?.[0]?.title||'');await supabase(env,'recommendation_feedback?on_conflict=user_id,from_work_id,to_work_id,connection_mode',{method:'POST',prefer:'resolution=merge-duplicates,return=minimal',body:{user_id:user.id,from_work_id:fromWorkId,to_work_id:toWorkId,to_work_title_key:toWorkTitleKey||null,connection_mode:mode,value,shared_tags:sharedTags,updated_at:new Date().toISOString()}});if(value===-1)await Promise.all(['v2','v3',RECOMMENDATION_CACHE_VERSION].map(version=>supabase(env,`connections?user_id=eq.${encodeURIComponent(user.id)}&from_work_id=eq.${encodeURIComponent(fromWorkId)}&to_work_id=eq.${encodeURIComponent(toWorkId)}&connection_type=eq.${encodeURIComponent(`${mode}:${version}`)}`,{method:'DELETE',prefer:'return=minimal'})));return json({saved:true,value,learnedTags:sharedTags.length})}

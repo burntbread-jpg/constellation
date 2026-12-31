@@ -458,7 +458,7 @@ function noteDeck(key,items){
 for(const w of items){
 const title=w.title, reason=w.reasonToken||w.curatedReason||w.reason||'';
 if(recTrail.some(e=>e.key===key&&e.title===title&&e.reason===reason))continue;
-recTrail.push({key,title,reason});
+recTrail.push({key,title,reason,...(w.continuityReservation?{continuityReservation:w.continuityReservation}:{})});
 }
 if(recTrail.length>90)recTrail.splice(0,recTrail.length-90);
 }
@@ -554,11 +554,12 @@ try {
 const ctx=await navContext(signal);if(!ctx)return;
 const trail=ctx.trail,own=trail.filter(e=>e.key.slice(0,e.key.lastIndexOf(':'))===selected);
 const shown=own.slice(-18).map(e=>e.title);
+const priorModes=[...new Set(own.map(e=>e.key.slice(e.key.lastIndexOf(':')+1)).filter(m=>['discovery','story','mood','idea','visual','deep'].includes(m)))];
 const rest=trail.filter(e=>!own.includes(e)).map(e=>e.title);
 const rs=trail.map(e=>[e.title,e.reason]);
 const response=await fetch('/api/recommendations',{
 method:'POST',headers:{'content-type':'application/json'},signal,
-body:JSON.stringify({modePreview,work:{...works[selected],id:selected},mode:scope==='discovery'?'deep':tabId,scope,recent:ctx.recent,shown,exposed:rest,previousReasons:rs,...window.trial?.payload()})
+body:JSON.stringify({modePreview,work:{...works[selected],id:selected},mode:scope==='discovery'?'deep':tabId,scope,recent:ctx.recent,shown,exposed:rest,previousReasons:rs,priorModes,continuityReservations:trail.map(e=>e.continuityReservation).filter(Boolean).slice(-18),...window.trial?.payload()})
 });
 const data=await response.json();
 if(!response.ok)throw new Error(data.error);
@@ -585,7 +586,7 @@ noteDeck(`${current}:${mode}`,items);
 const intro=$('#modeTabs [aria-selected="true"]').dataset.intro;
 $('#connectionIntro').textContent=items.some(w=>w.archiveMatch)
 ?intro+(window.trial?.active()?' · 임시 성좌에서 좋아한 작품의 특징도 반영했어요.':' · 내 성좌에서 별점 4점 이상을 준 작품의 특징도 반영했어요.') : intro;
-items.forEach(({archiveMatch,personalization,...w})=>works[w.id]={...works[w.id],...w});
+items.forEach(({archiveMatch,personalization,continuityReservation,...w})=>works[w.id]={...works[w.id],...w});
 paintPosterOrbit(works[current],items);$('#recommendations').innerHTML=items.length?items.map(renderRecCard).join(''):'<div class="recommendation-loading">이 모드에서 충분히 닮은 작품을 찾지 못했습니다.</div>';observeCards();window.facetAF?.(1)}
 async function sendRecommendationFeedback(button){if(window.trial?.feedback(button))return;const value=Number(button.dataset.feedback),card=button.closest('.rec-card');let sharedTags=[];try{sharedTags=JSON.parse(button.dataset.shared||'[]')}catch{}button.disabled=true;try{const r=await fetch('/api/recommendation-feedback',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({fromWorkId:button.dataset.from,toWorkId:button.dataset.to,mode:button.dataset.mode,value,sharedTags,discovery:mode==='discovery',sourceMediaType:button.dataset.sourceMedia,targetMediaType:button.dataset.targetMedia})}),data=await r.json();if(!r.ok)throw new Error(data.error||'feedback');if(value===-1){
 hiddenTitles.add(cardKey(works[button.dataset.to].title));
@@ -869,7 +870,8 @@ function navHide(){try{sessionStorage.setItem(navStorage+'-hidden',JSON.stringif
 function navUnhide(){if(!authUser)try{for(const t of JSON.parse(sessionStorage.getItem(navStorage+'-hidden')||'[]').slice(-30))if(typeof t==='string'&&t.length<=240)hiddenTitles.add(t)}catch{}}
 const routeKey=u=>u.pathname+u.search, navState=()=>history.state?.v===1&&history.state.path===routeKey(new URL(location.href))?history.state:null;
 const navStrings=(a,n,m=240)=>Array.isArray(a)?a.slice(-n).filter(t=>typeof t==='string'&&t.length<=m):[];
-function publicTrail(a,opaque=false){return Array.isArray(a)?a.slice(-90).filter(e=>e&&typeof e.key==='string'&&e.key.length<=520&&typeof e.title==='string'&&e.title.length<=240).map(e=>({key:e.key,title:e.title,reason:typeof e.reason==='string'&&e.reason.length<=500&&(!opaque||modePreview||/^rk1:[0-9a-f]+:[0-9a-f]+:[0-9]+$/.test(e.reason))?e.reason:''})):[]}
+function publicContinuityReservationR6(v){const core=['receipt','source','mode','target','targetTitle','displaced','displacedTitle','displacedToken'],modern=['sourceEdition','sourceCreator','targetToken'];if(!v||typeof v!=='object'||!core.every(k=>typeof v[k]==='string'&&v[k].length>0&&v[k].length<=240)||!['discovery','story','mood','idea','visual','deep'].includes(v.mode)||!/^rk1:[0-9a-f]+:[0-9a-f]+:[0-9]+$/.test(v.displacedToken))return null;const hasModern=modern.some(k=>Object.hasOwn(v,k));if(hasModern&&(!modern.every(k=>typeof v[k]==='string'&&v[k].length>0&&v[k].length<=240)||!/^rk1:[0-9a-f]+:[0-9a-f]+:[0-9]+$/.test(v.targetToken)))return null;if(!hasModern&&!v.receipt.startsWith('R5-development-only:'))return null;return Object.fromEntries([...core,...(hasModern?modern:[])].map(k=>[k,v[k]]));}
+function publicTrail(a,opaque=false){return Array.isArray(a)?a.slice(-90).filter(e=>e&&typeof e.key==='string'&&e.key.length<=520&&typeof e.title==='string'&&e.title.length<=240).map(e=>({key:e.key,title:e.title,reason:typeof e.reason==='string'&&e.reason.length<=500&&(!opaque||modePreview||/^rk1:[0-9a-f]+:[0-9a-f]+:[0-9]+$/.test(e.reason))?e.reason:'',...(publicContinuityReservationR6(e.continuityReservation)?{continuityReservation:publicContinuityReservationR6(e.continuityReservation)}:{})})):[]}
 async function navScope(){
 const saved=archive.map(id=>[id,works[id]?.rating,works[id]?.archiveState]).sort(),trial=(window.trial?.activeWorks()||[]).map(w=>w.id).sort();
 const key=JSON.stringify([navSession(),authUser?.id||authUser?.email||'guest',saved,trial,[...hiddenTitles].sort()]);

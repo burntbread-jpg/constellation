@@ -12,7 +12,7 @@ function noteDeck(key,items){
   for(const w of items){
     const title=w.title, reason=w.reasonToken||w.curatedReason||w.reason||'';
     if(recTrail.some(e=>e.key===key&&e.title===title&&e.reason===reason))continue;
-    recTrail.push({key,title,reason});
+    recTrail.push({key,title,reason,...(w.continuityReservation?{continuityReservation:w.continuityReservation}:{})});
   }
   if(recTrail.length>90)recTrail.splice(0,recTrail.length-90);
 }
@@ -117,7 +117,7 @@ async function renderRecs(){
     const rs=trail.map(e=>[e.title,e.reason]);
     const response=await fetch('/api/recommendations',{
       method:'POST',headers:{'content-type':'application/json'},signal,
-      body:JSON.stringify({modePreview,work:{...works[selected],id:selected},mode:scope==='discovery'?'deep':tabId,scope,recent:ctx.recent,shown,exposed:rest,previousReasons:rs,priorModes,...window.trial?.payload()})
+      body:JSON.stringify({modePreview,work:{...works[selected],id:selected},mode:scope==='discovery'?'deep':tabId,scope,recent:ctx.recent,shown,exposed:rest,previousReasons:rs,priorModes,continuityReservations:trail.map(e=>e.continuityReservation).filter(Boolean).slice(-18),...window.trial?.payload()})
     });
     const data=await response.json();
     if(!response.ok)throw new Error(data.error);
@@ -145,7 +145,7 @@ async function paintDeck(items,signal){
   $('#connectionIntro').textContent=items.some(w=>w.archiveMatch)
     ?intro+(window.trial?.active()?' · 임시 성좌에서 좋아한 작품의 특징도 반영했어요.':' · 내 성좌에서 별점 4점 이상을 준 작품의 특징도 반영했어요.') : intro;
   // @internal Matches describe this recommendation, never a reusable work.
-  items.forEach(({archiveMatch,personalization,...w})=>works[w.id]={...works[w.id],...w});
+  items.forEach(({archiveMatch,personalization,continuityReservation,...w})=>works[w.id]={...works[w.id],...w});
   paintPosterOrbit(works[current],items);$('#recommendations').innerHTML=items.length?items.map(renderRecCard).join(''):'<div class="recommendation-loading">이 모드에서 충분히 닮은 작품을 찾지 못했습니다.</div>';observeCards();window.facetAF?.(1)}
 async function sendRecommendationFeedback(button){if(window.trial?.feedback(button))return;const value=Number(button.dataset.feedback),card=button.closest('.rec-card');let sharedTags=[];try{sharedTags=JSON.parse(button.dataset.shared||'[]')}catch{}button.disabled=true;try{const r=await fetch('/api/recommendation-feedback',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({fromWorkId:button.dataset.from,toWorkId:button.dataset.to,mode:button.dataset.mode,value,sharedTags,discovery:mode==='discovery',sourceMediaType:button.dataset.sourceMedia,targetMediaType:button.dataset.targetMedia})}),data=await r.json();if(!r.ok)throw new Error(data.error||'feedback');if(value===-1){
   hiddenTitles.add(cardKey(works[button.dataset.to].title));
