@@ -1,0 +1,54 @@
+{
+  "continuity": {
+    "protectedDirect": 131,
+    "protectedLost": 0,
+    "journeys": 230,
+    "followDecks": 1150,
+    "branches": 40,
+    "branchMissing": 0,
+    "losses": 0,
+    "lossConditions": 0,
+    "first": 0,
+    "credible": 0,
+    "short": 0,
+    "media": 0,
+    "uniqueCountLosses": 0
+  },
+  "catalog": {
+    "catalog": 544,
+    "ownerExactSourcesOutsideCatalog": 9,
+    "expectedChangedInside": 0,
+    "checked": 3264,
+    "missing": 0,
+    "changed": 0,
+    "unexpected": 0,
+    "first": 0,
+    "priorLost": 0,
+    "priorRetained": 15,
+    "strictLost": 0,
+    "short": 0,
+    "mediaLoss": 0,
+    "crossLoss": 0
+  },
+  "auth-guest": {
+    "auth": 23,
+    "authChanged": 0,
+    "guest": 23,
+    "guestChanged": 0,
+    "guestUnavailable": 0,
+    "mockDbCalls": 368,
+    "mockDbWrites": 184,
+    "actualExternalWrites": 0
+  },
+  "new-branches": {
+    "cases": 29,
+    "exactSearch": 29,
+    "sanitized": 29,
+    "hiddenVeto": 29,
+    "visitVeto": 29,
+    "branchDecks": 174,
+    "branchSelf": 0,
+    "branchDuplicates": 0,
+    "branchShort": 0
+  }
+}

@@ -2,7 +2,7 @@
   "schema": "constellation-pinned-runtime/2",
   "label": "CO-R11-P1-guest",
   "serverPath": "dist/server/index.js",
-  "serverSha256": "a83f7e9668ed3c075029b25c10e92219f9f57ce74f3f52fabffcb3beaa007bfd",
+  "serverSha256": "379410a252ef4143a3d2d148dc8170e087470bf0e1f37592654d403479eaf3c3",
   "prefix": {
     "bytes": 10986954,
     "sha256": "db3d05cbde53936865bfebeeb1992936b413ce44aede458e7366cda31064af44",
@@ -197,12 +197,12 @@
     "src/server/edition-claim-guard-v130.js": "855ba80fa1a95ff75144e912f94ea45bb3473640f0920b397f04f4c1599f1eee",
     "src/server/mode-policy-v130.js": "22296a17034f7d8795b51508d98c94ecc0b0e2850274c6a3e4c929cf8392ef31",
     "src/server/deck-proof-cj.js": "10b601c7bd0bf08b40c09b9fd92497c9e4e904731c4ef3756e5ddcd106b485eb",
-    "src/server/reason-grounding-m.js": "8ac7f3f7ff9db383cc41bc8f7f8b22c87822399c01a1bb8e0183f246434008a2",
-    "src/server/05-recommendations.js": "80c3424ca0453889a519d8bc79616da211c855a84513e792869cac03a7e32ab7",
+    "src/server/reason-grounding-m.js": "ba102c686fe10fa1af47aedcd0d165010e2b799199f439f3a16be2cf98845bff",
+    "src/server/05-recommendations.js": "71c50a523ef2a2a70a946524c664af833fbc93cab5d72e2cf69c1520b76cc858",
     "src/server/05-recommendations-preview-v130.js": "62a6be2a81f93750f82c0bcc5702afd5e69c373565b780f883dcd54400da7109",
     "src/server/guest-trial.js": "c9b2d2e7831c419fcbb8acd6ae92f9449f44e6ffdbfc430a61b3b769f82a0d9b",
     "src/server/06-router.js": "d3d38ec0c561a952b298084265f6e1b48b823640daf7ddccca825aa5a2ce6c85",
-    "src/server/search-catalog-cl.js": "21ff0f1e0c08584a35d9436cc85275772fd44792078567d590ffebde048f948a",
+    "src/server/search-catalog-cl.js": "d3d34d3bfb763bbbf14fb2107adcdbb73a60941de1c4b5887bbb634f2374d991",
     "src/client/navigation.js": "a4c304678219f11d5988aa23a06184a0fecaf766d026e51005884e0f9d11227a",
     "src/client/02-recommendations.js": "d9f6a3e783e20a7cb2b3d0bbc0fa302095130e594c20207def2168b78e1c7f57",
     "src/client/01-core.js": "1da06feae7785fc692cdb642b548ca35b0c5805b14f71c07551afb08ca5af91d",
@@ -284,7 +284,7 @@
     "dist/reason-evidence.js": "255ea53fde0af5e427bb639e366bb258854855c6831a85159a963886fbc4f7c1",
     "dist/search-catalog.json": "c64ebe4581ca04c6b0edeb9dbd40d3d934bb2b538d9ae3691d2678f6e58a0fd3",
     "dist/search-editions-AE.json": "a46e88b59b27712dc678138877ed6c0f92145bbac794d7f636b8ae09a40399a1",
-    "dist/server/index.js": "a83f7e9668ed3c075029b25c10e92219f9f57ce74f3f52fabffcb3beaa007bfd",
+    "dist/server/index.js": "379410a252ef4143a3d2d148dc8170e087470bf0e1f37592654d403479eaf3c3",
     "dist/service-worker.js": "374d006afd30d778a51aaa8c3f4e053eae9c43a5c1bfa18fe8b35714ba60ebfb",
     "dist/styles.css": "a19fe51712ecfe9f545cd6d41cf1e7a2d2c5deefd4906dc5d056b974bb5f3b1c",
     "dist/taste-note.css": "651cc8984e0081d374fcb17c308ec154eeb56d943da09adb8809dc9a6a0f6d1e",
@@ -313,5 +313,72 @@
     "parent": "cfbbfa40e58e85e0a995126e9c9bcecfdfb3c540",
     "scope": "Exact three source-only manga IDs in guest archive, identity guard; no recommendation ranking changes",
     "runtimeSha256": "a83f7e9668ed3c075029b25c10e92219f9f57ce74f3f52fabffcb3beaa007bfd"
+  },
+  "sourceData": {
+    "schema": "constellation-pinned-source-data/1",
+    "compression": "gzip",
+    "bytes": 582635,
+    "sha256": "16ff8a3c78b08c512e9ea8c72fcd753aa7c617eb5dd8eb3e96274186048b53cd",
+    "decodedSha256": "4252176a80ecf9cebcf921265cde7e56a1ebf521312dab47ba7f85cfcca79abe",
+    "parts": [
+      {
+        "file": "data/releases/P31/registry-00.b64",
+        "bytes": 80000,
+        "sha256": "a7010850432e05a7b66eea12f856f7ebdf5c5a225c9b3f79ee9c83f7b4be9482"
+      },
+      {
+        "file": "data/releases/P31/registry-01.b64",
+        "bytes": 80000,
+        "sha256": "870d10873058ce0cf00d2e6f1683fcdbd787e669210914dcea0d542d4b29f9ee"
+      },
+      {
+        "file": "data/releases/P31/registry-02.b64",
+        "bytes": 80000,
+        "sha256": "b5e11b49024bcdf802d12e206f798f09cbc827d20896b0d80489d3a4bfd16905"
+      },
+      {
+        "file": "data/releases/P31/registry-03.b64",
+        "bytes": 80000,
+        "sha256": "6d7933e14add777b87353c6dc935317f037f2f72dfbd003dcf6662b0a60ddc03"
+      },
+      {
+        "file": "data/releases/P31/registry-04.b64",
+        "bytes": 80000,
+        "sha256": "796691d5230c5b53ba44a025a4692d11a1fc0907c96ef4eb6aef6bd0913ab95e"
+      },
+      {
+        "file": "data/releases/P31/registry-05.b64",
+        "bytes": 80000,
+        "sha256": "131a53d0de03aea6a0234f2d56859201f28fc456197c5516b2a02c69f5e62fd9"
+      },
+      {
+        "file": "data/releases/P31/registry-06.b64",
+        "bytes": 80000,
+        "sha256": "1226c8a1c2144c7568c0fe9e87232df3f368b4ebf3f35c8428cf639429bc76f2"
+      },
+      {
+        "file": "data/releases/P31/registry-07.b64",
+        "bytes": 80000,
+        "sha256": "59be534fc5e32be8e3323df5dca985b2c68a77ea36a8cb2bc81ac2b1bf086e72"
+      },
+      {
+        "file": "data/releases/P31/registry-08.b64",
+        "bytes": 80000,
+        "sha256": "ed5a5e511b5372171b90aa323ebeb19411eb80947c5092764b7e84e53481b7ef"
+      },
+      {
+        "file": "data/releases/P31/registry-09.b64",
+        "bytes": 56848,
+        "sha256": "53cda0eb25a4bb735f2719d4431361030292e0dda31cb2911bf4424a841c37fe"
+      }
+    ],
+    "keys": [
+      "priority1Proofs",
+      "priority1Replaceable",
+      "ownerJointRules",
+      "ownerBottleRules",
+      "ownerP47Rules",
+      "ownerP31Rules"
+    ]
   }
 }

@@ -1,0 +1,314 @@
+[
+  {
+    "source": "tmdb:movie:2015",
+    "mode": "visual",
+    "changes": [
+      {
+        "rank": 2,
+        "oldId": "fallback:anime:lain",
+        "targetId": "anilist:164",
+        "receipt": "OWNER-p31:P47-new:P47N-11-anilist:164"
+      }
+    ]
+  },
+  {
+    "source": "tmdb:movie:687163",
+    "mode": "visual",
+    "changes": [
+      {
+        "rank": 2,
+        "oldId": "catalog:anime:카우보이비밥:1998",
+        "targetId": "catalog:anime:보석의나라:2017",
+        "receipt": "OWNER-p31:P47-new:P47N-12-catalog:anime:보석의나라:2017"
+      }
+    ]
+  },
+  {
+    "source": "tmdb:movie:8587",
+    "mode": "deep",
+    "changes": [
+      {
+        "rank": 3,
+        "oldId": "tmdb:movie:14069",
+        "targetId": "tmdb:movie:77",
+        "receipt": "OWNER-p31:OWNER-aux-independent:OF3-028"
+      }
+    ]
+  },
+  {
+    "source": "catalog:manga:chi-chikyuu-no-undou-ni-tsuite:2020-series",
+    "mode": "visual",
+    "changes": [
+      {
+        "rank": 3,
+        "oldId": "fallback:anime:lain",
+        "targetId": "catalog:anime:건버스터:1988",
+        "receipt": "OWNER-p31:P31-new:P31-S43-19-catalog:anime:건버스터:1988"
+      }
+    ]
+  },
+  {
+    "source": "anilist:3786",
+    "mode": "mood",
+    "changes": [
+      {
+        "rank": 2,
+        "oldId": "catalog:manga:배가본드:series",
+        "targetId": "catalog:manga:은수저:series",
+        "receipt": "OWNER-p31:P31-new:P31-S15-08-catalog:manga:은수저:series"
+      }
+    ]
+  },
+  {
+    "source": "tmdb:movie:17962",
+    "mode": "story",
+    "changes": [
+      {
+        "rank": 3,
+        "oldId": "fallback:book:never-let-me-go",
+        "targetId": "catalog:book:이반일리치의죽음:series",
+        "receipt": "OWNER-p31:P47-new:P47N-14-catalog:book:이반일리치의죽음:series"
+      }
+    ]
+  },
+  {
+    "source": "tmdb:movie:2015",
+    "mode": "story",
+    "changes": [
+      {
+        "rank": 2,
+        "oldId": "fallback:anime:lain",
+        "targetId": "catalog:book:작은아씨들:series",
+        "receipt": "OWNER-p31:OWNER-gap-independent:OG8-002"
+      }
+    ]
+  },
+  {
+    "source": "tmdb:movie:2015",
+    "mode": "mood",
+    "changes": [
+      {
+        "rank": 2,
+        "oldId": "tmdb:tv:209867",
+        "targetId": "catalog:anime:이세상의한구석에:2016",
+        "receipt": "OWNER-p31:P31-new:P31-S02-13-catalog:anime:이세상의한구석에:2016"
+      }
+    ]
+  },
+  {
+    "source": "tmdb:movie:2015",
+    "mode": "deep",
+    "changes": [
+      {
+        "rank": 3,
+        "oldId": "fallback:anime:paprika",
+        "targetId": "catalog:book:프랑켄슈타인:series",
+        "receipt": "OWNER-p31:OWNER-gap-independent:OG1-004"
+      }
+    ]
+  },
+  {
+    "source": "tmdb:movie:687163",
+    "mode": "story",
+    "changes": [
+      {
+        "rank": 3,
+        "oldId": "fallback:book:never-let-me-go",
+        "targetId": "catalog:book:허클베리핀의모험:series",
+        "receipt": "OWNER-p31:P31-new:P31-S07-01-catalog:book:허클베리핀의모험:series"
+      }
+    ]
+  },
+  {
+    "source": "tmdb:movie:687163",
+    "mode": "deep",
+    "changes": [
+      {
+        "rank": 3,
+        "oldId": "static:game:SIGNALIS",
+        "targetId": "catalog:film:블레이드러너:1982",
+        "receipt": "OWNER-p31:OWNER-aux-independent:OF2-015"
+      }
+    ]
+  },
+  {
+    "source": "tmdb:movie:17962",
+    "mode": "deep",
+    "changes": [
+      {
+        "rank": 2,
+        "oldId": "catalog:book:참을수없는존재의가벼움:series",
+        "targetId": "catalog:film:애프터썬:2022",
+        "receipt": "OWNER-p31:OWNER-aux-independent:OF3-016"
+      }
+    ]
+  },
+  {
+    "source": "tmdb:movie:8587",
+    "mode": "idea",
+    "changes": [
+      {
+        "rank": 3,
+        "oldId": "catalog:book:빌러비드:series",
+        "targetId": "catalog:anime:모브사이코100:2016",
+        "receipt": "OWNER-p31:OWNER-other-independent:OO6-016"
+      }
+    ]
+  },
+  {
+    "source": "catalog:manga:chi-chikyuu-no-undou-ni-tsuite:2020-series",
+    "mode": "deep",
+    "changes": [
+      {
+        "rank": 2,
+        "oldId": "tmdb:movie:797",
+        "targetId": "catalog:film:스포트라이트:2015",
+        "receipt": "OWNER-p31:P31-new:P31-S44-10-catalog:film:스포트라이트:2015"
+      }
+    ]
+  },
+  {
+    "source": "catalog:manga:chi-chikyuu-no-undou-ni-tsuite:2020-series",
+    "mode": "discovery",
+    "changes": [
+      {
+        "rank": 2,
+        "oldId": "catalog:anime:신세기에반게리온:1995",
+        "targetId": "catalog:book:드라큘라:series",
+        "receipt": "OWNER-p31:P31-new:P31-S46-16-catalog:book:드라큘라:series"
+      }
+    ]
+  },
+  {
+    "source": "tmdb:movie:8587",
+    "mode": "story",
+    "changes": [
+      {
+        "rank": 2,
+        "oldId": "fallback:manga:fullmetal-alchemist",
+        "targetId": "catalog:anime:슈타인즈게이트:2011",
+        "receipt": "OWNER-p31:OWNER-gap-independent:OG7-005"
+      },
+      {
+        "rank": 3,
+        "oldId": "tmdb:movie:14069",
+        "targetId": "catalog:manga:터치:series",
+        "receipt": "OWNER-p31:P31-new:P31-S33-04-catalog:manga:터치:series"
+      }
+    ]
+  },
+  {
+    "source": "tmdb:movie:8587",
+    "mode": "mood",
+    "changes": [
+      {
+        "rank": 2,
+        "oldId": "fallback:manga:fullmetal-alchemist",
+        "targetId": "catalog:anime:늑대아이:2012",
+        "receipt": "OWNER-p31:P31-new:P31-S36-18-catalog:anime:늑대아이:2012"
+      },
+      {
+        "rank": 3,
+        "oldId": "tmdb:tv:209867",
+        "targetId": "catalog:manga:나루토:series",
+        "receipt": "OWNER-p31:P31-new:P31-S35-11-catalog:manga:나루토:series"
+      }
+    ]
+  },
+  {
+    "source": "anilist:3786",
+    "mode": "deep",
+    "changes": [
+      {
+        "rank": 3,
+        "oldId": "catalog:book:듄:series",
+        "targetId": "catalog:book:폭풍의언덕:series",
+        "receipt": "OWNER-p31:P31-new:P31-S18-02-catalog:book:폭풍의언덕:series"
+      }
+    ]
+  },
+  {
+    "source": "tmdb:movie:122",
+    "mode": "deep",
+    "changes": [
+      {
+        "rank": 2,
+        "oldId": "catalog:book:참을수없는존재의가벼움:series",
+        "targetId": "catalog:book:어둠의왼손:series",
+        "receipt": "OWNER-p31:OWNER-gap-independent:OG5-001"
+      },
+      {
+        "rank": 3,
+        "oldId": "catalog:anime:슈타인즈게이트:2011",
+        "targetId": "tmdb:tv:37863",
+        "receipt": "OWNER-p31:OWNER-aux-independent:OF3-009"
+      }
+    ]
+  },
+  {
+    "source": "tmdb:movie:17962",
+    "mode": "idea",
+    "changes": [
+      {
+        "rank": 2,
+        "oldId": "static:game:SIGNALIS",
+        "targetId": "static:game:Before-Your-Eyes",
+        "receipt": "OWNER-p31:P31-new:P31-game-static:game:Before-Your-Eyes-static:game:Before-Your-Eyes"
+      }
+    ]
+  },
+  {
+    "source": "tmdb:movie:122",
+    "mode": "mood",
+    "changes": [
+      {
+        "rank": 2,
+        "oldId": "catalog:manga:플루토:series",
+        "targetId": "catalog:anime:건버스터:1988",
+        "receipt": "OWNER-p31:P31-new:P31-S20-03-catalog:anime:건버스터:1988"
+      },
+      {
+        "rank": 3,
+        "oldId": "catalog:anime:슈타인즈게이트:2011",
+        "targetId": "catalog:film:드라이브마이카:2021",
+        "receipt": "OWNER-p31:OWNER-other-independent:OO5-002"
+      }
+    ]
+  },
+  {
+    "source": "tmdb:movie:122",
+    "mode": "idea",
+    "changes": [
+      {
+        "rank": 2,
+        "oldId": "catalog:book:멋진신세계:series",
+        "targetId": "catalog:book:동물농장:series",
+        "receipt": "OWNER-p31:P31-new:P31-S21-05-catalog:book:동물농장:series"
+      },
+      {
+        "rank": 3,
+        "oldId": "catalog:anime:슈타인즈게이트:2011",
+        "targetId": "tmdb:tv:31911",
+        "receipt": "OWNER-p31:P31-new:P31-S22-06-tmdb:tv:31911"
+      }
+    ]
+  },
+  {
+    "source": "tmdb:movie:687163",
+    "mode": "idea",
+    "changes": [
+      {
+        "rank": 2,
+        "oldId": "catalog:anime:카우보이비밥:1998",
+        "targetId": "catalog:book:어둠의왼손:series",
+        "receipt": "OWNER-p31:P31-new:P31-S10-17-catalog:book:어둠의왼손:series"
+      },
+      {
+        "rank": 3,
+        "oldId": "static:game:SIGNALIS",
+        "targetId": "catalog:anime:플루토:2023",
+        "receipt": "OWNER-p31:OWNER-other-independent:OO3-023"
+      }
+    ]
+  }
+]
